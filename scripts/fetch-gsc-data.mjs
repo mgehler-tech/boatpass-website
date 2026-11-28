@@ -105,13 +105,20 @@ prevStart.setUTCDate(prevStart.getUTCDate() - 27);
 
 const current = { startDate: isoDate(start), endDate: isoDate(end) };
 const previous = { startDate: isoDate(prevStart), endDate: isoDate(prevEnd) };
+// Tageswerte über das ganze von der API erlaubte Fenster (16 Monate) – Grundlage für den
+// Wochenverlauf im Dashboard, ohne dass das Repo einen eigenen Verlauf führen muss.
+const historyStart = new Date(end);
+historyStart.setUTCMonth(historyStart.getUTCMonth() - 16);
+historyStart.setUTCDate(historyStart.getUTCDate() + 1);
+const history = { startDate: isoDate(historyStart), endDate: isoDate(end) };
 
-const [queries, pages, queryPage, prevQueries, prevPages] = await Promise.all([
+const [queries, pages, queryPage, prevQueries, prevPages, daily] = await Promise.all([
   queryAnalytics(token, { ...current, dimensions: ['query'], rowLimit: 250 }),
   queryAnalytics(token, { ...current, dimensions: ['page'], rowLimit: 250 }),
   queryAnalytics(token, { ...current, dimensions: ['query', 'page'], rowLimit: 500 }),
   queryAnalytics(token, { ...previous, dimensions: ['query'], rowLimit: 250 }),
   queryAnalytics(token, { ...previous, dimensions: ['page'], rowLimit: 250 }),
+  queryAnalytics(token, { ...history, dimensions: ['date'], rowLimit: 1000 }),
 ]);
 
 const report = {
@@ -124,6 +131,8 @@ const report = {
   queryPage,
   prevQueries,
   prevPages,
+  history,
+  daily,
 };
 
 writeFileSync(OUTPUT, JSON.stringify(report, null, 2));

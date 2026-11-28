@@ -4,7 +4,7 @@
 > **Kein LLM, keine automatischen Code-Änderungen.** Die Bewertung und jede
 > Umsetzung passieren manuell – so bleibt der `git diff` zwischen den Wochen lesbar.
 
-- **Erzeugt:** 2026-11-28 19:49 UTC
+- **Erzeugt:** 2026-11-28 20:08 UTC
 - **Zeitraum:** 2026-10-29 bis 2026-11-25
 - **Vorperiode:** 2026-10-01 bis 2026-10-28
 

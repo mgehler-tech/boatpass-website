@@ -1,0 +1,25 @@
+{
+  "generated": "2026-11-28T20:08:49.288Z",
+  "period": {
+    "startDate": "2026-10-29",
+    "endDate": "2026-11-25"
+  },
+  "previousPeriod": {
+    "startDate": "2026-10-01",
+    "endDate": "2026-10-28"
+  },
+  "current": {
+    "clicks": 205,
+    "impressions": 20416,
+    "ctr": 1,
+    "position": 13.5,
+    "pages": 204
+  },
+  "previous": {
+    "clicks": 171,
+    "impressions": 14599,
+    "ctr": 1.17,
+    "position": 11.4,
+    "pages": 200
+  }
+}

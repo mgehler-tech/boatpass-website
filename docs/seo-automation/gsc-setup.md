@@ -1,6 +1,6 @@
 # GSC Feedback Loop – Einrichtung
 
-Der Workflow `.github/workflows/gsc-feedback.yml` läuft jeden Montag 05:30 UTC,
+Der Workflow `.github/workflows/gsc-feedback.yml` läuft jeden Donnerstag 05:30 UTC,
 holt Search-Console-Daten der letzten 28 Tage (plus Vorperiode) via
 `scripts/fetch-gsc-data.mjs` und wertet sie mit `scripts/analyze-gsc-data.mjs`
 **deterministisch** aus: Striking-Distance, CTR-Schwächen, Bewegungen und
@@ -8,6 +8,13 @@ Themen-Chancen landen in `docs/seo-automation/gsc-findings.md`, der Rohreport al
 Workflow-Artefakt (`gsc-report`, 90 Tage). Kein LLM, keine automatischen
 Code-Änderungen – die Bewertung und jede Umsetzung passieren manuell, damit der
 wöchentliche `git diff` der Findings aussagekräftig bleibt.
+
+Zusätzlich schreibt `scripts/gsc-dashboard-data.mjs` die Datendateien
+`docs/seo-automation/dashboard/web_*.json` (Kennzahlen, Wochenverlauf über 16 Monate,
+Top-Suchanfragen, Top-Seiten, Änderungen mit Wirkung). Um 08:00 deutscher Zeit setzt die
+Claude-Routine „GSC-Umsetzung“ ([Prompt](routine-gsc-umsetzung.md)) eine Verbesserung als PR um
+und lädt diese Dateien in den Reiter „Website“ des Dashboards
+[BoatPass: Finanzen & Marketing](https://claude.ai/artifact/WXfsBwsCnMfCwz2n3Mtwy7).
 
 > Der frühere Analyst-Schritt (Claude Code editiert Titel/Meta und öffnet PRs)
 > wurde entfernt: Er brauchte einen bezahlten `ANTHROPIC_API_KEY`, formulierte die
