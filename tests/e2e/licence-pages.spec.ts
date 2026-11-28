@@ -99,15 +99,17 @@ test.describe('SBF Binnen vollständig', () => {
     await expect(page.locator('.pg-cards--4 .pg-card')).toHaveCount(4);
     await expect(page.locator('.pg-table table')).toHaveCount(1);
     await expect(page.locator('.pg-faq .pg-faq-item')).toHaveCount(5);
-    await expect(page.locator('.pg-rows').first().locator('.pg-row')).toHaveCount(7);
-    // 30: „SBF Prüfung: Alles was du wissen musst" ist in /sbf-pruefung-ablauf/ aufgegangen (SEO-Audit 23.10.2026),
-    // „Erste Fahrten nach dem SBF" kam am 21.11.2026 dazu.
-    await expect(page.locator('ul.pg-related a')).toHaveCount(30);
+    // Erste Zeilenliste ist seit dem Design-Audit 28.11.2026 „So hilft Boatpass" (4), die Kategorien (7) folgen später.
+    await expect(page.locator('.pg-rows').first().locator('.pg-row')).toHaveCount(4);
+    await expect(page.locator('.pg-section', { has: page.locator('h2', { hasText: 'Lernen nach Kategorie' }) }).locator('.pg-row')).toHaveCount(7);
+    // 6 statt 30: die lange Linkliste hat erschlagen, der Rest steht im Ratgeber (Design-Audit 28.11.2026).
+    await expect(page.locator('ul.pg-related a')).toHaveCount(6);
     await expect(page.locator('ul.pg-related a').first()).toHaveAttribute('href', '/sbf-binnen-pruefungsfragen/');
     await expect(page.locator('h2.pg-h2')).toHaveCount(10);
     // Alte Klassen nur noch im unangetasteten BoatSchoolFinder (eigene section), nicht in den Seitenabschnitten.
     await expect(page.locator('.pg-section .content-section-title, .related-links, .exam-facts-grid')).toHaveCount(0);
-    await expect(page.locator('a.pg-link')).toHaveCount(3);
+    // 4: Ablauf, Kosten, SBF See und „Alle Artikel im Ratgeber" unter der Linkliste.
+    await expect(page.locator('a.pg-link')).toHaveCount(4);
   });
   test('Dark Mode über Tokens', async ({ page }) => {
     await page.emulateMedia({ colorScheme: 'dark' });
@@ -120,6 +122,35 @@ test.describe('SBF Binnen vollständig', () => {
     await page.goto('/sbf-binnen/');
     expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
   });
+});
+
+test.describe('Lizenzseiten: Produktabschnitt oben, kurze Linkliste', () => {
+  // Design-Audit 28.11.2026: Besucher wollen zuerst wissen, ob die App die echten Fragen hat
+  // und was sie kostet. Der Produktabschnitt folgt deshalb direkt auf „Auf den Punkt" und
+  // „Was ist …"; die Linkliste am Ende bleibt bei höchstens sechs Einträgen plus Ratgeber-Link.
+  for (const [path, blog, product] of [
+    ['/sbf-binnen/', '/blog/', 'So hilft Boatpass beim SBF Binnen'],
+    ['/sbf-see/', '/blog/', 'So hilft Boatpass beim SBF See'],
+    ['/ubi/', '/blog/', 'So hilft Boatpass beim UBI'],
+    ['/src/', '/blog/', 'So hilft Boatpass beim SRC'],
+    ['/lrc/', '/blog/', 'So hilft Boatpass beim LRC'],
+    ['/en/sbf-inland/', '/en/blog/', 'How Boatpass helps with the SBF Inland'],
+    ['/en/sbf-coastal/', '/en/blog/', 'How Boatpass helps with the SBF Coastal'],
+    ['/en/ubi/', '/en/blog/', 'How Boatpass helps with the UBI'],
+    ['/en/src/', '/en/blog/', 'How Boatpass helps with the SRC'],
+    ['/en/lrc/', '/en/blog/', 'How Boatpass helps with the LRC'],
+  ] as const) {
+    test(path, async ({ page }) => {
+      await page.goto(path);
+      const sections = page.locator('.pg-main > .pg-section');
+      await expect(sections.nth(0).locator('.pg-answer')).toHaveCount(1);
+      await expect(sections.nth(1).locator('h2.pg-h2')).toHaveText(/^(Was ist|What is)/);
+      await expect(sections.nth(2).locator('h2.pg-h2')).toHaveText(product);
+      const related = page.locator('.pg-section--related');
+      await expect(related.locator('ul.pg-related a')).toHaveCount(6);
+      await expect(related.locator(`a.pg-link[href="${blog}"]`)).toHaveCount(1);
+    });
+  }
 });
 
 test.describe('Lizenzseiten migriert', () => {

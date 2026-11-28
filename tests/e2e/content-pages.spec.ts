@@ -123,8 +123,7 @@ test.describe('Schein-Finder', () => {
     // Durchklicken wie in conversion-journeys; danach darf das Ergebnis weder Pfeile noch Inline-Farben tragen.
     await page.locator('.cfg-opt', { hasText: 'Küste (Nord- & Ostsee)' }).click();
     await page.locator('.cfg-opt', { hasText: 'Verbrenner über 15 PS' }).click();
-    await page.locator('.cfg-opt', { hasText: 'Ja' }).click();
-    await page.locator('.cfg-opt', { hasText: 'Küstennah' }).click();
+    await page.locator('.cfg-opt', { hasText: 'Ja, küstennah' }).click();
     await expect(page.locator('#cfg-result')).toBeVisible();
     expect(await page.locator('main').innerText()).not.toMatch(/[→▶▼←💡]/);
     await expect(page.locator('#cfg-result [style*="#1A1F36"], #cfg-result [style*="#3366FF"], #cfg-result [style*="linear-gradient"]')).toHaveCount(0);

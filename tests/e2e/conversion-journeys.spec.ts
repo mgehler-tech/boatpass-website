@@ -118,8 +118,7 @@ test.describe('License Finder full flow → Recommendation → Next step', () =>
 
     await page.locator('.cfg-opt', { hasText: 'Küste (Nord- & Ostsee)' }).click();
     await page.locator('.cfg-opt', { hasText: 'Verbrenner über 15 PS' }).click();
-    await page.locator('.cfg-opt', { hasText: 'Ja' }).click();
-    await page.locator('.cfg-opt', { hasText: 'Küstennah' }).click();
+    await page.locator('.cfg-opt', { hasText: 'Ja, küstennah' }).click();
 
     const result = page.locator('#cfg-result');
     await expect(result).toBeVisible();

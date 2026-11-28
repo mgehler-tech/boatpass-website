@@ -183,6 +183,29 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </p>
     </section>
 
+    <!-- How the app helps: placed right after the intro because visitors first want to know whether the app has the real questions (design audit 2026-11-28) -->
+    <section class="pg-section">
+      <h2 class="pg-h2">How Boatpass helps with the SBF Coastal</h2>
+      <div class="pg-rows">
+        {([
+          { icon: 'book', title: 'Complete ELWIS coastal catalog', desc: 'All official questions for the SBF Coastal – including navigation – always up to date.' },
+          { icon: 'compass', title: 'Practice navigation questions specifically', desc: 'The navigation tasks are the hardest part. Boatpass trains them separately.' },
+          { icon: 'target', title: 'Exam simulation', desc: 'Real exam conditions: 39 questions, 60 minutes, separate passing thresholds – just like on exam day.' },
+          { icon: 'refresh', title: 'Mistake training', desc: 'Only practice the questions you don\'t know yet – no wasting time.' },
+        ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
+          <div class="pg-row">
+            <span class="pg-row-icon">
+              <Icon name={f.icon} size={21} strokeWidth={1.75} />
+            </span>
+            <div class="pg-row-body">
+              <p class="pg-row-title">{f.title}</p>
+              <p class="pg-row-text">{f.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
     <!-- Source transparency: official question catalog -->
     <section class="pg-section">
       <CatalogSources lang="en" only="see" />
@@ -356,74 +379,19 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </div>
     </section>
 
-    <!-- How the app helps -->
-    <section class="pg-section">
-      <h2 class="pg-h2">How Boatpass helps with the SBF Coastal</h2>
-      <div class="pg-rows">
-        {([
-          { icon: 'book', title: 'Complete ELWIS coastal catalog', desc: 'All official questions for the SBF Coastal – including navigation – always up to date.' },
-          { icon: 'compass', title: 'Practice navigation questions specifically', desc: 'The navigation tasks are the hardest part. Boatpass trains them separately.' },
-          { icon: 'target', title: 'Exam simulation', desc: 'Real exam conditions: 39 questions, 60 minutes, separate passing thresholds – just like on exam day.' },
-          { icon: 'refresh', title: 'Mistake training', desc: 'Only practice the questions you don\'t know yet – no wasting time.' },
-        ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={f.icon} size={21} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{f.title}</p>
-              <p class="pg-row-text">{f.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-
     <!-- Internal links -->
     <section class="pg-section pg-section--related">
       <h2 class="pg-h2 pg-h2--sm">Further reading</h2>
+      <!-- At most six links for this licence, everything else via the blog: the old list of up to 40 articles overwhelmed (design audit 2026-11-28). Cost and exam process pages are already linked in the text. -->
       <ul class="pg-related">
         <li><a href="/en/sbf-coastal-exam-questions/">Practice SBF Coastal exam questions<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-coastal-navigation-tasks/">SBF Coastal navigation tasks step by step<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-coastal-app/">SBF See apps compared<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/sbf-costs/">What does the boating license cost?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/sbf-exam/">SBF exam: how theory & practice work<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/first-trips-after-sbf-beginner-mistakes/">First trips after the SBF – avoiding beginner mistakes<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/sbf-inland-vs-coastal/">SBF Inland vs. SBF Coastal – what's the difference?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/sbf-preparation-how-long/">How long do I have to study for the SBF?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/anchoring-basics-anchor-types-mistakes/">Anchoring basics – anchor types and common mistakes<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/how-to-read-a-nautical-chart/">How to read a nautical chart – symbols, depths and scales<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/blog/sbf-inland-vs-coastal/">SBF Inland vs. SBF Coastal – what's the difference?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/course-conversion-sbf-coastal/">Course conversion for the SBF Coastal: true, magnetic & compass course explained<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/tides-rule-of-twelfths/">Calculating tides with the rule of twelfths – simply explained<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/using-currents-and-tides-for-trip-planning/">Using currents and tides for trip planning – the basics<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/gps-chartplotter-vhf-modern-navigation/">GPS, chartplotters, and VHF radio – understanding modern onboard navigation<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/bearing-collision-course-cpa-explained/">Bearing and collision course – CPA explained simply<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/sea-marks-lateral-system-explained/">Sea marks & the lateral system explained – buoys, cardinal marks & co.<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/navigation-lights-explained/">Navigation lights explained – which lights does a boat show at night?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/towing-convoys-special-vessels-day-shapes/">Towing convoys and special vessels – recognizing day shapes<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/how-to-behave-in-restricted-visibility-fog/">Restricted visibility and fog: how to behave with your boating license<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/buoyage-north-sea-vs-baltic-sea/">Buoyage North Sea vs. Baltic Sea: differences in the lateral system<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/weather-beaufort-scale/">Weather knowledge & the Beaufort scale for the SBF Coastal<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/marine-weather-report-warnings-weather-services-for-skippers/">Using the marine weather report and weather warnings – weather services for skippers<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/thunderstorms-lightning-on-the-water/">Thunderstorms and lightning on the water – how to prepare and stay safe<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/life-jacket-buoyancy-classes/">Choosing the right life jacket – buoyancy classes explained<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/fkn-pyrotechnic-distress-signals/">FKN and pyrotechnics on board: distress signal devices explained<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/sks-coastal-skippers-license/">Sports Coastal Skipper's License (SKS): the next step after the SBF Coastal<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/sound-signals-sbf-explained/">Sound signals for the SBF Coastal exam – the most common mix-ups<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/distress-signals-at-sea/">Distress signals at sea – what you need to know for the exam<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/boating-regions-in-germany/">Boating regions in Germany – where can you go?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/water-skiing-wakeboarding-rules-observer-duty/">Water skiing and wakeboarding – rules, observer duty, and markings<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/conduct-after-a-boating-accident-duties-and-reporting/">Conduct after a boating accident – duties, reporting and evidence<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/fines-violations-on-the-water/">Fines and violations on the water – the costliest mistakes and their consequences<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/minimum-age-children-boat-germany/">What minimum age applies to children driving a boat in Germany?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/environmental-protection-boating-water-conservation/">Environmental protection and water conservation for boaters<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/boating-at-night/">Boating at night: how to stay safe after sunset<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/boat-wake-wash-liability/">Boat wake and suction: consideration and liability on the water<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/colregs-collision-regulations-overview/">COLREGs (KVR) – the key collision regulations at a glance<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/traffic-separation-schemes-at-sea/">Traffic separation schemes at sea – crossing and giving way correctly<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/faq/">Frequently asked questions about the boating license<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/sbf-inland/">Learn SBF Inland with Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
+      <PageLink lang="en" href="/en/blog/" class="pg-link--spaced">All articles in the guides</PageLink>
     </section>
 
   </PageLayout>

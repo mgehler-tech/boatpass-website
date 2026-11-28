@@ -74,8 +74,7 @@ test.describe('EN License Finder full flow → Recommendation → Next step', ()
 
     await page.locator('.cfg-opt', { hasText: 'Coast (North & Baltic Sea)' }).click();
     await page.locator('.cfg-opt', { hasText: 'Combustion over 15 hp' }).click();
-    await page.locator('.cfg-opt', { hasText: 'Yes' }).click();
-    await page.locator('.cfg-opt', { hasText: 'Coastal' }).click();
+    await page.locator('.cfg-opt', { hasText: 'Yes, coastal' }).click();
 
     const result = page.locator('#cfg-result');
     await expect(result).toBeVisible();

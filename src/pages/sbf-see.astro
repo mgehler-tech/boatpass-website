@@ -182,6 +182,29 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </p>
     </section>
 
+    <!-- Wie die App hilft: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
+    <section class="pg-section">
+      <h2 class="pg-h2">So hilft Boatpass beim SBF See</h2>
+      <div class="pg-rows">
+        {([
+          { icon: 'book', title: 'Vollständiger ELWIS-Katalog See', desc: 'Alle offiziellen Fragen für den SBF See – inklusive Navigation – immer auf aktuellem Stand.' },
+          { icon: 'compass', title: 'Navigationsfragen gezielt üben', desc: 'Die Navigationsaufgaben sind der schwierigste Teil. Boatpass trainiert sie separat.' },
+          { icon: 'target', title: 'Prüfungssimulation', desc: 'Echte Prüfungsbedingungen: 39 Fragen, 60 Minuten, getrennte Bestehensgrenze – genau wie am Prüfungstag.' },
+          { icon: 'refresh', title: 'Fehlertraining', desc: 'Nur die Fragen üben, die du noch nicht kennst – keine Zeit verschwenden.' },
+        ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
+          <div class="pg-row">
+            <span class="pg-row-icon">
+              <Icon name={f.icon} size={21} strokeWidth={1.75} />
+            </span>
+            <div class="pg-row-body">
+              <p class="pg-row-title">{f.title}</p>
+              <p class="pg-row-text">{f.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
     <section class="pg-section">
       <CatalogSources lang="de" only="see" />
@@ -356,74 +379,19 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </div>
     </section>
 
-    <!-- Wie die App hilft -->
-    <section class="pg-section">
-      <h2 class="pg-h2">So hilft Boatpass beim SBF See</h2>
-      <div class="pg-rows">
-        {([
-          { icon: 'book', title: 'Vollständiger ELWIS-Katalog See', desc: 'Alle offiziellen Fragen für den SBF See – inklusive Navigation – immer auf aktuellem Stand.' },
-          { icon: 'compass', title: 'Navigationsfragen gezielt üben', desc: 'Die Navigationsaufgaben sind der schwierigste Teil. Boatpass trainiert sie separat.' },
-          { icon: 'target', title: 'Prüfungssimulation', desc: 'Echte Prüfungsbedingungen: 39 Fragen, 60 Minuten, getrennte Bestehensgrenze – genau wie am Prüfungstag.' },
-          { icon: 'refresh', title: 'Fehlertraining', desc: 'Nur die Fragen üben, die du noch nicht kennst – keine Zeit verschwenden.' },
-        ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={f.icon} size={21} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{f.title}</p>
-              <p class="pg-row-text">{f.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-
     <!-- Interne Links -->
     <section class="pg-section pg-section--related">
       <h2 class="pg-h2 pg-h2--sm">Weiterführende Artikel</h2>
+      <!-- Höchstens sechs Links zum Schein, Rest über den Ratgeber: die frühere Liste mit bis zu 40 Artikeln hat erschlagen (Design-Audit 28.11.2026). Kosten- und Ablaufseiten sind schon im Text verlinkt. -->
       <ul class="pg-related">
         <li><a href="/sbf-see-pruefungsfragen/">SBF See Prüfungsfragen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-see-navigationsaufgaben/">SBF See Navigationsaufgaben Schritt für Schritt<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-see-app/">SBF-See-Apps im Vergleich<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/sbf-kosten/">Was kostet der Sportbootführerschein?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/sbf-pruefung-ablauf/">SBF Prüfung: Ablauf von Theorie & Praxis<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/erste-fahrten-nach-dem-sbf-anfaengerfehler/">Erste Fahrten nach dem SBF – typische Anfängerfehler vermeiden<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/sbf-binnen-vs-see/">SBF Binnen vs. SBF See – was ist der Unterschied?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/sbf-vorbereitung-wie-lange/">Wie lange muss ich für den SBF lernen?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/richtig-ankern-grundlagen-ankerarten-fehler/">Richtig ankern – Grundlagen, Ankerarten und häufige Fehler<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/seekarte-lesen-lernen/">Seekarte lesen lernen – Symbole, Tiefenangaben und Maßstäbe<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/blog/sbf-binnen-vs-see/">SBF Binnen vs. SBF See – was ist der Unterschied?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/kursumrechnung-sbf-see/">Kursumrechnung beim SBF See: rwK, mwK & MgK einfach erklärt<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/gezeiten-zwoelftelregel/">Gezeiten berechnen mit der Zwölftelregel – einfach erklärt<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/stroemung-tide-toernplanung-grundlagen/">Strömung und Tide praktisch nutzen – Grundlagen der Törnplanung<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/gps-kartenplotter-funkgeraet-moderne-navigation/">GPS, Kartenplotter und Funkgerät – moderne Navigation an Bord verstehen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/peilung-kollisionskurs-cpa-erklaert/">Peilung und Kollisionskurs erkennen – CPA einfach erklärt<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/seezeichen-lateralsystem/">Seezeichen & Lateralsystem erklärt – Tonnen, Kardinalzeichen & Co.<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/lichterfuehrung-erklaert/">Lichterführung erklärt – welche Lichter führt ein Boot nachts?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/schleppverband-besondere-fahrzeuge-erkennen/">Schleppverband und besondere Fahrzeuge – Signalkörper am Tag erkennen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/verhalten-bei-verminderter-sicht-nebel/">Verminderte Sicht und Nebel: richtig verhalten mit dem Sportbootführerschein<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/betonnung-nordsee-ostsee-unterschiede/">Betonnung Nord- vs. Ostsee: Unterschiede im Lateralsystem<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/wetterkunde-beaufort/">Wetterkunde & Beaufort-Skala für den SBF See<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/seewetterbericht-wetterwarnungen-wetterdienste-skipper/">Seewetterbericht und Wetterwarnungen richtig nutzen – Wetterdienste für Skipper<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/gewitter-blitzschlag-wasser-verhalten-vorsorge/">Gewitter und Blitzschlag auf dem Wasser – Verhalten und Vorsorge<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/rettungsweste-auftriebsklassen/">Die richtige Rettungsweste wählen – Auftriebsklassen erklärt<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/fkn-pyrotechnik-seenotsignalmittel/">FKN und Pyrotechnik an Bord: Seenotsignalmittel erklärt<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/sportkuestenschifferschein-sks/">Sportküstenschifferschein (SKS): der nächste Schritt nach dem SBF See<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/schallsignale-sbf-erklaert/">Schallsignale beim SBF See – die häufigsten Verwechslungen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/notsignale-auf-see/">Notsignale auf See – die Pflichtfragen zur Prüfung<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/wassersport-reviere-deutschland/">Wassersport-Reviere in Deutschland – wo darfst du fahren?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/wasserskifahren-wakeboarden-regeln-beobachterpflicht/">Wasserskifahren und Wakeboarden – Regeln, Beobachterpflicht und Kennzeichnung<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/verhalten-nach-bootsunfall-pflichten-meldung/">Verhalten nach einem Bootsunfall – Pflichten, Meldung und Beweissicherung<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/bussgelder-verstoesse-wasser/">Bußgelder und Verstöße auf dem Wasser – die teuersten Fehler und ihre Folgen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/kinder-jugendliche-boot-fahren-mindestalter/">Ab wann dürfen Kinder und Jugendliche ein Boot führen?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/umweltschutz-gewaesserschutz-bootfahren/">Umweltschutz und Gewässerschutz beim Bootfahren<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/nachtfahrt-sportboot/">Nachtfahrt mit dem Sportboot – sicher durch die Dunkelheit<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/wellen-sog-haftung/">Wellenschlag und Sog: Rücksicht und Haftung auf dem Wasser<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/kollisionsverhuetungsregeln-kvr-ueberblick/">Kollisionsverhütungsregeln (KVR) – die wichtigsten Regeln im Überblick<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/verkehrstrennungsgebiete-see/">Verkehrstrennungsgebiete auf See – richtig queren und ausweichen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/faq/">Häufige Fragen zum Sportbootführerschein<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/sbf-binnen/">SBF Binnen lernen mit Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
+      <PageLink lang="de" href="/blog/" class="pg-link--spaced">Alle Artikel im Ratgeber</PageLink>
     </section>
 
   </PageLayout>

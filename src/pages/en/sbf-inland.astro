@@ -73,7 +73,7 @@ const courseSchema = {
   "@context": "https://schema.org",
   "@type": "Course",
   "name": "SBF Inland Exam Preparation",
-  "description": "Complete preparation for the theory exam of the German inland boating license (SBF Inland) with the full official ELWIS question catalog (253+ questions), exam simulation and targeted mistake training.",
+  "description": "Complete preparation for the theory exam of the German inland boating license (SBF Inland) with the full official ELWIS question catalog (300 questions: 253 under engine + 47 sailing questions), exam simulation and targeted mistake training.",
   "url": "https://boatpass.de/en/sbf-inland/",
   "inLanguage": "en",
   "provider": {
@@ -152,7 +152,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       title="At a glance"
       product="sbfBinnen"
       items={[
-        { k: 'Question catalogue', v: '253+ questions' },
+        { k: 'Question catalogue', v: '300 questions (253 engine + 47 sail)' },
         { k: 'Theory exam', v: '30 questions · 45 min' },
         { k: 'Pass mark', v: '5 of 7 basic, 18 of 23 specific' },
         { k: 'Exam fee 2026', v: '€130.78' },
@@ -165,7 +165,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <div class="pg-answer">
         <p class="pg-answer-label">In short</p>
         <p class="pg-answer-text">
-          The SBF Inland (German inland boating license) is the official permit for motorboats with more than 11.03 kW (15 HP) on German inland waterways. The theory exam consists of 30 multiple-choice questions (7 basic + 23 specific questions) in 45 minutes – passed with at least 5 of 7 basic and 18 of 23 specific questions correct. The exam draws on the official ELWIS question catalog (253+ questions); Boatpass trains all content with exam simulation and mistake training.
+          The SBF Inland (German inland boating license) is the official permit for motorboats with more than 11.03 kW (15 HP) on German inland waterways. The theory exam consists of 30 multiple-choice questions (7 basic + 23 specific questions) in 45 minutes – passed with at least 5 of 7 basic and 18 of 23 specific questions correct. The exam draws on the official ELWIS question catalog (253 questions under engine, 300 including the 47 sailing questions); Boatpass trains all content with exam simulation and mistake training.
         </p>
       </div>
     </section>
@@ -179,6 +179,29 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <p class="pg-p">
         The minimum age is 16. The license is administered by the DMYV and is valid indefinitely.
       </p>
+    </section>
+
+    <!-- How the app helps: placed right after the intro because visitors first want to know whether the app has the real questions (design audit 2026-11-28) -->
+    <section class="pg-section">
+      <h2 class="pg-h2">How Boatpass helps with the SBF Inland</h2>
+      <div class="pg-rows">
+        {([
+          { icon: 'book', title: 'Complete ELWIS catalog', desc: 'All 300 official questions for SBF Inland, engine and sail – always up to date, right in the app.' },
+          { icon: 'target', title: 'Exam simulation', desc: 'Real exam conditions: 30 questions, 45 minutes, passing threshold – just like on exam day.' },
+          { icon: 'refresh', title: 'Mistake training', desc: 'Specifically train the questions you don\'t know yet. No wasting time on content you\'ve already learned.' },
+          { icon: 'chart', title: 'Progress display', desc: 'See at any time how far you are – broken down by category.' },
+        ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
+          <div class="pg-row">
+            <span class="pg-row-icon">
+              <Icon name={f.icon} size={21} strokeWidth={1.75} />
+            </span>
+            <div class="pg-row-body">
+              <p class="pg-row-title">{f.title}</p>
+              <p class="pg-row-text">{f.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
     </section>
 
     <!-- Source transparency: official question catalog -->
@@ -204,7 +227,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
         <div class="pg-card">
           <p class="pg-card-label">Question catalog</p>
-          <p class="pg-card-text">253+ questions<br>official ELWIS catalog</p>
+          <p class="pg-card-text">300 questions<br>253 engine + 47 sail</p>
         </div>
       </div>
       <p class="pg-note">
@@ -352,64 +375,19 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </div>
     </section>
 
-    <!-- How the app helps -->
-    <section class="pg-section">
-      <h2 class="pg-h2">How Boatpass helps with the SBF Inland</h2>
-      <div class="pg-rows">
-        {([
-          { icon: 'book', title: 'Complete ELWIS catalog', desc: 'All 253+ official questions for SBF Inland – always up to date, right in the app.' },
-          { icon: 'target', title: 'Exam simulation', desc: 'Real exam conditions: 30 questions, 45 minutes, passing threshold – just like on exam day.' },
-          { icon: 'refresh', title: 'Mistake training', desc: 'Specifically train the questions you don\'t know yet. No wasting time on content you\'ve already learned.' },
-          { icon: 'chart', title: 'Progress display', desc: 'See at any time how far you are – broken down by category.' },
-        ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={f.icon} size={21} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{f.title}</p>
-              <p class="pg-row-text">{f.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-
     <!-- Internal links -->
     <section class="pg-section pg-section--related">
       <h2 class="pg-h2 pg-h2--sm">Further reading</h2>
+      <!-- At most six links for this licence, everything else via the blog: the old list of up to 40 articles overwhelmed (design audit 2026-11-28). Cost and exam process pages are already linked in the text. -->
       <ul class="pg-related">
         <li><a href="/en/sbf-inland-exam-questions/">Practice SBF Inland exam questions<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-inland-app/">SBF Binnen apps compared<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/sbf-costs/">What does the boating license cost?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/sbf-exam/">SBF exam: how theory & practice work<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/first-trips-after-sbf-beginner-mistakes/">First trips after the SBF – avoiding beginner mistakes<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/sbf-preparation-how-long/">How long do I have to study for the SBF?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/sbf-inland-vs-coastal/">SBF Inland vs. SBF Coastal – what's the difference?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/motorboat-or-sailboat-which-sbf/">Motorboat or sailboat – which SBF and which practical exam?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/right-of-way-collision-rules/">Right of way on the water – who has to give way?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/sound-signals-sbf-explained/">Sound signals for the SBF: coastal & inland overview<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/navigation-lights-explained/">Navigation lights explained – which lights does a boat show at night?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/how-to-behave-in-restricted-visibility-fog/">Restricted visibility and fog: how to behave with your boating license<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/towing-convoys-special-vessels-day-shapes/">Towing convoys and special vessels – recognizing day shapes<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/docking-undocking-harbor-maneuvers/">Docking and undocking: harbor maneuvers for beginners<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/5-tips-pass-sbf/">5 tips to pass the SBF exam on your first try<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/life-jacket-buoyancy-classes/">Choosing the right life jacket – buoyancy classes explained<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/bridge-clearance-heights-inland-waterways/">Bridge clearance heights – what to watch for on inland waterways<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/trailering-and-launching-a-boat/">Trailering and launching a boat – what boaters need to know<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/winterizing-a-boat-checklist-for-winter-storage/">Winterizing a boat – a checklist for winter storage<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/getting-your-boat-ready-spring-checklist-season-start/">Getting your boat ready in spring – a season start checklist<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/water-skiing-wakeboarding-rules-observer-duty/">Water skiing and wakeboarding – rules, observer duty, and markings<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/conduct-after-a-boating-accident-duties-and-reporting/">Conduct after a boating accident – duties, reporting and evidence<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/fines-violations-on-the-water/">Fines and violations on the water – the costliest mistakes and their consequences<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/minimum-age-children-boat-germany/">What minimum age applies to children driving a boat in Germany?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/navigating-locks-procedure-behavior-boaters/">Navigating locks: procedure and behavior for recreational boaters<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/environmental-protection-boating-water-conservation/">Environmental protection and water conservation for boaters<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/boating-at-night/">Boating at night: how to stay safe after sunset<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/boat-wake-wash-liability/">Boat wake and suction: consideration and liability on the water<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/faq/">Frequently asked questions about the boating license<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/sbf-coastal/">Learn SBF Coastal with Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/blog/sbf-inland-vs-coastal/">SBF Inland vs. SBF Coastal – what's the difference?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/blog/right-of-way-collision-rules/">Right of way on the water – who has to give way?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
+      <PageLink lang="en" href="/en/blog/" class="pg-link--spaced">All articles in the guides</PageLink>
     </section>
 
   </PageLayout>

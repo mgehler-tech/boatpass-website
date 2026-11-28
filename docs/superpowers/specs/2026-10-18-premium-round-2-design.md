@@ -191,3 +191,13 @@ Ein frischer Prüfer hat das Dokument gelesen; drei Punkte waren offen und sind 
 3. **Lernweg:** 44vh statt 52vh Mindestmaß, bindende Schwellen 2100 px (1440×900) und 1750 px (1280×620); „halb so lang" ist mit dem Quiz auf Inhaltshöhe nicht erreichbar, rund 40 Prozent kürzer schon.
 
 Dazu der Hinweis, dass die Geräteweichen-Klassen und `.h-num` seitenweit nach `brand.css` müssen (Abschnitt 4).
+
+## 10. Nachtrag Kopfzeile (2026-11-28)
+
+Entscheidung des Inhabers, ersetzt für Breiten unter 1024 px Punkt 2 der Nachträge in `2026-10-17-premium-polish-design.md` („beide Umschalter rechts im Header, auf jeder Breite"):
+
+- **Handy-Leiste:** Logo · DE|EN · kompakter Store-CTA (`a.site-cta`, weiter `data-cta-position="header"`) · Menü. Der Weg in den Store ist die wichtigste Handlung und soll ohne Menü erreichbar sein. Unter 480 px zeigt der CTA nur das Verb („Laden"/„Get", ohne Pfeil), der zugängliche Name bleibt „App laden"/„Get App"; sonst passt die Zeile bei 360 px nicht.
+- **Hell|Dunkel** sitzt unter 1024 px im Fuß des mobilen Menüs (Zeile „Darstellung" unter dem CTA). Beide Pillen stehen im DOM und zeigen denselben Zustand (`theme-toggle.ts` bindet alle `.theme-choice`). Ab 1024 px bleibt die Leiste unverändert.
+- **Menü-Knopf:** `aria-label` wechselt mit dem Zustand („Menü öffnen"/„Menü schließen"), die zwei Linien werden zum ✕; bei `prefers-reduced-motion` ohne Übergang.
+- **Ratgeber-Menü:** Die Spalte „App-Vergleich" mit fünf Links entfällt; ein Eintrag „Apps im Vergleich" (`/sbf-app/`) steht in „Lesen & Fragen". Die Vergleichsseite verlinkt die Unterseiten selbst. Beide Megamenüs haben damit zwei Spalten plus Kachel und hängen unter ihrem Auslöser.
+- **Führerscheine-Menü:** Der nicht anklickbare Eintrag „Bodenseeschifferpatent – In Vorbereitung – bald" entfällt (Desktop und mobil) samt `soon`-Unterstützung; er kommt zurück, wenn es eine Seite dafür gibt.

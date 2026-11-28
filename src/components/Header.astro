@@ -7,13 +7,21 @@ import appIcon from '../assets/images/app-icon.png';
 import { PLAY_STORE_URL } from '../data/stores';
 
 /**
- * Kopfzeile aller Seiten (Spec docs/superpowers/specs/2026-10-17-premium-polish-design.md, 4.3).
+ * Kopfzeile aller Seiten (Spec docs/superpowers/specs/2026-10-17-premium-polish-design.md, 4.3;
+ * Nachtrag 2026-11-28 in 2026-10-18-premium-round-2-design.md, Abschnitt 10).
  * Vier Einträge (Features · Preise · Führerscheine · Ratgeber), rechts die
  * DE|EN-Pille, die Hell|Dunkel-Pille (ThemeToggle, Verhalten in
- * src/scripts/theme-toggle.ts) und der CTA. Beide Pillen bleiben auf jeder
- * Breite im Header, auch auf dem Handy: So lässt sich Sprache oder eine vom
- * System erzwungene Darstellung wechseln, ohne erst das Menü zu öffnen.
- * Blog und FAQ liegen im Ratgeber-Menü.
+ * src/scripts/theme-toggle.ts) und der CTA. Blog, FAQ und der App-Vergleich
+ * liegen im Ratgeber-Menü.
+ *
+ * Unter 1024 px (Entscheidung des Inhabers vom 2026-11-28): Die Leiste zeigt
+ * Logo · DE|EN · kompakten Store-CTA · Menü. Die Hell|Dunkel-Pille wandert in
+ * den Fuß des mobilen Menüs. Grund: Der Weg in den Store ist die wichtigste
+ * Handlung und soll auf dem Handy ohne Menü erreichbar sein; die Darstellung
+ * stellt man selten um. Für zwei Pillen plus CTA reicht die Breite bei 360 px
+ * nicht, deshalb trägt der CTA unter 480 px nur das Verb ("Laden"/"Get"),
+ * sein zugänglicher Name bleibt "App laden"/"Get App". Beide Hell|Dunkel-Pillen
+ * schalten denselben Zustand (theme-toggle.ts bindet alle .theme-choice).
  *
  * Auf der Startseite (transparentAtTop) ist die Kopfzeile ganz oben transparent
  * und wird nach 24 px Scrollweg zur transluzenten Fläche; den Sentinel dafür
@@ -51,20 +59,22 @@ const deHref = de ? currentPath : otherLangPath;
 const enHref = de ? otherLangPath : currentPath;
 
 /**
- * Mega-Menü-Struktur. Zwei bis drei Spalten mit Gruppenüberschrift plus eine
+ * Mega-Menü-Struktur. Zwei Spalten mit Gruppenüberschrift plus eine
  * Promo-Kachel. Beschreibungen sind Teil der Navigation, nicht Deko: Sie machen
  * die Einträge scanbar, sobald ein Menü mehr als eine Handvoll Ziele hat.
  */
-interface MegaItem { href: string; label: string; desc: string; soon?: boolean }
+interface MegaItem { href: string; label: string; desc: string }
 interface MegaGroup { title: string; items: MegaItem[] }
 
+// Nur Ziele, die man anklicken kann: Ein ausgegrauter "bald"-Eintrag
+// (früher Bodenseeschifferpatent) kostet in der Hauptnavigation Platz und
+// Aufmerksamkeit, ohne irgendwohin zu führen.
 const licensesGroups: MegaGroup[] = [
   {
     title: de ? 'Sportbootführerscheine' : 'Boating licences',
     items: [
       { href: de ? '/sbf-binnen/' : '/en/sbf-inland/', label: de ? 'SBF Binnen' : 'SBF Inland', desc: de ? 'Flüsse, Seen und Kanäle' : 'Rivers, lakes and canals' },
       { href: de ? '/sbf-see/' : '/en/sbf-coastal/', label: de ? 'SBF See' : 'SBF Coastal', desc: de ? 'Küstengewässer und Navigation' : 'Coastal waters and navigation' },
-      { href: '', label: de ? 'Bodenseeschifferpatent' : 'Lake Constance licence', desc: de ? 'In Vorbereitung' : 'In preparation', soon: true },
     ],
   },
   {
@@ -88,21 +98,17 @@ const guidesGroups: MegaGroup[] = [
       { href: de ? '/sbf-see-navigationsaufgaben/' : '/en/sbf-coastal-navigation-tasks/', label: de ? 'Navigationsaufgaben See' : 'Coastal navigation tasks', desc: de ? 'Kartenaufgabe Schritt für Schritt' : 'The chart task step by step' },
     ],
   },
-  {
-    title: de ? 'App-Vergleich' : 'App comparison',
-    items: [
-      { href: de ? '/sbf-app/' : '/en/sbf-app/', label: de ? 'Alle Apps im Vergleich' : 'All apps compared', desc: de ? 'Sieben Apps nebeneinander' : 'Seven apps side by side' },
-      { href: de ? '/sbf-see-app/' : '/en/sbf-coastal-app/', label: de ? 'SBF-See-Apps' : 'SBF See apps', desc: de ? 'Mit Navigationsaufgaben' : 'With navigation tasks' },
-      { href: de ? '/sbf-binnen-app/' : '/en/sbf-inland-app/', label: de ? 'SBF-Binnen-Apps' : 'SBF Binnen apps', desc: de ? 'Von gratis bis Monatsabo' : 'From free to monthly plans' },
-      { href: de ? '/funkschein-app/' : '/en/radio-certificate-app/', label: de ? 'Funkschein-Apps' : 'Radio certificate apps', desc: de ? 'UBI, SRC und LRC' : 'UBI, SRC and LRC' },
-      { href: de ? '/sbf-app-kostenlos/' : '/en/sbf-app-free/', label: de ? 'Kostenlose Apps' : 'Free apps', desc: de ? 'Was wirklich gratis geht' : 'What is genuinely free' },
-    ],
-  },
+  // Der App-Vergleich ist ein Eintrag statt einer eigenen Spalte mit fünf
+  // Links: Die Unterseiten (See, Binnen, Funk, kostenlos) verlinkt die
+  // Vergleichsseite selbst (relatedLinks in sbf-app.astro). So bleibt das
+  // Ratgeber-Menü bei zwei Spalten wie das Führerscheine-Menü.
+  // Die Zahl folgt der Vergleichsseite ("Zehn Apps", sbf-app.astro).
   {
     title: t.nav.readGroup,
     items: [
       { href: getLocalizedPath(lang, '/blog/'), label: t.nav.blog, desc: de ? 'Artikel rund ums Bootfahren' : 'Articles on boating' },
       { href: getLocalizedPath(lang, '/faq/'), label: t.nav.faq, desc: de ? 'Kurze Antworten' : 'Short answers' },
+      { href: de ? '/sbf-app/' : '/en/sbf-app/', label: de ? 'Apps im Vergleich' : 'Apps compared', desc: de ? 'Zehn Apps nebeneinander' : 'Ten apps side by side' },
     ],
   },
 ];
@@ -125,7 +131,8 @@ const homeHref = getLocalizedPath(lang, '/');
     <a href={homeHref} class="logo-link">
       <!-- Immer above the fold: lazy-loading würde das Logo unnötig verzögern. -->
       <Image src={appIcon} alt="" width={56} height={56} loading="eager" />
-      Boat<span class="logo-accent">Pass</span>
+      <!-- Eigene Hülle: als direkte Flex-Kinder würde der gap "Boat" und "Pass" trennen. -->
+      <span class="logo-word">Boat<span class="logo-accent">Pass</span></span>
     </a>
 
     <!-- Hauptnavigation (ab 1024px) -->
@@ -144,17 +151,12 @@ const homeHref = getLocalizedPath(lang, '/');
             {licensesGroups.map(group => (
               <div class="nav-mega-col">
                 <div class="nav-mega-title">{group.title}</div>
-                {group.items.map(item => (item.soon ? (
-                  <span class="nav-mega-item nav-mega-item--soon">
-                    <span class="nav-mega-label">{item.label}</span>
-                    <span class="nav-mega-desc">{item.desc}<span class="nav-mega-soon">{de ? 'bald' : 'soon'}</span></span>
-                  </span>
-                ) : (
+                {group.items.map(item => (
                   <a href={item.href} class="nav-mega-item">
                     <span class="nav-mega-label">{item.label}</span>
                     <span class="nav-mega-desc">{item.desc}</span>
                   </a>
-                )))}
+                ))}
               </div>
             ))}
           </div>
@@ -171,8 +173,8 @@ const homeHref = getLocalizedPath(lang, '/');
         </div>
       </div>
 
-      <!-- Ratgeber / Guides (drei Spalten: Menü hängt mittig unter der ganzen Navigation) -->
-      <div class="nav-dropdown nav-dropdown--wide">
+      <!-- Ratgeber / Guides -->
+      <div class="nav-dropdown">
         <button id="guides-trigger" type="button" class="nav-link nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
           {de ? 'Ratgeber' : 'Guides'}
           <svg class="nav-caret" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -208,11 +210,16 @@ const homeHref = getLocalizedPath(lang, '/');
         <a href={enHref} hreflang="en" lang="en" class="lang-option h-seg-opt" aria-current={de ? undefined : 'page'}>EN</a>
       </nav>
       <ThemeToggle lang={lang} />
-      <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" class="site-cta h-btn h-btn--sm" data-cta-position="header">
-        {t.nav.getApp}
+      <!-- aria-label hält den Namen vollständig, auch wenn unter 480 px nur das
+           Verb sichtbar ist (WCAG 2.5.3: sichtbarer Text steckt im Namen). -->
+      <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" class="site-cta h-btn h-btn--sm" data-cta-position="header" aria-label={t.nav.getApp}>
+        <span class="site-cta-long">{t.nav.getApp}</span>
+        <span class="site-cta-short">{de ? 'Laden' : 'Get'}</span>
         <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
       </a>
-      <button id="mobile-menu-btn" type="button" class="site-burger" aria-label={de ? 'Menü öffnen' : 'Open menu'} aria-expanded="false" aria-controls="mobile-menu">
+      <!-- Name und Bild folgen dem Zustand (openMenu/closeMenu): "Menü schließen"
+           und ein ✕, solange das Menü offen ist. -->
+      <button id="mobile-menu-btn" type="button" class="site-burger" aria-label={de ? 'Menü öffnen' : 'Open menu'} aria-expanded="false" aria-controls="mobile-menu" data-label-open={de ? 'Menü öffnen' : 'Open menu'} data-label-close={de ? 'Menü schließen' : 'Close menu'}>
         <span class="hamburger-line"></span>
         <span class="hamburger-line"></span>
       </button>
@@ -243,11 +250,9 @@ const homeHref = getLocalizedPath(lang, '/');
               <>
                 {i > 0 && <div class="mobile-divider"></div>}
                 <div class="mobile-subnav-heading">{group.title}</div>
-                {group.items.map(item => (item.soon ? (
-                  <span class="mobile-nav-sublink mobile-nav-sublink--soon">{item.label} <span class="soon-badge">{de ? 'bald' : 'soon'}</span></span>
-                ) : (
+                {group.items.map(item => (
                   <a href={item.href} class="mobile-nav-sublink">{item.label}</a>
-                )))}
+                ))}
               </>
             ))}
             <div class="mobile-divider"></div>
@@ -286,6 +291,13 @@ const homeHref = getLocalizedPath(lang, '/');
           {t.nav.getApp}
           <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
         </a>
+        <!-- Hell|Dunkel unter 1024 px: hier statt in der Leiste (siehe Kopfkommentar).
+             Die sichtbare Beschriftung ist aria-hidden, weil die Gruppe denselben
+             Text schon als aria-label trägt. -->
+        <div class="mobile-theme-row">
+          <span class="mobile-theme-label" aria-hidden="true">{t.theme.label}</span>
+          <ThemeToggle lang={lang} />
+        </div>
       </div>
     </nav>
   </div>
@@ -325,6 +337,8 @@ const homeHref = getLocalizedPath(lang, '/');
     menu?.classList.add('open');
     backdrop?.classList.add('open');
     btn?.setAttribute('aria-expanded', 'true');
+    // Der Knopf schließt jetzt: Name passend zur Handlung, nicht zum Bild.
+    if (btn?.dataset.labelClose) btn.setAttribute('aria-label', btn.dataset.labelClose);
     menu?.setAttribute('aria-hidden', 'false');
     menu?.removeAttribute('inert');
     document.body.style.overflow = 'hidden';
@@ -335,6 +349,7 @@ const homeHref = getLocalizedPath(lang, '/');
     menu?.classList.remove('open');
     backdrop?.classList.remove('open');
     btn?.setAttribute('aria-expanded', 'false');
+    if (btn?.dataset.labelOpen) btn.setAttribute('aria-label', btn.dataset.labelOpen);
     menu?.setAttribute('aria-hidden', 'true');
     menu?.setAttribute('inert', '');
     document.body.style.overflow = '';
@@ -502,7 +517,7 @@ const homeHref = getLocalizedPath(lang, '/');
 
   /* Rechts: DE|EN- und Hell|Dunkel-Pille (Stil .h-seg in brand.css), CTA, Menü */
   .site-actions { display: flex; align-items: center; gap: 8px; }
-  .site-cta { display: none; }
+  .site-cta-short { display: none; }
   .site-burger {
     display: flex;
     flex-direction: column;
@@ -523,15 +538,35 @@ const homeHref = getLocalizedPath(lang, '/');
     height: 2px;
     border-radius: 2px;
     background: var(--h-ink);
+    transition: transform 0.24s var(--h-ease);
   }
+  /* Offen: Die zwei Linien kreuzen sich zum ✕. Mittenabstand 7 px (gap 5 +
+     Linie 2), also wandert jede Linie 3,5 px zur Mitte und dreht dort. */
+  .site-burger[aria-expanded='true'] .hamburger-line:first-child { transform: translateY(3.5px) rotate(45deg); }
+  .site-burger[aria-expanded='true'] .hamburger-line:last-child { transform: translateY(-3.5px) rotate(-45deg); }
 
   .logo-link:focus-visible,
   .nav-link:focus-visible,
   .site-burger:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
 
-  /* Schmale Handys: Logo · DE|EN · Hell|Dunkel · Menü müssen in eine Zeile
-     passen (328 px Inhalt bei 360 px Breite: Logo 133 + 8 + zwei Pillen à 66
-     + Menü 44 − 10 Außenabstand = 315), deshalb engere Abstände und Optionen. */
+  /* Unter 1024 px: Hell|Dunkel sitzt im mobilen Menü, die Leiste trägt
+     stattdessen den Store-CTA (siehe Kopfkommentar). */
+  @media (max-width: 1023.98px) {
+    .site-actions :global(.theme-toggle) { display: none; }
+  }
+  /* Schmale Handys: Logo · DE|EN · CTA · Menü müssen in eine Zeile passen.
+     Bei 360 px bleiben 328 px Inhalt: Logo ≤ 133 + 8 + DE|EN 66 + 4 + CTA
+     "Laden" ~66 + 4 + Menü 44 − 10 Außenabstand ≈ 315. Mit vollem "App laden"
+     samt Pfeil (~118) liefe die Zeile über, deshalb unter 480 px nur das Verb
+     und kein Pfeil; ab 480 px ist für die volle Beschriftung Platz. */
+  @media (max-width: 479.98px) {
+    /* Doppelte Klasse: schlägt .h-btn--sm aus brand.css unabhängig von der
+       Reihenfolge im Bundle. */
+    .site-cta.h-btn--sm { padding: 0 12px; }
+    .site-cta-long,
+    .site-cta :global(.h-btn-arrow) { display: none; }
+    .site-cta-short { display: inline; }
+  }
   @media (max-width: 420px) {
     .site-header-bar { gap: 8px; }
     .site-actions { gap: 4px; }
@@ -540,7 +575,7 @@ const homeHref = getLocalizedPath(lang, '/');
   @media (min-width: 1024px) {
     .site-nav { display: flex; }
     .site-actions { gap: 12px; }
-    .site-cta { display: inline-flex; margin-left: 8px; }
+    .site-cta { margin-left: 8px; }
     .site-burger { display: none; }
   }
 
@@ -585,12 +620,11 @@ const homeHref = getLocalizedPath(lang, '/');
     visibility: hidden;
     transform: translateX(-50%) translateY(-6px);
   }
-  /* Das Ratgeber-Menü hat drei Spalten plus Promo-Kachel (~850 px). Damit es
-     bei 1024 px nicht über den Rand läuft, hängt es mittig unter der ganzen
-     Navigation statt unter seinem Auslöser (position: static am Dropdown). */
-  .nav-dropdown--wide { position: static; }
-  .nav-mega--guides { width: calc(3 * 200px + 196px + 3 * 8px + 24px); }
-  .nav-mega--guides .nav-mega-col { width: 200px; }
+  /* Beide Megamenüs haben zwei Spalten plus Promo-Kachel (684 px) und hängen
+     mittig unter ihrem Auslöser. Die frühere Sonderbreite des Ratgebers (drei
+     Spalten, mittig unter der ganzen Navigation) ist mit dem App-Vergleich als
+     Einzeleintrag entfallen; bei 1024 px bleibt auch unter "Ratgeber" rund
+     90 px Luft zum rechten Rand. */
 
   .nav-mega-cols { display: flex; gap: 8px; }
   .nav-mega-col { display: flex; flex-direction: column; gap: 2px; width: 224px; }
@@ -610,25 +644,7 @@ const homeHref = getLocalizedPath(lang, '/');
   }
   .nav-mega-item:hover { background: var(--h-blue-wash); }
   .nav-mega-label { font: 600 15px/1.35 var(--h-sans); color: var(--h-ink); }
-  .nav-mega-desc {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 3px 6px;
-    font: 400 13px/1.4 var(--h-sans);
-    color: var(--h-muted);
-  }
-  .nav-mega-item--soon { cursor: default; }
-  .nav-mega-item--soon:hover { background: none; }
-  .nav-mega-item--soon .nav-mega-label { color: var(--h-muted); }
-  .nav-mega-soon {
-    padding: 2px 8px;
-    border-radius: var(--h-r-pill);
-    background: var(--h-blue-wash);
-    font: 600 11px/1.4 var(--h-sans);
-    color: var(--h-blue-ink);
-    white-space: nowrap;
-  }
+  .nav-mega-desc { font: 400 13px/1.4 var(--h-sans); color: var(--h-muted); }
 
   .nav-mega-promo {
     display: flex;
@@ -757,43 +773,43 @@ const homeHref = getLocalizedPath(lang, '/');
   }
   .mobile-nav-sublink:hover { background: var(--h-blue-wash); color: var(--h-ink); }
   .mobile-nav-sublink--cta { font-weight: 600; color: var(--h-blue-ink); }
-  .mobile-nav-sublink--soon { opacity: 0.55; cursor: default; pointer-events: none; }
-  .soon-badge {
-    margin-left: 6px;
-    padding: 3px 8px;
-    border-radius: var(--h-r-pill);
-    background: var(--h-blue-wash);
-    font: 600 12px/1 var(--h-sans);
-    color: var(--h-blue-ink);
-  }
   .mobile-subnav-heading { padding: 10px 12px 4px 28px; font: 600 13px/1.3 var(--h-sans); color: var(--h-muted); }
   .mobile-divider { height: 1px; margin: 4px 12px; background: var(--h-line); }
 
+  /* Fuß: CTA, darunter die Zeile "Darstellung" mit der Hell|Dunkel-Pille. */
   .mobile-menu-footer {
     display: flex;
-    align-items: center;
+    flex-direction: column;
+    gap: 4px;
     margin-top: 8px;
     padding: 12px 12px 0;
     border-top: 1px solid var(--h-line);
   }
-  /* Primärer CTA des mobilen Menüs über die volle Breite, Inhalt zentriert –
-     wie jeder prominente CTA auf dem Handy (Hero, CtaBanner, FinderTeaser,
-     Blog-Übersicht). Vorher ließ das justify-content:space-between des Footers
-     den einzigen Button inhaltsbreit links hängen (schwächere Hierarchie der
-     wichtigsten Handlung, kleinere Tap-Fläche). Reiner Layout-Feinschliff,
-     Markenfarben unberührt. */
+  /* Primärer CTA des mobilen Menüs über die volle Breite (Spalten-Flex dehnt
+     ihn), Inhalt zentriert – wie jeder prominente CTA auf dem Handy (Hero,
+     CtaBanner, FinderTeaser, Blog-Übersicht). */
   .mobile-cta-btn {
-    flex: 1;
     justify-content: center;
     min-height: 48px;
   }
+  .mobile-theme-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 52px;
+  }
+  .mobile-theme-label { font: 500 16px/1.3 var(--h-sans); color: var(--h-text); }
+  /* Ohne JavaScript kann die Pille nichts schalten und ist unsichtbar
+     (ThemeToggle.astro); dann auch keine verwaiste Beschriftung. */
+  :global(html:not(.h-js)) .mobile-theme-row { display: none; }
   .mobile-nav-link:focus-visible,
   .mobile-nav-sublink:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -3px; }
 
   @media (prefers-reduced-motion: reduce) {
     .site-header, .nav-link, .nav-caret, .nav-mega, .nav-mega-item,
     .nav-mega-promo, .mobile-menu-panel, .accordion-chevron, .mobile-accordion-body,
-    .mobile-nav-link, .mobile-nav-sublink { transition: none; }
+    .mobile-nav-link, .mobile-nav-sublink, .hamburger-line { transition: none; }
     .nav-mega { transform: translateX(-50%); }
   }
 </style>

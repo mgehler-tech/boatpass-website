@@ -40,9 +40,10 @@ test.describe('Tokens', () => {
 });
 
 test.describe('ThemeToggle', () => {
-  test('header toggle switches and persists the theme, on desktop and phone', async ({ page }) => {
+  test('header toggle switches and persists the theme on desktop', async ({ page }) => {
     await page.goto('/sbf-binnen/');
-    const dark = page.locator('header .theme-choice[data-theme-set="dark"]');
+    // Zwei Pillen im DOM (Leiste und mobiles Menü); geprüft wird die der Leiste.
+    const dark = page.locator('header .site-actions .theme-choice[data-theme-set="dark"]');
     await expect(dark).toBeVisible();
     await expect(dark).toHaveAttribute('aria-label', 'Dunkel');
     await dark.click();
@@ -50,22 +51,44 @@ test.describe('ThemeToggle', () => {
     await expect(dark).toHaveAttribute('aria-pressed', 'true');
     await page.reload();
     await expect(page.locator('html')).toHaveClass(/dark/);
-    await page.locator('header .theme-choice[data-theme-set="light"]').click();
+    await page.locator('header .site-actions .theme-choice[data-theme-set="light"]').click();
     await expect(page.locator('html')).not.toHaveClass(/dark/);
-    // Auf dem Handy bleibt er im Header; Footer und mobiles Menü haben keinen.
+    await expect(page.locator('footer .theme-toggle')).toHaveCount(0);
+  });
+  // Entscheidung 2026-11-28: unter 1024 px sitzt die Pille im Fuß des mobilen
+  // Menüs, die Leiste trägt stattdessen den Store-CTA.
+  test('on phones the toggle lives in the mobile menu and stays in sync with the desktop one', async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 780 });
-    await expect(page.locator('header .theme-toggle')).toBeVisible();
-    await expect(page.locator('footer .theme-toggle, #mobile-menu .theme-toggle')).toHaveCount(0);
+    await page.goto('/sbf-binnen/');
+    await expect(page.locator('header .site-actions .theme-toggle')).toBeHidden();
+    await expect(page.locator('#mobile-menu .theme-toggle')).toHaveCount(1);
+    await page.locator('#mobile-menu-btn').click();
+    await expect(page.locator('#mobile-menu')).toHaveClass(/open/);
+    const dark = page.locator('#mobile-menu .theme-choice[data-theme-set="dark"]');
+    await expect(dark).toBeVisible();
+    await dark.click();
+    await expect(page.locator('html')).toHaveClass(/dark/);
+    await expect(dark).toHaveAttribute('aria-pressed', 'true');
+    // Ein Klick auf die Pille schließt das Menü nicht (nur Links tun das).
+    await expect(page.locator('#mobile-menu')).toHaveClass(/open/);
+    // Die (hier versteckte) Pille der Leiste zeigt denselben Zustand.
+    await expect(page.locator('header .site-actions .theme-choice[data-theme-set="dark"]')).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.locator('header .site-actions .theme-choice[data-theme-set="light"]')).toHaveAttribute('aria-pressed', 'false');
+    await page.locator('#mobile-menu .theme-choice[data-theme-set="light"]').click();
+    await expect(page.locator('html')).not.toHaveClass(/dark/);
   });
   test('toggle is hidden without the h-js class', async ({ page }) => {
     await page.goto('/sbf-binnen/');
-    await expect(page.locator('header .theme-toggle')).toHaveCount(1);
-    await expect(page.locator('header .theme-toggle')).toBeVisible();
+    const toggle = page.locator('header .site-actions .theme-toggle');
+    await expect(toggle).toHaveCount(1);
+    await expect(toggle).toBeVisible();
     // Die generische .h-js-only-Regel (display:block) darf die Gruppe nicht überstimmen.
     // Als Flex-Item der Aktionsleiste wird inline-flex zu flex blockifiziert; beides ist richtig.
-    expect(await page.locator('header .theme-toggle').evaluate(el => getComputedStyle(el).display)).toMatch(/^(inline-)?flex$/);
+    expect(await toggle.evaluate(el => getComputedStyle(el).display)).toMatch(/^(inline-)?flex$/);
     await page.evaluate(() => document.documentElement.classList.remove('h-js'));
-    await expect(page.locator('header .theme-toggle')).toBeHidden();
+    await expect(toggle).toBeHidden();
+    // Auch die Zeile im mobilen Menü verschwindet samt Beschriftung.
+    expect(await page.locator('#mobile-menu .mobile-theme-row').evaluate(el => getComputedStyle(el).display)).toBe('none');
   });
 });
 
@@ -87,6 +110,29 @@ test.describe('Header', () => {
     await expect(page.locator('a.site-cta')).toHaveAttribute('data-cta-position', 'header');
     await expect(page.locator('a.lang-switch')).toHaveCount(0);
     await expect(page.locator('#guides-menu .nav-mega-icon, #licenses-menu .nav-mega-icon')).toHaveCount(0);
+  });
+
+  // Ratgeber: zwei Spalten plus Kachel; der App-Vergleich ist ein Eintrag,
+  // die Unterseiten verlinkt /sbf-app/ selbst. Keine toten "bald"-Einträge.
+  test('mega menus list only clickable entries, the app comparison is one link (DE and EN)', async ({ page }) => {
+    for (const { path, compare, label } of [
+      { path: '/', compare: '/sbf-app/', label: 'Apps im Vergleich' },
+      { path: '/en/', compare: '/en/sbf-app/', label: 'Apps compared' },
+    ]) {
+      await page.goto(path);
+      await expect(page.locator('#guides-menu .nav-mega-col')).toHaveCount(2);
+      await expect(page.locator('#guides-menu .nav-mega-promo')).toHaveCount(1);
+      const link = page.locator(`#guides-menu a.nav-mega-item[href="${compare}"]`);
+      await expect(link).toHaveCount(1);
+      await expect(link).toContainText(label);
+      await expect(page.locator('#guides-menu a[href*="-app"]:not([href$="/sbf-app/"])')).toHaveCount(0);
+      await expect(page.locator(`#mobile-acc-guides-body a[href="${compare}"]`)).toHaveCount(1);
+      await expect(page.locator('#mobile-acc-guides-body a[href*="-app"]:not([href$="/sbf-app/"])')).toHaveCount(0);
+      // Jeder Eintrag beider Menüs ist ein Link (früher: Bodenseeschifferpatent "bald").
+      await expect(page.locator('#licenses-menu .nav-mega-item:not(a), #guides-menu .nav-mega-item:not(a)')).toHaveCount(0);
+      await expect(page.locator('#mobile-menu .mobile-nav-sublink:not(a)')).toHaveCount(0);
+      await expect(page.locator('header.site-header')).not.toContainText(/Bodensee|Lake Constance/);
+    }
   });
 
   test('is transparent at the top of the homepage and solid after scrolling, solid on subpages', async ({ page }) => {
@@ -120,18 +166,50 @@ test.describe('Header', () => {
     expect(css).toMatch(/background:\s*var\(--h-deep\);\s*background:\s*color-mix\(/);
   });
 
-  test('both pills fit a 360px header in one row and mark the current language (EN)', async ({ page }) => {
-    await page.setViewportSize({ width: 360, height: 780 });
-    await page.goto('/en/');
-    await expect(page.locator('nav.lang-switcher a.lang-option[hreflang="en"]')).toHaveAttribute('aria-current', 'page');
-    await expect(page.locator('nav.lang-switcher a.lang-option[hreflang="de"]')).toHaveAttribute('href', '/');
-    await expect(page.locator('nav.lang-switcher')).toHaveAttribute('aria-label', 'Language');
-    const logo = await page.locator('.logo-link').boundingBox();
-    const theme = await page.locator('header .theme-toggle').boundingBox();
-    const burger = await page.locator('#mobile-menu-btn').boundingBox();
-    expect(theme!.x).toBeGreaterThan(logo!.x + logo!.width);
-    expect(burger!.x + burger!.width).toBeLessThanOrEqual(360);
-    expect(Math.abs(logo!.y + logo!.height / 2 - (burger!.y + burger!.height / 2))).toBeLessThan(4);
+  // Unter 1024 px: Logo · DE|EN · kompakter Store-CTA · Menü in einer Zeile.
+  for (const { path, width, short, name } of [
+    { path: '/en/', width: 360, short: 'Get', name: 'Get App' },
+    { path: '/', width: 360, short: 'Laden', name: 'App laden' },
+    { path: '/', width: 375, short: 'Laden', name: 'App laden' },
+  ]) {
+    test(`logo, language pill, store CTA and menu fit one row at ${width}px (${path})`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 780 });
+      await page.goto(path);
+      const en = path === '/en/';
+      await expect(page.locator(`nav.lang-switcher a.lang-option[hreflang="${en ? 'en' : 'de'}"]`)).toHaveAttribute('aria-current', 'page');
+      if (en) {
+        await expect(page.locator('nav.lang-switcher a.lang-option[hreflang="de"]')).toHaveAttribute('href', '/');
+        await expect(page.locator('nav.lang-switcher')).toHaveAttribute('aria-label', 'Language');
+      }
+      const cta = page.locator('header .site-actions a.site-cta');
+      await expect(cta).toBeVisible();
+      await expect(cta).toHaveAttribute('data-cta-position', 'header');
+      await expect(cta).toHaveAccessibleName(name);
+      await expect(cta.locator('.site-cta-short')).toHaveText(short);
+      await expect(cta.locator('.site-cta-long')).toBeHidden();
+      await expect(page.locator('header .site-actions .theme-toggle')).toBeHidden();
+      const logo = (await page.locator('.logo-link').boundingBox())!;
+      const lang = (await page.locator('nav.lang-switcher').boundingBox())!;
+      const ctaBox = (await cta.boundingBox())!;
+      const burger = (await page.locator('#mobile-menu-btn').boundingBox())!;
+      expect(lang.x).toBeGreaterThan(logo.x + logo.width);
+      expect(ctaBox.x).toBeGreaterThan(lang.x + lang.width);
+      expect(burger.x).toBeGreaterThanOrEqual(ctaBox.x + ctaBox.width);
+      expect(burger.x + burger.width).toBeLessThanOrEqual(width);
+      for (const box of [lang, ctaBox, burger]) {
+        expect(Math.abs(logo.y + logo.height / 2 - (box.y + box.height / 2))).toBeLessThan(4);
+      }
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
+    });
+  }
+
+  test('from 480px the header CTA shows the full label', async ({ page }) => {
+    await page.setViewportSize({ width: 768, height: 1024 });
+    await page.goto('/');
+    const cta = page.locator('header .site-actions a.site-cta');
+    await expect(cta.locator('.site-cta-long')).toBeVisible();
+    await expect(cta.locator('.site-cta-short')).toBeHidden();
+    await expect(page.locator('header .site-actions .theme-toggle')).toBeHidden();
     expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
   });
 
@@ -177,7 +255,7 @@ test.describe('Header', () => {
     await expect(page.locator('#licenses-menu')).toBeVisible();
   });
 
-  test('mobile menu has Preise and a Ratgeber accordion with Blog; the theme toggle stays in the header', async ({ page }) => {
+  test('mobile menu has Preise, a Ratgeber accordion with Blog, and CTA plus theme toggle in its footer', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto('/');
     await page.locator('#mobile-menu-btn').click();
@@ -186,8 +264,40 @@ test.describe('Header', () => {
     await expect(page.locator('#mobile-menu > nav > a.mobile-nav-link', { hasText: 'Blog' })).toHaveCount(0);
     await page.locator('#mobile-menu .mobile-accordion-trigger', { hasText: 'Ratgeber' }).click();
     await expect(page.locator('#mobile-acc-guides-body a', { hasText: 'Blog' })).toBeVisible();
-    await expect(page.locator('#mobile-menu .theme-choice')).toHaveCount(0);
-    await expect(page.locator('header .site-actions .theme-choice[data-theme-set="dark"]')).toBeVisible();
+    const footer = page.locator('#mobile-menu .mobile-menu-footer');
+    await expect(footer.locator('a.mobile-cta-btn[data-cta-position="header"]')).toBeVisible();
+    await expect(footer.locator('.theme-toggle .theme-choice')).toHaveCount(2);
+    await expect(footer.locator('.theme-choice[data-theme-set="dark"]')).toBeVisible();
+    await expect(page.locator('header .site-actions .theme-toggle')).toBeHidden();
+  });
+
+  test('burger names its action and turns into a cross while the menu is open (DE and EN)', async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    for (const { path, open, close } of [
+      { path: '/', open: 'Menü öffnen', close: 'Menü schließen' },
+      { path: '/en/', open: 'Open menu', close: 'Close menu' },
+    ]) {
+      await page.goto(path);
+      const btn = page.locator('#mobile-menu-btn');
+      const lines = btn.locator('.hamburger-line');
+      await expect(btn).toHaveAttribute('aria-label', open);
+      expect(await lines.first().evaluate(el => getComputedStyle(el).transform)).toBe('none');
+      await btn.click();
+      await expect(btn).toHaveAttribute('aria-expanded', 'true');
+      await expect(btn).toHaveAttribute('aria-label', close);
+      // Ohne Bewegung (reduced motion) sofort gedreht: beide Linien tragen eine Matrix.
+      expect(await lines.first().evaluate(el => getComputedStyle(el).transform)).not.toBe('none');
+      expect(await lines.last().evaluate(el => getComputedStyle(el).transform)).not.toBe('none');
+      // global.css setzt unter reduced motion 0.01ms statt 0s (Browser melden "1e-05s"): praktisch sofort.
+      const duration = await lines.first().evaluate(el => parseFloat(getComputedStyle(el).transitionDuration));
+      expect(duration).toBeLessThan(0.01);
+      // Schließen per Escape setzt Name und Bild zurück.
+      await page.keyboard.press('Escape');
+      await expect(btn).toHaveAttribute('aria-expanded', 'false');
+      await expect(btn).toHaveAttribute('aria-label', open);
+      expect(await lines.first().evaluate(el => getComputedStyle(el).transform)).toBe('none');
+    }
   });
 });
 
@@ -255,7 +365,7 @@ test.describe('Hero photo pipeline', () => {
     expect(await dusk.locator('img').evaluate(el => (el as HTMLImageElement).currentSrc)).toBe('');
     await expect(page.locator('.hh-photo--day.is-active')).toBeVisible();
     // Dunkel (per Umschalter): Dämmerung sichtbar, Tag unsichtbar.
-    await page.locator('header .theme-choice[data-theme-set="dark"]').click();
+    await page.locator('header .site-actions .theme-choice[data-theme-set="dark"]').click();
     await expect(dusk).toBeVisible();
     await expect(page.locator('.hh-photo--day.is-active')).toBeHidden();
   });
