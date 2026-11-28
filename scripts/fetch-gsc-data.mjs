@@ -53,7 +53,18 @@ async function getAccessToken() {
       assertion: jwt,
     }),
   });
-  if (!res.ok) throw new Error(`Token-Request fehlgeschlagen: ${res.status} ${await res.text()}`);
+  if (!res.ok) {
+    const body = await res.text();
+    // „account not found“ / „Invalid JWT Signature“: Das Service-Konto oder sein
+    // Schlüssel existiert bei Google nicht mehr (Konto/Projekt gelöscht, Schlüssel
+    // widerrufen). Das lässt sich nur mit einem neuen Schlüssel im Secret beheben.
+    const hint = body.includes('invalid_grant')
+      ? `\nDas Service-Konto ${key.client_email} oder sein Schlüssel ist bei Google nicht mehr gültig. ` +
+        'Neues Service-Konto/neuen JSON-Schlüssel anlegen und das Secret GSC_SERVICE_ACCOUNT_JSON ersetzen – ' +
+        'siehe docs/seo-automation/gsc-setup.md, Abschnitt „Fehlerbehebung“.'
+      : '';
+    throw new Error(`Token-Request fehlgeschlagen: ${res.status} ${body}${hint}`);
+  }
   return (await res.json()).access_token;
 }
 
@@ -68,7 +79,15 @@ async function queryAnalytics(token, body) {
     headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
     body: JSON.stringify(body),
   });
-  if (!res.ok) throw new Error(`Analytics-Query fehlgeschlagen: ${res.status} ${await res.text()}`);
+  if (!res.ok) {
+    const hint =
+      res.status === 403
+        ? `\nDas Service-Konto ${key.client_email} hat keinen Zugriff auf ${SITE_URL}. ` +
+          'In der Search Console unter „Einstellungen → Nutzer und Berechtigungen“ als Nutzer hinzufügen – ' +
+          'siehe docs/seo-automation/gsc-setup.md, Abschnitt „Fehlerbehebung“.'
+        : '';
+    throw new Error(`Analytics-Query fehlgeschlagen: ${res.status} ${await res.text()}${hint}`);
+  }
   return (await res.json()).rows || [];
 }
 
