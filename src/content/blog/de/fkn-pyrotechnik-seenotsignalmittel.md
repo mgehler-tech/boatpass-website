@@ -95,7 +95,7 @@ Eine einheitliche, für alle Sportboote geltende gesetzliche Mindestausstattung 
 
 ## FKN und SBF-Prüfung – was du wissen musst
 
-Der FKN selbst ist eine eigenständige Prüfung und kein Bestandteil des theoretischen Fragenkatalogs für den Sportbootführerschein. Trotzdem gehören Seenotsignale zum festen Prüfungsstoff im SBF: Du musst wissen, welches Signal wofür steht und welche Bedeutung Farbe und Art des Signals haben. Diese Grundlagen zu Notsignalen, unabhängig von der FKN-Kategorisierung, haben wir ausführlich im Artikel [Notsignale auf See](/blog/notsignale-auf-see/) zusammengefasst.
+Der FKN selbst ist eine eigenständige Prüfung und kein Bestandteil des theoretischen Fragenkatalogs für den Sportbootführerschein. Trotzdem gehören Seenotsignale zum festen Prüfungsstoff im SBF: Du musst wissen, welches Signal wofür steht und welche Bedeutung Farbe und Art des Signals haben. Diese Grundlagen zu Notsignalen, unabhängig von der FKN-Kategorisierung, haben wir ausführlich im Artikel [Notsignale auf See](/blog/notsignale-auf-see/) zusammengefasst. Für den SBF See stehen die passenden Fragen mit Antworten und Erklärungen in den [Prüfungsfragen zu Seemannschaft, Sicherheit und Notsignalen](/sbf-see-pruefungsfragen/seemannschaft-sicherheit-notsignale/), für den SBF Binnen in den [Prüfungsfragen zu Schall- und Notsignalen](/sbf-binnen-pruefungsfragen/schallsignale-und-notsignale/).
 
 Die passenden Prüfungsfragen zu Sicherheit an Bord und Seenotsignalen kannst du gezielt mit dem offiziellen ELWIS-Fragenkatalog in der Boatpass-App üben, getrennt nach [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/). So bist du für die SBF-Theorie bestens vorbereitet, auch wenn der FKN separat dazukommt.
 

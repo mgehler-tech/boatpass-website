@@ -54,7 +54,7 @@ Am wichtigsten und in der Prüfung am häufigsten gefragt ist das **Queren**. Gr
 
 Wichtig ist das Detail: Der rechte Winkel bezieht sich auf die **Ausrichtung des Bootes (Kiellinie)**, nicht auf den Kurs über Grund. Auch wenn Strom oder Wind dich versetzen, hältst du das Boot quer zur Verkehrsrichtung. So bist du für die Berufsschifffahrt **berechenbar**, zeigst deutlich, dass du querst und nicht mitfährst, und verlässt die Gefahrenzone auf dem kürzesten Weg. Quere zügig und mit ausreichender Fahrt, aber warte mit dem Queren, bis eine sichere Lücke im Verkehr da ist.
 
-Beachte: Das Queren im rechten Winkel entbindet dich nicht von den übrigen [Ausweichregeln](/blog/ausweichregeln-vorfahrt-wasser/) und vom Grundsatz der guten Seemannschaft. Als kleines Fahrzeug darfst du große Schiffe in der Einbahn nicht behindern.
+Beachte: Das Queren im rechten Winkel entbindet dich nicht von den übrigen [Ausweichregeln](/blog/ausweichregeln-vorfahrt-wasser/) und vom Grundsatz der guten Seemannschaft. Als kleines Fahrzeug darfst du große Schiffe in der Einbahn nicht behindern. Zum Üben eignen sich die [SBF-See-Prüfungsfragen zu Ausweichregeln und Verkehrstrennungsgebieten](/sbf-see-pruefungsfragen/ausweichregeln-verkehrstrennung/) mit Antworten und Erklärungen.
 
 ## Praktische Tipps für Sportbootfahrer
 

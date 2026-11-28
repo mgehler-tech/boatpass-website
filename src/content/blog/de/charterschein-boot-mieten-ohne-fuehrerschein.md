@@ -56,7 +56,7 @@ Der Charterschein ist an Auflagen geknüpft, die der Sicherheit dienen:
 - **Nachtfahrverbot:** Gefahren wird nur bei Tageslicht.
 - **Fahrverbot ab Windstärke 4:** Auf bestimmten großen Seen, etwa der Müritz oder dem Plauer See, bleibt das Boot ab 4 Beaufort im Hafen.
 - **Schwimmwesten:** Auf großen Seen müssen die Crewmitglieder Rettungswesten tragen.
-- Die allgemeinen **Verkehrsregeln** (Ausweichregeln, Seezeichen) gelten natürlich trotzdem – sie sind Teil der Einweisung.
+- Die allgemeinen **Verkehrsregeln** (Ausweichregeln, Seezeichen) gelten natürlich trotzdem – sie sind Teil der Einweisung. Wer die Ausweichregeln vorab auffrischen will, findet sie in den [Prüfungsfragen zu Ausweichregeln und Begegnen (SBF Binnen)](/sbf-binnen-pruefungsfragen/ausweichregeln-und-begegnen/).
 
 ## Wo der Charterschein an seine Grenzen kommt
 

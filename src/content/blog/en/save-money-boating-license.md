@@ -62,11 +62,11 @@ If you'll need both licenses in the long run (or think you might), take the **co
 - Combined: **€178.61**
 - **Savings: around €100** on exam fees alone
 
-On top of that: the 72 basic questions are identical for both licenses. You learn them once instead of twice – which saves time, too.
+On top of that: the [72 basic questions](/en/sbf-basic-questions/) are identical for both licenses. You learn them once instead of twice – which saves time, too.
 
 ## Tip 2: Learn theory with an app instead of a boating school
 
-By far the biggest lever. A theory course at a boating school costs between €250 and €400. A learning app with the complete official ELWIS question catalog costs a fraction of that.
+By far the biggest lever. A theory course at a boating school costs between €250 and €400. A [boating license app](/en/) with the complete official ELWIS question catalog costs a fraction of that.
 
 | Method | Theory cost |
 |---|---|
@@ -135,7 +135,7 @@ That's less than half of what a complete course at a boating school costs.
 Too few practice lessons is false economy. Anyone who fails the practical exam pays the exam fee again (€40–48) plus additional practice lessons. One extra lesson beforehand is cheaper than a second attempt.
 
 ### Navigation tools (for [SBF Coastal](/en/sbf-coastal/))
-For the navigation task you need a course plotter and dividers. Cheap sets often perform poorly on the nautical chart. Invest in usable equipment – it only costs €10–20 and you'll need it in the exam too.
+For the [navigation task](/en/sbf-coastal-navigation-tasks/) you need a course plotter and dividers. Cheap sets often perform poorly on the nautical chart. Invest in usable equipment – it only costs €10–20 and you'll need it in the exam too.
 
 ## Conclusion
 

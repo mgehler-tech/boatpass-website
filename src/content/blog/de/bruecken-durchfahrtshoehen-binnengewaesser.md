@@ -101,7 +101,7 @@ Wer diese Fehler kennt und bewusst vermeidet, reduziert das Risiko einer Kollisi
 
 ## Prüfungsrelevanz für den SBF Binnen
 
-Die Kennzeichen und Signale an Brücken und Schleusen sowie das grundsätzliche Verständnis dafür, dass Durchfahrtshöhen wasserstandsabhängig sind, gehören zur Streckenkenntnis, die im theoretischen Teil der SBF-Binnen-Prüfung abgefragt wird. Wer die Zusammenhänge zwischen Pegelstand, Bezugswasserstand und angezeigter Höhe einmal verstanden hat, kann entsprechende Fragen im [ELWIS-Fragenkatalog](/sbf-binnen-pruefungsfragen/) sicher beantworten und ist zugleich für die Praxis auf dem Wasser besser vorbereitet.
+Die [Kennzeichen und Signale an Brücken und Schleusen](/sbf-binnen-pruefungsfragen/tafelzeichen-bruecken-schleusen/) sowie das grundsätzliche Verständnis dafür, dass Durchfahrtshöhen wasserstandsabhängig sind, gehören zur Streckenkenntnis, die im theoretischen Teil der SBF-Binnen-Prüfung abgefragt wird. Wer die Zusammenhänge zwischen Pegelstand, Bezugswasserstand und angezeigter Höhe einmal verstanden hat, kann entsprechende Fragen im [ELWIS-Fragenkatalog](/sbf-binnen-pruefungsfragen/) sicher beantworten und ist zugleich für die Praxis auf dem Wasser besser vorbereitet.
 
 ## Fazit
 

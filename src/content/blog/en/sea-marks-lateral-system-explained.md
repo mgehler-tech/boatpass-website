@@ -105,11 +105,11 @@ Many sea marks carry a **light**. The characteristic describes the rhythm and is
 - **Iso (Isophase):** light and dark phases equal length
 - **Q (Quick):** rapid sequence of flashes – typical for **cardinal marks**
 
-The light color often matches the mark color: red port buoys show a red light, green starboard buoys a green light.
+The light color often matches the mark color: red port buoys show a red light, green starboard buoys a green light. You can see how light characteristics are tested in the [SBF Coastal exam questions on lights and lighthouses](/en/sbf-coastal-exam-questions/lights-and-lighthouses/).
 
 ## Conclusion
 
-The sea-mark system looks confusing at first but follows clear rules: in the lateral system, when entering, red is to port and green to starboard; the cardinal system shows the safe passing side via its cone topmarks; and special marks are yellow. Once you understand the logic, there's hardly anything to memorize. In the Boatpass app you can train the sea-mark and navigation questions specifically with the official ELWIS catalog – including the typical exam images.
+The sea-mark system looks confusing at first but follows clear rules: in the lateral system, when entering, red is to port and green to starboard; the cardinal system shows the safe passing side via its cone topmarks; and special marks are yellow. Once you understand the logic, there's hardly anything to memorize. In the Boatpass app you can train the [sea-mark and navigation questions](/en/sbf-coastal-exam-questions/fairways-and-navigation-marks/) specifically with the official ELWIS catalog – including the typical exam images.
 
 ## Sources
 

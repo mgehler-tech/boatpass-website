@@ -80,7 +80,7 @@ In the SBF See theory exam, the direction of buoyage is often tested using chart
 - **Ignoring the direction-of-buoyage arrow symbol** on the chart at points where two channels or two sea areas meet.
 - **Jumping to a direction of buoyage based only on your compass heading**, even though your own course says nothing about which direction the buoyage of the channel you're in is actually defined to run.
 
-Once you've internalized that the direction of buoyage doesn't always match your own heading, but is a fixed reference recorded on the chart, you'll fall into these traps far less often.
+Once you've internalized that the direction of buoyage doesn't always match your own heading, but is a fixed reference recorded on the chart, you'll fall into these traps far less often. To practice, work through the [SBF Coastal exam questions on fairways and navigation marks](/en/sbf-coastal-exam-questions/fairways-and-navigation-marks/).
 
 ## Conclusion
 

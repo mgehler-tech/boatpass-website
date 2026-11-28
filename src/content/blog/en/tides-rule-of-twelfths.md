@@ -45,7 +45,7 @@ Before we start calculating, let's clarify the key terms:
 - **Tidal range:** the height difference between high and low water (tidal range = HW height − LW height).
 - **Chart datum (CD):** the reference level the depth figures on the nautical chart relate to. The tidal height is added to it to get the actual water depth.
 
-On most German coasts there are two high waters and two low waters per day. There are roughly **six hours** between one high water and the following low water.
+On most German coasts there are two high waters and two low waters per day. There are roughly **six hours** between one high water and the following low water. You can revise these terms with the [SBF Coastal exam questions on charts, navigation and tides](/en/sbf-coastal-exam-questions/charts-navigation-tides/).
 
 ## The rule of twelfths
 

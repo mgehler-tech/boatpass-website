@@ -81,7 +81,7 @@ Spätestens in diesen Fällen führt am SBF kein Weg vorbei:
 - **Elektroantrieb über 7,5 kW** – hier greift die Führerscheinpflicht schon unterhalb der 15-PS-Grenze für Verbrenner.
 - **Spezielle Befahrenszonen**, in denen die Führerscheinpflicht unabhängig von der PS-Zahl gilt.
 
-In der Praxis ist die 15-PS-Grenze schneller erreicht, als viele denken: Schon ein durchschnittliches Motorboot oder ein etwas stärkeres Schlauchboot mit Außenborder liegt darüber.
+In der Praxis ist die 15-PS-Grenze schneller erreicht, als viele denken: Schon ein durchschnittliches Motorboot oder ein etwas stärkeres Schlauchboot mit Außenborder liegt darüber. Wie Führerscheinpflicht und Schifffahrtsrecht in der Theorie abgefragt werden, zeigen die [Prüfungsfragen zu Recht und Führerscheinpflicht im SBF Binnen](/sbf-binnen-pruefungsfragen/recht-fuehrerschein-wassersport/).
 
 ## SBF Binnen oder SBF See?
 
@@ -94,7 +94,7 @@ Viele machen beide Scheine in Kombination, weil die Theorie sich überschneidet 
 
 ## Fazit
 
-Bis 15 PS (11,03 kW) darfst du in Deutschland grundsätzlich ohne Führerschein Boot fahren, auf Binnengewässern ab 16 Jahren – aber Bodensee, einzelne Sonderzonen und Elektroantriebe über 7,5 kW haben eigene, niedrigere Grenzen. Sobald du mehr Leistung, das offene Meer oder ein Charterboot im Ausland ansteuerst, brauchst du den Sportbootführerschein. Prüf im Zweifel die Leistungsangabe deines Motors und die Regeln für dein Revier, bevor du ablegst. Wenn du weißt, dass der SBF ansteht, kannst du in der Boatpass-App kostenlos mit dem offiziellen ELWIS-Fragenkatalog starten und dich gezielt auf die Theorieprüfung vorbereiten.
+Bis 15 PS (11,03 kW) darfst du in Deutschland grundsätzlich ohne Führerschein Boot fahren, auf Binnengewässern ab 16 Jahren – aber Bodensee, einzelne Sonderzonen und Elektroantriebe über 7,5 kW haben eigene, niedrigere Grenzen. Sobald du mehr Leistung, das offene Meer oder ein Charterboot im Ausland ansteuerst, brauchst du den Sportbootführerschein. Prüf im Zweifel die Leistungsangabe deines Motors und die Regeln für dein Revier, bevor du ablegst. Wenn du weißt, dass der SBF ansteht, kannst du in der [Bootsführerschein-App Boatpass](/) kostenlos mit dem offiziellen ELWIS-Fragenkatalog starten und dich gezielt auf die Theorieprüfung vorbereiten.
 
 ## Quellen
 

@@ -87,7 +87,7 @@ Welche Unterlagen und formalen Voraussetzungen du für die Anmeldung sonst noch 
 
 Die SBF-Prüfung besteht aus **Theorie** und **Praxis**. Häufig finden beide am selben Termin oder an aufeinanderfolgenden Tagen statt:
 
-- **Theorie:** Multiple-Choice-Fragebogen (beim SBF See zusätzlich die Navigationsaufgabe)
+- **Theorie:** Multiple-Choice-Fragebogen (beim SBF See zusätzlich die [Navigationsaufgabe mit Seekarte](/sbf-see-navigationsaufgaben/))
 - **Praxis:** Manöver auf dem Boot plus Knoten
 
 Du meldest dich für beide Teile gemeinsam an. Fällst du in einem Teil durch, kannst du diesen Teil in der Regel innerhalb einer bestimmten Frist nachholen, ohne alles zu wiederholen.
@@ -114,7 +114,7 @@ Wenn du SBF Binnen und See kombinierst, sparst du, weil sich Teile der Prüfung 
 
 ## Fazit
 
-Die Anmeldung zur SBF-Prüfung läuft über die Verbände DSV oder DMYV – am einfachsten über deine Bootsschule, alternativ als Direktbewerber. Wichtig sind das ärztliche Zeugnis, ein Passbild und der Altersnachweis. Wer früh die Unterlagen zusammenstellt, vermeidet Verzögerungen. Für die Theorie kannst du dich kostenlos in der Boatpass-App mit dem offiziellen ELWIS-Fragenkatalog vorbereiten – inklusive Prüfungssimulation, damit du am Prüfungstag genau weißt, was dich erwartet.
+Die Anmeldung zur SBF-Prüfung läuft über die Verbände DSV oder DMYV – am einfachsten über deine Bootsschule, alternativ als Direktbewerber. Wichtig sind das ärztliche Zeugnis, ein Passbild und der Altersnachweis. Wer früh die Unterlagen zusammenstellt, vermeidet Verzögerungen. Für die Theorie kannst du dich kostenlos in der [Bootsführerschein-App Boatpass](/) mit dem offiziellen ELWIS-Fragenkatalog vorbereiten – inklusive Prüfungssimulation, damit du am Prüfungstag genau weißt, was dich erwartet.
 
 ## Quellen
 

@@ -116,7 +116,7 @@ Wetterinformationen sind kein Selbstzweck, sondern eine Grundlage für konkrete 
 
 ## So kommt das Thema in der Prüfung vor
 
-Im theoretischen Teil des [SBF See](/sbf-see/) wird Wetterkunde als eigener Themenblock geprüft, meist mit Fragen zur Beaufort-Skala, zu Warnstufen und zu grundlegenden Wetterzeichen. Die konkreten Bezugsquellen wie NAVTEX oder Seefunk-Wetteransagen sind darüber hinaus wichtiges Praxiswissen aus dem [ELWIS-Fragenkatalog](/sbf-see-pruefungsfragen/). In der Boatpass-App kannst du die entsprechenden Fragen gezielt üben und bekommst direkt Rückmeldung, wo noch Wissenslücken bestehen.
+Im theoretischen Teil des [SBF See](/sbf-see/) wird Wetterkunde als eigener Themenblock geprüft, meist mit Fragen zur Beaufort-Skala, zu Warnstufen und zu grundlegenden Wetterzeichen. Die konkreten Bezugsquellen wie NAVTEX oder Seefunk-Wetteransagen sind darüber hinaus wichtiges Praxiswissen aus dem [ELWIS-Fragenkatalog](/sbf-see-pruefungsfragen/). In der Boatpass-App kannst du die entsprechenden Fragen gezielt üben und bekommst direkt Rückmeldung, wo noch Wissenslücken bestehen. Einen Überblick über die Wetterfragen mit Antworten und Erklärungen bieten die [Prüfungsfragen zu Wetter und Wetterberichten (SBF See)](/sbf-see-pruefungsfragen/wetter/).
 
 ## Fazit
 

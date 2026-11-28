@@ -81,7 +81,7 @@ At the latest, there's no way around the SBF in these cases:
 - **Electric drive over 7.5 kW** – the license requirement kicks in here below the 15-HP threshold that applies to combustion engines.
 - **Special navigation zones** where the license requirement applies regardless of horsepower.
 
-In practice, the 15-HP limit is reached faster than many expect: even an average motorboat or a slightly stronger inflatable with an outboard exceeds it.
+In practice, the 15-HP limit is reached faster than many expect: even an average motorboat or a slightly stronger inflatable with an outboard exceeds it. How licensing requirements and boating law come up in the theory exam is shown in the [SBF Inland exam questions on law and licensing](/en/sbf-inland-exam-questions/law-licence-water-sports/).
 
 ## SBF Binnen or SBF See?
 
@@ -94,7 +94,7 @@ Many people take both in combination, because the theory overlaps and the second
 
 ## Conclusion
 
-Up to 15 HP (11.03 kW) you can generally operate a boat in Germany without a license, on inland waters from age 16 – but Lake Constance, individual special zones and electric drives over 7.5 kW all have their own, lower limits. As soon as you go for more power, the open sea, or a charter boat abroad, you need the [Sportbootführerschein](/en/sbf-inland/). If in doubt, check your engine's rated output and the rules for your specific waters before you head out. Once you know the SBF is coming up, you can start for free in the Boatpass app with the official ELWIS question catalog and prepare specifically for the theory exam.
+Up to 15 HP (11.03 kW) you can generally operate a boat in Germany without a license, on inland waters from age 16 – but Lake Constance, individual special zones and electric drives over 7.5 kW all have their own, lower limits. As soon as you go for more power, the open sea, or a charter boat abroad, you need the [Sportbootführerschein](/en/sbf-inland/). If in doubt, check your engine's rated output and the rules for your specific waters before you head out. Once you know the SBF is coming up, you can start for free in the [Boatpass boating license app](/en/) with the official ELWIS question catalog and prepare specifically for the theory exam.
 
 ## Sources
 

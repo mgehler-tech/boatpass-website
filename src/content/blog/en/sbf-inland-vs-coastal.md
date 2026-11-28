@@ -56,7 +56,7 @@ Valid on German **coastal waterways** and coastal waters internationally:
 | Key topics | Waterway rules, light signals, sound signals | Chart navigation, compass work, tidal calculations |
 | Practical exam | Yes | Yes (on coastal waters) |
 
-The **key difference**: SBF Coastal includes a **written navigation task** – you plot courses on a nautical chart and work with compass bearings. This makes the coastal exam significantly more demanding than the inland exam.
+The **key difference**: SBF Coastal includes a **[written navigation task](/en/sbf-coastal-navigation-tasks/)** – you plot courses on a nautical chart and work with compass bearings. This makes the coastal exam significantly more demanding than the inland exam.
 
 ## Cost comparison
 
@@ -72,7 +72,7 @@ The **key difference**: SBF Coastal includes a **written navigation task** – y
 
 If you want both licenses long-term: **do them together**. A combined exam costs only ~€179 in exam fees instead of ~€279 (€131 + €148) separately – saving €100 on the exam fee alone.
 
-Most instructors recommend starting with **SBF Coastal** (harder), then the inland exam becomes much easier – because the 72 base questions that appear in both exams are already well-practiced.
+Most instructors recommend starting with **SBF Coastal** (harder), then the inland exam becomes much easier – because the 72 [base questions](/en/sbf-basic-questions/) that appear in both exams are already well-practiced.
 
 ## Which should you get?
 

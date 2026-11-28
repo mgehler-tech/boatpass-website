@@ -54,7 +54,7 @@ Je früher du ein aufziehendes Gewitter bemerkst, desto mehr Zeit bleibt dir, re
 - **Auffrischender, böiger oder plötzlich drehender Wind** kurz vor Einsetzen des Gewitters.
 - **Fernes Donnergrollen**, auch wenn noch keine Blitze sichtbar sind.
 
-Zusätzlich zur eigenen Beobachtung solltest du vor und während der Fahrt Wetterwarnungen im Blick behalten. Welche offiziellen Quellen dafür infrage kommen und wie du Warnstufen richtig einordnest, erklärt unser Artikel zum [Seewetterbericht und den Wetterwarnungen](/blog/seewetterbericht-wetterwarnungen-wetterdienste-skipper/) ausführlich.
+Zusätzlich zur eigenen Beobachtung solltest du vor und während der Fahrt Wetterwarnungen im Blick behalten. Welche offiziellen Quellen dafür infrage kommen und wie du Warnstufen richtig einordnest, erklärt unser Artikel zum [Seewetterbericht und den Wetterwarnungen](/blog/seewetterbericht-wetterwarnungen-wetterdienste-skipper/) ausführlich. Fragen zu Luftdruck, Beaufort-Skala und Sturmwarnung mit Antworten findest du in den [Wetter-Prüfungsfragen für den SBF See](/sbf-see-pruefungsfragen/wetter/).
 
 ## Die 30-30-Regel: Entfernung zum Gewitter abschätzen
 

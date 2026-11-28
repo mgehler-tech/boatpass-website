@@ -28,7 +28,7 @@ Four situations deserve a separate look:
 - **Rental boats:** For boats rented out on German inland waters, the rental company has its own obligations. The equipment listed in the boat certificate must be on board and ready for use. Still check it yourself at handover, as described in the article on the [boat handover check](/en/blog/boat-handover-check-charter-or-own-boat/).
 - **Boating abroad:** Many countries require a specific minimum set of equipment for recreational boats, often depending on the distance from the coast. Check with the authorities of the host country before your trip. The article [Is the SBF valid abroad?](/en/blog/sbf-valid-abroad/) is a good starting point.
 - **Lake Constance (Bodensee):** The Lake Constance shipping regulations set their own minimum equipment requirements, for example for rescue devices. Check with the responsible authority before you go. More about this area in the article on the [Lake Constance boat license](/en/blog/lake-constance-boat-license/).
-- **The exam:** The official SBF question catalog includes questions on rescue equipment, fire on board and distress signals. So what you learn here helps you on the water and in the exam.
+- **The exam:** The official SBF question catalog includes [questions on rescue equipment, fire on board and distress signals](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/). So what you learn here helps you on the water and in the exam.
 
 The overview below is therefore not based on a mandatory list but on one question: **what do you need to handle typical emergencies?** These include someone falling overboard, fire, water ingress, engine failure and, in the worst case, abandoning the boat.
 

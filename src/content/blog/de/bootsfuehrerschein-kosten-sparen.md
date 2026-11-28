@@ -62,11 +62,11 @@ Wenn du langfristig beide Scheine brauchst (oder es für möglich hältst), mach
 - Kombi: **178,61 €**
 - **Ersparnis: rund 100 €** allein bei den Prüfungsgebühren
 
-Dazu kommt: Die 72 Basisfragen sind bei beiden Scheinen identisch. Du lernst sie nur einmal statt zweimal – das spart auch Zeit.
+Dazu kommt: Die [72 Basisfragen](/sbf-basisfragen/) sind bei beiden Scheinen identisch. Du lernst sie nur einmal statt zweimal – das spart auch Zeit.
 
 ## Tipp 2: Theorie mit App statt Bootsschule lernen
 
-Der mit Abstand größte Hebel. Ein Theoriekurs bei einer Bootsschule kostet zwischen 250 und 400 €. Eine Lern-App mit dem vollständigen offiziellen ELWIS-Fragenkatalog kostet einen Bruchteil davon.
+Der mit Abstand größte Hebel. Ein Theoriekurs bei einer Bootsschule kostet zwischen 250 und 400 €. Eine [Bootsführerschein-App](/) mit dem vollständigen offiziellen ELWIS-Fragenkatalog kostet einen Bruchteil davon.
 
 | Methode | Kosten Theorie |
 |---|---|
@@ -135,7 +135,7 @@ Das ist weniger als die Hälfte dessen, was ein Komplettkurs bei einer Bootsschu
 Zu wenige Praxisstunden sind falsche Sparsamkeit. Wer bei der praktischen Prüfung durchfällt, zahlt die Prüfungsgebühr erneut (40–48 €) plus zusätzliche Übungsstunden. Eine Stunde mehr vorher ist günstiger als ein zweiter Anlauf.
 
 ### Navigationsbesteck (bei SBF See)
-Für die Navigationsaufgabe beim [SBF See](/sbf-see/) brauchst du Kursdreieck und Zirkel. Billige Sets funktionieren oft schlecht auf der Seekarte. Investiere in brauchbares Material – es kostet nur 10–20 € und du brauchst es auch in der Prüfung.
+Für die [Navigationsaufgabe](/sbf-see-navigationsaufgaben/) beim [SBF See](/sbf-see/) brauchst du Kursdreieck und Zirkel. Billige Sets funktionieren oft schlecht auf der Seekarte. Investiere in brauchbares Material – es kostet nur 10–20 € und du brauchst es auch in der Prüfung.
 
 ## Fazit
 

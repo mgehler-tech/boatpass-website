@@ -124,7 +124,7 @@ Many boats today also carry a chartplotter or a navigation app that displays the
 
 ## How to prepare
 
-Chartwork questions in the theory part of the SBF Coastal exam test exactly this basic understanding: recognizing symbols, correctly interpreting depth figures, and measuring distances correctly on the latitude scale. In the [Boatpass app](/en/sbf-coastal-exam-questions/) you can train the relevant questions from the official ELWIS question catalog, including the typical chart excerpts that also appear in the exam.
+[Chartwork questions](/en/sbf-coastal-exam-questions/charts-navigation-tides/) in the theory part of the SBF Coastal exam test exactly this basic understanding: recognizing symbols, correctly interpreting depth figures, and measuring distances correctly on the latitude scale. In the [Boatpass app](/en/sbf-coastal-exam-questions/) you can train the relevant questions from the official ELWIS question catalog, including the typical chart excerpts that also appear in the exam.
 
 ## Conclusion
 

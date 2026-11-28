@@ -122,7 +122,7 @@ Es gibt genau 15 Navigationsaufgaben – nicht mehr. Wer alle 15 mindestens einm
 
 ### Umrechnungen auswendig können
 
-Die Formel rwK → mwK → MgK (und umgekehrt) muss sitzen. Übe die Umrechnung so lange, bis du sie im Schlaf beherrschst. Die häufigsten Fehler passieren bei den Vorzeichen – Missweisung und Ablenkung können positiv (Ost) oder negativ (West) sein. Eine Schritt-für-Schritt-Anleitung mit Rechenbeispielen findest du im Artikel [Kursumrechnung beim SBF See: rwK, mwK & MgK einfach erklärt](/blog/kursumrechnung-sbf-see/).
+Die Formel rwK → mwK → MgK (und umgekehrt) muss sitzen. Übe die Umrechnung so lange, bis du sie im Schlaf beherrschst. Die häufigsten Fehler passieren bei den Vorzeichen – Missweisung und Ablenkung können positiv (Ost) oder negativ (West) sein. Eine Schritt-für-Schritt-Anleitung mit Rechenbeispielen findest du im Artikel [Kursumrechnung beim SBF See: rwK, mwK & MgK einfach erklärt](/blog/kursumrechnung-sbf-see/). Die Multiple-Choice-Fragen zu Kompass, Peilung und Stromversetzung findest du gesammelt unter [Prüfungsfragen zu Seekarte, Navigation und Gezeiten](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/).
 
 ### Mit der echten Seekarte üben
 
@@ -130,7 +130,7 @@ Die Formel rwK → mwK → MgK (und umgekehrt) muss sitzen. Übe die Umrechnung 
 
 ### Schifffahrtszeichen systematisch lernen
 
-Die Fragen zu Schifffahrtszeichen und Seekarteneinträgen sind reine Wissensfragen. Lerne die wichtigsten Zeichen der Karte 1 / INT 1 (Zeichenerklärung für Seekarten) – Leuchtfeuer, Tonnen, Tiefenlinien, Wracks und Sperrgebiete.
+Die Fragen zu Schifffahrtszeichen und Seekarteneinträgen sind reine Wissensfragen. Lerne die wichtigsten Zeichen der Karte 1 / INT 1 (Zeichenerklärung für Seekarten) – Leuchtfeuer, Tonnen, Tiefenlinien, Wracks und Sperrgebiete. Für die Kennungen hilft dir zusätzlich das Thema [Leuchtfeuer in den SBF-See-Prüfungsfragen](/sbf-see-pruefungsfragen/leuchtfeuer/).
 
 ## Fazit
 

@@ -55,7 +55,7 @@ On inland waterways you regularly encounter **convoys**, meaning several craft t
 
 For you as an observer, the key difference is how the formation appears at night: a rigidly coupled pushed convoy is treated under the collision regulations as **a single vessel** and therefore shows only one set of navigation lights. A towed convoy, on the other hand, consists of two separately recognizable units, the towing vessel and the vessel being towed, each showing its own lights. The article on [navigation lights](/en/blog/navigation-lights-explained/) explains those light combinations in detail.
 
-On large inland waterways such as the Rhine, you regularly meet pushed convoys made up of several barges, which makes them noticeably longer and wider than a single cargo ship. For you as a recreational skipper, that means giving these convoys plenty of room and assuming they have very little room to maneuver, even in situations where you would formally be the stand-on vessel.
+On large inland waterways such as the Rhine, you regularly meet pushed convoys made up of several barges, which makes them noticeably longer and wider than a single cargo ship. For you as a recreational skipper, that means giving these convoys plenty of room and assuming they have very little room to maneuver, even in situations where you would formally be the stand-on vessel. You can practice how pushed convoys and other vessels are marked on inland waters with the [SBF Inland questions on lights and day signals](/en/sbf-inland-exam-questions/lights-and-day-signals/).
 
 ### The diamond shape for long tows
 
@@ -115,7 +115,7 @@ A fixed routine helps with day-shape questions:
 
 Here is an example: you see a vessel showing two cones, points together, one above the other. Step 1 tells you this is a double cone. Step 2 gives you the count: two cones in this specific arrangement. Step 3 places the shape in context as a fishing vessel. Step 4 tells you that a fishing vessel ranks above a power-driven vessel and a sailing vessel under the right-of-way rules, so you need to keep clear and also watch out for gear the vessel may have paid out.
 
-With this approach you can reliably work through most exam questions on day shapes, even when the combination shown looks unfamiliar at first.
+With this approach you can reliably work through most [SBF Coastal exam questions on day shapes](/en/sbf-coastal-exam-questions/lights-and-shapes/), even when the combination shown looks unfamiliar at first.
 
 ## Conclusion
 

@@ -32,7 +32,7 @@ Some violations go beyond a mere regulatory offense and become a **criminal matt
 
 ## Boating Without the Required License
 
-Operating a recreational boat when you'd need a license for it, but don't hold one, violates the relevant shipping regulations. That applies equally on inland waters and at sea, once the thresholds for engine power or sail area that require an [SBF Binnen](/en/sbf-inland/) (inland license) or SBF See (coastal license) are exceeded. The violation is a regulatory offense within the framework described above, and it can also have consequences for your insurance cover, more on that further down.
+Operating a recreational boat when you'd need a license for it, but don't hold one, violates the relevant shipping regulations. That applies equally on inland waters and at sea, once the thresholds for engine power or sail area that require an [SBF Binnen](/en/sbf-inland/) (inland license) or SBF See (coastal license) are exceeded. The violation is a regulatory offense within the framework described above, and it can also have consequences for your insurance cover, more on that further down. You can revise when a license becomes mandatory with the [law and licensing questions for the SBF Inland](/en/sbf-inland-exam-questions/law-licence-water-sports/).
 
 Just as frustrating: if you hold the license but don't carry it with you, that too can be flagged during a check, even though this case is usually treated far more leniently than not holding a license at all. Always bring the physical license card on board, that includes chartering: charter companies usually ask for proof before handover anyway, and if they don't, a check on the water will.
 
@@ -83,7 +83,7 @@ Taken together, these consequences show how something that looks minor at first 
 
 ## How This Comes Up in the Exam
 
-In the theory portion of both the SBF Binnen and SBF See exams, a skipper's basic legal duties are regularly tested, including right-of-way rules, equipment requirements, and conduct after an accident. The [official ELWIS question catalog](/en/sbf-coastal-exam-questions/) tests less about specific fine amounts and more about understanding which duties exist and why. With the **Boatpass app**, you can practice exactly these questions in exam mode and get immediate feedback on where gaps remain, before it counts in the real [SBF exam](/en/sbf-exam/).
+In the theory portion of both the SBF Binnen and SBF See exams, a skipper's basic legal duties are regularly tested, including right-of-way rules, equipment requirements, and conduct after an accident. The [official ELWIS question catalog](/en/sbf-coastal-exam-questions/) tests less about specific fine amounts and more about understanding which duties exist and why. With the **Boatpass app**, you can practice exactly these questions in exam mode and get immediate feedback on where gaps remain, before it counts in the real [SBF exam](/en/sbf-exam/). The basic duties on sea waterways are collected in the [SBF Coastal exam questions on law and basic rules](/en/sbf-coastal-exam-questions/law-and-basic-rules/).
 
 ## Conclusion
 

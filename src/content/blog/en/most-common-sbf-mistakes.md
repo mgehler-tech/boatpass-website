@@ -50,7 +50,7 @@ When you see **red light** on a vessel on a crossing course, it is on your starb
 - Three short blasts (···): "My engines are going astern"
 - Five short blasts (·····): Warning signal – danger
 
-**Solution:** Don't memorize these as lists – understand the logic. The Boatpass app automatically shows your weakest categories more often. Aim for under 20% error rate on light signals before your exam.
+**Solution:** Don't memorize these as lists – understand the logic. The Boatpass app automatically shows your weakest categories more often. Aim for under 20% error rate on light signals before your exam. You can drill them with the [SBF Inland exam questions on lights and day signals](/en/sbf-inland-exam-questions/lights-and-day-signals/).
 
 ## Mistake 2: Memorizing answers instead of understanding rules
 
@@ -83,7 +83,7 @@ The actual exam has three parts:
 2. **Knot exam** – demonstrate required knots correctly and quickly
 3. **Practical exam** – maneuvers on the water: docking, undocking, man-overboard drill
 
-**Solution:** Complete at least three full mock exams before your real one. Use exam mode in the app – it replicates the real conditions exactly.
+**Solution:** Complete at least three full mock exams before your real one. Use exam mode in the app – it replicates the real conditions exactly. You can also [practice the official SBF Inland question sheets online](/en/sbf-inland-exam-questions/practice-test/).
 
 ## Mistake 5: Registering too late
 

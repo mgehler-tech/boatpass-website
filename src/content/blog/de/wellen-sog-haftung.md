@@ -46,7 +46,7 @@ Die Vorschrift nennt Situationen, in denen besondere Vorsicht gilt, unter andere
 - in der Nähe einer **nicht frei fahrenden Fähre**,
 - auf Strecken, die durch entsprechende **Schifffahrtszeichen** gekennzeichnet sind.
 
-Kurz gesagt: Wo Schaden droht, musst du **so früh vom Gas**, dass deine Welle beim Erreichen des Hindernisses schon klein genug ist. Zu spätes Abbremsen hilft nicht, weil die bereits erzeugte Welle weiterläuft.
+Kurz gesagt: Wo Schaden droht, musst du **so früh vom Gas**, dass deine Welle beim Erreichen des Hindernisses schon klein genug ist. Zu spätes Abbremsen hilft nicht, weil die bereits erzeugte Welle weiterläuft. Wo die Geschwindigkeit genau zu vermindern ist, kannst du mit den [Prüfungsfragen zu Ausweichregeln und Begegnen im SBF Binnen](/sbf-binnen-pruefungsfragen/ausweichregeln-und-begegnen/) üben.
 
 ## Sog: die unterschätzte Gefahr
 

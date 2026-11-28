@@ -42,7 +42,7 @@ For comparison: over **40%** currently fail the car driving license theory exam 
 - **Strong wind warning:** wind force 6–7 Bft
 - **Gale warning:** from wind force 8 Bft
 
-**Tip:** Memory aid: "Six and seven – still strong, eight and more – the gale comes along."
+**Tip:** Memory aid: "Six and seven – still strong, eight and more – the gale comes along." You can work through the other weather questions, with answers and explanations, in the [SBF Coastal weather exam questions](/en/sbf-coastal-exam-questions/weather/).
 
 ### Focus: specific coastal questions
 
@@ -64,7 +64,7 @@ The hardest topic areas in the [SBF Coastal](/en/sbf-coastal/):
 
 The hardest SBF Inland question concerns trim errors on a dinghy on close-hauled courses – with an error rate of around 48%. Almost every second candidate answers it incorrectly.
 
-**Why?** The sailing questions (47 questions in the catalog) are generally the hardest in the [SBF Inland](/en/sbf-inland/). Anyone who takes the SBF Inland under engine only doesn't have to answer the sailing questions. But anyone who adds the sailing scope should practice this topic block especially intensively.
+**Why?** The [sailing questions](/en/sbf-inland-exam-questions/sailing/) (47 questions in the catalog) are generally the hardest in the [SBF Inland](/en/sbf-inland/). Anyone who takes the SBF Inland under engine only doesn't have to answer the sailing questions. But anyone who adds the sailing scope should practice this topic block especially intensively.
 
 ### The typical problem areas in the SBF Inland
 

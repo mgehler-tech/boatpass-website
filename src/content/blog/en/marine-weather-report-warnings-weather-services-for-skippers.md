@@ -116,7 +116,7 @@ Weather information isn't an end in itself, it's the basis for concrete decision
 
 ## How This Comes Up in the Exam
 
-In the theory part of the [SBF See](/en/sbf-coastal/) exam, weather is tested as its own topic block, usually with questions on the Beaufort scale, warning levels, and basic weather signs. The concrete sources, such as NAVTEX or VHF weather broadcasts, are also important practical knowledge covered in the [official ELWIS question catalog](/en/sbf-coastal-exam-questions/). With the Boatpass app, you can practice these questions specifically and get immediate feedback on where gaps remain.
+In the theory part of the [SBF See](/en/sbf-coastal/) exam, weather is tested as its own topic block, usually with questions on the Beaufort scale, warning levels, and basic weather signs. The concrete sources, such as NAVTEX or VHF weather broadcasts, are also important practical knowledge covered in the [official ELWIS question catalog](/en/sbf-coastal-exam-questions/). With the Boatpass app, you can practice these questions specifically and get immediate feedback on where gaps remain. For an overview of the weather questions with answers and explanations, see the [SBF Coastal exam questions on weather and weather reports](/en/sbf-coastal-exam-questions/weather/).
 
 ## Conclusion
 

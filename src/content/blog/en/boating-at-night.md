@@ -54,7 +54,7 @@ Protecting your night vision deliberately lets you spot faint lights and dark ob
 
 ## Finding Your Way at Night
 
-By day you orient yourself using coastlines, buildings, and buoys. At night those reference points disappear, but others come to the fore. **Lighthouses and lit sea marks** now become your most important markers. Many lights have their own **characteristic**, a fixed pattern of flashes, blinks, or eclipses, recorded on the chart. Through this characteristic you can identify a light unambiguously and fix your position.
+By day you orient yourself using coastlines, buildings, and buoys. At night those reference points disappear, but others come to the fore. **Lighthouses and lit sea marks** now become your most important markers. Many lights have their own **characteristic**, a fixed pattern of flashes, blinks, or eclipses, recorded on the chart. Through this characteristic you can identify a light unambiguously and fix your position. To check how well you can already read characteristics, try the [SBF Coastal exam questions on lights and lighthouses](/en/sbf-coastal-exam-questions/lights-and-lighthouses/).
 
 The **buoyage** helps too: important buoys are lit and show colors you can assign to the lateral system. For how buoyage is structured in general, see our article on [sea marks and the lateral system](/en/blog/sea-marks-lateral-system-explained/). In addition, a **chartplotter with GPS** gives you a reliable position readout, but you always cross-check it against what you actually see outside. Never rely on a single device alone; combine sight, chart, compass, and plotter.
 

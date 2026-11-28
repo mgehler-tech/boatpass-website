@@ -60,7 +60,7 @@ In engem Fahrwasser kommen zusätzlich Überholsignale dazu: **▬ ▬ ●** (�
 | ▬ ● ● | Segelfahrzeug; außerdem fischende, manövrierunfähige, manövrierbehinderte, tiefgangbehinderte sowie schleppende/schiebende Fahrzeuge |
 | ▬ ● ● ● | geschlepptes Fahrzeug bzw. das letzte Fahrzeug eines Schleppzugs, sofern bemannt |
 
-Ein Fahrzeug **vor Anker** macht stattdessen auf sich aufmerksam, indem es die Glocke läutet (rund fünf Sekunden, mindestens jede Minute).
+Ein Fahrzeug **vor Anker** macht stattdessen auf sich aufmerksam, indem es die Glocke läutet (rund fünf Sekunden, mindestens jede Minute). Die zugehörigen Prüfungsfragen mit Antworten und Erklärungen findest du unter [Schallsignale und verminderte Sicht im SBF See](/sbf-see-pruefungsfragen/schallsignale-verminderte-sicht/).
 
 ## Schallsignale auf Binnen (Binnenschifffahrtsstraßen)
 
@@ -76,6 +76,8 @@ Auf den Binnenschifffahrtsstraßen, also im Geltungsbereich des [SBF Binnen](/sb
 | ● ● ● ● ● | Ich **kann nicht überholt werden** |
 | mind. 6 sehr kurze Töne | **Gefahr eines Zusammenstoßes** |
 | ● ▬ ● ▬ … (kurz, lang, …) | **Bleib-weg-Signal** (z. B. bei austretenden Gefahrstoffen) |
+
+Wie diese Schallzeichen in der Binnenprüfung abgefragt werden, zeigen die [Prüfungsfragen zu Schall- und Notsignalen im SBF Binnen](/sbf-binnen-pruefungsfragen/schallsignale-und-notsignale/).
 
 ## Die häufigsten Verwechslungsfallen
 

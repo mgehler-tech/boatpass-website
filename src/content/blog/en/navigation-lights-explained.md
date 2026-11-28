@@ -108,7 +108,7 @@ From 12 m upward the requirements increase: the masthead light must then be visi
 1. **First the basic lights** (masthead, sidelights, sternlight) and their arcs.
 2. **Then the distinction** between motor and sail via the masthead light.
 3. **Finally the special lights** with the memory rhymes.
-4. **Practice with images:** exam questions show light combinations – train recognizing them from the viewing angle.
+4. **Practice with images:** exam questions show light combinations – train recognizing them from the viewing angle. You'll find matching picture questions with answers and explanations among the [SBF Coastal exam questions on lights and shapes](/en/sbf-coastal-exam-questions/lights-and-shapes/).
 
 ## Conclusion
 

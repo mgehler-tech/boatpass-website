@@ -97,7 +97,7 @@ Hilfreich ist:
 - die **Lage laufend beobachten**, nicht nur nach vorn, sondern auch zur Seite und nach hinten,
 - bei Unsicherheit **Fahrt herausnehmen** und Abstand schaffen.
 
-Wenn du dich vor Ort sicherer fühlen willst, frische die Grundlagen regelmäßig auf, etwa mit dem Beitrag zu [Ausweichregeln und Vorfahrt auf dem Wasser](/blog/ausweichregeln-vorfahrt-wasser/).
+Wenn du dich vor Ort sicherer fühlen willst, frische die Grundlagen regelmäßig auf, etwa mit dem Beitrag zu [Ausweichregeln und Vorfahrt auf dem Wasser](/blog/ausweichregeln-vorfahrt-wasser/). Zum Wiederholen mit Antworten und Erklärungen eignen sich die Prüfungsfragen zu [Ausweichregeln auf Binnengewässern](/sbf-binnen-pruefungsfragen/ausweichregeln-und-begegnen/) und zu [Ausweichregeln und Verkehrstrennung auf See](/sbf-see-pruefungsfragen/ausweichregeln-verkehrstrennung/).
 
 ## Fehler 7: Kein Plan B
 

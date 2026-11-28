@@ -83,7 +83,7 @@ By the way: for every maneuver you get **two attempts** in the exam. Even so, it
 
 ## How to prepare
 
-You learn the MOB maneuver on the water – but the theory behind it (why the propeller has to be steered away, why against wind and current) is just as much part of the exam knowledge. As a mandatory maneuver it's required for both the [SBF Inland](/en/sbf-inland/) and the [SBF Coastal](/en/sbf-coastal/). For how the entire practical exam works, read our overview [SBF exam: how it works](/en/sbf-exam/). The knots you also need to master are covered in our article on the [most important knots](/en/blog/most-important-knots-sbf/).
+You learn the MOB maneuver on the water – but the theory behind it (why the propeller has to be steered away, why against wind and current) is just as much part of the exam knowledge. You can practise the matching theory with the [SBF Coastal exam questions on seamanship, safety and man overboard](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/). As a mandatory maneuver it's required for both the [SBF Inland](/en/sbf-inland/) and the [SBF Coastal](/en/sbf-coastal/). For how the entire practical exam works, read our overview [SBF exam: how it works](/en/sbf-exam/). The knots you also need to master are covered in our article on the [most important knots](/en/blog/most-important-knots-sbf/).
 
 ## Conclusion
 

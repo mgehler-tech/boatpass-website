@@ -81,7 +81,7 @@ In der SBF-See-Theorieprüfung wird die Richtung der Betonnung gerne anhand von 
 
 - **Vorschnelles Ableiten der Betonnungsrichtung allein aus dem Kompasskurs**, obwohl der eigene Kurs nichts darüber aussagt, in welche Richtung die Betonnung des befahrenen Fahrwassers tatsächlich definiert ist.
 
-Wer sich einmal bewusst gemacht hat, dass die Betonnungsrichtung nicht immer der eigenen Fahrtrichtung entspricht, sondern eine feste, in der Karte hinterlegte Referenz ist, tappt in diese Fallen deutlich seltener.
+Wer sich einmal bewusst gemacht hat, dass die Betonnungsrichtung nicht immer der eigenen Fahrtrichtung entspricht, sondern eine feste, in der Karte hinterlegte Referenz ist, tappt in diese Fallen deutlich seltener. Zum Trainieren eignen sich die [SBF-See-Prüfungsfragen zu Fahrwasser und Schifffahrtszeichen](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/).
 
 ## Fazit
 

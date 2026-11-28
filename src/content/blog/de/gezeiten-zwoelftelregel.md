@@ -45,7 +45,7 @@ Bevor es ans Rechnen geht, klären wir die wichtigsten Begriffe:
 - **Tidenhub:** der Höhenunterschied zwischen Hoch- und Niedrigwasser (Tidenhub = HW-Höhe − NW-Höhe).
 - **Seekartennull (SKN):** das Bezugsniveau, auf das sich die Tiefenangaben in der Seekarte beziehen. Die Gezeitenhöhe wird dazu addiert, um die tatsächliche Wassertiefe zu erhalten.
 
-An den meisten deutschen Küsten gibt es zwei Hoch- und zwei Niedrigwasser pro Tag. Zwischen einem Hoch- und dem folgenden Niedrigwasser liegen rund **sechs Stunden**.
+An den meisten deutschen Küsten gibt es zwei Hoch- und zwei Niedrigwasser pro Tag. Zwischen einem Hoch- und dem folgenden Niedrigwasser liegen rund **sechs Stunden**. Diese Grundbegriffe kannst du mit den [Prüfungsfragen zu Seekarte, Navigation und Gezeiten (SBF See)](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/) wiederholen.
 
 ## Die Zwölftelregel
 

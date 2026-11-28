@@ -114,7 +114,7 @@ Safety equipment is an explicit part of the ELWIS exam catalogue for the [SBF Se
 - What must be regularly inspected on an inflatable life jacket?
 - What does the CE mark on a life jacket certify?
 
-The key answer for the exam: For sea passages, the **150N class** according to EN ISO 12402 is the established standard. It must carry a CE mark and must be capable of turning an unconscious person face-up. A 50N buoyancy aid does not meet this standard and is not an adequate substitute on open water.
+The key answer for the exam: For sea passages, the **150N class** according to EN ISO 12402 is the established standard. It must carry a CE mark and must be capable of turning an unconscious person face-up. A 50N buoyancy aid does not meet this standard and is not an adequate substitute on open water. You can practise matching questions with answers and explanations using the [SBF Coastal exam questions on seamanship and safety](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/) and the [safety questions for the SBF Inland](/en/sbf-inland-exam-questions/weather-environment-safety/).
 
 If you are preparing for the SBF exam and want to avoid the most common mistakes candidates make, take a look at our article on the [most common SBF exam errors](/en/blog/most-common-sbf-mistakes/).
 

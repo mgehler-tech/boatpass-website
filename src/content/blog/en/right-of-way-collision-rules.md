@@ -99,7 +99,7 @@ For give-way questions, a fixed scheme helps:
 3. Apply the **starboard rule** or **windward/leeward**.
 4. **When in doubt, give way** – safety over being right.
 
-In the practical exam the examiner asks typical situations: "A sailing boat is coming from starboard ahead – what do we do?" With the scheme in mind, you answer confidently.
+In the practical exam the examiner asks typical situations: "A sailing boat is coming from starboard ahead – what do we do?" With the scheme in mind, you answer confidently. For typical theory questions, see the [SBF Inland exam questions on right of way and meeting](/en/sbf-inland-exam-questions/right-of-way-and-meeting/) and the [SBF Coastal questions on right of way and traffic separation](/en/sbf-coastal-exam-questions/right-of-way-traffic-separation/).
 
 ## Conclusion
 

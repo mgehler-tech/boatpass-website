@@ -49,7 +49,7 @@ Nähert sich ein anderes Fahrzeug und die Peilung zu ihm ändert sich über mehr
 
 Diese Regel ist keine bloße Faustformel, sondern direkt aus den [**Kollisionsverhütungsregeln (KVR)**](/blog/kollisionsverhuetungsregeln-kvr-ueberblick/) abgeleitet. Regel 7 der KVR verlangt, mit allen verfügbaren Mitteln laufend zu prüfen, ob Kollisionsgefahr besteht. Ausdrücklich heißt es dort sinngemäß: Bestehen Zweifel, ob Kollisionsgefahr besteht, ist anzunehmen, dass sie besteht. Die Beobachtung der Peilung ist eines der wichtigsten Mittel, um diese Einschätzung zu treffen, gerade wenn kein Radar oder AIS an Bord ist.
 
-Diese Ausweichregeln, die sich aus einer erkannten Kollisionsgefahr ergeben, sind ein eigenes großes Thema. Wer wem ausweichen muss und welche Regeln bei kreuzenden oder entgegengesetzten Kursen gelten, erklärt der Artikel [Ausweichregeln auf dem Wasser: wer muss ausweichen?](/blog/ausweichregeln-vorfahrt-wasser/).
+Diese Ausweichregeln, die sich aus einer erkannten Kollisionsgefahr ergeben, sind ein eigenes großes Thema. Wer wem ausweichen muss und welche Regeln bei kreuzenden oder entgegengesetzten Kursen gelten, erklärt der Artikel [Ausweichregeln auf dem Wasser: wer muss ausweichen?](/blog/ausweichregeln-vorfahrt-wasser/). Passende Prüfungsfragen dazu findest du bei den [Fragen zu Ausweichen und Begegnen im SBF Binnen](/sbf-binnen-pruefungsfragen/ausweichregeln-und-begegnen/) und den [SBF-See-Prüfungsfragen zu Ausweichregeln](/sbf-see-pruefungsfragen/ausweichregeln-verkehrstrennung/).
 
 ## So peilst du praktisch an Bord, auch ohne Radar
 

@@ -91,7 +91,7 @@ What matters is the propeller's direction of rotation. With a **right-handed pro
 
 With a left-handed propeller it is the other way round. On shaft drives with a rudder blade, prop walk is usually most noticeable. With outboards and sterndrives you can partly compensate for it by swiveling the drive. Find out which way your boat pulls in reverse. The easiest way is to engage reverse in open water with the rudder amidships and watch where the stern goes.
 
-Prop walk is not a defect but a tool. If you know the stern pulls to port in reverse, you prefer to come alongside port side to, because a short burst astern to stop the boat then pulls the stern toward the jetty. Experienced skippers also use the effect deliberately when turning in a tight space.
+Prop walk is not a defect but a tool. If you know the stern pulls to port in reverse, you prefer to come alongside port side to, because a short burst astern to stop the boat then pulls the stern toward the jetty. Experienced skippers also use the effect deliberately when turning in a tight space. To see how prop walk comes up in the theory exam, work through the [basic questions on boat handling and prop walk](/en/sbf-basic-questions/), which are the same for SBF Inland and SBF Coastal.
 
 ## Stopping distance and stopping the boat
 

@@ -122,7 +122,7 @@ There are exactly 15 navigation tasks – no more. Anyone who has worked through
 
 ### Know the conversions by heart
 
-The formula rwK → mwK → MgK (and back) has to be solid. Practice the conversion until you can do it in your sleep. The most common mistakes happen with the signs – variation and deviation can be positive (East) or negative (West). You'll find a step-by-step guide with worked examples in our article [Course conversion for the SBF Coastal: rwK, mwK & MgK explained simply](/en/blog/course-conversion-sbf-coastal/).
+The formula rwK → mwK → MgK (and back) has to be solid. Practice the conversion until you can do it in your sleep. The most common mistakes happen with the signs – variation and deviation can be positive (East) or negative (West). You'll find a step-by-step guide with worked examples in our article [Course conversion for the SBF Coastal: rwK, mwK & MgK explained simply](/en/blog/course-conversion-sbf-coastal/). The multiple-choice questions on the compass, bearings and current set are collected under [exam questions on charts, navigation and tides](/en/sbf-coastal-exam-questions/charts-navigation-tides/).
 
 ### Practice with the real chart
 
@@ -130,7 +130,7 @@ Practice with a to-scale printout of the D49 – not just on screen. In the exam
 
 ### Learn navigation marks systematically
 
-The questions on navigation marks and chart entries are pure knowledge questions. Learn the most important symbols of Chart 1 / INT 1 (symbols and abbreviations used on charts) – lighthouses, buoys, depth contours, wrecks and restricted areas.
+The questions on navigation marks and chart entries are pure knowledge questions. Learn the most important symbols of Chart 1 / INT 1 (symbols and abbreviations used on charts) – lighthouses, buoys, depth contours, wrecks and restricted areas. For light characteristics, the [SBF Coastal exam questions on lights and lighthouses](/en/sbf-coastal-exam-questions/lights-and-lighthouses/) help too.
 
 ## Conclusion
 

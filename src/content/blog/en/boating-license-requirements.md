@@ -92,7 +92,7 @@ The exam is administered by the **examination boards of the DMYV and DSV** – n
 4. **Transfer the exam fee:** Together with the registration or as instructed by the examination board.
 5. **Wait for confirmation:** You'll receive an admission to the exam – with that you're registered.
 
-**Important:** You don't need any proof of course attendance. Registration is open to anyone who meets the formal requirements – whether you attended a course or prepared with an app.
+**Important:** You don't need any proof of course attendance. Registration is open to anyone who meets the formal requirements – whether you attended a course or prepared with a [boating license app](/en/).
 
 ## Exam fees (as of 2026)
 

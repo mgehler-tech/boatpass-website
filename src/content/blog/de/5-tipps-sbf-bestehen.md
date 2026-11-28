@@ -45,7 +45,7 @@ Die SBF-Binnen-Theorieprüfung besteht aus **30 Fragen in 45 Minuten** – aber 
 
 Das bedeutet: Selbst wenn du insgesamt genug Punkte hast, kannst du durchfallen, wenn du einen der beiden Blöcke nicht schaffst. Wer das nicht weiß, lernt vielleicht zu ungleichmäßig.
 
-**Was das für dein Lernen bedeutet:** Achte darauf, dass du sowohl in den Basisfragen (allgemeine Grundlagen) als auch in den Binnenfragen (Navigation, Schifffahrtsrecht, Sicherheit auf Binnengewässern) sicher bist. Eine Schwäche in einem Block kann nicht durch Stärken im anderen ausgeglichen werden.
+**Was das für dein Lernen bedeutet:** Achte darauf, dass du sowohl in den [Basisfragen](/sbf-basisfragen/) (allgemeine Grundlagen) als auch in den Binnenfragen (Navigation, Schifffahrtsrecht, Sicherheit auf Binnengewässern) sicher bist. Eine Schwäche in einem Block kann nicht durch Stärken im anderen ausgeglichen werden.
 
 ## Tipp 2: Übe unter echten Prüfungsbedingungen
 
@@ -53,7 +53,7 @@ Die meisten Kandidaten lernen die Fragen – aber üben nie unter echten Bedingu
 
 Wer das nicht kennt, kann nervös werden und Flüchtigkeitsfehler machen – auch bei Fragen, die er eigentlich sicher beherrscht.
 
-**Was funktioniert:** Absolviere mindestens **3–5 vollständige Probeprüfungen** unter realen Bedingungen – ohne Pausen, ohne Nachschlagen. Der Prüfungsmodus der Boatpass-App simuliert genau diese Situation: 30 Fragen, 45 Minuten, Feedback erst am Ende.
+**Was funktioniert:** Absolviere mindestens **3–5 vollständige Probeprüfungen** unter realen Bedingungen – ohne Pausen, ohne Nachschlagen. Der Prüfungsmodus der Boatpass-App simuliert genau diese Situation: 30 Fragen, 45 Minuten, Feedback erst am Ende. Zusätzlich kannst du die [amtlichen Fragebögen für den SBF Binnen online üben](/sbf-binnen-pruefungsfragen/fragebogen/).
 
 ## Tipp 3: Trainiere gezielt deine Schwächen, nicht deine Stärken
 

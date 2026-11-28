@@ -56,7 +56,7 @@ The charter certificate comes with conditions that serve safety:
 - **No night travel:** you sail only in daylight.
 - **No travel from wind force 4:** on certain large lakes, such as the Müritz or the Plauer See, the boat stays in the harbor from 4 Beaufort.
 - **Life jackets:** on large lakes the crew must wear life jackets.
-- The general **traffic rules** (give-way rules, sea marks) of course still apply – they are part of the briefing.
+- The general **traffic rules** (give-way rules, sea marks) of course still apply – they are part of the briefing. To brush up on the give-way rules beforehand, see the [SBF Inland questions on right of way and meeting](/en/sbf-inland-exam-questions/right-of-way-and-meeting/).
 
 ## Where the Charter Certificate Reaches Its Limits
 

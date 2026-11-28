@@ -28,7 +28,7 @@ Eine der häufigsten Fragen rund um den Sportbootführerschein: Wo genau gilt me
 - **SBF Binnen** gilt auf Binnenschifffahrtsstraßen – Flüsse, Kanäle und Seen im Landesinneren.
 - **SBF See** gilt auf Seeschifffahrtsstraßen – Küstengewässer an Nord- und Ostsee sowie die Unterläufe bestimmter Flüsse.
 
-Die genaue Abgrenzung regelt die **Seeschifffahrtsstraßen-Ordnung (SeeSchStrO), § 1**. Sie definiert für jeden Fluss exakt, ab welchem Punkt der SBF See gilt und wo der SBF Binnen übernimmt.
+Die genaue Abgrenzung regelt die **Seeschifffahrtsstraßen-Ordnung (SeeSchStrO), § 1**. Sie definiert für jeden Fluss exakt, ab welchem Punkt der SBF See gilt und wo der SBF Binnen übernimmt. Wie der Geltungsbereich von SeeSchStrO und KVR in der Theorie abgefragt wird, zeigen die [Prüfungsfragen zu Recht und Grundregeln im SBF See](/sbf-see-pruefungsfragen/recht-und-grundregeln/).
 
 ## Wo genau wechselt See zu Binnen?
 
@@ -108,7 +108,7 @@ Der deutsche SBF mit ICC ist **lebenslang gültig** – keine Verlängerung, kei
 
 Wenn du sowohl auf Küstengewässern als auch auf Binnengewässern fahren willst, brauchst du **beide Scheine**. Ein typisches Szenario: Du charterst im Sommerurlaub auf der Ostsee (SBF See) und fährst am Wochenende auf der Müritz (SBF Binnen).
 
-Die Kombiprüfung spart dabei rund 100 € an Prüfungsgebühren – und die 72 Basisfragen sind bei beiden Scheinen identisch, also lernst du sie nur einmal.
+Die Kombiprüfung spart dabei rund 100 € an Prüfungsgebühren – und die [72 Basisfragen](/sbf-basisfragen/) sind bei beiden Scheinen identisch, also lernst du sie nur einmal.
 
 ## Fazit
 

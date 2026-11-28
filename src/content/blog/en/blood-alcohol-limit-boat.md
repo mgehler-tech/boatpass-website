@@ -107,7 +107,7 @@ The ELWIS question catalog – the official question bank for the **[SBF Binnen]
 - What must a skipper do if they realize they are no longer capable of operating the vessel safely?
 - What legal consequences can result from operating a vessel while impaired by alcohol?
 
-The core answer for the exam: the skipper is at all times responsible for the safe operation of the vessel. If impaired by alcohol, drugs, or illness, they must not take or retain the helm – regardless of whether a specific BAC number is reached.
+The core answer for the exam: the skipper is at all times responsible for the safe operation of the vessel. If impaired by alcohol, drugs, or illness, they must not take or retain the helm – regardless of whether a specific BAC number is reached. You can practise questions on the skipper's duties by topic with the [SBF Inland exam questions on law and water sports](/en/sbf-inland-exam-questions/law-licence-water-sports/) and the [SBF Coastal exam questions on law and basic rules](/en/sbf-coastal-exam-questions/law-and-basic-rules/).
 
 For a broader overview of the most demanding topics in the exam, see our article on [common mistakes in the SBF exam](/en/blog/most-common-sbf-mistakes/).
 

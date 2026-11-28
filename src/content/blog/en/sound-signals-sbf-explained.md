@@ -60,7 +60,7 @@ In narrow channels there are also overtaking signals: **▬ ▬ ●** ("I intend
 | ▬ ● ● | Sailing vessel; also vessels fishing, not under command, restricted in their ability to maneuver, constrained by their draft, and towing/pushing vessels |
 | ▬ ● ● ● | A towed vessel, or the last vessel of a tow, if manned |
 
-A vessel **at anchor** instead draws attention to itself by ringing the bell (about five seconds, at least every minute).
+A vessel **at anchor** instead draws attention to itself by ringing the bell (about five seconds, at least every minute). You'll find the related exam questions with answers and explanations under [SBF Coastal sound signals and restricted visibility](/en/sbf-coastal-exam-questions/sound-signals-restricted-visibility/).
 
 ## Sound signals on inland waters
 
@@ -76,6 +76,8 @@ On the inland waterways, the domain of the **[SBF Inland](/en/sbf-inland/)**, th
 | ● ● ● ● ● | I **cannot be overtaken** |
 | at least 6 very short blasts | **Risk of collision** |
 | ● ▬ ● ▬ … (short, prolonged, …) | **Stay-away signal** (e.g. for escaping hazardous substances) |
+
+To see how these signals are tested in the inland exam, go through the [SBF Inland questions on sound and distress signals](/en/sbf-inland-exam-questions/sound-and-distress-signals/).
 
 ## The most common mix-up traps
 
