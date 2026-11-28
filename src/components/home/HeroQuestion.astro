@@ -151,9 +151,13 @@ const items = HERO_QUESTIONS.map((item, i) => {
   .hhq-scroll[data-above] { --fade-top: calc(var(--u) * 22); }
   .hhq-scroll[data-more] { --fade-end: calc(var(--u) * 30); }
 
+  /* Lesetext im Screen nie unter 13 px: Im Handy mit Rahmen ist --u kleiner
+     als 1 px (Screen schmaler als 272 px), reine Skalierung ergäbe dort rund
+     11 px. Der Untergrenzwert bricht die Bild-Skalierung bewusst nur für Text;
+     .hhq-scroll scrollt, wenn es dadurch eng wird. */
   .hhq-source {
     margin: 0;
-    font-size: calc(var(--u) * 11.5);
+    font-size: max(13px, calc(var(--u) * 11.5));
     font-weight: 500;
     line-height: 1.3;
     color: var(--h-muted);
@@ -203,7 +207,7 @@ const items = HERO_QUESTIONS.map((item, i) => {
     background: var(--h-card);
     color: var(--h-text);
     font: inherit;
-    font-size: calc(var(--u) * 13);
+    font-size: max(13px, calc(var(--u) * 13));
     line-height: 1.35;
     text-align: left;
     cursor: pointer;
@@ -244,7 +248,7 @@ const items = HERO_QUESTIONS.map((item, i) => {
 
   .hhq-hint {
     margin: 0;
-    font-size: calc(var(--u) * 11.5);
+    font-size: max(13px, calc(var(--u) * 11.5));
     line-height: 1.4;
     color: var(--h-muted);
   }
@@ -282,7 +286,7 @@ const items = HERO_QUESTIONS.map((item, i) => {
   .hhq-item[data-state='right'] .hhq-verdict-mark { background: var(--h-stbd); }
   .hhq-expl {
     margin: 0;
-    font-size: calc(var(--u) * 12.5);
+    font-size: max(13px, calc(var(--u) * 12.5));
     line-height: 1.5;
     color: var(--h-text);
   }
@@ -293,7 +297,7 @@ const items = HERO_QUESTIONS.map((item, i) => {
     align-items: center;
     gap: calc(var(--u) * 5);
     margin-bottom: calc(var(--u) * 5);
-    font-size: calc(var(--u) * 11);
+    font-size: max(13px, calc(var(--u) * 11));
     font-weight: 500;
     line-height: 1.3;
     color: var(--h-beacon-ink);
@@ -305,7 +309,7 @@ const items = HERO_QUESTIONS.map((item, i) => {
     border: 1px solid color-mix(in srgb, var(--h-beacon) 55%, transparent);
     border-radius: calc(var(--u) * 10);
     background: var(--h-beacon-wash);
-    font-size: calc(var(--u) * 12.5);
+    font-size: max(13px, calc(var(--u) * 12.5));
     font-style: italic;
     line-height: 1.45;
     color: var(--h-text);
@@ -329,7 +333,7 @@ const items = HERO_QUESTIONS.map((item, i) => {
     min-height: 44px;
     padding: 0 calc(var(--u) * 6);
     color: var(--h-blue-ink);
-    font-size: calc(var(--u) * 12.5);
+    font-size: max(13px, calc(var(--u) * 12.5));
     font-weight: 600;
     text-decoration: underline;
     text-decoration-thickness: 1.5px;

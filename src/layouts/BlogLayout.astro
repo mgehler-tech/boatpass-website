@@ -2,7 +2,7 @@
 import BaseLayout from './BaseLayout.astro';
 import BlogInlineCta from '../components/BlogInlineCta.astro';
 import type { CollectionEntry } from 'astro:content';
-import { getCollection } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 
 interface Props {
   post: CollectionEntry<'blog'>;
@@ -13,6 +13,17 @@ const { post, lang } = Astro.props;
 const { title, seoTitle, description, date, updated, readingTime, tags, author = 'Marius Gehler', image, imageAlt, altSlug } = post.data;
 // <title> nutzt die Kurzform (falls gesetzt), H1 und Schema behalten den vollen Titel.
 const metaTitle = seoTitle ?? title;
+
+// Inhaltsverzeichnis aus den H2 des Artikels, zur Build-Zeit: render() liefert die
+// Überschriften samt der Slugs, die Astro auch als id an die <h2> schreibt – Links
+// und Anker stimmen damit garantiert überein, ohne Client-Skript fürs Aufbauen.
+// (Die [slug]-Seiten rendern den Inhalt selbst; der Layout-Aufruf nutzt dasselbe
+// gecachte Render-Ergebnis.) Unter 4 Abschnitten lohnt kein Verzeichnis.
+const { headings } = await render(post);
+const tocItems = headings.filter((h) => h.depth === 2);
+const showToc = tocItems.length >= 4;
+const tocLabel = lang === 'de' ? 'Inhalt' : 'Contents';
+const tocCount = lang === 'de' ? `${tocItems.length} Abschnitte` : `${tocItems.length} sections`;
 
 // Verwandte Artikel: gleiche Sprache. Gewichtet nach gemeinsamen Tags, dann nach
 // thematischer Titel-/Slug-Überschneidung, zuletzt nach Datum. Max. 3.
@@ -242,9 +253,39 @@ const breadcrumbSchema = {
         style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:16px; margin-bottom:40px;" />
     )}
 
+    <!-- Inhaltsverzeichnis unter 1200px: eingeklappt nach dem Artikelkopf, damit
+         es auf dem Handy nicht den Einstieg in den Text verdrängt. Ab 1200px
+         übernimmt die mitlaufende Spalte rechts (.toc-rail) – per CSS jeweils nur
+         eines sichtbar, so gibt es auch für Screenreader nur ein Verzeichnis. -->
+    {showToc && (
+      <details class="toc-inline">
+        <summary>
+          <span class="toc-inline-label">{tocLabel}</span>
+          <span class="toc-inline-count">{tocCount}</span>
+        </summary>
+        <nav aria-label={tocLabel}>
+          <ol class="toc-list">
+            {tocItems.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+          </ol>
+        </nav>
+      </details>
+    )}
+
     <!-- Content -->
-    <div class="article-body">
-      <slot />
+    <div class="article-main">
+      <div class="article-body">
+        <slot />
+      </div>
+      {showToc && (
+        <nav class="toc-rail" aria-labelledby="toc-rail-title">
+          <div class="toc-rail-inner">
+            <p class="toc-rail-title" id="toc-rail-title">{tocLabel}</p>
+            <ol class="toc-list">
+              {tocItems.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+            </ol>
+          </div>
+        </nav>
+      )}
     </div>
 
     <BlogInlineCta lang={lang} />
@@ -323,6 +364,37 @@ const breadcrumbSchema = {
   </article>
 </BaseLayout>
 
+<script>
+  /* Aktiven Abschnitt in der mitlaufenden Spalte markieren. Kein scroll-Listener:
+     Der IntersectionObserver meldet nur, wenn eine H2 die Lese-Linie (120px unter
+     dem oberen Rand, knapp unter dem ~65px hohen Header) kreuzt; erst dann wird
+     einmal gemessen. Markiert per aria-current, damit es auch vorgelesen wird.
+     Bewusst nicht in {showToc && …}: Skripte in Ausdrücken verarbeitet Astro nicht
+     zuverlässig (TS/Bundling). Ohne .toc-rail tut das Skript schlicht nichts. */
+  const rail = document.querySelector('.toc-rail');
+  if (rail && 'IntersectionObserver' in window) {
+    const LINE = 120;
+    const links = Array.from(rail.querySelectorAll<HTMLAnchorElement>('a[href^="#"]'));
+    const pairs = links
+      .map((link) => ({ link, heading: document.getElementById(decodeURIComponent(link.hash.slice(1))) }))
+      .filter((p): p is { link: HTMLAnchorElement; heading: HTMLElement } => p.heading !== null);
+    let current: HTMLAnchorElement | null = null;
+    const update = () => {
+      let active: HTMLAnchorElement | null = null;
+      for (const { link, heading } of pairs) {
+        if (heading.getBoundingClientRect().top <= LINE) active = link;
+        else break;
+      }
+      if (active === current) return;
+      current?.removeAttribute('aria-current');
+      active?.setAttribute('aria-current', 'true');
+      current = active;
+    };
+    const io = new IntersectionObserver(update, { rootMargin: `-${LINE}px 0px 0px 0px` });
+    pairs.forEach(({ heading }) => io.observe(heading));
+  }
+</script>
+
 <style is:global>
   .article-body {
     font-size: 17px;
@@ -344,12 +416,106 @@ const breadcrumbSchema = {
     min-height: 44px;
   }
 
+  /* ── Inhaltsverzeichnis ─────────────────────────────────────────────
+     Farben über --h-*-Tokens (brand.css), Dark Mode damit automatisch. */
+  .toc-list { margin: 0; padding: 0; list-style: none; }
+  .toc-list a {
+    display: block;
+    padding: 7px 12px;
+    border-radius: var(--h-r-sm);
+    font-size: 14.5px;
+    line-height: 1.4;
+    color: var(--h-text);
+    text-decoration: none;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+  .toc-list a:hover { background: var(--h-blue-wash); color: var(--h-ink); }
+  .toc-list a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 1px; }
+
+  .toc-inline {
+    margin: 0 0 32px;
+    background: var(--h-card);
+    border-radius: var(--h-r);
+  }
+  .toc-inline summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 0 18px;
+    cursor: pointer;
+    list-style: none;
+    border-radius: var(--h-r);
+  }
+  .toc-inline summary::-webkit-details-marker { display: none; }
+  /* Eigener Pfeil statt Standard-Dreieck; dreht beim Aufklappen */
+  .toc-inline summary::after {
+    content: '';
+    width: 8px;
+    height: 8px;
+    margin-left: auto;
+    border-right: 2px solid var(--h-muted);
+    border-bottom: 2px solid var(--h-muted);
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.2s ease;
+  }
+  .toc-inline[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+  .toc-inline summary:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
+  .toc-inline-label { font-size: 15px; font-weight: 800; color: var(--h-ink); }
+  .toc-inline-count { font-size: 13.5px; color: var(--h-muted); }
+  .toc-inline .toc-list { padding: 0 6px 12px; }
+
+  /* Ab 1200px ist neben der zentrierten 672px-Textspalte genug Platz: Das
+     Verzeichnis sitzt absolut rechts neben dem Artikeltext und läuft darin
+     sticky mit (die Rail ist so hoch wie der Artikeltext, endet also vor FAQ
+     und Autorenbox). Breite = halber freier Rand minus Luft, max. 240px. */
+  .article-main { position: relative; }
+  .toc-rail { display: none; }
+  @media (min-width: 1200px) {
+    .toc-inline { display: none; }
+    .toc-rail {
+      display: block;
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: calc(100% + 40px);
+      width: min(240px, calc((100vw - 100%) / 2 - 64px));
+    }
+    .toc-rail-inner {
+      position: sticky;
+      top: 96px;
+      max-height: calc(100vh - 128px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+    }
+    .toc-rail-title {
+      margin: 0 0 8px;
+      padding: 0 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--h-muted);
+    }
+    .toc-rail .toc-list a { font-size: 13.5px; padding: 6px 12px; color: var(--h-muted); }
+    .toc-rail .toc-list a:hover { color: var(--h-ink); }
+    .toc-rail .toc-list a[aria-current] {
+      background: var(--h-blue-wash);
+      color: var(--h-blue-ink);
+      font-weight: 650;
+    }
+  }
+
   /* Paragraphs */
   .article-body p {
     margin-bottom: 1.4em;
   }
 
-  /* Headings */
+  /* Headings
+     scroll-margin-top: Sprungziele aus dem Inhaltsverzeichnis (und geteilte
+     #-Links) landen unterhalb des fixierten ~65px-Headers statt darunter. */
+  .article-body h2,
+  .article-body h3 { scroll-margin-top: 88px; }
   .article-body h2 {
     font-size: 1.45em;
     font-weight: 900;

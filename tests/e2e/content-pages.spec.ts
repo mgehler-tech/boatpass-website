@@ -114,11 +114,28 @@ test.describe('Navigationsaufgaben-Hub', () => {
 });
 
 test.describe('Schein-Finder', () => {
-  test('DE: schmale Spalte, Konfigurator bedienbar bis zum Ergebnis, Tabelle mit Zeilenköpfen', async ({ page }) => {
-    await expectMigrated(page, '/tools/welcher-bootsfuehrerschein/', { h1: /Bootsführerschein/, facts: 0, cta: false, variant: 'narrow' });
+  // Seit dem UX-Audit 2026-11-28 nutzt der Finder die breite Spalte: Am Desktop steht
+  // neben der Finder-Karte eine Begleitspalte („So entscheidet der Finder“) statt einer
+  // leeren rechten Hälfte. Lesebreite bleibt geschützt: Karte und Abschnitte darunter
+  // (Tabelle, FAQ, Links) bleiben ≤ 760 px wie zuvor in der schmalen Variante.
+  test('DE: Finder mit Begleitspalte am Desktop, Lesebreite 760 px, Konfigurator bedienbar bis zum Ergebnis, Tabelle mit Zeilenköpfen', async ({ page }) => {
+    await expectMigrated(page, '/tools/welcher-bootsfuehrerschein/', { h1: /Bootsführerschein/, facts: 0, cta: false, variant: 'wide' });
     await page.setViewportSize({ width: 1440, height: 900 });
-    const col = (await page.locator('.pg-layout--narrow .pg-main').boundingBox())!;
-    expect(col.width).toBeLessThanOrEqual(760);
+    const card = (await page.locator('.cfg-stage #cfg').boundingBox())!;
+    const guide = page.locator('.cfg-stage .cfg-guide');
+    await expect(guide).toBeVisible();
+    await expect(guide.locator('ol > li')).toHaveCount(3);
+    const side = (await guide.boundingBox())!;
+    expect(card.width).toBeLessThanOrEqual(760);
+    expect(card.width).toBeGreaterThan(600);
+    expect(side.x).toBeGreaterThanOrEqual(card.x + card.width);
+    expect(Math.abs(side.y - card.y)).toBeLessThanOrEqual(1);
+    for (const sec of await page.locator('.pg-main > .pg-section').all()) {
+      expect((await sec.boundingBox())!.width).toBeLessThanOrEqual(760);
+    }
+    // Der Link der Begleitspalte führt zur Tabelle.
+    await expect(guide.locator('a[href="#entscheidungshilfe"]')).toHaveCount(1);
+    await expect(page.locator('section#entscheidungshilfe .pg-table')).toHaveCount(1);
     await expect(page.locator('#cfg .cfg-opt').first()).toBeVisible();
     // Durchklicken wie in conversion-journeys; danach darf das Ergebnis weder Pfeile noch Inline-Farben tragen.
     await page.locator('.cfg-opt', { hasText: 'Küste (Nord- & Ostsee)' }).click();
@@ -130,8 +147,26 @@ test.describe('Schein-Finder', () => {
     expect(await page.locator('.pg-table table tbody th[scope="row"]').count()).toBeGreaterThanOrEqual(4);
   });
   test('EN parity', async ({ page }) => {
-    await expectMigrated(page, '/en/tools/which-boating-license/', { h1: /licen/i, facts: 0, cta: false, variant: 'narrow' });
+    await expectMigrated(page, '/en/tools/which-boating-license/', { h1: /licen/i, facts: 0, cta: false, variant: 'wide' });
     await expect(page.locator('#cfg .cfg-opt').first()).toBeVisible();
+    await page.setViewportSize({ width: 1440, height: 900 });
+    const guide = page.locator('.cfg-stage .cfg-guide');
+    await expect(guide).toBeVisible();
+    await expect(guide.locator('ol > li')).toHaveCount(3);
+    await expect(guide.locator('a[href="#decision-guide"]')).toHaveCount(1);
+    await expect(page.locator('section#decision-guide .pg-table')).toHaveCount(1);
+  });
+  test('Mobil (375 px): Finder zuerst, keine Begleitspalte, Ergebnis ersetzt die Karte', async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.goto('/tools/welcher-bootsfuehrerschein/');
+    await expect(page.locator('.cfg-guide')).toBeHidden();
+    await expect(page.locator('#cfg .cfg-opt').first()).toBeVisible();
+    await page.locator('.cfg-opt', { hasText: 'Binnengewässer' }).click();
+    await page.locator('.cfg-opt', { hasText: 'Verbrenner über 15 PS' }).click();
+    await page.locator('.cfg-opt', { hasText: 'Nein' }).click();
+    await expect(page.locator('#cfg-result')).toBeVisible();
+    await expect(page.locator('#cfg')).toBeHidden();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
   });
 });
 

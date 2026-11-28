@@ -28,13 +28,12 @@ const motion =
 
 let lenis: Lenis | null = null;
 
-/* ── Lernweg: aktive Etappe, Screen-Wechsel, Kurslinie ───────────────── */
+/* ── Lernweg: aktive Etappe, Screen-Wechsel ──────────────────────────── */
 function initJourney() {
   const grid = document.querySelector<HTMLElement>('[data-journey]');
   if (!grid) return;
   const steps = Array.from(grid.querySelectorAll<HTMLElement>('[data-journey-step]'));
   const screens = Array.from(grid.querySelectorAll<HTMLElement>('[data-journey-screen]'));
-  const fill = grid.querySelector<HTMLElement>('[data-journey-fill]');
   if (!steps.length) return;
 
   const chips = Array.from(grid.querySelectorAll<HTMLButtonElement>('[data-journey-chip]'));
@@ -122,9 +121,6 @@ function initJourney() {
 
     preload((id) => id.startsWith(`${i}-`));
     show(i, selected[i]);
-
-    // Ohne Scrub zeigt die Linie den Stand der aktiven Etappe.
-    if (!motion && fill) fill.style.setProperty('--hj-progress', String(i / (steps.length - 1)));
   };
 
   chips.forEach((chip) => {
@@ -157,23 +153,6 @@ function initJourney() {
   );
   steps.forEach((s) => io.observe(s));
   activate(0);
-
-  if (motion && fill) {
-    gsap.fromTo(
-      fill,
-      { scaleY: 0 },
-      {
-        scaleY: 1,
-        ease: 'none',
-        scrollTrigger: {
-          trigger: grid.querySelector('.hj-track') ?? grid,
-          start: 'top 55%',
-          end: 'bottom 55%',
-          scrub: 0.5,
-        },
-      },
-    );
-  }
 }
 
 /* ── Einblenden beim Scrollen ─────────────────────────────────────────────
