@@ -2,7 +2,7 @@ name: GSC Feedback Loop (Search-Console-Analyse)
 
 on:
   schedule:
-    - cron: '30 5 * * 1'  # Mo 06:30/07:30 DE – vor dem SEO Autopilot (Mo 07:00 UTC)
+    - cron: '30 5 * * 4'  # Do 06:30/07:30 DE – vor der Routine „GSC-Umsetzung“ (Do 08:00 DE)
   workflow_dispatch:       # auch manuell auslösbar
 
 jobs:
@@ -32,6 +32,11 @@ jobs:
       - name: Findings erzeugen
         run: node scripts/analyze-gsc-data.mjs
 
+      # Datendateien für den Reiter „Website“ im Dashboard „Finanzen & Marketing“.
+      # Hochladen übernimmt die Routine „GSC-Umsetzung“ (docs/seo-automation/routine-gsc-umsetzung.md).
+      - name: Dashboard-Daten erzeugen
+        run: node scripts/gsc-dashboard-data.mjs
+
       # Rohreport (~200 KB) NICHT ins Repo committen – als Artefakt anhängen, 90 Tage.
       - name: Rohreport als Artefakt
         uses: actions/upload-artifact@v4
@@ -42,13 +47,14 @@ jobs:
 
       - name: Findings committen (nur bei Änderung)
         run: |
-          if git diff --quiet -- docs/seo-automation/gsc-findings.md; then
-            echo "Keine Änderung an gsc-findings.md."
+          PATHS="docs/seo-automation/gsc-findings.md docs/seo-automation/dashboard"
+          if [ -z "$(git status --porcelain -- $PATHS)" ]; then
+            echo "Keine Änderung an Findings oder Dashboard-Daten."
             exit 0
           fi
           git config user.name 'GSC Feedback Loop'
           git config user.email 'actions@github.com'
-          git add docs/seo-automation/gsc-findings.md
+          git add $PATHS
           git commit -m "chore(gsc): Findings-Update $(date +%Y-%m-%d)"
           git push
 
