@@ -81,6 +81,8 @@ const groups: { key: 'sbf' | 'funk'; title: string; note?: string; rows: Row[]; 
     bundle: { name: h.funkBundleName, sub: h.funkBundleTagline, questions: sum(p.catalog3Questions, p.srcQuestions, p.lrcQuestions), product: 'bundleFunk', parts: ['ubi', 'src', 'lrc'], badge: p.bundleLabel, choose: p.bundleChoose },
   },
 ];
+// Der Preishinweis gilt für alle Preise und steht am Ende der letzten Gruppe.
+const lastGroup = groups[groups.length - 1].key;
 ---
 
 <section id="pricing" class="hp h-section" aria-labelledby="hp-title">
@@ -162,14 +164,17 @@ const groups: { key: 'sbf' | 'funk'; title: string; note?: string; rows: Row[]; 
             </a>
             <p class="hp-bundle-note">{p.bundleNote}</p>
           </aside>
+          {/* Preishinweis je Store (PAngV), Text passend zum Gerät. Direkt am
+              Ende der Preisliste statt unter dem ganzen Block: Am Desktop steht
+              er unter den Zeilen, am Handy nach der letzten Karte. */}
+          {group.key === lastGroup && (
+            <p class="hp-price-note" data-reveal>
+              <span class="pp-android">{priceNote('android', lang)}</span><span class="pp-ios">{priceNote('ios', lang)}</span>
+            </p>
+          )}
         </div>
       </div>
     ))}
-
-    <!-- Preishinweis je Store (PAngV) – Text passend zum Gerät -->
-    <p class="hp-price-note" data-reveal>
-      <span class="pp-android">{priceNote('android', lang)}</span><span class="pp-ios">{priceNote('ios', lang)}</span>
-    </p>
 
     <a class="hp-finder" href={finderUrl} data-reveal>
       <span class="hp-finder-text">
@@ -306,13 +311,26 @@ const groups: { key: 'sbf' | 'funk'; title: string; note?: string; rows: Row[]; 
   }
   .hp-bundle-save { margin: 6px 0 0; font-family: var(--h-sans); font-size: 13px; color: var(--h-blue-ink); }
   .hp-bundle-cta { margin-top: 20px; }
-  .hp-bundle-note { margin: 12px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--h-muted); }
+  .hp-bundle-note { margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: var(--h-muted); }
+  /* Preishinweis: mindestens 13 px in --h-muted (6:1 auf Papier), weil
+     Ehrlichkeit bei Preisen ein Grundsatz ist (PRODUCT.md) und kein
+     Kleingedrucktes sein soll. */
   .hp-price-note {
-    max-width: 80ch;
-    margin: 20px 0 0;
-    font-size: 12.5px;
-    line-height: 1.6;
+    max-width: 72ch;
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.55;
     color: var(--h-muted);
+  }
+  @media (min-width: 1024px) {
+    /* Zeilen und Hinweis links untereinander, die Karte rechts über beide
+       Reihen. Die zweite Reihe ist flexibel: Ist die Karte höher als die
+       Zeilen, wächst nur diese Reihe, und der Hinweis bleibt direkt unter
+       der letzten Zeile statt unter der Karte. */
+    .hp-group-body:has(> .hp-price-note) { grid-template-rows: auto 1fr; }
+    .hp-group-body:has(> .hp-price-note) > .hp-rows { grid-column: 1; grid-row: 1; }
+    .hp-group-body:has(> .hp-price-note) > .hp-bundle { grid-column: 2; grid-row: 1 / span 2; }
+    .hp-group-body > .hp-price-note { grid-column: 1; grid-row: 2; padding-top: 16px; }
   }
   /* Zeile = Link. Negativer Außenabstand plus gleich großer Innenabstand,
      damit die Hover-Fläche über den Text hinausreicht, ohne das Raster zu

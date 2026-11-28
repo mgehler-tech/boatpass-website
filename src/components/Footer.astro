@@ -144,6 +144,16 @@ const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
     font-family: var(--h-sans);
   }
   :global(html.dark) .site-footer { background: #0D1018; }
+  /* Endet der Hauptinhalt mit einer vollflächigen Fläche (markiert mit
+     data-footer-flush, z. B. der dunkle Abschluss der Startseite), setzt der
+     Footer direkt an. Sonst bliebe zwischen beiden ein Streifen in der
+     Seitenfarbe, der wie ein Darstellungsfehler wirkt. Nur der direkte
+     Nachbar von main: Steht ein CtaBanner dazwischen, bleibt der Abstand.
+     Seiten ohne solchen Abschluss behalten ihren Atemraum. */
+  :global(main:has([data-footer-flush])) + .site-footer {
+    margin-top: 0;
+    border-top: 0;
+  }
 
   /* ── Badges + Bewertung ── */
   .footer-store {

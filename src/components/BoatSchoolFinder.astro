@@ -82,15 +82,15 @@ const t = {
 }[lang];
 ---
 
-<section class="boat-school-finder" style="margin-bottom:48px;">
-  <h2 class="content-section-title" style="margin-bottom:16px;">{t.title}</h2>
-  <p style="font-size:16px; color:#4B5563; line-height:1.75; margin-bottom:20px;">{t.intro}</p>
+<section class="boat-school-finder">
+  <h2 class="content-section-title bsf-title">{t.title}</h2>
+  <p class="bsf-intro">{t.intro}</p>
 
   <div class="bsf-grid">
     {cities.map(city => (
       <a href={cityUrl(city)} {...(isExternal(city) ? { target: '_blank', rel: 'noopener noreferrer' } : {})} class="bsf-card" title={`${t.open}: ${city.name}`}>
         <span class="bsf-icon">
-          <Icon name="mapPin" size={18} stroke="#3366FF" strokeWidth={1.75} />
+          <Icon name="mapPin" size={18} strokeWidth={1.75} />
         </span>
         <span class="bsf-name">{city.name}</span>
         <span class="bsf-arrow" aria-hidden="true">
@@ -101,21 +101,29 @@ const t = {
   </div>
 
   <div class="bsf-note">
-    <span style="flex-shrink:0; margin-top:1px;"><Icon name="lifebuoy" size={20} stroke="#3366FF" strokeWidth={1.75} /></span>
+    <span class="bsf-note-icon"><Icon name="lifebuoy" size={20} strokeWidth={1.75} /></span>
     <p class="bsf-note-text">{t.note}</p>
   </div>
 </section>
 
 <style>
+  /* Farben über die --h-*-Tokens aus brand.css: Hell- und Dunkelmodus kommen
+     damit von selbst, die früheren html.dark-Overrides mit !important entfallen.
+     Die Icons erben currentColor statt fest #3366FF. */
+  .boat-school-finder { margin-bottom: 48px; }
+  .bsf-title { margin-bottom: 16px; }
+  .bsf-intro {
+    font-size: 16px;
+    color: var(--h-text);
+    line-height: 1.75;
+    margin-bottom: 20px;
+  }
+
   .bsf-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    /* 16px-Gutter auf dem 8px-Raster – bringt die Städte-Kacheln auf dieselbe
-       Rhythmik wie alle benachbarten Karten-Grids der Pillar-Seiten (SBF Binnen/
-       See, in die dieser Finder eingebettet ist), die durchgängig gap:16px nutzen.
-       Der bisherige 10px-Wert lag neben dem Raster und ließ die Kacheln auf ein und
-       derselben Seite enger stehen als die übrigen Karten – ein sichtbarer Bruch im
-       Abstands-Rhythmus. Reiner Layout-Feinschliff, keine Farb-/Markenänderung. */
+    /* 16px-Gutter auf dem 8px-Raster – dieselbe Rhythmik wie die benachbarten
+       Karten-Grids der Pillar-Seiten (SBF Binnen/See), die gap:16px nutzen. */
     gap: 16px;
     margin-bottom: 18px;
   }
@@ -124,25 +132,29 @@ const t = {
     display: flex;
     align-items: center;
     gap: 10px;
-    background: white;
-    border: 1px solid rgba(51, 102, 255, 0.10);
+    background: var(--h-card);
+    border: 1px solid var(--h-line);
     border-radius: 14px;
     padding: 14px 16px;
     text-decoration: none;
-    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+    transition: border-color 0.15s ease, transform 0.15s ease;
     min-height: 44px;
   }
   .bsf-card:hover {
-    border-color: rgba(51, 102, 255, 0.30);
-    box-shadow: 0 4px 16px rgba(51, 102, 255, 0.10);
+    border-color: var(--h-line-2);
     transform: translateY(-1px);
+  }
+  .bsf-card:focus-visible {
+    outline: 3px solid var(--h-blue);
+    outline-offset: 2px;
   }
 
   .bsf-icon {
     width: 32px;
     height: 32px;
     border-radius: 9px;
-    background: rgba(51, 102, 255, 0.08);
+    background: var(--h-blue-wash);
+    color: var(--h-blue-ink);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -153,55 +165,43 @@ const t = {
     flex: 1;
     font-size: 14px;
     font-weight: 700;
-    color: #1A1F36;
+    color: var(--h-ink);
   }
 
   .bsf-arrow {
-    color:#656B78;
+    color: var(--h-muted);
     flex-shrink: 0;
     transition: color 0.15s ease, transform 0.15s ease;
   }
   .bsf-card:hover .bsf-arrow {
-    color: #3366FF;
+    color: var(--h-blue-ink);
     transform: translateX(2px);
   }
 
+  /* Hinweis als ruhige, flache Fläche (--h-paper-2) statt Hellblau-Verlauf. */
   .bsf-note {
     display: flex;
     align-items: flex-start;
     gap: 14px;
-    background: linear-gradient(160deg, #F4F7FE 0%, #EAF0FC 100%);
-    border: 1px solid rgba(51, 102, 255, 0.16);
-    border-radius: 16px;
+    background: var(--h-paper-2);
+    border: 1px solid var(--h-line);
+    border-radius: var(--h-r);
     padding: 20px 24px;
   }
+  .bsf-note-icon {
+    flex-shrink: 0;
+    margin-top: 1px;
+    color: var(--h-blue-ink);
+  }
+  .bsf-note-icon :global(svg) { display: block; }
   .bsf-note-text {
     font-size: 14px;
-    color: #4B5563;
+    color: var(--h-text);
     line-height: 1.65;
     margin: 0;
   }
 
-  /* Dark mode */
-  html.dark .bsf-card {
-    background: #181E2E !important;
-    border-color: rgba(90, 120, 255, 0.12) !important;
+  @media (prefers-reduced-motion: reduce) {
+    .bsf-card, .bsf-arrow { transition: none; }
   }
-  html.dark .bsf-card:hover {
-    border-color: rgba(90, 120, 255, 0.30) !important;
-    box-shadow: 0 4px 16px rgba(90, 120, 255, 0.10) !important;
-  }
-  html.dark .bsf-name { color: #E2E8F0 !important; }
-  html.dark .bsf-arrow { color: #656B78 !important; }
-  html.dark .bsf-card:hover .bsf-arrow { color: #5A78FF !important; }
-  html.dark .bsf-icon {
-    background: rgba(90, 120, 255, 0.14) !important;
-  }
-  html.dark .bsf-note {
-    background: rgba(90, 120, 255, 0.07) !important;
-    border-color: rgba(90, 120, 255, 0.18) !important;
-  }
-  html.dark .bsf-note-text { color: #94A3B8 !important; }
-  html.dark .boat-school-finder h2 { color: #E2E8F0 !important; }
-  html.dark .boat-school-finder > p { color: #94A3B8 !important; }
 </style>

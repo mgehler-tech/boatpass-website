@@ -116,7 +116,8 @@ const howToSchema = {
   <script is:inline type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <script is:inline type="application/ld+json" set:html={JSON.stringify(howToSchema)} />
 
-  <!-- Seitenkopf und schmale Spalte (Spec Runde 3, 3.1) -->
+  <!-- Seitenkopf; Spalte „wide“, damit der Finder am Desktop eine Begleitspalte bekommt.
+       Tabelle, FAQ und Links bleiben auf 760 px Lesebreite (s. .cfg-stage ~ .pg-section). -->
   <PageHead
     lang="de"
     eyebrow="Kostenloser Finder"
@@ -125,28 +126,62 @@ const howToSchema = {
     Welchen Bootsführerschein<br />brauche ich?
   </PageHead>
 
-  <PageLayout variant="narrow">
+  <PageLayout variant="wide">
 
-    <!-- Interaktiver Konfigurator -->
-    <div id="cfg" class="cfg-card">
-      <div class="cfg-head">
-        <div id="cfg-progress" class="cfg-progress"></div>
-        <div id="cfg-progress-bar" class="cfg-progress-bar"><span></span></div>
+    <div class="cfg-stage">
+      <!-- Interaktiver Konfigurator -->
+      <div id="cfg" class="cfg-card">
+        <div class="cfg-head">
+          <div id="cfg-progress" class="cfg-progress"></div>
+          <div id="cfg-progress-bar" class="cfg-progress-bar"><span></span></div>
+        </div>
+        <div id="cfg-question" class="cfg-question" tabindex="-1" aria-live="polite"></div>
+        <div id="cfg-options" class="cfg-options"></div>
+        <div id="cfg-back" class="cfg-back">
+          <button type="button" id="cfg-back-btn" class="cfg-back-btn">
+            <span class="cfg-back-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8.25 4.5 7.5 7.5-7.5 7.5"/></svg></span> Zurück
+          </button>
+        </div>
       </div>
-      <div id="cfg-question" class="cfg-question" tabindex="-1" aria-live="polite"></div>
-      <div id="cfg-options" class="cfg-options"></div>
-      <div id="cfg-back" class="cfg-back">
-        <button type="button" id="cfg-back-btn" class="cfg-back-btn">
-          <span class="cfg-back-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8.25 4.5 7.5 7.5-7.5 7.5"/></svg></span> Zurück
-        </button>
-      </div>
+
+      <!-- Ergebnis -->
+      <div id="cfg-result" style="display:none;" tabindex="-1"></div>
+
+      <!-- Begleitspalte ab 1024 px: erklärt die drei Kriterien in der Reihenfolge
+           der Fragen und füllt die sonst leere rechte Hälfte. Am Handy aus – dort
+           nennt der Seitenkopf die drei Fragen bereits, der Finder bleibt oben. -->
+      <aside class="cfg-guide" aria-labelledby="cfg-guide-title">
+        <h2 id="cfg-guide-title" class="cfg-guide-title">So entscheidet der Finder</h2>
+        <p class="cfg-guide-lede">Drei Angaben genügen. Daraus ergibt sich, welcher Schein und welches Funkzeugnis zu deinem Vorhaben passen.</p>
+        <ol class="cfg-guide-list">
+          <li>
+            <span class="cfg-guide-num" aria-hidden="true">1</span>
+            <div>
+              <h3 class="cfg-guide-k">Revier</h3>
+              <p class="cfg-guide-v">Binnengewässer, Küste oder beides entscheidet zwischen SBF Binnen, SBF See oder beiden Scheinen. Auf dem Bodensee gilt ein eigenes Patent.</p>
+            </div>
+          </li>
+          <li>
+            <span class="cfg-guide-num" aria-hidden="true">2</span>
+            <div>
+              <h3 class="cfg-guide-k">Motorleistung</h3>
+              <p class="cfg-guide-v">Pflicht ist der Schein über 15 PS beim Verbrenner und über 7,5 kW beim Elektroantrieb. Segelboote ohne Motor brauchen keinen SBF.</p>
+            </div>
+          </li>
+          <li>
+            <span class="cfg-guide-num" aria-hidden="true">3</span>
+            <div>
+              <h3 class="cfg-guide-k">Funk</h3>
+              <p class="cfg-guide-v">Wer eine Funkanlage bedient, braucht ein Zeugnis: UBI auf Binnengewässern, SRC an der Küste, LRC weltweit.</p>
+            </div>
+          </li>
+        </ol>
+        <a class="pg-link cfg-guide-link" href="#entscheidungshilfe">Alle Fälle in der Übersicht<Icon name="chevronRight" size={16} strokeWidth={2.25} class="cfg-guide-chev" /></a>
+      </aside>
     </div>
 
-    <!-- Ergebnis -->
-    <div id="cfg-result" style="display:none;" tabindex="-1"></div>
-
     <!-- Statische Entscheidungstabelle (immer sichtbar, ohne JS, KI-zitierbar) -->
-    <section class="pg-section">
+    <section class="pg-section" id="entscheidungshilfe">
       <h2 class="pg-h2">Entscheidungshilfe auf einen Blick</h2>
       <p class="pg-p">
         Welcher Bootsführerschein und welches Funkzeugnis für welches Vorhaben – die wichtigsten Fälle als Übersicht.
@@ -329,8 +364,43 @@ const howToSchema = {
     .res-bundle-icon { display:flex; color:var(--h-blue-ink); }
     .res-actions { margin-top:22px; display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
     .res-note { font-size:12.5px; color:var(--h-muted); line-height:1.6; margin-top:14px; }
-    /* Ergebnis steht an der Stelle des (dann verborgenen) Konfigurators: kein Spaltenabstand davor. */
-    .pg-main > #cfg-result { margin-top:0; }
+    /* ── Desktop-Komposition (Begleitspalte) ─────────────────────────────
+       Die Seite nutzt die breite Spalte, damit der Finder ab 1024 px eine ruhige
+       Begleitspalte bekommt statt einer leeren rechten Hälfte. Alles unter der
+       Bühne bleibt auf 760 px Lesebreite, wie bisher in der schmalen Variante. */
+    .cfg-stage ~ .pg-section { max-width:760px; }
+    .cfg-guide { display:none; }
+    @media (min-width:1024px) {
+      .cfg-stage {
+        display:grid; grid-template-columns:minmax(0,760px) clamp(280px,26vw,340px);
+        gap:clamp(32px,4vw,56px); align-items:start;
+      }
+      /* Begleitspalte fest (280–340 px), damit der Finder bei 1024 px nicht unter
+         ~600 px fällt; ab ~1280 px hat er wieder die vollen 760 px. Konfigurator
+         und Ergebnis teilen sich Zelle 1 – das Skript blendet immer nur eines von
+         beiden ein (display:none/block), das Ergebnis ersetzt also den Finder. */
+      .cfg-stage > #cfg, .cfg-stage > #cfg-result { grid-column:1; grid-row:1; }
+      .cfg-guide {
+        display:block; grid-column:2; grid-row:1;
+        padding:28px 26px; border-radius:24px; background:var(--h-paper-2);
+      }
+    }
+    .cfg-guide-title {
+      margin:0 0 8px; font-family:var(--h-display); font-stretch:84%; font-weight:700;
+      font-size:1.25rem; line-height:1.2; color:var(--h-ink);
+    }
+    .cfg-guide-lede { margin:0 0 22px; font-size:14.5px; line-height:1.6; color:var(--h-muted); }
+    .cfg-guide-list { margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:18px; }
+    .cfg-guide-list > li { display:flex; align-items:flex-start; gap:14px; }
+    /* Echte Reihenfolge (Frage 1 bis 3 im Finder), daher Ziffern statt Icons. */
+    .cfg-guide-num {
+      flex:0 0 auto; display:grid; place-items:center; width:28px; height:28px; border-radius:50%;
+      background:var(--h-card); color:var(--h-blue-ink); font:700 13px/1 var(--h-sans);
+    }
+    .cfg-guide-k { margin:3px 0 4px; font:650 15px/1.35 var(--h-sans); color:var(--h-ink); }
+    .cfg-guide-v { margin:0; font-size:14px; line-height:1.55; color:var(--h-muted); }
+    .cfg-guide-link { margin-top:18px; font-size:14.5px; }
+    .cfg-guide-chev { transform:rotate(90deg); }
     /* Sticky-Header (ca. 65 px) darf die Ergebnis-Überschrift beim Hineinscrollen nicht verdecken. */
     #cfg-result { scroll-margin-top:96px; }
   </style>

@@ -13,7 +13,9 @@ const t = useTranslations(lang);
 const playStoreUrl = PLAY_STORE_URL;
 ---
 
-<div class="max-w-6xl mx-auto px-6 mb-16">
+<!-- h-container statt max-w-6xl/px-6: Der Banner steht damit auf denselben
+     Kanten wie Seitenkopf und Inhaltsspalte der Unterseiten (1240 px, --h-gutter). -->
+<div class="h-container cta-banner-wrap">
   <div class="cta-banner-card">
     <div class="cta-banner-text">
       <h2 class="cta-banner-title">{t.ctaBanner.title}</h2>
@@ -22,7 +24,7 @@ const playStoreUrl = PLAY_STORE_URL;
     <div class="cta-banner-action">
       <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="bottom-banner" id="cta-banner-play" class="cta-banner-button">
         <svg width="10" height="12" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M1.5 1.5L8.5 6L1.5 10.5V1.5Z" fill="#3366FF" stroke="#3366FF" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M1.5 1.5L8.5 6L1.5 10.5V1.5Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
         </svg>
         <span>{t.ctaBanner.cta}</span>
       </a>
@@ -32,31 +34,28 @@ const playStoreUrl = PLAY_STORE_URL;
 </div>
 
 <style>
+  .cta-banner-wrap {
+    margin-bottom: clamp(48px, 6vw, 64px);
+  }
+
+  /* Ruhige, flache Tiefsee-Fläche statt Blauverlauf mit Glanzkugel: dieselbe
+     Sprache wie der Abschluss der Startseite (.hx.h-deep), Verläufe sind laut
+     PRODUCT.md ausdrücklich Anti-Referenz. Das Blau bleibt dem Button vorbehalten,
+     so trägt die Fläche nur den einen nächsten Schritt. */
   .cta-banner-card {
-    background: linear-gradient(135deg, #3366FF 0%, #1A44D4 100%);
-    border-radius: 28px;
+    background: var(--h-deep);
+    color: var(--h-on-deep);
+    border-radius: 24px;
     padding: 48px 56px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 32px;
-    box-shadow: 0 20px 50px rgba(51, 102, 255, 0.2);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    position: relative;
-    overflow: hidden;
   }
-  
-  /* Decorative orb */
-  .cta-banner-card::before {
-    content: '';
-    position: absolute;
-    top: -100px;
-    right: -100px;
-    width: 300px;
-    height: 300px;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(255, 255, 255, 0.12), transparent 70%);
-    pointer-events: none;
+  /* Im Dunkelmodus liegt --h-deep (#080B14) nur knapp unter dem Seitengrund;
+     eine Haarlinie hält die Kante sichtbar, ohne Schatten oder Glow. */
+  :global(html.dark) .cta-banner-card {
+    box-shadow: inset 0 0 0 1px var(--h-deep-line);
   }
 
   .cta-banner-text {
@@ -64,57 +63,65 @@ const playStoreUrl = PLAY_STORE_URL;
     max-width: 600px;
   }
 
-  /* Banner-Überschrift flüssig statt hartkodiert: skaliert sanft von 26px bis
-     32px mit (clamp), sodass der abrupte Font-Sprung am 768px-Breakpoint
-     entfällt und die Größe auch auf Tablets sauber mitwächst. Laufweite in em
-     (statt fester -1.5px), damit sie bei kleinerer Schrift proportional lockerer
-     wird – dieselbe Behandlung wie die zentralisierten Titel-Klassen. Corporate
-     Design (Weiß, Font-Weight 900) bleibt unberührt. */
+  /* Überschrift in der Display-Schrift der Startseite; flüssig von 26 bis 34 px
+     (clamp), Laufweite in em. Ohne geladenes Archivo greift Inter aus dem Stack. */
   .cta-banner-title {
-    font-size: clamp(1.625rem, 4.5vw, 2rem); /* 26px … 32px */
-    font-weight: 900;
-    letter-spacing: -0.04em;
-    color: #ffffff;
-    line-height: 1.15;
+    font-family: var(--h-display);
+    font-stretch: 84%;
+    font-size: clamp(1.625rem, 4.5vw, 2.125rem);
+    font-weight: 720;
+    letter-spacing: -0.015em;
+    color: var(--h-on-deep);
+    line-height: 1.1;
     margin-bottom: 12px;
+    text-wrap: balance;
   }
 
+  /* --h-on-deep-muted auf --h-deep: rund 8,5:1 (hell) bzw. mehr im Dunkelmodus. */
   .cta-banner-subtitle {
     font-size: 16px;
     font-weight: 500;
-    color: rgba(255, 255, 255, 0.85);
-    line-height: 1.5;
+    color: var(--h-on-deep-muted);
+    line-height: 1.55;
   }
 
   .cta-banner-action {
     flex-shrink: 0;
   }
 
+  /* Flacher Marken-Button wie .h-btn: Weiß auf --h-btn hält 4,7:1. */
   .cta-banner-button {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    background: #ffffff;
-    color: #3366FF;
+    min-height: 52px;
+    background: var(--h-btn);
+    color: #fff;
     font-size: 15px;
     font-weight: 700;
-    padding: 14px 28px;
-    border-radius: 100px;
+    padding: 0 28px;
+    border-radius: var(--h-r-pill);
     text-decoration: none;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition: background-color 0.2s ease, transform 0.35s var(--h-ease);
   }
 
   .cta-banner-button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    background: var(--h-btn-hover);
+  }
+  .cta-banner-button:active {
+    transform: translateY(1px);
+  }
+  /* Weißer Fokusring wie auf .h-deep der Startseite: Blau verschwände auf der dunklen Fläche. */
+  .cta-banner-button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
   }
 
   .cta-banner-platforms {
     margin-top: 10px;
     font-size: 13px;
     font-weight: 600;
-    color: rgba(255, 255, 255, 0.85);
+    color: var(--h-on-deep-muted);
     text-align: center;
   }
 
@@ -131,9 +138,16 @@ const playStoreUrl = PLAY_STORE_URL;
     .cta-banner-subtitle {
       font-size: 15px;
     }
+    .cta-banner-action {
+      width: 100%;
+    }
     .cta-banner-button {
       width: 100%;
       justify-content: center;
     }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cta-banner-button { transition: none; }
   }
 </style>

@@ -1,14 +1,18 @@
 ---
-// Lernweg – vier Etappen als Logbuch-Tabelle. Reihenfolge ist inhaltlich
-// begründet (starten, verstehen, messen, prüfen), deshalb nummeriert.
+// Lernweg – vier Etappen. Die Reihenfolge ist inhaltlich begründet (starten,
+// verstehen, messen, prüfen), deshalb trägt jede Etappe eine kleine, weiche
+// Nummer vor dem Titel. Bewusst ohne Fortschrittslinie und Trennlinien:
+// Harte Linien wirken technisch (PRODUCT.md, Anti-References); den Stand
+// zeigt die gefüllte Nummer der aktiven und erledigten Etappen.
 //
-// Desktop (≥1024px): links die Etappen als Zeilen mit einer Fortschrittslinie
-// in der Nummernspalte, rechts ein mitlaufendes Handy auf einer ruhigen Fläche
-// (CSS sticky), dessen Screen zur jeweils aktiven Etappe wechselt. Jede Etappe
-// hat zwei bis drei Screens; ihre Chips sind Schalter (aria-pressed) dafür.
-// Etappe 02 enthält das Quiz. Darunter: jede Etappe mit eigenem Handy. Etappen sind
-// so hoch wie ihr Inhalt (am Desktop mindestens 44vh); die Nummer steht nur
-// einmal, als Marker auf der Linie (Spec Runde 2, 5.1).
+// Desktop (≥1024px): links die Etappen, rechts ein mitlaufendes Handy auf einer
+// ruhigen Fläche (CSS sticky), dessen Screen zur jeweils aktiven Etappe wechselt.
+// Jede Etappe hat zwei bis drei Screens; ihre Chips sind Schalter (aria-pressed)
+// dafür. Etappe 2 enthält das Quiz. Etappen sind so hoch wie ihr Inhalt (am
+// Desktop mindestens 44vh, Spec Runde 2, 5.1).
+// Darunter: jede Etappe mit eigenem, kleinem Handy auf einer weichen Fläche,
+// die Chips als Liste daneben. So bleibt der Screen je Etappe sichtbar, ohne
+// dass vier große Geräte den Abschnitt bei 375 px auf rund 4.000 px strecken.
 // Die Aktivierung läuft über home-motion.ts (IntersectionObserver) und
 // funktioniert auch bei reduzierter Bewegung – dann ohne Übergänge.
 import { Image } from 'astro:assets';
@@ -76,7 +80,8 @@ const screens: { name: string; alt: string }[][] = de
 
 const steps = t.steps.items.map((item, i) => ({
   ...item,
-  num: String(i + 1).padStart(2, '0'),
+  // Schlichte Ziffer statt „01“: führende Nullen lesen sich wie ein Zähler.
+  num: String(i + 1),
   screens: screens[i].map((sc, k) => ({ ...sc, src: shot(sc.name), chip: h.journeyChips[i][k] })),
 }));
 const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
@@ -94,44 +99,49 @@ const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
 
     <div class="hj-grid" data-journey>
       <div class="hj-track">
-        <div class="hj-line" aria-hidden="true"><span class="hj-line-fill" data-journey-fill></span></div>
         <ol class="hj-steps">
           {steps.map((step, i) => (
             <li class:list={['hj-step', { 'hj-step--quiz': i === 1 }]} data-journey-step={i} data-journey-title={step.title}>
-              <span class="hj-marker h-num" aria-hidden="true">{step.num}</span>
               <div class="hj-body">
-                <h3 class="hj-title">{step.title}</h3>
+                <div class="hj-head">
+                  <span class="hj-marker h-num" aria-hidden="true">{step.num}</span>
+                  <h3 class="hj-title">{step.title}</h3>
+                </div>
                 <p class="hj-desc">{step.desc}</p>
-                <ul class="h-tags hj-chips" aria-label={chipsLabel}>
-                  {step.screens.map((sc, k) => (
-                    <li>
-                      <button
-                        type="button"
-                        class="h-tag hj-chip"
-                        aria-pressed={k === 0 ? 'true' : 'false'}
-                        data-journey-chip={`${i}-${k}`}
-                      >{sc.chip}</button>
-                    </li>
-                  ))}
-                </ul>
-                <figure class="hj-shot">
-                  <div class="h-phone hj-shot-phone">
-                    <div class="h-phone-screen">
-                      {step.screens.map((sc, k) => (
-                        <Image
-                          src={sc.src}
-                          alt={sc.alt}
-                          widths={[240, 480]}
-                          sizes="220px"
-                          quality={78}
-                          loading="lazy"
-                          class:list={['hj-inline', { 'is-active': k === 0 }]}
-                          data-journey-inline={`${i}-${k}`}
-                        />
-                      ))}
+                <!-- Unter 1024px: Chips und Handy der Etappe nebeneinander auf
+                     einer weichen Fläche; am Desktop nur die Chips. -->
+                <div class="hj-media">
+                  <ul class="h-tags hj-chips" aria-label={chipsLabel}>
+                    {step.screens.map((sc, k) => (
+                      <li>
+                        <button
+                          type="button"
+                          class="h-tag hj-chip"
+                          aria-pressed={k === 0 ? 'true' : 'false'}
+                          data-journey-chip={`${i}-${k}`}
+                        >{sc.chip}</button>
+                      </li>
+                    ))}
+                  </ul>
+                  <figure class="hj-shot">
+                    <div class="h-phone hj-shot-phone">
+                      <div class="h-phone-screen">
+                        {step.screens.map((sc, k) => (
+                          <Image
+                            src={sc.src}
+                            alt={sc.alt}
+                            widths={[240, 480]}
+                            sizes="(min-width: 640px) 188px, 136px"
+                            quality={78}
+                            loading="lazy"
+                            class:list={['hj-inline', { 'is-active': k === 0 }]}
+                            data-journey-inline={`${i}-${k}`}
+                          />
+                        ))}
+                      </div>
                     </div>
-                  </div>
-                </figure>
+                  </figure>
+                </div>
                 {i === 1 && <QuizDemo lang={lang} />}
               </div>
             </li>
@@ -177,52 +187,33 @@ const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
     margin-top: clamp(48px, 6vw, 80px);
   }
 
-  /* ── Fortschrittslinie in der Nummernspalte ── */
-  .hj-track { position: relative; padding-left: 64px; }
-  .hj-line {
-    position: absolute;
-    left: 19px;
-    top: 0;
-    bottom: 0;
-    width: 1px;
-    background: var(--h-line-2);
-  }
-  .hj-line-fill {
-    position: absolute;
-    left: -1px;
-    right: -1px;
-    top: 0;
-    bottom: 0;
-    background: var(--h-blue);
-    transform-origin: top center;
-    transform: scaleY(var(--hj-progress, 0));
-  }
-
+  /* Etappen ohne Linie und ohne Trennlinien: Abstand trennt sie. */
   .hj-steps { margin: 0; padding: 0; list-style: none; }
-  .hj-step { position: relative; padding: 28px 0 48px; border-top: 1px solid var(--h-line-2); }
+  .hj-step { position: relative; }
+  .hj-step + .hj-step { margin-top: clamp(48px, 11vw, 64px); }
 
+  .hj-head { display: flex; align-items: center; gap: 14px; }
+  /* Nummer als kleiner, weicher Kreis vor dem Titel statt als Kästchen auf
+     einer Linie. */
   .hj-marker {
-    position: absolute;
-    left: -64px;
-    top: 26px;
+    flex: none;
     display: grid;
     place-items: center;
-    width: 40px;
-    height: 32px;
-    border: 1px solid var(--h-line-2);
-    border-radius: var(--h-r-sm);
-    background: var(--h-paper);
-    color: var(--h-ink);
+    width: 30px;
+    height: 30px;
+    border-radius: var(--h-r-pill);
+    background: var(--h-blue-wash);
+    color: var(--h-blue-ink);
     font-family: var(--h-sans);
-    font-size: 13px;
-    font-weight: 500;
-    transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    transition: background-color 0.35s ease, color 0.35s ease;
   }
   .hj-step.is-done .hj-marker,
   .hj-step.is-active .hj-marker {
     /* --h-btn statt --h-blue: bleibt im Dark Mode #3366FF, Weiß darauf 4,7:1
        (auf dem aufgehellten --h-blue #5B8CFF wären es nur 3,2:1). */
-    border-color: var(--h-btn);
     background: var(--h-btn);
     color: #fff;
   }
@@ -265,20 +256,39 @@ const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
   .hj-chip:focus-visible { outline: 2px solid var(--h-blue); outline-offset: 2px; }
   html:not(.h-js) .hj-chip { pointer-events: none; }
 
-  /* Handy je Etappe (nur unter 1024px); die Chips blenden seine Screens um. */
-  .hj-shot { margin: 28px 0 0; }
-  .hj-shot-phone { --pw: 220px; }
+  /* Handy je Etappe (nur unter 1024px), die Chips blenden seine Screens um.
+     Chips links als Liste, Handy rechts (wie am Desktop) auf einer weichen
+     Fläche. Das Gerät ist bewusst klein: Nebeneinander kostet eine Etappe
+     rund 300 px Höhe statt 460 px Handy plus Chipzeile darüber. */
+  @media (max-width: 1023.98px) {
+    .hj-media {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 14px;
+      max-width: 560px;
+      padding: 14px;
+      border-radius: var(--h-r);
+      background: var(--h-paper-2);
+    }
+    .hj-media .hj-chips { flex-direction: column; flex-wrap: nowrap; gap: 8px; }
+    /* Mehrzeilige Beschriftungen bleiben lesbar: links bündig, sanft gerundet
+       statt Pille, 44 px Tippfläche. */
+    .hj-media .hj-chip {
+      width: 100%;
+      min-height: 44px;
+      padding: 8px 12px;
+      border-radius: var(--h-r-md);
+      background: var(--h-card);
+      text-align: left;
+    }
+  }
+  .hj-shot { margin: 0; }
+  .hj-shot-phone { --pw: clamp(128px, 36vw, 188px); }
   .hj-inline { opacity: 0; transition: opacity 0.4s ease; }
   .hj-inline.is-active { opacity: 1; }
-  .hj-step--quiz .hj-shot { margin-bottom: 28px; }
 
   .hj-stage { display: none; }
-
-  @media (max-width: 639px) {
-    .hj-track { padding-left: 50px; }
-    .hj-line { left: 16px; }
-    .hj-marker { left: -50px; width: 34px; height: 28px; font-size: 12px; }
-  }
 
   @media (min-width: 1024px) {
     .hj-grid {
@@ -292,6 +302,7 @@ const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
       min-height: 44vh;
       padding: 28px 0 36px;
     }
+    .hj-step + .hj-step { margin-top: 0; }
     .hj-shot { display: none; }
 
     /* Die Bühne klebt nur so hoch, wie das Gerät samt Luft ist (nicht fenster-

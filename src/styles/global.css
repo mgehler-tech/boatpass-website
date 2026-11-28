@@ -108,13 +108,12 @@ html.dark .section-eyebrow {
 }
 
 /* Sichtbare Abschnittsgrenze auf schmalen Screens. Auf dem Handy stehen alle
-   Startseiten-Abschnitte auf demselben Grund (#F0F4FA) mit weißen Karten – ohne
-   Markierung verschwimmen sie zu einem gleichförmigen Strom, und man erkennt
-   nicht, wo ein neuer Abschnitt beginnt. Eine dezente, an den Rändern
-   auslaufende Linie am Abschnittsanfang macht die Grenze klar. Der 24px-Einzug
-   trifft die horizontale Innenabstand-Kante (px-6) der Abschnitte. Ab dem
-   md-Breakpoint sorgt die großzügige py-20-Rhythmik für die Trennung – dort ist
-   die Linie überflüssig und bleibt aus. */
+   Abschnitte auf demselben Grund mit weißen Karten – ohne Markierung
+   verschwimmen sie zu einem gleichförmigen Strom. Eine dezente Haarlinie am
+   Abschnittsanfang macht die Grenze klar; der 24px-Einzug trifft die
+   Innenkante (px-6) der Abschnitte. Flach in --h-line statt an den Rändern
+   auslaufendem Verlauf (Verläufe sind laut PRODUCT.md Anti-Referenz); die
+   runden Enden nehmen der Linie die Härte. Ab md trennt die py-20-Rhythmik. */
 @media (max-width: 767px) {
   .section-band {
     position: relative;
@@ -126,21 +125,13 @@ html.dark .section-eyebrow {
     left: 24px;
     right: 24px;
     height: 1px;
-    background: linear-gradient(90deg,
-      transparent,
-      rgba(51, 102, 255, 0.18) 22%,
-      rgba(51, 102, 255, 0.18) 78%,
-      transparent);
+    border-radius: 1px;
+    background: var(--h-line);
   }
-  /* Dark Mode: Auf dem sehr dunklen Grund (#0F1117) verschwand die Linie bei
-     0.22 Deckkraft fast völlig. Helleres Blau und deutlich mehr Deckkraft
-     machen die Abschnittsgrenze klar erkennbar, ohne hart zu wirken. */
+  /* Auf dem sehr dunklen Grund verschwindet --h-line fast; die kräftigere
+     Haarlinie hält die Grenze erkennbar, ohne hart zu wirken. */
   html.dark .section-band::before {
-    background: linear-gradient(90deg,
-      transparent,
-      rgba(120, 155, 255, 0.42) 18%,
-      rgba(120, 155, 255, 0.42) 82%,
-      transparent);
+    background: var(--h-line-2);
   }
 }
 
@@ -251,11 +242,6 @@ html.dark [style*="background:rgba(51,102,255,0.06)"],
 html.dark [style*="background:rgba(51,102,255,0.08)"] {
   background: rgba(90, 120, 255, 0.10) !important;
 }
-html.dark [style*="background:linear-gradient(160deg,#F4F7FE"],
-html.dark [style*="background:linear-gradient(135deg,#F4F7FE"],
-html.dark [style*="background:linear-gradient(135deg, #F4F7FE"] {
-  background: rgba(90, 120, 255, 0.07) !important;
-}
 html.dark [style*="color:#1A1F36"] { color: #E2E8F0 !important; }
 html.dark [style*="color: #1A1F36"] { color: #E2E8F0 !important; }
 html.dark [style*="color:#4B5563"] { color: #94A3B8 !important; }
@@ -340,15 +326,6 @@ html.dark [style*="fill: #3366FF"] {
   fill: var(--color-accent-fg) !important;
 }
 
-html.dark .gradient-text {
-  background: linear-gradient(135deg, #7BACFF 0%, #B8D8FF 100%);
-  background-size: auto;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  animation: none;
-}
-
 /* Bewegung reduzieren für Nutzer mit entsprechender Systemeinstellung
    (vestibuläre Beschwerden). Neutralisiert Animationen und Transitions,
    ohne Inhalte zu verbergen – Reveal-Elemente erscheinen dann sofort. */
@@ -379,12 +356,6 @@ html.dark .gradient-text {
   100% { transform: translateX(-50%); }
 }
 
-@keyframes gradientShift {
-  0%   { background-position: 0% 50%; }
-  50%  { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
-
 @keyframes blink {
   0%, 100% { opacity: 1; }
   50%       { opacity: 0.4; }
@@ -399,19 +370,6 @@ html.dark .gradient-text {
 
 .animate-float { animation: float 6s ease-in-out infinite; }
 .animate-blink { animation: blink 2s ease-in-out infinite; }
-
-.gradient-text {
-  background: linear-gradient(135deg, #3366FF 0%, #5B8CFF 100%);
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  animation: gradientShift 4s ease infinite;
-}
-
-.gradient-bg {
-  background: linear-gradient(135deg, #1A1F36, #3366FF);
-}
 
 /* ---------------------------------------------------------------------------
    Wisch-Reihen für schmale Screens.

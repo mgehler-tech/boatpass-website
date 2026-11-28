@@ -53,9 +53,10 @@ const playStoreUrl = PLAY_STORE_URL;
     gap: 16px;
     margin: 2em 0 2.2em;
     padding: 18px 22px;
-    background: linear-gradient(135deg, rgba(51,102,255,0.06) 0%, rgba(26,68,212,0.06) 100%);
-    border: 1px solid rgba(51,102,255,0.16);
-    border-radius: 16px;
+    /* Flache Token-Fläche statt Verlauf (PRODUCT.md: keine Verläufe). --h-blue-wash
+       dreht sich unter html.dark selbst mit – keine eigene Dark-Regel nötig. */
+    background: var(--h-blue-wash);
+    border-radius: var(--h-r);
   }
   .blog-inline-cta-icon {
     flex-shrink: 0;
@@ -70,14 +71,14 @@ const playStoreUrl = PLAY_STORE_URL;
   .blog-inline-cta-title {
     font-size: 15px;
     font-weight: 800;
-    color: #1A1F36;
+    color: var(--h-ink);
     line-height: 1.3;
     margin: 0 0 3px;
   }
   .blog-inline-cta-subtitle {
     font-size: 13px;
     font-weight: 500;
-    color: #656B78;
+    color: var(--h-muted);
     line-height: 1.5;
     margin: 0;
   }
@@ -92,20 +93,22 @@ const playStoreUrl = PLAY_STORE_URL;
        jedes Blogposts blieb damit unter dem projektweiten 44px-Raster. */
     min-height: 44px;
     white-space: nowrap;
-    background: #3366FF;
-    color: white;
+    background: var(--h-btn);
+    color: #fff;
     font-size: 14px;
     font-weight: 700;
     padding: 11px 20px;
-    border-radius: 100px;
+    border-radius: var(--h-r-pill);
     text-decoration: none;
     box-shadow: 0 4px 14px rgba(51,102,255,0.25);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
   }
   .blog-inline-cta-button:hover {
+    background: var(--h-btn-hover);
     transform: translateY(-2px);
     box-shadow: 0 8px 20px rgba(51,102,255,0.32);
   }
+  .blog-inline-cta-button:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; }
 
   @media (max-width: 520px) {
     #blog-inline-cta {
@@ -119,10 +122,5 @@ const playStoreUrl = PLAY_STORE_URL;
     }
   }
 
-  html.dark #blog-inline-cta {
-    background: linear-gradient(135deg, rgba(90,120,255,0.10) 0%, rgba(90,120,255,0.05) 100%);
-    border-color: rgba(90,120,255,0.22);
-  }
-  html.dark .blog-inline-cta-title { color: #E2E8F0; }
-  html.dark .blog-inline-cta-subtitle { color: #94A3B8; }
+  /* Dark Mode: Fläche und Schrift kommen über die --h-*-Tokens (brand.css). */
 </style>

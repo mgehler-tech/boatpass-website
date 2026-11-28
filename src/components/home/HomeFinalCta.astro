@@ -26,12 +26,16 @@ const qrSvg = await QRCode.toString(`https://boatpass.de${chooserPath}`, {
 });
 ---
 
-<section class="hx h-section h-deep" aria-labelledby="hx-title">
+<!-- data-footer-flush: Der Abschnitt endet die Seite vollflächig, der Footer
+     setzt deshalb ohne eigenen Außenabstand direkt an (s. Footer.astro). -->
+<section class="hx h-section h-deep" aria-labelledby="hx-title" data-footer-flush>
   <div class="h-container">
-    <SectionHead title={t.ctaBanner.title} id="hx-title" class="hx-head" />
-
     <div class="hx-grid">
+      <!-- Titel, Text und Button als ein Block: Stünde der Titel über dem
+           Raster, zöge die QR-Karte die Spalte auf ihre Höhe und risse am
+           Desktop ein Loch von rund 150 px zwischen Titel und Text. -->
       <div class="hx-copy">
+        <SectionHead title={t.ctaBanner.title} id="hx-title" class="hx-head" />
         <p class="hx-lede" data-reveal>{t.ctaBanner.subtitle}</p>
         <div class="hx-actions" data-reveal>
           <StoreCta lang={lang} position="final" id="final-cta" />
@@ -59,15 +63,14 @@ const qrSvg = await QRCode.toString(`https://boatpass.de${chooserPath}`, {
   .hx-grid {
     display: grid;
     gap: 48px;
-    align-items: end;
-    margin-top: 28px;
+    align-items: center;
   }
   @media (min-width: 1024px) {
     .hx-grid { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 80px; }
   }
 
   .hx-lede {
-    margin: 0;
+    margin: 28px 0 0;
     max-width: 46ch;
     font-size: clamp(1.05rem, 1.3vw, 1.2rem);
     line-height: 1.6;

@@ -29,7 +29,6 @@ const t = {
 
 <section id="finder-teaser" class="section-band max-w-6xl mx-auto px-6 py-14 md:py-20">
   <a href={finderUrl} class="finder-card reveal-item" aria-label={lang === 'de' ? 'Welchen Bootsführerschein brauchst du wirklich? – Finder starten' : 'Which boating licence do you really need? – Start finder'} style="opacity:0; transform:translateY(24px); transition:opacity 0.6s ease,transform 0.6s ease;">
-    <div class="finder-orb"></div>
     <div class="finder-body">
       <div class="finder-chip">{t.chip}</div>
       <h2 class="finder-title">{t.title[0]}<br>{t.title[1]}</h2>
@@ -53,37 +52,29 @@ const t = {
 </section>
 
 <style>
+  /* Flache Karte auf Tokens (--h-*): kein Glanzkreis, kein Verlaufs-Button –
+     Verläufe sind laut PRODUCT.md Anti-Referenz. Die Tokens tragen den
+     Dunkelmodus selbst, die früheren html.dark-Overrides entfallen. */
   .finder-card {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 40px;
-    background: #ffffff;
-    border: 1px solid rgba(51, 102, 255, 0.14);
-    border-radius: 28px;
+    background: var(--h-card);
+    border: 1px solid var(--h-line);
+    border-radius: 24px;
     padding: 44px 48px;
     text-decoration: none;
     position: relative;
-    overflow: hidden;
-    box-shadow: 0 18px 44px rgba(26, 31, 54, 0.07);
-    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    transition: transform 0.2s ease, border-color 0.2s ease;
   }
   .finder-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 24px 56px rgba(51, 102, 255, 0.16);
-    border-color: rgba(51, 102, 255, 0.28);
+    transform: translateY(-2px);
+    border-color: var(--h-line-2);
   }
-
-  /* Decorative orb */
-  .finder-orb {
-    position: absolute;
-    top: -120px;
-    right: -80px;
-    width: 320px;
-    height: 320px;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(51, 102, 255, 0.10), transparent 70%);
-    pointer-events: none;
+  .finder-card:focus-visible {
+    outline: 3px solid var(--h-blue);
+    outline-offset: 3px;
   }
 
   .finder-body {
@@ -91,34 +82,30 @@ const t = {
     max-width: 620px;
   }
 
+  /* Schrift-Blau als --h-blue-ink: #3366FF erreicht auf hellem Grund nur ~4,2:1. */
   .finder-chip {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    background: rgba(51, 102, 255, 0.08);
-    border: 1px solid rgba(51, 102, 255, 0.18);
-    color: #3366FF;
+    background: var(--h-blue-wash);
+    color: var(--h-blue-ink);
     font-size: 13px;
     font-weight: 700;
-    letter-spacing: 1px;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
     padding: 5px 12px;
-    border-radius: 100px;
+    border-radius: var(--h-r-pill);
     margin-bottom: 16px;
   }
 
-  /* Karten-Überschrift flüssig statt hartkodiert: skaliert sanft von 26px bis
-     32px mit (clamp), sodass der abrupte Font-Sprung am 768px-Breakpoint
-     entfällt und die Größe auch dazwischen (Tablet) sauber mitwächst. Die
-     Laufweite ist in em (statt fester -1.5px) angegeben und lockert damit bei
-     kleinerer Schrift proportional – dieselbe Behandlung wie die bereits
-     zentralisierten .section-display-title / .content-section-title. Corporate
-     Design (Navy-Farbe, Font-Weight 900) bleibt unberührt. */
+  /* Überschrift flüssig von 26 bis 32 px (clamp), Laufweite in em. */
   .finder-title {
+    font-family: var(--h-display);
+    font-stretch: 84%;
     font-size: clamp(1.625rem, 4.5vw, 2rem); /* 26px … 32px */
-    font-weight: 900;
-    letter-spacing: -0.04em;
-    color: #1A1F36;
+    font-weight: 720;
+    letter-spacing: -0.015em;
+    color: var(--h-ink);
     line-height: 1.15;
     margin-bottom: 14px;
     overflow-wrap: break-word;
@@ -127,7 +114,7 @@ const t = {
 
   .finder-sub {
     font-size: 16px;
-    color: #656B78;
+    color: var(--h-muted);
     line-height: 1.65;
     margin-bottom: 20px;
   }
@@ -141,16 +128,15 @@ const t = {
   .finder-step {
     display: inline-flex;
     align-items: center;
-    background: rgba(51, 102, 255, 0.06);
-    border: 1px solid rgba(51, 102, 255, 0.12);
-    color: #3366FF;
+    background: var(--h-blue-wash);
+    color: var(--h-blue-ink);
     font-size: 14px;
     font-weight: 700;
     padding: 6px 14px;
-    border-radius: 100px;
+    border-radius: var(--h-r-pill);
   }
   .finder-step-arrow {
-    color:#656B78;
+    color: var(--h-muted);
     font-weight: 700;
   }
 
@@ -158,18 +144,22 @@ const t = {
     position: relative;
     flex-shrink: 0;
   }
+  /* Flacher Marken-Button wie .h-btn (Weiß auf --h-btn: 4,7:1). */
   .finder-button {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    background: linear-gradient(135deg, #1A1F36, #3366FF);
-    color: #ffffff;
+    min-height: 52px;
+    background: var(--h-btn);
+    color: #fff;
     font-size: 15px;
     font-weight: 700;
-    padding: 16px 30px;
-    border-radius: 100px;
-    box-shadow: 0 8px 22px rgba(51, 102, 255, 0.22);
-    transition: transform 0.2s ease;
+    padding: 0 30px;
+    border-radius: var(--h-r-pill);
+    transition: background-color 0.2s ease;
+  }
+  .finder-card:hover .finder-button {
+    background: var(--h-btn-hover);
   }
   .finder-button-arrow {
     display: inline-block;
@@ -178,27 +168,6 @@ const t = {
   .finder-card:hover .finder-button-arrow {
     transform: translateX(4px);
   }
-
-  html.dark .finder-card {
-    background: #181E2E !important;
-    border-color: rgba(90, 120, 255, 0.14) !important;
-    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.35) !important;
-  }
-  html.dark .finder-card:hover {
-    box-shadow: 0 24px 56px rgba(90, 120, 255, 0.14) !important;
-    border-color: rgba(90, 120, 255, 0.30) !important;
-  }
-  html.dark .finder-title { color: #E2E8F0 !important; }
-  html.dark .finder-sub   { color: #94A3B8 !important; }
-  html.dark .finder-chip {
-    background: rgba(90, 120, 255, 0.10) !important;
-    border-color: rgba(90, 120, 255, 0.20) !important;
-  }
-  html.dark .finder-step {
-    background: rgba(90, 120, 255, 0.08) !important;
-    border-color: rgba(90, 120, 255, 0.14) !important;
-  }
-  html.dark .finder-step-arrow { color: #656B78 !important; }
 
   @media (max-width: 768px) {
     .finder-card {
