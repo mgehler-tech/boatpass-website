@@ -101,7 +101,7 @@ Knowing these mistakes, and consciously avoiding them, cuts the risk of a bridge
 
 ## Why this matters for the SBF Inland exam
 
-Signs and signals at bridges and locks, along with the basic understanding that clearance heights depend on the water level, are part of the route-knowledge material tested in the theory section of the SBF Inland exam. Once you understand the relationship between the current water level, the reference level, and the posted clearance, you'll be able to confidently answer the related questions in the [ELWIS question catalog](/en/sbf-inland-exam-questions/), and you'll be better prepared for real conditions on the water too.
+[Signs and signals at bridges and locks](/en/sbf-inland-exam-questions/signboards-bridges-locks/), along with the basic understanding that clearance heights depend on the water level, are part of the route-knowledge material tested in the theory section of the SBF Inland exam. Once you understand the relationship between the current water level, the reference level, and the posted clearance, you'll be able to confidently answer the related questions in the [ELWIS question catalog](/en/sbf-inland-exam-questions/), and you'll be better prepared for real conditions on the water too.
 
 ## Conclusion
 

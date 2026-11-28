@@ -91,7 +91,7 @@ Entscheidend ist die Drehrichtung des Propellers. Bei einem **rechtsgängigen Pr
 
 Bei einem linksgängigen Propeller ist es entsprechend umgekehrt. Bei Wellenantrieben mit Ruderblatt fällt der Radeffekt meist am stärksten auf. Bei Außenbordern und Z-Antrieben lässt er sich durch Schwenken des Antriebs teilweise ausgleichen. Finde heraus, in welche Richtung dein Boot beim Rückwärtsfahren zieht. Das gelingt am einfachsten, wenn du im freien Wasser mit Ruder mittschiffs rückwärts einkuppelst und beobachtest, wohin das Heck wandert.
 
-Der Radeffekt ist kein Fehler, sondern ein Werkzeug. Wer weiß, dass das Heck rückwärts nach Backbord zieht, legt bevorzugt mit der Backbordseite an, weil ein kurzer Rückwärtsschub zum Aufstoppen das Heck dann zum Steg hin zieht. Auch beim Drehen auf engem Raum nutzen erfahrene Skipper den Effekt gezielt.
+Der Radeffekt ist kein Fehler, sondern ein Werkzeug. Wer weiß, dass das Heck rückwärts nach Backbord zieht, legt bevorzugt mit der Backbordseite an, weil ein kurzer Rückwärtsschub zum Aufstoppen das Heck dann zum Steg hin zieht. Auch beim Drehen auf engem Raum nutzen erfahrene Skipper den Effekt gezielt. Wie der Radeffekt in der Theorieprüfung abgefragt wird, siehst du in den [Basisfragen zu Fahrpraxis und Radeffekt](/sbf-basisfragen/), die für SBF Binnen und See gleich sind.
 
 ## Bremsweg und Aufstoppen
 

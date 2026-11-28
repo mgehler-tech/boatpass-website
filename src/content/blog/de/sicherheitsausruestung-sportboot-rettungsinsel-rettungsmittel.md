@@ -28,7 +28,7 @@ Vier Situationen solltest du gesondert betrachten:
 - **Mietboote:** Bei vermieteten Booten auf Binnengewässern gelten eigene Regeln für den Vermieter. Die im Bootszeugnis eingetragene Ausrüstung muss einsatzbereit an Bord sein. Prüfe sie bei der Übernahme trotzdem selbst, wie im Beitrag zum [Boots-Übernahmecheck](/blog/boots-uebernahmecheck-charterboot-eigenes-boot/) beschrieben.
 - **Fahrten im Ausland:** Viele Länder schreiben für Sportboote eine konkrete Mindestausrüstung vor, oft abhängig von der Entfernung zur Küste. Informiere dich vor dem Törn bei den Behörden des Gastlandes. Einen Einstieg bietet der Beitrag [SBF im Ausland gültig?](/blog/sbf-im-ausland-gueltig/).
 - **Bodensee:** Auf dem Bodensee gilt die Bodensee-Schifffahrts-Ordnung mit eigenen Vorgaben zur Mindestausrüstung, etwa zu Rettungsmitteln. Informiere dich vor der Fahrt bei der zuständigen Schifffahrtsbehörde. Mehr zum Revier im Beitrag zum [Bodensee-Schifferpatent](/blog/bodensee-schifferpatent/).
-- **Prüfung:** Im amtlichen Fragenkatalog für den SBF tauchen Fragen zu Rettungsmitteln, Feuer an Bord und Seenotsignalen auf. Das Wissen aus diesem Beitrag hilft dir also nicht nur auf dem Wasser.
+- **Prüfung:** Im amtlichen Fragenkatalog für den SBF tauchen [Fragen zu Rettungsmitteln, Feuer an Bord und Seenotsignalen](/sbf-see-pruefungsfragen/seemannschaft-sicherheit-notsignale/) auf. Das Wissen aus diesem Beitrag hilft dir also nicht nur auf dem Wasser.
 
 Die folgende Übersicht orientiert sich deshalb nicht an einer Pflichtliste, sondern an der Frage: **Was brauchst du, um typische Notfälle zu bewältigen?** Dazu gehören ein Sturz über Bord, Feuer, Wassereinbruch, ein Motorausfall und im Extremfall das Verlassen des Bootes.
 

@@ -99,7 +99,7 @@ Bei Ausweichfragen hilft ein festes Schema:
 3. **Steuerbord-Regel** oder **Luv/Lee** anwenden.
 4. **Im Zweifel ausweichen** – Sicherheit vor Recht haben.
 
-In der Praxisprüfung fragt der Prüfer typische Situationen ab: „Da vorne kommt ein Segler von Steuerbord – was machen wir?" Mit dem Schema im Kopf antwortest du sicher.
+In der Praxisprüfung fragt der Prüfer typische Situationen ab: „Da vorne kommt ein Segler von Steuerbord – was machen wir?" Mit dem Schema im Kopf antwortest du sicher. Typische Theoriefragen dazu findest du bei den [Prüfungsfragen zu Ausweichregeln und Begegnen (SBF Binnen)](/sbf-binnen-pruefungsfragen/ausweichregeln-und-begegnen/) und den [Fragen zu Ausweichregeln und Verkehrstrennung im SBF See](/sbf-see-pruefungsfragen/ausweichregeln-verkehrstrennung/).
 
 ## Fazit
 

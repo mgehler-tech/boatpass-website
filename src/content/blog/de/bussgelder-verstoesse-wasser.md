@@ -32,7 +32,7 @@ Manche Verstöße gehen über die Ordnungswidrigkeit hinaus und werden zur **Str
 
 ## Fahren ohne den erforderlichen Sportbootführerschein
 
-Wer ein Sportboot führt, obwohl er dafür einen Führerschein bräuchte, ihn aber nicht besitzt, verstößt gegen die Vorschriften der jeweiligen Schifffahrtsordnung. Das gilt gleichermaßen auf Binnengewässern wie auf See, sobald die Grenzwerte für Motorleistung oder Segelfläche überschritten sind, ab denen ein [SBF Binnen](/sbf-binnen/) oder SBF See vorgeschrieben ist. Der Verstoß ist eine Ordnungswidrigkeit nach dem oben beschriebenen Rahmen und kann zusätzlich versicherungsrechtliche Folgen haben, dazu später mehr.
+Wer ein Sportboot führt, obwohl er dafür einen Führerschein bräuchte, ihn aber nicht besitzt, verstößt gegen die Vorschriften der jeweiligen Schifffahrtsordnung. Das gilt gleichermaßen auf Binnengewässern wie auf See, sobald die Grenzwerte für Motorleistung oder Segelfläche überschritten sind, ab denen ein [SBF Binnen](/sbf-binnen/) oder SBF See vorgeschrieben ist. Der Verstoß ist eine Ordnungswidrigkeit nach dem oben beschriebenen Rahmen und kann zusätzlich versicherungsrechtliche Folgen haben, dazu später mehr. Ab welcher Motorleistung der Schein Pflicht ist, kannst du mit den [Prüfungsfragen zu Recht und Führerscheinpflicht im SBF Binnen](/sbf-binnen-pruefungsfragen/recht-fuehrerschein-wassersport/) wiederholen.
 
 Besonders ärgerlich: Wer seinen Führerschein zwar besitzt, ihn aber nicht mitführt, riskiert ebenfalls eine Beanstandung bei einer Kontrolle, auch wenn dieser Fall in der Regel deutlich glimpflicher ausgeht als das komplette Fehlen der Fahrerlaubnis. Nimm die Führerscheinkarte deshalb grundsätzlich mit an Bord, das gilt auch beim Chartern: Vercharterer verlangen den Nachweis meist ohnehin vor der Übergabe, spätestens aber eine Kontrolle auf dem Wasser holt das Fehlen nach.
 
@@ -83,7 +83,7 @@ Diese Kombination macht deutlich, warum sich eine vermeintliche Kleinigkeit schn
 
 ## So kommt das Thema in der SBF-Prüfung vor
 
-Im theoretischen Teil des SBF Binnen und des SBF See werden rechtliche Grundpflichten des Schiffsführers regelmäßig abgefragt, etwa zu Vorfahrtsregeln, Ausrüstungspflichten und dem Verhalten nach einem Unfall. Der [ELWIS-Fragenkatalog](/sbf-see-pruefungsfragen/) prüft dabei weniger konkrete Bußgeldsummen als vielmehr das Verständnis dafür, welche Pflichten überhaupt bestehen und warum. Mit der **Boatpass-App** kannst du genau diese Fragen im Prüfungsmodus üben und bekommst direkt Rückmeldung, wo noch Lücken bestehen, bevor es in der echten [SBF-Prüfung](/sbf-pruefung-ablauf/) darauf ankommt.
+Im theoretischen Teil des SBF Binnen und des SBF See werden rechtliche Grundpflichten des Schiffsführers regelmäßig abgefragt, etwa zu Vorfahrtsregeln, Ausrüstungspflichten und dem Verhalten nach einem Unfall. Der [ELWIS-Fragenkatalog](/sbf-see-pruefungsfragen/) prüft dabei weniger konkrete Bußgeldsummen als vielmehr das Verständnis dafür, welche Pflichten überhaupt bestehen und warum. Mit der **Boatpass-App** kannst du genau diese Fragen im Prüfungsmodus üben und bekommst direkt Rückmeldung, wo noch Lücken bestehen, bevor es in der echten [SBF-Prüfung](/sbf-pruefung-ablauf/) darauf ankommt. Die Grundpflichten auf Seeschifffahrtsstraßen findest du gebündelt in den [SBF-See-Prüfungsfragen zu Recht und Grundregeln](/sbf-see-pruefungsfragen/recht-und-grundregeln/).
 
 ## Fazit
 

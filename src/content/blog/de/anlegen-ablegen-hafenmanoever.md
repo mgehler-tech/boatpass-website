@@ -50,7 +50,7 @@ Bevor du überhaupt ablegst, lohnt sich ein Blick auf die Kräfte, die dein Boot
 - **Strom:** In Flüssen, aber auch an vielen Küsten- und Seeliegeplätzen mit Tidenhub oder Durchströmung, wirkt zusätzlich die Wasserströmung auf den Rumpf. Wind und Strom müssen dabei beide situativ eingeschätzt werden: Je nach Bootstyp, etwa Tiefgang im Verhältnis zur Windangriffsfläche der Aufbauten, kann mal der eine, mal der andere Faktor überwiegen.
 - **Ruderwirkung und Propellerstrahl:** Erst mit Fahrt durchs Wasser entfaltet das Ruder seine volle Wirkung, weil der vom Propeller erzeugte Wasserstrom (Schraubenstrahl) am Ruderblatt vorbeiströmt und es anströmt. Bei sehr langsamer Fahrt oder im Stand reagiert das Boot deshalb träger auf Ruderausschläge.
 
-Wichtig ist, diese Kräfte **vor** dem Manöver einzuschätzen: Woher kommt der Wind, gibt es Strömung, und wie wirkt sich das auf den geplanten An- oder Ablegekurs aus? Wer sich vorher einen Plan macht, muss während des Manövers nur noch reagieren, statt gleichzeitig zu planen und zu steuern.
+Wichtig ist, diese Kräfte **vor** dem Manöver einzuschätzen: Woher kommt der Wind, gibt es Strömung, und wie wirkt sich das auf den geplanten An- oder Ablegekurs aus? Wer sich vorher einen Plan macht, muss während des Manövers nur noch reagieren, statt gleichzeitig zu planen und zu steuern. Passende Theoriefragen zu diesen Kräften findest du in den [Basisfragen für SBF Binnen und See](/sbf-basisfragen/).
 
 ## Ablegen: Schritt für Schritt
 

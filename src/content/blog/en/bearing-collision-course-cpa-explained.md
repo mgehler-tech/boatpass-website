@@ -49,7 +49,7 @@ If another vessel is approaching and the bearing to it does **not change noticea
 
 This is not just a rule of thumb; it comes directly from the [**Collision Regulations (COLREGs)**](/en/blog/colregs-collision-regulations-overview/). Rule 7 requires every vessel to use all available means to continuously determine whether risk of collision exists. It states that if there is any doubt, such risk must be assumed to exist. Watching the bearing is one of the most important tools for making that judgment, especially when no radar or AIS is on board.
 
-The avoidance rules that follow once a risk of collision has been identified are a large topic of their own. Who has to give way and which rules apply on crossing or reciprocal courses is explained in the article [Right of Way on the Water: Who Has to Give Way?](/en/blog/right-of-way-collision-rules/).
+The avoidance rules that follow once a risk of collision has been identified are a large topic of their own. Who has to give way and which rules apply on crossing or reciprocal courses is explained in the article [Right of Way on the Water: Who Has to Give Way?](/en/blog/right-of-way-collision-rules/). You'll find matching exam questions among the [SBF Inland questions on right of way and meeting](/en/sbf-inland-exam-questions/right-of-way-and-meeting/) and the [SBF Coastal right-of-way exam questions](/en/sbf-coastal-exam-questions/right-of-way-traffic-separation/).
 
 ## How to take bearings in practice, even without radar
 

@@ -92,7 +92,7 @@ Die Prüfung wird von den **Prüfungsausschüssen des DMYV und DSV** abgenommen 
 4. **Prüfungsgebühr überweisen:** Zusammen mit der Anmeldung oder laut Anweisung des Prüfungsausschusses.
 5. **Bestätigung abwarten:** Du bekommst eine Zulassung zur Prüfung – damit bist du angemeldet.
 
-**Wichtig:** Du brauchst keinen Nachweis über einen Kursbesuch. Die Anmeldung steht jedem offen, der die formalen Voraussetzungen erfüllt – egal ob du einen Kurs besucht oder dich mit einer App vorbereitet hast.
+**Wichtig:** Du brauchst keinen Nachweis über einen Kursbesuch. Die Anmeldung steht jedem offen, der die formalen Voraussetzungen erfüllt – egal ob du einen Kurs besucht oder dich mit einer [Bootsführerschein-App](/) vorbereitet hast.
 
 ## Prüfungsgebühren (Stand 2026)
 

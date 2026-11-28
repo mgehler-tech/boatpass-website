@@ -50,7 +50,7 @@ Wenn du auf kreuzendem Kurs auf ein anderes Boot blickst und **rotes Licht siehs
 - Drei kurze Töne (···): "Meine Maschine läuft rückwärts"
 - Fünf kurze Töne (·····): Warnsignal bei Gefahr
 
-**Lösung:** Lerne diese Regeln nicht auswendig, sondern verstehe die Logik dahinter. Übe mit Bildern und Diagrammen. Die Boatpass-App zeigt Schwachstellen automatisch öfter – Lichterführung sollte in deiner persönlichen Fehlerstatistik auf unter 20% Fehlerquote kommen.
+**Lösung:** Lerne diese Regeln nicht auswendig, sondern verstehe die Logik dahinter. Übe mit Bildern und Diagrammen. Die Boatpass-App zeigt Schwachstellen automatisch öfter – Lichterführung sollte in deiner persönlichen Fehlerstatistik auf unter 20% Fehlerquote kommen. Gezielt trainieren kannst du das mit den [Prüfungsfragen zu Lichtern und Sichtzeichen im SBF Binnen](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/).
 
 ## Fehler 2: Auswendiglernen statt Verstehen
 
@@ -82,7 +82,7 @@ Die Prüfung läuft so ab:
 2. **Knotenprüfung** – du musst die vorgeschriebenen Knoten korrekt und zügig vorführen
 3. **Praktische Prüfung** – Fahren auf dem Wasser, Manöver demonstrieren (Anlegen, Ablegen, Boje-über-Bord)
 
-**Lösung:** Absolviere mindestens drei vollständige Probeprüfungen, bevor du zur echten Prüfung gehst. Nutze den Prüfungsmodus der App – er simuliert exakt die Prüfungsbedingungen, inklusive Zeitlimit und Feedback erst am Ende.
+**Lösung:** Absolviere mindestens drei vollständige Probeprüfungen, bevor du zur echten Prüfung gehst. Nutze den Prüfungsmodus der App – er simuliert exakt die Prüfungsbedingungen, inklusive Zeitlimit und Feedback erst am Ende. Zusätzlich kannst du die [amtlichen Fragebögen des SBF Binnen online üben](/sbf-binnen-pruefungsfragen/fragebogen/).
 
 ## Fehler 5: Zu spät anmelden
 

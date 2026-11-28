@@ -91,7 +91,7 @@ Erfahrungsgemäß sind das die drei zeitintensivsten Bereiche. Die Prozentangabe
 
 Welches Boot zeigt welches Licht, in welcher Situation? Das klingt einfach, aber die Variationen sind zahlreich: Motorboote in Fahrt, ankernde Boote, Segelboote, Schlepper, Fischereifahrzeuge – jedes hat andere Vorschriften. Dazu kommen Nacht- und Nebelsituationen. Einen kompletten Überblick gibt unser Beitrag [Lichterführung erklärt](/blog/lichterfuehrung-erklaert/).
 
-**Tipp:** Lerne Lichterführung mit Bildern, nicht mit Text. Die Abbildungen im amtlichen Fragenkatalog sind eindeutig – visualisiere jede Situation.
+**Tipp:** Lerne Lichterführung mit Bildern, nicht mit Text. Die Abbildungen im amtlichen Fragenkatalog sind eindeutig – visualisiere jede Situation. Die passenden Fragen für den Binnenschein gehst du unter [Lichter und Sichtzeichen im SBF Binnen](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/) durch.
 
 ### 2. Schifffahrtsrecht und Ausweichregeln (ca. 20–30% der Lernzeit)
 
@@ -123,7 +123,7 @@ Wer **beide Scheine** macht, spart Lernzeit: Die 72 Basisfragen sind identisch, 
 Die Wochenzahl ist nur ein Richtwert. Verlässlicher sind diese drei Kriterien:
 
 1. **Du hast jede Frage des Katalogs mindestens einmal gesehen.** Lücken in einzelnen Themen fallen sonst erst in der Prüfung auf.
-2. **Du bestehst mehrere Probeprüfungen in Folge mit Puffer.** Rechne mit den echten Grenzen: Im Basisteil darfst du dir höchstens 2 Fehler erlauben, im spezifischen Teil höchstens 5. Wer in der Simulation regelmäßig nur knapp besteht, ist am Prüfungstag mit etwas Nervosität schnell darunter.
+2. **Du bestehst mehrere Probeprüfungen in Folge mit Puffer.** Rechne mit den echten Grenzen: Im Basisteil darfst du dir höchstens 2 Fehler erlauben, im spezifischen Teil höchstens 5. Wer in der Simulation regelmäßig nur knapp besteht, ist am Prüfungstag mit etwas Nervosität schnell darunter. Zum Üben eignen sich die [amtlichen Fragebögen für den SBF Binnen](/sbf-binnen-pruefungsfragen/fragebogen/).
 3. **Du schaffst den Bogen deutlich unter 45 Minuten.** Dann bleibt in der echten Prüfung Zeit, unsichere Antworten noch einmal zu prüfen.
 
 Für die Praxis gilt etwas anderes: Hier zählen Stunden auf dem Wasser. Plane mindestens einen Übungstag auf dem Boot ein und übe die Knoten parallel zur Theorie, damit beides zum Prüfungstermin sitzt.

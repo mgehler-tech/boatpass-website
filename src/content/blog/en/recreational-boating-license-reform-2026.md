@@ -95,7 +95,7 @@ If you are considering getting your Sportbootführerschein, there is no reason t
 
 The 2026 Sportbootführerschein reform sounds more dramatic than it actually is for most boaters. Existing licenses remain valid, exam content does not change and the unified 15 HP threshold for all drive types is a sensible simplification. The biggest open question remains how the loss of official government status will affect international recognition.
 
-If you are on your way to getting your Sportbootführerschein, stay the course: the Boatpass app contains the complete ELWIS question catalog and a realistic exam simulation mode, so you can prepare with exactly the questions that will appear in the actual exam.
+If you are on your way to getting your Sportbootführerschein, stay the course: the [Boatpass boating license app](/en/) contains the complete ELWIS question catalog and a realistic exam simulation mode, so you can prepare with exactly the questions that will appear in the actual exam.
 
 ## Sources
 

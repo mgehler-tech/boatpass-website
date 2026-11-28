@@ -49,7 +49,7 @@ Important: a sailboat without an engine is not automatically exempt. To our know
 
 Do not guess whether your boat falls under an exception. For **sailboats**, **inflatables** and **boats with small engines** in particular, it pays to read the current version of the regulation, because length and power limits decide. Some states have also extended the marking duty to **state waterways**, for example for certain waters in Brandenburg. If you boat in several regions, clarify this beforehand.
 
-If you are not sure which license rules apply on inland waterways, our overview of the [SBF Inland](/en/sbf-inland/) helps. Registration number and license are two separate duties.
+If you are not sure which license rules apply on inland waterways, our overview of the [SBF Inland](/en/sbf-inland/) helps. Registration number and license are two separate duties. Questions on both duties, with answers and explanations, are collected in the [SBF Inland exam questions on law and licensing](/en/sbf-inland-exam-questions/law-licence-water-sports/).
 
 ### Official or officially recognized
 

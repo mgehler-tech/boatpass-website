@@ -92,7 +92,7 @@ From experience, these are the three most time-consuming areas. The percentages 
 
 Which vessel shows which light, in which situation? The combinations are numerous: motorboats underway, anchored vessels, sailboats, tugboats, fishing vessels – each has different requirements. Add night and reduced-visibility scenarios.
 
-**Tip:** Study [light signals](/en/blog/navigation-lights-explained/) with visual diagrams, not text descriptions. The illustrations in the official question catalog are unambiguous – visualize each scenario.
+**Tip:** Study [light signals](/en/blog/navigation-lights-explained/) with visual diagrams, not text descriptions. The illustrations in the official question catalog are unambiguous – visualize each scenario. You can work through the matching questions for the inland license under [SBF Inland lights and day signals](/en/sbf-inland-exam-questions/lights-and-day-signals/).
 
 ### 2. Right-of-way rules (~20–30% of study time)
 
@@ -124,7 +124,7 @@ If you take **both licenses**, you save study time: the 72 basic questions are i
 The number of weeks is only a guideline. These three criteria are more reliable:
 
 1. **You have seen every question in the catalog at least once.** Otherwise gaps in individual topics only show up in the exam.
-2. **You pass several mock exams in a row with a margin.** Work with the real limits: you can afford at most 2 mistakes in the basic part and at most 5 in the specific part. If you regularly only just pass the simulation, a bit of exam-day nerves can push you below the line.
+2. **You pass several mock exams in a row with a margin.** Work with the real limits: you can afford at most 2 mistakes in the basic part and at most 5 in the specific part. If you regularly only just pass the simulation, a bit of exam-day nerves can push you below the line. The [official SBF Inland question sheets](/en/sbf-inland-exam-questions/practice-test/) are a good way to practice this.
 3. **You finish the sheet well under 45 minutes.** That leaves time in the real exam to double-check answers you are unsure about.
 
 The practical part works differently: what counts there is time on the water. Plan at least one practice day on the boat and practice your knots alongside the theory, so both are solid by exam day.

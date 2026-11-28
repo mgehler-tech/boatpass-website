@@ -45,7 +45,7 @@ The [SBF Inland](/en/sbf-inland/) (Binnen) theory exam consists of **30 question
 
 This means: Even if your total score looks fine, you can fail if one block falls below the threshold. You cannot compensate a weak block with a strong one.
 
-**What this means for your study plan:** Ensure you're solid in both base questions (general nautical fundamentals) and inland-specific questions (navigation rules, light signals, waterway signs). Track both separately when doing practice runs.
+**What this means for your study plan:** Ensure you're solid in both [base questions](/en/sbf-basic-questions/) (general nautical fundamentals) and inland-specific questions (navigation rules, light signals, waterway signs). Track both separately when doing practice runs.
 
 ## Tip 2: Practice under real exam conditions
 
@@ -53,7 +53,7 @@ Most candidates study individual questions – but never practice answering **30
 
 Without this practice, test anxiety and time pressure can cause errors on questions you actually know.
 
-**What works:** Complete at least **3–5 full mock exams** before your real test – timed, no help, no pausing. The exam mode in the Boatpass app simulates exactly this: 30 questions, 45 minutes, feedback only at the end.
+**What works:** Complete at least **3–5 full mock exams** before your real test – timed, no help, no pausing. The exam mode in the Boatpass app simulates exactly this: 30 questions, 45 minutes, feedback only at the end. You can also [practice the official SBF Inland exam papers online](/en/sbf-inland-exam-questions/practice-test/).
 
 ## Tip 3: Train your weak spots, not your strengths
 

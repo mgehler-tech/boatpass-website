@@ -28,7 +28,7 @@ One of the most common questions around the German boating license: where exactl
 - **SBF Inland** is valid on inland waterways – rivers, canals and lakes inland.
 - **SBF Coastal** is valid on maritime waterways – the coastal waters of the North and Baltic Sea as well as the lower reaches of certain rivers.
 
-The exact boundary is set by the **Maritime Traffic Regulations (Seeschifffahrtsstraßen-Ordnung, SeeSchStrO), § 1**. It defines precisely, for each river, the point from which the SBF Coastal applies and where the SBF Inland takes over.
+The exact boundary is set by the **Maritime Traffic Regulations (Seeschifffahrtsstraßen-Ordnung, SeeSchStrO), § 1**. It defines precisely, for each river, the point from which the SBF Coastal applies and where the SBF Inland takes over. To see how the scope of the SeeSchStrO and the COLREGs comes up in the theory exam, look at the [SBF Coastal exam questions on law and basic rules](/en/sbf-coastal-exam-questions/law-and-basic-rules/).
 
 ## Where exactly does Coastal switch to Inland?
 
@@ -106,7 +106,7 @@ For larger trips further offshore, many charter companies require the [SKS (Spor
 
 If you want to navigate both coastal and inland waters, you need **both licenses**. A typical scenario: you charter on the Baltic during your summer holiday (SBF Coastal) and go out on the Müritz at the weekend (SBF Inland).
 
-The combined exam saves around €100 in exam fees – and the 72 basic questions are identical for both licenses, so you only learn them once.
+The combined exam saves around €100 in exam fees – and the [72 basic questions](/en/sbf-basic-questions/) are identical for both licenses, so you only learn them once.
 
 ## Conclusion
 

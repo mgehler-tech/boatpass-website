@@ -124,7 +124,7 @@ Auf vielen Booten läuft heute zusätzlich ein Kartenplotter oder eine Navigatio
 
 ## So bereitest du dich vor
 
-Kartenkunde-Fragen im theoretischen Teil der SBF-See-Prüfung testen genau dieses Grundverständnis: Symbole erkennen, Tiefenangaben richtig interpretieren und Entfernungen korrekt an der Breitenskala abgreifen. In der [Boatpass-App](/sbf-see-pruefungsfragen/) kannst du die passenden Fragen aus dem offiziellen ELWIS-Fragenkatalog gezielt trainieren, inklusive der typischen Kartenausschnitte, wie sie auch in der Prüfung vorkommen.
+[Kartenkunde-Fragen](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/) im theoretischen Teil der SBF-See-Prüfung testen genau dieses Grundverständnis: Symbole erkennen, Tiefenangaben richtig interpretieren und Entfernungen korrekt an der Breitenskala abgreifen. In der [Boatpass-App](/sbf-see-pruefungsfragen/) kannst du die passenden Fragen aus dem offiziellen ELWIS-Fragenkatalog gezielt trainieren, inklusive der typischen Kartenausschnitte, wie sie auch in der Prüfung vorkommen.
 
 ## Fazit
 

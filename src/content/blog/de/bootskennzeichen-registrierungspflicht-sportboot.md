@@ -49,7 +49,7 @@ Wichtig: Ein Segelboot ohne Motor ist nicht automatisch ausgenommen. Größere S
 
 Ob dein Boot unter eine Ausnahme fällt, solltest du nicht schätzen. Besonders bei **Segelbooten**, **Schlauchbooten** und **Booten mit kleinem Motor** lohnt ein Blick in die aktuelle Fassung der Verordnung, denn Längen- und Leistungsgrenzen entscheiden. Einige Länder haben die Kennzeichnungspflicht außerdem auf **Landeswasserstraßen** ausgeweitet, zum Beispiel für bestimmte Gewässer in Brandenburg. Wer in mehreren Revieren unterwegs ist, sollte das vorab klären.
 
-Wenn du noch unsicher bist, welche Führerscheinregeln auf Binnenschifffahrtsstraßen gelten, hilft dir der Überblick zum [SBF Binnen](/sbf-binnen/). Kennzeichen und Führerschein sind zwei getrennte Pflichten.
+Wenn du noch unsicher bist, welche Führerscheinregeln auf Binnenschifffahrtsstraßen gelten, hilft dir der Überblick zum [SBF Binnen](/sbf-binnen/). Kennzeichen und Führerschein sind zwei getrennte Pflichten. Fragen zu beiden Pflichten mit Antworten und Erklärungen findest du in den [Prüfungsfragen zu Recht und Führerscheinpflicht (SBF Binnen)](/sbf-binnen-pruefungsfragen/recht-fuehrerschein-wassersport/).
 
 ### Amtlich oder amtlich anerkannt
 

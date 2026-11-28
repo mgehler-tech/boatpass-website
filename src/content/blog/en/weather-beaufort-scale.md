@@ -93,6 +93,8 @@ Before every trip, the **marine weather report** is part of your preparation. It
 3. **Imprint the baric wind law** and **land/sea breeze** with a simple sketch.
 4. **Learn weather signs** as cause-and-effect pairs (falling pressure → bad weather).
 
+Afterwards, test yourself with the [SBF Coastal weather exam questions](/en/sbf-coastal-exam-questions/weather/), complete with answers and explanations.
+
 ## Conclusion
 
 Weather seems vast but reduces to a few core points: the Beaufort scale with its effects and warning thresholds, the difference between high and low, the baric wind law, and the thermal land/sea breezes. Understand these building blocks and you'll answer the exam questions confidently. In the Boatpass app you can practice the weather questions specifically with the official ELWIS question catalog – including the typical Beaufort tables.

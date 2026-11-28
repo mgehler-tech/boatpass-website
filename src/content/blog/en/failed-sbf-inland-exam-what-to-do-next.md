@@ -60,7 +60,7 @@ It's also worth keeping in mind: failing an attempt is a completely normal part 
 
 ## Common reasons the theory exam doesn't go well
 
-Most candidates who fail the theory exam aren't missing basic understanding, they trip over a handful of recurring traps: learning navigation lights and sound signals too superficially, memorizing right-of-way rules instead of actually understanding them, or never practicing under real time pressure. You'll find a detailed rundown with concrete fixes in the article [The Most Common SBF Mistakes](/en/blog/most-common-sbf-mistakes/). If you want to know which questions tend to be especially tricky, the article [The Hardest SBF Exam Questions](/en/blog/hardest-sbf-exam-questions/) can help you prepare specifically for those.
+Most candidates who fail the theory exam aren't missing basic understanding, they trip over a handful of recurring traps: learning navigation lights and sound signals too superficially, memorizing [right-of-way rules](/en/sbf-inland-exam-questions/right-of-way-and-meeting/) instead of actually understanding them, or never practicing under real time pressure. You'll find a detailed rundown with concrete fixes in the article [The Most Common SBF Mistakes](/en/blog/most-common-sbf-mistakes/). If you want to know which questions tend to be especially tricky, the article [The Hardest SBF Exam Questions](/en/blog/hardest-sbf-exam-questions/) can help you prepare specifically for those.
 
 ## Failed the practical exam?
 
@@ -73,7 +73,7 @@ For the practical exam, one thing helps more than anything else: practicing repe
 After a failed attempt, the most important step is not simply continuing exactly as before, but preparing in a more targeted way:
 
 - **Identify your weak spots systematically.** Instead of working through the entire question catalog again from the top, focus on the topics where you keep making mistakes. A mistake-tracking feature that automatically shows you the questions you get wrong more often saves a lot of time compared to reviewing everything at random.
-- **Practice under real exam conditions.** Before your next attempt, run through several full practice exams with a time limit and no looking things up, so the exam situation itself doesn't catch you off guard again.
+- **Practice under real exam conditions.** Before your next attempt, run through several [full practice exams](/en/sbf-inland-exam-questions/practice-test/) with a time limit and no looking things up, so the exam situation itself doesn't catch you off guard again.
 - **Study regularly instead of in big blocks.** Short, daily study sessions build knowledge more reliably than rare, very long ones. For more on study rhythm and exam prep, see [5 Tips to Pass the SBF Exam on Your First Try](/en/blog/5-tips-pass-sbf/), which apply just as well to a second attempt.
 - **Catch up on practical skills, not just theory.** If the practical part is the problem, extra time on the water helps more than reviewing even more theory questions.
 

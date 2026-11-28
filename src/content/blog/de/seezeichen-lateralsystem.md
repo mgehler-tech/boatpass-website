@@ -105,11 +105,11 @@ Viele Seezeichen tragen ein **Feuer** (Licht). Die Kennung beschreibt den Rhythm
 - **Iso (Gleichtakt):** Hell- und Dunkelphasen gleich lang
 - **Q (Quick / Funkelfeuer):** schnelle Blitzfolge – typisch für **Kardinalzeichen**
 
-Die Lichtfarbe entspricht oft der Zeichenfarbe: rote Backbordtonnen führen rotes Feuer, grüne Steuerbordtonnen grünes Feuer.
+Die Lichtfarbe entspricht oft der Zeichenfarbe: rote Backbordtonnen führen rotes Feuer, grüne Steuerbordtonnen grünes Feuer. Wie Kennungen in der Prüfung abgefragt werden, zeigen die [SBF-See-Prüfungsfragen zu Leuchtfeuern und Kennungen](/sbf-see-pruefungsfragen/leuchtfeuer/).
 
 ## Fazit
 
-Das Seezeichensystem wirkt anfangs unübersichtlich, folgt aber klaren Regeln: Im Lateralsystem ist beim Einlaufen rot backbord und grün steuerbord, das Kardinalsystem zeigt über die Kegel-Toppzeichen die sichere Passierseite an, und Sonderzeichen sind gelb. Wer die Logik versteht, muss kaum etwas auswendig lernen. In der Boatpass-App kannst du die Fragen zu Seezeichen und Navigation gezielt mit dem offiziellen ELWIS-Katalog trainieren – inklusive der typischen Prüfungsbilder.
+Das Seezeichensystem wirkt anfangs unübersichtlich, folgt aber klaren Regeln: Im Lateralsystem ist beim Einlaufen rot backbord und grün steuerbord, das Kardinalsystem zeigt über die Kegel-Toppzeichen die sichere Passierseite an, und Sonderzeichen sind gelb. Wer die Logik versteht, muss kaum etwas auswendig lernen. In der Boatpass-App kannst du die [Fragen zu Seezeichen](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/) und Navigation gezielt mit dem offiziellen ELWIS-Katalog trainieren – inklusive der typischen Prüfungsbilder.
 
 ## Quellen
 

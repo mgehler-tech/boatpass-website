@@ -110,7 +110,7 @@ Ab 12 m Länge steigen die Anforderungen: Das Topplicht muss dann je nach Fahrze
 1. **Erst die Grundlichter** (Topplicht, Seitenlichter, Hecklicht) und ihre Sektoren sicher beherrschen.
 2. **Dann die Unterscheidung** Motor vs. Segel über das Topplicht.
 3. **Zum Schluss die Sonderlichter** mit den Merksprüchen.
-4. **Mit Bildern üben:** Die Prüfungsfragen zeigen Lichtkombinationen – trainiere das Erkennen aus der Perspektive.
+4. **Mit Bildern üben:** Die Prüfungsfragen zeigen Lichtkombinationen – trainiere das Erkennen aus der Perspektive. Passende Bildfragen mit Antworten und Erklärungen findest du bei den [Prüfungsfragen zu Lichterführung und Signalkörpern im SBF See](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/).
 
 ## Fazit
 

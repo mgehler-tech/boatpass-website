@@ -57,7 +57,7 @@ Auf Binnenwasserstraßen begegnen dir häufig **Verbände**, also mehrere Fahrze
 
 Für dich als Beobachter ist der wichtigste Unterschied, wie das Fahrzeug lichtmäßig auftritt: Ein starr gekoppelter Schubverband wird nach den Kollisionsverhütungsregeln wie **ein einziges Fahrzeug** behandelt und führt entsprechend auch nur eine einzige Positionslichter-Kombination. Ein Schleppverband dagegen besteht aus zwei getrennt erkennbaren Einheiten, dem schleppenden und dem geschleppten Fahrzeug, die jeweils eigene Lichter zeigen. Wie diese Lichter im Einzelnen aussehen, erklärt der Artikel zur [Lichterführung](/blog/lichterfuehrung-erklaert/) genauer.
 
-Gerade auf großen Binnenwasserstraßen wie dem Rhein begegnen dir Schubverbände, die aus mehreren Leichtern bestehen und dadurch deutlich länger und breiter wirken als ein einzelnes Frachtschiff. Für dich als Sportbootführer bedeutet das: Halte bei solchen Verbänden reichlich Abstand und rechne damit, dass sie kaum ausweichen können, selbst wenn du formal Kurshalter wärst.
+Gerade auf großen Binnenwasserstraßen wie dem Rhein begegnen dir Schubverbände, die aus mehreren Leichtern bestehen und dadurch deutlich länger und breiter wirken als ein einzelnes Frachtschiff. Für dich als Sportbootführer bedeutet das: Halte bei solchen Verbänden reichlich Abstand und rechne damit, dass sie kaum ausweichen können, selbst wenn du formal Kurshalter wärst. Wie Schubverbände und andere Fahrzeuge auf Binnengewässern gekennzeichnet sind, übst du mit den [Fragen zu Lichtern und Sichtzeichen im SBF Binnen](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/).
 
 ### Die Raute bei langen Schleppzügen
 
@@ -119,7 +119,7 @@ Bei Fragen zu Signalkörpern hilft ein festes Vorgehen:
 
 Ein Beispiel: Du siehst auf einem Fahrzeug zwei Kegel, Spitze an Spitze, übereinander. Schritt 1 sagt dir, das ist ein Doppelkegel. Schritt 2 liefert die Anzahl: zwei Kegel in dieser speziellen Anordnung. Schritt 3 ordnet das Zeichen einem fischenden Fahrzeug zu. Schritt 4 sagt dir, dass ein Fischereifahrzeug in der Rangordnung der Ausweichregeln über einem Maschinenfahrzeug und einem Segelfahrzeug steht, du also ausweichen musst und zusätzlich auf möglicherweise ausgebrachtes Fanggerät achten solltest.
 
-Mit diesem Schema lassen sich die meisten Prüfungsfragen zu Signalkörpern sicher lösen, auch wenn die Bildkombination auf den ersten Blick ungewohnt aussieht.
+Mit diesem Schema lassen sich die meisten [Prüfungsfragen zu Signalkörpern im SBF See](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/) sicher lösen, auch wenn die Bildkombination auf den ersten Blick ungewohnt aussieht.
 
 ## Fazit
 

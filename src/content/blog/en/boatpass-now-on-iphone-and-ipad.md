@@ -54,7 +54,7 @@ Enter your exam date and BoatPass plans your **daily goal** up to that day. **Ex
 
 ### Navigation and knots
 
-For the SBF See there are all **15 navigation tasks** with a step-by-step solution. For the practical exam you will find the **10 sailor's knots** with pictures.
+For the SBF See there are all **[15 navigation tasks](/en/sbf-coastal-navigation-tasks/)** with a step-by-step solution. For the practical exam you will find the **10 sailor's knots** with pictures.
 
 ### In English and German, also offline
 

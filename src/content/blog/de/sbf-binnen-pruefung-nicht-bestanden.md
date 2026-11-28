@@ -64,7 +64,7 @@ Was du dir dabei auch bewusst machen darfst: Eine nicht bestandene Prüfung ist 
 
 ## Häufige Gründe, warum die Theorieprüfung nicht klappt
 
-Bei der Theorie scheitern die meisten Kandidatinnen und Kandidaten nicht an fehlendem Grundverständnis, sondern an ein paar wiederkehrenden Fallen: zu oberflächlich gelernte Lichterführung und Schallzeichen, Auswendiglernen statt Verstehen bei Ausweich- und Vorfahrtsregeln, oder fehlende Übung unter echten Zeitbedingungen. Eine ausführliche Übersicht mit konkreten Lösungsansätzen findest du im Artikel [Die häufigsten Fehler bei der SBF-Prüfung](/blog/haeufigste-fehler-sbf/). Wenn du wissen willst, welche Fragen erfahrungsgemäß besonders knifflig sind, hilft dir außerdem der Beitrag [Die schwierigsten SBF-Prüfungsfragen](/blog/schwierigste-sbf-pruefungsfragen/) dabei, dich gezielt auf diese Stolperfallen vorzubereiten.
+Bei der Theorie scheitern die meisten Kandidatinnen und Kandidaten nicht an fehlendem Grundverständnis, sondern an ein paar wiederkehrenden Fallen: zu oberflächlich gelernte Lichterführung und Schallzeichen, Auswendiglernen statt Verstehen bei [Ausweich- und Vorfahrtsregeln](/sbf-binnen-pruefungsfragen/ausweichregeln-und-begegnen/), oder fehlende Übung unter echten Zeitbedingungen. Eine ausführliche Übersicht mit konkreten Lösungsansätzen findest du im Artikel [Die häufigsten Fehler bei der SBF-Prüfung](/blog/haeufigste-fehler-sbf/). Wenn du wissen willst, welche Fragen erfahrungsgemäß besonders knifflig sind, hilft dir außerdem der Beitrag [Die schwierigsten SBF-Prüfungsfragen](/blog/schwierigste-sbf-pruefungsfragen/) dabei, dich gezielt auf diese Stolperfallen vorzubereiten.
 
 ## Bei der praktischen Prüfung durchgefallen?
 
@@ -77,7 +77,7 @@ Bei der Praxis hilft vor allem eines: mehrfach unter realistischen Bedingungen �
 Nach einem nicht bestandenen Versuch ist der wichtigste Schritt, nicht einfach genauso weiterzumachen wie vorher, sondern gezielter vorzugehen:
 
 - **Schwachstellen systematisch identifizieren.** Statt den gesamten Fragenkatalog erneut komplett durchzuarbeiten, konzentriere dich auf die Themenbereiche, in denen du wiederholt Fehler machst. Ein Fehlertraining, das dir automatisch häufiger die Fragen zeigt, die du falsch beantwortest, spart hier viel Zeit gegenüber wahllosem Wiederholen.
-- **Unter echten Prüfungsbedingungen üben.** Absolviere vor dem nächsten Termin mehrere vollständige Probeprüfungen mit Zeitlimit und ohne Nachschlagen, damit dich die Prüfungssituation selbst nicht mehr überrascht.
+- **Unter echten Prüfungsbedingungen üben.** Absolviere vor dem nächsten Termin mehrere [vollständige Probeprüfungen](/sbf-binnen-pruefungsfragen/fragebogen/) mit Zeitlimit und ohne Nachschlagen, damit dich die Prüfungssituation selbst nicht mehr überrascht.
 - **Regelmäßig statt in großen Blöcken lernen.** Kurze, tägliche Lerneinheiten festigen Wissen zuverlässiger als seltene, dafür sehr lange Sessions. Weitere Tipps rund um Lernrhythmus und Prüfungsvorbereitung findest du im Artikel [Mit diesen 5 Tipps die SBF-Prüfung beim ersten Versuch bestehen](/blog/5-tipps-sbf-bestehen/), die genauso gut für die zweite Chance gelten.
 - **Praxis gezielt nachholen, nicht nur Theorie.** Ist der praktische Teil das Problem, hilft zusätzliches Üben auf dem Wasser mehr als noch mehr Theoriefragen zu wiederholen.
 

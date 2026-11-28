@@ -54,7 +54,7 @@ The most important point, and the one asked most often in the exam, is **crossin
 
 The detail matters: the right angle refers to the **orientation of the boat (keel line)**, not to the course over ground. Even if current or wind set you sideways, you keep the boat crosswise to the direction of traffic. This makes you **predictable** for commercial shipping, clearly shows that you are crossing rather than travelling along, and gets you out of the danger zone by the shortest route. Cross promptly and with sufficient speed, but wait to start until there is a safe gap in the traffic.
 
-Note: crossing at right angles does not release you from the other [right-of-way rules](/en/blog/right-of-way-collision-rules/) or from the principle of good seamanship. As a small vessel, you must not impede large ships in the lane.
+Note: crossing at right angles does not release you from the other [right-of-way rules](/en/blog/right-of-way-collision-rules/) or from the principle of good seamanship. As a small vessel, you must not impede large ships in the lane. For practice, see the [SBF Coastal exam questions on right of way and traffic separation schemes](/en/sbf-coastal-exam-questions/right-of-way-traffic-separation/), with answers and explanations.
 
 ## Practical Tips for Recreational Boaters
 

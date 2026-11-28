@@ -95,7 +95,7 @@ Wenn du gerade überlegst, den Sportbootführerschein zu machen, gibt es keinen 
 
 Die Sportbootführerschein-Reform 2026 klingt dramatischer, als sie für die meisten Bootsfahrer tatsächlich ist. Bestehende Führerscheine bleiben gültig, die Prüfungsinhalte ändern sich nicht und die einheitliche 15-PS-Grenze für alle Antriebsarten ist eine sinnvolle Vereinfachung. Die größte offene Frage bleibt, wie sich der Wegfall des amtlichen Status auf die internationale Anerkennung auswirkt.
 
-Falls du gerade auf dem Weg zum Sportbootführerschein bist, bleib dran: Die Boatpass-App enthält den vollständigen ELWIS-Fragenkatalog und einen realistischen Prüfungsmodus, mit dem du dich auf genau die Fragen vorbereitest, die auch in der Prüfung drankommen.
+Falls du gerade auf dem Weg zum Sportbootführerschein bist, bleib dran: Die [Bootsführerschein-App Boatpass](/) enthält den vollständigen ELWIS-Fragenkatalog und einen realistischen Prüfungsmodus, mit dem du dich auf genau die Fragen vorbereitest, die auch in der Prüfung drankommen.
 
 ## Quellen
 

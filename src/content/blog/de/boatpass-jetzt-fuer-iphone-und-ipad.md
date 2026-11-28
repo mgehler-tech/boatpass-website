@@ -54,7 +54,7 @@ Du gibst deinen Prüfungstermin ein, und BoatPass plant dein **Tagesziel** bis d
 
 ### Navigation und Knoten
 
-Für den SBF See gibt es alle **15 Navigationsaufgaben** mit Lösungsweg Schritt für Schritt. Für die praktische Prüfung findest du die **10 Seemannsknoten** mit Bildern.
+Für den SBF See gibt es alle **[15 Navigationsaufgaben](/sbf-see-navigationsaufgaben/)** mit Lösungsweg Schritt für Schritt. Für die praktische Prüfung findest du die **10 Seemannsknoten** mit Bildern.
 
 ### Auf Deutsch und Englisch, auch offline
 

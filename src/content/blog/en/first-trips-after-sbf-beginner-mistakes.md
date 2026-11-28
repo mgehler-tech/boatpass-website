@@ -97,7 +97,7 @@ What helps:
 - **keep watching the situation**, not only ahead but also to the sides and behind,
 - when unsure, **reduce speed** and create distance.
 
-To feel more secure out there, refresh the basics regularly, for example with the article on [Right of way and collision rules](/en/blog/right-of-way-collision-rules/).
+To feel more secure out there, refresh the basics regularly, for example with the article on [Right of way and collision rules](/en/blog/right-of-way-collision-rules/). For revision with answers and explanations, work through the exam questions on [right of way on inland waters](/en/sbf-inland-exam-questions/right-of-way-and-meeting/) and on [right of way and traffic separation at sea](/en/sbf-coastal-exam-questions/right-of-way-traffic-separation/).
 
 ## Mistake 7: No plan B
 

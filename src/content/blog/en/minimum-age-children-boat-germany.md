@@ -106,7 +106,7 @@ A few simple principles tend to make a child's first boating experiences positiv
 
 ## How This Comes Up in the SBF Exam
 
-Questions about minimum age and registration requirements rarely appear directly in the theoretical part of the exam, but they're important background knowledge for registration. More frequently tested are the general duties of care and supervision that fall on the skipper, particularly around the safety of passengers on board. With the **Boatpass app**, you can prepare specifically for these topics using the official question catalog, whether you're studying for your own exam or getting ready to guide your kids through theirs someday.
+Questions about minimum age and registration requirements rarely appear directly in the theoretical part of the exam, but they're important background knowledge for registration. More frequently tested are the general duties of care and supervision that fall on the skipper, particularly around the safety of passengers on board. Good places to start are the [SBF Inland exam questions on law and licensing](/en/sbf-inland-exam-questions/law-licence-water-sports/) and the [SBF Coastal questions on law and basic rules](/en/sbf-coastal-exam-questions/law-and-basic-rules/). With the **Boatpass app**, you can prepare specifically for these topics using the official question catalog, whether you're studying for your own exam or getting ready to guide your kids through theirs someday.
 
 ## Conclusion
 

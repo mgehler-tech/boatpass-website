@@ -59,7 +59,7 @@ Wo genau die Grenze zwischen beiden verläuft – etwa an der Elbe, der Trave od
 | Praktische Prüfung | Ja | Ja (auf Küstengewässer) |
 | [Knotenprüfung](/blog/wichtigste-knoten-sbf/) | Ja | Ja |
 
-Der **wesentliche Unterschied**: Der SBF See beinhaltet eine schriftliche **Navigationsaufgabe** – du musst Kurse auf einer Seekarte einzeichnen, Peilungen berechnen und mit dem Kompass umgehen. Das erfordert zusätzliches Üben und macht die SBF-See-Prüfung anspruchsvoller.
+Der **wesentliche Unterschied**: Der SBF See beinhaltet eine schriftliche **[Navigationsaufgabe](/sbf-see-navigationsaufgaben/)** – du musst Kurse auf einer Seekarte einzeichnen, Peilungen berechnen und mit dem Kompass umgehen. Das erfordert zusätzliches Üben und macht die SBF-See-Prüfung anspruchsvoller.
 
 ## Kosten im Vergleich
 
@@ -75,7 +75,7 @@ Der **wesentliche Unterschied**: Der SBF See beinhaltet eine schriftliche **Navi
 
 Wenn du langfristig beide Scheine machen willst: Mach sie **zusammen**. Bei einer Kombiprüfung (beide an einem Tag) zahlst du nur **179 €** Prüfungsgebühr statt 279 € (131 + 148 €) einzeln – eine Ersparnis von 100 € allein bei der Prüfungsgebühr.
 
-Empfehlung der meisten Bootsschulen: Beginne mit dem **SBF See** (schwieriger), danach fällt der SBF Binnen erheblich leichter, weil die Basisfragen (72 Fragen, die für beide Scheine gleich sind) bereits geübt sind.
+Empfehlung der meisten Bootsschulen: Beginne mit dem **SBF See** (schwieriger), danach fällt der SBF Binnen erheblich leichter, weil die [Basisfragen](/sbf-basisfragen/) (72 Fragen, die für beide Scheine gleich sind) bereits geübt sind.
 
 ## Welchen soll ich zuerst machen?
 

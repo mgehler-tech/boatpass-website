@@ -147,7 +147,7 @@ If you want to charter on holiday with your dog, clarify two things early:
 
 Children and dogs on board are no reason to give up boating, but they do call for more preparation. The key elements are **well-fitting life jackets**, a few clear rules on board, an engine that is off while people swim, and a plan for the case that someone does end up in the water. If you also keep an eye on sun, cold and enough drinking water, the day on the water will be a good memory for everyone. How early children may take the helm themselves is explained in our article on the [minimum age for children on a boat in Germany](/en/blog/minimum-age-children-boat-germany/).
 
-Many of the basics in this article, from rescue equipment and the man overboard manoeuvre to the skipper's duties, are also part of the SBF exam. With the **Boatpass app** you can practise every question from the official ELWIS question catalogue and simulate the exam realistically in exam mode.
+Many of the basics in this article, from rescue equipment and the man overboard manoeuvre to the skipper's duties, are also part of the SBF exam. You will find them among the [SBF Inland questions on weather, environment and safety](/en/sbf-inland-exam-questions/weather-environment-safety/) and the [SBF Coastal exam questions on seamanship, safety and distress signals](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/). With the **Boatpass app** you can practise every question from the official ELWIS question catalogue and simulate the exam realistically in exam mode.
 
 ## Sources
 

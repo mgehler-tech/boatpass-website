@@ -54,7 +54,7 @@ Wer die Nachtsicht bewusst schützt, erkennt schwache Lichter und dunkle Hindern
 
 ## Orientierung bei Nacht
 
-Tagsüber orientierst du dich an Küstenlinien, Gebäuden und Tonnen. Nachts verschwinden diese Bezugspunkte, dafür treten andere hervor. **Leuchtfeuer und befeuerte Seezeichen** werden jetzt zu deinen wichtigsten Marken. Viele Feuer haben eine eigene **Kennung**, also ein festes Muster aus Blitzen, Blinken oder Unterbrechungen, das in der Seekarte verzeichnet ist. Über diese Kennung kannst du ein Feuer eindeutig identifizieren und deine Position bestimmen.
+Tagsüber orientierst du dich an Küstenlinien, Gebäuden und Tonnen. Nachts verschwinden diese Bezugspunkte, dafür treten andere hervor. **Leuchtfeuer und befeuerte Seezeichen** werden jetzt zu deinen wichtigsten Marken. Viele Feuer haben eine eigene **Kennung**, also ein festes Muster aus Blitzen, Blinken oder Unterbrechungen, das in der Seekarte verzeichnet ist. Über diese Kennung kannst du ein Feuer eindeutig identifizieren und deine Position bestimmen. Wie sicher du Kennungen schon deuten kannst, testest du mit den [SBF-See-Prüfungsfragen zu Leuchtfeuern und Kennungen](/sbf-see-pruefungsfragen/leuchtfeuer/).
 
 Auch die **Betonnung** hilft weiter: Wichtige Tonnen sind befeuert und zeigen Farben, die du dem Lateralsystem zuordnen kannst. Wie die Betonnung grundsätzlich aufgebaut ist, liest du im Beitrag [Seezeichen und Lateralsystem](/blog/seezeichen-lateralsystem/) nach. Ergänzend gibt dir ein **Kartenplotter mit GPS** eine verlässliche Positionsanzeige, die du aber immer mit dem abgleichst, was du draußen tatsächlich siehst. Verlass dich nie allein auf ein einzelnes Gerät, sondern kombiniere Sicht, Karte, Kompass und Plotter.
 

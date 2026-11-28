@@ -85,7 +85,7 @@ When children and teenagers may take the helm themselves – and when they can d
 
 The SBF exam consists of **theory** and **practical**. Often both take place on the same date or on consecutive days:
 
-- **Theory:** a multiple-choice question paper (for the SBF See plus the navigation task)
+- **Theory:** a multiple-choice question paper (for the SBF See plus the [chart-based navigation task](/en/sbf-coastal-navigation-tasks/))
 - **Practical:** maneuvers on the boat plus knots
 
 You register for both parts together. If you fail one part, you can usually retake just that part within a certain period without repeating everything.
@@ -112,7 +112,7 @@ If you combine SBF Binnen and See, you save, because parts of the exam and fees 
 
 ## Conclusion
 
-Registration for the SBF exam goes through the DSV or DMYV associations – most easily through your boating school, or alternatively as a direct applicant. The key items are the medical certificate, a passport photo and proof of age. Gathering the documents early avoids delays. For the theory you can prepare for free in the Boatpass app with the official ELWIS question catalog – including an exam simulation, so on exam day you know exactly what to expect.
+Registration for the SBF exam goes through the DSV or DMYV associations – most easily through your boating school, or alternatively as a direct applicant. The key items are the medical certificate, a passport photo and proof of age. Gathering the documents early avoids delays. For the theory you can prepare for free in the [Boatpass boating license app](/en/) with the official ELWIS question catalog – including an exam simulation, so on exam day you know exactly what to expect.
 
 ## Sources
 

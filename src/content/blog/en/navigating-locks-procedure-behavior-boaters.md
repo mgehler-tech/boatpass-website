@@ -95,7 +95,7 @@ A frequent mistake is entering too fast, especially when the chamber already loo
 
 ## How This Shows Up in the SBF Exam
 
-Locks are part of the route-knowledge material (Streckenkenntnis) tested in the theory portion of the [SBF Inland](/en/sbf-inland/) exam. Typical questions cover the meaning of the light signals, the priority relationship between commercial and recreational traffic, and the basic rules for mooring inside the chamber. The [official ELWIS question catalog](/en/sbf-inland-exam-questions/) tests less about the technical workings of a lock and more about reliably recognizing the signals and understanding why certain behavioral rules exist. With the **Boatpass app**, you can practice exactly these questions in exam mode and immediately see where any gaps remain before it counts in the real [SBF exam](/en/sbf-exam/).
+Locks are part of the route-knowledge material (Streckenkenntnis) tested in the theory portion of the [SBF Inland](/en/sbf-inland/) exam. Typical questions cover the meaning of the light signals, the priority relationship between commercial and recreational traffic, and the basic rules for mooring inside the chamber. You'll find them collected, with answers and explanations, in the [SBF Inland exam questions on signboards, bridges and locks](/en/sbf-inland-exam-questions/signboards-bridges-locks/). The [official ELWIS question catalog](/en/sbf-inland-exam-questions/) tests less about the technical workings of a lock and more about reliably recognizing the signals and understanding why certain behavioral rules exist. With the **Boatpass app**, you can practice exactly these questions in exam mode and immediately see where any gaps remain before it counts in the real [SBF exam](/en/sbf-exam/).
 
 ## Conclusion
 

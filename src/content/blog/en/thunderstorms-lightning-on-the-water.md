@@ -54,7 +54,7 @@ The earlier you notice a building storm, the more time you have to react. Typica
 - **Freshening, gusty, or suddenly shifting wind** shortly before the storm hits.
 - **Distant rumbles of thunder**, even before you can see any lightning.
 
-Alongside your own observations, keep an eye on official weather warnings before and during your trip. Our article on [marine weather reports and warnings](/en/blog/marine-weather-report-warnings-weather-services-for-skippers/) explains which official sources to use and how to read warning levels correctly.
+Alongside your own observations, keep an eye on official weather warnings before and during your trip. Our article on [marine weather reports and warnings](/en/blog/marine-weather-report-warnings-weather-services-for-skippers/) explains which official sources to use and how to read warning levels correctly. Questions on air pressure, the Beaufort scale and gale warnings, with answers, are in the [SBF Coastal weather exam questions](/en/sbf-coastal-exam-questions/weather/).
 
 ## The 30-30 Rule: Estimating Distance to a Storm
 

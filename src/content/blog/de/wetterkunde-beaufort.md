@@ -93,6 +93,8 @@ Vor jeder Fahrt gehört der **Seewetterbericht** zur Vorbereitung. Er nennt unte
 3. **Barisches Windgesetz** und **Land-/Seewind** mit einer einfachen Skizze einprägen.
 4. **Wetterzeichen** als Ursache-Wirkung-Paare lernen (fallender Druck → schlechtes Wetter).
 
+Zum Abfragen eignen sich anschließend die [Wetter-Prüfungsfragen zum SBF See](/sbf-see-pruefungsfragen/wetter/) mit Antworten und Erklärungen.
+
 ## Fazit
 
 Wetterkunde wirkt umfangreich, lässt sich aber auf wenige Kernpunkte reduzieren: die Beaufort-Skala mit ihren Wirkungen und Warnschwellen, der Unterschied zwischen Hoch und Tief, das barische Windgesetz und die thermischen Land-/Seewinde. Wer diese Bausteine versteht, beantwortet die Prüfungsfragen sicher. In der Boatpass-App kannst du die Wetterfragen gezielt mit dem offiziellen ELWIS-Fragenkatalog üben – inklusive der typischen Beaufort-Tabellen.

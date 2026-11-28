@@ -107,7 +107,7 @@ Das Thema Alkohol und Fahrtüchtigkeit taucht im ELWIS-Fragenkatalog für den [S
 - Was hat ein Schiffsführer zu tun, wenn er merkt, dass er nicht mehr sicher fahren kann?
 - Welche rechtlichen Konsequenzen drohen bei alkoholbedingter Fahruntüchtigkeit auf dem Wasser?
 
-Die Kernaussage für die Prüfung: Der Schiffsführer ist jederzeit für die sichere Führung des Fahrzeugs verantwortlich. Ist er durch Alkohol, Drogen oder Krankheit beeinträchtigt, darf er das Schiff nicht führen – unabhängig von einem konkreten Promillewert.
+Die Kernaussage für die Prüfung: Der Schiffsführer ist jederzeit für die sichere Führung des Fahrzeugs verantwortlich. Ist er durch Alkohol, Drogen oder Krankheit beeinträchtigt, darf er das Schiff nicht führen – unabhängig von einem konkreten Promillewert. Fragen zu den Pflichten des Schiffsführers übst du thematisch sortiert mit den [Binnen-Prüfungsfragen zu Recht und Wassersport](/sbf-binnen-pruefungsfragen/recht-fuehrerschein-wassersport/) und den [SBF-See-Prüfungsfragen zu Recht und Grundregeln](/sbf-see-pruefungsfragen/recht-und-grundregeln/).
 
 Mehr zu den häufigsten Prüfungsthemen findest du in unserem Artikel zu den [schwierigsten SBF-Prüfungsfragen](/blog/schwierigste-sbf-pruefungsfragen/).
 

@@ -42,7 +42,7 @@ Zum Vergleich: Beim Auto-Führerschein fallen aktuell über **40 %** durch die T
 - **Starkwindwarnung:** Windstärke 6–7 Bft
 - **Sturmwarnung:** ab Windstärke 8 Bft
 
-**Tipp:** Merksatz: „Sechs und sieben – stark geblieben, acht und mehr – Sturm kommt her." Die komplette [Beaufort-Skala und Wetterkunde für den SBF See](/blog/wetterkunde-beaufort/) erklären wir in einem eigenen Beitrag.
+**Tipp:** Merksatz: „Sechs und sieben – stark geblieben, acht und mehr – Sturm kommt her." Die komplette [Beaufort-Skala und Wetterkunde für den SBF See](/blog/wetterkunde-beaufort/) erklären wir in einem eigenen Beitrag. Die übrigen Wetterfragen übst du mit Antworten und Erklärungen bei den [SBF-See-Prüfungsfragen zum Wetter](/sbf-see-pruefungsfragen/wetter/).
 
 ### Schwerpunkt: Spezifische See-Fragen
 
@@ -64,7 +64,7 @@ Die schwierigsten Themenbereiche beim [SBF See](/sbf-see/):
 
 Die schwierigste SBF-Binnen-Frage betrifft Trimmfehler bei einer Jolle auf Amwindkursen – mit einer Fehlerquote von rund 48 %. Fast jeder zweite Prüfling beantwortet sie falsch.
 
-**Warum?** Die Segelfragen (47 Fragen im Katalog) sind generell die schwierigsten im [SBF Binnen](/sbf-binnen/). Wer den SBF Binnen nur unter Motor ablegt, muss die Segelfragen nicht beantworten. Aber wer den Geltungsbereich Segel dazunimmt, sollte diesen Themenblock besonders intensiv üben.
+**Warum?** Die [Segelfragen](/sbf-binnen-pruefungsfragen/segeln/) (47 Fragen im Katalog) sind generell die schwierigsten im [SBF Binnen](/sbf-binnen/). Wer den SBF Binnen nur unter Motor ablegt, muss die Segelfragen nicht beantworten. Aber wer den Geltungsbereich Segel dazunimmt, sollte diesen Themenblock besonders intensiv üben.
 
 ### Die typischen Problemfelder beim SBF Binnen
 

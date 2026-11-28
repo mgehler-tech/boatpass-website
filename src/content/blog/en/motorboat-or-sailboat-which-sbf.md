@@ -25,7 +25,7 @@ Before you start preparing for the Sportbootführerschein, Germany's sport boat 
 The [SBF Inland](/en/sbf-inland/) has two separate scopes: **under engine** and **under sail**. If you only want to run a motorboat, you register for the exam under engine. If you also or exclusively want to sail, you additionally need the sailing scope, and that affects several things:
 
 - **Minimum age:** the SBF Inland under engine requires a minimum age of 16, while the sailing scope can already be taken from age 14.
-- **Theory:** on top of the 72 base questions and 181 specific inland questions, the sailing scope adds 47 further sailing questions that you have to learn separately.
+- **Theory:** on top of the [72 base questions](/en/sbf-basic-questions/) and 181 specific inland questions, the sailing scope adds [47 further sailing questions](/en/sbf-inland-exam-questions/sailing/) that you have to learn separately.
 - **Practical exam:** the practical exam is taken separately for each scope, so you have to demonstrate your skills both under engine and under sail if you want to hold both.
 
 If you take the SBF Inland under engine only, you don't have to learn the sailing questions or prove sailing practice. The reverse also holds: if you only want to sail, you can in theory limit yourself to that scope, though in practice most sailing schools and instructors cover both scopes together, because many maneuvers overlap.
@@ -90,7 +90,7 @@ If you're still unsure which license and scope actually fits what you have in mi
 
 ## Conclusion
 
-Engine or sail is more than a matter of taste, it directly determines how much theory you study and which practical skills you have to demonstrate. For the SBF Inland, the sailing scope means 47 additional questions and its own practical exam; for the SBF Coastal, that split doesn't exist in theory, even though practical sailing experience should still be built up deliberately. Think honestly, before you register, about how you actually plan to boat going forward, it saves study time and unnecessary add-on exams. With the Boatpass app you can study the complete official ELWIS question catalog, sailing questions included, and practice in exam mode no matter which scope you choose.
+Engine or sail is more than a matter of taste, it directly determines how much theory you study and which practical skills you have to demonstrate. For the SBF Inland, the sailing scope means 47 additional questions and its own practical exam; for the SBF Coastal, that split doesn't exist in theory, even though practical sailing experience should still be built up deliberately. Think honestly, before you register, about how you actually plan to boat going forward, it saves study time and unnecessary add-on exams. With the [Boatpass boating license app](/en/) you can study the complete official ELWIS question catalog, sailing questions included, and practice in exam mode no matter which scope you choose.
 
 ## Sources
 

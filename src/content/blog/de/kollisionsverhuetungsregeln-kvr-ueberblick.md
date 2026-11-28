@@ -102,8 +102,8 @@ Bei Nebel oder starkem Regen, wenn sich Fahrzeuge **nicht sehen** können, gelte
 Die KVR wirken auf den ersten Blick trocken, lassen sich aber gut strukturieren:
 
 1. **Mit den Grundpflichten starten:** Ausguck, sichere Geschwindigkeit und gute Seemannschaft sind die Basis für alles andere.
-2. **Die Ausweichregeln an Situationen üben:** Zeichne dir Begegnungen auf oder nutze Prüfungsbilder und entscheide jeweils, wer ausweicht.
-3. **Lichter und Signalkörper in Gruppen lernen:** erst die Grundlichter, dann die Sonderfälle mit Merksprüchen.
+2. **Die Ausweichregeln an Situationen üben:** Zeichne dir Begegnungen auf oder nutze Prüfungsbilder und entscheide jeweils, wer ausweicht. Dafür eignen sich die [Prüfungsfragen zu Ausweichregeln und Verkehrstrennung im SBF See](/sbf-see-pruefungsfragen/ausweichregeln-verkehrstrennung/).
+3. **Lichter und Signalkörper in Gruppen lernen:** erst die Grundlichter, dann die Sonderfälle mit Merksprüchen. Anschließend prüfst du dein Wissen mit den [SBF-See-Fragen zu Lichtern und Signalkörpern](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/).
 4. **Schallsignale laut mitzählen:** Kurze und lange Töne prägen sich über das Hören besser ein.
 
 ## Fazit
