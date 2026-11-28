@@ -10,6 +10,9 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      issues: write   # Fehlschläge als Issue melden (siehe letzte zwei Schritte)
+    env:
+      ALERT_TITLE: 'GSC Feedback Loop schlägt fehl'
     steps:
       - uses: actions/checkout@v4
 
@@ -48,3 +51,35 @@ jobs:
           git add docs/seo-automation/gsc-findings.md
           git commit -m "chore(gsc): Findings-Update $(date +%Y-%m-%d)"
           git push
+
+      # Von Anfang August bis Ende November 2026 scheiterte der Lauf jede Woche, ohne
+      # dass es auffiel (Service-Konto bei Google gelöscht). Deshalb: Fehlschlag →
+      # ein offenes Issue (bei weiteren Fehlschlägen ein Kommentar statt Duplikat),
+      # nächster erfolgreicher Lauf → Issue automatisch schließen.
+      - name: Fehlschlag als Issue melden
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          BODY="Der Lauf $RUN_URL ist fehlgeschlagen. Ohne diesen Lauf aktualisiert sich docs/seo-automation/gsc-findings.md nicht. Fehlerbehebung: docs/seo-automation/gsc-setup.md, Abschnitt „Fehlerbehebung“."
+          NUM=$(gh issue list --state open --search "in:title \"$ALERT_TITLE\"" --json number,title \
+            --jq ".[] | select(.title == \"$ALERT_TITLE\") | .number" | head -1)
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body "$BODY"
+          else
+            gh issue create --title "$ALERT_TITLE" --body "$BODY"
+          fi
+
+      - name: Offenes Fehler-Issue schließen
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          NUM=$(gh issue list --state open --search "in:title \"$ALERT_TITLE\"" --json number,title \
+            --jq ".[] | select(.title == \"$ALERT_TITLE\") | .number" | head -1)
+          if [ -n "$NUM" ]; then
+            gh issue close "$NUM" --comment "Lauf $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID war wieder erfolgreich."
+          fi
