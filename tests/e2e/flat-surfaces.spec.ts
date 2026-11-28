@@ -39,7 +39,7 @@ for (const scheme of ['light', 'dark'] as const) {
     // Kein Glanzkreis mehr (::before war ein radialer Verlauf).
     expect(await css(card, 'content', '::before')).toMatch(/^(none|normal)$/);
     const bg = await css(card, 'background-color');
-    expect(bg).toBe(scheme === 'light' ? 'rgb(11, 21, 48)' : 'rgb(8, 11, 20)');
+    expect(bg).toBe(scheme === 'light' ? 'rgb(11, 21, 48)' : 'rgb(23, 36, 71)');
     for (const sel of ['.cta-banner-title', '.cta-banner-subtitle', '.cta-banner-platforms']) {
       expect(contrast(await css(page.locator(sel), 'color'), bg), sel).toBeGreaterThanOrEqual(4.5);
     }

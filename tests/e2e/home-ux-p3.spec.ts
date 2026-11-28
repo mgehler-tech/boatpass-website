@@ -169,3 +169,33 @@ test.describe('Abschluss-CTA als ein Block', () => {
     expect(lede.y - (title.y + title.height)).toBeLessThan(48);
   });
 });
+
+// Dark-Mode-Rhythmus: Die Tiefsee-Bänder (Gründer, Abschluss) müssen sich in
+// beiden Modi klar vom Seitengrund abheben. Vorher lag --h-deep im Dunkelmodus
+// bei 1,04:1 zum Grund, die Startseite las sich wie eine einzige Fläche.
+test.describe('Tiefsee-Bänder heben sich vom Seitengrund ab', () => {
+  const lum = (c: string) => {
+    const [r, g, b] = c.match(/\d+(\.\d+)?/g)!.slice(0, 3).map(Number).map(v => {
+      const s = v / 255;
+      return s <= 0.03928 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4;
+    });
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  };
+  for (const scheme of ['light', 'dark'] as const) {
+    test(`${scheme}: Gründer und Abschluss vs. Grund`, async ({ page }) => {
+      await page.emulateMedia({ colorScheme: scheme });
+      await page.goto('/');
+      const body = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+      for (const sel of ['.hf.h-deep', '.hx.h-deep']) {
+        const bg = await page.locator(sel).evaluate(el => getComputedStyle(el).backgroundColor);
+        const [hi, lo] = [lum(bg), lum(body)].sort((a, b) => b - a);
+        expect((hi + 0.05) / (lo + 0.05), `${sel} ${bg} vs ${body}`).toBeGreaterThanOrEqual(1.2);
+        // Im Dunkelmodus ist das Band der Akzent: heller als der Grund, nicht dunkler.
+        if (scheme === 'dark') expect(lum(bg)).toBeGreaterThan(lum(body));
+        // Kante nur im Dunkelmodus.
+        const shadow = await page.locator(sel).evaluate(el => getComputedStyle(el).boxShadow);
+        if (scheme === 'dark') expect(shadow).toContain('inset');
+      }
+    });
+  }
+});

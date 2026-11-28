@@ -49,6 +49,8 @@
   --h-line: var(--h-deep-line);
   --h-line-2: rgba(200, 214, 255, 0.34);
   --h-blue-ink: #9DB8FF;
+  /* Feine Lichtkante oben und unten; nur im Dunkelmodus sichtbar (Token). */
+  box-shadow: inset 0 1px 0 var(--h-deep-edge), inset 0 -1px 0 var(--h-deep-edge);
 }
 
 /* ── Abschnittskopf: Titel + Einleitung ────────────────────────────── */

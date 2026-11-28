@@ -41,6 +41,9 @@
   --h-on-deep: #EEF2FC;
   --h-on-deep-muted: #A8B4D4;
   --h-deep-line: rgba(200, 214, 255, 0.2);
+  /* Kante der Tiefsee-Bänder zum Seitengrund. Hell trägt der Farbsprung
+     (16:1) allein, deshalb keine Linie; im Dunkelmodus siehe unten. */
+  --h-deep-edge: transparent;
 
   --h-display: 'Archivo Variable', 'Inter Variable', 'Inter', system-ui, sans-serif;
   --h-sans: 'Inter Variable', 'Inter', system-ui, sans-serif;
@@ -78,7 +81,13 @@ html.dark {
   --h-port-wash: rgba(214, 59, 59, 0.16);
   --h-stbd-ink: #68D9A0;
   --h-stbd-wash: rgba(30, 142, 87, 0.2);
-  --h-deep: #080B14;
+  /* Tiefsee im Dunkelmodus als heller Navy-Ton über dem Seitengrund, nicht
+     darunter: #080B14 lag nur 2 L* unter #0F1117 (Flächenkontrast 1,04:1), die
+     Bänder "Gründer" und "Abschluss" verschwammen mit der Seite. #172447 liegt
+     rund 10 L* darüber und hat einen klaren Blauton; Text darauf 13,8:1.
+     Wie im Hellmodus ist das Band damit der Akzent der Seite. */
+  --h-deep: #172447;
+  --h-deep-edge: rgba(200, 214, 255, 0.14);
   --h-shadow-device: 0 60px 120px -40px rgba(0,0,0,.8), 0 10px 24px -12px rgba(0,0,0,.6);
 }
 
