@@ -170,6 +170,29 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </p>
     </section>
 
+    <!-- How Boatpass helps with the UBI: placed right after the intro because visitors first want to know whether the app has the real questions (design audit 2026-11-28) -->
+    <section class="pg-section">
+      <h2 class="pg-h2">How Boatpass helps with the UBI</h2>
+      <div class="pg-rows">
+        {([
+          { icon: 'book', title: 'Complete UBI question catalog', desc: 'All official UBI questions on inland radio and ATIS – fully covered, always up to date.' },
+          { icon: 'target', title: 'Exam simulation', desc: 'Practice under real exam conditions with a passing threshold and time pressure.' },
+          { icon: 'refresh', title: 'Mistake training', desc: 'Train only your weak spots – efficiently and in a targeted way.' },
+          { icon: 'chart', title: 'Progress by category', desc: 'See, broken down by topic, how well you\'re prepared for the UBI exam.' },
+        ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
+          <div class="pg-row">
+            <span class="pg-row-icon">
+              <Icon name={f.icon} size={21} strokeWidth={1.75} />
+            </span>
+            <div class="pg-row-body">
+              <p class="pg-row-title">{f.title}</p>
+              <p class="pg-row-text">{f.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
     <!-- Source transparency: official question catalog -->
     <section class="pg-section">
       <CatalogSources lang="en" only="ubi" />
@@ -264,29 +287,6 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </p>
     </section>
 
-    <!-- How Boatpass helps with the UBI -->
-    <section class="pg-section">
-      <h2 class="pg-h2">How Boatpass helps with the UBI</h2>
-      <div class="pg-rows">
-        {([
-          { icon: 'book', title: 'Complete UBI question catalog', desc: 'All official UBI questions on inland radio and ATIS – fully covered, always up to date.' },
-          { icon: 'target', title: 'Exam simulation', desc: 'Practice under real exam conditions with a passing threshold and time pressure.' },
-          { icon: 'refresh', title: 'Mistake training', desc: 'Train only your weak spots – efficiently and in a targeted way.' },
-          { icon: 'chart', title: 'Progress by category', desc: 'See, broken down by topic, how well you\'re prepared for the UBI exam.' },
-        ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={f.icon} size={21} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{f.title}</p>
-              <p class="pg-row-text">{f.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-
     <!-- Learn by category -->
     <section class="pg-section">
       <h2 class="pg-h2">Learn by category</h2>
@@ -346,18 +346,17 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 
     <!-- Internal links -->
     <section class="pg-section pg-section--related">
-      <h2 class="pg-h2 pg-h2--sm">Related licenses</h2>
+      <h2 class="pg-h2 pg-h2--sm">Further reading</h2>
+      <!-- At most six links for this licence, everything else via the blog, as on the SBF pages (design audit 2026-11-28). -->
       <ul class="pg-related">
         <li><a href="/en/radio-certificate-app/">Radio certificate apps compared<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/sbf-inland/">Learn SBF Inland with Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/sbf-coastal/">Learn SBF Coastal with Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/src/">SRC – Short Range Certificate for marine radio<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/faq/">Frequently asked questions about the boating license<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/ubi-vs-src-radio-license/">UBI or SRC – which radio certificate fits your boat?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/ubi-question-catalog-2026/">UBI question catalog 2026: what changes on October 1<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/blog/ubi-vs-src-radio-license/">UBI or SRC – which radio certificate fits your boat?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/distress-signals-at-sea/">Distress signals at sea: what you need to know<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/gps-chartplotter-vhf-modern-navigation/">GPS, chartplotters & VHF radio – modern onboard navigation<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/sbf-inland/">Learn SBF Inland with Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
+      <PageLink lang="en" href="/en/blog/" class="pg-link--spaced">All articles in the guides</PageLink>
     </section>
 
   </PageLayout>

@@ -93,6 +93,9 @@ const faqSchema = {
   </PageHead>
 
   <PageLayout>
+    {/* Am Handy steht diese Karte hinter dem Fragebogen statt davor, damit
+        „Bogen starten" im ersten Bildschirm bleibt; die Umordnung macht
+        catalog.css (Fragebogenseite am Handy), PageLayout bleibt unverändert. */}
     <PageFacts slot="aside" lang={lang} title={de ? 'So wird gewertet' : 'How it is marked'} items={facts} product={binnen ? 'sbfBinnen' : 'sbfSee'} />
 
     <PracticeTest lang={lang} catalog={catalog} />

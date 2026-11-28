@@ -1,5 +1,7 @@
 /**
- * Hell/Dunkel-Umschalter (Header, auf allen Seiten und Breiten).
+ * Hell/Dunkel-Umschalter (auf allen Seiten): ab 1024 px in der Kopfzeile,
+ * darunter im Fuß des mobilen Menüs. Beide Pillen stehen im DOM; deshalb
+ * arbeitet das Skript über Klasse und data-Attribut statt über IDs.
  *
  * Der Zustand liegt als Klasse `dark` am <html> und in localStorage `theme`;
  * das Inline-Skript im BaseLayout stellt ihn vor dem ersten Paint wieder her.

@@ -182,6 +182,86 @@ test.describe('Fragebogen', () => {
     await expect(page.locator('fieldset[data-n="6"] .cq-more a')).toHaveAttribute('href', '/sbf-basisfragen/#frage-6');
   });
 
+  test('DE Binnen 375px: klebende Leiste mit Fortschritt, Sprung zur nächsten offenen Frage und Abgeben', async ({ page }) => {
+    // Bewegungsreduktion: Sprünge scrollen dann sofort, die Positionen sind direkt messbar.
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.goto(practiceUrl('binnen', 'de'));
+    await page.locator('[data-pt-setup] select').selectOption('1');
+    await page.locator('[data-pt-setup] button[type="submit"]').click();
+    const qs = page.locator('fieldset.pt-q');
+    await expect(qs).toHaveCount(30);
+    const nums = await qs.evaluateAll(els => els.map(e => Number((e as HTMLElement).dataset.n)));
+
+    const bar = page.locator('[data-pt-bar]');
+    const meter = bar.getByRole('progressbar', { name: 'Fortschritt' });
+    const next = bar.getByRole('button', { name: 'Nächste offene' });
+    const handIn = bar.getByRole('button', { name: 'Abgeben' });
+    await expect(bar).toBeVisible();
+    await expect(meter).toHaveAttribute('aria-valuenow', '0');
+    await expect(meter).toHaveAttribute('aria-valuemax', '30');
+    await expect(meter).toHaveAttribute('aria-valuetext', '0 von 30 beantwortet');
+    // Leiste passt bei 375 px in die Breite (höchstens zwei Zeilen plus Balken).
+    const barBox = (await bar.boundingBox())!;
+    expect(barBox.x + barBox.width).toBeLessThanOrEqual(375);
+    expect(barBox.height).toBeLessThanOrEqual(130);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
+
+    // Sprung zur ersten offenen Frage: Fokus auf ihrer ersten Antwort, nicht unter Kopf und Leiste.
+    await next.click();
+    await expect(page.locator(`fieldset[data-n="${nums[0]}"] input`).first()).toBeFocused();
+    for (const n of nums.slice(0, 2)) await page.locator(`input[name="q${n}"][value="0"]`).check({ force: true });
+    await expect(meter).toHaveAttribute('aria-valuenow', '2');
+    await next.click();
+    const target = page.locator(`fieldset[data-n="${nums[2]}"]`);
+    await expect(target.locator('input').first()).toBeFocused();
+    await expect(target).toHaveClass(/is-target/);
+    const stuck = (await bar.boundingBox())!;
+    expect((await target.boundingBox())!.y).toBeGreaterThanOrEqual(stuck.y + stuck.height);
+
+    // Abgeben in der Leiste nimmt denselben Weg wie unten: Rückfrage bei offenen Fragen.
+    let message = '';
+    page.once('dialog', d => { message = d.message(); void d.dismiss(); });
+    await handIn.click();
+    await expect.poll(() => message).toBe('Noch 28 Fragen offen. Trotzdem abgeben?');
+    await expect(page.locator('[data-pt-result]')).toBeHidden();
+
+    // Alles beantwortet: Sprung-Knopf verschwindet, Abgeben bleibt und wertet aus.
+    for (const n of nums.slice(2)) await page.locator(`input[name="q${n}"][value="0"]`).check({ force: true });
+    await expect(meter).toHaveAttribute('aria-valuenow', '30');
+    await expect(next).toBeHidden();
+    await handIn.click();
+    await expect(page.locator('[data-pt-verdict]')).toHaveText('Bestanden');
+    await expect(bar).toBeHidden();
+    await expect(page.locator('.pt-submit')).toBeHidden();
+  });
+
+  for (const lang of ['de', 'en'] as const) {
+    test(`${lang}: Wertungskarte am Handy hinter dem Fragebogen, am Desktop rechts daneben`, async ({ page }) => {
+      await page.setViewportSize({ width: 375, height: 812 });
+      await page.goto(practiceUrl('see', lang));
+      const setup = page.locator('[data-pt-setup]');
+      const aside = page.locator('.pg-aside');
+      await expect(setup).toBeVisible();
+      expect((await setup.boundingBox())!.y).toBeLessThan((await aside.boundingBox())!.y);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
+      await page.setViewportSize({ width: 1280, height: 900 });
+      const setupBox = (await setup.boundingBox())!;
+      const asideBox = (await aside.boundingBox())!;
+      expect(asideBox.x).toBeGreaterThan(setupBox.x + setupBox.width);
+      expect(await aside.evaluate(el => getComputedStyle(el).position)).toBe('sticky');
+    });
+  }
+
+  test('EN See: Leiste auf Englisch', async ({ page }) => {
+    await page.goto(practiceUrl('see', 'en'));
+    await page.locator('[data-pt-setup] button[type="submit"]').click();
+    const bar = page.locator('[data-pt-bar]');
+    await expect(bar.getByRole('progressbar', { name: 'Progress' })).toHaveAttribute('aria-valuetext', '0 of 30 answered');
+    await expect(bar.getByRole('button', { name: 'Next unanswered' })).toBeVisible();
+    await expect(bar.getByRole('button', { name: 'Hand in' })).toBeVisible();
+  });
+
   test('EN See: Zufallsbogen mit 7 Basis- und 23 spezifischen Fragen', async ({ page }) => {
     await expectMigrated(page, practiceUrl('see', 'en'), { h1: /SBF Coastal practice test/, facts: 5, cta: false });
     await page.locator('[data-pt-setup] button[type="submit"]').click();

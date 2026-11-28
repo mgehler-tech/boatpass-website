@@ -170,6 +170,29 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </p>
     </section>
 
+    <!-- So hilft Boatpass beim SRC: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
+    <section class="pg-section">
+      <h2 class="pg-h2">So hilft Boatpass beim SRC</h2>
+      <div class="pg-rows">
+        {([
+          { icon: 'book', title: 'Vollständiger SRC-Fragenkatalog', desc: 'Alle offiziellen SRC-Fragen für den Küstenbereich – vollständig abgedeckt, immer aktuell.' },
+          { icon: 'target', title: 'Prüfungssimulation', desc: 'Übe unter echten Prüfungsbedingungen mit Zeitdruck und Bestehensgrenze.' },
+          { icon: 'refresh', title: 'Fehlertraining', desc: 'Fokussiere dich auf die Fragen, die du noch nicht sicher beherrschst.' },
+          { icon: 'chart', title: 'Fortschritt nach Kategorie', desc: 'Behalte den Überblick – welche Themen sind schon sicher, wo wird noch geübt?' },
+        ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
+          <div class="pg-row">
+            <span class="pg-row-icon">
+              <Icon name={f.icon} size={21} strokeWidth={1.75} />
+            </span>
+            <div class="pg-row-body">
+              <p class="pg-row-title">{f.title}</p>
+              <p class="pg-row-text">{f.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
     <section class="pg-section">
       <CatalogSources lang="de" only="src" />
@@ -294,29 +317,6 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </p>
     </section>
 
-    <!-- So hilft Boatpass beim SRC -->
-    <section class="pg-section">
-      <h2 class="pg-h2">So hilft Boatpass beim SRC</h2>
-      <div class="pg-rows">
-        {([
-          { icon: 'book', title: 'Vollständiger SRC-Fragenkatalog', desc: 'Alle offiziellen SRC-Fragen für den Küstenbereich – vollständig abgedeckt, immer aktuell.' },
-          { icon: 'target', title: 'Prüfungssimulation', desc: 'Übe unter echten Prüfungsbedingungen mit Zeitdruck und Bestehensgrenze.' },
-          { icon: 'refresh', title: 'Fehlertraining', desc: 'Fokussiere dich auf die Fragen, die du noch nicht sicher beherrschst.' },
-          { icon: 'chart', title: 'Fortschritt nach Kategorie', desc: 'Behalte den Überblick – welche Themen sind schon sicher, wo wird noch geübt?' },
-        ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={f.icon} size={21} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{f.title}</p>
-              <p class="pg-row-text">{f.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-
     <!-- Lernen nach Kategorie -->
     <section class="pg-section">
       <h2 class="pg-h2">Lernen nach Kategorie</h2>
@@ -376,20 +376,17 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 
     <!-- Interne Links -->
     <section class="pg-section pg-section--related">
-      <h2 class="pg-h2 pg-h2--sm">Verwandte Führerscheine</h2>
+      <h2 class="pg-h2 pg-h2--sm">Weiterführende Artikel</h2>
+      <!-- Höchstens sechs Links zum Schein, Rest über den Ratgeber, wie auf den SBF-Seiten (Design-Audit 28.11.2026). -->
       <ul class="pg-related">
         <li><a href="/funkschein-app/">Funkschein-Apps im Vergleich<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/sbf-see/">SBF See lernen mit Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/sbf-binnen/">SBF Binnen lernen mit Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/lrc/">LRC – Long Range Certificate für weltweiten Seefunk<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/ubi/">UBI – UKW-Sprechfunkzeugnis Binnen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/faq/">Häufige Fragen zum Sportbootführerschein<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/ubi-vs-src-funkschein/">UBI oder SRC – welcher Funkschein passt zu deinem Boot?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/seefunk-grundlagen-einsteiger/">Seefunk für Einsteiger: Kanäle, DSC und Notruf verstehen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/sprechfunk-praxis-beispieldialoge-anruf-antwort/">Sprechfunk in der Praxis: Beispieldialoge für Anruf und Antwort<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/notsignale-auf-see/">Notsignale auf See: diese Seenotsignale musst du kennen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/gps-kartenplotter-funkgeraet-moderne-navigation/">GPS, Kartenplotter und Funkgerät – moderne Navigation an Bord<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/sbf-see/">SBF See lernen mit Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
+      <PageLink lang="de" href="/blog/" class="pg-link--spaced">Alle Artikel im Ratgeber</PageLink>
     </section>
 
   </PageLayout>

@@ -30,6 +30,11 @@ const strings = {
   question: de ? 'Frage' : 'Question',
   answered: de ? '{n} von {total} beantwortet' : '{n} of {total} answered',
   submit: de ? 'Bogen abgeben' : 'Hand in paper',
+  // Kurzformen für die klebende Leiste: zwei Knöpfe plus Zähler müssen bei
+  // 375 px in zwei Zeilen passen.
+  submitShort: de ? 'Abgeben' : 'Hand in',
+  next: de ? 'Nächste offene' : 'Next unanswered',
+  progress: de ? 'Fortschritt' : 'Progress',
   unanswered: de ? 'Noch {n} Fragen offen. Trotzdem abgeben?' : '{n} questions still open. Hand in anyway?',
   pass: de ? 'Bestanden' : 'Passed',
   fail: de ? 'Noch nicht bestanden' : 'Not passed yet',
@@ -84,8 +89,22 @@ const maxMinutes = { plain: 45, segel: 60 };
   </form>
 
   <div class="pt-run pt-hidden" data-pt-run>
-    <p class="pt-progress" aria-live="off"><span data-pt-count></span> · <span data-pt-time>00:00</span></p>
     <form data-pt-form novalidate>
+      {/* Klebende Leiste im Formular: Der Bogen ist am Handy ~24.000 px lang,
+          der Abgeben-Knopf unten allein ist dort kaum erreichbar. Die Leiste
+          trägt Zähler, Zeit, Fortschritt, den Sprung zur nächsten offenen Frage
+          und ein zweites Abgeben, das denselben Submit-Pfad (mit Rückfrage bei
+          offenen Fragen) nimmt wie der Knopf am Ende. */}
+      <div class="pt-bar" data-pt-bar>
+        <p class="pt-progress h-num" aria-live="off"><span data-pt-count></span> · <span data-pt-time>00:00</span></p>
+        <div class="pt-bar-actions">
+          <button type="button" class="pt-bar-btn" data-pt-next>{strings.next}</button>
+          <button type="submit" class="pt-bar-btn pt-bar-btn--primary" data-pt-bar-submit>{strings.submitShort}</button>
+        </div>
+        <div class="pt-meter" role="progressbar" aria-label={strings.progress} aria-valuemin="0" aria-valuemax="30" aria-valuenow="0" data-pt-meter>
+          <span class="pt-meter-fill"></span>
+        </div>
+      </div>
       <div data-pt-questions></div>
       <button type="submit" class="h-btn pt-submit">{strings.submit}</button>
     </form>
@@ -146,19 +165,47 @@ const maxMinutes = { plain: 45, segel: 60 };
     const count = root.querySelector<HTMLElement>('[data-pt-count]')!;
     const clock = root.querySelector<HTMLElement>('[data-pt-time]')!;
     const result = root.querySelector<HTMLElement>('[data-pt-result]')!;
+    const bar = root.querySelector<HTMLElement>('[data-pt-bar]')!;
+    const meter = root.querySelector<HTMLElement>('[data-pt-meter]')!;
+    const nextBtn = root.querySelector<HTMLButtonElement>('[data-pt-next]')!;
+    const barSubmit = root.querySelector<HTMLButtonElement>('[data-pt-bar-submit]')!;
     let data: Data | undefined;
     let current: { q: Q; order: number[] }[] = [];
     let started = 0;
     let timer = 0;
     let withSegel = false;
+    let jumping = false;
 
     const elapsed = () => {
       const sec = Math.floor((Date.now() - started) / 1000);
       return `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
     };
+    const isAnswered = (c: { q: Q }) => Boolean(form.querySelector(`input[name="q${c.q.n}"]:checked`));
+    // Weiches Scrollen nur ohne Bewegungsreduktion (WCAG 2.3.3, PRODUCT.md).
+    const scrollBehavior = (): ScrollBehavior => (window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
+    // Höhe der Leiste als CSS-Variable: Die Fragen bekommen daraus ihren
+    // scroll-margin, damit Kopfzeile und Leiste die angesprungene Frage nicht
+    // verdecken. Die Höhe schwankt (eine Zeile am Desktop, zwei am Handy).
+    const measureBar = () => { run.style.setProperty('--pt-bar-h', `${bar.offsetHeight}px`); };
     const updateCount = () => {
-      const n = current.filter(c => form.querySelector(`input[name="q${c.q.n}"]:checked`)).length;
-      count.textContent = fill(s.answered, { n, total: current.length });
+      const n = current.filter(isAnswered).length;
+      const total = current.length;
+      const text = fill(s.answered, { n, total });
+      count.textContent = text;
+      meter.setAttribute('aria-valuemax', String(Math.max(total, 1)));
+      meter.setAttribute('aria-valuenow', String(n));
+      meter.setAttribute('aria-valuetext', text);
+      meter.style.setProperty('--pt-done', total ? String(n / total) : '0');
+      // Alles beantwortet: Der Sprung hat kein Ziel mehr, übrig bleibt Abgeben.
+      nextBtn.hidden = n === total;
+      barSubmit.hidden = total === 0;
+      // Beim Ladefehler (total 0) keinen leeren Fortschrittsbalken mit "0 von 0" ansagen.
+      meter.hidden = total === 0;
+    };
+    const showBar = (on: boolean) => {
+      bar.classList.toggle('pt-hidden', !on);
+      if (!on) run.style.removeProperty('--pt-bar-h');
+      list.querySelectorAll('.pt-q.is-target').forEach(f => f.classList.remove('is-target'));
     };
 
     async function load(): Promise<Data> {
@@ -236,18 +283,57 @@ const maxMinutes = { plain: 45, segel: 60 };
         const d = await load();
         render(pick(d, String(fd.get('sheet'))));
       } catch {
+        // Keine alten Fragen eines vorigen Bogens stehen lassen; die Leiste
+        // zeigt dann nur den Fehler, ohne Sprung- und Abgeben-Knopf.
+        current = [];
+        list.replaceChildren();
+        updateCount();
         count.textContent = s.error;
       }
       result.classList.add('pt-hidden');
+      // Neuer Start ohne „Neuen Bogen wählen": Leiste und unteren Knopf wieder zeigen.
+      form.querySelector<HTMLButtonElement>('.pt-submit')!.hidden = current.length === 0;
+      showBar(true);
       run.classList.remove('pt-hidden');
+      measureBar();
       started = Date.now();
       clearInterval(timer);
       timer = window.setInterval(() => { clock.textContent = elapsed(); }, 1000);
       clock.textContent = '00:00';
-      run.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      run.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
     });
 
-    form.addEventListener('change', updateCount);
+    form.addEventListener('change', e => {
+      updateCount();
+      (e.target as HTMLElement).closest('.pt-q')?.classList.remove('is-target');
+    });
+
+    nextBtn.addEventListener('click', () => {
+      const next = current.find(c => !isAnswered(c));
+      const fs = next && list.querySelector<HTMLElement>(`fieldset[data-n="${next.q.n}"]`);
+      if (!fs) return;
+      measureBar();
+      list.querySelectorAll('.pt-q.is-target').forEach(f => f.classList.remove('is-target'));
+      fs.classList.add('is-target');
+      fs.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+      // Fokus auf die erste Antwort der Frage: Screenreader lesen die Legende
+      // (Fragetext) als Gruppennamen vor, Pfeiltasten wählen direkt eine Antwort.
+      // preventScroll, weil das Scrollen oben samt scroll-margin schon läuft.
+      jumping = true;
+      fs.querySelector<HTMLInputElement>('input')?.focus({ preventScroll: true });
+      jumping = false;
+    });
+
+    // WCAG 2.4.11 (Fokus nicht verdeckt): Beim Zurück-Tabben landet die
+    // fokussierte Antwort sonst unter der klebenden Leiste. Dann so weit
+    // zurückscrollen, dass sie knapp darunter steht.
+    list.addEventListener('focusin', e => {
+      if (jumping || bar.classList.contains('pt-hidden')) return;
+      const target = (e.target as HTMLElement).closest<HTMLElement>('.pt-opt') ?? (e.target as HTMLElement);
+      const top = target.getBoundingClientRect().top;
+      const limit = bar.getBoundingClientRect().bottom + 8;
+      if (top < limit) window.scrollBy({ top: top - limit, behavior: 'auto' });
+    });
 
     form.addEventListener('submit', e => {
       e.preventDefault();
@@ -295,17 +381,19 @@ const maxMinutes = { plain: 45, segel: 60 };
       jump.hidden = !firstWrong;
       if (firstWrong) jump.href = `#${firstWrong.id}`;
       form.querySelector<HTMLButtonElement>('.pt-submit')!.hidden = true;
+      // Nach der Abgabe gibt es nichts mehr zu zählen oder abzugeben.
+      showBar(false);
       result.classList.remove('pt-hidden');
       run.parentElement?.insertBefore(result, run);
       result.focus();
-      result.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      result.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
     });
 
     result.querySelector('[data-pt-again]')!.addEventListener('click', () => {
       run.classList.add('pt-hidden');
       result.classList.add('pt-hidden');
       form.querySelector<HTMLButtonElement>('.pt-submit')!.hidden = false;
-      setup.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      setup.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
       setup.querySelector('select')?.focus();
     });
   }
