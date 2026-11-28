@@ -89,7 +89,7 @@ const faqSchema = {
 };
 
 // HowTo-Schema: der Konfigurator ist eine Schritt-für-Schritt-Anleitung
-// (3-4 Fragen → Empfehlung) – Schritte spiegeln STEPS im Skript unten wider.
+// (3 Fragen → Empfehlung) – Schritte spiegeln STEPS im Skript unten wider.
 const howToSchema = {
   "@context": "https://schema.org",
   "@type": "HowTo",
@@ -98,7 +98,7 @@ const howToSchema = {
   "step": [
     { "@type": "HowToStep", "name": "Revier wählen", "text": "Gib an, ob du auf Binnengewässern, an der Küste (Nord-/Ostsee), auf beiden Revieren oder auf dem Bodensee fahren möchtest." },
     { "@type": "HowToStep", "name": "Motorisierung angeben", "text": "Wähle, ob dein Boot einen Verbrennungsmotor bis oder über 15 PS (11,03 kW) hat, einen Elektroantrieb bis oder über 7,5 kW, oder ob es ein Segelboot ohne (Hilfs-)Motor ist." },
-    { "@type": "HowToStep", "name": "Funknutzung angeben", "text": "Sag, ob du eine UKW-Sprechfunkanlage an Bord bedienen möchtest. Bei Seefunk fragt der Finder zusätzlich nach der Reichweite (küstennah oder weltweit)." },
+    { "@type": "HowToStep", "name": "Funknutzung angeben", "text": "Sag, ob du eine UKW-Sprechfunkanlage an Bord bedienen möchtest. Wer auf See funkt, wählt dabei gleich die Reichweite (küstennah oder weltweit)." },
     { "@type": "HowToStep", "name": "Empfehlung erhalten", "text": "Du erhältst sofort die passende Kombination aus Sportbootführerschein und Funkzeugnis für dein Vorhaben – mit direktem Link zur jeweiligen Detailseite." },
   ],
 };
@@ -331,6 +331,8 @@ const howToSchema = {
     .res-note { font-size:12.5px; color:var(--h-muted); line-height:1.6; margin-top:14px; }
     /* Ergebnis steht an der Stelle des (dann verborgenen) Konfigurators: kein Spaltenabstand davor. */
     .pg-main > #cfg-result { margin-top:0; }
+    /* Sticky-Header (ca. 65 px) darf die Ergebnis-Überschrift beim Hineinscrollen nicht verdecken. */
+    #cfg-result { scroll-margin-top:96px; }
   </style>
 
   <script is:inline define:vars={{ playStoreUrl, iosUrl, chooserPath, PS }}>
@@ -357,16 +359,22 @@ const howToSchema = {
           { v: 'ueber', label: 'Elektro über 7,5 kW', sub: 'mehr als 7,5 kW' },
           { v: 'segel', label: 'Segelboot ohne (Hilfs-)Motor', sub: '' },
         ]},
-        { id: 'funk', q: 'Willst du eine UKW-Sprechfunkanlage bedienen?', options: [
-          { v: 'nein', label: 'Nein', sub: 'kein Funk an Bord' },
-          { v: 'ja', label: 'Ja', sub: 'Funkanlage / DSC an Bord' },
-        ]},
-        { id: 'reichweite', q: 'Wie weit fährst du auf See?',
-          when: function (a) { return a.funk === 'ja' && (a.revier === 'see' || a.revier === 'beides'); },
-          options: [
-            { v: 'kueste', label: 'Küstennah', sub: 'bis ~35 sm (Seegebiet A1)' },
-            { v: 'weltweit', label: 'Weltweit / Hochsee', sub: 'Grenz-/Kurzwelle & Satellit' },
-          ]},
+        // Funk und Reichweite in einer Frage: So bleibt es für alle bei den drei
+        // Fragen, die Intro, Menü und Teaser versprechen, und der Fortschritt
+        // springt nicht nachträglich von "3 von 3" auf "4 von 4". Auf See steckt
+        // die Reichweite in der Antwort (küstennah = SRC, weltweit = LRC),
+        // binnen reicht Ja/Nein (UBI).
+        { id: 'funk', q: 'Willst du eine UKW-Sprechfunkanlage bedienen?', options: function (a) {
+          const nein = { v: 'nein', label: 'Nein', sub: 'kein Funk an Bord' };
+          if (a.revier === 'see' || a.revier === 'beides') {
+            return [
+              nein,
+              { v: 'kueste', label: 'Ja, küstennah', sub: 'bis ~35 sm (Seegebiet A1)' },
+              { v: 'weltweit', label: 'Ja, auch weltweit / Hochsee', sub: 'Grenz-/Kurzwelle & Satellit' },
+            ];
+          }
+          return [nein, { v: 'ja', label: 'Ja', sub: 'Funkanlage / DSC an Bord' }];
+        }},
       ];
 
       const FS = {
@@ -410,7 +418,8 @@ const howToSchema = {
         }
         elQuestion.textContent = step.q;
         elOptions.innerHTML = '';
-        step.options.forEach(function (opt) {
+        const options = typeof step.options === 'function' ? step.options(answers) : step.options;
+        options.forEach(function (opt) {
           const btn = document.createElement('button');
           btn.type = 'button';
           btn.className = 'cfg-opt';
@@ -455,10 +464,11 @@ const howToSchema = {
         } else {
           recs.push({ cat: 'Sportbootführerschein', name: 'Kein Pflicht-Führerschein', href: '/fuehrerscheine/', sub: 'Unterhalb der Führerscheingrenze (15 PS bei Verbrenner, 7,5 kW bei Elektro) ist kein SBF vorgeschrieben. Auf Rhein/Bodensee gelten Ausnahmen; zum Mieten kann ein Charterschein nötig sein.', info: true });
         }
-        if (a.funk === 'ja') {
+        if (a.funk && a.funk !== 'nein') {
+          const seeFunk = a.funk === 'weltweit' ? FUNK.lrc : FUNK.src;
           if (a.revier === 'binnen' || a.revier === 'bodensee') recs.push(FUNK.ubi);
-          else if (a.revier === 'see') recs.push(a.reichweite === 'weltweit' ? FUNK.lrc : FUNK.src);
-          else if (a.revier === 'beides') { recs.push(FUNK.ubi); recs.push(a.reichweite === 'weltweit' ? FUNK.lrc : FUNK.src); }
+          else if (a.revier === 'see') recs.push(seeFunk);
+          else if (a.revier === 'beides') { recs.push(FUNK.ubi); recs.push(seeFunk); }
         }
         return recs;
       }

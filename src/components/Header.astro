@@ -125,7 +125,8 @@ const homeHref = getLocalizedPath(lang, '/');
     <a href={homeHref} class="logo-link">
       <!-- Immer above the fold: lazy-loading würde das Logo unnötig verzögern. -->
       <Image src={appIcon} alt="" width={56} height={56} loading="eager" />
-      Boat<span class="logo-accent">Pass</span>
+      <!-- Eigene Hülle: als direkte Flex-Kinder würde der gap "Boat" und "Pass" trennen. -->
+      <span class="logo-word">Boat<span class="logo-accent">Pass</span></span>
     </a>
 
     <!-- Hauptnavigation (ab 1024px) -->

@@ -98,7 +98,7 @@ const howToSchema = {
   "step": [
     { "@type": "HowToStep", "name": "Choose your waters", "text": "State whether you want to boat on inland waters, on the coast (North/Baltic Sea), on both, or on Lake Constance." },
     { "@type": "HowToStep", "name": "State your engine power", "text": "Choose whether your boat has a combustion engine up to or over 15 hp (11.03 kW), an electric drive up to or over 7.5 kW, or whether it is a sailing boat without an (auxiliary) engine." },
-    { "@type": "HowToStep", "name": "State your radio use", "text": "Say whether you want to operate a VHF marine radio on board. For marine radio, the finder also asks about range (coastal or worldwide)." },
+    { "@type": "HowToStep", "name": "State your radio use", "text": "Say whether you want to operate a VHF marine radio on board. For marine radio, you pick the range in the same answer (coastal or worldwide)." },
     { "@type": "HowToStep", "name": "Get your recommendation", "text": "You instantly get the matching combination of boating licence and radio certificate for your plans – with a direct link to the relevant detail page." },
   ],
 };
@@ -331,6 +331,8 @@ const howToSchema = {
     .res-note { font-size:12.5px; color:var(--h-muted); line-height:1.6; margin-top:14px; }
     /* Ergebnis steht an der Stelle des (dann verborgenen) Konfigurators: kein Spaltenabstand davor. */
     .pg-main > #cfg-result { margin-top:0; }
+    /* The sticky header (~65 px) must not cover the result heading when it scrolls into view. */
+    #cfg-result { scroll-margin-top:96px; }
   </style>
 
   <script is:inline define:vars={{ playStoreUrl, iosUrl, chooserPath, PS }}>
@@ -357,16 +359,21 @@ const howToSchema = {
           { v: 'ueber', label: 'Electric over 7.5 kW', sub: 'more than 7.5 kW' },
           { v: 'segel', label: 'Sailing boat without (auxiliary) engine', sub: '' },
         ]},
-        { id: 'funk', q: 'Do you want to operate a VHF voice radio?', options: [
-          { v: 'nein', label: 'No', sub: 'no radio on board' },
-          { v: 'ja', label: 'Yes', sub: 'radio / DSC on board' },
-        ]},
-        { id: 'reichweite', q: 'How far do you sail at sea?',
-          when: function (a) { return a.funk === 'ja' && (a.revier === 'see' || a.revier === 'beides'); },
-          options: [
-            { v: 'kueste', label: 'Coastal', sub: 'up to ~35 nm (sea area A1)' },
-            { v: 'weltweit', label: 'Worldwide / offshore', sub: 'MF/HF & satellite' },
-          ]},
+        // Radio and range in one question: everyone gets the three questions the
+        // intro, menu and teaser promise, and progress never jumps from "3 of 3"
+        // to "4 of 4". At sea the range is part of the answer (coastal = SRC,
+        // worldwide = LRC); inland a plain yes/no is enough (UBI).
+        { id: 'funk', q: 'Do you want to operate a VHF voice radio?', options: function (a) {
+          const nein = { v: 'nein', label: 'No', sub: 'no radio on board' };
+          if (a.revier === 'see' || a.revier === 'beides') {
+            return [
+              nein,
+              { v: 'kueste', label: 'Yes, coastal', sub: 'up to ~35 nm (sea area A1)' },
+              { v: 'weltweit', label: 'Yes, also worldwide / offshore', sub: 'MF/HF & satellite' },
+            ];
+          }
+          return [nein, { v: 'ja', label: 'Yes', sub: 'radio / DSC on board' }];
+        }},
       ];
 
       const FS = {
@@ -410,7 +417,8 @@ const howToSchema = {
         }
         elQuestion.textContent = step.q;
         elOptions.innerHTML = '';
-        step.options.forEach(function (opt) {
+        const options = typeof step.options === 'function' ? step.options(answers) : step.options;
+        options.forEach(function (opt) {
           const btn = document.createElement('button');
           btn.type = 'button';
           btn.className = 'cfg-opt';
@@ -455,10 +463,11 @@ const howToSchema = {
         } else {
           recs.push({ cat: 'Boating licence', name: 'No mandatory licence', href: '/en/licenses/', sub: 'Below the licence threshold (15 hp for combustion, 7.5 kW for electric) no SBF is required. Exceptions apply on the Rhine/Lake Constance; a charter certificate may be needed for rentals.', info: true });
         }
-        if (a.funk === 'ja') {
+        if (a.funk && a.funk !== 'nein') {
+          const seeFunk = a.funk === 'weltweit' ? FUNK.lrc : FUNK.src;
           if (a.revier === 'binnen' || a.revier === 'bodensee') recs.push(FUNK.ubi);
-          else if (a.revier === 'see') recs.push(a.reichweite === 'weltweit' ? FUNK.lrc : FUNK.src);
-          else if (a.revier === 'beides') { recs.push(FUNK.ubi); recs.push(a.reichweite === 'weltweit' ? FUNK.lrc : FUNK.src); }
+          else if (a.revier === 'see') recs.push(seeFunk);
+          else if (a.revier === 'beides') { recs.push(FUNK.ubi); recs.push(seeFunk); }
         }
         return recs;
       }
