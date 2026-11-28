@@ -21,24 +21,35 @@ const journey = journeySlugs
   .map((slug, i) => ({ post: posts.find(p => p.id === `de/${slug}`), label: journeyLabels[i] }))
   .filter((j): j is { post: NonNullable<typeof j.post>; label: string } => Boolean(j.post));
 
-// Kategorie-Reihenfolge, Farbe & Kurzbeschreibung für die Themen-Cluster
-const categoryMeta: Record<string, { color: string; desc: string }> = {
-  'Prüfungswissen':         { color: '#3366FF', desc: 'Das Wissen, das in der Theorieprüfung wirklich abgefragt wird.' },
-  'Vorbereitung':           { color: '#00A878', desc: 'Lernzeit, Kosten und Anmeldung – clever vorbereiten.' },
-  'Führerschein-Vergleich': { color: '#7C3AED', desc: 'Welcher Schein gilt wo – und wann du keinen brauchst.' },
-  'Navigation':             { color: '#0EA5E9', desc: 'Kurse, Gezeiten und Navigationsaufgaben meistern.' },
-  'Sicherheit':             { color: '#F97316', desc: 'Not- und Schallsignale sowie sicheres Verhalten an Bord.' },
-  'Praxis':                 { color: '#E11D48', desc: 'Manöver und Handgriffe für die praktische Prüfung.' },
+// Kategorie-Reihenfolge der Filter-Chips & Kurzbeschreibung (erscheint, sobald
+// eine Kategorie gewählt ist). Die frühere Farbe je Kategorie entfällt: Die
+// Liste liest sich ruhiger, wenn nur die Kategorie-Schrift akzentuiert ist.
+const categoryMeta: Record<string, { desc: string }> = {
+  'Prüfungswissen':         { desc: 'Das Wissen, das in der Theorieprüfung wirklich abgefragt wird.' },
+  'Vorbereitung':           { desc: 'Lernzeit, Kosten und Anmeldung – clever vorbereiten.' },
+  'Führerschein-Vergleich': { desc: 'Welcher Schein gilt wo – und wann du keinen brauchst.' },
+  'Navigation':             { desc: 'Kurse, Gezeiten und Navigationsaufgaben meistern.' },
+  'Sicherheit':             { desc: 'Not- und Schallsignale sowie sicheres Verhalten an Bord.' },
+  'Praxis':                 { desc: 'Manöver und Handgriffe für die praktische Prüfung.' },
 };
 
-const clusters = Object.entries(categoryMeta)
-  .map(([cat, meta]) => ({ cat, ...meta, posts: posts.filter(p => (p.data.tags[0] ?? '') === cat) }))
-  .filter(c => c.posts.length > 0);
+// Zählung über alle Tags (nicht nur tags[0]), weil der Filter ebenfalls auf
+// alle Tags eines Artikels prüft – sonst stimmten Chip-Zahl und Treffer nicht.
+const categories = Object.entries(categoryMeta)
+  .map(([cat, meta]) => ({ cat, ...meta, count: posts.filter(p => p.data.tags.includes(cat)).length }))
+  .filter(c => c.count > 0);
 
 const totalCount = posts.length;
+// Erste Tranche der Liste; der Rest kommt per "Mehr laden" (siehe Skript).
+// Ohne JavaScript bleiben alle Artikel sichtbar – nichts geht für Crawler verloren.
+const BATCH = 12;
+
+const author = 'Marius Gehler';
 
 // CollectionPage + BreadcrumbList: ordnet die Übersichtsseite als Sammlung ein und
 // listet die Artikel maschinenlesbar auf – bisher trug sie nur das Organization-Schema.
+// author: Die Autorschaft steht sichtbar nur noch einmal im Seitenkopf (nicht mehr
+// pro Zeile) – im Schema bleibt sie damit explizit erhalten.
 const collectionSchema = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
@@ -47,6 +58,7 @@ const collectionSchema = {
   "url": "https://boatpass.de/blog/",
   "inLanguage": "de-DE",
   "isPartOf": { "@type": "WebSite", "name": "Boatpass", "url": "https://boatpass.de" },
+  "author": { "@type": "Person", "name": author, "url": "https://boatpass.de/ueber-uns/" },
   "mainEntity": {
     "@type": "ItemList",
     "numberOfItems": totalCount,
@@ -77,71 +89,83 @@ const breadcrumbSchema = {
 >
   <script is:inline type="application/ld+json" set:html={JSON.stringify(collectionSchema)} />
   <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
-  <div class="max-w-6xl mx-auto px-6 pt-24 pb-16">
-    <div class="blog-hero">
+  <div class="blog-page">
+    <header class="blog-hero">
       <h1>Blog</h1>
-      <p>Tipps, Guides und Wissenswertes rund um den Sportbootführerschein</p>
-    </div>
+      <p class="blog-lede">Tipps, Guides und Wissenswertes rund um den Sportbootführerschein</p>
+      <a href="/ueber-uns/" rel="author" class="blog-byline">
+        <img src="/marius.webp" alt="" width="36" height="36" decoding="async" />
+        <span>Alle {totalCount} Artikel von <strong>{author}</strong>, Gründer von Boatpass</span>
+      </a>
+    </header>
 
     {journey.length > 0 && (
-      <section class="start-block">
-        <div class="start-head">
-          <span class="start-eyebrow">Neu hier?</span>
-          <h2 class="start-title">Dein Weg zum Sportbootführerschein</h2>
-          <p class="start-sub">In dieser Reihenfolge bekommst du den besten Überblick – von der ersten Frage bis zur bestandenen Prüfung.</p>
-        </div>
-        <div class="start-grid">
+      <section class="start-block" aria-labelledby="start-title">
+        <p class="start-eyebrow">Neu hier?</p>
+        <h2 class="start-title" id="start-title">Dein Weg zum Sportbootführerschein</h2>
+        <p class="start-sub">In dieser Reihenfolge bekommst du den besten Überblick – von der ersten Frage bis zur bestandenen Prüfung.</p>
+        <!-- Echte Reihenfolge → <ol> mit Nummern; als ruhige Zeilen statt
+             vier eigener Karten, damit der Block nicht mit der Liste konkurriert. -->
+        <ol class="start-list">
           {journey.map((j, i) => {
             const slug = j.post.id.replace('de/', '');
             return (
-              <a href={`/blog/${slug}/`} class="start-step group">
-                <span class="start-num">{i + 1}</span>
-                <span class="start-label">{j.label}</span>
-                <span class="start-step-title group-hover:text-primary transition-colors">{j.post.data.title}</span>
-                <span class="start-meta">{j.post.data.readingTime} Min lesen →</span>
-              </a>
+              <li class="start-step">
+                <span class="start-num" aria-hidden="true">{i + 1}</span>
+                <span class="start-body">
+                  <span class="start-label">{j.label}</span>
+                  <a href={`/blog/${slug}/`} class="start-link">{j.post.data.title}</a>
+                  <span class="start-meta">{j.post.data.readingTime} Min. Lesezeit</span>
+                </span>
+              </li>
             );
           })}
-        </div>
+        </ol>
       </section>
     )}
 
-    <div class="blog-toolbar">
-      <div class="blog-search">
-        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
-             fill="none" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="11" cy="11" r="8"></circle>
-          <path d="m21 21-4.3-4.3"></path>
-        </svg>
-        <input type="search" id="blog-search" placeholder="Artikel durchsuchen …" autocomplete="off" aria-label="Artikel durchsuchen" />
+    <section class="blog-all" aria-labelledby="blog-all-title">
+      <div class="blog-all-head">
+        <h2 class="blog-all-title" id="blog-all-title">Alle Artikel</h2>
+        <span class="blog-all-sub">neueste zuerst</span>
       </div>
-      <div class="blog-categories" id="blog-categories">
-        <button class="cat-btn active" data-cat="all">Alle <span class="cat-count">{totalCount}</span></button>
-        {clusters.map(c => (
-          <button class="cat-btn" data-cat={c.cat} style={`--accent:${c.color}`}>
-            {c.cat} <span class="cat-count">{c.posts.length}</span>
-          </button>
-        ))}
+
+      <div class="blog-toolbar">
+        <div class="blog-search">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input type="search" id="blog-search" placeholder="Artikel durchsuchen …" autocomplete="off" aria-label="Artikel durchsuchen" aria-controls="blog-list" />
+        </div>
+        <div class="blog-categories" id="blog-categories" role="group" aria-label="Nach Kategorie filtern">
+          <button type="button" class="cat-btn active" data-cat="all" aria-pressed="true">Alle <span class="cat-count">{totalCount}</span></button>
+          {categories.map(c => (
+            <button type="button" class="cat-btn" data-cat={c.cat} data-desc={c.desc} aria-pressed="false">
+              {c.cat} <span class="cat-count">{c.count}</span>
+            </button>
+          ))}
+        </div>
       </div>
-    </div>
 
-    <div id="blog-clusters">
-      {clusters.map(c => (
-        <section class="cluster" data-cluster={c.cat}>
-          <div class="cluster-head">
-            <span class="cluster-dot" style={`background:${c.color}`}></span>
-            <h2 class="cluster-title">{c.cat}</h2>
-            <span class="cluster-count">{c.posts.length}</span>
-            <p class="cluster-desc">{c.desc}</p>
-          </div>
-          <div class="cluster-grid">
-            {c.posts.map(post => <BlogCard post={post} lang="de" />)}
-          </div>
-        </section>
-      ))}
-    </div>
+      <p id="blog-cat-desc" class="blog-cat-desc" hidden></p>
+      <!-- Wird vom Skript befüllt; aria-live erst nach dem ersten Befüllen,
+           damit der Ladezustand nicht ungefragt vorgelesen wird. -->
+      <p id="blog-status" class="blog-status"></p>
 
-    <p id="blog-noresults" class="blog-noresults" hidden>Keine Artikel gefunden. Versuch einen anderen Suchbegriff.</p>
+      <ul class="blog-list" id="blog-list" data-batch={BATCH}>
+        {posts.map(post => <BlogCard post={post} lang="de" />)}
+      </ul>
+
+      <p id="blog-noresults" class="blog-noresults" hidden>Keine Artikel gefunden. Versuch einen anderen Suchbegriff.</p>
+
+      <div class="blog-more">
+        <button type="button" id="blog-more" class="blog-more-btn" aria-controls="blog-list" hidden>
+          Mehr laden <span class="blog-more-count" id="blog-more-count"></span>
+        </button>
+      </div>
+    </section>
 
     <section class="blog-cta-block">
       <div class="blog-cta-text">
@@ -154,302 +178,304 @@ const breadcrumbSchema = {
 </BaseLayout>
 
 <style>
-  .blog-hero { margin-bottom: 36px; }
-  .blog-hero h1 {
-    font-size: clamp(30px, 4.5vw, 42px); font-weight: 900; letter-spacing: -0.045em;
-    color: #1A1F36; margin-bottom: 10px;
+  /* Redaktionelle Spalte statt 6xl-Raster: Eine Zeile pro Artikel liest sich
+     bei ~880px am besten; links/rechts 16px Rand bei 375px (--h-gutter).
+     Farben ausschließlich über --h-*-Tokens – Dark Mode kommt damit von selbst
+     (html.dark überschreibt die Tokens in brand.css), daher keine eigenen
+     html.dark-Regeln mehr. */
+  .blog-page {
+    max-width: 880px;
+    margin-inline: auto;
+    padding: 96px var(--h-gutter) 64px;
   }
-  .blog-hero p { font-size: 18px; color: #656B78; }
 
-  /* Startblock – kuratierter Lernpfad */
-  .start-block {
-    background: linear-gradient(135deg, #F4F7FF, #EAF0FF);
-    border: 1px solid rgba(51,102,255,0.12);
-    border-radius: 24px;
-    padding: 32px;
-    margin-bottom: 40px;
-    overflow: hidden;
+  .blog-hero { margin-bottom: 32px; }
+  .blog-hero h1 {
+    margin: 0 0 10px;
+    font-size: clamp(30px, 4.5vw, 42px); font-weight: 900; letter-spacing: -0.045em;
+    color: var(--h-ink);
   }
-  .start-head { margin-bottom: 24px; }
+  .blog-lede { margin: 0; font-size: 18px; line-height: 1.5; color: var(--h-muted); }
+  /* Autorschaft einmal für die ganze Seite statt Avatar in jeder Zeile */
+  .blog-byline {
+    display: inline-flex; align-items: center; gap: 10px;
+    min-height: 44px;
+    margin-top: 16px;
+    font-size: 14.5px; line-height: 1.4; color: var(--h-muted);
+    text-decoration: none;
+  }
+  .blog-byline img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+  .blog-byline strong { color: var(--h-ink); font-weight: 650; }
+  .blog-byline:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+  .blog-byline:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; border-radius: var(--h-r-sm); }
+
+  /* Startblock – kuratierter Lernpfad. Flache Fläche statt Verlauf, Schritte
+     als Zeilen einer Liste (keine Karten in der Karte). */
+  .start-block {
+    background: var(--h-card);
+    border-radius: var(--h-r);
+    padding: 24px 20px;
+    margin-bottom: 48px;
+  }
   .start-eyebrow {
-    display: inline-block;
-    font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;
-    color: #2952CC; margin-bottom: 10px;
+    margin: 0 0 8px;
+    font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--h-blue-ink);
   }
   .start-title {
-    font-size: 26px; font-weight: 900; letter-spacing: -0.5px;
-    color: #1A1F36; margin-bottom: 8px;
+    margin: 0 0 6px;
+    font-size: 22px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.25;
+    color: var(--h-ink);
   }
-  .start-sub { font-size: 15px; color: #656B78; line-height: 1.5; max-width: 640px; }
-  .start-grid {
-    display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px;
+  .start-sub { margin: 0 0 20px; font-size: 15px; color: var(--h-muted); line-height: 1.5; max-width: 60ch; }
+  .start-list {
+    display: grid; grid-template-columns: 1fr; gap: 4px 24px;
+    margin: 0; padding: 0; list-style: none;
   }
   .start-step {
-    display: flex; flex-direction: column;
-    background: #fff;
-    border: 1px solid rgba(26,31,54,0.08);
-    border-radius: 16px;
-    padding: 18px;
-    text-decoration: none;
-    transition: box-shadow 0.2s, border-color 0.2s, transform 0.2s;
+    position: relative;
+    display: flex; gap: 14px; align-items: flex-start;
+    padding: 12px;
+    margin-inline: -12px;
+    border-radius: var(--h-r-md);
+    transition: background-color 0.15s ease;
   }
-  .start-step:hover {
-    border-color: rgba(51,102,255,0.4);
-    box-shadow: 0 10px 30px rgba(51,102,255,0.12);
-    transform: translateY(-2px);
-  }
+  .start-step:hover { background: var(--h-blue-wash); }
   .start-num {
-    display: inline-flex; align-items: center; justify-content: center;
-    width: 28px; height: 28px; border-radius: 8px;
-    background: #3366FF; color: white;
+    display: inline-grid; place-items: center; flex-shrink: 0;
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--h-blue-wash); color: var(--h-blue-ink);
     font-size: 14px; font-weight: 800;
-    margin-bottom: 12px;
   }
+  .start-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
   .start-label {
-    font-size: 11px; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase;
-    color: #3366FF; margin-bottom: 6px;
+    font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+    color: var(--h-muted);
   }
-  .start-step-title {
-    font-size: 15px; font-weight: 800; color: #1A1F36; line-height: 1.3;
-    margin-bottom: 14px; flex: 1;
+  .start-link {
+    font-size: 15.5px; font-weight: 750; line-height: 1.35; color: var(--h-ink);
+    text-decoration: none;
   }
-  .start-meta { font-size: 12.5px; font-weight: 700; color:#656B78; }
+  /* Ganze Zeile klickbar, Linkname bleibt der Titel */
+  .start-link::after { content: ''; position: absolute; inset: 0; border-radius: var(--h-r-md); }
+  .start-step:hover .start-link { text-decoration: underline; text-underline-offset: 3px; }
+  .start-link:focus-visible { outline: none; }
+  .start-link:focus-visible::after { outline: 3px solid var(--h-blue); outline-offset: -3px; }
+  .start-meta { font-size: 13px; color: var(--h-muted); }
+
+  /* Listenkopf */
+  .blog-all-head {
+    display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px;
+    margin-bottom: 16px;
+  }
+  .blog-all-title {
+    margin: 0;
+    font-size: 22px; font-weight: 900; letter-spacing: -0.02em; color: var(--h-ink);
+  }
+  .blog-all-sub { font-size: 14px; color: var(--h-muted); }
 
   /* Such- & Filterleiste */
   .blog-toolbar {
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 16px; flex-wrap: wrap; margin-bottom: 36px;
+    display: flex; flex-direction: column; gap: 12px;
+    margin-bottom: 16px;
   }
   .blog-search {
     display: flex; align-items: center; gap: 8px;
-    background: white;
-    border: 1px solid rgba(51,102,255,0.15);
-    border-radius: 100px;
+    background: var(--h-card);
+    border: 1px solid var(--h-line);
+    border-radius: var(--h-r-pill);
     padding: 0 16px;
     min-height: 44px;
-    flex: 1; min-width: 240px; max-width: 340px;
+    color: var(--h-muted);
     transition: border-color 0.15s, box-shadow 0.15s;
   }
   .blog-search:focus-within {
-    border-color: #3366FF;
-    box-shadow: 0 0 0 3px rgba(51,102,255,0.12);
+    border-color: var(--h-blue);
+    box-shadow: 0 0 0 3px var(--h-blue-wash);
   }
   .blog-search svg { flex-shrink: 0; }
   .blog-search input {
     border: none; outline: none; background: transparent;
-    font-size: 14px; color: #1A1F36; width: 100%;
+    font-size: 16px; /* ≥16px: iOS zoomt sonst beim Fokussieren hinein */
+    color: var(--h-ink); width: 100%; min-height: 42px;
   }
+  .blog-search input::placeholder { color: var(--h-muted); }
   .blog-categories { display: flex; gap: 8px; flex-wrap: wrap; }
   .cat-btn {
     display: inline-flex; align-items: center; gap: 6px;
     min-height: 44px;
-    font-size: 13px; font-weight: 700;
+    font-size: 13.5px; font-weight: 650;
     padding: 6px 14px;
-    border-radius: 100px;
-    border: 1px solid rgba(51,102,255,0.15);
-    background: white; color: #656B78;
-    cursor: pointer; transition: all 0.15s;
+    border-radius: var(--h-r-pill);
+    border: 1px solid var(--h-line);
+    background: var(--h-card); color: var(--h-text);
+    cursor: pointer;
+    transition: background-color 0.15s, border-color 0.15s, color 0.15s;
   }
-  /* --accent-strong: Kategoriefarbe, zu 30 % mit Schwarz abgedunkelt. Weiße
-     Schrift direkt auf den Kategoriefarben erreichte teils nur 2.8:1 (Himmelblau,
-     Orange, Grün) – abgedunkelt sind es durchgehend ≥ 5.2:1 (WCAG 1.4.3). */
-  .cat-btn { --accent-strong: color-mix(in srgb, var(--accent, #3366FF) 70%, #000); }
-  .cat-btn:hover { border-color: var(--accent-strong); color: var(--accent-strong); }
+  .cat-btn:hover { border-color: var(--h-line-2); color: var(--h-ink); }
+  .cat-btn:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
+  /* Aktiver Filter: Tinte als Fläche, Papier als Schrift – in beiden Modi
+     ≥ 15:1, ohne eigene Dark-Regel (die Tokens drehen sich mit). */
   .cat-btn.active {
-    background: var(--accent-strong); color: white;
-    border-color: var(--accent-strong);
+    background: var(--h-ink); color: var(--h-paper);
+    border-color: var(--h-ink);
   }
   .cat-count {
-    font-size: 11px; font-weight: 800;
-    background: rgba(0,0,0,0.06); color: inherit;
-    padding: 1px 7px; border-radius: 100px;
+    font-size: 11.5px; font-weight: 700;
+    background: var(--h-paper-2); color: var(--h-muted);
+    padding: 1px 7px; border-radius: var(--h-r-pill);
   }
-  .cat-btn.active .cat-count { background: rgba(0,0,0,0.2); }
+  .cat-btn.active .cat-count { background: color-mix(in srgb, var(--h-paper) 20%, transparent); color: inherit; }
 
-  /* Themen-Cluster */
-  .cluster { margin-bottom: 44px; }
-  /* Cluster-Kopf als CSS-Grid: Punkt, Titel und Anzahl teilen sich sauber eine
-     Zeile (vertikal zentriert), die Beschreibung spannt bündig darunter über die
-     volle Breite. Die vierte, flexible Spalte (1fr) nimmt den freien Platz auf:
-     Ohne sie verteilte die volle Breite der über alle Spalten spannenden
-     Beschreibung sich auf die auto-Spalten von Punkt und Anzahl – der Punkt
-     bekam dadurch einen großen Abstand zum Titel und das Anzahl-Chip wurde auf
-     die ganze (aufgeblähte) Spaltenbreite gedehnt, statt seinen Inhalt zu
-     umschließen. Mit dem 1fr-Spacer bleiben Punkt, Titel und Anzahl
-     inhaltsbreit beisammen und das Chip umschließt sauber die Zahl.
-     Abstände auf dem 4/8px-Raster. */
-  .cluster-head {
-    display: grid;
-    grid-template-columns: auto auto auto 1fr;
-    grid-template-areas: "dot title count ." "desc desc desc desc";
-    align-items: center;
-    gap: 4px 8px;
-    justify-content: start;
-    margin-bottom: 18px;
+  .blog-cat-desc { margin: 0 0 8px; font-size: 15px; line-height: 1.5; color: var(--h-text); }
+  .blog-status { margin: 0 0 12px; min-height: 1.4em; font-size: 13.5px; color: var(--h-muted); }
+
+  /* Die Liste: eine ruhige Fläche, Zeilen mit Haarlinie (s. BlogCard.astro).
+     overflow:clip (nicht hidden) schneidet die Linie über der ersten sichtbaren
+     Zeile ab, ohne einen Scroll-Container zu erzeugen. */
+  .blog-list {
+    margin: 0; padding: 0; list-style: none;
+    background: var(--h-card);
+    border-radius: var(--h-r);
+    overflow: clip;
   }
-  .cluster-dot { grid-area: dot; width: 12px; height: 12px; border-radius: 50%; }
-  .cluster-title {
-    grid-area: title;
-    font-size: 22px; font-weight: 900; letter-spacing: -0.5px; color: #1A1F36;
-  }
-  .cluster-count {
-    grid-area: count;
-    font-size: 12px; font-weight: 800; color:#4B5563;
-    background: rgba(26,31,54,0.05); padding: 4px 8px; border-radius: 100px;
-  }
-  .cluster-desc { grid-area: desc; font-size: 14px; color: #656B78; }
-  .cluster-grid {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: stretch;
-  }
+  /* Vor dem Skript-Lauf schon auf die erste Tranche kürzen (h-js setzt das
+     BaseLayout vor dem ersten Paint) – verhindert, dass alle 78 Zeilen kurz
+     aufblitzen und der Footer dann springt. Ohne JS greift die Regel nicht. */
+  :global(.h-js) .blog-list:not(.is-ready) > :global(.blog-row:nth-child(n+13)) { display: none; }
 
   .blog-noresults {
-    text-align: center; font-size: 16px; color: #656B78;
-    padding: 48px 0;
+    margin: 0;
+    padding: 40px 20px;
+    text-align: center; font-size: 16px; color: var(--h-muted);
+    background: var(--h-card); border-radius: var(--h-r);
   }
 
-  /* App-CTA */
+  .blog-more { display: flex; justify-content: center; margin-top: 20px; }
+  .blog-more-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    min-height: 48px;
+    padding: 0 24px;
+    border-radius: var(--h-r-pill);
+    border: 1px solid var(--h-line-2);
+    background: var(--h-card); color: var(--h-ink);
+    font-size: 15px; font-weight: 700;
+    cursor: pointer;
+    transition: border-color 0.15s, background-color 0.15s;
+  }
+  .blog-more-btn[hidden] { display: none; }
+  .blog-more-btn:hover { border-color: var(--h-ink); }
+  .blog-more-btn:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; }
+  .blog-more-count { font-weight: 500; color: var(--h-muted); }
+
+  /* App-CTA: flache Tiefsee-Fläche wie .pg-cta der Lizenzseiten, kein Verlauf */
   .blog-cta-block {
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 24px; flex-wrap: wrap;
-    background: linear-gradient(135deg, #3366FF, #2348C8);
-    border-radius: 24px;
-    padding: 32px 36px;
-    margin-top: 24px;
+    display: flex; flex-direction: column; align-items: stretch;
+    gap: 20px;
+    background: var(--h-deep);
+    border-radius: var(--h-r);
+    padding: 28px 24px;
+    margin-top: 56px;
+    text-align: center;
   }
-  .blog-cta-text h2 { font-size: 24px; font-weight: 900; color: white; margin-bottom: 6px; }
-  .blog-cta-text p { font-size: 15px; color: rgba(255,255,255,0.85); line-height: 1.5; max-width: 520px; }
+  .blog-cta-text h2 { margin: 0 0 6px; font-size: 22px; font-weight: 900; color: var(--h-on-deep); }
+  .blog-cta-text p { margin: 0; font-size: 15px; color: var(--h-on-deep-muted); line-height: 1.5; }
   .blog-cta-btn {
-    flex-shrink: 0;
     display: inline-flex; align-items: center; justify-content: center;
-    background: white; color: #2348C8;
+    min-height: 48px;
+    background: var(--h-btn); color: #fff;
     font-size: 15px; font-weight: 800;
-    padding: 14px 28px; border-radius: 100px;
+    padding: 0 28px; border-radius: var(--h-r-pill);
     text-decoration: none;
-    transition: transform 0.2s, box-shadow 0.2s;
+    transition: background-color 0.2s;
   }
-  .blog-cta-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+  .blog-cta-btn:hover { background: var(--h-btn-hover); }
+  .blog-cta-btn:focus-visible { outline: 3px solid var(--h-on-deep); outline-offset: 3px; }
 
-  @media (max-width: 900px) {
-    .start-grid { grid-template-columns: repeat(2, 1fr); }
-    .cluster-grid { grid-template-columns: repeat(2, 1fr); }
-  }
-  @media (max-width: 600px) {
-    .start-block { padding: 24px; }
-    .start-grid { grid-template-columns: 1fr; }
-    .cluster-grid { grid-template-columns: 1fr; }
-    /* App-CTA am Fuß der Blog-Übersicht auf dem Handy wie der siteweite
-       CtaBanner behandeln: Block stapeln, Text zentrieren und den Button auf
-       volle Breite ziehen. Bisher fehlte als einzigem der prominenten CTAs die
-       Mobil-Behandlung (Hero, CtaBanner und FinderTeaser stapeln auf dem Handy
-       und ziehen den Button voll breit) – der schmale, inhaltsbreite Button
-       blieb links unter dem umgebrochenen Text hängen (ausgefranstes Alignment
-       und eine kleinere Touch-Fläche als nötig). Jetzt identisch zur
-       Mobil-Regel in CtaBanner.astro. Reiner Layout-Feinschliff, Markenfarben
-       unberührt. */
+  @media (min-width: 640px) {
+    .start-block { padding: 28px 32px; }
+    .start-list { grid-template-columns: 1fr 1fr; }
+    .blog-toolbar { gap: 14px; }
+    .blog-search { max-width: 360px; }
     .blog-cta-block {
-      padding: 28px 24px;
-      flex-direction: column;
-      align-items: stretch;
-      text-align: center;
-      gap: 20px;
+      flex-direction: row; align-items: center; justify-content: space-between;
+      gap: 24px; padding: 32px 36px; text-align: left;
     }
-    .blog-cta-btn { width: 100%; }
+    .blog-cta-text p { max-width: 460px; }
+    .blog-cta-btn { flex-shrink: 0; }
   }
-
-  /* ── Dark Mode ──────────────────────────────────────────────────────────
-     Die Blog-Übersicht nutzt seiten-eigene Klassen mit fest kodierten Hell-
-     werten – anders als die Inhaltsseiten, deren Inline-Styles die globalen
-     html.dark-Overrides in global.css abfangen. Ohne diese Regeln blieben im
-     Dark Mode die "Blog"-Hauptüberschrift und die Cluster-Titel dunkelblau
-     (#1A1F36) auf dunklem Grund praktisch unsichtbar, während Suchfeld und
-     Filter-Chips als weiße Flächen aus der dunklen Seite herausstachen.
-     Alle Werte stammen aus der bestehenden Dark-Palette (global.css /
-     Komponenten) – das Corporate-Blau (#3366FF) bleibt unverändert. */
-  html.dark .blog-hero h1 { color: #E2E8F0; }
-  html.dark .blog-hero p  { color: #94A3B8; }
-
-  html.dark .start-block {
-    background: linear-gradient(135deg, #181E2E, #1A2140);
-    border-color: rgba(90, 120, 255, 0.14);
-  }
-  html.dark .start-step {
-    background: #1E2842;
-    border-color: rgba(90, 120, 255, 0.12);
-  }
-  html.dark .start-step:hover {
-    border-color: rgba(90, 120, 255, 0.45);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
-  }
-  html.dark .start-title      { color: #E2E8F0; }
-  html.dark .start-step-title { color: #E2E8F0; }
-  html.dark .start-sub        { color: #94A3B8; }
-  html.dark .start-meta       { color: #94A3B8; }
-  html.dark .start-eyebrow,
-  html.dark .start-label      { color: #8AA4FF; }
-
-  html.dark .blog-search {
-    background: #181E2E;
-    border-color: rgba(90, 120, 255, 0.16);
-  }
-  html.dark .blog-search input { color: #E2E8F0; }
-  html.dark .cat-btn {
-    background: #181E2E;
-    border-color: rgba(90, 120, 255, 0.16);
-    color: #94A3B8;
-  }
-  /* Aktiver Filter bleibt auch im Dunkelmodus gefüllt (die Regel oben hätte
-     ihn sonst überschrieben); Hover nutzt eine aufgehellte Kategoriefarbe. */
-  html.dark .cat-btn:hover {
-    border-color: color-mix(in srgb, var(--accent, #3366FF) 55%, #fff);
-    color: color-mix(in srgb, var(--accent, #3366FF) 55%, #fff);
-  }
-  html.dark .cat-btn.active {
-    background: var(--accent-strong); color: white;
-    border-color: var(--accent-strong);
-  }
-  html.dark .cat-count { background: rgba(255, 255, 255, 0.08); }
-
-  html.dark .cluster-title  { color: #E2E8F0; }
-  html.dark .cluster-count  { background: rgba(90, 120, 255, 0.12); color: #94A3B8; }
-  html.dark .cluster-desc   { color: #94A3B8; }
-  html.dark .blog-noresults { color: #94A3B8; }
 </style>
 
 <script>
-  document.addEventListener('DOMContentLoaded', () => {
+  /* Suche, Kategorie-Filter und "Mehr laden".
+     - Gefiltert wird immer über ALLE Zeilen, nicht nur über die sichtbare Tranche.
+     - Ohne aktive Suche zeigt die Liste zunächst BATCH Treffer, "Mehr laden" blendet
+       den Rest ein (kein Seitenwechsel). Eine Suche zeigt sofort alle Treffer.
+     - Ohne JS bleibt die Liste vollständig (Button startet hidden). */
+  const init = () => {
+    const list = document.getElementById('blog-list');
+    if (!list) return;
+    const BATCH = Number(list.dataset.batch) || 12;
+    const rows = Array.from(list.querySelectorAll<HTMLElement>('.blog-row'));
     const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>('.cat-btn'));
-    const clusters = Array.from(document.querySelectorAll<HTMLElement>('.cluster'));
-    const cards = Array.from(document.querySelectorAll<HTMLElement>('#blog-clusters [data-search]'));
     const searchInput = document.getElementById('blog-search') as HTMLInputElement | null;
-    const noResults = document.getElementById('blog-noresults') as HTMLElement | null;
+    const noResults = document.getElementById('blog-noresults');
+    const status = document.getElementById('blog-status');
+    const catDesc = document.getElementById('blog-cat-desc');
+    const more = document.getElementById('blog-more') as HTMLButtonElement | null;
+    const moreCount = document.getElementById('blog-more-count');
 
     let activeCat = 'all';
     let query = '';
+    let expanded = false;
 
     const apply = () => {
-      let visibleTotal = 0;
-      cards.forEach(card => {
-        const tags = (card.getAttribute('data-tags') || '').split(',');
-        const text = card.getAttribute('data-search') || '';
-        const matchCat = activeCat === 'all' || tags.includes(activeCat);
-        const matchQuery = query === '' || text.includes(query);
-        const show = matchCat && matchQuery;
-        card.style.display = show ? '' : 'none';
-        if (show) visibleTotal++;
+      const matches = rows.filter(row => {
+        const tags = (row.dataset.tags || '').split(',');
+        const text = row.dataset.search || '';
+        return (activeCat === 'all' || tags.includes(activeCat)) && (query === '' || text.includes(query));
       });
-      clusters.forEach(cl => {
-        const anyVisible = Array.from(cl.querySelectorAll<HTMLElement>('[data-search]'))
-          .some(c => c.style.display !== 'none');
-        cl.style.display = anyVisible ? '' : 'none';
+      const limit = expanded || query !== '' ? Infinity : BATCH;
+      const matchSet = new Set(matches);
+      rows.forEach(row => { row.hidden = !matchSet.has(row); });
+      matches.forEach((row, i) => { row.hidden = i >= limit; });
+
+      const shown = Math.min(matches.length, limit);
+      const rest = matches.length - shown;
+      if (more && moreCount) {
+        more.hidden = rest <= 0;
+        moreCount.textContent = `(${rest} weitere)`;
+      }
+      if (noResults) noResults.hidden = matches.length !== 0;
+      list.hidden = matches.length === 0;
+      if (status) {
+        status.textContent = matches.length === 0
+          ? '0 Artikel'
+          : shown < matches.length
+            ? `${shown} von ${matches.length} Artikeln`
+            : `${matches.length} Artikel`;
+      }
+      list.classList.add('is-ready');
+    };
+
+    const setCategory = (cat: string) => {
+      const match = buttons.find(b => b.dataset.cat === cat) ?? buttons[0];
+      activeCat = match?.dataset.cat || 'all';
+      buttons.forEach(b => {
+        const on = b === match;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-pressed', String(on));
       });
-      if (noResults) noResults.hidden = visibleTotal !== 0;
+      if (catDesc) {
+        const desc = match?.dataset.desc || '';
+        catDesc.textContent = desc;
+        catDesc.hidden = desc === '';
+      }
     };
 
     buttons.forEach(btn => {
       btn.addEventListener('click', () => {
-        buttons.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        activeCat = btn.getAttribute('data-cat') || 'all';
+        setCategory(btn.dataset.cat || 'all');
         const url = new URL(window.location.href);
         if (activeCat === 'all') url.searchParams.delete('kategorie');
         else url.searchParams.set('kategorie', activeCat);
@@ -465,16 +491,23 @@ const breadcrumbSchema = {
       });
     }
 
+    more?.addEventListener('click', () => {
+      const wasHidden = new Set(rows.filter(r => r.hidden));
+      expanded = true;
+      apply();
+      // Fokus auf den ersten neu sichtbaren Artikel: Tastatur- und Screenreader-
+      // Nutzer landen direkt bei den neuen Einträgen statt am Seitenende.
+      const firstNew = rows.find(r => !r.hidden && wasHidden.has(r));
+      firstNew?.querySelector<HTMLAnchorElement>('a')?.focus();
+    });
+
     // Anfangszustand aus URL (?kategorie=…) übernehmen – teilbar & SEO-freundlich
     const initialCat = new URL(window.location.href).searchParams.get('kategorie');
-    if (initialCat) {
-      const match = buttons.find(b => b.getAttribute('data-cat') === initialCat);
-      if (match) {
-        buttons.forEach(b => b.classList.remove('active'));
-        match.classList.add('active');
-        activeCat = initialCat;
-      }
-    }
+    if (initialCat) setCategory(initialCat);
     apply();
-  });
+    status?.setAttribute('aria-live', 'polite');
+  };
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
 </script>

@@ -532,7 +532,9 @@ a.license-card:hover .license-link { gap: 10px; }
   .pg-banner, .license-card, .license-link { transition: none; }
 }
 
-/* ── Schmale Variante (Infoseiten, FAQ, Schein-Finder; Spec Runde 3, 3.1) ── */
+/* ── Schmale Variante (Infoseiten, FAQ; Spec Runde 3, 3.1) ──────────────
+   Der Schein-Finder nutzt seit dem UX-Audit 2026-11-28 die breite Variante mit
+   Begleitspalte und begrenzt seine Abschnitte selbst auf 760 px. */
 .pg-layout--narrow { display: block; }
 .pg-layout--narrow .pg-main { max-width: 760px; }
 
