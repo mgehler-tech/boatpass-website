@@ -4,8 +4,10 @@
 // Link-Spalten als reiner Text, darunter die rechtliche Zeile. Der Hell/Dunkel-
 // Umschalter sitzt im Header (ThemeToggle), nicht hier.
 // Keine Icons, keine Chevrons, keine Haarlinien zwischen den Zeilen.
-// Social-Kanäle (src/data/social.ts) als Textzeile über der rechtlichen Zeile.
+// Social-Kanäle (src/data/social.ts) als Zeile über der rechtlichen Zeile –
+// einzige Ausnahme von „keine Icons“: Markenzeichen plus Name, damit man die Kanäle sofort erkennt.
 import StoreBadges from './StoreBadges.astro';
+import Icon from './Icon.astro';
 import { useTranslations, getLocalizedPath } from '../i18n/index';
 import { getBoatpassStoreRatingsForDisplay } from '../data/apps';
 import { PLAY_STORE_URL, appStoreUrl } from '../data/stores';
@@ -125,7 +127,7 @@ const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
       ))}
     </div>
 
-    <!-- Social-Kanäle: reiner Text wie die Spalten, keine Icons -->
+    <!-- Social-Kanäle: Markenzeichen + Name -->
     <div class="footer-social">
       <p class="footer-social-title">{de ? 'Folge BoatPass' : 'Follow BoatPass'}</p>
       <ul class="footer-social-links">
@@ -136,7 +138,7 @@ const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
               target="_blank"
               rel="noopener noreferrer me"
               aria-label={de ? `BoatPass auf ${c.name}` : `BoatPass on ${c.name}`}
-            >{c.name}</a>
+            ><Icon name={c.icon} size={20} class="footer-social-icon" /><span>{c.name}</span></a>
           </li>
         ))}
       </ul>
@@ -237,13 +239,16 @@ const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
   .footer-social-links a {
     display: inline-flex;
     align-items: center;
+    gap: 8px;
     min-height: 44px;
     font: 400 15px/1.4 var(--h-sans);
     color: var(--h-text);
     text-decoration: none;
     transition: color 0.15s ease;
   }
-  .footer-social-links a:hover { color: var(--h-ink); text-decoration: underline; text-underline-offset: 4px; }
+  .footer-social-links a:hover { color: var(--h-ink); }
+  .footer-social-links a:hover span { text-decoration: underline; text-underline-offset: 4px; }
+  .footer-social-icon { flex-shrink: 0; }
 
   /* ── Rechtliches ── */
   .footer-legal {
