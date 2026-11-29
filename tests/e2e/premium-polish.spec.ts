@@ -315,7 +315,7 @@ test.describe('Footer', () => {
     await expect(page.locator('#footer-badge-ios')).toBeVisible();
   });
 
-  test('links the three social channels as text, opening in a new tab', async ({ page }) => {
+  test('links the three social channels with icon and name, opening in a new tab', async ({ page }) => {
     await page.goto('/');
     const links = page.locator('footer .footer-social-links a');
     await expect(links).toHaveCount(3);
@@ -323,7 +323,8 @@ test.describe('Footer', () => {
     await expect(links.nth(1)).toHaveAttribute('href', 'https://www.tiktok.com/@boatpass_de');
     await expect(links.nth(2)).toHaveAttribute('href', 'https://www.youtube.com/@boatpass_de');
     await expect(links.first()).toHaveAttribute('target', '_blank');
-    await expect(page.locator('footer .footer-social svg')).toHaveCount(0);
+    await expect(page.locator('footer .footer-social-links a svg')).toHaveCount(3);
+    await expect(links.nth(1)).toContainText('TikTok');
   });
 });
 
