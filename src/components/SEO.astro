@@ -1,6 +1,7 @@
 ---
 import { formatRating, type AppRating } from '../data/apps';
 import { ALL_PRODUCTS, APP_STORE_URL, PLAY_STORE_URL, PRICES, maxPrice } from '../data/stores';
+import { SOCIAL_CHANNELS } from '../data/social';
 
 interface Props {
   title: string;
@@ -94,7 +95,7 @@ const isHomepage = Astro.url.pathname === '/' || Astro.url.pathname === '/en/' |
   "url": "https://boatpass.de",
   "logo": "https://boatpass.de/images/app-icon.png",
   "description": "Boatpass ist die moderne Lernapp für den Sportbootführerschein (SBF Binnen & See) – mit offiziellem ELWIS-Fragenkatalog, Prüfungssimulation und Fehlertraining.",
-  "sameAs": [PLAY_STORE_URL, APP_STORE_URL],
+  "sameAs": [PLAY_STORE_URL, APP_STORE_URL, ...SOCIAL_CHANNELS.map((c) => c.url)],
   "contactPoint": {
     "@type": "ContactPoint",
     "contactType": "customer support",
