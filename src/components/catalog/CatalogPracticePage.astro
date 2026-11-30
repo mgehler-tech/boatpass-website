@@ -13,6 +13,7 @@ import PracticeTest from './PracticeTest.astro';
 import TopicNav from './TopicNav.astro';
 import CatalogSourcesNote from './CatalogSourcesNote.astro';
 import { CATALOGS, CATALOG_VALID_FROM, practiceUrl, type Lang } from '../../data/catalog';
+import PageFaq from '../page/PageFaq.astro';
 
 interface Props {
   lang: Lang;
@@ -126,14 +127,7 @@ const faqSchema = {
 
     <section class="pg-section">
       <h2 class="pg-h2">{de ? `Häufige Fragen zum ${name} Fragebogen` : `Frequently asked questions about the ${name} practice test`}</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <CatalogSourcesNote lang={lang} catalog={catalog} sheets />

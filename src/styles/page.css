@@ -35,7 +35,7 @@
 .pg-crumbs a { position: relative; display: inline-flex; align-items: center; gap: 4px; color: var(--h-blue-ink); text-decoration: none; }
 .pg-crumbs a::after { content: ''; position: absolute; inset: -13px -4px; }
 .pg-crumbs a:hover { text-decoration: underline; text-underline-offset: 4px; }
-.pg-crumbs a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; border-radius: 4px; }
+.pg-crumbs a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; border-radius: var(--h-r-xs); }
 .pg-crumbs-back { display: none; transform: rotate(180deg); }
 @media (max-width: 639.98px) {
   .pg-crumbs li:not(.is-parent) { display: none; }
@@ -108,8 +108,9 @@
 /* Fließtext im breiten Layout auf lesbare Zeilenlänge begrenzen: Raster und
    Banner nutzen die volle Containerbreite, Absätze, FAQ-Karten und Antwortbox
    liefen auf dem Desktop sonst über ~1160px (bis ~155 Zeichen pro Zeile).
-   60ch ergibt ~80 Zeichen pro Zeile; auf dem Handy greift die Grenze nicht. */
-.pg-layout--wide :is(.pg-p, .pg-faq, .pg-answer) { max-width: 60ch; }
+   720px sind ~85 Zeichen pro Zeile und gelten für Text, FAQ und Links gleich,
+   damit eine Seite nur eine Textbreite hat. */
+.pg-layout--wide :is(.pg-p, .pg-faq, .pg-answer, .pg-note, .pg-related, .pg-picks) { max-width: 720px; }
 @media (min-width: 1024px) {
   .pg-layout--read {
     grid-template-columns: minmax(0, 1fr) 320px;
@@ -187,13 +188,7 @@
 
 /* ── Abschnitte und Text ────────────────────────────────────────────── */
 .pg-main > * + * { margin-top: clamp(48px, 6vw, 64px); }
-/* BoatSchoolFinder bringt einen eigenen Inline-Abstand nach unten mit; im
-   neuen Rhythmus zählt nur der Abstand oben (sonst doppelt). */
-.pg-main > .boat-school-finder { margin-bottom: 0 !important; }
-/* .content-section-title: Überschrift des eingebetteten BoatSchoolFinders, der
-   in dieser Runde unangetastet bleibt; auf diesen Seiten sieht sie aus wie .pg-h2. */
-.pg-h2,
-.pg-main .content-section-title {
+.pg-h2 {
   margin: 0 0 14px;
   font-family: var(--h-display);
   word-spacing: var(--h-ws);
@@ -224,12 +219,12 @@
 }
 .pg-answer-label {
   margin: 0 0 8px;
-  font: 600 12px/1.4 var(--h-sans);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 650 15px/1.4 var(--h-sans);
   color: var(--h-blue-ink);
 }
-.pg-answer-text { margin: 0; font-size: 17px; line-height: 1.6; font-weight: 500; color: var(--h-ink); }
+/* Normales Gewicht; nur die Schlüsselzahlen stehen fett. */
+.pg-answer-text { margin: 0; font-size: 18px; line-height: 1.6; color: var(--h-text); }
+.pg-answer-text strong { color: var(--h-ink); font-weight: 650; }
 
 /* ── Karten ─────────────────────────────────────────────────────────── */
 .pg-cards { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 0 0 18px; }
@@ -258,9 +253,7 @@
 }
 .pg-card-label {
   margin: 0 0 8px;
-  font: 600 12px/1.4 var(--h-sans);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 650 15px/1.4 var(--h-sans);
   color: var(--h-blue-ink);
 }
 .pg-card-title { margin: 0 0 6px; font: 650 16px/1.4 var(--h-sans); color: var(--h-ink); }
@@ -312,14 +305,6 @@ html.dark .pg-table { --pg-shadow: rgba(0, 0, 0, 0.55); }
 .pg-table tbody th { font-weight: 600; color: var(--h-ink); }
 .pg-table td { color: var(--h-text); }
 
-/* ── FAQ ────────────────────────────────────────────────────────────── */
-.pg-faq { display: flex; flex-direction: column; gap: 12px; }
-.pg-faq-item {
-  padding: 20px 22px;
-  border: 1px solid var(--h-line);
-  border-radius: var(--h-r);
-  background: var(--h-card);
-}
 
 /* ── Zeilenlisten (Kategorien, So hilft Boatpass, Praxis-Brücke) ─────── */
 .pg-rows { display: flex; flex-direction: column; }
@@ -337,7 +322,7 @@ html.dark .pg-table { --pg-shadow: rgba(0, 0, 0, 0.55); }
   flex-shrink: 0;
   width: 40px;
   height: 40px;
-  border-radius: 11px;
+  border-radius: var(--h-r-md);
   background: var(--h-blue-wash);
   color: var(--h-blue-ink);
 }
@@ -436,7 +421,9 @@ html.dark .pg-cta .h-btn:hover { background: var(--h-btn-hover); }
 /* ── Vergleichskarten (SRC/UBI/LRC) ─────────────────────────────────── */
 .pg-card--current { border-color: transparent; box-shadow: inset 0 0 0 2px var(--h-blue-ink); }
 .pg-card-sub { margin: 0 0 12px; font-size: 13px; color: var(--h-blue-ink); }
-.pg-checklist { margin: 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.8; color: var(--h-text); }
+.pg-checklist { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 15px; line-height: 1.5; color: var(--h-text); }
+.pg-checklist li { display: flex; align-items: flex-start; gap: 10px; }
+.pg-checklist svg { flex: none; margin-top: 2px; }
 
 /* Getönte Hinweiskästen der Funkseiten */
 .pg-card--soft { border-color: transparent; background: var(--h-blue-wash); }
@@ -506,7 +493,7 @@ a.license-card:focus-visible { outline: 3px solid var(--h-blue); outline-offset:
   width: 52px;
   height: 52px;
   margin-bottom: 16px;
-  border-radius: 14px;
+  border-radius: var(--h-r-md);
   background: var(--h-blue-wash);
   color: var(--h-blue-ink);
 }
@@ -572,7 +559,7 @@ a.license-card:hover .license-link { gap: 10px; }
 .pg-answer-body { flex: 1; min-width: 0; }
 
 /* Kleine Icon-Kachel in Hinweiskästen (Prüfungsablauf) */
-.pg-row-icon--sm { width: 34px; height: 34px; border-radius: 10px; }
+.pg-row-icon--sm { width: 34px; height: 34px; border-radius: var(--h-r-sm); }
 
 /* ── Fahrschulen (Runde 3a, Task 5): Städtekarten, Schulkarten, Link-Karten ── */
 @media (min-width: 560px) { .pg-cards--2 { grid-template-columns: repeat(2, 1fr); } }
@@ -602,7 +589,7 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
   width: 48px;
   height: 48px;
   margin-bottom: 16px;
-  border-radius: 14px;
+  border-radius: var(--h-r-md);
   background: var(--h-blue-wash);
   color: var(--h-blue-ink);
 }
@@ -659,7 +646,7 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-meta { padding: 14px 16px; border-radius: var(--h-r-sm); background: var(--h-blue-wash); font-size: 13px; line-height: 1.6; color: var(--h-text); }
 .pg-divider { display: flex; align-items: center; gap: 12px; margin: 8px 0 16px; }
 .pg-divider::after { content: ""; flex: 1; height: 1px; background: var(--h-line); }
-.pg-divider-label { font: 600 12px/1.4 var(--h-sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--h-muted); white-space: nowrap; }
+.pg-divider-label { font: 650 15px/1.4 var(--h-sans); color: var(--h-muted); white-space: nowrap; }
 .pg-kv { display: grid; grid-template-columns: minmax(120px, 170px) 1fr; gap: 4px 16px; padding: 10px 0; border-top: 1px solid var(--h-line); }
 .pg-kv:last-child { border-bottom: 1px solid var(--h-line); }
 .pg-kv-k { margin: 0; font: 650 14px/1.5 var(--h-sans); color: var(--h-ink); }
@@ -683,26 +670,7 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
   transition: border-color 0.15s var(--h-ease), color 0.15s var(--h-ease);
 }
 .pg-chip:hover { border-color: var(--h-blue); color: var(--h-blue-ink); }
-details.pg-faq-item { padding: 0; }
-.pg-faq-q {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 18px 22px;
-  cursor: pointer;
-  list-style: none;
-  font: 650 16px/1.4 var(--h-sans);
-  color: var(--h-ink);
-}
-.pg-faq-q::-webkit-details-marker { display: none; }
-.pg-faq-q svg { flex-shrink: 0; color: var(--h-blue-ink); transition: transform 0.25s var(--h-ease); }
-details[open] > .pg-faq-q svg { transform: rotate(90deg); }
-.pg-faq-a { padding: 0 22px 20px; }
-.pg-portrait { padding: 0; overflow: hidden; }
-.pg-portrait img { display: block; width: 100%; height: 380px; object-fit: cover; }
-.pg-portrait-body { padding: 20px 24px; }
-@media (prefers-reduced-motion: reduce) { .pg-faq-q svg, .pg-chip { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .pg-chip { transition: none; } }
 
 /* ── Rechtstexte (Runde 3b, Task 2): Meta-Box, Schlüssel-Wert-Listen, Aufzählungen, Trenner in der Spalte ── */
 .pg-meta { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
@@ -718,13 +686,20 @@ details[open] > .pg-faq-q svg { transform: rotate(90deg); }
 .pg-card--legal .pg-note { font-size: 14px; }
 
 /* ── Über uns (Runde 3b, Task 3): Porträt, Bild in der Karte, Schlagwörter, Versprechen ── */
+.pg-portrait, .pg-photo { display: grid; gap: 28px clamp(32px, 6vw, 88px); align-items: center; }
+.pg-portrait img, .pg-photo-img { display: block; width: 100%; height: clamp(300px, 80vw, 420px); border-radius: var(--h-r-lg); object-fit: cover; }
 .pg-portrait img { object-position: center 22%; }
-.pg-card-title--lg { font-size: 20px; margin-bottom: 4px; }
-.pg-card-img { display: block; width: 100%; height: 240px; margin-bottom: 20px; border-radius: var(--h-r-sm); object-fit: cover; object-position: center 35%; }
+.pg-portrait-body .pg-p { font-size: 18px; }
+.pg-portrait-role { margin: 0 0 16px; font-size: 16px; color: var(--h-muted); }
+.pg-card-title--lg { font-size: 22px; margin-bottom: 2px; }
+@media (min-width: 900px) {
+  .pg-portrait, .pg-photo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .pg-portrait img, .pg-photo-img { height: 480px; }
+}
 .pg-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
 .pg-checks { display: flex; flex-direction: column; gap: 12px; margin: 0; padding: 0; list-style: none; }
 .pg-check { display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.6; color: var(--h-text); }
-.pg-check-mark { flex-shrink: 0; font-weight: 700; color: var(--h-blue-ink); }
+.pg-check-mark { flex-shrink: 0; margin-top: 2px; color: var(--h-stbd-ink); }
 
 /* ── Kontakt (Runde 3b, Task 4): Status-Boxen vor dem Formular ohne Spaltenabstand ── */
 .pg-main > .pg-notice + .pg-notice, .pg-main > .pg-notice + form { margin-top: 0; }
@@ -732,9 +707,6 @@ details[open] > .pg-faq-q svg { transform: rotate(90deg); }
 
 /* ── FAQ (Runde 3b, Task 5): Sprungmarken, Frage als Überschrift im Akkordeon, Antwort-Inhalte ── */
 .pg-section[id] { scroll-margin-top: 96px; }
-.pg-faq-q > h3 { margin: 0; font: inherit; color: inherit; }
-.pg-faq-a p + p, .pg-faq-a ul, .pg-faq-a ol { margin-top: 10px; }
-.pg-faq-a a { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
 
 /* ── Schrittfolgen (Navigationsaufgaben-Hub): nummerierte Arbeitsschritte je Aufgabentyp ── */
 .pg-steps { margin: 0 0 16px; padding: 0; list-style: none; counter-reset: pg-step; display: flex; flex-direction: column; gap: 10px; }
@@ -752,3 +724,111 @@ details[open] > .pg-faq-q svg { transform: rotate(90deg); }
 .pg-steps strong { color: var(--h-ink); font-weight: 650; }
 .pg-example { margin: 0 0 16px; }
 .pg-example .pg-card-text + .pg-card-text { margin-top: 6px; }
+
+/* ── Geteilte Spalten (FAQ): Abschnitte links, mitlaufend; Fragen rechts ──── */
+.pg-layout--split { grid-template-areas: none; }
+.pg-layout--split > .pg-main { grid-area: auto; max-width: none; }
+.pg-sidenav { min-width: 0; }
+.pg-side ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.pg-side li a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--h-line-2);
+  border-radius: var(--h-r-pill);
+  background: var(--h-card);
+  font: 600 15px/1.3 var(--h-sans);
+  color: var(--h-text);
+  text-decoration: none;
+  transition: background 0.15s var(--h-ease), color 0.15s var(--h-ease);
+}
+.pg-side li a:hover { color: var(--h-blue-ink); background: var(--h-blue-wash); }
+.pg-side li a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
+.pg-side li .h-num { font-weight: 450; color: var(--h-muted); }
+.pg-side-ask { display: none; }
+.pg-side-ask p { margin: 0; }
+.pg-side-ask strong { display: block; color: var(--h-ink); }
+.pg-side-ask .pg-inline-link { display: inline-block; padding: 8px 0; font-weight: 650; }
+@media (min-width: 1024px) {
+  .pg-layout--split { grid-template-columns: 260px minmax(0, 1fr); gap: 72px; align-items: start; }
+  .pg-sidenav { position: sticky; top: 100px; }
+  .pg-side ul { flex-direction: column; gap: 2px; }
+  .pg-side li a { justify-content: space-between; padding: 0 12px; border: 0; border-radius: var(--h-r-md); background: none; font-size: 16px; }
+  .pg-side-ask { display: block; margin: 20px 12px 0; padding-top: 18px; border-top: 1px solid var(--h-line); font-size: 15px; line-height: 1.5; color: var(--h-muted); }
+}
+.pg-search { position: relative; max-width: 520px; }
+.h-js .pg-search.h-js-only { display: block; }
+.pg-search svg { position: absolute; left: 20px; top: 50%; transform: translateY(-50%); color: var(--h-muted); pointer-events: none; }
+.pg-search input {
+  width: 100%;
+  min-height: 56px;
+  padding: 0 22px 0 52px;
+  border: 1px solid var(--h-line-2);
+  border-radius: var(--h-r-pill);
+  background: var(--h-card);
+  font: 400 16px/1.3 var(--h-sans);
+  color: var(--h-ink);
+}
+.pg-search input::placeholder { color: var(--h-muted); opacity: 1; }
+.pg-search input:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 1px; }
+.pg-main > .pg-search-none { margin-top: 24px; }
+.pg-layout--split .pg-section[hidden] + .pg-section { margin-top: 32px; }
+
+/* ── „Welche passt zu dir?" (App-Vergleich) ─────────────────────────── */
+.pg-picks-list { margin: 0; border-top: 1px solid var(--h-line); }
+.pg-picks-list > div { display: grid; gap: 2px 32px; padding: 12px 0; border-bottom: 1px solid var(--h-line); }
+.pg-picks-list dt { font-size: 16px; line-height: 1.5; color: var(--h-muted); }
+.pg-picks-list dd { margin: 0; font: 650 16px/1.5 var(--h-sans); color: var(--h-ink); }
+@media (min-width: 640px) {
+  .pg-picks-list > div { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: baseline; }
+}
+
+/* ── Kann / kann nicht: zwei Listen ohne Kartenrahmen ───────────────── */
+.pg-procon { display: grid; gap: 32px 64px; }
+@media (min-width: 768px) { .pg-procon { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pg-procon ul { display: grid; gap: 12px; margin: 14px 0 0; padding: 0; list-style: none; }
+.pg-procon li { display: flex; align-items: flex-start; gap: 12px; font-size: 16px; line-height: 1.55; color: var(--h-text); }
+.pg-procon svg { flex-shrink: 0; margin-top: 3px; }
+.pg-procon-yes { color: var(--h-stbd-ink); }
+.pg-procon-no { color: var(--h-muted); }
+
+/* ── Formular (Kontakt): Felder, Porträt daneben ─────────────────────── */
+.pg-contact { display: grid; gap: 48px 88px; }
+.pg-form { display: grid; gap: 20px; min-width: 0; }
+.pg-field { display: grid; gap: 8px; }
+.pg-field label { font: 650 15px/1.4 var(--h-sans); color: var(--h-ink); }
+.pg-field :is(input, textarea) {
+  width: 100%;
+  min-height: 52px;
+  padding: 13px 16px;
+  border: 1px solid var(--h-line-2);
+  border-radius: var(--h-r-md);
+  background: var(--h-card);
+  font: 400 16px/1.5 var(--h-sans);
+  color: var(--h-ink);
+}
+.pg-field textarea { min-height: 168px; resize: vertical; }
+.pg-field :is(input, textarea):focus-visible { outline: 3px solid var(--h-blue); outline-offset: 1px; border-color: var(--h-blue); }
+.pg-form-foot { display: grid; justify-items: start; gap: 14px; }
+.pg-form-foot .h-btn { border: 0; cursor: pointer; font-family: inherit; }
+.pg-form-foot .h-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+.pg-person { margin: 0; }
+.pg-person img { display: block; width: 100%; height: 300px; border-radius: var(--h-r-lg); object-fit: cover; object-position: 50% 20%; }
+.pg-person figcaption { margin-top: 16px; font-size: 15px; line-height: 1.5; color: var(--h-muted); }
+.pg-person strong { display: block; font: 650 17px/1.4 var(--h-sans); color: var(--h-ink); }
+@media (min-width: 1024px) {
+  .pg-contact { grid-template-columns: minmax(0, 1fr) 380px; align-items: start; }
+  .pg-person img { height: 340px; }
+}
+@media (max-width: 1023.98px) {
+  .pg-person { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; align-items: center; order: -1; }
+  .pg-person img { width: 96px; height: 96px; border-radius: 50%; object-position: 50% 12%; }
+  .pg-person figcaption { margin: 0; }
+}
+
+/* ── Tag-/Dämmerungsfoto: je Modus nur eines ─────────────────────────── */
+.pg-dusk { display: none !important; }
+html.dark .pg-dusk { display: block !important; }
+html.dark .pg-day { display: none !important; }

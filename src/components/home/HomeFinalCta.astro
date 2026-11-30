@@ -112,7 +112,7 @@ const qrSvg = await QRCode.toString(`https://boatpass.de${chooserPath}`, {
     line-height: 1.4;
     color: #525D78;
   }
-  .hx-qr-icon { grid-row: span 2; border-radius: 9px; }
+  .hx-qr-icon { grid-row: span 2; border-radius: var(--h-r-sm); }
   .hx-qr-text strong { font-size: 14.5px; color: #0B1530; }
 
   @media (prefers-reduced-motion: reduce) {

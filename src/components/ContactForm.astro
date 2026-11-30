@@ -1,0 +1,92 @@
+---
+// Kontaktformular für /kontakt/ und /en/contact/: Felder links, rechts die
+// Person, bei der die Nachricht ankommt. Versand über Formspree, ohne
+// Neuladen der Seite.
+interface Props { lang: 'de' | 'en' }
+const { lang } = Astro.props;
+const t = lang === 'de'
+  ? {
+      id: 'kontakt-form', name: 'Dein Name', email: 'E-Mail-Adresse', message: 'Deine Nachricht',
+      send: 'Nachricht senden', sending: 'Wird gesendet…',
+      note: 'Antwort meist innerhalb weniger Stunden. Deine Daten nutze ich nur für die Antwort.',
+      ok: 'Danke, deine Nachricht ist da. Ich antworte meist innerhalb weniger Stunden.',
+      fail: 'Das Senden hat nicht geklappt. Bitte versuch es noch einmal.',
+      network: 'Keine Verbindung. Bitte prüfe dein Netz und versuch es noch einmal.',
+      role: 'Gründer und Entwickler von BoatPass',
+    }
+  : {
+      id: 'contact-form', name: 'Your name', email: 'Email address', message: 'Your message',
+      send: 'Send message', sending: 'Sending…',
+      note: 'I usually reply within a few hours. I use your details only to answer you.',
+      ok: 'Thanks, your message has arrived. I usually reply within a few hours.',
+      fail: 'Your message could not be sent. Please try again.',
+      network: 'No connection. Please check your network and try again.',
+      role: 'Founder and developer of BoatPass',
+    };
+---
+
+<div class="pg-contact">
+  <div>
+    <div id="success-msg" role="status" aria-live="polite" aria-atomic="true" class="pg-notice pg-notice--ok" hidden>{t.ok}</div>
+    <div id="error-msg" role="alert" aria-live="assertive" aria-atomic="true" class="pg-notice pg-notice--error" hidden></div>
+    <form id={t.id} class="pg-form" data-contact data-send={t.send} data-sending={t.sending} data-fail={t.fail} data-network={t.network}>
+      <p class="pg-field">
+        <label for="name">{t.name}</label>
+        <input type="text" id="name" name="name" autocomplete="name" required />
+      </p>
+      <p class="pg-field">
+        <label for="email">{t.email}</label>
+        <input type="email" id="email" name="email" autocomplete="email" required />
+      </p>
+      <p class="pg-field">
+        <label for="message">{t.message}</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+      </p>
+      <div class="pg-form-foot">
+        <button type="submit" id="submit-btn" class="h-btn h-btn--plain">{t.send}</button>
+        <p class="pg-note">{t.note}</p>
+      </div>
+    </form>
+  </div>
+  <figure class="pg-person">
+    <img src="/ueber-uns-hero.webp" alt="" width="1000" height="1250" loading="eager" decoding="async" />
+    <figcaption><strong>Marius Gehler</strong>{t.role}</figcaption>
+  </figure>
+</div>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-contact]');
+  const btn = document.getElementById('submit-btn') as HTMLButtonElement | null;
+  const ok = document.getElementById('success-msg');
+  const error = document.getElementById('error-msg');
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!btn || !ok || !error) return;
+    const text = form.dataset;
+    const fail = (msg: string) => {
+      error.textContent = msg;
+      error.hidden = false;
+      btn.disabled = false;
+      btn.textContent = text.send ?? '';
+    };
+    btn.disabled = true;
+    btn.textContent = text.sending ?? '';
+    error.hidden = true;
+    try {
+      const res = await fetch('https://formspree.io/f/xgoqqywe', {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { Accept: 'application/json' },
+      });
+      if (res.ok) {
+        form.hidden = true;
+        ok.hidden = false;
+        return;
+      }
+      const data = await res.json().catch(() => null);
+      fail(data?.errors?.map((x: { message: string }) => x.message).join(', ') || text.fail || '');
+    } catch {
+      fail(text.network ?? '');
+    }
+  });
+</script>

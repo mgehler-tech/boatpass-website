@@ -86,7 +86,9 @@ const { title, description, lang, ogImage, ogImageWidth, ogImageHeight, type, sh
             if (platform === 'ios') {
               links[i].href = iosUrl;
             } else {
-              links[i].href = chooserPath;
+              // data-paket: Die Auswahlseite zeigt das gewählte Paket mit Preis und Schritten.
+              var paket = links[i].getAttribute('data-paket');
+              links[i].href = chooserPath + (paket ? '?paket=' + paket : '');
               links[i].removeAttribute('target');
             }
           }
@@ -114,7 +116,7 @@ const { title, description, lang, ogImage, ogImageWidth, ogImageHeight, type, sh
     <!-- Seitenspezifische Head-Einträge, z. B. Font-Preloads der Startseite. -->
     <slot name="head" />
   </head>
-  <body class="min-h-screen bg-background">
+  <body>
     <a href="#main-content" class="skip-link">
       {lang === 'de' ? 'Zum Hauptinhalt springen' : 'Skip to main content'}
     </a>

@@ -1,4 +1,5 @@
 ---
+import Icon from '../components/Icon.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageLink from '../components/page/PageLink.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
@@ -236,7 +237,7 @@ import PageLayout from '../components/page/PageLayout.astro';
           'Beschwerde bei einer Aufsichtsbehörde (Art. 77)',
         ].map(r => (
           <div class="pg-bullet">
-            <span class="pg-bullet-mark">✓</span>
+            <Icon name="check" size={18} strokeWidth={2.25} class="pg-bullet-mark" />
             <span class="pg-bullet-text">{r}</span>
           </div>
         ))}

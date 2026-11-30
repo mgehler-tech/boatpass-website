@@ -53,9 +53,11 @@
   --h-ws: 0.08em;
   --h-ease: cubic-bezier(0.22, 1, 0.36, 1);
   /* Radien: Karten weich, Bedienelemente als Pille, kleine Marken dazwischen. */
+  --h-r-lg: 24px;
   --h-r: 16px;
   --h-r-md: 12px;
   --h-r-sm: 8px;
+  --h-r-xs: 4px;
   --h-r-pill: 999px;
   --h-gutter: clamp(16px, 4vw, 40px);
   --h-max: 1240px;

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
@@ -36,8 +37,7 @@ const personSchema = {
 >
   <DisplayFontPreload slot="head" />
   <script is:inline type="application/ld+json" set:html={JSON.stringify(personSchema)} />
-  <!-- Seitenkopf und schmale Spalte (Spec Runde 3, 3.1/3.5) -->
-  <PageHead
+    <PageHead
     lang="de"
     eyebrow="Über uns"
     lede="Wer hinter der App steckt – und warum es sie gibt."
@@ -46,10 +46,10 @@ const personSchema = {
     Über Boatpass
   </PageHead>
 
-  <PageLayout variant="narrow">
+  <PageLayout variant="wide">
 
     <!-- Autorenprofil -->
-    <div class="pg-card pg-card--legal pg-portrait">
+    <section class="pg-portrait">
       <img
         src="/ueber-uns-hero.webp"
         alt="Marius Gehler, Gründer von Boatpass, am Steuerstand eines Motorboots im Hafen"
@@ -60,7 +60,7 @@ const personSchema = {
       />
       <div class="pg-portrait-body">
         <p class="pg-card-title pg-card-title--lg">Marius Gehler</p>
-        <p class="pg-card-label">Gründer & Entwickler von Boatpass</p>
+        <p class="pg-portrait-role">Gründer & Entwickler von Boatpass</p>
         <p class="pg-p">
           Hi, ich bin Marius – Gründer und Entwickler von Boatpass. Ich entwickle seit Jahren
           Apps und habe Boatpass mit einem klaren Anspruch gebaut: eine SBF-App, die sich am
@@ -72,99 +72,101 @@ const personSchema = {
           ))}
         </div>
       </div>
-    </div>
+    </section>
 
-    <!-- Card: Warum es Boatpass gibt -->
-    <div class="pg-card pg-card--legal">
-      <h2 class="pg-h2 pg-h2--sm">Warum es Boatpass gibt</h2>
+    <!-- Warum es Boatpass gibt -->
+    <section class="pg-section pg-photo">
+      <div>
+      <h2 class="pg-h2">Warum es Boatpass gibt</h2>
+      <p class="pg-p">
+        Als ich anfing zu lernen, habe ich Freunde gefragt, die den Schein schon haben. Ihr Fazit war
+        fast immer dasselbe: Inhaltlich gibt es gute Apps – aber keine, mit der das Lernen am Handy
+        wirklich Spaß macht. Sperrige Menüs, lieblose Oberflächen, Fragen, die man stumpf auswendig lernt.
+      </p>
+      <p class="pg-p">
+        Das hat mich nicht losgelassen. Ich entwickle seit Jahren in meiner Freizeit Apps – Boatpass ist
+        mein Herzensprojekt neben dem Beruf. Also habe ich die App gebaut, die mir selbst gefehlt hätte:
+        eine, mit der das Lernen am Handy wirklich Spaß macht – und die inhaltlich 1:1 auf dem amtlichen
+        Fragenkatalog aufsetzt.
+      </p>
+      </div>
       <img
         src="/ueber-uns.webp"
         alt="Marius Gehler am Ruder eines Segelboots auf dem Wasser"
         width="1000"
         height="750"
         loading="lazy"
-        class="pg-card-img"
+        class="pg-photo-img"
       />
-      <p class="pg-p pg-p--sm">
-        Als ich anfing zu lernen, habe ich Freunde gefragt, die den Schein schon haben. Ihr Fazit war
-        fast immer dasselbe: Inhaltlich gibt es gute Apps – aber keine, mit der das Lernen am Handy
-        wirklich Spaß macht. Sperrige Menüs, lieblose Oberflächen, Fragen, die man stumpf auswendig lernt.
-      </p>
-      <p class="pg-p pg-p--sm">
-        Das hat mich nicht losgelassen. Ich entwickle seit Jahren in meiner Freizeit Apps – Boatpass ist
-        mein Herzensprojekt neben dem Beruf. Also habe ich die App gebaut, die mir selbst gefehlt hätte:
-        eine, mit der das Lernen am Handy wirklich Spaß macht – und die inhaltlich 1:1 auf dem amtlichen
-        Fragenkatalog aufsetzt.
-      </p>
-    </div>
+    </section>
 
-    <!-- Card: Was mir wichtig ist -->
-    <div class="pg-card pg-card--legal">
-      <h2 class="pg-h2 pg-h2--sm">Was mir wichtig ist</h2>
-      <p class="pg-p pg-p--sm">
+    <!-- Was mir wichtig ist -->
+    <section class="pg-section">
+      <h2 class="pg-h2">Was mir wichtig ist</h2>
+      <p class="pg-p">
         Theorie für den Bootführerschein muss sich nicht wie Pflicht anfühlen. Du sollst gern lernen und
         schnell vorankommen. Deshalb bekommst du bei jeder Frage verständliche Erklärungen und Merkhilfen –
         statt nur „richtig/falsch“. So bleibt der Stoff hängen, und du kommst schneller aufs Wasser.
       </p>
-    </div>
+    </section>
 
-    <!-- Card: Fachlich geprüft -->
-    <div class="pg-card pg-card--legal">
-      <h2 class="pg-h2 pg-h2--sm">Woher die Inhalte kommen</h2>
-      <p class="pg-p pg-p--sm">
+    <!-- Fachlich geprüft -->
+    <section class="pg-section">
+      <h2 class="pg-h2">Woher die Inhalte kommen</h2>
+      <p class="pg-p">
         Die Fragen und Antworten in Boatpass sind keine eigene Erfindung: Sie stammen 1:1 aus dem
         amtlichen Fragenkatalog, den das Bundesministerium für Digitales und Verkehr über
         <a href="https://www.elwis.de/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS</a>
         veröffentlicht. Welcher Katalog in welcher Fassung hinter jeder Lizenz steckt, kannst du auf den
         Lizenzseiten nachlesen und direkt bei ELWIS gegenprüfen.
       </p>
-      <p class="pg-p pg-p--sm">
+      <p class="pg-p">
         Die Erklärungen und Merkhilfen schreibe ich selbst – auf Basis des Katalogs und der zugrunde
         liegenden Regelwerke (BinSchStrO, SeeSchStrO, KVR). Boatpass entsteht unabhängig und steht in
         keiner Verbindung zu DSV, DMYV oder einer Behörde.
       </p>
-      <p class="pg-p pg-p--sm">
+      <p class="pg-p">
         Wenn dir in einer Erklärung ein Fehler auffällt: schreib mir. Ich prüfe jede Meldung selbst und
         korrigiere sie im nächsten Update.
       </p>
-    </div>
+    </section>
 
-    <!-- Card: Versprechen -->
-    <div class="pg-card pg-card--legal">
-      <h2 class="pg-h2 pg-h2--sm">Mein Versprechen</h2>
+    <!-- Versprechen -->
+    <section class="pg-section">
+      <h2 class="pg-h2">Mein Versprechen</h2>
       <ul class="pg-checks">
         <li class="pg-check">
-          <span class="pg-check-mark">✓</span>
+          <Icon name="check" size={20} strokeWidth={2.25} class="pg-check-mark" />
           Immer aktueller, offizieller Fragenkatalog (ELWIS)
         </li>
         <li class="pg-check">
-          <span class="pg-check-mark">✓</span>
+          <Icon name="check" size={20} strokeWidth={2.25} class="pg-check-mark" />
           Kein Abo – einmal kaufen, dauerhaft nutzen
         </li>
         <li class="pg-check">
-          <span class="pg-check-mark">✓</span>
+          <Icon name="check" size={20} strokeWidth={2.25} class="pg-check-mark" />
           Erklärungen & Merkhilfen statt stumpfem Auswendiglernen
         </li>
         <li class="pg-check">
-          <span class="pg-check-mark">✓</span>
+          <Icon name="check" size={20} strokeWidth={2.25} class="pg-check-mark" />
           Von einem Entwickler gebaut, der Design ernst nimmt
         </li>
         <li class="pg-check">
-          <span class="pg-check-mark">✓</span>
+          <Icon name="check" size={20} strokeWidth={2.25} class="pg-check-mark" />
           Fehler melden – ich prüfe jede Meldung selbst und korrigiere sie im nächsten Update
         </li>
       </ul>
-    </div>
+    </section>
 
-    <!-- Card: Kontakt -->
-    <div class="pg-card pg-card--legal">
-      <h2 class="pg-h2 pg-h2--sm">Kontakt</h2>
-      <p class="pg-p pg-p--sm">
+    <!-- Kontakt -->
+    <section class="pg-section">
+      <h2 class="pg-h2">Kontakt</h2>
+      <p class="pg-p">
         Feedback, einen Fehler entdeckt oder einfach eine Frage? Schreib mir über das
         <a href="/kontakt/" class="pg-inline-link">Kontaktformular</a> –
         ich lese jede Nachricht selbst.
       </p>
-    </div>
+    </section>
 
   </PageLayout>
 </BaseLayout>

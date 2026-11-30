@@ -14,6 +14,7 @@ import QuestionList from './QuestionList.astro';
 import TopicNav from './TopicNav.astro';
 import CatalogSourcesNote from './CatalogSourcesNote.astro';
 import { PLAY_STORE_URL } from '../../data/stores';
+import PageFaq from '../page/PageFaq.astro';
 import {
   CATALOGS, TOPICS, CATALOG_VALID_FROM, topicQuestions, topicUrl, practiceUrl,
   type Lang, type Topic,
@@ -268,14 +269,7 @@ const topicsTitle = isBasis
     {isBasis && (
       <section class="pg-section">
         <h2 class="pg-h2">{de ? 'Häufige Fragen zu den Basisfragen' : 'Frequently asked questions about the basic questions'}</h2>
-        <div class="pg-faq">
-          {faqs.map(f => (
-            <div class="pg-faq-item">
-              <h3 class="pg-h3">{f.q}</h3>
-              <p class="pg-card-text">{f.a}</p>
-            </div>
-          ))}
-        </div>
+        <PageFaq items={faqs} />
       </section>
     )}
 

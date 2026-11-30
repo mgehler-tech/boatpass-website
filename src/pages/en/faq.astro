@@ -5,6 +5,7 @@ import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
 import Icon from '../../components/Icon.astro';
 import { formatPrice, minPrice, priceText, storePrice, PRICES, type ProductKey } from '../../data/stores';
+import PageFaq from '../../components/page/PageFaq.astro';
 
 // Preise aus src/data/stores.ts; abweichende Store-Preise nennt priceText() beide.
 const pt = (k: ProductKey) => priceText(k, 'en');
@@ -218,35 +219,55 @@ const breadcrumbSchema = {
     Frequently Asked Questions
   </PageHead>
 
-  <PageLayout variant="narrow">
-    <!-- Category navigation: jump links to the topic blocks -->
-    <nav aria-label="FAQ categories" class="pg-chips">
-    {categories.map((cat) => (
-      <a
-        href={`#${cat.id}`}
-        class="pg-chip"
-      >
-        {cat.title}
-      </a>
-    ))}
-  </nav>
+  <PageLayout variant="split">
+    <!-- Kategorien: mitlaufende Liste links, unter 1024 px Chips über den Fragen -->
+    <nav slot="nav" aria-label="FAQ categories" class="pg-side">
+      <ul>
+        {categories.map((cat) => (
+          <li><a href={`#${cat.id}`}>{cat.title}<span class="h-num" aria-hidden="true">{cat.faqs.length}</span></a></li>
+        ))}
+      </ul>
+      <div class="pg-side-ask">
+        <p><strong>Not listed?</strong> I answer personally.</p>
+        <a class="pg-inline-link" href="/en/contact/">Ask Marius</a>
+      </div>
+    </nav>
 
-    {categories.map((cat) => (
-      <section id={cat.id} class="pg-section">
+    <div class="pg-search h-js-only">
+      <label class="sr-only" for="faq-q">Search the FAQ</label>
+      <Icon name="search" size={20} strokeWidth={2} />
+      <input type="search" id="faq-q" placeholder="Search, e.g. “minimum age”" autocomplete="off" data-faq-search />
+    </div>
+    <p class="pg-p pg-search-none" data-faq-none role="status" hidden>Nothing on that here yet. <a class="pg-inline-link" href="/en/contact/">Send me your question</a></p>
+
+    {categories.map((cat, i) => (
+      <section id={cat.id} class="pg-section" data-faq-section>
         <h2 class="pg-h2">{cat.title}</h2>
-        <div class="pg-faq">
-          {cat.faqs.map((faq) => (
-            <details class="pg-faq-item">
-              <summary class="pg-faq-q">
-                <h3>{faq.q}</h3>
-                <Icon name="chevronRight" size={18} strokeWidth={2} />
-              </summary>
-              <div class="pg-faq-a pg-card-text" set:html={faq.a} />
-            </details>
-          ))}
-        </div>
+        <PageFaq items={cat.faqs.map((f) => ({ q: f.q, html: f.a }))} open={i === 0} />
       </section>
-  ))}
+    ))}
   </PageLayout>
 </BaseLayout>
 
+<script>
+  // Suche über alle Fragen und Antworten. Ohne Treffer führt der Weg zum Kontakt.
+  const input = document.querySelector<HTMLInputElement>('[data-faq-search]');
+  const none = document.querySelector<HTMLElement>('[data-faq-none]');
+  const sections = [...document.querySelectorAll<HTMLElement>('[data-faq-section]')];
+  const norm = (t: string) => t.toLowerCase().replace(/\u00AD/g, '');
+  input?.addEventListener('input', () => {
+    const q = norm(input.value.trim());
+    let hits = 0;
+    for (const s of sections) {
+      let inSection = 0;
+      for (const d of s.querySelectorAll<HTMLDetailsElement>('details')) {
+        const ok = !q || norm(d.textContent ?? '').includes(q);
+        d.hidden = !ok;
+        if (ok) inSection++;
+      }
+      s.hidden = inSection === 0;
+      hits += inSection;
+    }
+    if (none) none.hidden = hits > 0;
+  });
+</script>

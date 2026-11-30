@@ -86,6 +86,17 @@ export const SELECTION_NOTE = {
   en: 'Selection: every learning app with at least 500 ratings in one store, plus Sailbyte as the only subscription model and Bootsprüfung (PriorApps), which ranks at the top for "Bootsführerschein App".',
 };
 
+/** „Welche passt zu dir?" auf den Vergleichsseiten: Bedarf → App. Eine Zeile
+ * erscheint nur, wenn mindestens eine ihrer Apps auf der Seite verglichen wird. */
+export const APP_PICKS: { ids: string[]; need: { de: string; en: string }; label: { de: string; en: string } }[] = [
+  { ids: ['boatpass'], need: { de: 'Mehrere Scheine in einer App, ohne Abo', en: 'Several licences in one app, no subscription' }, label: { de: 'BoatPass', en: 'BoatPass' } },
+  { ids: ['wimmer-binnen', 'wimmer-see'], need: { de: 'Komplett kostenlos, nur für Android', en: 'Completely free, Android only' }, label: { de: 'Apps von Matthias Wimmer', en: 'Apps by Matthias Wimmer' } },
+  { ids: ['bootspruefung'], need: { de: 'Größte Scheinauswahl und begleitender Onlinekurs', en: 'Widest choice of licences plus an online course' }, label: { de: 'Bootspruefung.de', en: 'Bootspruefung.de' } },
+  { ids: ['goritz-binnen', 'goritz-see'], need: { de: 'Einen Schein mit Karteikasten lernen', en: 'One licence with flashcard boxes' }, label: { de: 'Apps von Ralf Goritz', en: 'Apps by Ralf Goritz' } },
+  { ids: ['bootsschule1'], need: { de: 'Theorie und Praxis als Paket buchen', en: 'Book theory and practice as a package' }, label: { de: 'Bootsschule1', en: 'Bootsschule1' } },
+  { ids: ['sbf-fragen'], need: { de: 'Nur Differenzfragen zu einem weiteren Schein', en: 'Only the extra questions for a further licence' }, label: { de: 'SBF-Fragen', en: 'SBF-Fragen' } },
+];
+
 /** Alphabetisch nach Name sortiert – BoatPass steht bewusst nicht an erster Stelle. */
 export const LEARNING_APPS: LearningApp[] = [
   {

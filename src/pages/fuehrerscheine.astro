@@ -6,6 +6,7 @@ import PageLayout from '../components/page/PageLayout.astro';
 import Icon from '../components/Icon.astro';
 import type { IconName } from '../icons';
 import { priceText } from '../data/stores';
+import PageFaq from '../components/page/PageFaq.astro';
 
 // Verfügbare Führerscheine/Themenseiten – verlinken auf die bestehenden Detailseiten
 const available = [
@@ -213,14 +214,7 @@ const definedTermSchema = {
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Häufige Fragen zum Bootsführerschein</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Weiterführende Artikel -->

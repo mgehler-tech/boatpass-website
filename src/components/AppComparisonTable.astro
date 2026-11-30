@@ -1,254 +1,168 @@
 ---
+// Anbietervergleich als eine Tabelle: je App eine Zeile mit dem, was man
+// vergleicht (Bewertung, Preis, Plattform), und eine aufklappbare zweite Zeile
+// mit Scheinen, Kurzprofil und Store-Links. Früher stand jede App zweimal auf
+// der Seite (Datenkarte und Textkarte), mobil zusammen rund 10.000 px.
+// Eigene App: hinterlegt und offen, damit klar ist, wer hier vergleicht.
+// Ohne JavaScript sind alle Zeilen offen (.h-js).
 import { DATA_AS_OF_LABEL, LICENSE_LABELS, SELECTION_NOTE, type LearningApp } from '../data/apps';
 
 interface Props {
   apps: LearningApp[];
   lang: 'de' | 'en';
-  /** Scheine, die in der Spalte „Scheine" gezeigt werden. Leer = alle der App. */
-  caption?: string;
+  caption: string;
 }
 
 const { apps, lang, caption } = Astro.props;
+const de = lang === 'de';
 
-const t = lang === 'de'
+const t = de
   ? {
       app: 'App', rating: 'Bewertung', price: 'Preis', licenses: 'Scheine',
-      offline: 'Offline', platforms: 'Plattformen',
+      offline: 'Offline', platforms: 'Plattform', details: 'Details', downloads: 'Downloads (Google Play)',
       yes: 'Ja', no: 'Nein', partial: 'Teilweise', unknown: 'k. A.',
+      perLicence: 'je Schein eine eigene App', bestFor: 'Am besten geeignet für',
       asOf: `Stand der Daten: ${DATA_AS_OF_LABEL.de}. Quellen: Google Play und App Store (Deutschland) sowie Anbieter-Websites. ${SELECTION_NOTE.de}`,
-      ownHint: 'unsere App',
+      ownHint: 'unsere App', play: 'Bei Google Play', ios: 'Im App Store', web: 'Website', newTab: '(öffnet in neuem Tab)',
+      stars: 'Sterne', ratings: 'Bewertungen',
     }
   : {
       app: 'App', rating: 'Rating', price: 'Price', licenses: 'Licences',
-      offline: 'Offline', platforms: 'Platforms',
+      offline: 'Offline', platforms: 'Platform', details: 'Details', downloads: 'Downloads (Google Play)',
       yes: 'Yes', no: 'No', partial: 'Partly', unknown: 'n/a',
+      perLicence: 'a separate app per licence', bestFor: 'Best suited for',
       asOf: `Data as of ${DATA_AS_OF_LABEL.en}. Sources: Google Play and the German App Store plus vendor websites. ${SELECTION_NOTE.en}`,
-      ownHint: 'our app',
+      ownHint: 'our app', play: 'On Google Play', ios: 'On the App Store', web: 'Website', newTab: '(opens in a new tab)',
+      stars: 'stars', ratings: 'ratings',
     };
 
-function offlineLabel(value: LearningApp['offline']): string {
-  if (value === true) return t.yes;
-  if (value === false) return t.no;
-  if (value === 'partial') return t.partial;
-  return t.unknown;
-}
-
-/** Bewertung je Store als eigene Zeile: „Play 4,90 ★ · 9.036“, „iOS 4,88 ★ · 18.468“. */
-function storeLines(app: LearningApp): string[] {
-  const num = (n: number) => n.toLocaleString(lang === 'de' ? 'de-DE' : 'en-GB');
-  const score = (x: number) => x.toFixed(2).replace('.', lang === 'de' ? ',' : '.');
-  const lines: string[] = [];
-  if (app.rating && app.ratingCount) lines.push(`Play ${score(app.rating)} ★ · ${num(app.ratingCount)}`);
-  if (app.iosRating && app.iosRatingCount) lines.push(`iOS ${score(app.iosRating)} ★ · ${num(app.iosRatingCount)}`);
-  return lines;
-}
-
-function platformLabel(app: LearningApp): string {
-  const parts = [app.playUrl ? 'Android' : null, app.appStoreUrl ? 'iOS' : null].filter(Boolean);
-  return parts.length ? parts.join(' · ') : t.unknown;
-}
+const offlineLabel = (v: LearningApp['offline']) => (v === true ? t.yes : v === false ? t.no : v === 'partial' ? t.partial : t.unknown);
+const num = (n: number) => n.toLocaleString(de ? 'de-DE' : 'en-GB');
+const score = (x: number) => x.toFixed(2).replace('.', de ? ',' : '.');
+const stores = (app: LearningApp) => [
+  app.rating && app.ratingCount ? { name: 'Play', score: score(app.rating), n: num(app.ratingCount) } : null,
+  app.iosRating && app.iosRatingCount ? { name: 'iOS', score: score(app.iosRating), n: num(app.iosRatingCount) } : null,
+].filter((x): x is { name: string; score: string; n: string } => x !== null);
+const platforms = (app: LearningApp) => [app.playUrl && 'Android', app.appStoreUrl && 'iOS'].filter(Boolean).join(' · ') || t.unknown;
 ---
 
-<!-- Desktop: Tabelle (ab 760px). Darunter würden sechs Spalten den Viewport
-     sprengen und horizontal scrollen – dort greift die Karten-Ansicht unten. -->
-<div class="cmp-table-wrap" style="background:white; border:1px solid rgba(51,102,255,0.12); border-radius:16px; overflow-x:auto;">
-  <table style="width:100%; border-collapse:collapse; min-width:640px; font-size:14px;">
-    {caption && <caption style="caption-side:top; text-align:left; padding:18px 20px 0; font-size:13px; color:#656B78;">{caption}</caption>}
-    <thead>
-      <tr>
-        {[t.app, t.rating, t.price, t.licenses, t.offline, t.platforms].map(h => (
-          <th scope="col" style="text-align:left; padding:14px 16px; font-size:12px; font-weight:700; color:#3366FF; text-transform:uppercase; letter-spacing:1px; border-bottom:1px solid rgba(51,102,255,0.12); white-space:nowrap;">{h}</th>
-        ))}
-      </tr>
-    </thead>
-    <tbody>
-      {apps.map(app => (
-        <tr>
-          <th scope="row" style="text-align:left; padding:16px; border-bottom:1px solid rgba(51,102,255,0.08); vertical-align:top; font-weight:700; color:#1A1F36;">
-            {app.name}
-            {app.isOwn && (
-              <span style="display:inline-block; margin-left:6px; font-size:11px; font-weight:700; color:#3366FF; background:rgba(51,102,255,0.08); border-radius:100px; padding:2px 8px; white-space:nowrap;">{t.ownHint}</span>
-            )}
-            <div style="font-size:12px; font-weight:500; color:#656B78; margin-top:3px;">{app.vendor}</div>
-          </th>
-          <td style="padding:16px; border-bottom:1px solid rgba(51,102,255,0.08); vertical-align:top; color:#4B5563;">
-            {storeLines(app).length
-              ? storeLines(app).map(l => <div style="white-space:nowrap;">{l}</div>)
-              : <span style="color:#656B78;">{t.unknown}</span>}
-            {app.ratingNote && <div style="font-size:12px; color:#656B78; margin-top:4px; max-width:200px;">{app.ratingNote[lang]}</div>}
-            {app.downloads && <div style="font-size:12px; color:#656B78; margin-top:4px;">{app.downloads} Downloads</div>}
-          </td>
-          <td style="padding:16px; border-bottom:1px solid rgba(51,102,255,0.08); vertical-align:top; color:#4B5563;">{app.price[lang]}</td>
-          <td style="padding:16px; border-bottom:1px solid rgba(51,102,255,0.08); vertical-align:top; color:#4B5563;">
-            {app.licenses.map(l => LICENSE_LABELS[l][lang]).join(', ')}
-            {!app.singleApp && (
-              <div style="font-size:12px; color:#656B78; margin-top:4px;">
-                {lang === 'de' ? 'je Schein eine eigene App' : 'a separate app per licence'}
-              </div>
-            )}
-          </td>
-          <td style="padding:16px; border-bottom:1px solid rgba(51,102,255,0.08); vertical-align:top; color:#4B5563;">{offlineLabel(app.offline)}</td>
-          <td style="padding:16px; border-bottom:1px solid rgba(51,102,255,0.08); vertical-align:top; color:#4B5563; white-space:nowrap;">{platformLabel(app)}</td>
-        </tr>
-      ))}
-    </tbody>
-  </table>
-</div>
-
-<!-- Mobile: gestapelte Karten (unter 760px). Jede App wird zu einer eigenen
-     Karte mit Label-Wert-Zeilen, statt die sechsspaltige Tabelle horizontal
-     scrollen zu lassen – dieselbe Behandlung wie die Katalog-Tabelle
-     (CatalogSources.astro). Reiner Layout-Feinschliff, gleiche Daten. -->
-<div class="cmp-cards">
-  {caption && <p class="cmp-cards-caption">{caption}</p>}
+<table class="cmp" data-cmp>
+  <caption>{caption}</caption>
+  <thead>
+    <tr>
+      <th scope="col">{t.app}</th>
+      <th scope="col">{t.rating}</th>
+      <th scope="col">{t.price}</th>
+      <th scope="col">{t.platforms}</th>
+      <th scope="col"><span class="sr-only">{t.details}</span></th>
+    </tr>
+  </thead>
   {apps.map(app => (
-    <div class="cmp-card">
-      <div class="cmp-card-head">
-        <div class="cmp-card-name">
-          {app.name}
-          {app.isOwn && <span class="cmp-card-own">{t.ownHint}</span>}
-        </div>
-        <div class="cmp-card-vendor">{app.vendor}</div>
-      </div>
-      <dl class="cmp-card-rows">
-        <div class="cmp-card-row">
-          <dt>{t.rating}</dt>
-          <dd>
-            {storeLines(app).length
-              ? storeLines(app).map(l => <div>{l}</div>)
-              : <span class="cmp-card-muted">{t.unknown}</span>}
-            {app.ratingNote && <div class="cmp-card-sub">{app.ratingNote[lang]}</div>}
-            {app.downloads && <div class="cmp-card-sub">{app.downloads} Downloads</div>}
-          </dd>
-        </div>
-        <div class="cmp-card-row">
-          <dt>{t.price}</dt>
-          <dd>{app.price[lang]}</dd>
-        </div>
-        <div class="cmp-card-row">
-          <dt>{t.licenses}</dt>
-          <dd>
-            {app.licenses.map(l => LICENSE_LABELS[l][lang]).join(', ')}
-            {!app.singleApp && (
-              <span class="cmp-card-sub"> · {lang === 'de' ? 'je Schein eine eigene App' : 'a separate app per licence'}</span>
-            )}
-          </dd>
-        </div>
-        <div class="cmp-card-row">
-          <dt>{t.offline}</dt>
-          <dd>{offlineLabel(app.offline)}</dd>
-        </div>
-        <div class="cmp-card-row">
-          <dt>{t.platforms}</dt>
-          <dd>{platformLabel(app)}</dd>
-        </div>
-      </dl>
-    </div>
+    <tbody class:list={['cmp-app', app.isOwn && 'cmp-app--own', app.isOwn && 'is-open']}>
+      <tr class="cmp-row">
+        <th scope="row">
+          <span class="cmp-name">{app.name}</span>
+          <span class="cmp-vendor">{app.isOwn ? t.ownHint : app.vendor}</span>
+        </th>
+        <td class="cmp-rating h-num">
+          {stores(app).length ? stores(app).map(s => (
+            <span class="cmp-store"><span>{s.name}</span><b>{s.score}<span class="sr-only"> {t.stars},</span></b><span class="cmp-n">{s.n}<span class="sr-only"> {t.ratings}</span></span></span>
+          )) : t.unknown}
+        </td>
+        <td class="cmp-price h-num">{app.price[lang]}</td>
+        <td class="cmp-platform">{platforms(app)}</td>
+        <td class="cmp-toggle-cell">
+          <button type="button" class="cmp-toggle h-js-only" aria-expanded={app.isOwn ? 'true' : 'false'} aria-controls={`cmp-${app.id}`}>
+            <span class="sr-only">{t.details}: {app.name}</span>
+          </button>
+        </td>
+      </tr>
+      <tr class="cmp-more" id={`cmp-${app.id}`}>
+        <td colspan="5">
+          <dl class="cmp-facts">
+            <div><dt>{t.licenses}</dt><dd>{app.licenses.map(l => LICENSE_LABELS[l][lang]).join(', ')}{!app.singleApp && ` (${t.perLicence})`}</dd></div>
+            <div><dt>{t.offline}</dt><dd>{offlineLabel(app.offline)}</dd></div>
+            <div><dt>{t.downloads}</dt><dd class="h-num">{app.downloads ?? t.unknown}</dd></div>
+          </dl>
+          <p class="cmp-summary">{app.summary[lang]} <strong>{t.bestFor}:</strong> {app.bestFor[lang]}</p>
+          {app.ratingNote && <p class="cmp-note">{app.ratingNote[lang].replace(/ ★/g, ` ${t.stars}`)}</p>}
+          <p class="cmp-links">
+            {app.playUrl && <a href={app.playUrl} data-store="play" target="_blank" rel="noopener noreferrer">{t.play}<span class="sr-only"> {t.newTab}</span></a>}
+            {app.appStoreUrl && <a href={app.appStoreUrl} data-store="ios" target="_blank" rel="noopener noreferrer">{t.ios}<span class="sr-only"> {t.newTab}</span></a>}
+            {app.website && <a href={app.website} target="_blank" rel="noopener noreferrer">{t.web}<span class="sr-only"> {t.newTab}</span></a>}
+          </p>
+        </td>
+      </tr>
+    </tbody>
   ))}
-</div>
+</table>
+<p class="pg-note pg-note--after">{t.asOf}</p>
 
-<p style="font-size:13px; color:#656B78; line-height:1.6; margin-top:12px;">{t.asOf}</p>
+<script>
+  for (const table of document.querySelectorAll<HTMLElement>('[data-cmp]')) {
+    // Die ganze Zeile klappt auf; Links und der Knopf behalten ihr Verhalten.
+    table.addEventListener('click', (e) => {
+      const target = e.target as HTMLElement;
+      const row = target.closest('.cmp-row');
+      if (!row || target.closest('a')) return;
+      const app = row.parentElement!;
+      const open = app.classList.toggle('is-open');
+      app.querySelector('.cmp-toggle')?.setAttribute('aria-expanded', String(open));
+    });
+  }
+</script>
 
-<style>
-  /* Karten-Ansicht standardmäßig aus; ab 760px zeigt die Tabelle, darunter
-     stapeln die Karten – exakt der Breakpoint der Katalog-Tabelle. */
-  .cmp-cards { display: none; }
-
-  @media (max-width: 760px) {
-    .cmp-table-wrap { display: none; }
-    .cmp-cards { display: flex; flex-direction: column; gap: 12px; }
+<style is:global>
+  .cmp { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); overflow: hidden; }
+  .cmp caption { caption-side: top; padding: 0 0 14px; text-align: left; font-size: 15px; line-height: 1.5; color: var(--h-muted); }
+  .cmp thead th { padding: 14px 24px 12px; text-align: left; font: 500 14px/1.3 var(--h-sans); color: var(--h-muted); }
+  .cmp-row > * { padding: 16px 24px; border-top: 1px solid var(--h-line); text-align: left; vertical-align: middle; font-size: 15px; line-height: 1.45; color: var(--h-text); }
+  .cmp-row th { font-weight: 400; width: 26%; }
+  .cmp-name { display: block; font: 650 16px/1.35 var(--h-sans); color: var(--h-ink); }
+  .cmp-vendor { display: block; font-size: 14px; color: var(--h-muted); }
+  .cmp-store { display: grid; grid-template-columns: 34px 38px auto; gap: 6px; white-space: nowrap; color: var(--h-muted); }
+  .cmp-store b { font-weight: 650; color: var(--h-ink); }
+  .cmp-platform { white-space: nowrap; color: var(--h-muted); }
+  .cmp-toggle-cell { width: 64px; }
+  .h-js .cmp-toggle.h-js-only { display: grid; }
+  .cmp-toggle { place-items: center; width: 44px; height: 44px; margin: -10px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--h-muted); cursor: pointer; }
+  .cmp-toggle::before { content: ''; width: 9px; height: 9px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); transition: transform 0.25s var(--h-ease); }
+  .cmp-app.is-open .cmp-toggle::before { transform: translateY(2px) rotate(-135deg); }
+  .cmp-toggle:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -4px; }
+  .h-js .cmp-row { cursor: pointer; }
+  .h-js .cmp-app:not(.is-open) .cmp-more { display: none; }
+  .cmp-more td { padding: 0 24px 22px; }
+  .cmp-facts { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 16px 32px; margin: 4px 0 14px; }
+  .cmp-facts dt { font-size: 14px; color: var(--h-muted); }
+  .cmp-facts dd { margin: 2px 0 0; font-size: 15px; line-height: 1.45; color: var(--h-ink); }
+  .cmp-summary { margin: 0; max-width: 72ch; font-size: 15px; line-height: 1.6; color: var(--h-text); }
+  .cmp-summary strong { font-weight: 650; color: var(--h-ink); }
+  .cmp-note { margin: 8px 0 0; font-size: 14px; color: var(--h-muted); }
+  .cmp-links { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 8px 0 -8px; }
+  .cmp-links a { display: inline-flex; align-items: center; min-height: 44px; font: 600 15px/1.3 var(--h-sans); color: var(--h-blue-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+  .cmp-app--own > tr > * { background: var(--h-blue-wash); }
+  .cmp-app--own .cmp-vendor { font-weight: 600; color: var(--h-blue-ink); }
+  @media (max-width: 759.98px) {
+    .cmp, .cmp tbody, .cmp caption { display: block; }
+    .cmp { border: 0; border-radius: 0; background: none; overflow: visible; }
+    .cmp thead { display: none; }
+    .cmp tbody { overflow: hidden; border: 1px solid var(--h-line); border-bottom-width: 0; background: var(--h-card); }
+    .cmp tbody:first-of-type { border-radius: var(--h-r) var(--h-r) 0 0; }
+    .cmp tbody:last-of-type { border-bottom-width: 1px; border-radius: 0 0 var(--h-r) var(--h-r); }
+    .cmp-row { display: grid; grid-template-columns: minmax(0, 1fr) auto 20px; gap: 2px 14px; padding: 14px 16px; }
+    .cmp-app.cmp-app--own { background: color-mix(in srgb, var(--h-blue) 8%, var(--h-card)); }
+    .cmp-app--own > tr > * { background: none; }
+    .cmp-row > * { padding: 0; border: 0; }
+    .cmp-row th { width: auto; }
+    .cmp-store { grid-template-columns: 30px auto; }
+    .cmp-n, .cmp-platform { display: none; }
+    .cmp-price { grid-column: 1 / 3; font-size: 14px; color: var(--h-muted); }
+    .cmp-toggle-cell { grid-column: 3; grid-row: 1 / 3; width: auto; align-self: center; }
+    .cmp-toggle { margin: -12px; }
+    .cmp-more { display: block; padding: 0 16px 16px; }
+    .cmp-more td { display: block; padding: 0; }
+    .cmp-facts { grid-template-columns: 1fr 1fr; }
+    .cmp-facts > :first-child { grid-column: 1 / -1; }
   }
-
-  .cmp-cards-caption {
-    font-size: 13px;
-    color: #656B78;
-    line-height: 1.6;
-    margin: 0 0 4px;
-  }
-  .cmp-card {
-    background: white;
-    border: 1px solid rgba(51,102,255,0.12);
-    border-radius: 16px;
-    padding: 18px 20px;
-  }
-  .cmp-card-head {
-    padding-bottom: 14px;
-    margin-bottom: 4px;
-    border-bottom: 1px solid rgba(51,102,255,0.08);
-  }
-  .cmp-card-name {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    font-size: 16px;
-    font-weight: 700;
-    color: #1A1F36;
-    letter-spacing: -0.2px;
-  }
-  .cmp-card-own {
-    font-size: 11px;
-    font-weight: 700;
-    color: #3366FF;
-    background: rgba(51,102,255,0.08);
-    border-radius: 100px;
-    padding: 2px 8px;
-    white-space: nowrap;
-  }
-  .cmp-card-vendor {
-    font-size: 12px;
-    font-weight: 500;
-    color:#656B78;
-    margin-top: 4px;
-  }
-  .cmp-card-rows {
-    display: flex;
-    flex-direction: column;
-    margin: 0;
-  }
-  .cmp-card-row {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 16px;
-    padding: 10px 0;
-  }
-  .cmp-card-row + .cmp-card-row {
-    border-top: 1px solid rgba(51,102,255,0.06);
-  }
-  .cmp-card-row dt {
-    flex-shrink: 0;
-    font-size: 12px;
-    font-weight: 700;
-    color: #656B78;
-    text-transform: uppercase;
-    letter-spacing: 0.6px;
-  }
-  .cmp-card-row dd {
-    margin: 0;
-    text-align: right;
-    font-size: 14px;
-    color: #4B5563;
-    line-height: 1.5;
-  }
-  .cmp-card-sub { font-size: 12px; color:#656B78; }
-  .cmp-card-muted { color:#656B78; }
-
-  html.dark .cmp-card {
-    background: #181E2E !important;
-    border-color: rgba(90,120,255,0.12) !important;
-  }
-  html.dark .cmp-card-head { border-bottom-color: rgba(90,120,255,0.10) !important; }
-  html.dark .cmp-card-row + .cmp-card-row { border-top-color: rgba(90,120,255,0.08) !important; }
-  html.dark .cmp-card-name { color: #E2E8F0 !important; }
-  html.dark .cmp-card-vendor { color: #656B78 !important; }
-  html.dark .cmp-card-row dt { color: #94A3B8 !important; }
-  html.dark .cmp-card-row dd { color: #B4BCDA !important; }
-  html.dark .cmp-card-sub,
-  html.dark .cmp-card-muted { color: #656B78 !important; }
-  html.dark .cmp-card-own {
-    background: rgba(90,120,255,0.14) !important;
-    color: #8BB4FF !important;
-  }
-  html.dark .cmp-cards-caption { color: #94A3B8 !important; }
+  @media (prefers-reduced-motion: reduce) { .cmp-toggle::before { transition: none; } }
 </style>

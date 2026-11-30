@@ -7,6 +7,7 @@ import PageFacts from '../../components/page/PageFacts.astro';
 import Icon from '../../components/Icon.astro';
 import type { IconName } from '../../icons';
 import { priceText } from '../../data/stores';
+import PageFaq from '../../components/page/PageFaq.astro';
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -199,14 +200,7 @@ const faqSchema = {
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Frequently asked questions about SBF costs</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Internal links -->

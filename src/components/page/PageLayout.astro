@@ -4,13 +4,15 @@
 // Inhalt steht und am Handy direkt unter dem Kopf erscheint. `wide`: eine
 // Spalte über die Containerbreite (Übersichten, Schein-Finder mit
 // Begleitspalte). `narrow`: eine Spalte mit 760 px, linksbündig auf der
-// Containerkante, ohne Leiste (Infoseiten, FAQ).
+// Containerkante, ohne Leiste (Infoseiten). `split`: klebende Abschnitts-
+// Navigation links (Slot „nav"), Inhalt rechts (FAQ).
 interface Props {
-  variant?: 'read' | 'wide' | 'narrow';
+  variant?: 'read' | 'wide' | 'narrow' | 'split';
 }
 
 const { variant = 'read' } = Astro.props;
 const hasAside = variant === 'read' && Astro.slots.has('aside');
+const hasNav = variant === 'split' && Astro.slots.has('nav');
 ---
 
 <div class="h-container">
@@ -20,6 +22,7 @@ const hasAside = variant === 'read' && Astro.slots.has('aside');
         <slot name="aside" />
       </aside>
     )}
+    {hasNav && <div class="pg-sidenav"><slot name="nav" /></div>}
     <div class="pg-main">
       <slot />
     </div>

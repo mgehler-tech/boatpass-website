@@ -11,6 +11,7 @@ import CatalogSources from '../components/CatalogSources.astro';
 import type { IconName } from '../icons';
 import PlatformPrice from '../components/PlatformPrice.astro';
 import { PLAY_STORE_URL, minPrice, priceText, schemaOffers } from '../data/stores';
+import PageFaq from '../components/page/PageFaq.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -232,28 +233,28 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
           <p class="pg-card-title">SRC</p>
           <p class="pg-card-sub">Short Range Certificate</p>
           <ul class="pg-checklist">
-            <li>✓ Seefunk Küste (A1)</li>
-            <li>✓ UKW + DSC</li>
-            <li>✓ International gültig</li>
-            <li>✗ Keine Grenz-/Kurzwelle</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Seefunk Küste (A1)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />UKW + DSC</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />International gültig</li>
+            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />Keine Grenz-/Kurzwelle</li>
           </ul>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">UBI</p>
           <p class="pg-card-sub">UKW-Sprechfunk Binnen</p>
           <ul class="pg-checklist">
-            <li>✓ Binnenfunk (Flüsse, Kanäle)</li>
-            <li>✓ AIS Binnenschifffahrt</li>
-            <li>✗ Nicht für Seefunk gültig</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Binnenfunk (Flüsse, Kanäle)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />AIS Binnenschifffahrt</li>
+            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />Nicht für Seefunk gültig</li>
           </ul>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">LRC</p>
           <p class="pg-card-sub">Long Range Certificate</p>
           <ul class="pg-checklist">
-            <li>✓ Seefunk weltweit (A1–A4)</li>
-            <li>✓ UKW + Grenz-/Kurzwelle</li>
-            <li>✓ Satellitenfunk (GMDSS)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Seefunk weltweit (A1–A4)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />UKW + Grenz-/Kurzwelle</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Satellitenfunk (GMDSS)</li>
           </ul>
         </div>
       </div>
@@ -364,14 +365,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Häufige Fragen zum SRC</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Interne Links -->

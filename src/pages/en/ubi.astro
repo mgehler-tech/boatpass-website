@@ -11,6 +11,7 @@ import CatalogSources from '../../components/CatalogSources.astro';
 import type { IconName } from '../../icons';
 import PlatformPrice from '../../components/PlatformPrice.astro';
 import { PLAY_STORE_URL, minPrice, priceText, schemaOffers } from '../../data/stores';
+import PageFaq from '../../components/page/PageFaq.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -334,14 +335,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Frequently asked questions about the UBI</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Internal links -->

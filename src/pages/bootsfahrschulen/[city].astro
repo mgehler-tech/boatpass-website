@@ -8,6 +8,7 @@ import Icon from '../../components/Icon.astro';
 import { cities, mapsSearchUrl } from '../../data/boat-schools';
 import type { BoatSchoolCity } from '../../data/boat-schools';
 import { PLAY_STORE_URL } from '../../data/stores';
+import PageFaq from '../../components/page/PageFaq.astro';
 
 export function getStaticPaths() {
   return cities.map(city => ({ params: { city: city.slug }, props: { city } }));
@@ -234,14 +235,7 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
     {city.faq.length > 0 && (
       <section class="pg-section">
         <h2 class="pg-h2">Häufige Fragen zu Bootsfahrschulen in {city.name}</h2>
-        <div class="pg-faq">
-          {city.faq.map(f => (
-            <div class="pg-faq-item">
-              <h3 class="pg-h3">{f.q.de}</h3>
-              <p class="pg-card-text">{f.a.de}</p>
-            </div>
-          ))}
-        </div>
+        <PageFaq items={city.faq.map(f => ({ q: f.q.de, a: f.a.de }))} />
       </section>
     )}
 

@@ -11,6 +11,7 @@ import CatalogSources from '../../components/CatalogSources.astro';
 import type { IconName } from '../../icons';
 import PlatformPrice from '../../components/PlatformPrice.astro';
 import { PLAY_STORE_URL, minPrice, priceText, schemaOffers } from '../../data/stores';
+import PageFaq from '../../components/page/PageFaq.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -232,28 +233,28 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
           <p class="pg-card-title">SRC</p>
           <p class="pg-card-sub">Short Range Certificate</p>
           <ul class="pg-checklist">
-            <li>✓ Coastal marine radio (A1)</li>
-            <li>✓ VHF + DSC</li>
-            <li>✓ Internationally valid</li>
-            <li>✗ No MF/HF</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Coastal marine radio (A1)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />VHF + DSC</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Internationally valid</li>
+            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />No MF/HF</li>
           </ul>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">UBI</p>
           <p class="pg-card-sub">VHF radio inland</p>
           <ul class="pg-checklist">
-            <li>✓ Inland radio (rivers, canals)</li>
-            <li>✓ AIS inland navigation</li>
-            <li>✗ Not valid for marine radio</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Inland radio (rivers, canals)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />AIS inland navigation</li>
+            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />Not valid for marine radio</li>
           </ul>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">LRC</p>
           <p class="pg-card-sub">Long Range Certificate</p>
           <ul class="pg-checklist">
-            <li>✓ Marine radio worldwide (A1–A4)</li>
-            <li>✓ VHF + MF/HF</li>
-            <li>✓ Satellite radio (GMDSS)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Marine radio worldwide (A1–A4)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />VHF + MF/HF</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Satellite radio (GMDSS)</li>
           </ul>
         </div>
       </div>
@@ -364,14 +365,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Frequently asked questions about the SRC</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Internal links -->

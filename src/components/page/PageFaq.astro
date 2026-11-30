@@ -1,0 +1,75 @@
+---
+// Die eine FAQ-Bauart aller Seiten: eine Karte, Trennlinien, Chevron, die erste
+// Antwort offen. Ersetzt vier Varianten (Plus, Chevron, zwei Sorten offener
+// Karten). Antworten als Text (a) oder mit Links (html).
+import Icon from '../Icon.astro';
+
+interface Props {
+  items: { q: string; a?: string; html?: string }[];
+  /** Erste Antwort offen (Standard). Auf /faq/ nur im ersten Abschnitt. */
+  open?: boolean;
+  /** Überschriftenebene der Fragen. */
+  level?: 2 | 3;
+}
+
+const { items, open = true, level = 3 } = Astro.props;
+const H = `h${level}` as 'h2' | 'h3';
+---
+
+<div class="pg-faq">
+  {items.map((f, i) => (
+    <details class="pg-faq-item" open={open && i === 0}>
+      <summary class="pg-faq-q">
+        <H>{f.q}</H>
+        <Icon name="chevronRight" size={18} strokeWidth={2.25} class="pg-faq-chevron" />
+      </summary>
+      {f.html
+        ? <div class="pg-faq-a" set:html={f.html} />
+        : <div class="pg-faq-a">{f.a}</div>}
+    </details>
+  ))}
+</div>
+
+<style is:global>
+  .pg-faq {
+    overflow: hidden;
+    border: 1px solid var(--h-line);
+    border-radius: var(--h-r);
+    background: var(--h-card);
+  }
+  .pg-faq-item + .pg-faq-item { border-top: 1px solid var(--h-line); }
+  .pg-faq-item[hidden] + .pg-faq-item { border-top: 0; }
+  .pg-faq-q {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 56px;
+    padding: 16px 22px;
+    cursor: pointer;
+    list-style: none;
+    font: 650 16px/1.4 var(--h-sans);
+    color: var(--h-ink);
+  }
+  .pg-faq-q::-webkit-details-marker { display: none; }
+  .pg-faq-q > :is(h2, h3) { margin: 0; font: inherit; letter-spacing: 0; word-spacing: normal; color: inherit; }
+  .pg-faq-q:hover > :is(h2, h3) { color: var(--h-blue-ink); }
+  .pg-faq-q:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -3px; border-radius: var(--h-r); }
+  .pg-faq-q svg { flex: none; color: var(--h-blue-ink); transition: transform 0.25s var(--h-ease); }
+  .pg-faq-item[open] > .pg-faq-q svg { transform: rotate(90deg); }
+  .pg-faq-a { max-width: calc(68ch + 44px); padding: 0 22px 20px; font-size: 16px; line-height: 1.65; color: var(--h-text); }
+  .pg-faq-a p { margin: 0; }
+  .pg-faq-a p + p, .pg-faq-a ul, .pg-faq-a ol { margin-top: 10px; }
+  .pg-faq-a a { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
+  /* Sanftes Aufklappen, wo der Browser es kann – sonst öffnet es sofort. */
+  .pg-faq { interpolate-size: allow-keywords; }
+  .pg-faq-item::details-content {
+    block-size: 0;
+    overflow: hidden;
+    transition: block-size 0.35s var(--h-ease), content-visibility 0.35s allow-discrete;
+  }
+  .pg-faq-item[open]::details-content { block-size: auto; }
+  @media (prefers-reduced-motion: reduce) {
+    .pg-faq-q svg, .pg-faq-item::details-content { transition: none; }
+  }
+</style>

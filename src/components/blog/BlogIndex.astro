@@ -1,0 +1,415 @@
+---
+// Ratgeber-Übersicht (/blog/ und /en/blog/): Kopf wie alle Seiten, Aufmacher
+// mit Bild, darunter die Liste mit Suche und Filter; der Lernpfad für
+// Einsteiger:innen steht ab 1024 px in der rechten Spalte, am Handy unter den
+// Artikeln. Beide Sprachen teilen sich diese Datei, damit sie nie auseinander-
+// laufen; die Seiten liefern Artikel, Kategorien und Texte.
+import type { CollectionEntry } from 'astro:content';
+import type { ImageMetadata } from 'astro';
+import { getImage } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Icon from '../Icon.astro';
+import DisplayFontPreload from '../page/DisplayFontPreload.astro';
+import PageHead from '../page/PageHead.astro';
+import StoreCta from '../home/StoreCta.astro';
+import BlogCard from '../BlogCard.astro';
+import { leadPhoto } from '../../data/blog-photos';
+
+interface Props {
+  lang: 'de' | 'en';
+  title: string;
+  description: string;
+  /** Artikel, neueste zuerst. */
+  posts: CollectionEntry<'blog'>[];
+  journey: { label: string; post: CollectionEntry<'blog'> }[];
+  categories: { cat: string; desc: string; count: number }[];
+}
+
+const { lang, title, description, posts, journey, categories } = Astro.props;
+const de = lang === 'de';
+const base = de ? '/blog/' : '/en/blog/';
+const home = de ? '/' : '/en/';
+const about = de ? '/ueber-uns/' : '/en/about/';
+const url = (p: CollectionEntry<'blog'>) => base + p.id.replace(lang + '/', '') + '/';
+const totalCount = posts.length;
+// Erste Tranche der Liste; der Rest kommt per „Mehr laden" (siehe Skript).
+// Ohne JavaScript bleiben alle Artikel sichtbar – nichts geht für Crawler verloren.
+const BATCH = 12;
+const author = 'Marius Gehler';
+
+const lead = posts[0];
+const leadDate = lead.data.date.toLocaleDateString(de ? 'de-DE' : 'en-GB', { year: 'numeric', month: 'short', day: 'numeric' });
+// Eigenes Titelbild des Artikels, sonst das Wasserfoto zum Thema.
+const photo = lead.data.image ? null : leadPhoto(lead);
+const render = async (src: ImageMetadata) => (await getImage({ src, width: 840, format: 'webp' })).src;
+const leadSrc = lead.data.image ?? (photo ? await render(photo.day) : '');
+
+const t = de
+  ? {
+      crumb: 'Ratgeber', h1: 'Alles für deinen Bootsführerschein',
+      lede: `${totalCount} Artikel zu Prüfungswissen, Navigation, Kosten und Praxis. Von der ersten Frage bis zur bestandenen Prüfung.`,
+      byline: ['Geschrieben von', 'Gründer von BoatPass'],
+      newest: 'Neu', min: 'Min.', all: 'Alle Artikel', sort: 'neueste zuerst',
+      search: 'Artikel durchsuchen', filter: 'Nach Kategorie filtern', every: 'Alle',
+      none: 'Keine Artikel gefunden. Versuch einen anderen Suchbegriff.', more: 'Mehr laden',
+      way: 'Neu hier? Dein Weg', ctaTitle: 'Vom Lesen zum Bestehen',
+      ctaText: 'Über 1.000 offizielle ELWIS-Prüfungsfragen, Prüfungssimulation und Fehlertraining.', cta: 'Kostenlos starten',
+    }
+  : {
+      crumb: 'Guides', h1: 'Everything for your boating licence',
+      lede: `${totalCount} articles on exam knowledge, navigation, costs and practice. From your first question to passing the exam.`,
+      byline: ['Written by', 'founder of BoatPass'],
+      newest: 'New', min: 'min', all: 'All articles', sort: 'newest first',
+      search: 'Search articles', filter: 'Filter by category', every: 'All',
+      none: 'No articles found. Try a different search term.', more: 'Load more',
+      way: 'New here? Your path', ctaTitle: 'From reading to passing',
+      ctaText: 'Over 1,000 official ELWIS exam questions, exam simulation and mistake training.', cta: 'Start for free',
+    };
+
+// CollectionPage + BreadcrumbList: ordnet die Übersichtsseite als Sammlung ein und
+// listet die Artikel maschinenlesbar auf.
+const site = 'https://boatpass.de';
+const collectionSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'BoatPass Blog',
+  description: de
+    ? 'Ratgeber, Prüfungswissen und Praxistipps rund um den Sportbootführerschein.'
+    : 'Guides, exam knowledge and practical tips on the German boating licence.',
+  url: `${site}${base}`,
+  inLanguage: de ? 'de-DE' : 'en-US',
+  isPartOf: { '@type': 'WebSite', name: 'BoatPass', url: site },
+  author: { '@type': 'Person', name: author, url: `${site}${about}` },
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: totalCount,
+    itemListElement: posts.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site}${url(p)}`, name: p.data.title })),
+  },
+};
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: de ? 'Startseite' : 'Home', item: site + home },
+    { '@type': 'ListItem', position: 2, name: 'Blog', item: `${site}${base}` },
+  ],
+};
+---
+
+<BaseLayout title={title} description={description} lang={lang} showCta={false}>
+  <DisplayFontPreload slot="head" />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(collectionSchema)} />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+
+  <PageHead lang={lang} eyebrow={t.crumb} lede={t.lede}>{t.h1}</PageHead>
+
+  <div class="h-container blog-page">
+    <div class="blog-main">
+      <article class="blog-lead">
+        {leadSrc && <img src={leadSrc} alt="" width="840" height="472" loading="eager" decoding="async" fetchpriority="high" />}
+        <div>
+          <p class="blog-lead-meta"><strong>{t.newest}</strong><time datetime={lead.data.date.toISOString().slice(0, 10)}>{leadDate}</time><span>{lead.data.readingTime} {t.min}</span></p>
+          <h2 class="blog-lead-title"><a href={url(lead)}>{lead.data.title}</a></h2>
+          <p class="blog-lead-desc">{lead.data.description}</p>
+        </div>
+      </article>
+
+      <section class="blog-all" aria-labelledby="blog-all-title">
+        <div class="blog-all-head">
+          <h2 class="pg-h2" id="blog-all-title">{t.all}</h2>
+          <span class="blog-all-sub">{t.sort}</span>
+        </div>
+
+        <div class="blog-toolbar">
+          <div class="pg-search">
+            <Icon name="search" size={20} strokeWidth={2} />
+            <input type="search" id="blog-search" placeholder={t.search} autocomplete="off" aria-label={t.search} aria-controls="blog-list" />
+          </div>
+          <div class="blog-categories" id="blog-categories" role="group" aria-label={t.filter}>
+            <button type="button" class="cat-btn active" data-cat="all" aria-pressed="true">{t.every} <span class="cat-count">{totalCount}</span></button>
+            {categories.map(c => (
+              <button type="button" class="cat-btn" data-cat={c.cat} data-desc={c.desc} aria-pressed="false">
+                {c.cat} <span class="cat-count">{c.count}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <p id="blog-cat-desc" class="blog-cat-desc" hidden></p>
+        <!-- Wird vom Skript befüllt; aria-live erst nach dem ersten Befüllen,
+             damit der Ladezustand nicht ungefragt vorgelesen wird. -->
+        <p id="blog-status" class="blog-status"></p>
+
+        <!-- Die erste Zeile ist der Aufmacher; sie erscheint nur bei Suche oder Filter. -->
+        <ul class="blog-list" id="blog-list" data-batch={BATCH}>
+          {posts.map(post => <BlogCard post={post} lang={lang} />)}
+        </ul>
+
+        <p id="blog-noresults" class="blog-noresults" hidden>{t.none}</p>
+
+        <div class="blog-more">
+          <button type="button" id="blog-more" class="h-btn2 blog-more-btn" aria-controls="blog-list" hidden>
+            {t.more} <span class="blog-more-count" id="blog-more-count"></span>
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <aside class="blog-side">
+      {journey.length > 0 && (
+        <section class="pg-aside-card" aria-labelledby="start-title">
+          <h2 class="pg-aside-title" id="start-title">{t.way}</h2>
+          <ol class="start-list">
+            {journey.map((j, i) => (
+              <li class="start-step">
+                <span class="start-num" aria-hidden="true">{i + 1}</span>
+                <span class="start-body">
+                  <span class="start-label">{j.label}</span>
+                  <a href={url(j.post)} class="start-link">{j.post.data.title}</a>
+                </span>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+      <a href={about} rel="author" class="blog-byline">
+        <img src="/marius.webp" alt="" width="40" height="40" loading="lazy" decoding="async" />
+        <span>{t.byline[0]} <strong>{author}</strong>, {t.byline[1]}</span>
+      </a>
+    </aside>
+
+    <section class="pg-cta blog-cta">
+      <div class="pg-cta-text">
+        <h2 class="pg-h2">{t.ctaTitle}</h2>
+        <p class="pg-p">{t.ctaText}</p>
+      </div>
+      <StoreCta lang={lang} position="blog-index" label={t.cta} />
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .blog-page { display: grid; gap: 48px 64px; padding-top: clamp(32px, 4vw, 48px); padding-bottom: clamp(64px, 8vw, 112px); }
+  .blog-main { min-width: 0; }
+  @media (min-width: 1024px) {
+    .blog-page { grid-template-columns: minmax(0, 1fr) 320px; align-items: start; }
+    .blog-side { position: sticky; top: 96px; }
+    .blog-cta { grid-column: 1 / -1; }
+  }
+
+  /* Aufmacher: der jüngste Artikel mit Bild */
+  .blog-lead { position: relative; display: grid; gap: 20px 28px; align-items: center; margin-bottom: 56px; }
+  .blog-lead img { display: block; width: 100%; height: 220px; border-radius: var(--h-r); object-fit: cover; }
+  .blog-lead-meta { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; font: 500 14px/1.4 var(--h-sans); color: var(--h-muted); }
+  .blog-lead-meta strong { font-weight: 650; color: var(--h-beacon-ink); }
+  .blog-lead-title {
+    margin: 8px 0;
+    font-family: var(--h-display);
+    word-spacing: var(--h-ws);
+    font-stretch: 84%;
+    font-weight: 700;
+    font-size: clamp(1.5rem, 2.6vw, 2rem);
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    color: var(--h-ink);
+    text-wrap: balance;
+  }
+  .blog-lead-title a { color: inherit; text-decoration: none; }
+  .blog-lead-title a::after { content: ''; position: absolute; inset: 0; border-radius: var(--h-r); }
+  .blog-lead:hover .blog-lead-title a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  .blog-lead-title a:focus-visible { outline: none; }
+  .blog-lead-title a:focus-visible::after { outline: 3px solid var(--h-blue); outline-offset: 4px; }
+  .blog-lead-desc { margin: 0; font-size: 16px; line-height: 1.55; color: var(--h-text); }
+  @media (min-width: 760px) {
+    .blog-lead { grid-template-columns: minmax(0, 360px) minmax(0, 1fr); }
+    .blog-lead img { height: 240px; }
+  }
+
+  .blog-all-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 16px; }
+  .blog-all-head .pg-h2 { margin: 0; }
+  .blog-all-sub { font-size: 15px; color: var(--h-muted); }
+
+  .blog-toolbar { display: flex; flex-direction: column; gap: 14px; margin-bottom: 16px; }
+  .blog-toolbar .pg-search { max-width: 420px; }
+  .blog-toolbar .pg-search input { min-height: 48px; }
+  .blog-categories { display: flex; gap: 8px; flex-wrap: wrap; }
+  .cat-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    min-height: 44px;
+    padding: 6px 14px;
+    border-radius: var(--h-r-pill);
+    border: 1px solid var(--h-line);
+    background: var(--h-card);
+    font: 600 14px/1.3 var(--h-sans);
+    color: var(--h-text);
+    cursor: pointer;
+    transition: border-color 0.15s, color 0.15s;
+  }
+  .cat-btn:hover { border-color: var(--h-line-2); color: var(--h-ink); }
+  .cat-btn:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
+  /* Aktiver Filter: Tinte als Fläche, Papier als Schrift – in beiden Modi
+     ≥ 15:1, ohne eigene Dark-Regel (die Tokens drehen sich mit). */
+  .cat-btn.active { background: var(--h-ink); color: var(--h-paper); border-color: var(--h-ink); }
+  .cat-count { font-weight: 450; color: var(--h-muted); }
+  .cat-btn.active .cat-count { color: inherit; }
+  /* Am Handy eine wischbare Zeile statt drei Zeilen Chips vor der Liste. */
+  @media (max-width: 639.98px) {
+    .blog-categories {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      margin-inline: calc(-1 * var(--h-gutter));
+      padding: 3px var(--h-gutter);
+      scrollbar-width: none;
+    }
+    .blog-categories::-webkit-scrollbar { display: none; }
+    .cat-btn { flex: none; }
+  }
+
+  .blog-cat-desc { margin: 0 0 8px; font-size: 15px; line-height: 1.5; color: var(--h-text); }
+  .blog-status { margin: 0 0 12px; min-height: 1.4em; font-size: 14px; color: var(--h-muted); }
+
+  /* Die Liste: eine ruhige Fläche, Zeilen mit Haarlinie (s. BlogCard.astro).
+     overflow:clip (nicht hidden) schneidet die Linie über der ersten sichtbaren
+     Zeile ab, ohne einen Scroll-Container zu erzeugen. */
+  .blog-list { margin: 0; padding: 0; list-style: none; background: var(--h-card); border-radius: var(--h-r); overflow: clip; }
+  /* Vor dem Skript-Lauf schon auf die erste Tranche kürzen (h-js setzt das
+     BaseLayout vor dem ersten Paint). Zeile 1 steht schon als Aufmacher oben. */
+  :global(.h-js) .blog-list:not(.is-ready) > :global(.blog-row:nth-child(n+14)),
+  :global(.h-js) .blog-list:not(.is-ready) > :global(.blog-row:first-child) { display: none; }
+
+  .blog-noresults { margin: 0; padding: 40px 20px; text-align: center; font-size: 16px; color: var(--h-muted); background: var(--h-card); border-radius: var(--h-r); }
+
+  .blog-more { display: flex; justify-content: center; margin-top: 20px; }
+  .blog-more-btn { font-family: inherit; cursor: pointer; }
+  .blog-more-btn[hidden] { display: none; }
+  .blog-more-count { font-weight: 500; color: var(--h-muted); }
+
+  /* Lernpfad in der rechten Spalte */
+  .start-list { margin: 0; padding: 0; list-style: none; }
+  .start-step { position: relative; display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid var(--h-line); }
+  .start-step:last-child { padding-bottom: 0; }
+  .start-num { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--h-blue-wash); font: 700 14px/1 var(--h-sans); color: var(--h-blue-ink); }
+  .start-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .start-label { font: 500 14px/1.4 var(--h-sans); color: var(--h-muted); }
+  .start-link { font: 650 15px/1.35 var(--h-sans); color: var(--h-ink); text-decoration: none; }
+  .start-link::after { content: ''; position: absolute; inset: 0; border-radius: var(--h-r-sm); }
+  .start-step:hover .start-link { text-decoration: underline; text-underline-offset: 3px; }
+  .start-link:focus-visible { outline: none; }
+  .start-link:focus-visible::after { outline: 3px solid var(--h-blue); outline-offset: 2px; }
+
+  .blog-byline { display: flex; align-items: center; gap: 12px; min-height: 44px; margin-top: 20px; padding-inline: 4px; font-size: 14px; line-height: 1.45; color: var(--h-muted); text-decoration: none; }
+  .blog-byline img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; flex: none; }
+  .blog-byline strong { color: var(--h-ink); font-weight: 650; }
+  .blog-byline:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+  .blog-byline:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; border-radius: var(--h-r-sm); }
+</style>
+
+<script>
+  /* Suche, Kategorie-Filter und „Mehr laden".
+     - Gefiltert wird immer über ALLE Zeilen, nicht nur über die sichtbare Tranche.
+     - Ohne Suche und Filter fehlt die erste Zeile: Sie steht als Aufmacher darüber.
+     - Ohne aktive Suche zeigt die Liste zunächst BATCH Treffer, „Mehr laden" blendet
+       den Rest ein (kein Seitenwechsel). Eine Suche zeigt sofort alle Treffer.
+     - Ohne JS bleibt die Liste vollständig (Button startet hidden). */
+  const init = () => {
+    const list = document.getElementById('blog-list');
+    if (!list) return;
+    const de = document.documentElement.lang === 'de';
+    const PARAM = de ? 'kategorie' : 'category';
+    const BATCH = Number(list.dataset.batch) || 12;
+    const rows = Array.from(list.querySelectorAll<HTMLElement>('.blog-row'));
+    const lead = rows[0];
+    const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>('.cat-btn'));
+    const searchInput = document.getElementById('blog-search') as HTMLInputElement | null;
+    const noResults = document.getElementById('blog-noresults');
+    const status = document.getElementById('blog-status');
+    const catDesc = document.getElementById('blog-cat-desc');
+    const more = document.getElementById('blog-more') as HTMLButtonElement | null;
+    const moreCount = document.getElementById('blog-more-count');
+
+    let activeCat = 'all';
+    let query = '';
+    let expanded = false;
+
+    const apply = () => {
+      const plain = activeCat === 'all' && query === '';
+      const matches = rows.filter(row => {
+        if (plain && row === lead) return false;
+        const tags = (row.dataset.tags || '').split(',');
+        const text = row.dataset.search || '';
+        return (activeCat === 'all' || tags.includes(activeCat)) && (query === '' || text.includes(query));
+      });
+      const limit = expanded || query !== '' ? Infinity : BATCH;
+      const matchSet = new Set(matches);
+      rows.forEach(row => { row.hidden = !matchSet.has(row); });
+      matches.forEach((row, i) => { row.hidden = i >= limit; });
+
+      const extra = plain ? 1 : 0; // der Aufmacher zählt mit
+      const total = matches.length + extra;
+      const shown = Math.min(matches.length, limit) + extra;
+      const rest = total - shown;
+      if (more && moreCount) {
+        more.hidden = rest <= 0;
+        moreCount.textContent = de ? `(${rest} weitere)` : `(${rest} more)`;
+      }
+      if (noResults) noResults.hidden = matches.length !== 0;
+      list.hidden = matches.length === 0;
+      if (status) {
+        status.textContent = de
+          ? shown < total ? `${shown} von ${total} Artikeln` : `${total} Artikel`
+          : shown < total ? `${shown} of ${total} articles` : `${total} ${total === 1 ? 'article' : 'articles'}`;
+      }
+      list.classList.add('is-ready');
+    };
+
+    const setCategory = (cat: string) => {
+      const match = buttons.find(b => b.dataset.cat === cat) ?? buttons[0];
+      activeCat = match?.dataset.cat || 'all';
+      buttons.forEach(b => {
+        const on = b === match;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-pressed', String(on));
+      });
+      if (catDesc) {
+        const desc = match?.dataset.desc || '';
+        catDesc.textContent = desc;
+        catDesc.hidden = desc === '';
+      }
+    };
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        setCategory(btn.dataset.cat || 'all');
+        const url = new URL(window.location.href);
+        if (activeCat === 'all') url.searchParams.delete(PARAM);
+        else url.searchParams.set(PARAM, activeCat);
+        history.replaceState({}, '', url);
+        apply();
+      });
+    });
+
+    searchInput?.addEventListener('input', () => {
+      query = searchInput.value.trim().toLowerCase();
+      apply();
+    });
+
+    more?.addEventListener('click', () => {
+      const wasHidden = new Set(rows.filter(r => r.hidden));
+      expanded = true;
+      apply();
+      // Fokus auf den ersten neu sichtbaren Artikel: Tastatur- und Screenreader-
+      // Nutzer landen direkt bei den neuen Einträgen statt am Seitenende.
+      const firstNew = rows.find(r => !r.hidden && wasHidden.has(r));
+      firstNew?.querySelector<HTMLAnchorElement>('a')?.focus();
+    });
+
+    // Anfangszustand aus URL (?kategorie=…) übernehmen – teilbar & SEO-freundlich
+    const initialCat = new URL(window.location.href).searchParams.get(PARAM);
+    if (initialCat) setCategory(initialCat);
+    apply();
+    status?.setAttribute('aria-live', 'polite');
+  };
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+</script>

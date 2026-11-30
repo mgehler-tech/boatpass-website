@@ -5,6 +5,7 @@ import PageHead from '../../../components/page/PageHead.astro';
 import PageLayout from '../../../components/page/PageLayout.astro';
 import DisplayFontPreload from '../../../components/page/DisplayFontPreload.astro';
 import { PLAY_STORE_URL, appStoreUrl, bundleSaving, formatPrice, smartAppPath, storePrice, type Platform } from '../../../data/stores';
+import PageFaq from '../../../components/page/PageFaq.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 // Das Ergebnis wird erst nach dem Laden gerendert, die Geräteweiche im BaseLayout
@@ -215,14 +216,7 @@ const howToSchema = {
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Frequently asked questions</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Internal links -->
@@ -255,7 +249,7 @@ const howToSchema = {
        and would leave the dynamic buttons unstyled. -->
   <style is:global>
     .cfg-card {
-      background:var(--h-card); border:1px solid var(--h-line); border-radius:24px;
+      background:var(--h-card); border:1px solid var(--h-line); border-radius: var(--h-r-lg);
       padding:32px 28px; box-shadow:0 18px 48px rgba(26,31,54,0.08);
     }
     @media (min-width:560px) { .cfg-card { padding:36px 36px; } }
@@ -266,10 +260,10 @@ const howToSchema = {
       letter-spacing:1.5px; margin-bottom:10px;
     }
     .cfg-progress-bar {
-      height:6px; border-radius:100px; background:rgba(51,102,255,0.12); overflow:hidden;
+      height:6px; border-radius: var(--h-r-pill); background:rgba(51,102,255,0.12); overflow:hidden;
     }
     .cfg-progress-bar > span {
-      display:block; height:100%; width:0%; border-radius:100px;
+      display:block; height:100%; width:0%; border-radius: var(--h-r-pill);
       background:var(--h-blue);
       transition:width .35s cubic-bezier(.4,0,.2,1);
     }
@@ -281,7 +275,7 @@ const howToSchema = {
     .cfg-options { display:flex; flex-direction:column; gap:12px; }
     .cfg-opt {
       display:flex; align-items:center; gap:16px; text-align:left; width:100%;
-      background:var(--h-card); border:1.5px solid var(--h-line); border-radius:16px;
+      background:var(--h-card); border:1.5px solid var(--h-line); border-radius: var(--h-r);
       padding:18px 18px 18px 20px; cursor:pointer; position:relative;
       transition:border-color .18s ease, background .18s ease, box-shadow .18s ease, transform .12s ease;
       animation:cfgIn .3s ease both;
@@ -296,7 +290,7 @@ const howToSchema = {
     .cfg-opt-sub { font-size:13.5px; color:var(--h-muted); margin-top:3px; line-height:1.4; }
     .cfg-opt-arrow {
       margin-left:auto; flex:0 0 auto; display:inline-flex; align-items:center;
-      justify-content:center; width:34px; height:34px; border-radius:50%;
+      justify-content:center; width:34px; height:34px; border-radius: 50%;
       background:rgba(51,102,255,0.10); color:var(--h-blue-ink); font-weight:800; font-size:17px;
       transition:background .18s ease, color .18s ease, transform .18s ease;
     }
@@ -319,7 +313,7 @@ const howToSchema = {
 
     .res-card {
       display:block; background:var(--h-card); border:1px solid var(--h-line);
-      border-radius:16px; padding:20px 22px; text-decoration:none;
+      border-radius: var(--h-r); padding:20px 22px; text-decoration:none;
       transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease;
     }
     a.res-card:hover {
@@ -334,7 +328,7 @@ const howToSchema = {
     .res-price-note { font-size:11px; font-weight:600; color:var(--h-muted); margin-top:4px; white-space:nowrap; }
     .res-tag {
       display:inline-block; font-size:12px; font-weight:700; color:var(--h-muted);
-      background:var(--h-paper-2); border:1px solid var(--h-line); padding:5px 11px; border-radius:100px; white-space:nowrap;
+      background:var(--h-paper-2); border:1px solid var(--h-line); padding:5px 11px; border-radius: var(--h-r-pill); white-space:nowrap;
     }
     .res-learn { display:inline-block; margin-top:12px; color:var(--h-blue-ink); font-weight:800; font-size:14px; }
 
@@ -342,11 +336,11 @@ const howToSchema = {
     .res-bundle {
       display:flex; align-items:flex-start; gap:10px; margin-top:14px;
       background:var(--h-blue-wash);
-      border-radius:14px; padding:14px 16px; font-size:14px; color:var(--h-ink); line-height:1.55;
+      border-radius: var(--h-r-md); padding:14px 16px; font-size:14px; color:var(--h-ink); line-height:1.55;
     }
     .res-bundle strong { font-weight:800; }
     .res-bundle-icon { flex:0 0 auto; font-size:16px; line-height:1.4; }
-    .cfg-restart-btn { display:inline-flex; align-items:center; min-height:40px; padding:0 16px; background:var(--h-card); border:1.5px solid var(--h-line-2); color:var(--h-blue-ink); font-weight:700; font-size:14px; border-radius:var(--h-r-pill); cursor:pointer; }
+    .cfg-restart-btn { display:inline-flex; align-items:center; min-height:40px; padding:0 16px; background:var(--h-card); border:1.5px solid var(--h-line-2); color:var(--h-blue-ink); font-weight:700; font-size:14px; border-radius: var(--h-r-pill); cursor:pointer; }
     .cfg-restart-btn:hover { border-color:var(--h-blue); }
 
     /* Ergebnis und Pfeile auf Tokens (Runde 3, 3.6); Logik unverändert. */
@@ -382,7 +376,7 @@ const howToSchema = {
       .cfg-stage > #cfg, .cfg-stage > #cfg-result { grid-column:1; grid-row:1; }
       .cfg-guide {
         display:block; grid-column:2; grid-row:1;
-        padding:28px 26px; border-radius:24px; background:var(--h-paper-2);
+        padding:28px 26px; border-radius: var(--h-r-lg); background:var(--h-paper-2);
       }
     }
     .cfg-guide-title {
@@ -394,7 +388,7 @@ const howToSchema = {
     .cfg-guide-list > li { display:flex; align-items:flex-start; gap:14px; }
     /* Echte Reihenfolge (Frage 1 bis 3 im Finder), daher Ziffern statt Icons. */
     .cfg-guide-num {
-      flex:0 0 auto; display:grid; place-items:center; width:28px; height:28px; border-radius:50%;
+      flex:0 0 auto; display:grid; place-items:center; width:28px; height:28px; border-radius: 50%;
       background:var(--h-card); color:var(--h-blue-ink); font:700 13px/1 var(--h-sans);
     }
     .cfg-guide-k { margin:3px 0 4px; font:650 15px/1.35 var(--h-sans); color:var(--h-ink); }

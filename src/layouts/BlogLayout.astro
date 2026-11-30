@@ -1,6 +1,11 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import BlogInlineCta from '../components/BlogInlineCta.astro';
+import Icon from '../components/Icon.astro';
+import Breadcrumbs from '../components/page/Breadcrumbs.astro';
+import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
+import PageFaq from '../components/page/PageFaq.astro';
+import '../styles/page.css';
 import type { CollectionEntry } from 'astro:content';
 import { getCollection, render } from 'astro:content';
 
@@ -94,6 +99,27 @@ const formattedDate = date.toLocaleDateString(locale, dateOpts);
 const isoDate = date.toISOString();
 const isoModified = (updated ?? date).toISOString();
 const formattedUpdated = updated ? updated.toLocaleDateString(locale, dateOpts) : null;
+
+const aboutHref = lang === 'de' ? '/ueber-uns/' : '/en/about/';
+const licenceLinks = lang === 'de'
+  ? [
+    { href: '/sbf-binnen/', label: 'SBF Binnen lernen' },
+    { href: '/sbf-see/', label: 'SBF See lernen' },
+    { href: '/sbf-kosten/', label: 'SBF Kosten' },
+    { href: '/src/', label: 'SRC Seefunkzeugnis' },
+    { href: '/ubi/', label: 'UBI Binnenfunk' },
+    { href: '/lrc/', label: 'LRC Funkbetriebszeugnis' },
+    { href: '/faq/', label: 'Häufige Fragen' },
+  ]
+  : [
+    { href: '/en/sbf-inland/', label: 'Learn SBF Inland' },
+    { href: '/en/sbf-coastal/', label: 'Learn SBF Coastal' },
+    { href: '/en/sbf-costs/', label: 'SBF costs' },
+    { href: '/en/src/', label: 'SRC radio certificate' },
+    { href: '/en/ubi/', label: 'UBI inland radio' },
+    { href: '/en/lrc/', label: 'LRC radio certificate' },
+    { href: '/en/faq/', label: 'FAQ' },
+  ];
 
 // Autor: Foto + vertrauensbildende Bio (Foto liegt in /public/images/marius-gehler.jpg).
 const authorPhoto = '/marius.webp';
@@ -212,45 +238,27 @@ const breadcrumbSchema = {
   <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   {faqSchema && <script is:inline type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
   {howToSchema && <script is:inline type="application/ld+json" set:html={JSON.stringify(howToSchema)} />}
-  <article class="max-w-2xl mx-auto px-4 pt-24 pb-16">
+  <DisplayFontPreload slot="head" />
 
-    <!-- Back link -->
-    <a href={lang === 'de' ? '/blog/' : '/en/blog/'}
-      class="hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-      style="display:inline-flex; align-items:center; gap:6px; font-size:15px; font-weight:600; color:#3366FF; text-decoration:none; margin-bottom:36px;">
-      ← {lang === 'de' ? 'Alle Artikel' : 'All articles'}
-    </a>
-
-    <!-- Header -->
-    <header style="margin-bottom:40px;">
-      <div style="display:flex; gap:6px; margin-bottom:16px;">
-        {tags.map(tag => (
-          <span style="font-size:13px; font-weight:700; background:rgba(51,102,255,0.08); color:#3366FF; border:1px solid rgba(51,102,255,0.15); padding:4px 12px; border-radius:100px;">{tag}</span>
-        ))}
-      </div>
-      <h1 style="font-size:clamp(26px,4vw,38px); font-weight:900; letter-spacing:-1px; color:#1A1F36; line-height:1.2; margin-bottom:16px;">{title}</h1>
-      <div style="display:flex; align-items:center; gap:16px; padding-bottom:24px; border-bottom:1px solid rgba(51,102,255,0.08); flex-wrap:wrap;">
-        <a href="/ueber-uns/" rel="author" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none;">
-          <img src={authorPhoto} alt={author} width="28" height="28" loading="lazy" decoding="async" style="width:28px; height:28px; border-radius:50%; object-fit:cover; flex-shrink:0;" />
-          <span style="font-size:14px; font-weight:600; color:#1A1F36;">{author}</span>
+  <article class="ar h-container">
+    <header class="ar-head">
+      <Breadcrumbs lang={lang} />
+      <h1 class="pg-title ar-title">{title}</h1>
+      <p class="ar-by">
+        <a href={aboutHref} rel="author" class="ar-author">
+          <img src={authorPhoto} alt="" width="36" height="36" decoding="async" />
+          <span>{author}</span>
         </a>
-        <span style="width:3px; height:3px; border-radius:50%; background:#D1D5DB;"></span>
-        <span style="font-size:14px; color:#656B78;">{formattedDate}</span>
-        <span style="width:3px; height:3px; border-radius:50%; background:#D1D5DB;"></span>
-        <span style="font-size:14px; color:#656B78;">{readingTime} {lang === 'de' ? 'Min. Lesezeit' : 'min read'}</span>
-        {formattedUpdated && (
-          <>
-            <span style="width:3px; height:3px; border-radius:50%; background:#D1D5DB;"></span>
-            <span style="font-size:14px; color:#656B78;">{lang === 'de' ? `Aktualisiert: ${formattedUpdated}` : `Updated: ${formattedUpdated}`}</span>
-          </>
-        )}
-      </div>
+        <span>{readingTime} {lang === 'de' ? 'Min. Lesezeit' : 'min read'}</span>
+        <span>{formattedUpdated
+          ? (lang === 'de' ? `Aktualisiert am ${formattedUpdated}` : `Updated ${formattedUpdated}`)
+          : formattedDate}</span>
+      </p>
     </header>
 
-    <!-- Hero-Bild: nur wenn der Artikel eines im Frontmatter hinterlegt hat -->
+    <!-- Titelbild: nur wenn der Artikel eines im Frontmatter hinterlegt hat -->
     {image && (
-      <img src={image} alt={imageAlt ?? title} width="1600" height="900" loading="eager" decoding="async" fetchpriority="high"
-        style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:16px; margin-bottom:40px;" />
+      <img class="ar-image" src={image} alt={imageAlt ?? ''} width="1600" height="900" loading="eager" decoding="async" fetchpriority="high" />
     )}
 
     <!-- Inhaltsverzeichnis unter 1200px: eingeklappt nach dem Artikelkopf, damit
@@ -290,140 +298,129 @@ const breadcrumbSchema = {
 
     <BlogInlineCta lang={lang} />
 
-    <!-- FAQ: macht die im Frontmatter hinterlegten Fragen/Antworten sichtbar,
-         statt sie nur unsichtbar im FAQPage-Schema zu verstecken (Rich-Results-
-         Konformität + zitierfähiger Direktantwort-Block für KI-Crawler). -->
-    {faqEntries.length > 0 && (
-      <section style="margin-top:48px;">
-        <h2 class="content-section-title" style="margin-bottom:20px;">{lang === 'de' ? 'Häufige Fragen' : 'Frequently asked questions'}</h2>
-        <div style="display:flex; flex-direction:column; gap:14px;">
-          {faqEntries.map(f => (
-            <div style="background:white; border:1px solid rgba(51,102,255,0.08); border-radius:16px; padding:22px;">
-              <h3 style="font-size:16px; font-weight:700; color:#1A1F36; margin-bottom:8px;">{f.question}</h3>
-              <p style="font-size:15px; color:#656B78; line-height:1.7; margin:0;">{f.answer}</p>
-            </div>
-          ))}
+    <div class="ar-foot">
+      <!-- FAQ: macht die im Frontmatter hinterlegten Fragen/Antworten sichtbar,
+           statt sie nur unsichtbar im FAQPage-Schema zu verstecken (Rich-Results-
+           Konformität + zitierfähiger Direktantwort-Block für KI-Crawler). -->
+      {faqEntries.length > 0 && (
+        <section>
+          <h2 class="pg-h2">{lang === 'de' ? 'Häufige Fragen' : 'Frequently asked questions'}</h2>
+          <PageFaq items={faqEntries.map((f) => ({ q: f.question, a: f.answer }))} />
+        </section>
+      )}
+
+      <!-- Autor:in: schafft Vertrauen & Nähe -->
+      <section class="ar-bio" aria-label={lang === 'de' ? 'Über den Autor' : 'About the author'}>
+        <img src={authorPhoto} alt="" width="72" height="72" loading="lazy" decoding="async" />
+        <div>
+          <p class="ar-bio-name"><a href={aboutHref} rel="author">{author}</a><span>{authorRole}</span></p>
+          <p class="pg-p">{authorBio}</p>
         </div>
       </section>
-    )}
 
-    <!-- Verwandte Artikel: cross-linking zwischen Blogposts -->
-    {relatedPosts.length > 0 && (
-      <section style="margin-top:48px;">
-        <div style="font-size:13px; font-weight:700; color:#3366FF; text-transform:uppercase; letter-spacing:1px; margin-bottom:14px;">{lang === 'de' ? 'Verwandte Artikel' : 'Related articles'}</div>
-        <div style="display:grid; gap:12px;">
-          {relatedPosts.map(r => (
-            <a href={r.href} style="display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 20px; background:white; border:1px solid rgba(51,102,255,0.12); border-radius:12px; text-decoration:none;">
-              <span style="font-size:16px; font-weight:700; color:#1A1F36; line-height:1.35;">{r.title}</span>
-              <span style="font-size:13px; color:#656B78; white-space:nowrap; flex-shrink:0;">{r.readingTime} {lang === 'de' ? 'Min.' : 'min'} →</span>
-            </a>
-          ))}
+      <!-- Verwandte Artikel: cross-linking zwischen Blogposts -->
+      {relatedPosts.length > 0 && (
+        <section>
+          <h2 class="pg-h2 pg-h2--sm">{lang === 'de' ? 'Verwandte Artikel' : 'Related articles'}</h2>
+          <ul class="pg-related ar-related">
+            {relatedPosts.map(r => (
+              <li>
+                <a href={r.href}>
+                  <span>{r.title}</span>
+                  <span class="ar-min">{r.readingTime} {lang === 'de' ? 'Min.' : 'min'}<Icon name="chevronRight" size={16} strokeWidth={2.25} /></span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <!-- Pillar-/Führerschein-Seiten (zweisprachig) -->
+      <nav aria-labelledby="ar-licences">
+        <h2 class="pg-h2 pg-h2--sm" id="ar-licences">{lang === 'de' ? 'Zu den Scheinen' : 'To the licences'}</h2>
+        <div class="pg-chips">
+          {licenceLinks.map((l) => <a class="pg-chip" href={l.href}>{l.label}</a>)}
         </div>
-      </section>
-    )}
-
-    <!-- Autoren-Box: schafft Vertrauen & Nähe -->
-    <div style="margin-top:48px; display:flex; gap:18px; align-items:flex-start; padding:24px; background:white; border:1px solid rgba(51,102,255,0.12); border-radius:16px;">
-      <img src={authorPhoto} alt={author} width="64" height="64" loading="lazy" decoding="async" style="width:64px; height:64px; border-radius:50%; object-fit:cover; flex-shrink:0;" />
-      <div>
-        <div style="font-size:12px; font-weight:700; color:#3366FF; text-transform:uppercase; letter-spacing:1px; margin-bottom:4px;">{lang === 'de' ? 'Über den Autor' : 'About the author'}</div>
-        <a href={lang === 'de' ? '/ueber-uns/' : '/en/about/'} rel="author" style="font-size:17px; font-weight:800; color:#1A1F36; text-decoration:none;">{author}</a>
-        <div style="font-size:14px; font-weight:600; color:#656B78; margin-bottom:8px;">{authorRole}</div>
-        <p style="font-size:15px; line-height:1.6; color:#4B5563; margin:0;">{authorBio}</p>
-      </div>
+      </nav>
     </div>
-
-    <!-- Pillar-/Führerschein-Seiten (zweisprachig) -->
-    <div style="margin-top:32px; padding:24px; background:rgba(51,102,255,0.04); border:1px solid rgba(51,102,255,0.12); border-radius:16px;">
-      <div style="font-size:13px; font-weight:700; color:#3366FF; text-transform:uppercase; letter-spacing:1px; margin-bottom:14px;">{lang === 'de' ? 'Führerschein-Seiten' : 'Licence pages'}</div>
-      <div class="licence-pills" style="display:flex; flex-wrap:wrap; gap:10px;">
-        {lang === 'de' ? (
-          <>
-            <a href="/sbf-binnen/" style="font-size:14px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.12); padding:8px 16px; border-radius:100px; text-decoration:none;">SBF Binnen lernen</a>
-            <a href="/sbf-see/" style="font-size:14px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.12); padding:8px 16px; border-radius:100px; text-decoration:none;">SBF See lernen</a>
-            <a href="/sbf-kosten/" style="font-size:14px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.12); padding:8px 16px; border-radius:100px; text-decoration:none;">SBF Kosten</a>
-            <a href="/src/" style="font-size:14px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.12); padding:8px 16px; border-radius:100px; text-decoration:none;">SRC Seefunkzeugnis</a>
-            <a href="/ubi/" style="font-size:14px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.12); padding:8px 16px; border-radius:100px; text-decoration:none;">UBI Binnenfunk</a>
-            <a href="/lrc/" style="font-size:14px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.12); padding:8px 16px; border-radius:100px; text-decoration:none;">LRC Funkbetriebszeugnis</a>
-            <a href="/faq/" style="font-size:14px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.12); padding:8px 16px; border-radius:100px; text-decoration:none;">Häufige Fragen</a>
-          </>
-        ) : (
-          <>
-            <a href="/en/sbf-inland/" style="font-size:14px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.12); padding:8px 16px; border-radius:100px; text-decoration:none;">Learn SBF Inland</a>
-            <a href="/en/sbf-coastal/" style="font-size:14px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.12); padding:8px 16px; border-radius:100px; text-decoration:none;">Learn SBF Coastal</a>
-            <a href="/en/sbf-costs/" style="font-size:14px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.12); padding:8px 16px; border-radius:100px; text-decoration:none;">SBF costs</a>
-            <a href="/en/src/" style="font-size:14px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.12); padding:8px 16px; border-radius:100px; text-decoration:none;">SRC radio certificate</a>
-            <a href="/en/ubi/" style="font-size:14px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.12); padding:8px 16px; border-radius:100px; text-decoration:none;">UBI inland radio</a>
-            <a href="/en/lrc/" style="font-size:14px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.12); padding:8px 16px; border-radius:100px; text-decoration:none;">LRC radio certificate</a>
-            <a href="/en/faq/" style="font-size:14px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.12); padding:8px 16px; border-radius:100px; text-decoration:none;">FAQ</a>
-          </>
-        )}
-      </div>
-    </div>
-
   </article>
 </BaseLayout>
 
 <script>
-  /* Aktiven Abschnitt in der mitlaufenden Spalte markieren. Kein scroll-Listener:
-     Der IntersectionObserver meldet nur, wenn eine H2 die Lese-Linie (120px unter
-     dem oberen Rand, knapp unter dem ~65px hohen Header) kreuzt; erst dann wird
-     einmal gemessen. Markiert per aria-current, damit es auch vorgelesen wird.
+  /* Aktiven Abschnitt in der mitlaufenden Spalte markieren: gemessen beim
+     Scrollen (höchstens einmal je Bild), nach dem Scroll-Ende und beim
+     Größenwechsel. Vor der ersten H2 ist nichts markiert, am Seitenende der
+     letzte Punkt. Markiert per aria-current, damit es auch vorgelesen wird.
      Bewusst nicht in {showToc && …}: Skripte in Ausdrücken verarbeitet Astro nicht
      zuverlässig (TS/Bundling). Ohne .toc-rail tut das Skript schlicht nichts. */
   const rail = document.querySelector('.toc-rail');
-  if (rail && 'IntersectionObserver' in window) {
+  if (rail) {
     const LINE = 120;
+    const body = document.querySelector('.article-body');
     const links = Array.from(rail.querySelectorAll<HTMLAnchorElement>('a[href^="#"]'));
     const pairs = links
       .map((link) => ({ link, heading: document.getElementById(decodeURIComponent(link.hash.slice(1))) }))
       .filter((p): p is { link: HTMLAnchorElement; heading: HTMLElement } => p.heading !== null);
     let current: HTMLAnchorElement | null = null;
+    let queued = false;
     const update = () => {
+      queued = false;
       let active: HTMLAnchorElement | null = null;
       for (const { link, heading } of pairs) {
         if (heading.getBoundingClientRect().top <= LINE) active = link;
         else break;
       }
+      // Ende des Textes im Bild: Der letzte Abschnitt ist zu kurz, um je an die
+      // Lese-Linie zu kommen, gilt dann aber als aktiv.
+      const last = pairs[pairs.length - 1];
+      if (active && body && last && body.getBoundingClientRect().bottom <= window.innerHeight
+        && last.heading.getBoundingClientRect().top < window.innerHeight * 0.6) active = last.link;
       if (active === current) return;
       current?.removeAttribute('aria-current');
       active?.setAttribute('aria-current', 'true');
       current = active;
     };
-    const io = new IntersectionObserver(update, { rootMargin: `-${LINE}px 0px 0px 0px` });
-    pairs.forEach(({ heading }) => io.observe(heading));
+    const queue = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+    addEventListener('scroll', queue, { passive: true });
+    addEventListener('scrollend', update);
+    addEventListener('resize', queue, { passive: true });
+    addEventListener('hashchange', queue);
+    update();
   }
 </script>
 
 <style is:global>
-  .article-body {
-    font-size: 17px;
-    line-height: 1.75;
-    color: #4B5563;
-  }
+  /* ── Artikel: Kopf und Fuß auf der 1240-px-Kante, Text in 720 px ────── */
+  .ar { padding-top: calc(64px + clamp(40px, 6vw, 72px)); padding-bottom: clamp(64px, 8vw, 112px); }
+  .ar-head { max-width: 880px; }
+  .ar-title { font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.02; }
+  .ar-by { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin: 20px 0 0; font-size: 15px; line-height: 1.4; color: var(--h-muted); }
+  .ar-author { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 650; color: var(--h-ink); text-decoration: none; }
+  .ar-author:hover span { text-decoration: underline; text-underline-offset: 3px; }
+  .ar-author img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
+  .ar-image { display: block; width: 100%; max-width: 720px; height: auto; aspect-ratio: 16 / 9; margin-top: 28px; border-radius: var(--h-r); object-fit: cover; }
+  .ar .toc-inline { margin-top: 28px; }
+  .article-main { max-width: 720px; margin-top: 32px; }
+  .ar-foot { display: grid; gap: clamp(48px, 6vw, 64px); max-width: 720px; margin-top: clamp(48px, 6vw, 64px); }
+  .ar-foot .pg-h2--sm { margin-bottom: 8px; }
+  .ar-bio { display: flex; gap: 20px; align-items: flex-start; padding-block: 28px; border-block: 1px solid var(--h-line); }
+  .ar-bio img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex: none; }
+  .ar-bio-name { margin: 0 0 6px; font-size: 15px; line-height: 1.4; color: var(--h-muted); }
+  .ar-bio-name a { display: block; font: 650 17px/1.4 var(--h-sans); color: var(--h-ink); text-decoration: none; }
+  .ar-bio-name a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .ar-bio-name span { display: block; }
+  .ar-related a { align-items: baseline; padding: 12px 0; font-weight: 600; line-height: 1.4; }
+  .ar-min { display: inline-flex; align-items: center; gap: 6px; flex: none; font-weight: 450; color: var(--h-muted); }
 
-  /* Führerschein-/Licence-Pills am Artikelfuß: ausreichend große Touch-Fläche
-     (WCAG 2.5.5 – mind. 44px). Die Chips standen bisher als reine 8px-Padding-
-     Links (~33px hoch) dicht gedrängt – auf dem Handy zu kleine, zu eng
-     beieinanderliegende Tap-Ziele. Jetzt bekommt jeder Chip die projektweit
-     genutzte 44px-Mindesthöhe (wie .cat-btn / .blog-search der Blog-Übersicht
-     und .related-links der Pillar-Seiten), vertikal zentriert. Reiner Layout-
-     Feinschliff: das inline gesetzte Marken-Blau und die Chip-Optik bleiben
-     unverändert. */
-  .licence-pills a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-  }
+  .article-body { font-size: 17px; line-height: 1.7; color: var(--h-text); overflow-wrap: break-word; }
 
-  /* ── Inhaltsverzeichnis ─────────────────────────────────────────────
-     Farben über --h-*-Tokens (brand.css), Dark Mode damit automatisch. */
+  /* ── Inhaltsverzeichnis ── Farben über --h-*-Tokens, Dark Mode automatisch. */
   .toc-list { margin: 0; padding: 0; list-style: none; }
   .toc-list a {
     display: block;
-    padding: 7px 12px;
+    padding: 10px 12px;
     border-radius: var(--h-r-sm);
-    font-size: 14.5px;
+    font-size: 15px;
     line-height: 1.4;
     color: var(--h-text);
     text-decoration: none;
@@ -432,11 +429,7 @@ const breadcrumbSchema = {
   .toc-list a:hover { background: var(--h-blue-wash); color: var(--h-ink); }
   .toc-list a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 1px; }
 
-  .toc-inline {
-    margin: 0 0 32px;
-    background: var(--h-card);
-    border-radius: var(--h-r);
-  }
+  .toc-inline { max-width: 720px; background: var(--h-card); border-radius: var(--h-r); }
   .toc-inline summary {
     display: flex;
     align-items: center;
@@ -461,179 +454,74 @@ const breadcrumbSchema = {
   }
   .toc-inline[open] summary::after { transform: translateY(2px) rotate(-135deg); }
   .toc-inline summary:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
-  .toc-inline-label { font-size: 15px; font-weight: 800; color: var(--h-ink); }
-  .toc-inline-count { font-size: 13.5px; color: var(--h-muted); }
+  .toc-inline-label { font: 650 16px/1.4 var(--h-sans); color: var(--h-ink); }
+  .toc-inline-count { font-size: 14px; color: var(--h-muted); }
   .toc-inline .toc-list { padding: 0 6px 12px; }
 
-  /* Ab 1200px ist neben der zentrierten 672px-Textspalte genug Platz: Das
-     Verzeichnis sitzt absolut rechts neben dem Artikeltext und läuft darin
+  /* Ab 1200px sitzt das Verzeichnis rechts neben dem Artikeltext und läuft darin
      sticky mit (die Rail ist so hoch wie der Artikeltext, endet also vor FAQ
-     und Autorenbox). Breite = halber freier Rand minus Luft, max. 240px. */
+     und Autorenzeile). */
   .article-main { position: relative; }
   .toc-rail { display: none; }
   @media (min-width: 1200px) {
     .toc-inline { display: none; }
-    .toc-rail {
-      display: block;
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      left: calc(100% + 40px);
-      width: min(240px, calc((100vw - 100%) / 2 - 64px));
-    }
-    .toc-rail-inner {
-      position: sticky;
-      top: 96px;
-      max-height: calc(100vh - 128px);
-      overflow-y: auto;
-      overscroll-behavior: contain;
-    }
-    .toc-rail-title {
-      margin: 0 0 8px;
-      padding: 0 12px;
-      font-size: 12.5px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--h-muted);
-    }
-    .toc-rail .toc-list a { font-size: 13.5px; padding: 6px 12px; color: var(--h-muted); }
+    .toc-rail { display: block; position: absolute; top: 0; bottom: 0; left: calc(100% + 72px); width: 300px; }
+    .toc-rail-inner { position: sticky; top: 96px; max-height: calc(100vh - 128px); overflow-y: auto; overscroll-behavior: contain; }
+    .toc-rail-title { margin: 0 0 8px; padding: 0 12px; font: 650 15px/1.4 var(--h-sans); color: var(--h-ink); }
+    .toc-rail .toc-list a { padding: 7px 12px; font-size: 14px; color: var(--h-muted); }
     .toc-rail .toc-list a:hover { color: var(--h-ink); }
-    .toc-rail .toc-list a[aria-current] {
-      background: var(--h-blue-wash);
-      color: var(--h-blue-ink);
-      font-weight: 650;
-    }
+    .toc-rail .toc-list a[aria-current] { background: var(--h-blue-wash); color: var(--h-blue-ink); font-weight: 650; }
   }
 
-  /* Paragraphs */
-  .article-body p {
-    margin-bottom: 1.4em;
-  }
-
-  /* Headings
-     scroll-margin-top: Sprungziele aus dem Inhaltsverzeichnis (und geteilte
+  .article-body p { margin: 0 0 1.3em; }
+  /* scroll-margin-top: Sprungziele aus dem Inhaltsverzeichnis (und geteilte
      #-Links) landen unterhalb des fixierten ~65px-Headers statt darunter. */
-  .article-body h2,
-  .article-body h3 { scroll-margin-top: 88px; }
-  .article-body h2 {
-    font-size: 1.45em;
-    font-weight: 900;
-    color: #1A1F36;
-    letter-spacing: -0.4px;
-    line-height: 1.2;
-    margin-top: 2.2em;
-    margin-bottom: 0.6em;
+  .article-body :is(h2, h3) {
+    scroll-margin-top: 88px;
+    font-family: var(--h-display);
+    word-spacing: var(--h-ws);
+    font-stretch: 84%;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    color: var(--h-ink);
+    text-wrap: balance;
   }
-  .article-body h3 {
-    font-size: 1.15em;
-    font-weight: 800;
-    color: #1A1F36;
-    letter-spacing: -0.2px;
-    line-height: 1.3;
-    margin-top: 1.8em;
-    margin-bottom: 0.5em;
-  }
+  .article-body h2 { margin: 1.9em 0 0.55em; font-size: clamp(1.5rem, 2.4vw, 1.9rem); }
+  .article-body h3 { margin: 1.7em 0 0.45em; font-size: clamp(1.2rem, 1.8vw, 1.35rem); }
+  .article-body > :first-child { margin-top: 0; }
 
-  /* Lists */
-  .article-body ul,
-  .article-body ol {
-    margin-bottom: 1.4em;
-    padding-left: 1.5em;
-  }
+  .article-body ul, .article-body ol { margin: 0 0 1.3em; padding-left: 1.4em; }
   .article-body ul { list-style: disc; }
   .article-body ol { list-style: decimal; }
-  .article-body li {
-    margin-bottom: 0.4em;
-  }
+  .article-body li { margin-bottom: 0.45em; }
+  .article-body li::marker { color: var(--h-muted); }
+  .article-body strong { font-weight: 650; color: var(--h-ink); }
 
-  /* Strong */
-  .article-body strong {
-    font-weight: 700;
-    color: #1A1F36;
-  }
-
-  /* Links */
-  .article-body a {
-    color: #3366FF;
+  .article-body a:not(.h-btn) {
+    color: var(--h-blue-ink);
     text-decoration: underline;
-    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
   }
-  .article-body a:hover { color: #2952CC; }
+  .article-body a:not(.h-btn):hover { text-decoration-thickness: 2px; }
+  .article-body a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; border-radius: var(--h-r-xs); }
 
-  /* Blockquote */
-  .article-body blockquote {
-    border-left: 3px solid #3366FF;
-    margin: 1.8em 0;
-    padding: 12px 20px;
-    background: rgba(51,102,255,0.04);
-    border-radius: 0 8px 8px 0;
-    color: #374151;
-    font-style: normal;
-  }
-  .article-body blockquote p { margin-bottom: 0; }
+  .article-body blockquote { margin: 1.8em 0; padding: 18px 22px; border-radius: var(--h-r-md); background: var(--h-blue-wash); color: var(--h-text); }
+  .article-body blockquote > :last-child { margin-bottom: 0; }
 
-  /* Tables */
-  .article-body table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-bottom: 1.6em;
-    font-size: 0.9em;
-  }
-  .article-body th {
-    background: rgba(26,31,54,0.04);
-    color: #1A1F36;
-    font-weight: 700;
-    text-align: left;
-    padding: 10px 14px;
-    border-bottom: 2px solid rgba(51,102,255,0.12);
-  }
-  .article-body td {
-    padding: 9px 14px;
-    border-bottom: 1px solid rgba(51,102,255,0.06);
-    vertical-align: top;
-  }
-  .article-body tr:last-child td { border-bottom: none; }
-  .article-body tr:nth-child(even) td {
-    background: rgba(26,31,54,0.02);
-  }
+  .article-body img { max-width: 100%; height: auto; border-radius: var(--h-r-md); }
 
-  /* Code */
-  .article-body code {
-    font-size: 0.88em;
-    background: rgba(26,31,54,0.05);
-    padding: 2px 6px;
-    border-radius: 4px;
-    color: #3366FF;
-  }
-
-  /* Mobile: breite Tabellen horizontal scrollbar machen, statt das
-     gesamte Seitenlayout zu sprengen. Desktop bleibt unverändert. */
+  /* Tabellen: Haarlinien statt Zebra. Schmal scrollt nur die Tabelle. */
+  .article-body table { width: 100%; margin-bottom: 1.6em; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+  .article-body th { padding: 10px 14px 10px 0; border-bottom: 1px solid var(--h-line-2); text-align: left; font-weight: 650; color: var(--h-ink); }
+  .article-body td { padding: 10px 14px 10px 0; border-bottom: 1px solid var(--h-line); vertical-align: top; }
+  .article-body tr > :last-child { padding-right: 0; }
   @media (max-width: 700px) {
-    .article-body table {
-      display: block;
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-    }
+    .article-body table { display: block; overflow-x: auto; }
+    .article-body :is(th, td) { min-width: 116px; }
   }
 
-  html.dark .article-body { color: #94A3B8; }
-  html.dark .article-body h2,
-  html.dark .article-body h3 { color: #E2E8F0; }
-  html.dark .article-body strong { color: #E2E8F0; }
-  html.dark .article-body blockquote {
-    background: rgba(90, 120, 255, 0.07);
-    color: #94A3B8;
-  }
-  html.dark .article-body th {
-    background: rgba(90, 120, 255, 0.08);
-    color: #C8D0E8;
-    border-color: rgba(90, 120, 255, 0.16);
-  }
-  html.dark .article-body td { border-color: rgba(90, 120, 255, 0.08); }
-  html.dark .article-body tr:nth-child(even) td { background: rgba(90, 120, 255, 0.04); }
-  html.dark .article-body code {
-    background: rgba(90, 120, 255, 0.12);
-    color: #8BB4FF;
-  }
+  .article-body code { padding: 2px 6px; border-radius: var(--h-r-xs); background: var(--h-paper-2); font-size: 0.9em; color: var(--h-ink); }
+  .article-body hr { margin: 2.4em 0; border: 0; border-top: 1px solid var(--h-line); }
 </style>

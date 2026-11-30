@@ -11,6 +11,7 @@ import CatalogSources from '../../components/CatalogSources.astro';
 import type { IconName } from '../../icons';
 import PlatformPrice from '../../components/PlatformPrice.astro';
 import { PLAY_STORE_URL, minPrice, priceText, schemaOffers } from '../../data/stores';
+import PageFaq from '../../components/page/PageFaq.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -231,20 +232,20 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
           <p class="pg-card-title">LRC</p>
           <p class="pg-card-sub">Long Range Certificate</p>
           <ul class="pg-checklist">
-            <li>✓ Worldwide (sea areas A1–A4)</li>
-            <li>✓ VHF + MF/HF</li>
-            <li>✓ Satellite radio (GMDSS)</li>
-            <li>✓ Unrestricted validity</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Worldwide (sea areas A1–A4)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />VHF + MF/HF</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Satellite radio (GMDSS)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Unrestricted validity</li>
           </ul>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">SRC</p>
           <p class="pg-card-sub">Short Range Certificate</p>
           <ul class="pg-checklist">
-            <li>✓ Coastal area (sea area A1)</li>
-            <li>✓ VHF marine radio only</li>
-            <li>✗ No MF/HF</li>
-            <li>✗ No satellite radio</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Coastal area (sea area A1)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />VHF marine radio only</li>
+            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />No MF/HF</li>
+            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />No satellite radio</li>
           </ul>
         </div>
       </div>
@@ -357,14 +358,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Frequently asked questions about the LRC</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Internal links -->

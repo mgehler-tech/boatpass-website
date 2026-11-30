@@ -26,8 +26,6 @@ const formattedDate = date.toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-US',
 });
 const isoDay = date.toISOString().slice(0, 10);
 const category = tags[0] ?? '';
-// "Neu"-Hinweis für Artikel der letzten 21 Tage (Stand: Build-Zeitpunkt)
-const isNew = (Date.now() - date.getTime()) < 21 * 24 * 60 * 60 * 1000;
 // Kategorie mit in den Suchtext, damit "Navigation" auch ohne Filter-Chip trifft
 const searchText = `${title} ${description} ${tags.join(' ')}`.toLowerCase();
 ---
@@ -35,10 +33,8 @@ const searchText = `${title} ${description} ${tags.join(' ')}`.toLowerCase();
 <li class="blog-row" data-tags={tags.join(',')} data-search={searchText}>
   <p class="blog-row-meta">
     <time datetime={isoDay}>{formattedDate}</time>
-    {category && (<><span class="blog-row-sep" aria-hidden="true">·</span><span class="blog-row-cat">{category}</span></>)}
-    <span class="blog-row-sep" aria-hidden="true">·</span>
-    <span>{readingTime} {lang === 'de' ? 'Min.' : 'min read'}</span>
-    {isNew && <span class="blog-row-new">{lang === 'de' ? 'Neu' : 'New'}</span>}
+    {category && <span class="blog-row-cat">{category}</span>}
+    <span>{readingTime} {lang === 'de' ? 'Min.' : 'min'}</span>
   </p>
   <h3 class="blog-row-title">
     <a href={href} class="blog-row-link">{title}</a>
@@ -63,22 +59,12 @@ const searchText = `${title} ${description} ${tags.join(' ')}`.toLowerCase();
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 2px 6px;
+    gap: 2px 14px;
     margin: 0 0 6px;
     font: 500 13px/1.4 var(--h-sans);
     color: var(--h-muted);
   }
-  .blog-row-sep { color: var(--h-line-2); }
   .blog-row-cat { color: var(--h-blue-ink); font-weight: 600; }
-  .blog-row-new {
-    margin-left: 4px;
-    padding: 1px 8px;
-    border-radius: var(--h-r-pill);
-    background: var(--h-beacon-wash);
-    color: var(--h-beacon-ink);
-    font-size: 12px;
-    font-weight: 700;
-  }
 
   .blog-row-title {
     margin: 0;

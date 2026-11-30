@@ -7,8 +7,9 @@ import { parentsOf } from '../../data/breadcrumbs';
 
 interface Props {
   lang: 'de' | 'en';
-  /** Name der aktuellen Seite (letzte, nicht verlinkte Krume). */
-  current: string;
+  /** Name der aktuellen Seite (letzte, nicht verlinkte Krume). Entfällt, wo
+      der Titel direkt darunter dasselbe in lang sagt (Blogartikel). */
+  current?: string;
 }
 
 const { lang, current } = Astro.props;
@@ -22,6 +23,6 @@ const parents = parentsOf(Astro.url.pathname, lang);
         <a href={c.href}><Icon name="chevronRight" size={16} strokeWidth={2.25} class="pg-crumbs-back" />{c.name}</a>
       </li>
     ))}
-    <li class="is-current"><span aria-current="page">{current}</span></li>
+    {current && <li class="is-current"><span aria-current="page">{current}</span></li>}
   </ol>
 </nav>
