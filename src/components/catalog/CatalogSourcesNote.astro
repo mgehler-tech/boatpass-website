@@ -25,33 +25,18 @@ const name = (k: 'binnen' | 'see') => CATALOGS[k].name[lang];
   <ul class="cq-sources">
     <li>
       {de ? 'Fragen und Antworten: amtlicher Fragen- und Antwortenkatalog, ' : 'Questions and answers: official German question and answer catalogue, '}
-      {official.map((k, i) => (
-        <>
-          {i > 0 && (de ? ' und ' : ' and ')}
-          <a href={ELWIS_CATALOG_URL[k]} target="_blank" rel="noopener noreferrer">{name(k)} {de ? 'bei www.elwis.de' : 'at www.elwis.de'}</a>
-        </>
-      ))}
-      {de
+      {official.map((k, i) => <>{i > 0 && (de ? ' und ' : ' and ')}<a href={ELWIS_CATALOG_URL[k]} target="_blank" rel="noopener noreferrer">{name(k)} {de ? 'bei www.elwis.de' : 'at www.elwis.de'}</a></>)}{de
         ? `, gültig seit ${CATALOG_VALID_FROM.de}. Herausgeber ist das Bundesverkehrsministerium, bekannt gemacht im Verkehrsblatt.`
         : `, valid since ${CATALOG_VALID_FROM.en}. Issued by the German Federal Ministry of Transport and published in the Verkehrsblatt.`}
     </li>
     <li>
       {de ? 'Geltende Fassung: Bekanntmachungen des damaligen BMDV (heute BMV) vom 28.04.2023 zur Änderung der Kataloge ' : 'Current version: notices of the then BMDV (now BMV) of 28 April 2023 amending the catalogues '}
-      {official.map((k, i) => (
-        <>
-          {i > 0 && (de ? ' und ' : ' and ')}
-          <a href={ELWIS_CHANGE_NOTICE[k]} target="_blank" rel="noopener noreferrer">{name(k)} (PDF)</a>
-        </>
-      ))}
-      {de ? ', in Kraft seit 01.08.2023.' : ', in force since 1 August 2023.'}
+      {official.map((k, i) => <>{i > 0 && (de ? ' und ' : ' and ')}<a href={ELWIS_CHANGE_NOTICE[k]} target="_blank" rel="noopener noreferrer">{name(k)} (PDF)</a></>)}{de ? ', in Kraft seit 01.08.2023.' : ', in force since 1 August 2023.'}
     </li>
     {sheets && catalog !== 'basis' && (
       <li>
         {de ? 'Fragebögen 1–15: ' : 'Exam papers 1–15: '}
-        <a href={ELWIS_SHEETS_URL[catalog]} target="_blank" rel="noopener noreferrer">
-          {de ? `Bekanntmachung der Verteilung der Fragen ${name(catalog)} (PDF)` : `Official distribution of questions ${name(catalog)} (PDF, German)`}
-        </a>
-        {de
+        <a href={ELWIS_SHEETS_URL[catalog]} target="_blank" rel="noopener noreferrer">{de ? `Bekanntmachung der Verteilung der Fragen ${name(catalog)} (PDF)` : `Official distribution of questions ${name(catalog)} (PDF, German)`}</a>{de
           ? (catalog === 'binnen' ? ', Verkehrsblatt 2012, S. 225.' : ', Verkehrsblatt 2012, S. 224.')
           : (catalog === 'binnen' ? ', Verkehrsblatt 2012, p. 225.' : ', Verkehrsblatt 2012, p. 224.')}
       </li>

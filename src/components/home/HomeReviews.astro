@@ -1,7 +1,7 @@
 ---
-// Echte Rezensionen aus Google Play und dem App Store (nur deutsche
-// Startseite – alle vorliegenden Texte sind deutschsprachig, eine übersetzte
-// Rezension wäre keine mehr).
+// Echte Rezensionen aus Google Play und dem App Store. Alle Texte sind deutsch;
+// die englische Startseite zeigt Übersetzungen und sagt das in der Einleitung
+// (Audit 2, W3: beide Sprachen haben denselben Inhalt).
 //
 // Regeln aus data/reviews.ts gelten weiter: wortgleich, keine Profilbilder.
 // Aufbau: beide Store-Bewertungen neben dem Titel, eine Rezension mit
@@ -15,7 +15,10 @@ import { getBoatPassRating, getBoatPassIosRating, displayRating, type AppRating 
 import { PLAY_STORE_URL, appStoreUrl } from '../../data/stores';
 import { useTranslations } from '../../i18n/index';
 
-const t = useTranslations('de');
+interface Props { lang?: 'de' | 'en' }
+const { lang = 'de' } = Astro.props;
+const de = lang === 'de';
+const t = useTranslations(lang);
 const h = t.home;
 
 // App Store zuerst, wie im Footer.
@@ -23,7 +26,10 @@ const scores = [
   { store: 'ios' as const, rating: getBoatPassIosRating(), label: h.ratingSourceIos },
   { store: 'play' as const, rating: getBoatPassRating(), label: h.ratingSourcePlay },
 ].filter((s): s is { store: ReviewStore; rating: AppRating; label: string } => s.rating !== null);
-const fmt = (n: number) => displayRating(n, 'de');
+const quote = (r: Review) => (de ? r.excerpt ?? r.text : r.en);
+const passed = (r: Review) => (de ? r.passed : r.passedEn);
+const stars = (n: number) => (de ? `${n} von 5 Sternen` : `${n} out of 5 stars`);
+const fmt = (n: number) => displayRating(n, lang);
 
 const STORE_NAME: Record<ReviewStore, string> = { ios: 'App Store', play: 'Google Play' };
 
@@ -100,19 +106,19 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
     <div class:list={['hr-wall', bento && 'hr-wall--bento']} style={bento ? `--hr-rows:${rows}` : undefined}>
       <figure class="hr-lead" data-reveal>
         <div class="hr-top">
-          <span class="hr-stars" role="img" aria-label={`${lead.stars} von 5 Sternen`}>
+          <span class="hr-stars" role="img" aria-label={stars(lead.stars)}>
             {Array.from({ length: lead.stars }).map(() => (
               <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d={STAR} fill="currentColor" /></svg>
             ))}
           </span>
-          {lead.passed && (
-            <span class="hr-passed"><Icon name="check" size={14} strokeWidth={2.75} />{lead.passed}</span>
+          {passed(lead) && (
+            <span class="hr-passed"><Icon name="check" size={14} strokeWidth={2.75} />{passed(lead)}</span>
           )}
         </div>
-        <blockquote class="hr-quote"><p>{lead.excerpt ?? lead.text}</p></blockquote>
+        <blockquote class="hr-quote"><p>{quote(lead)}</p></blockquote>
         <figcaption class="hr-by">
           <span class="hr-name">{lead.name}</span>
-          <time class="hr-date" datetime={lead.date}>{formatReviewDate(lead.date)}</time>
+          <time class="hr-date" datetime={lead.date}>{formatReviewDate(lead.date, lang)}</time>
           <span class="hr-src">{STORE_NAME[lead.store]}</span>
         </figcaption>
       </figure>
@@ -127,19 +133,19 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
           <li class="hr-card" style={`--hr-row:${row};--hr-col:${col}`}>
             <figure class="hr-fig">
               <div class="hr-top">
-                <span class="hr-stars" role="img" aria-label={`${r.stars} von 5 Sternen`}>
+                <span class="hr-stars" role="img" aria-label={stars(r.stars)}>
                   {Array.from({ length: r.stars }).map(() => (
                     <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d={STAR} fill="currentColor" /></svg>
                   ))}
                 </span>
-                {r.passed && (
-                  <span class="hr-passed"><Icon name="check" size={12} strokeWidth={3} />{r.passed}</span>
+                {passed(r) && (
+                  <span class="hr-passed"><Icon name="check" size={12} strokeWidth={3} />{passed(r)}</span>
                 )}
               </div>
-              <blockquote class="hr-quote"><p>{r.excerpt ?? r.text}</p></blockquote>
+              <blockquote class="hr-quote"><p>{quote(r)}</p></blockquote>
               <figcaption class="hr-by">
                 <span class="hr-name">{r.name}</span>
-                <time class="hr-date" datetime={r.date}>{formatReviewDate(r.date)}</time>
+                <time class="hr-date" datetime={r.date}>{formatReviewDate(r.date, lang)}</time>
                 <span class="hr-src">{STORE_NAME[r.store]}</span>
               </figcaption>
             </figure>
@@ -150,7 +156,7 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
 
     <p class="hr-more" data-reveal>
       <!-- data-store: Die Links führen gezielt zur Bewertungsseite des jeweiligen Stores und dürfen nicht umgeleitet werden. -->
-      <a class="h-link" href={appStoreUrl('de')} data-store="ios" target="_blank" rel="noopener noreferrer" data-cta-position="reviews">
+      <a class="h-link" href={appStoreUrl(lang)} data-store="ios" target="_blank" rel="noopener noreferrer" data-cta-position="reviews">
         {h.reviewsAllIos}
         <Icon name="chevronRight" size={16} strokeWidth={2.25} />
         <span class="sr-only">{h.newTab}</span>

@@ -135,7 +135,9 @@ export const de = {
     catalog1Note: 'Mit Vorkenntnissen lernst du weniger – die App passt sich an',
     catalog2Name: 'SBF See',
     catalog2Desc: 'Die Lizenz für Küsten- und Seegewässer',
-    catalog2Questions: '420',
+    // Amtlicher Katalog. Die 15 Navigationsaufgaben (135 Teilfragen) zählen extra.
+    catalog2Questions: '285',
+    catalog2Extra: '+ 15 Navigationsaufgaben',
     catalog2Themes: '7',
     catalog2Highlight: 'inkl. 15 Navigationsaufgaben à 9 Fragen',
     catalog2Note: 'Mit Vorkenntnissen (z.B. SBF Binnen) lernst du weniger',
@@ -159,7 +161,7 @@ export const de = {
     srcPrice: storePrice('src', 'android', 'de'),
     freeTrialNote: 'Im Tageslimit testbar',
     bundleLabel: 'Spar-Tipp',
-    bundleName: 'SBF-Bundle',
+    bundleName: 'Binnen + See',
     bundleDesc: 'SBF Binnen + SBF See – beide Lizenzen in einem Kauf',
     bundlePrice: storePrice('bundleSbf', 'android', 'de'),
     bundleSave: `Spare ${formatPrice(bundleSaving('bundleSbf', ['sbfBinnen', 'sbfSee'], 'android'), 'de')}`,
@@ -178,7 +180,7 @@ export const de = {
     cardFeatures: ['Amtlicher Fragenkatalog', 'Erklärung & Merkhilfe zu jeder Frage', 'Prüfungssimulation', 'Offline lernen'],
     bundleFeatures: ['Alles aus Binnen', 'Alles aus See', 'inkl. 15 Navigationsaufgaben', 'Offline lernen'],
     popular: 'Beliebt',
-    bundleInclusive: '720 Fragen aus beiden Katalogen',
+    bundleInclusive: '585 Fragen aus beiden Katalogen + 15 Navigationsaufgaben',
     // Mobile-Redesign SBF: Tab-Switch (Binnen/See) + kompakte Einzelkarte + eigenes Bundle
     currentCatalog: 'Aktueller Katalog',
     priceNote: 'einmalig · kein Abo',
@@ -194,7 +196,7 @@ export const de = {
     noteTitle: 'Hinweis zu den Katalogdaten',
     sourceTitle: 'Offizielle Quelle',
     // Was in jedem Kauf steckt – einmal zentral statt in jeder Karte wiederholt
-    proofText: 'Amtlicher ELWIS-Katalog, Stand 2026 – bei jeder Katalog-Änderung aktualisieren wir automatisch.',
+    proofText: 'Amtlicher ELWIS-Katalog, Stand 2026 – bei jeder Katalog-Änderung kommt die neue Fassung automatisch.',
     proofCta: 'Alle Kataloge & Quellen ansehen',
     trustPay: 'Sicher bezahlen',
     trustPaySub: 'über Google Play',
@@ -222,7 +224,7 @@ export const de = {
     lrcStand: 'gültig seit 01.02.2024',
     ubiCat: 'Fragenkatalog UBI · UKW-Sprechfunk Binnen',
     ubiStand: 'gültig seit 01.10.2026',
-    validityNote: 'Das Datum zeigt, seit wann die jeweilige amtliche Fassung gilt – nicht das Alter der Fragen. Alle hier gelisteten Kataloge sind aktuell maßgeblich. Kommt eine neue Fassung heraus, bauen wir sie automatisch ein.',
+    validityNote: 'Das Datum zeigt, seit wann die jeweilige amtliche Fassung gilt – nicht das Alter der Fragen. Alle hier gelisteten Kataloge sind aktuell maßgeblich. Kommt eine neue Fassung heraus, baue ich sie ohne Zusatzkosten ein.',
     issuerNote: 'Alle Kataloge werden im Auftrag des Bundesverkehrsministeriums bzw. der Wasserstraßen- und Schifffahrtsverwaltung des Bundes veröffentlicht: SBF-, SRC- und LRC-Kataloge über ELWIS, der UBI-Katalog über die Fachstelle ABVT der WSV. Rechtsverbindlich ist allein die Bekanntmachung im Verkehrsblatt.',
     pageStandLabel: 'Stand dieser Übersicht',
     disclaimer: 'Maßgeblich ist immer die amtliche Veröffentlichung – die verlinkten amtlichen Seiten zeigen stets die aktuell gültige Fassung.',
@@ -301,7 +303,7 @@ export const de = {
     heroQuestionScroll: 'Frage mit Erklärung und Merkhilfe',
     heroQuestions: 'Fragen',
     // Kurz, damit die Faktenzeile einzeilig bleibt (Reihenfolge wie hero.licenses).
-    heroNotes: ['Motor und Segel', 'inkl. 15 Navigationsaufgaben', 'Binnenfunk mit ATIS', 'Seefunk mit DSC-Notruf', 'Satelliten- und Seenotfunk'],
+    heroNotes: ['Motor und Segel', '+ 15 Navigationsaufgaben', 'Binnenfunk mit ATIS', 'Seefunk mit DSC-Notruf', 'Satelliten- und Seenotfunk'],
     // Konkrete Funktionen je Etappe – alle auf den jeweiligen Screenshots sichtbar.
     journeyChips: [
       ['Plan für heute', 'Lernplan & Prüfungsreife', 'Nach Themen lernen'],

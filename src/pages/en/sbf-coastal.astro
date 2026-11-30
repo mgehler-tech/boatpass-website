@@ -15,6 +15,7 @@ import BoatSchoolFinder from '../../components/BoatSchoolFinder.astro';
 import type { IconName } from '../../icons';
 import { PLAY_STORE_URL, schemaOffers } from '../../data/stores';
 import PageFaq from '../../components/page/PageFaq.astro';
+import LicenceTopics from '../../components/LicenceTopics.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -115,16 +116,6 @@ const compare = [
   { label: 'Navigation task', binnen: '–', see: 'yes (chart task)' },
   { label: 'Exam fee 2026', binnen: '€130.78', see: '€148.38' },
   { label: 'Minimum age', binnen: '16 years', see: '16 years' },
-];
-
-const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Maritime law', desc: 'Regulations, duties & conduct on board', count: 86, icon: 'scale' },
-  { name: 'Seamanship & navigation', desc: 'Buoyage, lights, charts, compass & tides', count: 61, icon: 'compass' },
-  { name: 'Safety', desc: 'Rescue equipment, distress signals & safety behavior', count: 43, icon: 'shield' },
-  { name: 'Signals & marks', desc: 'Navigation lights, day shapes, sound signals & right of way', count: 82, icon: 'bell' },
-  { name: 'Meteorology', desc: 'Wind, weather & forecasting', count: 10, icon: 'cloud' },
-  { name: 'General', desc: 'General fundamentals', count: 3, icon: 'document' },
-  { name: 'Navigation tasks', desc: '15 chart tasks of 9 questions each: courses, bearings, position & distance', count: 135, icon: 'target' },
 ];
 
 ---
@@ -303,29 +294,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Learn by category -->
-    <section class="pg-section">
-      <h2 class="pg-h2">Learn by category</h2>
-      <p class="pg-p">
-        The official ELWIS question catalogue comprises 285 questions and 15 navigation tasks. In the app you practise {categories.reduce((s, c) => s + c.count, 0)} questions across {categories.length} topic areas, because each navigation task consists of 9 sub-questions – practice in a targeted way based on your weak spots.
-      </p>
-      <p class="pg-note pg-note--sm">
-        Source: official question catalogue of the Federal Ministry of Transport on <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
-      </p>
-      <div class="pg-rows">
-        {categories.map(c => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={c.icon} size={20} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{c.name}</p>
-              <p class="pg-row-text">{c.desc}</p>
-            </div>
-            <span class="pg-pill">{c.count} questions</span>
-          </div>
-        ))}
-      </div>
-    </section>
+    <LicenceTopics lang="en" catalog="see" />
 
     <!-- Internal links -->
     <section class="pg-section pg-section--related">

@@ -41,17 +41,17 @@ const minSaving = (bundle: ProductKey, parts: ProductKey[]) =>
 const pakete = [
   {
     id: 'sbf', name: i18n.home.bundleName, product: 'bundleSbf' as ProductKey,
-    parts: ['sbfBinnen', 'sbfSee'] as ProductKey[], questions: sum(p.catalog1Questions, p.catalog2Questions),
+    parts: ['sbfBinnen', 'sbfSee'] as ProductKey[], questions: sum(p.catalog1Questions, p.catalog2Questions), extra: de ? ' und 15 Navigationsaufgaben' : ' and 15 navigation tasks',
   },
   {
     id: 'funk', name: i18n.home.funkBundleName, product: 'bundleFunk' as ProductKey,
-    parts: ['ubi', 'src', 'lrc'] as ProductKey[], questions: sum(p.catalog3Questions, p.srcQuestions, p.lrcQuestions),
+    parts: ['ubi', 'src', 'lrc'] as ProductKey[], questions: sum(p.catalog3Questions, p.srcQuestions, p.lrcQuestions), extra: '',
   },
 ].map((x) => ({
   ...x,
   lede: de
-    ? `${x.parts.length === 2 ? 'Beide' : 'Alle drei'} Kataloge mit ${x.questions} Fragen für ${priceText(x.product, 'de')}. Einmalkauf, kein Abo, du sparst mindestens ${minSaving(x.product, x.parts)}.`
-    : `${x.parts.length === 2 ? 'Both' : 'All three'} catalogues with ${x.questions} questions for ${priceText(x.product, 'en')}. One-off purchase, no subscription, you save at least ${minSaving(x.product, x.parts)}.`,
+    ? `${x.parts.length === 2 ? 'Beide' : 'Alle drei'} Kataloge mit ${x.questions} Fragen${x.extra} für ${priceText(x.product, 'de')}. Einmalkauf, kein Abo, du sparst mindestens ${minSaving(x.product, x.parts)}.`
+    : `${x.parts.length === 2 ? 'Both' : 'All three'} catalogues with ${x.questions} questions${x.extra} for ${priceText(x.product, 'en')}. One-off purchase, no subscription, you save at least ${minSaving(x.product, x.parts)}.`,
 }));
 
 const t = de

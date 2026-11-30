@@ -52,7 +52,7 @@ const altUrl = altSlug
       ? `https://boatpass.de/en/blog/${altSlug}/`
       : `https://boatpass.de/blog/${altSlug}/`)
   : undefined;
-const locale = lang === 'de' ? 'de-DE' : 'en-US';
+const locale = lang === 'de' ? 'de-DE' : 'en-GB';
 const dateOpts = { year: 'numeric', month: 'long', day: 'numeric' } as const;
 const formattedDate = date.toLocaleDateString(locale, dateOpts);
 // Frische-Signal: dateModified = updated, sonst Veröffentlichungsdatum.

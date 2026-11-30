@@ -19,7 +19,7 @@ const { lang } = Astro.props;
 const de = lang === 'de';
 const p = useTranslations(lang).pricing;
 const q = de ? 'Fragen' : 'questions';
-const licences: { name: string; text: string; href: string; questions: string; product: ProductKey; day: ImageMetadata; dusk: ImageMetadata }[] = [
+const licences: { name: string; text: string; href: string; questions: string; extra?: string; product: ProductKey; day: ImageMetadata; dusk: ImageMetadata }[] = [
   {
     name: de ? 'SBF Binnen' : 'SBF Inland',
     text: de ? 'Flüsse, Kanäle und Seen. Pflicht über 15 PS.' : 'Rivers, canals and lakes. Required above 15 HP.',
@@ -30,7 +30,7 @@ const licences: { name: string; text: string; href: string; questions: string; p
     name: de ? 'SBF See' : 'SBF Coastal',
     text: de ? 'Nord- und Ostsee. Mit Navigationsaufgabe.' : 'North Sea and Baltic. Includes a navigation task.',
     href: de ? '/sbf-see/' : '/en/sbf-coastal/',
-    questions: p.catalog2Questions, product: 'sbfSee', day: seeDay, dusk: seeDusk,
+    questions: p.catalog2Questions, extra: ` ${p.catalog2Extra}`, product: 'sbfSee', day: seeDay, dusk: seeDusk,
   },
 ];
 const radio = [
@@ -51,7 +51,7 @@ const radio = [
         <span class="lo-body">
           <span class="lo-name">{l.name}<Icon name="chevronRight" size={20} strokeWidth={2.25} class="lo-go" /></span>
           <span class="lo-text">{l.text}</span>
-          <span class="lo-meta h-num">{l.questions} {q}, {de ? 'in der App' : 'in the app'} <PlatformPrice product={l.product} lang={lang} /></span>
+          <span class="lo-meta h-num">{l.questions} {q}{l.extra}, {de ? 'in der App' : 'in the app'} <PlatformPrice product={l.product} lang={lang} /></span>
         </span>
       </a>
     ))}

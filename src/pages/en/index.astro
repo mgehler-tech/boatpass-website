@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import HomeBoot from '../../components/home/HomeBoot.astro';
 import HomeHero from '../../components/home/HomeHero.astro';
 import HomeJourney from '../../components/home/HomeJourney.astro';
+import HomeReviews from '../../components/home/HomeReviews.astro';
 import HomeFounder from '../../components/home/HomeFounder.astro';
 import HomePricing from '../../components/home/HomePricing.astro';
 import HomeGuide from '../../components/home/HomeGuide.astro';
@@ -65,12 +66,11 @@ const faqSchema = {
   <script is:inline type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
   <script is:inline type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <HomeBoot />
-  <!-- Same route as the German home page, without the reviews section: every
-       review we have is in German, and a translated review is no longer a
-       review. -->
+  <!-- Same route as the German home page; the reviews are marked as translated. -->
   <div class="home">
     <HomeHero lang="en" />
     <HomeJourney lang="en" />
+    <HomeReviews lang="en" />
     <HomeFounder lang="en" />
     <HomePricing lang="en" />
     <HomeGuide lang="en" faqs={faqs} />

@@ -21,7 +21,7 @@ const { post, lang } = Astro.props;
 const { title, description, date, readingTime, tags } = post.data;
 const slug = post.id.replace(`${lang}/`, '');
 const href = lang === 'de' ? `/blog/${slug}/` : `/en/blog/${slug}/`;
-const formattedDate = date.toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-US', {
+const formattedDate = date.toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', {
   year: 'numeric', month: 'short', day: 'numeric',
 });
 const isoDay = date.toISOString().slice(0, 10);
