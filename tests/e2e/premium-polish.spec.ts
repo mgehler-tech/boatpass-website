@@ -364,8 +364,9 @@ test.describe('Hero photo pipeline', () => {
     await expect(page.locator('.hh-panel picture.hh-photo--day')).toHaveCount(3);
     const pic = page.locator('.hh-panel picture.hh-photo--day[data-scene="binnen"]');
     await expect(pic).toHaveClass(/is-active/);
-    await expect(pic.locator('source[media="(min-width: 1024px)"][type="image/avif"]')).toHaveCount(1);
-    await expect(pic.locator('source:not([media])[type="image/webp"]')).toHaveCount(1);
+    // Quellen je Ausschnitt; __themeMedia schaltet sie je nach Darstellung (Audit 3, E1).
+    await expect(pic.locator('source[data-scheme="light"][data-media="(min-width: 1024px)"][type="image/avif"]')).toHaveCount(1);
+    await expect(pic.locator('source[data-scheme="light"]:not([data-media])[type="image/webp"]')).toHaveCount(1);
     const img = pic.locator('img');
     await expect(img).toHaveAttribute('fetchpriority', 'high');
     await expect(img).toHaveAttribute('alt', '');
@@ -377,14 +378,14 @@ test.describe('Hero photo pipeline', () => {
     await page.goto('/');
     const dusk = page.locator('.hh-panel picture.hh-photo--dusk[data-scene="binnen"]');
     await expect(dusk).toHaveCount(1);
-    await expect(dusk.locator('img')).toHaveAttribute('loading', 'lazy');
     // Hell: Dämmerung unsichtbar und nicht geladen, Tag sichtbar.
     await expect(dusk).toBeHidden();
-    expect(await dusk.locator('img').evaluate(el => (el as HTMLImageElement).currentSrc)).toBe('');
+    expect(await dusk.locator('img').evaluate(el => (el as HTMLImageElement).currentSrc)).not.toMatch(/dusk/);
     await expect(page.locator('.hh-photo--day.is-active')).toBeVisible();
     // Dunkel (per Umschalter): Dämmerung sichtbar, Tag unsichtbar.
     await page.locator('header .site-actions .theme-choice[data-theme-set="dark"]').click();
     await expect(dusk).toBeVisible();
+    await expect.poll(() => dusk.locator('img').evaluate(el => (el as HTMLImageElement).currentSrc)).toMatch(/dusk/);
     await expect(page.locator('.hh-photo--day.is-active')).toBeHidden();
   });
 
@@ -393,7 +394,7 @@ test.describe('Hero photo pipeline', () => {
     await page.goto('/');
     // Unter 640 px füllt das 2:3-Bild das hochkante Band, rund 100vw breit.
     for (const variant of ['day', 'dusk']) {
-      await expect(page.locator(`.hh-photo--${variant}[data-scene="binnen"] source:not([media])[type="image/webp"]`)).toHaveAttribute('sizes', '(min-width: 1024px) 42vw, 100vw');
+      await expect(page.locator(`.hh-photo--${variant}[data-scene="binnen"] source[data-scheme]:not([data-media])[type="image/webp"]`)).toHaveAttribute('sizes', '(min-width: 1024px) 42vw, 100vw');
     }
     const day = page.locator('.hh-photo--day.is-active');
     expect(await day.evaluate(el => getComputedStyle(el).bottom)).toBe('0px');
@@ -491,7 +492,7 @@ test.describe('Hero licence picker', () => {
     await expect(page.locator('.hh-fact:not([hidden])')).toContainText('300 Fragen');
     await tabs.nth(1).click();
     await expect(tabs.nth(1)).toHaveAttribute('aria-selected', 'true');
-    await expect(page.locator('.hh-fact:not([hidden])')).toContainText('420 Fragen');
+    await expect(page.locator('.hh-fact:not([hidden])')).toContainText('285 Fragen');
     await expect(page.locator('.hh-shot:not([hidden])')).toHaveAttribute('data-license', 'see');
     await expect(page.locator('.hh-shot:not([hidden])')).toHaveCount(1);
     // Während der Horizont-Blende sind kurz beide Szenen aktiv; danach nur See.
@@ -510,7 +511,7 @@ test.describe('Hero licence picker', () => {
     await page.goto('/en/');
     await expect(page.getByRole('tablist')).toHaveAttribute('aria-label', 'Choose a licence');
     await page.getByRole('tab', { name: 'SBF Coastal' }).click();
-    await expect(page.locator('.hh-fact:not([hidden])')).toContainText('420 questions');
+    await expect(page.locator('.hh-fact:not([hidden])')).toContainText('285 questions');
   });
 });
 

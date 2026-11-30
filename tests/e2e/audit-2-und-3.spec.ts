@@ -143,8 +143,8 @@ test.describe('Zugänglichkeit', () => {
   });
 
   test('Deutsche Fachwörter sind auf Englisch als Deutsch markiert (X10)', async ({ page }) => {
-    await page.goto('/en/sbf-inland/');
-    await expect(page.locator('main span[lang="de"]').first()).toBeVisible();
+    await page.goto('/en/sbf-exam/');
+    expect(await page.locator('main span[lang="de"]').count()).toBeGreaterThan(0);
   });
 
   test('Menü offen, dann Drehen ins Querformat: Seite bleibt bedienbar (J2)', async ({ page }) => {

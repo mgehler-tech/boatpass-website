@@ -144,7 +144,7 @@ test.describe('Seitenkopf der Lizenzseiten', () => {
 });
 
 test.describe('App-Vergleich', () => {
-  for (const { path, own } of [{ path: '/sbf-app/', own: 'unsere App' }, { path: '/en/sbf-app/', own: 'our app' }]) {
+  for (const { path, own } of [{ path: '/sbf-app/', own: 'meine App' }, { path: '/en/sbf-app/', own: 'my app' }]) {
     test(`${path}: jede App einmal, eigene offen und markiert, Rest klappt auf`, async ({ page }) => {
       await page.setViewportSize({ width: 375, height: 812 });
       await page.goto(path);

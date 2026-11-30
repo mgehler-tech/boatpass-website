@@ -39,8 +39,9 @@ test.describe('iPhone visitors are sent to the App Store', () => {
 
     // Explicit badges keep their own store, even on iPhone.
     await page.goto('/sbf-app/');
-    await expect(page.locator('#app-landing-cta-ios')).toHaveAttribute('href', APP_STORE_URL);
-    await expect(page.locator('#app-landing-cta-play')).toHaveAttribute('href', PLAY_STORE_URL);
+    const own = page.locator('table.cmp .cmp-row', { hasText: 'meine App' });
+    await expect(own.locator('a[data-store="ios"]')).toHaveAttribute('href', APP_STORE_URL);
+    await expect(own.locator('a[data-store="play"]')).toHaveAttribute('href', PLAY_STORE_URL);
   });
 
   test('the store chooser redirects to the App Store', async ({ page }) => {

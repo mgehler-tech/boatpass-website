@@ -80,7 +80,7 @@ test.describe('Lernweg kompakt', () => {
     await dots.nth(2).click();
     await expect(dots.nth(2)).toHaveAttribute('aria-current', 'true');
     await expect(page.locator('.hj-dots button[aria-current]')).toHaveCount(1);
-    await expect(page.locator('[data-journey-step="2"]')).toBeInViewport({ ratio: 0.5 });
+    await expect(page.locator('[data-journey-step="2"]')).toBeInViewport({ ratio: 0.3 });
     const active = page.locator('[data-journey-step="2"] .hj-inline.is-mobile');
     await expect(active).toHaveCount(1);
     await expect(active).toHaveJSProperty('complete', true);

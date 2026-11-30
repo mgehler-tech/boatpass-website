@@ -122,9 +122,9 @@ test.describe('SBF Binnen vollständig', () => {
     await expect(page.locator('.pg-table table')).toHaveCount(1);
     await expect(page.locator('.pg-table thead th').first()).toHaveText('Merkmal');
     await expect(page.locator('.pg-faq .pg-faq-item')).toHaveCount(5);
-    // Erste Zeilenliste ist seit dem Design-Audit 28.11.2026 „So hilft BoatPass" (4), die Kategorien (7) folgen später.
+    // Erste Zeilenliste ist seit dem Design-Audit 28.11.2026 „So hilft BoatPass" (4), die Themen (Basisfragen + 8, verlinkt: Audit 2, U11) folgen später.
     await expect(page.locator('.pg-rows').first().locator('.pg-row')).toHaveCount(4);
-    await expect(page.locator('.pg-section', { has: page.locator('h2', { hasText: 'Lernen nach Kategorie' }) }).locator('.pg-row')).toHaveCount(7);
+    await expect(page.locator('.pg-section', { has: page.locator('h2', { hasText: 'Lernen nach Kategorie' }) }).locator('a.pg-row')).toHaveCount(9);
     // 6 statt 30: die lange Linkliste hat erschlagen, der Rest steht im Ratgeber (Design-Audit 28.11.2026).
     await expect(page.locator('.pg-section--related ul.pg-related a')).toHaveCount(6);
     await expect(page.locator('.pg-section--related ul.pg-related a').first()).toHaveAttribute('href', '/sbf-binnen-pruefungsfragen/');
@@ -167,9 +167,10 @@ test.describe('Lizenzseiten: Produktabschnitt oben, kurze Linkliste', () => {
     test(path, async ({ page }) => {
       await page.goto(path);
       const sections = page.locator('.pg-main > .pg-section');
+      // „Auf den Punkt" steht im ersten Abschnitt statt in einem eigenen (Audit 2, R6).
       await expect(sections.nth(0).locator('.pg-answer')).toHaveCount(1);
-      await expect(sections.nth(1).locator('h2.pg-h2')).toHaveText(/^(Was ist|What is)/);
-      await expect(sections.nth(2).locator('h2.pg-h2')).toHaveText(product);
+      await expect(sections.nth(0).locator('h2.pg-h2')).toHaveText(/^(Was ist|What is)/);
+      await expect(sections.nth(1).locator('h2.pg-h2')).toHaveText(product);
       const related = page.locator('.pg-section--related');
       await expect(related.locator('ul.pg-related a')).toHaveCount(6);
       await expect(related.locator(`a.pg-link[href="${blog}"]`)).toHaveCount(1);
@@ -233,14 +234,17 @@ test.describe('Führerschein-Übersicht', () => {
       // Zwei große Scheine mit Foto, drei Funkzeugnisse als Liste, kein Icon-Raster (S7).
       const cards = page.locator('a.lo-card');
       await expect(cards).toHaveCount(2);
-      await expect(cards.locator('img.pg-day')).toHaveCount(2);
+      // Je Karte ein Bild, das nur die passende Fassung lädt (Audit 3, E1).
+      await expect(cards.locator('picture.theme-picture img')).toHaveCount(2);
       await expect(page.locator('.pg-lrows a')).toHaveCount(3);
       await expect(page.locator('.pg-section--related ul.pg-related a')).toHaveCount(6);
       // Kartenfarben kommen aus den Tokens: im Dunkelmodus ist die Karte dunkel.
       await page.emulateMedia({ colorScheme: 'dark' });
       await page.reload();
       expect(await cards.first().evaluate(el => getComputedStyle(el).backgroundColor)).toBe('rgb(23, 29, 43)');
-      await expect(cards.first().locator('img.pg-dusk')).toBeVisible();
+      const photo = cards.first().locator('picture.theme-picture img');
+      await photo.scrollIntoViewIfNeeded();
+      await expect.poll(() => photo.evaluate((el: HTMLImageElement) => el.currentSrc)).toMatch(/dusk/);
     });
   }
 });
