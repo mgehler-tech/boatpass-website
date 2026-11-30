@@ -178,7 +178,6 @@ export const cities: BoatSchoolCity[] = [
     schools: [
       { name: 'Segeln macht Spaß', address: 'Rheinauhafen, Köln', website: 'https://segeln-macht-spass.de/', licenses: ['SBF Binnen', 'SBF See', 'SKS'] },
       { name: 'nautiCLUB Bootsschule', address: 'Köln-Sülz / Rodenkirchen', website: 'https://nauticlub.de/standorte/bootsfuehrerschein-koeln/', licenses: ['SBF Binnen', 'SBF See'] },
-      { name: 'Bootsführerschein NRW', address: 'Höninger Weg 115, 50969 Köln', website: 'https://www.bootsfuehrerschein-nrw.de/', licenses: ['SBF Binnen', 'SBF See'] },
     ],
     faq: [
       {
