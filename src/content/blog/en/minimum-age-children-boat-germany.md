@@ -3,7 +3,7 @@ title: "Children and Teenagers at the Helm: What Minimum Age Applies to Driving 
 seoTitle: "Minimum Age to Drive a Boat in Germany"
 description: "Rowing boat, SUP, unlicensed motor, or a boating licence: the minimum age that actually applies to children and teenagers on the water in Germany."
 date: 2026-08-06
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 8
 lang: en
@@ -13,7 +13,7 @@ faq:
   - question: "At what age can children operate a boat without a motor?"
     answer: "For muscle-powered boats like rowing boats, canoes, kayaks, or SUPs, there is no legal minimum age and no licence requirement in Germany. What matters is that children can swim and wear a properly fitted life jacket. Supervision remains the responsibility of parents or guardians."
   - question: "Can children under 16 operate a motorboat?"
-    answer: "Not on inland waterways: there, the helm of any boat with an engine must be manned by someone aged at least 16 (section 1.09 BinSchStrO), even for licence-free boats up to 15 hp (11.03 kW). On sea shipping lanes, neither the recreational boating licence regulation nor the sea shipping lanes regulation sets a minimum age for licence-free boats; responsibility lies with the parents. For the SBF with an engine, 16 applies everywhere."
+    answer: "Not on inland waterways: there, the helm of any boat with an engine must be manned by someone aged at least 16 (section 1.09 BinSchStrO), even for licence-free boats up to 15 hp (11.03 kW). Only on individually listed stretches is age 12 enough with a club membership card, if the boat is no longer than 5 m and the engine has at most 3.68 kW (5 hp). On sea shipping lanes, neither the recreational boating licence regulation nor the sea shipping lanes regulation sets a minimum age for licence-free boats; responsibility lies with the parents. For the SBF with an engine, 16 applies everywhere."
   - question: "At what age can you register for the SBF exam?"
     answer: "You can register three months before the minimum age: at 15 years 9 months for the SBF Inland and Coastal under power, and 13 years 9 months for the SBF Inland under sail. The licence is issued only at the actual minimum age; minors need a guardian's written consent."
   - question: "What is the DSV youth sailing certificate?"
@@ -43,6 +43,7 @@ Here's a quick summary of the key age thresholds by boat type:
 |---|---|
 | Rowing boat, canoe, kayak, SUP (no motor) | no fixed minimum age |
 | Motorboat up to 15 hp (licence-free), inland | 16 years |
+| Motorboat up to 5 hp and 5 m long, stretches under section 1.09 no. 5 BinSchStrO | 12 years with club membership card |
 | Motorboat up to 15 hp (licence-free), sea | no statutory minimum age |
 | SBF Inland / SBF Coastal with an engine | 16 years |
 | SBF Inland under sail | 14 years |
@@ -52,11 +53,13 @@ Here's a quick summary of the key age thresholds by boat type:
 
 Once a motor is involved, the rules get stricter. On Germany's **inland waterways**, the helm of any vessel with an engine must be manned by someone aged **at least 16** (section 1.09 BinSchStrO), regardless of whether a recreational boating licence is legally required or not.
 
-That includes the popular **15-hp rule**: motorboats with a rated output up to and including 15 hp (11.03 kW) can be operated without an official recreational boating licence, but on inland waters only from age 16 onward. You can read more about this rule and its exceptions (Lake Constance, regional special zones) in our article [boating without a licence](/en/blog/boating-without-license-15-hp/). So on inland waters a twelve- or fourteen-year-old is not allowed to independently operate even a small, licence-free motorboat, no matter how weak the engine is.
+There is one exception on the stretches individually listed in section 1.09 no. 5 BinSchStrO (including parts of the Aller, Lahn, Fulda, Werra, Weser, Saale and Peene): age **12** is enough there if the boat is no longer than 5 m, the engine has at most 3.68 kW (5 hp) and the helmsperson carries the membership card of a club belonging to a recognised national water sports federation.
+
+That includes the popular **15-hp rule**: motorboats with a rated output up to and including 15 hp (11.03 kW) can be operated without an official recreational boating licence, but on inland waters, apart from this exception, only from age 16 onward. You can read more about this rule and its exceptions (Lake Constance, regional special zones) in our article [boating without a licence](/en/blog/boating-without-license-15-hp/). So outside the listed stretches, a twelve- or fourteen-year-old is not allowed to independently operate even a small, licence-free motorboat on inland waters.
 
 ### At Sea: No Statutory Minimum Age for Licence-Free Boats
 
-On Germany's **Seeschifffahrtsstraßen**, the federal shipping lanes in coastal waters, things are different: neither the recreational boating licence regulation (SpFV) nor the sea shipping lanes regulation (SeeSchStrO) sets a minimum age for licence-free boats up to 11.03 kW (15 hp). A special rule for engines up to 3.68 kW (roughly 5 hp) that is still often quoted comes from older law and is no longer part of the SpFV in force since 2017.
+On Germany's **Seeschifffahrtsstraßen**, the federal shipping lanes in coastal waters, things are different: neither the recreational boating licence regulation (SpFV) nor the sea shipping lanes regulation (SeeSchStrO) sets a minimum age for licence-free boats up to 11.03 kW (15 hp). The exception for engines up to 3.68 kW (5 hp) only concerns inland waterways.
 
 That doesn't mean children should head out alone. Parents keep their duty of supervision, rental companies usually set their own age limits, and anyone entering inland waters from the coast is subject to the 16-year rule again there.
 
@@ -92,7 +95,7 @@ How closely supervision needs to be handled always depends on the child's age, e
 
 ## Kids at the Helm on a Charter Boat
 
-A common scenario in practice: the family is out on a chartered boat, one parent holds the SBF, and the child gets to steer for a while under supervision. That's generally fine, and a big motivational boost for many kids, but it doesn't change the legal responsibility: the person registered as skipper and holding the recreational boating licence remains the **responsible operator** at all times. They must be able to step in the moment a situation gets too demanding, and they carry the responsibility in an emergency, even if the child happened to be at the helm. For more on weighing whether owning a boat or chartering fits your family better, see our article on [owning versus chartering a boat](/en/blog/own-boat-or-charter-boat-sbf/).
+A common scenario in practice: the family is out on a chartered boat, one parent holds the SBF, and the child would like to steer for a while under supervision. On inland waterways that is only possible from age 16, because the helm of a motorboat must always be manned by someone aged at least 16 there (section 1.09 BinSchStrO, see the exception above). On sea shipping lanes there is no such age limit. It doesn't change the legal responsibility: the person registered as skipper and holding the recreational boating licence remains the **responsible operator** at all times. They must be able to step in the moment a situation gets too demanding, and they carry the responsibility in an emergency, even if the child happened to be at the helm. For more on weighing whether owning a boat or chartering fits your family better, see our article on [owning versus chartering a boat](/en/blog/own-boat-or-charter-boat-sbf/).
 
 ## Practical Tips for a Safe Start
 

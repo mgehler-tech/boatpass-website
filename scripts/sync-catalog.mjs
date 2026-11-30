@@ -118,6 +118,33 @@ function teaser(text) {
   return { text: out, cut: out.length < t.length };
 }
 
+/**
+ * Anrisse, bei denen der erste Satz der App-Erklärung allein in die Irre führt
+ * oder die richtige Antwort nicht stützt (Faktencheck 30.11.2026).
+ */
+const TEASER_OVERRIDES = {
+  'binnen:224': {
+    de: "Außerhalb der mit Zeichen E.22 freigegebenen Flächen ist Wassermotorradfahren verboten, außer bei Touren- und Wanderfahrten mit klar erkennbarem Geradeauskurs und auf dem kürzesten Weg zur Fläche.",
+    en: "Outside the areas designated by sign E.22, riding a personal watercraft is prohibited, except for touring trips on a clearly recognisable straight course and the shortest route to a designated area.",
+  },
+  'see:74': {
+    de: "Auf den Seeschifffahrtsstraßen gelten die KVR mit. Enthält die SeeSchStrO eine abweichende Regel, ist aber diese anzuwenden.",
+    en: "The COLREGs apply on the German maritime waterways as well. Where the SeeSchStrO provides a different rule, however, that rule applies.",
+  },
+  'see:85': {
+    de: "Die Anforderungen stehen in den Kollisionsverhütungsregeln (KVR), ergänzend in der Seeschifffahrtsstraßen-Ordnung (SeeSchStrO) und in der Schifffahrtsordnung Emsmündung (EmsSchO).",
+    en: "The requirements are laid down in the COLREGs, supplemented by the Maritime Waterways Regulations (SeeSchStrO) and the Ems Estuary Traffic Regulations (EmsSchO).",
+  },
+  'see:94': {
+    de: "Drei Topplichter senkrecht übereinander zeigen einen Schleppverband von mehr als 200 Metern an, Rot-Weiß-Rot zusätzlich, dass er manövrierbehindert ist.",
+    en: "Three masthead lights in a vertical line indicate a tow of more than 200 metres; red-white-red additionally shows that it is restricted in its ability to manoeuvre.",
+  },
+  'see:222': {
+    de: "Das Funkelfeuer (Q; englisch „quick“) zeigt schnell aufeinanderfolgende Lichtblitze: 50 bis 60 pro Minute.",
+    en: "A quick flashing light (Q, from 'Quick') flashes rapidly: between 50 and 60 times per minute.",
+  },
+};
+
 const usedImages = new Map(); // Ziel → Quelle
 
 function mapQuestion(raw, catalog, imgFolder, imgList) {
@@ -146,6 +173,8 @@ function mapQuestion(raw, catalog, imgFolder, imgList) {
     img: images,
   };
   if (!q.x.de || !q.x.en) throw new Error(`${catalog}:${raw.number}: Erklärung fehlt`);
+  const override = TEASER_OVERRIDES[`${catalog}:${raw.number}`];
+  if (override) q.x = { ...override };
   applyOfficial(`${catalog}:${raw.number}`, q);
   return q;
 }

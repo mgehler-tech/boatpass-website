@@ -3,7 +3,7 @@ title: "Die wichtigsten Knoten für den Sportbootführerschein – Schritt für 
 seoTitle: "Die wichtigsten Knoten für den SBF"
 description: "Welche Knoten du für die SBF-Praxisprüfung beherrschen musst, wofür du sie brauchst und wie du sie übst. Alle prüfungsrelevanten Knoten erklärt."
 date: 2026-05-21
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -60,7 +60,7 @@ Der Prüfer sagt dir den Knoten an – du knüpfst ihn und nennst den Verwendung
 
 ### 1. Achtknoten
 
-Der Achtknoten ist ein **Stopperknoten**. Er verhindert, dass eine Leine durch einen Block oder eine Öse rutscht. Er ist schnell geknüpft und lässt sich auch unter Last wieder lösen.
+Der Achtknoten ist ein **Stopperknoten**. Er verhindert, dass eine Leine durch einen Block oder eine Öse rutscht. Er ist schnell geknüpft und lässt sich auch nach starker Belastung wieder lösen, sobald die Leine entlastet ist.
 
 **Verwendung:** als Endknoten am Tampen, damit eine Leine nicht ausrauscht.
 

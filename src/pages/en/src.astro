@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: 'SRC or UBI – which radio certificate do I need?',
-    a: 'The SRC is the VHF marine radio certificate with DSC for the coastal area (sea area A1), while the UBI covers VHF radio on inland waterways. The two are not mutually creditable. Anyone who wants to radio on the high seas beyond VHF range needs the more extensive LRC.',
+    a: 'The SRC is the VHF marine radio certificate with DSC for the coastal area (sea area A1), while the UBI covers VHF radio on inland waterways. Neither replaces the other. SRC holders, however, only take a shortened supplementary exam for the UBI. If you start with the UBI, plan for the full SRC exam. Anyone who wants to radio on the high seas beyond VHF range needs the more extensive LRC.',
   },
   {
     q: 'From what age can I take the SRC and how long is it valid?',
@@ -105,11 +105,13 @@ const definedTermSchema = {
 };
 
 const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Operating procedures', desc: 'Call handling, priorities & speaking procedures', count: 48, icon: 'microphone' },
-  { name: 'DSC procedures', desc: 'Digital Selective Calling, distress DSC & reception', count: 38, icon: 'wifi' },
-  { name: 'Distress & safety traffic', desc: 'Mayday, Pan-Pan, Sécurité & coordination', count: 34, icon: 'shield' },
-  { name: 'Radio regulations', desc: 'ITU regulations, frequencies & certification', count: 30, icon: 'scale' },
-  { name: 'Equipment & technology', desc: 'Setup, operation & maintenance of VHF devices', count: 30, icon: 'satellite' },
+  { name: 'Maritime mobile service & GMDSS', desc: 'Basics, sea areas, certificates & regulations', count: 23, icon: 'scale' },
+  { name: 'Radio equipment & ship stations', desc: 'Equipment, antennas, power supply & identifiers', count: 29, icon: 'satellite' },
+  { name: 'Digital Selective Calling (DSC)', desc: 'MMSI, DSC alerts & reception', count: 16, icon: 'wifi' },
+  { name: 'VHF radiotelephony', desc: 'Channels, range & radio practice', count: 16, icon: 'microphone' },
+  { name: 'Operating procedures & priorities', desc: 'Distress, urgency, safety & routine traffic', count: 31, icon: 'shield' },
+  { name: 'NAVTEX & warnings', desc: 'Navigational and meteorological warnings', count: 9, icon: 'cloud' },
+  { name: 'Search and rescue (SAR)', desc: 'SAR, emergency beacon (EPIRB) & SART', count: 56, icon: 'lifebuoy' },
 ];
 
 ---
@@ -243,8 +245,8 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
           <p class="pg-card-sub">VHF radio inland</p>
           <ul class="pg-checklist">
             <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Inland radio (rivers, canals)</li>
-            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />AIS inland navigation</li>
-            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />Not valid for marine radio</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />ATIS identification</li>
+            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />No GMDSS, marine radio only on federal waterways of zones 1 and 2</li>
           </ul>
         </div>
         <div class="pg-card">
@@ -258,7 +260,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
       </div>
       <p class="pg-note pg-note--after">
-        For the vast majority of coastal areas the <strong>SRC</strong> is the right certificate. Anyone who wants to use radio on the high seas needs the <a href="/en/lrc/" class="pg-inline-link">LRC</a>; for inland waters the <a href="/en/ubi/" class="pg-inline-link">UBI</a> is responsible. SRC and UBI are not mutually creditable.
+        For the vast majority of coastal areas the <strong>SRC</strong> is the right certificate. Anyone who wants to use radio on the high seas needs the <a href="/en/lrc/" class="pg-inline-link">LRC</a>; for inland waters the <a href="/en/ubi/" class="pg-inline-link">UBI</a> is responsible. SRC and UBI do not replace each other. With the SRC, however, a supplementary exam is enough for the UBI, so it pays to take the SRC first.
       </p>
     </section>
 

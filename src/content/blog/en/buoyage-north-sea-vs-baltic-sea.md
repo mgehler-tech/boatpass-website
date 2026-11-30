@@ -3,7 +3,7 @@ title: "Buoyage Direction: North Sea vs. Baltic Sea Differences"
 seoTitle: "Buoyage: North Sea vs. Baltic Sea (SBF Coastal)"
 description: "Why the direction of buoyage works differently in the North Sea than in the Baltic, and how to read it on the chart. Explained for the SBF See exam."
 date: 2026-07-10
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 8
 lang: en
@@ -44,7 +44,9 @@ For individual harbour approaches and river mouths on the Baltic, the direction 
 
 ## When the Direction Isn't Obvious: The Chart Decides
 
-For exactly these ambiguous cases, whether in the Baltic, in canals, or anywhere else without an obvious natural direction, the responsible authority fixes the direction of buoyage and marks it on the official nautical chart with a dedicated **arrow symbol**. This symbol tells you directly which way the buoyage is "intended" to run, regardless of which way you're actually sailing.
+For channels that connect two parts of the sea, or two bodies of water separated by shoals, the German maritime traffic regulations have a rule of their own (section 2(1) no. 2 SeeSchStrO): the starboard side is the side a vessel leaves to starboard when coming **from a westerly direction**, that is from north (inclusive) through west to south (exclusive). If the channel is strongly curved, the northernmost entrance counts.
+
+For the remaining ambiguous cases, whether in the Baltic, in canals, or anywhere else without an obvious natural direction, the responsible authority fixes the direction of buoyage and marks it on the official nautical chart with a dedicated **arrow symbol**. This symbol tells you directly which way the buoyage is "intended" to run, regardless of which way you're actually sailing.
 
 In practice, this means: while you can usually trust your instinct for "from seaward" in clear-cut North Sea channels, you should actively check the chart for how the direction of buoyage is defined in potentially ambiguous Baltic channels. How to read a nautical chart in general is covered in detail in the article [How to Read a Nautical Chart](/en/blog/how-to-read-a-nautical-chart/).
 

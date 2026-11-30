@@ -3,7 +3,7 @@ title: "Using Currents and Tides Practically – Trip Planning Basics"
 seoTitle: "Currents & Tides in Boat Trip Planning"
 description: "How to factor currents and tides into your trip planning: timing your departure well, using local knowledge, and avoiding common beginner mistakes."
 date: 2026-07-24
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 9
 lang: en
@@ -100,7 +100,7 @@ Making these steps a habit noticeably increases your safety and peace of mind, e
 
 ## How this comes up in the exam
 
-The theory part of the [SBF See](/en/sbf-coastal/) (the coastal licence) covers the basic concepts around [tides, current, and their effect on navigation](/en/sbf-coastal-exam-questions/charts-navigation-tides/), often in connection with the [navigation task](/en/blog/sbf-coastal-navigation-tasks-explained/). While practical trip planning goes beyond the pure exam syllabus, a solid grasp of how these factors interact helps you answer the related questions in the official ELWIS question catalogue with confidence. In the BoatPass app you can practice the questions on tides and current specifically and immediately see where any gaps in your knowledge remain.
+The theory part of the [SBF See](/en/sbf-coastal/) (the coastal licence) covers the basic concepts around [tides, current, and their effect on navigation](/en/sbf-coastal-exam-questions/charts-navigation-tides/). Tides and current do not appear in the [navigation task](/en/blog/sbf-coastal-navigation-tasks-explained/), however. While practical trip planning goes beyond the pure exam syllabus, a solid grasp of how these factors interact helps you answer the related questions in the official ELWIS question catalogue with confidence. In the BoatPass app you can practice the questions on tides and current specifically and immediately see where any gaps in your knowledge remain.
 
 ## Conclusion
 

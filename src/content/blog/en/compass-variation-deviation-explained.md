@@ -3,7 +3,7 @@ title: "Magnetic Compass, Variation and Deviation Explained Simply"
 seoTitle: "Compass Variation & Deviation Explained"
 description: "Why doesn't a boat compass point exactly north? Variation and deviation explained: causes, compass rose and deviation table for the SBF Coastal exam."
 date: 2026-07-04
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 8
 lang: en
@@ -38,7 +38,7 @@ To understand variation and deviation, it helps to clearly separate three differ
 - **Magnetic north:** the direction in which the Earth's magnetic north pole actually lies. German: missweisend Nord (mwN).
 - **Compass north:** the direction your on-board compass actually shows once the disturbances caused by your own vessel are included. German: Kompass Nord (KN).
 
-The difference between true north and magnetic north is called **variation**, and the difference between magnetic north and compass north is called **deviation**. Both angles are given in degrees, with the suffix **east (E)** or **west (W)**, depending on which side of true north the respective direction falls.
+The difference between true north and magnetic north is called **variation**, and the difference between magnetic north and compass north is called **deviation**. Both angles are given in degrees, with the suffix **east (E)** or **west (W)**. For variation, what counts is on which side of true north magnetic north lies; for deviation, on which side of magnetic north compass north lies.
 
 ## Variation: the geographic and magnetic poles do not coincide
 
@@ -62,7 +62,7 @@ Besides variation, there is a second, vessel-specific source of error: **deviati
 
 - **Ferromagnetic components** such as the engine, tools, the anchor or anchor chain near the compass.
 - **Electrical and electronic equipment**, such as radios, speakers or current-carrying cables, which generate their own magnetic field.
-- The vessel's **own induced magnetism**, particularly on steel or aluminium hulls.
+- The vessel's **own induced magnetism**, particularly on steel hulls. Aluminium and fibreglass cannot be magnetized; there, only iron parts and electrical equipment cause interference.
 
 Unlike variation, deviation is **not location-dependent but vessel- and heading-dependent**: it is different for every boat and additionally changes with the heading being steered, because the disturbing components rotate relative to the compass and the Earth's field as the boat turns.
 

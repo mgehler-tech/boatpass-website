@@ -3,7 +3,7 @@ title: "Betonnung Nord- vs. Ostsee: Unterschiede im Lateralsystem"
 seoTitle: "Betonnung Nordsee vs. Ostsee: Unterschiede"
 description: "Warum die Betonnung in Nordsee und Ostsee unterschiedlich funktioniert und wie du sie sicher in der Seekarte erkennst. Für die SBF-See-Prüfung erklärt."
 date: 2026-07-10
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 8
 lang: de
@@ -44,7 +44,9 @@ Für einzelne Hafenzufahrten und Flussmündungen an der Ostsee ist die Richtung 
 
 ## Wenn die Richtung nicht eindeutig ist: die Seekarte entscheidet
 
-Für genau diese Zweifelsfälle, ob in der Ostsee, in Kanälen oder an anderen Stellen ohne eindeutige natürliche Richtung, legt die zuständige Behörde die Richtung der Betonnung verbindlich fest und kennzeichnet sie in der amtlichen Seekarte mit einem eigenen **Pfeilsymbol**. Dieses Symbol zeigt dir direkt an, in welche Richtung die Betonnung „gedacht" ist, unabhängig davon, in welche Richtung du tatsächlich fährst.
+Für Fahrwasser, die zwei Meeresteile oder zwei durch Gründe getrennte Wasserflächen verbinden, hat die Seeschifffahrtsstraßen-Ordnung eine eigene Regel (§ 2 Abs. 1 Nr. 2): Steuerbordseite ist die Seite, die ein Fahrzeug an Steuerbord lässt, wenn es **aus westlicher Richtung** kommt, also aus Nord (einschließlich) über West bis Süd (ausschließlich). Ist das Fahrwasser stark gekrümmt, zählt die am weitesten nördlich liegende Einfahrt.
+
+Für die verbleibenden Zweifelsfälle, ob in der Ostsee, in Kanälen oder an anderen Stellen ohne eindeutige natürliche Richtung, legt die zuständige Behörde die Richtung der Betonnung verbindlich fest und kennzeichnet sie in der amtlichen Seekarte mit einem eigenen **Pfeilsymbol**. Dieses Symbol zeigt dir direkt an, in welche Richtung die Betonnung „gedacht" ist, unabhängig davon, in welche Richtung du tatsächlich fährst.
 
 Für die Praxis heißt das: Verlässt du dich in eindeutigen Nordsee-Fahrwassern meist zu Recht auf dein Gefühl für „von See kommend", solltest du an Ostsee-Fahrwassern mit möglicher Mehrdeutigkeit aktiv in der Seekarte nachsehen, wie die Richtung der Betonnung dort definiert ist. Wie du eine Seekarte grundsätzlich liest, erklärt der Beitrag [Seekarte lesen lernen](/blog/seekarte-lesen-lernen/) im Detail.
 

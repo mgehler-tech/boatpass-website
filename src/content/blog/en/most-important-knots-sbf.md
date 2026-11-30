@@ -3,7 +3,7 @@ title: "The Most Important Knots for the German Boating Licence – Step by Step
 seoTitle: "The Most Important Knots for the SBF"
 description: "Which knots you must master for the SBF practical exam, what each one is used for and how to practice them. All exam-relevant knots explained."
 date: 2026-05-21
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 8
 lang: en
@@ -60,7 +60,7 @@ The examiner names the knot – you tie it and state its purpose. Speed is secon
 
 ### 1. Figure-Eight Knot
 
-The figure-eight is a **stopper knot**. It prevents a line from slipping through a block or eye. It's quick to tie and can be undone even under load.
+The figure-eight is a **stopper knot**. It prevents a line from slipping through a block or eye. It's quick to tie and can be undone even after heavy loading, once the line is slack.
 
 **Use:** as an end knot on a line so it doesn't run out.
 

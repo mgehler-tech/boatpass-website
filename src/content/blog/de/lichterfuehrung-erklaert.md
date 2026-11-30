@@ -3,7 +3,7 @@ title: "Lichterführung erklärt – welche Lichter führt ein Boot nachts?"
 seoTitle: "Lichterführung: Bootslichter nachts"
 description: "Topplicht, Seitenlichter, Hecklicht: Wie erkennst du nachts, was für ein Fahrzeug vor dir liegt? Die Lichterführung für den SBF See mit Merksätzen."
 date: 2026-05-26
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 9
 lang: de
@@ -27,7 +27,7 @@ faq:
   - question: "Welche Lichter führt ein Maschinenfahrzeug in Fahrt?"
     answer: "Ein Maschinenfahrzeug in Fahrt führt Topplicht (weiß, vorn), Seitenlichter (grün Steuerbord, rot Backbord) und Hecklicht (weiß, achtern). Kleine Fahrzeuge unter 12 m dürfen Topplicht und Hecklicht zu einem weißen Rundumlicht zusammenfassen."
   - question: "Woran erkennt man nachts ein Segelboot?"
-    answer: "Ein Segelboot unter Segeln führt Seitenlichter und Hecklicht, aber kein Topplicht. Das fehlende Topplicht ist das entscheidende Unterscheidungsmerkmal zum Maschinenfahrzeug."
+    answer: "Ein Segelboot unter Segeln führt Seitenlichter und Hecklicht, aber kein Topplicht. Das fehlende Topplicht ist das wichtigste Unterscheidungsmerkmal zum Maschinenfahrzeug."
   - question: "Was bedeutet \"Rot über Rot – das Schiff ist tot\"?"
     answer: "Zwei rote Rundumlichter übereinander zeigen an, dass ein Fahrzeug manövrierunfähig ist, zum Beispiel bei Maschinenausfall. Der Merkspruch hilft, sich diese Lichterkombination einzuprägen."
   - question: "Wie erkennst du nachts, ob ein Boot auf dich zukommt oder wegfährt?"
@@ -81,7 +81,7 @@ Ein Segelfahrzeug unter Segeln (ohne Motor) führt:
 - **Hecklicht** (weiß)
 - **Kein Topplicht!**
 
-Das fehlende Topplicht ist das entscheidende Merkmal: Wer nachts Seitenlichter, aber **kein** Topplicht sieht, hat ein Segelboot vor sich. Optional darf ein Segler zusätzlich zwei Rundumlichter im Topp führen: **rot über grün**.
+Das fehlende Topplicht ist das entscheidende Merkmal: Wer nachts Seitenlichter, aber **kein** Topplicht sieht, hat meist ein Segelboot vor sich. Auch geschleppte Fahrzeuge und manövrierunfähige Fahrzeuge mit Fahrt durchs Wasser zeigen Seitenlichter ohne Topplicht; Letztere führen zusätzlich zwei rote Rundumlichter. Optional darf ein Segler zusätzlich zwei Rundumlichter im Topp führen: **rot über grün**.
 
 **Wichtig:** Sobald ein Segelboot **den Motor zuschaltet**, gilt es als Maschinenfahrzeug und muss das **Topplicht** setzen (tagsüber den schwarzen Kegel, Spitze nach unten).
 
@@ -97,7 +97,7 @@ Bestimmte Fahrzeuge führen zusätzliche **Rundumlichter**, an denen du ihren Zu
 - <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="r"></i></span>**Rot über Rot – das Schiff ist tot:** zwei rote Rundumlichter übereinander = **manövrierunfähig** (z. B. Maschinenausfall).
 - <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="w"></i><i class="r"></i></span>**Rot – Weiß – Rot:** drei Rundumlichter (rot-weiß-rot senkrecht) = **manövrierbehindert** (z. B. beim Schleppen, Baggern). Ein Schleppverband führt daneben eigene Zusatzlichter am Schlepper und ggf. am Anhang – Details dazu im Beitrag [Schleppverband und besondere Fahrzeuge erkennen](/blog/schleppverband-besondere-fahrzeuge-erkennen/).
 - <span class="ar-lights" aria-hidden="true"><i class="g"></i><i class="w"></i></span>**Grün über Weiß – Fischer bei der Arbeit:** Schleppnetzfischer (Trawler).
-- <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="w"></i></span>**Rot über Weiß – Fischer ohne Netz:** Fischereifahrzeug, das nicht mit Schleppnetz fischt (KVR Regel 26c).
+- <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="w"></i></span>**Rot über Weiß – Fischer ohne Schleppnetz:** Fischereifahrzeug, das nicht trawlt, zum Beispiel ein Treibnetzfischer (KVR Regel 26c).
 - <span class="ar-lights" aria-hidden="true"><i class="w"></i><i class="r"></i></span>**Weiß über Rot – Lotse heut Nacht:** Lotsenfahrzeug (KVR Regel 29a).
 
 Welches dieser Fahrzeuge bei einer Begegnung Vorrang hat und wer ausweichen muss, ergibt sich aus den [Ausweichregeln auf dem Wasser](/blog/ausweichregeln-vorfahrt-wasser/).

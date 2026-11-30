@@ -3,7 +3,7 @@ title: "Wellenschlag und Sog: Rücksicht und Haftung auf dem Wasser"
 seoTitle: "Wellenschlag und Sog: Haftung beim Boot"
 description: "Wellenschlag und Sog vom eigenen Boot: Welche Schäden sie anrichten, was die Regeln verlangen und wer haftet. Rücksicht gegenüber anderen Wassernutzern."
 date: 2026-09-17
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 6
 lang: de
@@ -45,6 +45,8 @@ Die Vorschrift nennt Situationen, in denen besondere Vorsicht gilt, unter andere
 - in der Nähe eines Fahrzeugs, das auf einer **üblichen Liegestelle** stillliegt,
 - in der Nähe einer **nicht frei fahrenden Fähre**,
 - auf Strecken, die durch entsprechende **Schifffahrtszeichen** gekennzeichnet sind.
+
+Eine Einschränkung nennt § 6.20 Nr. 2: Gegenüber **Kleinfahrzeugen** gilt die ausdrückliche Pflicht zur Geschwindigkeitsminderung bei festgemachten, ladenden oder stillliegenden Fahrzeugen nicht. Die allgemeine Sorgfaltspflicht (§ 1.04) und das Verbot, Schäden durch Wellenschlag zu verursachen, gelten aber auch ihnen gegenüber.
 
 Kurz gesagt: Wo Schaden droht, musst du **so früh vom Gas**, dass deine Welle beim Erreichen des Hindernisses schon klein genug ist. Zu spätes Abbremsen hilft nicht, weil die bereits erzeugte Welle weiterläuft. Wo die Geschwindigkeit genau zu vermindern ist, kannst du mit den [Prüfungsfragen zu Ausweichregeln und Begegnen im SBF Binnen](/sbf-binnen-pruefungsfragen/ausweichregeln-und-begegnen/) üben.
 

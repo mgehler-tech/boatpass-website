@@ -30,7 +30,7 @@ const breadcrumbSchema = {
 const faqs = [
   {
     q: 'Wo gilt der SBF See?',
-    a: 'Der SBF See berechtigt zur Fahrt auf den Seeschifffahrtsstraßen – den Küstengewässern von Nord- und Ostsee bis drei Seemeilen vor der Festlandküste, den Fahrwassern innerhalb der Zwölf-Seemeilen-Zone sowie den seewärtigen Mündungsbereichen von Ems, Weser, Elbe, Trave und Warnow und dem Nord-Ostsee-Kanal. Anders als beim SBF Binnen gibt es keine Begrenzung der Bootslänge.',
+    a: 'Der SBF See berechtigt zur Fahrt auf den Seeschifffahrtsstraßen – den Küstengewässern von Nord- und Ostsee bis drei Seemeilen seewärts der Basislinie, den Fahrwassern innerhalb der Zwölf-Seemeilen-Zone sowie den seewärtigen Mündungsbereichen von Ems, Weser, Elbe, Trave und Warnow und dem Nord-Ostsee-Kanal. Anders als beim SBF Binnen gibt es keine Begrenzung der Bootslänge.',
   },
   {
     q: 'Wie läuft die SBF-See-Theorieprüfung ab?',
@@ -46,7 +46,7 @@ const faqs = [
   },
   {
     q: 'Lohnt sich die Kombination mit dem SBF Binnen?',
-    a: 'Ja. Wer Binnen und See zusammen in einer kombinierten Prüfung ablegt, zahlt mit rund 178,61 € deutlich weniger als für zwei Einzelprüfungen (130,78 € + 148,38 €). Viele Basisfragen sind identisch, sodass sich der Lernaufwand für beide Scheine stark überschneidet.',
+    a: 'Ja. Wer Binnen und See zusammen in einer kombinierten Prüfung ablegt, zahlt mit rund 178,61 € deutlich weniger als für zwei Einzelprüfungen (130,78 € + 148,38 €). Alle 72 Basisfragen sind identisch, sodass sich der Lernaufwand für beide Scheine stark überschneidet.',
   },
 ];
 
@@ -109,7 +109,7 @@ const courseSchema = {
 // Direktvergleich Binnen vs. See als Entscheidungshilfe
 const compare = [
   { label: 'Revier', binnen: 'Flüsse, Kanäle & Binnenseen', see: 'Küstengewässer Nord- & Ostsee' },
-  { label: 'Pflicht ab', binnen: '11,03 kW (15 PS)', see: '11,03 kW (15 PS)' },
+  { label: 'Pflicht', binnen: 'über 11,03 kW (15 PS)', see: 'über 11,03 kW (15 PS)' },
   { label: 'Bootslänge', binnen: 'unter Motor max. 20 m', see: 'keine Begrenzung' },
   { label: 'Theorieprüfung', binnen: '30 Fragen · 45 Min', see: '30 Fragen + Navigation · 60 Min' },
   { label: 'Navigationsaufgabe', binnen: '–', see: 'ja (Kartenaufgabe)' },
@@ -118,13 +118,13 @@ const compare = [
 ];
 
 const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Schifffahrtsrecht', desc: 'Vorfahrtregeln, Lichterführung & Kollisionsverhütungsregeln', count: 130, icon: 'scale' },
-  { name: 'Navigation & Seekarte', desc: 'Kartenarbeit, Kurse, Gezeiten & Strom', count: 72, icon: 'compass' },
-  { name: 'Sicherheit', desc: 'Rettungsausrüstung, Notsignale & Sicherheitsverhalten', count: 40, icon: 'shield' },
-  { name: 'Signale & Zeichen', desc: 'Schall-, Sicht- und Seezeichen', count: 28, icon: 'bell' },
-  { name: 'Wetterkunde', desc: 'Wind, Wetter, Gezeitentafel & Vorhersage', count: 10, icon: 'cloud' },
-  { name: 'Allgemein', desc: 'Allgemeine Grundlagen & Seemannschaft', count: 5, icon: 'document' },
-  { name: 'Navigationsaufgaben', desc: '15 Kartenaufgaben à 9 Fragen: Kurse, Peilung, Standort & Besteckversetzung', count: 135, icon: 'target' },
+  { name: 'Schifffahrtsrecht', desc: 'Vorschriften, Pflichten & Verhalten an Bord', count: 86, icon: 'scale' },
+  { name: 'Seemannschaft & Navigation', desc: 'Betonnung, Leuchtfeuer, Seekarte, Kompass & Gezeiten', count: 61, icon: 'compass' },
+  { name: 'Sicherheit', desc: 'Rettungsausrüstung, Notsignale & Sicherheitsverhalten', count: 43, icon: 'shield' },
+  { name: 'Signale & Zeichen', desc: 'Lichter, Signalkörper, Schallsignale & Ausweichregeln', count: 82, icon: 'bell' },
+  { name: 'Wetterkunde', desc: 'Wind, Wetter & Vorhersage', count: 10, icon: 'cloud' },
+  { name: 'Allgemein', desc: 'Allgemeine Grundlagen', count: 3, icon: 'document' },
+  { name: 'Navigationsaufgaben', desc: '15 Kartenaufgaben à 9 Fragen: Kurse, Peilung, Standort & Distanz', count: 135, icon: 'target' },
 ];
 ---
 
@@ -219,7 +219,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Ablauf: von der Anmeldung bis zur Praxis</h2>
       <p class="pg-p">
-        Du meldest dich bei einem anerkannten Prüfungsausschuss (z. B. DMYV) an. Zuerst legst du die Theorieprüfung inkl. Navigationsaufgabe ab, danach folgt die <strong>praktische Prüfung</strong> auf dem Wasser.
+        Du meldest dich bei einem anerkannten Prüfungsausschuss von DMYV oder DSV an. Zuerst legst du die Theorieprüfung inkl. Navigationsaufgabe ab, danach folgt die <strong>praktische Prüfung</strong> auf dem Wasser.
       </p>
       <p class="pg-p">
         Der SBF See beinhaltet eine <strong>Navigationsaufgabe</strong> – das ist der anspruchsvollste Teil der Prüfung. Wie du jeden Aufgabentyp löst, zeigt die Übersicht <a href="/sbf-see-navigationsaufgaben/" class="pg-inline-link">SBF See Navigationsaufgaben Schritt für Schritt</a>.
@@ -271,7 +271,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Wo darf ich mit dem SBF See fahren?</h2>
       <p class="pg-p">
-        Der SBF See gilt auf den <strong>Seeschifffahrtsstraßen</strong>: den Küstengewässern von Nord- und Ostsee bis drei Seemeilen vor der Festlandküste, den Fahrwassern innerhalb der Zwölf-Seemeilen-Zone sowie den seewärtigen Mündungen von Ems, Weser, Elbe, Trave und Warnow und dem Nord-Ostsee-Kanal. Eine Begrenzung der Bootslänge gibt es – anders als beim SBF Binnen – nicht.
+        Der SBF See gilt auf den <strong>Seeschifffahrtsstraßen</strong>: den Küstengewässern von Nord- und Ostsee bis drei Seemeilen seewärts der Basislinie, den Fahrwassern innerhalb der Zwölf-Seemeilen-Zone sowie den seewärtigen Mündungen von Ems, Weser, Elbe, Trave und Warnow und dem Nord-Ostsee-Kanal. Eine Begrenzung der Bootslänge gibt es – anders als beim SBF Binnen – nicht.
       </p>
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
@@ -313,7 +313,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         Der offizielle ELWIS-Fragenkatalog umfasst 285 Fragen und 15 Navigationsaufgaben. In der App übst du daraus {categories.reduce((s, c) => s + c.count, 0)} Fragen in {categories.length} Themengebieten, weil jede Navigationsaufgabe aus 9 Teilfragen besteht – übe gezielt nach Schwachstellen.
       </p>
       <p class="pg-note pg-note--sm">
-        Quelle: amtlicher Fragenkatalog (DSV/DMYV) auf <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
+        Quelle: amtlicher Fragenkatalog des Bundesverkehrsministeriums auf <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
       </p>
       <div class="pg-rows">
         {categories.map(c => (

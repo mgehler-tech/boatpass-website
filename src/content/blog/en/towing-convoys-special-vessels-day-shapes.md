@@ -3,7 +3,7 @@ title: "Towing Convoys and Special Vessels – Recognizing Day Shapes"
 seoTitle: "Towing Convoys & Day Shapes Explained"
 description: "Pushed and towed convoys, fishing vessels, and special craft: balls, cones, diamonds, and cylinders as day shapes explained simply for the SBF exam."
 date: 2026-07-21
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 8
 lang: en
@@ -23,11 +23,11 @@ howTo:
       text: "Work out who has priority under the right-of-way rules and how much clearance is needed."
 faq:
   - question: "What are day shapes and what are they used for?"
-    answer: "Day shapes are simple black forms such as balls, cones, cylinders, and diamonds, hoisted on the mast or stay during daylight. They show what kind of vessel is ahead when navigation lights are not visible."
+    answer: "Day shapes are forms such as balls, cones, cylinders, and diamonds, hoisted on the mast or stay during daylight. Under the collision regulations they are black; on Germany's inland waterways a towed convoy shows yellow signals. They show what kind of vessel is ahead when navigation lights are not visible."
   - question: "What is the difference between pushed and towed convoys in terms of day shapes?"
     answer: "A rigidly coupled pushed convoy is treated under the collision regulations as a single vessel and therefore shows only one set of lights or day shapes. A towed convoy, by contrast, consists of two separately recognizable units, each showing its own day shapes."
   - question: "When must a tow show an additional diamond shape?"
-    answer: "If the length of the tow, measured from the stern of the towing vessel to the end of the last vessel towed, exceeds 200 meters, both the towing vessel and the vessel being towed must exhibit a diamond shape. A partially submerged, inconspicuous object being towed also carries a diamond at its after end."
+    answer: "At sea: if the length of the tow, measured from the stern of the towing vessel to the end of the last vessel towed, exceeds 200 meters, both the towing vessel and the vessel being towed must exhibit a diamond shape. A partially submerged, inconspicuous object being towed also carries a diamond at its after end. There is no diamond on Germany's inland waterways: there the towing vessel shows a yellow cylinder and the towed vessel a yellow ball (section 3.09 BinSchStrO)."
   - question: "How do you tell not under command from restricted in ability to manoeuvre by day shape?"
     answer: "A vessel not under command, for example after an engine failure, shows two black balls one above the other. A vessel restricted in her ability to manoeuvre, for example while dredging or towing a heavy convoy, shows three shapes in the order ball-diamond-ball."
 ---
@@ -55,11 +55,18 @@ On inland waterways you regularly encounter **convoys**, meaning several craft t
 
 For you as an observer, the key difference is how the formation appears at night: a rigidly coupled pushed convoy is treated under the collision regulations as **a single vessel** and therefore shows only one set of navigation lights. A towed convoy, on the other hand, consists of two separately recognizable units, the towing vessel and the vessel being towed, each showing its own lights. The article on [navigation lights](/en/blog/navigation-lights-explained/) explains those light combinations in detail.
 
-On large inland waterways such as the Rhine, you regularly meet pushed convoys made up of several barges, which makes them noticeably longer and wider than a single cargo ship. For you as a recreational skipper, that means giving these convoys plenty of room and assuming they have very little room to manoeuvre, even in situations where you would formally be the stand-on vessel. You can practice how pushed convoys and other vessels are marked on inland waters with the [SBF Inland questions on lights and day signals](/en/sbf-inland-exam-questions/lights-and-day-signals/).
+On large inland waterways such as the Rhine, you regularly meet pushed convoys made up of several barges, which makes them noticeably longer and wider than a single cargo ship. For you as a recreational skipper, that means giving these convoys plenty of room and assuming they have very little room to manoeuvre, and as a small craft on inland waterways you always have to leave them the room they need anyway. You can practice how pushed convoys and other vessels are marked on inland waters with the [SBF Inland questions on lights and day signals](/en/sbf-inland-exam-questions/lights-and-day-signals/).
 
-### The diamond shape for long tows
+### Towed convoys on inland waterways: yellow cylinder and yellow ball
 
-Towed convoys are subject to one additional rule that applies by day: if the length of the tow, measured from the stern of the towing vessel to the after end of the last vessel or object towed, exceeds **200 meters**, both the towing vessel and the vessel being towed must exhibit an additional **diamond shape** where it can best be seen. If the last vessel or object in the tow is inconspicuous and partially submerged, it must also carry a diamond shape at or near its after end, so that a crossing vessel can tell exactly where the tow actually ends.
+On Germany's inland waterways, towed convoys have their own day signals (section 3.09 BinSchStrO), and these are the ones asked in the SBF Inland exam (official questions 121 and 122):
+
+- **Leading vessel (towing vessel):** a **yellow cylinder**, edged at the top and bottom with one black and one white stripe each, on the foredeck.
+- **Towed vessel:** a **yellow ball**.
+
+### At sea: the diamond shape for long tows
+
+At sea, towed convoys are subject to one additional rule of the collision regulations that applies by day: if the length of the tow, measured from the stern of the towing vessel to the after end of the last vessel or object towed, exceeds **200 meters**, both the towing vessel and the vessel being towed must exhibit an additional **diamond shape** where it can best be seen. If the last vessel or object in the tow is inconspicuous and partially submerged, it must also carry a diamond shape at or near its after end, so that a crossing vessel can tell exactly where the tow actually ends.
 
 If a vessel or object being towed, say an unmanned pontoon, cannot for structural reasons exhibit the required lights or shapes, every possible measure must still be taken to illuminate it or at least make its presence known. In practice this means: if you spot a diamond shape on an otherwise unremarkable craft or object, it very likely belongs to a towed convoy, and you should keep well clear of the entire length of the tow, not just the visible towing vessel.
 

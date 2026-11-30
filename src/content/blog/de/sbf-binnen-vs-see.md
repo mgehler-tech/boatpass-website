@@ -3,7 +3,7 @@ title: "SBF Binnen vs. SBF See – Was ist der Unterschied?"
 seoTitle: "SBF Binnen vs. See: der Unterschied"
 description: "Welchen Sportbootführerschein brauchst du? Geltungsbereich, Prüfungsunterschiede, Kosten und der Kombinations-Tipp der die meisten Geld spart."
 date: 2026-04-22
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Führerschein-Vergleich"]
 readingTime: 7
 lang: de
@@ -11,11 +11,11 @@ author: "Marius Gehler"
 altSlug: "sbf-inland-vs-coastal"
 faq:
   - question: "Was ist der Unterschied zwischen SBF Binnen und SBF See?"
-    answer: "Der SBF Binnen gilt auf deutschen Binnenschifffahrtsstraßen – Flüssen, Kanälen und Seen. Der SBF See gilt auf Seeschifffahrtsstraßen, also Küstengewässern an Nord- und Ostsee sowie international. Die beiden Scheine gelten nicht füreinander."
+    answer: "Der SBF Binnen gilt auf deutschen Binnenschifffahrtsstraßen – Flüssen, Kanälen und Seen. Der SBF See gilt auf Seeschifffahrtsstraßen, also auf den Küstengewässern von Nord- und Ostsee. Im Ausland gilt das Recht des jeweiligen Landes; dort hilft das ICC, das auf beiden Scheinen steht. Die beiden Scheine gelten nicht füreinander."
   - question: "Ist die Prüfung beim SBF See schwerer als beim SBF Binnen?"
     answer: "Ja. Der SBF See enthält zusätzlich eine schriftliche Navigationsaufgabe: Du musst Kurse in eine Seekarte einzeichnen, Peilungen berechnen und mit dem Kompass umgehen. Das macht die SBF-See-Prüfung anspruchsvoller als die reine SBF-Binnen-Theorie."
   - question: "Kann ich SBF Binnen und SBF See kombinieren?"
-    answer: "Ja. Bei einer Kombiprüfung an einem Tag zahlst du nur rund 179 € Prüfungsgebühr statt 279 € einzeln – eine Ersparnis von etwa 100 €. Die 72 Basisfragen sind bei beiden Scheinen identisch, du lernst sie also nur einmal."
+    answer: "Ja. Bei einer Kombiprüfung an einem Tag zahlst du nur rund 179 € Prüfungsgebühr statt 279 € (erst Binnen) bzw. 232 € (erst See) einzeln – eine Ersparnis von etwa 53 bis 100 €. Die 72 Basisfragen sind bei beiden Scheinen identisch, du lernst sie also nur einmal."
   - question: "Welchen Schein soll ich zuerst machen?"
     answer: "Für Binnengewässer in Deutschland reicht der SBF Binnen, für Küstenurlaub brauchst du den SBF See. Willst du langfristig beides, empfehlen die meisten Bootsschulen, mit dem schwierigeren SBF See zu beginnen; der SBF Binnen fällt danach deutlich leichter."
 ---
@@ -32,16 +32,16 @@ Der [SBF Binnen](/sbf-binnen/) gilt auf allen **deutschen Binnenschifffahrtsstra
 - Havel, Spree, Müritz
 - Elbe-Lübeck-Kanal
 
-**Für wen:** Wer hauptsächlich in Deutschland auf Binnengewässern fahren möchte – Hausboottörns, Flussreisen, Seen in Brandenburg oder Bayern.
+**Für wen:** Wer hauptsächlich in Deutschland auf Binnengewässern fahren möchte – Hausboottörns, Flussreisen, Bundeswasserstraßen in Brandenburg und Mecklenburg. Auf Landesgewässern wie den bayerischen Seen gilt Landesrecht.
 
 ### SBF See
 
-Der [SBF See](/sbf-see/) gilt auf den deutschen **Seeschifffahrtsstraßen** – also auf Küstengewässern an Nord- und Ostsee sowie auf Küstengewässern international (Mittelmeer, Adria, Atlantik-Küste).
+Der [SBF See](/sbf-see/) gilt auf den deutschen **Seeschifffahrtsstraßen** – also auf den Küstengewässern von Nord- und Ostsee. Im Ausland entscheidet das Recht des jeweiligen Landes; viele Küstenländer verlangen das ICC für Küstengewässer, das du mit dem SBF See bekommst.
 
 - Nordsee: Wattenmeer, Helgoland
 - Ostsee: Kieler Förde, Rügen, Usedom
 - **Nord-Ostsee-Kanal** (NOK, Brunsbüttel–Kiel) – Seeschifffahrtsstraße, kein Binnengewässer
-- International: Kroatische Küste, Griechische Inseln, Mallorca
+- Im Ausland (über das ICC bzw. nationales Recht): zum Beispiel kroatische Küste, griechische Inseln, Mallorca
 
 **Für wen:** Wer Küstenurlaub mit dem eigenen Boot plant oder Charterboote in Küstengebieten mieten möchte.
 
@@ -55,7 +55,7 @@ Wo genau die Grenze zwischen beiden verläuft – etwa an der Elbe, der Trave od
 |---|---|---|
 | Theorieprüfung | 30 Fragen, 45 Min | 30 Fragen + Navigationsaufgabe (9 Fragen), 60 Min |
 | Bestehensgrenze | 5/7 Basis + 18/23 spezifisch | 5/7 Basis + 18/23 spezifisch + 7/9 Navigation |
-| Schwerpunkte | Fahrregeln, Lichterführung, Schallzeichen, Binnenwasserstraßen | Navigation, Seekartenarbeit, Seerecht, Gezeiten |
+| Schwerpunkte | Fahrregeln, Lichterführung, Schallzeichen, Binnenwasserstraßen | Navigation, Seekartenarbeit, Seerecht, Lichter und Signale |
 | Praktische Prüfung | Ja | Ja (auf Küstengewässer) |
 | [Knotenprüfung](/blog/wichtigste-knoten-sbf/) | Ja | Ja |
 
@@ -73,7 +73,7 @@ Der **wesentliche Unterschied**: Der SBF See beinhaltet eine schriftliche **[Nav
 
 ### Der Kombinations-Tipp
 
-Wenn du langfristig beide Scheine machen willst: Mach sie **zusammen**. Bei einer Kombiprüfung (beide an einem Tag) zahlst du nur **179 €** Prüfungsgebühr statt 279 € (131 + 148 €) einzeln – eine Ersparnis von 100 € allein bei der Prüfungsgebühr.
+Wenn du langfristig beide Scheine machen willst: Mach sie **zusammen**. Bei einer Kombiprüfung (beide an einem Tag) zahlst du nur **179 €** Prüfungsgebühr statt 279 € (131 + 148 €, erst Binnen) oder 232 € (148 + 83 €, erst See) einzeln – eine Ersparnis von rund 53 bis 100 € allein bei der Prüfungsgebühr.
 
 Empfehlung der meisten Bootsschulen: Beginne mit dem **SBF See** (schwieriger), danach fällt der SBF Binnen erheblich leichter, weil die [Basisfragen](/sbf-basisfragen/) (72 Fragen, die für beide Scheine gleich sind) bereits geübt sind.
 

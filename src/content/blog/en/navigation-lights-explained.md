@@ -3,7 +3,7 @@ title: "Navigation Lights Explained – Which Lights Does a Boat Show at Night?"
 seoTitle: "Navigation Lights Explained for the SBF"
 description: "Masthead light, sidelights, sternlight: how do you tell at night what vessel is ahead? Navigation lights for the SBF made simple, with memory aids."
 date: 2026-05-26
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 9
 lang: en
@@ -27,7 +27,7 @@ faq:
   - question: "What lights does a power-driven vessel show underway?"
     answer: "A power-driven vessel underway shows a masthead light (white, forward), sidelights (green to starboard, red to port), and a sternlight (white, aft). Small vessels under 12 meters may combine the masthead and sternlight into a single white all-round light."
   - question: "How do you recognize a sailing vessel at night?"
-    answer: "A sailing vessel under sail shows sidelights and a sternlight but no masthead light. That missing masthead light is the key feature that distinguishes it from a power-driven vessel."
+    answer: "A sailing vessel under sail shows sidelights and a sternlight but no masthead light. That missing masthead light is the most important feature that distinguishes it from a power-driven vessel."
   - question: "What does \"red over red, the captain is dead\" mean?"
     answer: "Two red all-round lights, one above the other, indicate that a vessel is not under command, for example after an engine failure. The rhyme is a memory aid for this light combination."
   - question: "How can you tell at night if a boat is heading toward you or away?"
@@ -81,7 +81,7 @@ A sailing vessel under sail (no engine) shows:
 - **Sternlight** (white)
 - **No masthead light!**
 
-The missing masthead light is the decisive feature: if at night you see sidelights but **no** masthead light, there's a sailing boat ahead. Optionally, a sailing vessel may also carry two all-round lights at the masthead: **red over green**.
+The missing masthead light is the decisive feature: if at night you see sidelights but **no** masthead light, there's usually a sailing boat ahead. Vessels being towed and vessels not under command making way also show sidelights without a masthead light; the latter additionally carry two red all-round lights. Optionally, a sailing vessel may also carry two all-round lights at the masthead: **red over green**.
 
 **Important:** as soon as a sailing boat **switches on the engine**, it counts as a power-driven vessel and must show the **masthead light** (by day, the black cone, point down).
 
@@ -97,7 +97,7 @@ Certain vessels carry additional **all-round lights** that tell you their status
 - <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="r"></i></span>**Red over red – the captain is dead:** two red all-round lights, one above the other = **not under command** (e.g. engine failure).
 - <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="w"></i><i class="r"></i></span>**Red – white – red:** three all-round lights (red-white-red, vertical) = **[restricted in ability to manoeuvre](/en/blog/right-of-way-collision-rules/)** (e.g. towing, dredging). A towing convoy carries its own extra lights on the tug and, where relevant, on the tow – see [Towing Convoys and Special Vessels](/en/blog/towing-convoys-special-vessels-day-shapes/) for the details.
 - <span class="ar-lights" aria-hidden="true"><i class="g"></i><i class="w"></i></span>**Green over white – fishing at night:** a trawler at work.
-- <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="w"></i></span>**Red over white – fishing without trawl:** a fishing vessel not engaged in trawling (COLREG Rule 26c).
+- <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="w"></i></span>**Red over white – fishing without trawl:** a fishing vessel not engaged in trawling, for example one using drift nets (COLREG Rule 26c).
 - <span class="ar-lights" aria-hidden="true"><i class="w"></i><i class="r"></i></span>**White over red – pilot in sight:** a pilot vessel (COLREG Rule 29a).
 
 ### At Anchor

@@ -3,7 +3,7 @@ title: "Charterschein: Boot mieten ohne Führerschein – so geht's"
 seoTitle: "Charterschein: Boot mieten ohne Schein"
 description: "Mit dem Charterschein mietest du auf bestimmten Binnengewässern ein Boot ohne SBF. Voraussetzungen, Gewässer, Regeln und Grenzen kompakt erklärt."
 date: 2026-06-02
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Führerschein-Vergleich"]
 readingTime: 7
 lang: de
@@ -13,7 +13,7 @@ faq:
   - question: "Was ist der Charterschein?"
     answer: "Der Charterschein, amtlich Charterbescheinigung, erlaubt es dir, auf bestimmten ausgewiesenen Binnengewässern ein gemietetes Boot ohne Sportbootführerschein zu führen. Du bekommst dafür vom Vermieter eine Einweisung statt einer mehrwöchigen Ausbildung."
   - question: "Welche Voraussetzungen gelten für den Charterschein?"
-    answer: "Das Boot darf maximal 15 Meter lang sein und höchstens 12 km/h fahren, das Mindestalter liegt in der Regel bei 16 Jahren. Außerdem ist eine mindestens dreistündige theoretische und praktische Einweisung durch den Vermieter erforderlich."
+    answer: "Das Boot muss fest eingebaute Schlafplätze haben, muss kürzer als 15 Meter sein, darf höchstens 12 km/h fahren und höchstens 12 Personen befördern. Das Mindestalter liegt in der Regel bei 16 Jahren. Außerdem ist eine mindestens dreistündige theoretische und praktische Einweisung durch den Vermieter erforderlich."
   - question: "Auf welchen Gewässern gilt der Charterschein?"
     answer: "Der Charterschein gilt nur auf ausdrücklich zugelassenen Binnengewässern, allen voran die Mecklenburgische Seenplatte mit der Müritz und der Kleinseenplatte. Auch Teile Brandenburgs gehören zu den freigegebenen Charterrevieren."
   - question: "Wo stößt der Charterschein an seine Grenzen?"
@@ -32,10 +32,10 @@ Statt einer mehrwöchigen Ausbildung bekommst du vom Vermieter vor Ort eine **Ei
 
 Damit der Charterschein gilt, müssen einige Bedingungen erfüllt sein:
 
-- **Das Boot:** maximal **15 m lang** und maximal **12 km/h** schnell.
+- **Das Boot:** mit **fest eingebauten Schlafplätzen**, **kürzer als 15 m** und maximal **12 km/h** schnell.
 - **Mindestalter:** in der Regel **16 Jahre**.
 - **Einweisung:** eine mindestens **dreistündige** theoretische und praktische Einweisung durch den Vermieter (Verkehrsregeln, Bedienung, Sicherheit).
-- **Crew:** meist auf **maximal 12 Personen** begrenzt.
+- **Crew:** **maximal 12 Personen**.
 
 Die Charterbescheinigung wird auf die Person ausgestellt, die an der Einweisung teilgenommen hat – nur diese darf das Boot führen.
 

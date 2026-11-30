@@ -58,7 +58,7 @@ const decisionRows = [
   { vorhaben: 'Motorboot über 15 PS · Binnen + Küste', schein: 'SBF Binnen + SBF See (Kombiprüfung)', funk: 'UBI + SRC/LRC' },
   { vorhaben: 'Motorboot bis 15 PS / 11,03 kW (Verbrenner) bzw. bis 7,5 kW (Elektro)', schein: 'kein SBF gesetzlich nötig*', funk: 'UBI/SRC nur bei Funkanlage' },
   { vorhaben: 'Segelboot ohne (Hilfs-)Motor', schein: 'kein SBF nötig*', funk: 'SRC nur bei Seefunkanlage' },
-  { vorhaben: 'Bodensee (Motor ab 6 PS oder Segelfläche ab 12 m²)', schein: 'Bodenseeschifferpatent', funk: 'UBI bei Funkanlage' },
+  { vorhaben: 'Bodensee (Motor über 4,4 kW/6 PS oder Segelfläche über 12 m²)', schein: 'Bodenseeschifferpatent', funk: 'UBI bei Funkanlage' },
 ];
 
 const faqs = [
@@ -68,7 +68,7 @@ const faqs = [
   },
   {
     q: 'Brauche ich einen Führerschein für ein Boot unter 15 PS?',
-    a: 'Nein. Für Sportboote mit Verbrennungsmotor bis 15 PS (11,03 kW) ist in Deutschland kein amtlicher Sportbootführerschein vorgeschrieben. Bei Elektroantrieben liegt die Grenze niedriger – hier gilt die Pflicht bereits ab 7,5 kW (rund 10 PS). Ausnahmen gelten zudem auf einigen Revieren wie dem Rhein und dem Bodensee. Zum Mieten verlangen Vercharterer häufig trotzdem einen Nachweis (z. B. Charterschein).',
+    a: 'Nein. Für Sportboote mit Verbrennungsmotor bis 15 PS (11,03 kW) ist in Deutschland kein amtlicher Sportbootführerschein vorgeschrieben. Bei Elektroantrieben liegt die Grenze niedriger – hier gilt die Pflicht bereits über 7,5 kW (rund 10 PS). Die Grenzen gelten auf allen Binnen- und Seeschifffahrtsstraßen, auch auf dem Rhein. Eigene Regeln haben der Bodensee und ein Abschnitt der Spree in Berlin. Zum Mieten verlangen Vercharterer häufig trotzdem einen Nachweis (z. B. Charterschein).',
   },
   {
     q: 'Welches Funkzeugnis brauche ich für mein Boot?',
@@ -76,7 +76,7 @@ const faqs = [
   },
   {
     q: 'Welcher Schein gilt auf dem Bodensee?',
-    a: 'Auf dem Bodensee gilt das Bodenseeschifferpatent. Es ist Pflicht für Motorboote ab 6 PS und für Segelboote ab 12 m² Segelfläche – die Regeln weichen damit vom übrigen Binnenbereich ab.',
+    a: 'Auf dem Bodensee gilt das Bodenseeschifferpatent. Es ist Pflicht für Motorboote über 4,4 kW (6 PS) und für Segelboote über 12 m² Segelfläche – die Regeln weichen damit vom übrigen Binnenbereich ab.',
   },
 ];
 
@@ -167,7 +167,7 @@ const howToSchema = {
             <span class="cfg-guide-num" aria-hidden="true">2</span>
             <div>
               <h3 class="cfg-guide-k">Motorleistung</h3>
-              <p class="cfg-guide-v">Pflicht ist der Schein über 15 PS beim Verbrenner und über 7,5 kW beim Elektroantrieb. Segelboote ohne Motor brauchen keinen SBF.</p>
+              <p class="cfg-guide-v">Pflicht ist der Schein über 15 PS beim Verbrenner und über 7,5 kW beim Elektroantrieb. Segelboote ohne Motor brauchen keinen SBF, außer auf bestimmten Berliner und Brandenburger Gewässern.</p>
             </div>
           </li>
           <li>
@@ -190,7 +190,7 @@ const howToSchema = {
       </p>
       <PageTable cols={['Dein Vorhaben', 'Führerschein', 'Funkzeugnis']} rows={decisionRows.map((r) => ({ label: r.vorhaben, cells: [r.schein, r.funk] }))} />
       <p class="pg-note pg-note--sm pg-note--after">
-        * Die Führerscheinpflicht greift in Deutschland ab mehr als 15 PS (11,03 kW) – bei Elektroantrieben bereits ab 7,5 kW (rund 10 PS). Eine Reform soll diese Grenze technologieneutral auf 11,03 kW vereinheitlichen, ist aber noch nicht in Kraft getreten. Auf einzelnen Revieren (Rhein, Bodensee) gelten abweichende Regeln.
+        * Die Führerscheinpflicht greift in Deutschland ab mehr als 15 PS (11,03 kW) – bei Elektroantrieben bereits über 7,5 kW (rund 10 PS). Eine Reform soll diese Grenze technologieneutral auf 11,03 kW vereinheitlichen, ist aber noch nicht in Kraft getreten. Auf dem Bodensee und einem Abschnitt der Spree in Berlin gelten abweichende Regeln. Für Segelboote über 6 m² ohne Motor ist der SBF Binnen nur auf den in Anlage 8 SpFV genannten Berliner und Brandenburger Gewässern Pflicht (z. B. Wannsee, Müggelsee, Tegeler See).
       </p>
     </section>
 
@@ -501,13 +501,13 @@ const howToSchema = {
         const recs = [];
         const a = answers;
         if (a.revier === 'bodensee') {
-          recs.push({ cat: 'Sportbootführerschein', name: 'Bodenseeschifferpatent', href: '/fuehrerscheine/', sub: 'Pflichtschein für den Bodensee (Motor ab 6 PS / Segel ab 12 m²). BoatPass-Modul in Vorbereitung.', soon: true });
+          recs.push({ cat: 'Sportbootführerschein', name: 'Bodenseeschifferpatent', href: '/fuehrerscheine/', sub: 'Pflichtschein für den Bodensee (Motor über 4,4 kW / Segel über 12 m²). BoatPass-Modul in Vorbereitung.', soon: true });
         } else if (a.motor === 'ueber') {
           if (a.revier === 'binnen') recs.push(FS.binnen);
           else if (a.revier === 'see') recs.push(FS.see);
           else if (a.revier === 'beides') { recs.push(FS.binnen); recs.push(FS.see); }
         } else {
-          recs.push({ cat: 'Sportbootführerschein', name: 'Kein Pflicht-Führerschein', href: '/fuehrerscheine/', sub: 'Unterhalb der Führerscheingrenze (15 PS bei Verbrenner, 7,5 kW bei Elektro) ist kein SBF vorgeschrieben. Auf Rhein/Bodensee gelten Ausnahmen; zum Mieten kann ein Charterschein nötig sein.', info: true });
+          recs.push({ cat: 'Sportbootführerschein', name: 'Kein Pflicht-Führerschein', href: '/fuehrerscheine/', sub: 'Unterhalb der Führerscheingrenze (15 PS bei Verbrenner, 7,5 kW bei Elektro) ist kein SBF vorgeschrieben. Ausnahmen gelten auf dem Bodensee, auf der Spree in Berlin-Mitte und für Segler auf bestimmten Berliner Gewässern; zum Mieten kann ein Charterschein nötig sein.', info: true });
         }
         if (a.funk && a.funk !== 'nein') {
           const seeFunk = a.funk === 'weltweit' ? FUNK.lrc : FUNK.src;

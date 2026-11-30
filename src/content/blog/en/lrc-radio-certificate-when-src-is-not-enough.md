@@ -3,6 +3,7 @@ title: "LRC Radio Certificate: When the SRC Is No Longer Enough"
 seoTitle: "LRC Radio Certificate: When SRC Isn't Enough"
 description: "LRC radio certificate explained: when the SRC is not enough, what sea areas A1 to A4 mean, how the LRC exam works and who really needs the extra effort."
 date: 2026-10-28
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 8
 lang: en
@@ -40,8 +41,10 @@ The line between SRC and LRC is easiest to understand through the four GMDSS sea
 
 - **A1:** The area within range of at least one VHF coast station with continuous DSC distress alerting. This is the near-coastal zone.
 - **A2:** The area outside A1 but within range of at least one MF coast station with DSC alerting.
-- **A3:** The area outside A1 and A2 but within the coverage of geostationary satellites (Inmarsat). This includes large parts of the oceans, but not the polar regions.
-- **A4:** The remaining areas, essentially the polar regions.
+- **A3:** The area outside A1 and A2 but within the coverage of a recognized mobile satellite service for which the ship is equipped (SOLAS wording since 1 January 2024). With Inmarsat that means the seas between roughly 70° north and 70° south, with Iridium practically all seas.
+- **A4:** All areas outside A1, A2 and A3. With Inmarsat these are essentially the polar regions.
+
+The official LRC question catalogue (February 2024 version) still asks for A3 under the earlier definition based on the geostationary Inmarsat satellites. For the exam, that is the version you need to learn.
 
 The sea areas describe how a distress call can be sent and received. Where exactly A1 ends on a given coast depends on the equipment of the coast stations. VHF range is limited by nature, because VHF waves travel roughly in a straight line. Antenna height and the other station decide how far you get.
 
@@ -52,7 +55,7 @@ The SRC covers VHF radio. Once you move so far from the coast that you can no lo
 In practice the LRC becomes relevant if you:
 
 - plan **offshore or bluewater passages** where you are permanently outside VHF range (sea areas A2 to A4)
-- want to use **MF or HF radio** on board, for example to receive weather reports or talk to other yachts
+- want to use **MF or HF radio** on board, for example to talk to other yachts or coast stations (merely receiving weather reports does not require a radio certificate)
 - want to operate **satellite communication within the GMDSS framework**, such as Inmarsat
 - are planning a **long voyage, an Atlantic crossing or a circumnavigation**
 - want a **comprehensive, worldwide marine radio certificate** instead of upgrading later
@@ -65,12 +68,12 @@ One legal detail you should always clarify separately: which radio equipment and
 
 The LRC goes well beyond the SRC. The official question catalogue contains **76 questions** and covers, among others, these topic blocks:
 
-- **VHF and operating procedures:** marine radio, DSC, voice procedures and GMDSS overview
-- **MF and HF:** MF/HF radio, NAVTEX and transmission methods
-- **Satellite radio:** GMDSS satellite services, Inmarsat, EPIRB and SART
-- **Distress and safety traffic:** Mayday, distress DSC and coordination of search and rescue
-- **Radio regulations:** ITU Radio Regulations, sea areas A1 to A4 and certification
-- **English and phonetics:** distress English, the spelling alphabet and distress calls
+- **Maritime mobile service, satellites and GMDSS** (14 questions)
+- **Radio equipment and ship stations** (4 questions)
+- **Digital Selective Calling (DSC)** (6 questions)
+- **MF/HF radiotelephony and radio propagation** (16 questions)
+- **Operating procedures** (10 questions)
+- **Inmarsat** (26 questions)
 
 The satellite topics and the interplay of the different radio services are new if you have only known VHF so far. You learn how a distress alert can be sent through different channels, and why several means of alerting are meant to be available on board in case one fails.
 
@@ -83,7 +86,7 @@ The structure of the exam is manageable, but not trivial:
 - **English:** As with the SRC, there is an English part with dictation and translation, because international marine radio is conducted in English.
 - **Practice:** A practical part on GMDSS equipment, where correct operation and the right order of steps matter.
 
-You can apply from the age of **18**, and on the exam day you must be at least 17 years and 9 months old. A preparation course is not mandatory, although some radio schools offer one. The official exam fee varies by association and federal state and is roughly in the range of 188 to 207 euros. An optional course comes on top. Always check current fees directly with the responsible body, as they can change.
+You can apply from the age of **18**, and on the exam day you must be at least 17 years and 9 months old. A preparation course is not mandatory, although some radio schools offer one. The official exam fee is the same throughout Germany: **187.48 euros**. If you already hold the SRC, you pay **138.63 euros**. An optional course comes on top. Always check current fees directly with the responsible body, as they can change.
 
 ## LRC straight away or SRC first?
 

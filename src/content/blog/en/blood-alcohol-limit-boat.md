@@ -3,7 +3,7 @@ title: "Blood Alcohol Limit on a Boat – What Skippers Need to Know"
 seoTitle: "Blood Alcohol Limit on a Boat in Germany"
 description: "Does the 0.5 per mille car rule apply to boats in Germany? The real legal limits for skippers and what the SBF exam tests about drunk boating."
 date: 2026-06-25
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 9
 lang: en
@@ -104,7 +104,7 @@ The practical solution for group outings is the same as on the road: designate a
 
 ## Drugs and Medication – Also Relevant on the Water
 
-Alcohol is not the only substance that can impair a skipper. **Illegal drugs** are treated the same way as alcohol under §§ 316 and 315a StGB – and for certain controlled substances, even trace amounts detected in a blood test can be sufficient to result in prosecution, without needing to establish a specific threshold.
+Alcohol is not the only substance that can impair a skipper. **Illegal drugs** are treated the same way as alcohol under §§ 316 and 315a StGB. For **cannabis** there has been a fixed limit on the water, too: from **3.5 ng/ml of THC in blood serum** you must not operate a boat (§ 1.02 No. 7 BinSchStrO, § 3(4) SeeSchStrO). Anyone who has reached that level may not drink any alcohol on top. For the other substances listed in the annexes to both regulations, detection in blood serum is enough.
 
 **Prescription and over-the-counter medications** can also impair the ability to operate a vessel. Strong painkillers, antihistamines, sedatives, sleeping pills, and certain heart medications all carry warnings about impaired driving and operating machinery. That warning applies to boats as well. If in doubt, consult the prescribing physician or pharmacist before taking the helm.
 

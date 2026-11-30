@@ -12,6 +12,8 @@ export interface BoatSchoolCity {
   state: string;
   variant: 'coastal' | 'inland' | 'both';
   waterways: { de: string; en: string };
+  /** Ersetzt den allgemeinen Satz zur Scheinpflicht, wo er für die Stadt nicht stimmt. */
+  licenceNote?: { de: string; en: string };
   intro: { de: string; en: string };
   /** Handgeschriebene Meta-Description (140–155 Zeichen, CTA) – ersetzt das harte Abschneiden von `intro`. */
   metaDescription: { de: string; en: string };
@@ -32,8 +34,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'Spree, Havel, Dahme, Müggelsee, Wannsee and numerous canals',
     },
     intro: {
-      de: 'Berlin ist eine der wasserreichsten Städte Europas. Über 180 Kilometer Wasserstraßen, Dutzende Seen und ein dichtes Kanalnetz machen die Hauptstadt zu einem erstklassigen Revier für Motorboot- und Segelfahrer. Der Sportbootführerschein Binnen ist hier ab 15 PS Pflicht.',
-      en: 'Berlin is one of Europe\'s most water-rich cities. Over 180 kilometres of waterways, dozens of lakes and a dense canal network make the capital an excellent area for motorboat and sailing enthusiasts. The inland boat licence is required here for engines above 15 HP.',
+      de: 'Berlin ist eine der wasserreichsten Städte Europas. Über 180 Kilometer Wasserstraßen, Dutzende Seen und ein dichtes Kanalnetz machen die Hauptstadt zu einem erstklassigen Revier für Motorboot- und Segelfahrer. Der Sportbootführerschein Binnen ist hier über 15 PS Pflicht, für Segelboote über 6 m² Segelfläche auf vielen Berliner Gewässern ebenfalls.',
+      en: 'Berlin is one of Europe\'s most water-rich cities. Over 180 kilometres of waterways, dozens of lakes and a dense canal network make the capital an excellent area for motorboat and sailing enthusiasts. The inland boat licence is required here for engines above 15 HP and, on many Berlin waters, also for sailing boats with more than 6 m² of sail area.',
     },
     metaDescription: {
       de: 'Bootsfahrschulen in Berlin im Vergleich: SBF-Binnen-Kurse für Spree, Havel und Wannsee, Prüfungstermine bei DMYV & DSV. Jetzt Fahrschule finden.',
@@ -58,11 +60,11 @@ export const cities: BoatSchoolCity[] = [
       },
       {
         q: { de: 'Was kostet der Bootsführerschein in Berlin?', en: 'How much does a boat licence cost in Berlin?' },
-        a: { de: 'Die Prüfungsgebühren betragen rund 130 € (Binnen) bzw. 148 € (See). Mit Fahrschule und Praxisstunden rechne mit insgesamt 400–700 €. Die Theorie kannst du mit BoatPass für 9,99 € eigenständig lernen.', en: 'Exam fees are around €130 (inland) or €148 (coastal). Including a school and practical lessons, expect €400–700 total. You can study the theory independently with BoatPass for €9.99.' },
+        a: { de: 'Die Prüfungsgebühren betragen rund 130 € (Binnen) bzw. 148 € (See). Mit Fahrschule und Praxisstunden rechne je nach Anbieter mit rund 500–650 € insgesamt. Die Theorie kannst du mit BoatPass für 9,99 € eigenständig lernen.', en: 'Exam fees are around €130 (inland) or €148 (coastal). Including a school and practical lessons, expect around €500–650 in total, depending on the school. You can study the theory independently with BoatPass for €9.99.' },
       },
       {
         q: { de: 'Welcher Bootsführerschein ist für Berliner Gewässer nötig?', en: 'Which boat licence is needed for Berlin\'s waterways?' },
-        a: { de: 'Für Spree, Havel und Berliner Seen brauchst du den SBF Binnen ab 15 PS. Wer auch an Nord- oder Ostsee fahren möchte, benötigt zusätzlich den SBF See.', en: 'For the Spree, Havel and Berlin\'s lakes you need the SBF Inland licence above 15 HP. If you also want to sail on the North or Baltic Sea, you\'ll additionally need the SBF Coastal licence.' },
+        a: { de: 'Für Spree, Havel und die Berliner Bundeswasserstraßen brauchst du den SBF Binnen über 15 PS. Auf Strecken wie Wannsee, Tegeler See, Müggelsee und Langem See gilt die Pflicht auch unter Segel (Anlage 8 SpFV). Zwischen Kanzleramtssteg und Oberbaumbrücke dürfen Boote unter 11,04 kW nur mit mindestens 3,69 kW und Führerschein fahren. Wer auch an Nord- oder Ostsee fahren möchte, benötigt zusätzlich den SBF See.', en: 'For the Spree, Havel and Berlin\'s federal waterways you need the SBF Inland licence above 15 HP. On stretches such as Wannsee, Tegeler See, Müggelsee and Langer See it is also mandatory under sail (annex 8 SpFV). Between Kanzleramtssteg and Oberbaumbrücke, boats below 11.04 kW may only pass with at least 3.69 kW and a licence. If you also want to sail on the North or Baltic Sea, you\'ll additionally need the SBF Coastal licence.' },
       },
     ],
   },
@@ -75,13 +77,17 @@ export const cities: BoatSchoolCity[] = [
       de: 'Elbe, Alster, Bille, Dove Elbe, Hamburger Hafen und Nordsee-Zugang',
       en: 'Elbe, Alster, Bille, Dove Elbe, Hamburg harbour and North Sea access',
     },
+    licenceNote: {
+      de: 'In Hamburg treffen Binnen und See aufeinander: Auf der Elbe oberhalb des Hafens brauchst du den SBF Binnen, unterhalb der Hafengrenze (Tinsdal/Finkenwerder) den SBF See. Der Hafen dazwischen hat eine Sonderstellung: Dort gilt Hamburger Hafenrecht, das den Sportbootführerschein ebenfalls verlangt. In der Praxis reichen dort SBF See oder SBF Binnen.',
+      en: 'In Hamburg, inland and coastal waters meet: on the Elbe above the harbour you need the SBF Inland, below the harbour limit (Tinsdal/Finkenwerder) the SBF Coastal. The harbour in between has a special status: Hamburg\'s own harbour rules apply there, and they require a boating licence too. In practice, either the SBF Coastal or the SBF Inland is enough.',
+    },
     intro: {
       de: 'Hamburg verbindet Binnengewässer und Seefahrt wie kaum eine andere Stadt. Auf der Alster segeln Hunderte Boote, über die Elbe erreicht man direkt die Nordsee. In Hamburgs zahlreichen Bootsfahrschulen kannst du sowohl den SBF Binnen als auch den SBF See machen.',
       en: 'Hamburg connects inland waterways and seafaring like few other cities. Hundreds of boats sail on the Alster, and the Elbe provides direct access to the North Sea. In Hamburg\'s numerous boat schools, you can take both the inland and coastal boat licence.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Hamburg: SBF Binnen & SBF See für Elbe, Alster und Nordsee-Zugang. Prüfungstermine, Kosten und Kurse im Überblick – jetzt vergleichen.',
-      en: 'Boat schools in Hamburg: inland and coastal licence courses for the Elbe, Alster and North Sea access. Exam dates and costs – compare schools now.',
+      de: 'Bootsfahrschulen in Hamburg: SBF Binnen & SBF See für Elbe, Hafen und Nordsee-Zugang. Prüfungstermine, Kosten und Kurse im Überblick – jetzt vergleichen.',
+      en: 'Boat schools in Hamburg: inland and coastal licence courses for the Elbe, harbour and North Sea access. Exam dates and costs – compare schools now.',
     },
     examInfo: {
       de: 'Der DMYV und DSV bieten regelmäßig Prüfungen in Hamburg an, unter anderem am Jungfernstieg und in Hamburg-Harburg.',
@@ -97,11 +103,11 @@ export const cities: BoatSchoolCity[] = [
     faq: [
       {
         q: { de: 'Brauche ich in Hamburg den SBF Binnen oder SBF See?', en: 'Do I need the SBF Inland or Coastal licence in Hamburg?' },
-        a: { de: 'Für die Alster und Binnengewässer brauchst du den SBF Binnen. Für Elbe ab dem Hamburger Hafen Richtung Nordsee gilt der SBF See. Viele Hamburger machen direkt beide Scheine.', en: 'For the Alster and inland waterways you need the SBF Inland. For the Elbe from Hamburg harbour towards the North Sea, the SBF Coastal applies. Many people in Hamburg get both licences.' },
+        a: { de: 'Auf der Elbe oberhalb des Hamburger Hafens brauchst du den SBF Binnen, ab der unteren Hafengrenze (Tinsdal/Finkenwerder) Richtung Nordsee den SBF See. Auf der Alster ist Motorbetrieb nur mit Erlaubnis möglich, und die gibt es seit 2025 grundsätzlich nur noch für emissionsfreie Boote. Viele Hamburger machen direkt beide Scheine.', en: 'On the Elbe above Hamburg harbour you need the SBF Inland, from the lower harbour limit (Tinsdal/Finkenwerder) towards the North Sea the SBF Coastal. On the Alster, running an engine requires a permit, and since 2025 permits are generally only granted for zero-emission boats. Many people in Hamburg get both licences.' },
       },
       {
         q: { de: 'Was kostet der Bootsführerschein in Hamburg?', en: 'How much does a boat licence cost in Hamburg?' },
-        a: { de: 'Die Prüfungsgebühren liegen bei ca. 130–148 €. Mit Fahrschule und Praxis kommst du auf 500–800 € pro Schein. Die Theorie lernst du mit BoatPass eigenständig für 9,99 € pro Katalog.', en: 'Exam fees are around €130–148. With a school and practical lessons, expect €500–800 per licence. Study the theory independently with BoatPass for €9.99 per catalogue.' },
+        a: { de: 'Die Prüfungsgebühren liegen bei ca. 130–148 €. Mit Fahrschule und Praxis rechne je nach Anbieter mit rund 500–650 € pro Schein. Die Theorie lernst du mit BoatPass eigenständig für 9,99 € pro Katalog.', en: 'Exam fees are around €130–148. With a school and practical lessons, expect around €500–650 per licence, depending on the school. Study the theory independently with BoatPass for €9.99 per catalogue.' },
       },
     ],
   },
@@ -114,13 +120,17 @@ export const cities: BoatSchoolCity[] = [
       de: 'Isar, Ammersee, Starnberger See, Chiemsee, Tegernsee und Bodensee-Nähe',
       en: 'Isar, Ammersee, Starnberger See, Chiemsee, Tegernsee and near Lake Constance',
     },
+    licenceNote: {
+      de: 'Diese Seen sind bayerische Landesgewässer. Für Sportboote ist dort kein SBF vorgeschrieben, Motorboote mit Verbrennungsmotor sind aber genehmigungspflichtig und in ihrer Zahl begrenzt. Den SBF Binnen brauchst du über 15 PS auf Bundeswasserstraßen wie Donau und Main-Donau-Kanal, auf dem Bodensee das Bodenseeschifferpatent.',
+      en: 'These lakes are Bavarian state waters. No SBF is prescribed for recreational boats there, but motorboats with combustion engines require a permit and their number is limited. You need the SBF Inland above 15 HP on federal waterways such as the Danube and the Main-Danube Canal, and the Lake Constance licence on Lake Constance.',
+    },
     intro: {
-      de: 'München und Oberbayern bieten mit Ammersee, Starnberger See, Chiemsee und Tegernsee einige der schönsten Binnenreviere Deutschlands. Die Isar selbst ist nicht schiffbar, doch die umliegenden Seen sind ein Paradies für Motorboot- und Segelbegeisterte.',
-      en: 'Munich and Upper Bavaria offer some of Germany\'s most beautiful inland waterways with Ammersee, Starnberger See, Chiemsee and Tegernsee. The Isar itself is not navigable, but the surrounding lakes are a paradise for motorboat and sailing enthusiasts.',
+      de: 'München und Oberbayern bieten mit Ammersee, Starnberger See, Chiemsee und Tegernsee einige der schönsten Binnenreviere Deutschlands. Die Isar selbst ist nicht schiffbar. Die Seen sind beliebte Segelreviere, Motorboote mit Verbrennungsmotor sind dort genehmigungspflichtig.',
+      en: 'Munich and Upper Bavaria offer some of Germany\'s most beautiful inland waterways with Ammersee, Starnberger See, Chiemsee and Tegernsee. The Isar itself is not navigable. The lakes are popular sailing areas; motorboats with combustion engines require a permit there.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in München: SBF-Binnen-Kurse für Isar, Ammersee, Starnberger See und Chiemsee. Prüfungstermine und Kosten im Vergleich – jetzt finden.',
-      en: 'Boat schools in Munich: inland licence courses for the Isar, Ammersee, Starnberger See and Chiemsee. Exam dates and costs – find a school now.',
+      de: 'Bootsfahrschulen in München: SBF-Kurse rund um Ammersee, Starnberger See und Chiemsee. Prüfungstermine und Kosten im Vergleich – jetzt Schule finden.',
+      en: 'Boat schools in Munich: boat licence courses around Ammersee, Starnberger See and Chiemsee. Exam dates and costs – find a school now.',
     },
     examInfo: {
       de: 'Prüfungen finden regelmäßig in München und Umgebung statt, oft direkt an den Seen (z. B. Ammersee, Starnberger See).',
@@ -136,11 +146,11 @@ export const cities: BoatSchoolCity[] = [
     faq: [
       {
         q: { de: 'Kann ich mit dem Münchner Bootsführerschein auch am Chiemsee fahren?', en: 'Can I use my Munich boat licence on Chiemsee as well?' },
-        a: { de: 'Ja, der SBF Binnen gilt auf allen deutschen Binnengewässern – also auch am Chiemsee, Ammersee, Starnberger See und allen anderen bayerischen Seen.', en: 'Yes, the SBF Inland licence is valid on all German inland waterways – including Chiemsee, Ammersee, Starnberger See and all other Bavarian lakes.' },
+        a: { de: 'Der SBF Binnen gilt auf den Binnenschifffahrtsstraßen des Bundes. Chiemsee, Ammersee und Starnberger See sind Landesgewässer: Dort schreibt Bayern für Sportboote keinen SBF vor, Motorboote mit Verbrennungsmotor brauchen aber eine Genehmigung, und deren Zahl ist begrenzt.', en: 'The SBF Inland is valid on federal inland waterways. Chiemsee, Ammersee and Starnberger See are state waters: Bavaria does not prescribe an SBF for recreational boats there, but motorboats with combustion engines need a permit, and the number of permits is limited.' },
       },
       {
         q: { de: 'Was kostet der Bootsführerschein in München?', en: 'How much does a boat licence cost in Munich?' },
-        a: { de: 'Prüfungsgebühren: ca. 130 € (Binnen). Fahrschulkurse in München kosten meist 400–600 €. Spare bei der Theorie mit BoatPass für 9,99 € pro Katalog.', en: 'Exam fees: approx. €130 (inland). Boat school courses in Munich typically cost €400–600. Save on theory with BoatPass for €9.99 per catalogue.' },
+        a: { de: 'Prüfungsgebühren: ca. 130 € (Binnen). Mit Fahrschule und Praxis rechne je nach Anbieter mit rund 500–650 € insgesamt. Spare bei der Theorie mit BoatPass für 9,99 € pro Katalog.', en: 'Exam fees: approx. €130 (inland). With a school and practical lessons, expect around €500–650 in total, depending on the school. Save on theory with BoatPass for €9.99 per catalogue.' },
       },
     ],
   },
@@ -150,16 +160,16 @@ export const cities: BoatSchoolCity[] = [
     state: 'Nordrhein-Westfalen',
     variant: 'inland',
     waterways: {
-      de: 'Rhein, zahlreiche Altarme, Fühlinger See und angrenzende Kanäle',
-      en: 'Rhine, numerous old arms, Fühlinger See and adjacent canals',
+      de: 'Rhein und seine Häfen',
+      en: 'Rhine and its harbours',
     },
     intro: {
-      de: 'Der Rhein ist eine der meistbefahrenen Wasserstraßen Europas – und Köln liegt mittendrin. Bootsfahrschulen in Köln bieten Ausbildung am Rhein und auf umliegenden Seen. Der SBF Binnen ist hier Pflicht ab 15 PS.',
-      en: 'The Rhine is one of Europe\'s busiest waterways – and Cologne sits right in the middle. Boat schools in Cologne offer training on the Rhine and surrounding lakes. The inland boat licence is required here above 15 HP.',
+      de: 'Der Rhein ist eine der meistbefahrenen Wasserstraßen Europas – und Köln liegt mittendrin. Bootsfahrschulen in Köln bilden auf dem Rhein aus. Der SBF Binnen ist hier über 15 PS Pflicht.',
+      en: 'The Rhine is one of Europe\'s busiest waterways – and Cologne sits right in the middle. Boat schools in Cologne train on the Rhine. The inland boat licence is required here above 15 HP.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Köln: SBF-Binnen-Kurse für Rhein, Fühlinger See und Altarme. Prüfungstermine bei DMYV & DSV im Überblick – jetzt Fahrschule finden.',
-      en: 'Boat schools in Cologne: inland licence courses for the Rhine, Fühlinger See and its side channels. Exam dates and costs – find a school now.',
+      de: 'Bootsfahrschulen in Köln: SBF-Binnen-Kurse für den Rhein und seine Häfen. Prüfungstermine und Kosten bei DMYV & DSV im Überblick – jetzt Fahrschule finden.',
+      en: 'Boat schools in Cologne: inland licence courses for the Rhine and its harbours. Exam dates, costs and contacts – find your school now.',
     },
     examInfo: {
       de: 'DMYV- und DSV-Prüfungen finden regelmäßig in Köln und Umgebung statt.',
@@ -168,18 +178,17 @@ export const cities: BoatSchoolCity[] = [
     mapsQuery: 'Bootsfahrschule Köln',
     schools: [
       { name: 'Segeln macht Spaß', address: 'Rheinauhafen, Köln', website: 'https://segeln-macht-spass.de/', licenses: ['SBF Binnen', 'SBF See', 'SKS'] },
-      { name: 'PRIME YACHTING', address: 'Aachener Str. 1049, 50858 Köln', website: 'https://prime-yachting.de/standorte/sportbootschule-koeln/', phone: '0221 42353624', licenses: ['SBF Binnen', 'SBF See', 'SRC', 'UBI'] },
       { name: 'nautiCLUB Bootsschule', address: 'Köln-Sülz / Rodenkirchen', website: 'https://nauticlub.de/standorte/bootsfuehrerschein-koeln/', licenses: ['SBF Binnen', 'SBF See'] },
       { name: 'Bootsführerschein NRW', address: 'Höninger Weg 115, 50969 Köln', website: 'https://www.bootsfuehrerschein-nrw.de/', licenses: ['SBF Binnen', 'SBF See'] },
     ],
     faq: [
       {
         q: { de: 'Darf ich auf dem Rhein bei Köln ohne Führerschein fahren?', en: 'Can I navigate the Rhine near Cologne without a licence?' },
-        a: { de: 'Nur mit Booten unter 15 PS. Ab 15 PS ist der SBF Binnen Pflicht. Der Rhein ist eine stark befahrene Wasserstraße – Erfahrung und Kenntnisse sind hier besonders wichtig.', en: 'Only with boats under 15 HP. Above 15 HP, the SBF Inland licence is required. The Rhine is a heavily trafficked waterway – experience and knowledge are especially important here.' },
+        a: { de: 'Nur mit Booten bis einschließlich 15 PS (11,03 kW), bei Elektromotoren bis 7,5 kW. Darüber ist der SBF Binnen Pflicht. Der Rhein ist eine stark befahrene Wasserstraße – Erfahrung und Kenntnisse sind hier besonders wichtig.', en: 'Only with boats up to and including 15 HP (11.03 kW), or 7.5 kW with an electric motor. Above that, the SBF Inland licence is required. The Rhine is a heavily trafficked waterway – experience and knowledge are especially important here.' },
       },
       {
         q: { de: 'Was kostet der Bootsführerschein in Köln?', en: 'How much does a boat licence cost in Cologne?' },
-        a: { de: 'Prüfungsgebühren: ca. 130 €. Bootsfahrschulen in Köln verlangen für den kompletten Kurs meist 450–650 €. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €130. Boat schools in Cologne typically charge €450–650 for a full course. Study the theory with BoatPass for €9.99.' },
+        a: { de: 'Prüfungsgebühren: ca. 130 €. Mit Fahrschule und Praxis rechne je nach Anbieter mit rund 500–650 € insgesamt. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €130. With a school and practical lessons, expect around €500–650 in total, depending on the school. Study the theory with BoatPass for €9.99.' },
       },
     ],
   },
@@ -189,16 +198,16 @@ export const cities: BoatSchoolCity[] = [
     state: 'Nordrhein-Westfalen',
     variant: 'inland',
     waterways: {
-      de: 'Rhein, Unterbacher See, Elbsee und Benrather Schlossweiher',
-      en: 'Rhine, Unterbacher See, Elbsee and Benrather Schlossweiher',
+      de: 'Rhein und seine Häfen',
+      en: 'Rhine and its harbours',
     },
     intro: {
-      de: 'Düsseldorf ist als Standort der boot – der weltweit größten Wassersportmesse – ein Zentrum der Bootsszene. Der Rhein und umliegende Seen bieten vielfältige Möglichkeiten zum Bootfahren. Zahlreiche Fahrschulen bereiten hier auf den SBF Binnen vor.',
-      en: 'Düsseldorf, home of boot – the world\'s largest water sports fair – is a centre of the boating scene. The Rhine and surrounding lakes offer diverse boating opportunities. Numerous schools prepare students for the inland boat licence here.',
+      de: 'Düsseldorf ist als Standort der boot – der weltweit größten Wassersportmesse – ein Zentrum der Bootsszene. Das Revier für Motorboote ist der Rhein, eine viel befahrene Bundeswasserstraße. Zahlreiche Fahrschulen bereiten hier auf den SBF Binnen vor.',
+      en: 'Düsseldorf, home of boot – the world\'s largest water sports fair – is a centre of the boating scene. The area for motorboats is the Rhine, a busy federal waterway. Numerous schools prepare students for the inland boat licence here.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Düsseldorf: SBF-Binnen-Kurse für Rhein, Unterbacher See und Elbsee. Prüfungstermine und Kosten im Vergleich – jetzt Schule finden.',
-      en: 'Boat schools in Düsseldorf: inland licence courses for the Rhine, Unterbacher See and Elbsee. Exam dates and costs compared – find a school now.',
+      de: 'Bootsfahrschulen in Düsseldorf: SBF-Binnen-Kurse für den Rhein und seine Häfen. Prüfungstermine, Kosten und Anbieter im Vergleich – jetzt Schule finden.',
+      en: 'Boat schools in Düsseldorf: inland licence courses for the Rhine and its harbours. Exam dates and costs compared – find a school now.',
     },
     examInfo: {
       de: 'Prüfungen werden regelmäßig in Düsseldorf angeboten, oft in Verbindung mit Fahrschulen am Rhein.',
@@ -214,7 +223,7 @@ export const cities: BoatSchoolCity[] = [
     faq: [
       {
         q: { de: 'Was kostet der Bootsführerschein in Düsseldorf?', en: 'How much does a boat licence cost in Düsseldorf?' },
-        a: { de: 'Prüfungsgebühren: ca. 130 €. Mit Fahrschule und Praxis rechne mit 450–700 € insgesamt. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €130. Including a school and practical lessons, expect €450–700 total. Study the theory with BoatPass for €9.99.' },
+        a: { de: 'Prüfungsgebühren: ca. 130 €. Mit Fahrschule und Praxis rechne je nach Anbieter mit rund 500–650 € insgesamt. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €130. Including a school and practical lessons, expect around €500–650 in total, depending on the school. Study the theory with BoatPass for €9.99.' },
       },
     ],
   },
@@ -224,16 +233,16 @@ export const cities: BoatSchoolCity[] = [
     state: 'Hessen',
     variant: 'inland',
     waterways: {
-      de: 'Main, Nidda und Verbindung zum Rhein-Main-Donau-Kanal',
-      en: 'Main, Nidda and connection to the Rhine-Main-Danube Canal',
+      de: 'Main mit Verbindung zum Rhein und zum Main-Donau-Kanal',
+      en: 'Main with connections to the Rhine and the Main-Danube Canal',
     },
     intro: {
-      de: 'Frankfurt liegt direkt am Main, der eine der wichtigsten Binnenwasserstraßen Deutschlands ist. Über den Rhein-Main-Donau-Kanal ist Frankfurt mit einem europaweiten Wasserstraßennetz verbunden. Der SBF Binnen ist hier ab 15 PS Pflicht.',
-      en: 'Frankfurt sits directly on the Main, one of Germany\'s most important inland waterways. Via the Rhine-Main-Danube Canal, Frankfurt is connected to a Europe-wide waterway network. The inland boat licence is required here above 15 HP.',
+      de: 'Frankfurt liegt direkt am Main, der eine der wichtigsten Binnenwasserstraßen Deutschlands ist. Über den Main-Donau-Kanal ist Frankfurt mit einem europaweiten Wasserstraßennetz verbunden. Der SBF Binnen ist hier über 15 PS Pflicht.',
+      en: 'Frankfurt sits directly on the Main, one of Germany\'s most important inland waterways. Via the Main-Danube Canal, Frankfurt is connected to a Europe-wide waterway network. The inland boat licence is required here above 15 HP.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Frankfurt am Main: SBF-Binnen-Kurse für Main und Rhein-Main-Donau-Kanal. Prüfungstermine und Kosten – jetzt Fahrschule finden.',
-      en: 'Boat schools in Frankfurt am Main: inland licence courses for the Main and the Rhine-Main-Danube canal. Exam dates and costs – find a school now.',
+      de: 'Bootsfahrschulen in Frankfurt am Main: SBF-Binnen-Kurse für den Main und den Main-Donau-Kanal. Prüfungstermine und Kosten – jetzt Fahrschule finden.',
+      en: 'Boat schools in Frankfurt am Main: inland licence courses for the Main and the Main-Danube Canal. Exam dates and costs – find a school now.',
     },
     examInfo: {
       de: 'Prüfungen finden regelmäßig in Frankfurt und Umgebung statt.',
@@ -241,7 +250,7 @@ export const cities: BoatSchoolCity[] = [
     },
     mapsQuery: 'Bootsfahrschule Frankfurt am Main',
     schools: [
-      { name: 'Aquafun Bootsschule Frankfurt', address: 'Frankfurt-Fechenheim, am Main', website: 'https://www.aquafun.de/bootsschulen/frankfurt/', licenses: ['SBF Binnen', 'SBF See'] },
+      { name: 'Aquafun Bootsschule Frankfurt', address: 'Frankfurt-Fechenheim, am Main', website: 'https://www.aquafun.de/bootsschulen/frankfurt/anfahrt_und_kontakt_bootsschule_frankfurt.jsp?mandnr=01', licenses: ['SBF Binnen', 'SBF See'] },
       { name: 'Segel-Center Frankfurt', address: 'Frankfurt am Main', website: 'https://www.segel-center-frankfurt.de/', licenses: ['SBF Binnen', 'SBF See', 'SKS'] },
       { name: 'Boot-Fahrschulteam', address: 'Frankfurter Westhafen', website: 'https://www.boot-fahrschulteam.com/', licenses: ['SBF Binnen', 'SBF See'] },
       { name: 'Sportbootschule Steiner', address: 'Maintal bei Frankfurt', website: 'https://sportbootschule-steiner.de/bootsfuehrerschein-frankfurt/', licenses: ['SBF Binnen', 'SBF See', 'SRC', 'UBI'] },
@@ -249,7 +258,7 @@ export const cities: BoatSchoolCity[] = [
     faq: [
       {
         q: { de: 'Was kostet der Bootsführerschein in Frankfurt?', en: 'How much does a boat licence cost in Frankfurt?' },
-        a: { de: 'Prüfungsgebühren: ca. 130 €. Fahrschulen in Frankfurt verlangen meist 450–650 € für den Kurs. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €130. Schools in Frankfurt typically charge €450–650 for a course. Study the theory with BoatPass for €9.99.' },
+        a: { de: 'Prüfungsgebühren: ca. 130 €. Mit Fahrschule und Praxis rechne je nach Anbieter mit rund 500–650 € insgesamt. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €130. With a school and practical lessons, expect around €500–650 in total, depending on the school. Study the theory with BoatPass for €9.99.' },
       },
     ],
   },
@@ -259,16 +268,16 @@ export const cities: BoatSchoolCity[] = [
     state: 'Baden-Württemberg',
     variant: 'inland',
     waterways: {
-      de: 'Neckar, Max-Eyth-See, Bodensee in Tagesreichweite',
-      en: 'Neckar, Max-Eyth-See, Lake Constance within day-trip reach',
+      de: 'Neckar, Bodensee in Tagesreichweite',
+      en: 'Neckar, Lake Constance within day-trip reach',
     },
     intro: {
       de: 'Stuttgart liegt am Neckar und ist Ausgangspunkt für Touren zum Bodensee – einem der beliebtesten Binnenreviere Deutschlands. Bootsfahrschulen in Stuttgart bieten Kurse für SBF Binnen, oft auch mit Praxisausbildung am Bodensee.',
       en: 'Stuttgart sits on the Neckar and is a starting point for trips to Lake Constance – one of Germany\'s most popular inland waterways. Boat schools in Stuttgart offer inland licence courses, often with practical training at Lake Constance.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Stuttgart: SBF-Binnen-Kurse für Neckar, Max-Eyth-See und den nahen Bodensee. Prüfungstermine und Kosten – jetzt Schule finden.',
-      en: 'Boat schools in Stuttgart: inland licence courses for the Neckar, Max-Eyth-See and nearby Lake Constance. Exam dates and costs – find a school now.',
+      de: 'Bootsfahrschulen in Stuttgart: SBF-Binnen-Kurse für den Neckar und Infos zum Bodenseeschifferpatent. Prüfungstermine und Kosten – jetzt Schule finden.',
+      en: 'Boat schools in Stuttgart: inland licence courses for the Neckar plus the rules on Lake Constance. Exam dates and costs – find a school now.',
     },
     examInfo: {
       de: 'Prüfungen werden in Stuttgart und am Bodensee angeboten.',
@@ -283,7 +292,7 @@ export const cities: BoatSchoolCity[] = [
     faq: [
       {
         q: { de: 'Brauche ich für den Bodensee ein extra Patent?', en: 'Do I need a special licence for Lake Constance?' },
-        a: { de: 'Ja, für den Bodensee gilt ein eigenes Patentsystem. Ab 6 PS (4,41 kW) brauchst du das Bodenseeschifferpatent. Der SBF Binnen allein reicht dort nicht aus.', en: 'Yes, Lake Constance has its own licence system. Above 6 HP (4.41 kW) you need the Bodensee boating patent. The SBF Inland alone is not sufficient there.' },
+        a: { de: 'Ja, für den Bodensee gilt ein eigenes Patentsystem. Über 4,4 kW (6 PS) und unter Segel über 12 m² brauchst du das Bodenseeschifferpatent. Der SBF Binnen allein reicht dort nicht aus.', en: 'Yes, Lake Constance has its own licence system. Above 4.4 kW (6 HP), and under sail above 12 m² of sail area, you need the Bodenseeschifferpatent. The SBF Inland alone is not sufficient there.' },
       },
     ],
   },
@@ -312,8 +321,6 @@ export const cities: BoatSchoolCity[] = [
     schools: [
       { name: 'Sportbootschule Mielke', address: 'Kiel', website: 'https://www.sportbootschule-mielke.de/', licenses: ['SBF Binnen', 'SBF See', 'SKS', 'SRC', 'UBI'] },
       { name: 'Ostseewassersport Poseidon', address: 'Kiel', website: 'https://www.ostseewassersport.de/ausbildung-in-kiel/', licenses: ['SBF Binnen', 'SBF See', 'SRC'] },
-      { name: 'Bootsfahrschule Dietz', address: 'Kiel', website: 'https://yachtcharter-dietz.de/bootsfuehrerschein-kurse-in-kiel/', licenses: ['SBF Binnen', 'SBF See', 'SKS', 'SRC', 'UBI'] },
-      { name: 'Sportbootschule Kiel', address: 'Kiel', website: 'https://www.sportbootschule-kiel.eu/', licenses: ['SBF Binnen', 'SBF See', 'SRC'] },
       { name: 'WSS Zwischen den Meeren', address: 'Kiel', website: 'https://wss-zwischen-den-meeren.de/', licenses: ['SBF Binnen', 'SBF See', 'SKS', 'SRC', 'UBI', 'LRC'] },
     ],
     faq: [
@@ -329,12 +336,12 @@ export const cities: BoatSchoolCity[] = [
     state: 'Mecklenburg-Vorpommern',
     variant: 'coastal',
     waterways: {
-      de: 'Ostsee, Warnow, Warnemünde und Zugang zur Mecklenburgischen Seenplatte',
-      en: 'Baltic Sea, Warnow, Warnemünde and access to the Mecklenburg Lake District',
+      de: 'Ostsee, Unterwarnow und Warnemünde',
+      en: 'Baltic Sea, Lower Warnow and Warnemünde',
     },
     intro: {
-      de: 'Rostock mit dem Seebad Warnemünde ist das Tor zur Ostsee in Mecklenburg-Vorpommern. Die Stadt bietet ideale Bedingungen für den SBF See und über die Warnow auch Zugang zum Binnenschifffahrtsnetz der Mecklenburgischen Seenplatte.',
-      en: 'Rostock with its seaside resort Warnemünde is the gateway to the Baltic Sea in Mecklenburg-Vorpommern. The city offers ideal conditions for the coastal boat licence and via the Warnow, access to the inland waterway network of the Mecklenburg Lake District.',
+      de: 'Rostock mit dem Seebad Warnemünde ist das Tor zur Ostsee in Mecklenburg-Vorpommern. Die Stadt bietet ideale Bedingungen für den SBF See: Auch die Unterwarnow bis zur Eisenbahnbrücke Rostock–Stralsund ist Seeschifffahrtsstraße. Eine schiffbare Verbindung zur Mecklenburgischen Seenplatte gibt es nicht.',
+      en: 'Rostock with its seaside resort Warnemünde is the gateway to the Baltic Sea in Mecklenburg-Vorpommern. The city offers ideal conditions for the coastal boat licence: the Lower Warnow up to the Rostock–Stralsund railway bridge is also a coastal waterway. There is no navigable connection to the Mecklenburg Lake District.',
     },
     metaDescription: {
       de: 'Bootsfahrschulen in Rostock: SBF-See-Kurse für Ostsee, Warnow und Warnemünde. Prüfungstermine und Kosten im Vergleich – jetzt Fahrschule finden.',
@@ -346,14 +353,13 @@ export const cities: BoatSchoolCity[] = [
     },
     mapsQuery: 'Bootsfahrschule Rostock',
     schools: [
-      { name: 'Baltic Sport Warnemünde', address: 'Am Bahnhof 3, 18119 Rostock-Warnemünde', website: 'https://www.balticsport.de/', phone: '0381 2009555', licenses: ['SBF Binnen', 'SBF See', 'SKS', 'SRC', 'UBI'] },
       { name: 'Wasport Bootsfahrschule', address: 'Warnowufer 58, 18057 Rostock', website: 'https://www.wasport.de/', licenses: ['SBF Binnen', 'SBF See', 'SKS'] },
       { name: 'Renós Bootsschule / Wasser360', address: 'Rostock-Gehlsdorf', website: 'https://www.wasser360.de/', licenses: ['SBF Binnen', 'SBF See'] },
     ],
     faq: [
       {
         q: { de: 'Was kostet der SBF See in Rostock?', en: 'How much does the SBF Coastal cost in Rostock?' },
-        a: { de: 'Prüfungsgebühren: ca. 148 €. Fahrschulen in Rostock bieten Komplettkurse ab 500 €. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €148. Boat schools in Rostock offer complete courses from €500. Study the theory with BoatPass for €9.99.' },
+        a: { de: 'Prüfungsgebühren: ca. 148 €. Mit Fahrschule und Praxis rechne je nach Anbieter mit rund 500–650 € insgesamt. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €148. With a school and practical lessons, expect around €500–650 in total, depending on the school. Study the theory with BoatPass for €9.99.' },
       },
     ],
   },
@@ -363,16 +369,20 @@ export const cities: BoatSchoolCity[] = [
     state: 'Bremen',
     variant: 'both',
     waterways: {
-      de: 'Weser, Lesum, Werdersee und Zugang zur Nordsee über Bremerhaven',
-      en: 'Weser, Lesum, Werdersee and North Sea access via Bremerhaven',
+      de: 'Mittelweser, Unterweser, Lesum und Zugang zur Nordsee über Bremerhaven',
+      en: 'Middle Weser, Lower Weser, Lesum and North Sea access via Bremerhaven',
+    },
+    licenceNote: {
+      de: 'Die Grenze verläuft mitten durch Bremen: Die Weser unterhalb der Eisenbahnbrücke und die Lesum sind Seeschifffahrtsstraßen, dort brauchst du über 15 PS den SBF See. Für die Mittelweser oberhalb der Brücke gilt der SBF Binnen.',
+      en: 'The boundary runs right through Bremen: the Weser below the railway bridge and the Lesum are coastal waterways, where you need the SBF Coastal above 15 HP. For the Middle Weser above the bridge, the SBF Inland applies.',
     },
     intro: {
       de: 'Bremen liegt an der Weser und ist über Bremerhaven direkt mit der Nordsee verbunden. Die Hansestadt bietet Ausbildung für SBF Binnen und SBF See – ideal für alle, die sowohl auf Binnengewässern als auch auf See fahren möchten.',
       en: 'Bremen sits on the Weser and is directly connected to the North Sea via Bremerhaven. The Hanseatic city offers training for both inland and coastal boat licences – ideal for those who want to navigate both inland waters and the sea.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Bremen: SBF Binnen & SBF See für Weser, Werdersee und Nordsee-Zugang über Bremerhaven. Prüfungstermine – jetzt Schule finden.',
-      en: 'Boat schools in Bremen: inland and coastal licence courses for the Weser, Werdersee and North Sea access via Bremerhaven. Find a school now.',
+      de: 'Bootsfahrschulen in Bremen: SBF Binnen & SBF See für Weser, Lesum und Nordsee-Zugang über Bremerhaven. Prüfungstermine – jetzt Schule finden.',
+      en: 'Boat schools in Bremen: inland and coastal licence courses for the Weser, Lesum and North Sea access via Bremerhaven. Find a school now.',
     },
     examInfo: {
       de: 'Prüfungen werden in Bremen und Bremerhaven angeboten.',
@@ -382,12 +392,11 @@ export const cities: BoatSchoolCity[] = [
     schools: [
       { name: 'Bremer Segelschule', address: 'Landrat-Christians-Str. 99, 28779 Bremen', website: 'https://www.bremer-segelschule.de/', phone: '0421 601655', licenses: ['SBF Binnen', 'SBF See', 'SKS'] },
       { name: 'BOOTSAUSBILDUNG.com', address: 'Bremen', website: 'https://www.bootsausbildung.com/', licenses: ['SBF Binnen', 'SBF See', 'SRC', 'UBI'] },
-      { name: 'Bootsfahrschule Dietz', address: 'Bremen / Bremerhaven', website: 'https://www.bootsfahrschule-dietz.de/', licenses: ['SBF Binnen', 'SBF See'] },
     ],
     faq: [
       {
         q: { de: 'Was kostet der Bootsführerschein in Bremen?', en: 'How much does a boat licence cost in Bremen?' },
-        a: { de: 'Prüfungsgebühren: ca. 130–148 €. Mit Fahrschule und Praxis rechne mit 450–700 €. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €130–148. Including a school and practical lessons, expect €450–700. Study the theory with BoatPass for €9.99.' },
+        a: { de: 'Prüfungsgebühren: ca. 130–148 €. Mit Fahrschule und Praxis rechne je nach Anbieter mit rund 500–650 € insgesamt. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €130–148. Including a school and practical lessons, expect around €500–650 in total, depending on the school. Study the theory with BoatPass for €9.99.' },
       },
     ],
   },
@@ -397,16 +406,16 @@ export const cities: BoatSchoolCity[] = [
     state: 'Niedersachsen',
     variant: 'inland',
     waterways: {
-      de: 'Mittellandkanal, Maschsee, Steinhuder Meer und Leine',
-      en: 'Mittelland Canal, Maschsee, Steinhuder Meer and Leine',
+      de: 'Mittellandkanal mit Stichkanälen',
+      en: 'Mittelland Canal and its branch canals',
     },
     intro: {
-      de: 'Hannover liegt am Mittellandkanal – der längsten künstlichen Wasserstraße Deutschlands. Das Steinhuder Meer, Niedersachsens größter See, ist nur 30 km entfernt. Die Region bietet abwechslungsreiche Reviere für den SBF Binnen.',
-      en: 'Hanover sits on the Mittelland Canal – Germany\'s longest artificial waterway. The Steinhuder Meer, Lower Saxony\'s largest lake, is only 30 km away. The region offers diverse areas for the inland boat licence.',
+      de: 'Hannover liegt am Mittellandkanal – der längsten künstlichen Wasserstraße Deutschlands. Er ist das Revier für den SBF Binnen. Auf dem Steinhuder Meer, Niedersachsens größtem See, sind Boote mit Verbrennungsmotor nicht erlaubt, dort wird gesegelt.',
+      en: 'Hanover sits on the Mittelland Canal – Germany\'s longest artificial waterway. It is the area for the inland boat licence. On the Steinhuder Meer, Lower Saxony\'s largest lake, boats with combustion engines are not allowed; it is a sailing lake.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Hannover: SBF-Binnen-Kurse für Mittellandkanal, Maschsee und Steinhuder Meer. Prüfungstermine und Kosten – jetzt Schule finden.',
-      en: 'Boat schools in Hanover: inland licence courses for the Mittelland Canal, Maschsee and Steinhuder Meer. Exam dates and costs – find a school now.',
+      de: 'Bootsfahrschulen in Hannover: SBF-Binnen-Kurse für den Mittellandkanal und seine Stichkanäle. Prüfungstermine und Kosten – jetzt Schule finden.',
+      en: 'Boat schools in Hanover: inland licence courses for the Mittelland Canal and its branch canals. Exam dates and costs – find a school now.',
     },
     examInfo: {
       de: 'Prüfungen finden regelmäßig in Hannover statt.',
@@ -414,14 +423,13 @@ export const cities: BoatSchoolCity[] = [
     },
     mapsQuery: 'Bootsfahrschule Hannover',
     schools: [
-      { name: 'Bootsfahrschule Hannover', address: 'Werftstraße 19, 30163 Hannover', website: 'https://www.bootsfahrschule-hannover.de/', phone: '0511 2625544', licenses: ['SBF Binnen', 'SBF See', 'SRC', 'UBI'] },
       { name: 'Yachtfahrschule Hannover', address: 'Hannover', website: 'https://www.yachtfahrschule.de/', licenses: ['SBF Binnen', 'SBF See', 'SKS'] },
       { name: 'Bootsfahrschule Yachthafen', address: 'Steinhuder Meer, Hannover Region', website: 'https://www.bootsfahrschule-yachthafen.de/', licenses: ['SBF Binnen', 'SBF See'] },
     ],
     faq: [
       {
         q: { de: 'Was kostet der Bootsführerschein in Hannover?', en: 'How much does a boat licence cost in Hanover?' },
-        a: { de: 'Prüfungsgebühren: ca. 130 €. Fahrschulen in Hannover bieten Kurse ab ca. 400 €. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €130. Schools in Hanover offer courses from approx. €400. Study the theory with BoatPass for €9.99.' },
+        a: { de: 'Prüfungsgebühren: ca. 130 €. Mit Fahrschule und Praxis rechne je nach Anbieter mit rund 500–650 € insgesamt. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €130. With a school and practical lessons, expect around €500–650 in total, depending on the school. Study the theory with BoatPass for €9.99.' },
       },
     ],
   },
@@ -431,16 +439,16 @@ export const cities: BoatSchoolCity[] = [
     state: 'Sachsen',
     variant: 'inland',
     waterways: {
-      de: 'Elbe, Talsperre Malter, Talsperre Pöhl und Sächsische Schweiz',
-      en: 'Elbe, Malter Reservoir, Pöhl Reservoir and Saxon Switzerland',
+      de: 'Elbe und Sächsische Schweiz',
+      en: 'Elbe and Saxon Switzerland',
     },
     intro: {
-      de: 'Dresden liegt an der Elbe und ist Ausgangspunkt für Touren durch die Sächsische Schweiz. Die Talsperren der Umgebung bieten zusätzliche Reviere für Motorboot- und Segelausbildung. Der SBF Binnen ist ab 15 PS Pflicht.',
-      en: 'Dresden sits on the Elbe and is a starting point for tours through Saxon Switzerland. The surrounding reservoirs offer additional areas for motorboat and sailing training. The inland boat licence is required above 15 HP.',
+      de: 'Dresden liegt an der Elbe und ist Ausgangspunkt für Touren durch die Sächsische Schweiz. Der SBF Binnen ist auf der Elbe über 15 PS Pflicht. Auf den Talsperren der Umgebung gelten eigene Regeln, Verbrennungsmotoren sind dort oft nicht erlaubt.',
+      en: 'Dresden sits on the Elbe and is a starting point for tours through Saxon Switzerland. On the Elbe the inland boat licence is required above 15 HP. The surrounding reservoirs have their own rules, and combustion engines are often not allowed there.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Dresden: SBF-Binnen-Kurse für Elbe und die Talsperren im Umland. Prüfungstermine bei DMYV & DSV im Überblick – jetzt Schule finden.',
-      en: 'Boat schools in Dresden: inland boating licence courses for the Elbe and nearby reservoirs. Exam dates and costs compared – find a school now.',
+      de: 'Bootsfahrschulen in Dresden: SBF-Binnen-Kurse für die Elbe und die Sächsische Schweiz. Prüfungstermine bei DMYV & DSV im Überblick – jetzt Schule finden.',
+      en: 'Boat schools in Dresden: inland boating licence courses for the Elbe and Saxon Switzerland. Exam dates and costs compared – find a school now.',
     },
     examInfo: {
       de: 'DMYV-Prüfungen finden regelmäßig in Dresden statt.',
@@ -449,13 +457,12 @@ export const cities: BoatSchoolCity[] = [
     mapsQuery: 'Bootsfahrschule Dresden',
     schools: [
       { name: 'Yachtschule Dresden', address: 'Tharandter Str. 45a, 01159 Dresden', website: 'https://www.yachtschule-dresden.de/', phone: '0351 4272888', licenses: ['SBF Binnen', 'SBF See', 'SKS'] },
-      { name: 'Skipper Akademie Dresden', address: 'Dresden', website: 'https://www.skipper-akademie.de/', licenses: ['SBF Binnen', 'SBF See', 'SRC'] },
       { name: 'Bootsschule Dresden', address: 'Dresden', website: 'https://www.bootsschule-dresden.de/', licenses: ['SBF Binnen', 'SBF See'] },
     ],
     faq: [
       {
         q: { de: 'Was kostet der Bootsführerschein in Dresden?', en: 'How much does a boat licence cost in Dresden?' },
-        a: { de: 'Prüfungsgebühren: ca. 130 €. Fahrschulen in Dresden bieten Kurse ab ca. 400 €. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €130. Schools in Dresden offer courses from approx. €400. Study the theory with BoatPass for €9.99.' },
+        a: { de: 'Prüfungsgebühren: ca. 130 €. Mit Fahrschule und Praxis rechne je nach Anbieter mit rund 500–650 € insgesamt. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €130. With a school and practical lessons, expect around €500–650 in total, depending on the school. Study the theory with BoatPass for €9.99.' },
       },
     ],
   },
@@ -463,14 +470,18 @@ export const cities: BoatSchoolCity[] = [
     slug: 'luebeck',
     name: 'Lübeck',
     state: 'Schleswig-Holstein',
-    variant: 'coastal',
+    variant: 'both',
     waterways: {
       de: 'Trave, Lübecker Bucht, Ostsee und Elbe-Lübeck-Kanal',
       en: 'Trave, Lübeck Bay, Baltic Sea and Elbe-Lübeck Canal',
     },
+    licenceNote: {
+      de: 'Für die Trave bis zur Eisenbahnhubbrücke in Lübeck, Travemünde und die Ostsee brauchst du über 15 PS den SBF See. Für den Elbe-Lübeck-Kanal und die Trave oberhalb der Hubbrücke gilt der SBF Binnen.',
+      en: 'For the Trave up to the railway lift bridge in Lübeck, Travemünde and the Baltic Sea you need the SBF Coastal above 15 HP. For the Elbe-Lübeck Canal and the Trave above the lift bridge, the SBF Inland applies.',
+    },
     intro: {
-      de: 'Lübeck liegt an der Trave mit direktem Zugang zur Ostsee über Travemünde. Der Elbe-Lübeck-Kanal verbindet die Hansestadt mit dem Binnenwasserstraßennetz. Für die Ostsee brauchst du den SBF See.',
-      en: 'Lübeck sits on the Trave with direct access to the Baltic Sea via Travemünde. The Elbe-Lübeck Canal connects the Hanseatic city to the inland waterway network. For the Baltic Sea, you need the coastal boat licence.',
+      de: 'Lübeck liegt an der Trave mit direktem Zugang zur Ostsee über Travemünde. Der Elbe-Lübeck-Kanal verbindet die Hansestadt mit dem Binnenwasserstraßennetz. Für Trave und Ostsee brauchst du den SBF See, für den Kanal den SBF Binnen.',
+      en: 'Lübeck sits on the Trave with direct access to the Baltic Sea via Travemünde. The Elbe-Lübeck Canal connects the Hanseatic city to the inland waterway network. For the Trave and the Baltic Sea you need the coastal licence, for the canal the inland licence.',
     },
     metaDescription: {
       de: 'Bootsfahrschulen in Lübeck: SBF-See-Kurse für Trave, Lübecker Bucht und Ostsee. Prüfungstermine und Kosten im Vergleich – jetzt Fahrschule finden.',
@@ -482,14 +493,12 @@ export const cities: BoatSchoolCity[] = [
     },
     mapsQuery: 'Bootsfahrschule Lübeck',
     schools: [
-      { name: 'Wasserfahrschule Travemünde', address: 'Travemünde, 23570 Lübeck', website: 'https://www.wasserfahrschule-travemuende.de/', phone: '04502 880033', licenses: ['SBF Binnen', 'SBF See', 'SKS', 'SRC'] },
-      { name: 'Aquafun Bootsschule Lübeck', address: 'Lübeck', website: 'https://www.aquafun.de/bootsschulen/luebeck/', licenses: ['SBF Binnen', 'SBF See'] },
-      { name: 'Bootsfahrschule Dietz Lübeck', address: 'Lübeck / Travemünde', website: 'https://www.bootsfahrschule-dietz.de/', licenses: ['SBF Binnen', 'SBF See'] },
+      { name: 'Wasserfahrschule Travemünde', address: 'Travemünde, 23570 Lübeck', website: 'http://www.wasserfahrschule-travemuende.de/', phone: '04502 880033', licenses: ['SBF Binnen', 'SBF See', 'SKS', 'SRC'] },
     ],
     faq: [
       {
         q: { de: 'Was kostet der SBF See in Lübeck?', en: 'How much does the SBF Coastal cost in Lübeck?' },
-        a: { de: 'Prüfungsgebühren: ca. 148 €. Fahrschulen in Lübeck bieten Komplettkurse ab ca. 500 €. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €148. Schools in Lübeck offer complete courses from approx. €500. Study the theory with BoatPass for €9.99.' },
+        a: { de: 'Prüfungsgebühren: ca. 148 €. Mit Fahrschule und Praxis rechne je nach Anbieter mit rund 500–650 € insgesamt. Die Theorie lernst du mit BoatPass für 9,99 €.', en: 'Exam fees: approx. €148. With a school and practical lessons, expect around €500–650 in total, depending on the school. Study the theory with BoatPass for €9.99.' },
       },
     ],
   },

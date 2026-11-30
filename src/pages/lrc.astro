@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: 'Was kostet das LRC?',
-    a: 'Die amtliche Prüfungsgebühr für das LRC variiert je nach Verband und Bundesland und liegt bei rund 188–207 €. Ein optionaler Vorbereitungskurs kostet zusätzlich etwa 300–500 €, ist aber nicht vorgeschrieben. Diese Gebühren sind unabhängig vom BoatPass LRC-Lernmodul (einmalig ' + priceText('lrc', 'de') + ').',
+    a: 'Die amtliche Prüfungsgebühr für das LRC beträgt 187,48 €. Wer das SRC schon hat, zahlt 138,63 €. Die Gebühren sind bundesweit gleich. Ein optionaler Vorbereitungskurs kostet zusätzlich etwa 300–500 €, ist aber nicht vorgeschrieben. Diese Gebühren sind unabhängig vom BoatPass LRC-Lernmodul (einmalig ' + priceText('lrc', 'de') + ').',
   },
   {
     q: 'Ab welchem Alter kann ich das LRC machen?',
@@ -105,12 +105,12 @@ const definedTermSchema = {
 };
 
 const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'UKW & Betriebsverfahren', desc: 'Seefunk, DSC, Sprechprozeduren & GMDSS-Überblick', count: 19, icon: 'microphone' },
-  { name: 'Grenz- & Kurzwelle', desc: 'MF/HF-Funk, NAVTEX & Übertragungsverfahren', count: 15, icon: 'wifi' },
-  { name: 'Satellitenfunk', desc: 'GMDSS-Satellit, Inmarsat, EPIRB & SART', count: 13, icon: 'satellite' },
-  { name: 'Not- & Sicherheitsverkehr', desc: 'Mayday, Distress-DSC & SAR-Koordination', count: 11, icon: 'shield' },
-  { name: 'Funkvorschriften', desc: 'ITU VO Funk, Seegebiete A1–A4 & Zertifizierung', count: 10, icon: 'scale' },
-  { name: 'Englisch & Phonetik', desc: 'Seenot-Englisch, Buchstabiertafel & Notrufe', count: 8, icon: 'document' },
+  { name: 'Seefunkdienst, Satelliten & GMDSS', desc: 'Grundlagen, Seegebiete & Satellitendienste', count: 14, icon: 'scale' },
+  { name: 'Funkeinrichtungen & Seefunkstellen', desc: 'Funkzeugnisse & Berechtigungen', count: 4, icon: 'search' },
+  { name: 'Digitaler Selektivruf (DSC)', desc: 'DSC auf Grenz- und Kurzwelle', count: 6, icon: 'bell' },
+  { name: 'Grenz- & Kurzwellen-Sprechfunk', desc: 'GW/KW-Sprechfunk & Funkwellenausbreitung', count: 16, icon: 'wifi' },
+  { name: 'Betriebsverfahren', desc: 'Not-, Dringlichkeits- und Sicherheitsverkehr', count: 10, icon: 'microphone' },
+  { name: 'Inmarsat', desc: 'Satellitensysteme, Notalarm & Verkehrsabwicklung', count: 26, icon: 'satellite' },
 ];
 ---
 
@@ -143,7 +143,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Fragenkatalog', v: '76 Fragen' },
         { k: 'Theorie', v: '20 Min, bestanden ab 11 richtig' },
         { k: 'Praxis', v: 'Bedienung GMDSS-Geräte' },
-        { k: 'Prüfungsgebühr', v: 'ca. 188–207 €' },
+        { k: 'Prüfungsgebühr', v: '187,48 €' },
         { k: 'Mindestalter', v: '18 Jahre (Antrag)' },
       ]}
     />
@@ -178,7 +178,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <h2 class="pg-h2">So hilft BoatPass beim LRC</h2>
       <div class="pg-rows">
         {([
-          { icon: 'book', title: 'Vollständiger LRC-Fragenkatalog', desc: 'Alle offiziellen LRC-Fragen – inklusive SRC-Teil und LRC-Erweiterung – immer aktuell.' },
+          { icon: 'book', title: 'Vollständiger LRC-Fragenkatalog', desc: 'Alle 76 amtlichen LRC-Fragen, immer aktuell. Den SRC-Katalog übst du im SRC-Modul.' },
           { icon: 'target', title: 'Prüfungssimulation', desc: 'Übe unter echten Bedingungen: schriftliche Theorieprüfung mit Bestehensgrenze und Zeitdruck.' },
           { icon: 'refresh', title: 'Fehlertraining', desc: 'Nur deine Schwachstellen üben – kein Zeitverlust mit bereits Gelerntem.' },
           { icon: 'chart', title: 'Fortschritt nach Kategorie', desc: 'Sieh, welche LRC-Themen du sicher beherrschst und wo noch Lücken sind.' },
@@ -283,7 +283,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
             <p class="pg-fee-label">Zulassung, Prüfung & Erteilung</p>
             <p class="pg-fee-desc">Amtliche Gebühr über DSV / DMYV (Theorie + Praxis + Zeugnis)</p>
           </div>
-          <p class="pg-fee-price h-num">ca. 188 €</p>
+          <p class="pg-fee-price h-num">187,48 €</p>
         </div>
         <div class="pg-fee">
           <div>
@@ -294,7 +294,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
       </div>
       <p class="pg-note pg-note--sm pg-note--after">
-        Die genaue Prüfungsgebühr variiert je nach Verband und Bundesland (ca. 188–207 €). Ein Vorbereitungskurs ist nicht vorgeschrieben – die Theorie kannst du auch eigenständig mit dem offiziellen Fragenkatalog lernen. Diese amtlichen Gebühren sind unabhängig vom BoatPass LRC-Lernmodul (einmalig {priceText('lrc', 'de')}).
+        Wer das SRC schon hat, zahlt 138,63 €. Die Gebühren sind bundesweit gleich. Ein Vorbereitungskurs ist nicht vorgeschrieben – die Theorie kannst du auch eigenständig mit dem offiziellen Fragenkatalog lernen. Diese amtlichen Gebühren sind unabhängig vom BoatPass LRC-Lernmodul (einmalig {priceText('lrc', 'de')}).
       </p>
     </section>
 

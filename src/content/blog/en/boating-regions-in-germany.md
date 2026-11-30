@@ -3,7 +3,7 @@ title: "Boating Regions in Germany – Where Can You Sail with the SBF?"
 seoTitle: "Boating Regions in Germany: Which Licence?"
 description: "Lake Constance, the Mecklenburg Lake District, the Baltic or the Rhine: Germany's most popular boating regions and which licence you need there."
 date: 2026-07-22
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Preparation"]
 readingTime: 9
 lang: en
@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "wassersport-reviere-deutschland"
 faq:
   - question: "Which licence do you need for the Mecklenburg Lake District?"
-    answer: "The SBF Inland is sufficient for the Mecklenburg Lake District, since the entire region consists of inland waterways."
+    answer: "The SBF Inland is sufficient for the Mecklenburg Lake District, on the federal waterways (Müritz-Elde waterway, Upper Havel waterway and the large lakes between them). On smaller state waters, state law applies."
   - question: "Which licence applies on Lake Constance?"
     answer: "On Lake Constance, the Lake Constance Boating Licence (Bodenseeschifferpatent, BSP) applies instead of the SBF, governed by its own international agreement between Germany, Austria and Switzerland."
   - question: "Do you need the SBF Coastal or SBF Inland for the Baltic Sea?"
@@ -24,13 +24,13 @@ Germany offers a surprisingly wide range of boating regions, from calm lake dist
 
 ## SBF Inland or SBF Coastal – the basic distinction
 
-Before getting into individual regions, here's the basic rule: the **[SBF Inland](/en/sbf-inland/)** is valid on inland waterways, meaning rivers, canals and lakes away from the coast. The **[SBF Coastal](/en/sbf-coastal/)** is valid on maritime waterways, meaning the coastal waters of the North Sea and Baltic Sea as well as the lower reaches of certain rivers that still count as maritime waterways. For the exact boundary between the two, for example on the Elbe or the Trave, see our article [SBF Validity: Which Licence Is Valid Where?](/en/blog/sbf-validity-which-license-where/). If you're unsure which licence fits your specific plans, our [licences overview](/en/licenses/) can help you narrow it down.
+Before getting into individual regions, here's the basic rule: the **[SBF Inland](/en/sbf-inland/)** is valid on inland waterways, meaning the rivers, canals and lakes that are federal waterways. The **[SBF Coastal](/en/sbf-coastal/)** is valid on maritime waterways, meaning the coastal waters of the North Sea and Baltic Sea as well as the lower reaches of certain rivers that still count as maritime waterways. For the exact boundary between the two, for example on the Elbe or the Trave, see our article [SBF Validity: Which Licence Is Valid Where?](/en/blog/sbf-validity-which-license-where/). If you're unsure which licence fits your specific plans, our [licences overview](/en/licenses/) can help you narrow it down.
 
 ## Popular inland regions
 
 ### The Mecklenburg Lake District
 
-The Mecklenburg Lake District around the Müritz is one of Germany's most popular inland boating regions. Numerous lakes are connected by canals, making it possible to plan multi-day trips without ever leaving the wider area of a single lake system. The **SBF Inland** is sufficient here, since the entire region consists of inland waterways. Thanks to the many small bays and the often busy recreational traffic in summer, the region is also a good place to gain your first hands-on experience after passing the exam, for example on a chartered boat.
+The Mecklenburg Lake District around the Müritz is one of Germany's most popular inland boating regions. Numerous lakes are connected by canals, making it possible to plan multi-day trips without ever leaving the wider area of a single lake system. The **SBF Inland** is sufficient on the federal waterways. On smaller lakes that are state waters, state law applies; motorboats are sometimes not allowed there at all. Thanks to the many small bays and the often busy recreational traffic in summer, the region is also a good place to gain your first hands-on experience after passing the exam, for example on a chartered boat.
 
 ### Berlin and Brandenburg
 

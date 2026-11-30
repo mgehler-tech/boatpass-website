@@ -3,7 +3,7 @@ title: "Kinder und Jugendliche am Steuer – ab wann dürfen sie ein Boot führe
 seoTitle: "Ab wann dürfen Kinder Boot fahren?"
 description: "Ruderboot, SUP, führerscheinfreier Motor oder Sportbootführerschein: Welches Mindestalter für Kinder und Jugendliche auf dem Wasser wirklich gilt."
 date: 2026-08-06
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -13,7 +13,7 @@ faq:
   - question: "Ab welchem Alter dürfen Kinder ohne Motor Boot fahren?"
     answer: "Für muskelbetriebene Boote wie Ruderboote, Kanus, Kajaks oder SUPs gibt es kein gesetzliches Mindestalter und keine Führerscheinpflicht. Entscheidend ist, dass Kinder schwimmen können und eine passende Rettungsweste tragen. Die Aufsichtspflicht liegt bei den Erziehungsberechtigten."
   - question: "Dürfen Kinder unter 16 Jahren ein Motorboot führen?"
-    answer: "Auf Binnenschifffahrtsstraßen nicht: Dort muss am Ruder jedes Boots mit Motor eine Person von mindestens 16 Jahren stehen (§ 1.09 BinSchStrO), auch bei führerscheinfreien Booten bis 15 PS (11,03 kW). Auf Seeschifffahrtsstraßen schreiben weder die Sportbootführerscheinverordnung noch die Seeschifffahrtsstraßen-Ordnung ein Mindestalter für führerscheinfreie Boote vor; dort liegt die Verantwortung bei den Erziehungsberechtigten. Für den Sportbootführerschein mit Antriebsmaschine gilt überall 16 Jahre."
+    answer: "Auf Binnenschifffahrtsstraßen nicht: Dort muss am Ruder jedes Boots mit Motor eine Person von mindestens 16 Jahren stehen (§ 1.09 BinSchStrO), auch bei führerscheinfreien Booten bis 15 PS (11,03 kW). Nur auf einzeln aufgezählten Strecken reichen mit Vereinsausweis 12 Jahre, wenn das Boot höchstens 5 m lang ist und der Motor höchstens 3,68 kW (5 PS) hat. Auf Seeschifffahrtsstraßen schreiben weder die Sportbootführerscheinverordnung noch die Seeschifffahrtsstraßen-Ordnung ein Mindestalter für führerscheinfreie Boote vor; dort liegt die Verantwortung bei den Erziehungsberechtigten. Für den Sportbootführerschein mit Antriebsmaschine gilt überall 16 Jahre."
   - question: "Ab welchem Alter kann man sich zur SBF-Prüfung anmelden?"
     answer: "Die Anmeldung ist drei Monate vor dem Mindestalter möglich: mit 15 Jahren und 9 Monaten für SBF Binnen und See unter Motor, mit 13 Jahren und 9 Monaten für SBF Binnen unter Segel. Der Schein wird erst ab Mindestalter ausgehändigt; Minderjährige brauchen die Einverständniserklärung eines Erziehungsberechtigten."
   - question: "Was ist der DSV-Jugendsegelschein?"
@@ -43,6 +43,7 @@ Damit du auf einen Blick siehst, welche Regel für welches Boot gilt, hier die w
 |---|---|
 | Ruderboot, Kanu, Kajak, SUP (ohne Motor) | kein festes Mindestalter |
 | Motorboot bis 15 PS (führerscheinfrei), Binnen | 16 Jahre |
+| Motorboot bis 5 PS und 5 m Länge, Strecken nach § 1.09 Nr. 5 BinSchStrO | 12 Jahre mit Vereinsausweis |
 | Motorboot bis 15 PS (führerscheinfrei), See | keine gesetzliche Altersgrenze |
 | SBF Binnen / SBF See unter Motor | 16 Jahre |
 | SBF Binnen unter Segel | 14 Jahre |
@@ -52,11 +53,13 @@ Damit du auf einen Blick siehst, welche Regel für welches Boot gilt, hier die w
 
 Sobald ein Motor ins Spiel kommt, wird es strenger. Auf den **Binnenschifffahrtsstraßen** muss das Ruder jedes Fahrzeugs mit Antriebsmaschine mit einer Person von **mindestens 16 Jahren** besetzt sein (§ 1.09 BinSchStrO) – unabhängig davon, ob ein Sportbootführerschein nötig ist oder nicht.
 
-Das betrifft auch die beliebte **15-PS-Regel**: Motorboote mit einer Nutzleistung bis einschließlich 15 PS (11,03 kW) dürfen zwar ohne amtlichen Sportbootführerschein gefahren werden, auf Binnengewässern aber eben erst ab 16 Jahren. Mehr zu dieser Regel und ihren Ausnahmen (Bodensee, regionale Sonderzonen) liest du in unserem Artikel [Boot fahren ohne Führerschein](/blog/boot-fahren-ohne-fuehrerschein-15-ps/). Ein zwölf- oder vierzehnjähriges Kind darf dort also auch ein kleines, führerscheinfreies Motorboot nicht eigenständig führen, egal wie schwach der Motor ist.
+Eine Ausnahme gibt es auf den Strecken, die § 1.09 Nr. 5 BinSchStrO einzeln aufzählt (etwa Teile von Aller, Lahn, Fulda, Werra, Weser, Saale und Peene): Dort genügen **12 Jahre**, wenn das Boot höchstens 5 m lang ist, der Motor höchstens 3,68 kW (5 PS) leistet und der Rudergänger den Ausweis eines Vereins mitführt, der einem anerkannten Wassersport-Spitzenverband angeschlossen ist.
+
+Das betrifft auch die beliebte **15-PS-Regel**: Motorboote mit einer Nutzleistung bis einschließlich 15 PS (11,03 kW) dürfen zwar ohne amtlichen Sportbootführerschein gefahren werden, auf Binnengewässern aber bis auf diese Ausnahme erst ab 16 Jahren. Mehr zu dieser Regel und ihren Ausnahmen (Bodensee, regionale Sonderzonen) liest du in unserem Artikel [Boot fahren ohne Führerschein](/blog/boot-fahren-ohne-fuehrerschein-15-ps/). Ein zwölf- oder vierzehnjähriges Kind darf dort also abseits der genannten Strecken auch ein kleines, führerscheinfreies Motorboot nicht eigenständig führen.
 
 ### Auf See: keine gesetzliche Altersgrenze für führerscheinfreie Boote
 
-Auf den **Seeschifffahrtsstraßen**, also den Bundeswasserstraßen im Küstenbereich, ist die Lage anders: Weder die Sportbootführerscheinverordnung noch die Seeschifffahrtsstraßen-Ordnung legen für führerscheinfreie Boote bis 11,03 kW (15 PS) ein Mindestalter fest. Eine früher oft genannte Sonderregel für Motoren bis 3,68 kW (rund 5 PS) stammt aus älterem Recht und steht in der seit 2017 geltenden Sportbootführerscheinverordnung nicht mehr.
+Auf den **Seeschifffahrtsstraßen**, also den Bundeswasserstraßen im Küstenbereich, ist die Lage anders: Weder die Sportbootführerscheinverordnung noch die Seeschifffahrtsstraßen-Ordnung legen für führerscheinfreie Boote bis 11,03 kW (15 PS) ein Mindestalter fest. Die Ausnahme für Motoren bis 3,68 kW (5 PS) betrifft nur Binnenschifffahrtsstraßen.
 
 Das heißt nicht, dass Kinder dort allein losfahren sollten. Die Aufsichtspflicht der Eltern bleibt bestehen, Vermieter setzen meist eigene Altersgrenzen, und wer von der Küste in Binnengewässer einfährt, unterliegt dort wieder der 16-Jahre-Grenze.
 
@@ -92,7 +95,7 @@ Wie streng die Aufsicht im Einzelfall ausfallen muss, hängt immer vom Alter des
 
 ## Kinder am Ruder auf dem Charterboot
 
-Ein häufiger Fall in der Praxis: Die Familie ist mit einem gecharterten Boot unterwegs, ein Elternteil hat den SBF, und das Kind darf unter Aufsicht auch mal selbst steuern. Das ist grundsätzlich möglich und für viele Kinder ein großer Motivationsschub, ändert aber nichts an der rechtlichen Verantwortung: **Verantwortlicher Schiffsführer** bleibt immer die Person, die den Sportbootführerschein besitzt und als Skipper eingetragen ist. Sie muss jederzeit eingreifen können, wenn eine Situation zu anspruchsvoll wird, und trägt im Ernstfall die Verantwortung, auch wenn gerade das Kind am Ruder stand. Wie du generell abwägst, ob eigenes Boot oder Charterboot besser zu deiner Familie passt, beschreibt unser Artikel [Eigenes Boot oder Charterboot](/blog/sbf-eigenes-boot-oder-charterboot/).
+Ein häufiger Fall in der Praxis: Die Familie ist mit einem gecharterten Boot unterwegs, ein Elternteil hat den SBF, und das Kind möchte unter Aufsicht auch mal selbst steuern. Auf Binnenschifffahrtsstraßen geht das erst ab 16 Jahren, denn dort muss das Ruder eines Motorboots immer mit einer mindestens 16 Jahre alten Person besetzt sein (§ 1.09 BinSchStrO, Ausnahme siehe oben). Auf Seeschifffahrtsstraßen gibt es diese Altersgrenze nicht. An der rechtlichen Verantwortung ändert das nichts: **Verantwortlicher Schiffsführer** bleibt immer die Person, die den Sportbootführerschein besitzt und als Skipper eingetragen ist. Sie muss jederzeit eingreifen können, wenn eine Situation zu anspruchsvoll wird, und trägt im Ernstfall die Verantwortung, auch wenn gerade das Kind am Ruder stand. Wie du generell abwägst, ob eigenes Boot oder Charterboot besser zu deiner Familie passt, beschreibt unser Artikel [Eigenes Boot oder Charterboot](/blog/sbf-eigenes-boot-oder-charterboot/).
 
 ## Praktische Tipps für den sicheren Einstieg
 

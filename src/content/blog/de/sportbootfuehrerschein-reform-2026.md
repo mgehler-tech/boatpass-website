@@ -3,7 +3,7 @@ title: "Sportbootführerschein-Reform 2026: Was sich ändert und was bleibt"
 seoTitle: "Sportbootführerschein-Reform 2026: Änderungen"
 description: "Die geplante SBF-Reform soll den Sportbootführerschein durch Verbandsscheine ersetzen. Was das bedeutet, ob dein Schein gültig bleibt, was bei E-Motoren gilt."
 date: 2026-07-25
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -53,8 +53,8 @@ Neben dem Wechsel zu Verbandsscheinen bringt die Sportschifffahrtsverordnung ein
 
 Bisher galt:
 
-- **Verbrennungsmotor:** Führerscheinpflicht ab 11,03 kW (15 PS)
-- **Elektromotor:** Führerscheinpflicht ab 7,5 kW (ca. 10 PS)
+- **Verbrennungsmotor:** Führerscheinpflicht über 11,03 kW (15 PS)
+- **Elektromotor:** Führerscheinpflicht über 7,5 kW (ca. 10 PS)
 
 Künftig gilt **einheitlich für alle Antriebsarten:** Führerscheinpflicht ab **11,03 kW (15 PS)**.
 

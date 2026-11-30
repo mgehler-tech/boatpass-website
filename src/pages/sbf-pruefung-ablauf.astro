@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: 'Welche Voraussetzungen brauche ich für die SBF-Prüfung?',
-    a: 'Für den SBF Binnen gilt ein Mindestalter von 16 Jahren. Du meldest dich beim zuständigen Prüfungsausschuss (z. B. DMYV) an. Ein Vorbereitungskurs ist nicht vorgeschrieben – du kannst dich vollständig selbst vorbereiten.',
+    a: 'Für den SBF Binnen gilt ein Mindestalter von 16 Jahren. Du meldest dich beim zuständigen Prüfungsausschuss von DMYV oder DSV an. Ein Vorbereitungskurs ist nicht vorgeschrieben – du kannst dich vollständig selbst vorbereiten.',
   },
 ];
 
@@ -62,7 +62,7 @@ const howToSchema = {
     {
       "@type": "HowToStep",
       "name": "Beim Prüfungsausschuss anmelden",
-      "text": "Melde dich beim zuständigen Prüfungsausschuss (z. B. DMYV) an. Für den SBF Binnen gilt ein Mindestalter von 16 Jahren. Ein Vorbereitungskurs ist nicht vorgeschrieben – du kannst dich vollständig selbst vorbereiten.",
+      "text": "Melde dich beim zuständigen Prüfungsausschuss von DMYV oder DSV an. Für den SBF Binnen gilt ein Mindestalter von 16 Jahren. Ein Vorbereitungskurs ist nicht vorgeschrieben – du kannst dich vollständig selbst vorbereiten.",
     },
     {
       "@type": "HowToStep",
@@ -112,7 +112,7 @@ const howToSchema = {
         { k: 'Theorie See', v: '39 Fragen · 60 Min (inkl. Navigation)' },
         { k: 'Bestehensgrenze', v: '5 von 7 Basis, 18 von 23 spezifisch (See: 7 von 9 Navigation)' },
         { k: 'Mindestalter', v: '16 Jahre' },
-        { k: 'Anmeldung', v: 'Prüfungsausschuss (DMYV)' },
+        { k: 'Anmeldung', v: 'Prüfungsausschuss (DMYV/DSV)' },
       ]}
     />
 
@@ -131,7 +131,7 @@ const howToSchema = {
     <section class="pg-section">
       <h2 class="pg-h2">Theorie und Praxis – zwei Prüfungsteile</h2>
       <p class="pg-p">
-        Die <strong>Sportbootführerschein-Prüfung</strong> besteht aus zwei getrennten Teilen: einer <strong>theoretischen Prüfung</strong> (Multiple-Choice-Bogen) und einer <strong>praktischen Prüfung</strong> auf dem Wasser. Beide musst du bestehen, um den Schein zu erhalten. Abgenommen wird die Prüfung von einem anerkannten Prüfungsausschuss (z. B. DMYV).
+        Die <strong>Sportbootführerschein-Prüfung</strong> besteht aus zwei getrennten Teilen: einer <strong>theoretischen Prüfung</strong> (Multiple-Choice-Bogen) und einer <strong>praktischen Prüfung</strong> auf dem Wasser. Beide musst du bestehen, um den Schein zu erhalten. Abgenommen wird die Prüfung von einem anerkannten Prüfungsausschuss von DMYV oder DSV.
       </p>
       <p class="pg-p">
         Ein Vorbereitungskurs ist <strong>nicht vorgeschrieben</strong> – du kannst die Theorie selbstständig mit dem offiziellen Fragenkatalog lernen.
@@ -151,7 +151,7 @@ const howToSchema = {
         </div>
         <div class="pg-card">
           <p class="pg-card-label">SBF See</p>
-          <div class="pg-card-text">39 Fragen · 60 Minuten<br>30 Standardfragen wie Binnen<br>+ 9 Fragen Navigationsaufgabe (mind. 7 richtig)</div>
+          <div class="pg-card-text">39 Fragen · 60 Minuten<br>7 Basisfragen + 23 See-Fragen<br>+ 9 Fragen Navigationsaufgabe (mind. 7 richtig)</div>
         </div>
       </div>
     </section>
@@ -196,7 +196,7 @@ const howToSchema = {
         </div>
         <div class="pg-card">
           <p class="pg-card-label">Anmeldung</p>
-          <p class="pg-card-text">beim Prüfungsausschuss (DMYV)</p>
+          <p class="pg-card-text">beim Prüfungsausschuss (DMYV oder DSV)</p>
         </div>
         <div class="pg-card">
           <p class="pg-card-label">Kurspflicht</p>
@@ -218,7 +218,7 @@ const howToSchema = {
       <p class="pg-p">
         Für die Zulassung zur Prüfung braucht der Prüfungsausschuss neben dem Antrag diese Unterlagen:
       </p>
-      <div class="pg-cards pg-cards--3">
+      <div class="pg-cards pg-cards--4">
         <div class="pg-card">
           <p class="pg-card-label">Ausweis</p>
           <p class="pg-card-text">Gültiger Personalausweis oder Reisepass</p>
@@ -230,6 +230,10 @@ const howToSchema = {
         <div class="pg-card">
           <p class="pg-card-label">Ärztliches Zeugnis</p>
           <p class="pg-card-text">Amtliches Formular mit Seh- und Hörtest, 12 Monate gültig; der Arzt schickt es laut Verordnung direkt an den Ausschuss</p>
+        </div>
+        <div class="pg-card">
+          <p class="pg-card-label">Kfz-Führerschein</p>
+          <p class="pg-card-text">Kopie des gültigen Führerscheins; ohne Kfz-Führerschein auf Verlangen ein Führungszeugnis</p>
         </div>
       </div>
       <p class="pg-p pg-p--after">

@@ -23,7 +23,7 @@ const img = (src: typeof binnenDay) => getImage({ src, widths: [640, 1024], size
 const licences: { name: string; text: string; href: string; questions: string; product: ProductKey; day: Awaited<ReturnType<typeof img>>; dusk: Awaited<ReturnType<typeof img>> }[] = [
   {
     name: de ? 'SBF Binnen' : 'SBF Inland',
-    text: de ? 'Flüsse, Kanäle und Seen. Pflicht ab 15 PS.' : 'Rivers, canals and lakes. Required from 15 HP.',
+    text: de ? 'Flüsse, Kanäle und Seen. Pflicht über 15 PS.' : 'Rivers, canals and lakes. Required above 15 HP.',
     href: de ? '/sbf-binnen/' : '/en/sbf-inland/',
     questions: p.catalog1Questions, product: 'sbfBinnen', day: await img(binnenDay), dusk: await img(binnenDusk),
   },

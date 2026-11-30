@@ -3,7 +3,7 @@ title: "UBI or SRC – Which German Radio Licence Do You Need?"
 seoTitle: "UBI or SRC: Which Radio Licence Do You Need?"
 description: "UBI or SRC? We explain the difference between inland and coastal VHF radio licences in Germany, exam structure, costs, and which one you need."
 date: 2026-07-02
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 9
 lang: en
@@ -11,15 +11,15 @@ author: "Marius Gehler"
 altSlug: "ubi-vs-src-funkschein"
 faq:
   - question: "What's the difference between UBI and SRC?"
-    answer: "The key difference is the area of operation: the UBI (VHF radio certificate for inland shipping) applies on inland waterways, while the SRC (Short Range Certificate) applies to coastal waters (sea area A1). The two certificates are not mutually creditable."
+    answer: "The key difference is the area of operation: the UBI (VHF radio certificate for inland shipping) applies on inland waterways, while the SRC (Short Range Certificate) applies to coastal waters (sea area A1). Neither replaces the other. With the SRC, however, a shortened supplementary exam is enough for the UBI."
   - question: "Do I need a radio certificate for my boat at all?"
     answer: "Yes, as soon as you operate a VHF radio installation on board. The Sportbootführerschein alone is not enough: you need the UBI for inland waters and the SRC for coastal radio. Both are independent qualifications, separate from the SBF."
   - question: "How does the UBI exam work, and what does it cost?"
-    answer: "The UBI theory exam consists of 22 multiple-choice questions in 60 minutes (at least 17 correct), plus a practical component covering ATIS setup, equipment knowledge, and distress messages. The official total fee is roughly 109 euros according to the DSV."
+    answer: "The UBI theory exam consists of 22 multiple-choice questions in 60 minutes (at least 17 correct), plus a practical component covering taking down a message, transmitting a message, and operating the equipment. The official total fee is roughly 109 euros according to the DSV."
   - question: "How does the SRC exam work, and what does it cost?"
     answer: "The SRC theory exam consists of 24 multiple-choice questions in 30 minutes (at least 19 correct), plus a practical component on a DSC radio and an English-language component. The official exam fee through DSV/DMYV is roughly 128 euros."
   - question: "Do I need both radio certificates – UBI and SRC?"
-    answer: "That depends on your area of operation. The UBI is enough if you only boat on inland waters, and the SRC if you only operate along the coast. If you cover both areas, you need both certificates – in that case it pays to get the SRC first, since it shortens the UBI exam afterward."
+    answer: "That depends on your area of operation. The UBI is enough if you only boat on inland waters, and the SRC if you only operate along the coast. If you cover both areas, you need both certificates. It is best to start with the SRC, because a shortened supplementary exam is then enough for the UBI."
 ---
 
 The moment you have a VHF radio on board, the Sportbootführerschein (SBF) alone is not enough. Operating a VHF radio station in German waters requires its own certificate, and this is exactly where many aspiring skippers get confused between two abbreviations: **UBI** and **SRC**. They sound similar but cover completely different areas of operation. This article explains what each certificate actually is, who needs which one, and how to prepare.
@@ -46,7 +46,7 @@ Important: the UBI is **independent of the SBF Binnen** (the inland boating lice
 
 ### UBI Exam Structure
 
-The theoretical UBI exam consists of **22 multiple-choice questions** to be answered in **60 minutes**. You pass with at least **17 correct answers**. This is followed by a practical component with mandatory tasks such as setting up ATIS (Automatic Transmitter Identification System), general equipment knowledge, and correctly carrying out distress, urgency, and safety messages.
+The theoretical UBI exam consists of **22 multiple-choice questions** to be answered in **60 minutes**. You pass with at least **17 correct answers**. This is followed by a practical component made up of taking down a message, transmitting a message, and operating the equipment in sample cases, including distress, urgency, and safety messages.
 
 Content-wise, the UBI covers traffic circles as well as the order and types of radio traffic, frequencies and their use, the ATIS system, distress, urgency, and safety traffic, and the operation and technology of the radio installation. The official question catalogue contains 130 questions.
 
@@ -86,11 +86,11 @@ The official exam fee for admission, examination, and issuance of the certificat
 
 ## UBI vs. SRC at a Glance
 
-The key difference between the two certificates is the **area of operation**: the UBI applies to inland waterways, the SRC to coastal waters (sea area A1). The two certificates are **not mutually creditable**, a UBI does not substitute for an SRC and vice versa.
+The key difference between the two certificates is the **area of operation**: the UBI applies to inland waterways, the SRC to coastal waters (sea area A1). **Neither replaces the other:** the SRC is not valid for inland waterway radio, and the UBI is not valid for the GMDSS. On German federal waterways of zones 1 and 2, however, the UBI also entitles you to take part in the maritime mobile service.
 
 The content also differs substantially. The UBI focuses on inland sector radio, route radio, and ATIS, while the SRC focuses on DSC procedures, GMDSS, and English-language distress communication. The SRC exam runs slightly tighter at 24 questions in 30 minutes compared to the UBI's 22 questions in 60 minutes, but the SRC adds the extra English component.
 
-There is good news for anyone who needs both certificates: if you already hold a maritime radio certificate such as the SRC or the more comprehensive **LRC**, the theoretical and practical UBI exams are shortened. The reverse is not true: getting the UBI first does not shorten the SRC exam, since the subject matter (DSC, GMDSS, English) is fundamentally different.
+There is good news for anyone who needs both certificates: if you already hold a maritime radio certificate such as the SRC or the more comprehensive **LRC**, the UBI exam becomes a supplementary exam: 10 questions in 30 minutes, passed from 8 points. The other way round, plan for the full SRC exam. The German ship safety ordinance (SchSV) does provide for a supplementary exam for UBI holders as well, but the DSV and DMYV application form only offers it to holders of older VHF operator certificates. If in doubt, ask your examination board before you register.
 
 ## The Practical Component: What Actually Matters in the Exam
 
@@ -102,7 +102,7 @@ For the UBI, this includes correctly setting up the ATIS system, general equipme
 
 That depends on where you operate. If you only boat on rivers and inland lakes, the UBI is enough. If you only sail or motorboat along the coast, you only need the SRC. But if you want to operate a radio both on the Rhine and on the Baltic Sea, for example because you move your boat between inland waters and the coast, or because you want to charter in both, you need **both certificates**.
 
-In that case, it makes sense to get the SRC first, since its content is more extensive, and then benefit from the shortened UBI exam afterward.
+In that case, it makes sense to get the SRC first, since its content is more extensive, and then take the short UBI supplementary exam. You can even do both on the same day.
 
 ## What About Offshore? The LRC
 
@@ -116,7 +116,7 @@ If you're also preparing for the [SBF Binnen](/en/sbf-inland/) or the [SBF See](
 
 ## Conclusion
 
-UBI and SRC are two separate radio certificates for different areas of operation: inland shipping for the UBI, coastal radio for the SRC. Both are independent of the Sportbootführerschein, have their own question catalogues, and their own exam requirements. If you only operate in one of the two areas, you only need the matching certificate. If you want to cover both, you benefit from the shortened UBI exam by getting the SRC first.
+UBI and SRC are two separate radio certificates for different areas of operation: inland shipping for the UBI, coastal radio for the SRC. Both are independent of the Sportbootführerschein, have their own question catalogues, and their own exam requirements. If you only operate in one of the two areas, you only need the matching certificate. If you want to cover both, it is best to take the SRC first, so that you only need a supplementary exam for the UBI.
 
 The **BoatPass app** helps you [prepare for both the UBI and the SRC](/en/radio-certificate-app/) with the complete official question catalogues, realistic exam simulation, and targeted mistake training, so you can walk into the exam confident and well prepared.
 

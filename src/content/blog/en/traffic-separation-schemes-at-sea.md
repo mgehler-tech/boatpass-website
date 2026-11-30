@@ -3,7 +3,7 @@ title: "Traffic Separation Schemes: Rules for Recreational Boaters"
 seoTitle: "Traffic Separation Schemes at Sea: SBF Coastal"
 description: "Traffic separation schemes explained simply: layout, COLREGs Rule 10, and how to cross correctly, give way, and use the inshore traffic zone as a boater."
 date: 2026-09-24
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 8
 lang: en
@@ -15,7 +15,7 @@ faq:
   - question: "How do I cross a traffic separation scheme correctly?"
     answer: "If crossing cannot be avoided, you must cross a lane with your heading (keel line) at right angles to the general direction of traffic. This refers to the boat's orientation, regardless of current or set, so you leave the area as quickly and predictably as possible."
   - question: "Are small boats allowed in the lane?"
-    answer: "Vessels under 20 meters in length, sailing vessels, and fishing vessels may use the inshore traffic zone and should do so. In the lane, vessels under 20 meters and sailing vessels must not impede the safe passage of a power-driven vessel."
+    answer: "Vessels under 20 meters in length, sailing vessels, and fishing vessels may use the inshore traffic zone (COLREG rule 10 d), and for small boats it is usually the safer choice. In the lane, vessels under 20 meters and sailing vessels must not impede the safe passage of a power-driven vessel."
   - question: "What is the inshore traffic zone?"
     answer: "The inshore traffic zone is the area between the landward boundary of the traffic separation scheme and the coast. It is intended for small craft and local traffic, so they do not have to enter the lanes used by large shipping."
 ---
@@ -43,7 +43,7 @@ Behavior in and near traffic separation schemes is governed by **Rule 10 of the 
 - **Go with the flow:** if you use a lane, travel in the **general direction of traffic** for that lane.
 - **Keep the separation zone clear:** the separation zone or line must generally **not** be entered or crossed, except when crossing or when joining or leaving.
 - **Join and leave at the ends:** normally you enter or leave at the **ends** of a lane. If you have to join from the side, do so at **as small an angle as possible** to the direction of traffic.
-- **Use the inshore traffic zone:** vessels under **20 meters** in length, sailing vessels, and fishing vessels may and should use the **inshore traffic zone** instead of entering a lane.
+- **Use the inshore traffic zone:** vessels under **20 meters** in length, sailing vessels, and fishing vessels may use the **inshore traffic zone**. For recreational boats it is usually the safer choice compared with the lane.
 - **Do not impede:** a vessel under 20 meters in length or a sailing vessel must **not impede the safe passage of a power-driven vessel** in the lane.
 - **Extra caution at the ends:** proceed with particular care at the **ends** of the lanes, where traffic joins and leaves.
 - **Avoid anchoring:** as far as possible, **do not anchor** within a traffic separation scheme or near its ends.

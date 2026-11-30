@@ -3,7 +3,7 @@ title: "Restricted Visibility and Fog: How to Behave With Your Boating Licence"
 seoTitle: "Restricted Visibility & Fog: How to Behave"
 description: "Fog, rain, snow: how to navigate safely in restricted visibility, which rules apply at sea and inland, and what matters most with sound signals."
 date: 2026-07-23
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 9
 lang: en
@@ -26,7 +26,7 @@ Fog banks often roll in surprisingly fast, and heavy rain or snowfall can cut vi
 
 Restricted visibility exists whenever visibility is reduced by fog, rain, snowfall, haze, or similar causes. There is no fixed distance in meters that defines it. What matters is whether you can still keep a proper lookout with a genuinely clear field of view: if visibility no longer allows you to spot an unexpectedly appearing vessel early enough to react under the normal rules for vessels in sight of one another and avoid a collision, the special rules for restricted visibility apply. That threshold can already be reached in moderate fog, and it is not tied to one specific distance, since it also depends on your speed, traffic density, and the waters you are in.
 
-Important: the rules for restricted visibility apply regardless of whether it is day or night, and regardless of whether you can currently see other vessels yourself. As long as **you cannot be sure that other vessels see you in time and that you see them in time**, you are operating in restricted visibility.
+Important: the rules for restricted visibility apply regardless of whether it is day or night. COLREG rule 19 only applies while vessels are **not in sight of one another**; as soon as you can see the other vessel, the normal give-way rules apply again. As long as **you cannot be sure that other vessels see you in time and that you see them in time**, you are operating in restricted visibility.
 
 In practice, restricted visibility shows up in very different situations: the classic early-morning fog over a lake in early autumn that only lifts around midday, dense sea fog that rolls in along the coast within minutes, or a sudden heavy rain or snow shower in the middle of the day. What they all have in common is that they can worsen visibility abruptly while you are already underway. That is exactly why it is worth learning the following rules not just for the exam, but as a fixed mental checklist you can call up immediately when it actually happens.
 

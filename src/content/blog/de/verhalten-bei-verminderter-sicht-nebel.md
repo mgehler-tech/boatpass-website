@@ -3,7 +3,7 @@ title: "Verminderte Sicht und Nebel: Richtig verhalten mit dem Sportbootführers
 seoTitle: "Verminderte Sicht & Nebel: Richtig verhalten"
 description: "Nebel, Regen, Schneefall: Wie du bei verminderter Sicht sicher fährst, welche Regeln auf See und Binnen gelten und worauf es bei Schallsignalen ankommt."
 date: 2026-07-23
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 9
 lang: de
@@ -26,7 +26,7 @@ Nebelbänke ziehen oft überraschend schnell auf, und auch starker Regen oder Sc
 
 Verminderte Sicht liegt vor, wenn die Sicht durch Nebel, Regen, Schneefall, Dunst oder ähnliche Ursachen eingeschränkt ist. Eine feste Meterzahl gibt es dafür nicht. Entscheidend ist vielmehr, ob du dich noch „freisehen" kannst: Reicht die Sichtweite nicht mehr aus, um ein unerwartet auftauchendes Fahrzeug so rechtzeitig zu erkennen, dass du noch nach den normalen Ausweichregeln für Fahrzeuge in Sicht reagieren und eine Kollision vermeiden kannst, dann gelten die besonderen Regeln für verminderte Sicht. Das kann schon bei mäßigem Nebel der Fall sein, muss aber nicht an eine bestimmte Sichtweite in Metern gekoppelt sein, sondern hängt auch von Geschwindigkeit, Verkehrsdichte und Revier ab.
 
-Wichtig: Die Regeln für verminderte Sicht gelten unabhängig davon, ob es Tag oder Nacht ist, und unabhängig davon, ob du selbst andere Fahrzeuge schon sehen kannst. Solange **du nicht sicher davon ausgehen kannst, dass andere Fahrzeuge dich rechtzeitig sehen und du sie rechtzeitig siehst**, befindest du dich im Bereich verminderter Sicht.
+Wichtig: Die Regeln für verminderte Sicht gelten unabhängig davon, ob es Tag oder Nacht ist. Regel 19 der KVR gilt dabei nur, solange Fahrzeuge **einander nicht in Sicht** haben; sobald du das andere Fahrzeug siehst, gelten wieder die normalen Ausweichregeln. Solange **du nicht sicher davon ausgehen kannst, dass andere Fahrzeuge dich rechtzeitig sehen und du sie rechtzeitig siehst**, befindest du dich im Bereich verminderter Sicht.
 
 In der Praxis begegnet dir verminderte Sicht in ganz unterschiedlichen Situationen: der klassische Frühnebel über einem See im Frühherbst, der sich erst gegen Mittag lichtet, dichter Seenebel, der auf der Küste innerhalb weniger Minuten aufzieht, aber auch ein plötzlicher Starkregen- oder Schneeschauer mitten am Tag. Allen gemeinsam ist, dass sie die Sicht schlagartig verschlechtern können, während du bereits unterwegs bist. Genau deshalb lohnt es sich, die folgenden Regeln nicht nur für die Prüfung zu lernen, sondern als festen Ablaufplan im Kopf zu haben, den du im Ernstfall sofort abrufen kannst.
 

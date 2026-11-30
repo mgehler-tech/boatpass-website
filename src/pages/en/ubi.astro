@@ -61,7 +61,7 @@ const courseSchema = {
 const faqs = [
   {
     q: 'How many questions does the UBI exam have and how many do I need to get right?',
-    a: 'The theoretical UBI exam consists of a paper with 22 multiple-choice questions that you answer in 60 minutes – passed from 17 correct answers. Added to that is a practical part with mandatory tasks such as ATIS setup, equipment knowledge as well as distress, urgency and safety messages. BoatPass trains the complete official question catalogue with 130 questions.',
+    a: 'The theoretical UBI exam consists of a paper with 22 multiple-choice questions that you answer in 60 minutes – passed from 17 correct answers. Added to that is a practical part made up of taking down a message, transmitting a message and operating the equipment in sample cases. BoatPass trains the complete official question catalogue with 130 questions.',
   },
   {
     q: 'What does the UBI cost?',
@@ -77,7 +77,7 @@ const faqs = [
   },
   {
     q: 'UBI or SRC – which radio certificate do I need?',
-    a: 'The UBI covers VHF radio on inland waterways, while the SRC covers VHF marine radio in the coastal area. The two are not mutually creditable. However, anyone who already holds a marine radio certificate (SRC or LRC) gets a shortened theoretical and practical UBI exam.',
+    a: 'The UBI covers VHF radio on inland waterways, while the SRC covers VHF marine radio in the coastal area. Neither replaces the other. With an SRC or LRC, however, you only take a supplementary exam for the UBI (10 questions in 30 minutes, passed from 8 points). The other way round, plan for the full SRC exam: the German ship safety ordinance provides for a supplementary exam for UBI holders too, but the application form only offers it to holders of older VHF operator certificates.',
   },
 ];
 
@@ -104,11 +104,11 @@ const definedTermSchema = {
 };
 
 const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Traffic circuits', desc: 'Channel and area radio, route radio on inland waterways', count: 30, icon: 'wifi' },
-  { name: 'Operating procedures', desc: 'Call handling, priorities & speaking procedures', count: 29, icon: 'microphone' },
-  { name: 'ATIS & technology', desc: 'Automatic transmitter identification and equipment knowledge', count: 25, icon: 'satellite' },
-  { name: 'Distress & safety', desc: 'Distress calls, urgency and safety traffic', count: 24, icon: 'shield' },
-  { name: 'Radio & regulations', desc: 'Frequencies, licensing law & radio regulations', count: 22, icon: 'scale' },
+  { name: 'Inland waterway radio', desc: 'Basics, certificates, responsibilities & regulations', count: 24, icon: 'scale' },
+  { name: 'Radio equipment & ship stations', desc: 'Equipment, ATIS, transmit power & operation', count: 30, icon: 'satellite' },
+  { name: 'Traffic circuits', desc: 'Ship-to-ship, nautical information, ship-to-port authority & on-board traffic', count: 25, icon: 'wifi' },
+  { name: 'Radiotelephony', desc: 'Call handling, channels & speaking procedures', count: 29, icon: 'microphone' },
+  { name: 'Operating procedures & priorities', desc: 'Distress, urgency and safety traffic', count: 22, icon: 'shield' },
 ];
 
 ---
@@ -141,7 +141,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       items={[
         { k: 'Question catalogue', v: '130 questions' },
         { k: 'Theory', v: '60 min, pass from 17 correct' },
-        { k: 'Exam format', v: 'Written + practical (DSV)' },
+        { k: 'Exam format', v: 'Written + practical (DMYV/DSV)' },
         { k: 'Exam fee', v: '€108.71' },
         { k: 'Minimum age', v: '15 years' },
       ]}
@@ -156,7 +156,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <div class="pg-answer">
         <p class="pg-answer-label">In a nutshell</p>
         <p class="pg-answer-text">
-          The UBI (VHF radio certificate for inland navigation) permits the operation of VHF radio equipment on inland waterways. The exam consists of a theory part with <strong>22 multiple-choice questions in 60 minutes</strong> – passed <strong>from 17 correct answers</strong> – and a practical part with mandatory tasks (ATIS setup, equipment knowledge, and distress, urgency and safety messages). Minimum age: 15. BoatPass trains the complete official question catalogue (130 questions) with exam simulation and mistake training.
+          The UBI (VHF radio certificate for inland navigation) permits the operation of VHF radio equipment on inland waterways. The exam consists of a theory part with <strong>22 multiple-choice questions in 60 minutes</strong> – passed <strong>from 17 correct answers</strong> – and a practical part with mandatory tasks (taking down a message, transmitting a message and operating the equipment in sample cases). Minimum age: 15. BoatPass trains the complete official question catalogue (130 questions) with exam simulation and mistake training.
         </p>
       </div>
     </section>
@@ -165,7 +165,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">What is the UBI?</h2>
       <p class="pg-p">
-        The <strong>VHF radio certificate for inland navigation (UBI)</strong> is the official or officially recognized authorization to operate and supervise a ship's radio station on inland waterways. The exam is administered by the examination boards of the German Sailing Association (DSV). Minimum age: 15.
+        The <strong>VHF radio certificate for inland navigation (UBI)</strong> is the official or officially recognized authorization to operate and supervise a ship's radio station on inland waterways. The exam is held by the examination boards of the German Motor Yachting Association (DMYV) and the German Sailing Association (DSV). Minimum age: 15.
       </p>
       <p class="pg-p">
         The UBI is <strong>independent of the SBF Inland</strong> – you can obtain it separately. In practice, however, preparing for both together is advisable, since many inland boaters need both certificates.
@@ -226,7 +226,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <h2 class="pg-h2">UBI exam: structure & contents</h2>
       <div class="pg-kvs">
         <div class="pg-kv"><p class="pg-kv-k">Theory</p><p class="pg-kv-v">Multiple choice, Area & operating knowledge</p></div>
-        <div class="pg-kv"><p class="pg-kv-k">Practice</p><p class="pg-kv-v">Speaking exercises, Distress calls & procedures</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Practice</p><p class="pg-kv-v">Receiving & transmitting messages, operating the equipment</p></div>
       </div>
       <div class="pg-card pg-card--soft">
         <p class="pg-note">
@@ -236,7 +236,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <div class="pg-card pg-card--note pg-card--hint">
         <span class="pg-row-icon pg-row-icon--hint"><Icon name="lightbulb" size={20} strokeWidth={1.75} /></span>
         <p class="pg-note">
-          <strong>Already have a marine radio certificate?</strong> For holders of the <a href="/en/src/" class="pg-inline-link">SRC</a> or <a href="/en/lrc/" class="pg-inline-link">LRC</a>, the theory and practical UBI exams are shortened – both exams may even be possible in a single day.
+          <strong>Already have a marine radio certificate?</strong> For holders of the <a href="/en/src/" class="pg-inline-link">SRC</a> or <a href="/en/lrc/" class="pg-inline-link">LRC</a>, the theory and practical UBI exams are shortened (theory: 10 questions in 30 minutes) – both exams may even be possible in a single day.
         </p>
       </div>
     </section>
@@ -329,7 +329,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <!-- At most six links for this licence, everything else via the blog, as on the SBF pages (design audit 2026-11-28). -->
       <ul class="pg-related">
         <li><a href="/en/radio-certificate-app/">Radio certificate apps compared<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/ubi-question-catalog-2026/">UBI question catalogue 2026: what changes on October 1<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/blog/ubi-question-catalog-2026/">UBI question catalogue 2026: what applies since October 1<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/ubi-vs-src-radio-license/">UBI or SRC – which radio certificate fits your boat?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/distress-signals-at-sea/">Distress signals at sea: what you need to know<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/gps-chartplotter-vhf-modern-navigation/">GPS, chartplotters & VHF radio – modern onboard navigation<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>

@@ -3,7 +3,7 @@ title: "Boot fahren ohne Führerschein – die 15-PS-Regel einfach erklärt"
 seoTitle: "Boot fahren ohne Schein: 15-PS-Regel"
 description: "Bis 15 PS darfst du in Deutschland ohne Führerschein Boot fahren – mit wichtigen Ausnahmen. Alle Regeln und ab wann du den SBF wirklich brauchst."
 date: 2026-05-04
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Führerschein-Vergleich"]
 readingTime: 8
 lang: de
@@ -15,11 +15,11 @@ faq:
   - question: "Bis wie viel PS darf ich in Deutschland ohne Bootsführerschein fahren?"
     answer: "In Deutschland gilt die 15-PS-Regel: Motorboote mit einer Nutzleistung bis einschließlich 15 PS (11,03 kW) darfst du ohne amtlichen Sportbootführerschein führen – auf Binnen- wie Seeschifffahrtsstraßen; auf Binnengewässern musst du dafür mindestens 16 Jahre alt sein. Erst oberhalb von 15 PS wird der SBF zur Pflicht. Auf dem Bodensee gilt eine niedrigere Grenze."
   - question: "Ab wann brauche ich den Sportbootführerschein?"
-    answer: "Spätestens bei einer Motorleistung über 15 PS, beim Fahren auf dem Meer oder im Ausland – Charterfirmen im Mittelmeer verlangen meist den SBF See, oft zusätzlich das Funkzeugnis SRC – sowie in speziellen Befahrenszonen, in denen die Führerscheinpflicht unabhängig von der PS-Zahl gilt."
+    answer: "Auf Binnen- und Seeschifffahrtsstraßen bei mehr als 15 PS (11,03 kW), bei Elektromotoren bei mehr als 7,5 kW. Im Ausland gelten eigene Regeln – Charterfirmen im Mittelmeer verlangen meist den SBF See, oft zusätzlich das Funkzeugnis SRC. Auf dem Bodensee liegt die Grenze bei 4,4 kW, auf einem Abschnitt der Spree in Berlin gilt eine Sonderregel."
   - question: "Brauche ich den SBF Binnen oder den SBF See?"
     answer: "Das hängt vom Revier ab: Der SBF Binnen gilt für Flüsse, Kanäle und Seen im Inland, der SBF See für Küstengewässer und das Meer. Viele machen beide Scheine in Kombination, weil sich die Theorie überschneidet und die zweite Prüfung dadurch deutlich günstiger ausfällt."
   - question: "Gilt die 15-PS-Regel auch für Elektromotoren?"
-    answer: "Nein, noch nicht. Für Elektroantriebe gilt seit 2023 eine niedrigere Grenze: Führerscheinpflichtig ist ein E-Motor bereits ab 7,5 kW (rund 10 PS) Dauerleistung. Die geplante Sportschifffahrtsverordnung soll das angleichen, sodass künftig einheitlich 15 PS (11,03 kW) für alle Antriebsarten gelten. Ein verbindlicher Termin dafür steht aber noch nicht fest."
+    answer: "Nein, noch nicht. Für Elektroantriebe gilt seit 2023 eine niedrigere Grenze: Führerscheinpflichtig ist ein E-Motor bereits über 7,5 kW (rund 10 PS) Dauerleistung. Die geplante Sportschifffahrtsverordnung soll das angleichen, sodass künftig einheitlich 15 PS (11,03 kW) für alle Antriebsarten gelten. Ein verbindlicher Termin dafür steht aber noch nicht fest."
 ---
 
 „Brauche ich überhaupt einen Bootsführerschein?" – das ist die erste Frage, die sich fast jeder am Anfang stellt. Die gute Nachricht: In Deutschland darfst du viele Motorboote ganz ohne Führerschein fahren. Die schlechte: Es gibt Ausnahmen, Sonderregeln und schnell erreichte Grenzen. Hier erfährst du genau, was erlaubt ist – und ab wann du den Sportbootführerschein (SBF) brauchst. Schneller Überblick gefällig? Unser [Bootsführerschein-Finder](/tools/welcher-bootsfuehrerschein/) sagt dir in drei Fragen, welchen Schein du brauchst.
@@ -32,7 +32,7 @@ Das gilt für die allermeisten Gewässer in Deutschland. Erst **oberhalb von 15 
 
 ### Mindestalter
 
-Führerscheinfrei heißt nicht regellos: Wer auf Binnenschifffahrtsstraßen ein Motorboot führt, muss **mindestens 16 Jahre alt** sein (§ 1.09 BinSchStrO), auch unter 15 PS. Auf Seeschifffahrtsstraßen gibt es für führerscheinfreie Boote keine gesetzliche Altersgrenze; dort bleiben die Eltern in der Pflicht. Für den führerscheinpflichtigen Sportbootführerschein gilt mit Antriebsmaschine (Motor) ein Mindestalter von **16 Jahren** – das gilt für SBF Binnen und SBF See gleichermaßen. Nur für den Erwerb **unter Segel** (SBF Binnen) liegt das Mindestalter bei **14 Jahren**.
+Führerscheinfrei heißt nicht regellos: Wer auf Binnenschifffahrtsstraßen ein Motorboot führt, muss **mindestens 16 Jahre alt** sein (§ 1.09 BinSchStrO), auch bei führerscheinfreien Booten. Einzige Ausnahme: Auf den in § 1.09 Nr. 5 aufgezählten Strecken reichen 12 Jahre, wenn das Boot höchstens 5 m lang ist, der Motor höchstens 3,68 kW (5 PS) hat und ein Vereinsausweis mitgeführt wird. Auf Seeschifffahrtsstraßen gibt es für führerscheinfreie Boote keine gesetzliche Altersgrenze; dort bleiben die Eltern in der Pflicht. Für den führerscheinpflichtigen Sportbootführerschein gilt mit Antriebsmaschine (Motor) ein Mindestalter von **16 Jahren** – das gilt für SBF Binnen und SBF See gleichermaßen. Nur für den Erwerb **unter Segel** (SBF Binnen) liegt das Mindestalter bei **14 Jahren**.
 
 Welche Altersgrenzen für Kinder und Jugendliche sonst noch gelten – vom Mitfahren bis zum eigenständigen Steuern –, fasst unser Ratgeber zum [Mindestalter für Kinder und Jugendliche am Steuer](/blog/kinder-jugendliche-boot-fahren-mindestalter/) zusammen.
 
@@ -51,15 +51,15 @@ Wer auf Bodensee oder Rhein unterwegs sein will, sollte sich vorab gezielt über
 
 ### Segelboote
 
-Die 15-PS-Regel bezieht sich auf den **Motorantrieb**. Für Segelboote gelten je nach Gewässer eigene Regelungen: Auf einigen Binnengewässern ist für größere Segelboote ein **SBF Binnen unter Segel** vorgeschrieben. Sobald ein Segelboot zusätzlich einen Motor über 15 PS hat, greift ohnehin die Führerscheinpflicht für den Antrieb.
+Die 15-PS-Regel bezieht sich auf den **Motorantrieb**. Für Segelboote gelten je nach Gewässer eigene Regelungen: Auf den in Anlage 8 der SpFV genannten Berliner und Brandenburger Gewässern ist für Segelboote mit mehr als 6 m² Segelfläche ein **SBF Binnen unter Segel** vorgeschrieben. Sobald ein Segelboot zusätzlich einen Motor über 15 PS hat, greift ohnehin die Führerscheinpflicht für den Antrieb.
 
 ### Regionale Sonderzonen
 
-Einzelne Streckenabschnitte haben eigene Vorschriften. Ein bekanntes Beispiel ist die **Spree-Oder-Wasserstraße in Berlin** zwischen Kanzleramtssteg und Oberbaumbrücke: Dort ist das Führen eines Sportbootes auch ohne Überschreiten der PS-Grenze nur mit Führerschein erlaubt. Solche lokalen Regelungen findest du in den jeweiligen Befahrensregelungen.
+Einzelne Streckenabschnitte haben eigene Vorschriften. Ein bekanntes Beispiel ist die **Spree-Oder-Wasserstraße in Berlin** zwischen Kanzleramtssteg und Oberbaumbrücke: Dort sind Kleinfahrzeuge ohne Motor ganz verboten und Motorboote unter 11,04 kW (15 PS) ebenfalls, außer der Motor hat mindestens 3,69 kW (5 PS) und der Schiffsführer einen Führerschein (§ 21.24 BinSchStrO). Solche lokalen Regelungen findest du in den jeweiligen Befahrensregelungen.
 
 ### Elektromotoren: aktuell noch eine eigene Grenze
 
-Die 15-PS-Regel bezieht sich historisch auf Verbrennungsmotoren. Für **Elektroantriebe** gilt seit 2023 eine niedrigere Grenze: Führerscheinpflichtig ist ein E-Motor bereits ab einer Dauerleistung von **7,5 kW (rund 10 PS)** – unabhängig von der 15-PS-Regel für Verbrenner. Ein Elektroboot mit mehr Leistung als 7,5 kW brauchst du also schon heute mit Führerschein, auch wenn ein vergleichbar starkes Boot mit Verbrennungsmotor noch führerscheinfrei wäre.
+Die 15-PS-Regel bezieht sich historisch auf Verbrennungsmotoren. Für **Elektroantriebe** gilt seit 2023 eine niedrigere Grenze: Führerscheinpflichtig ist ein E-Motor bereits über einer Dauerleistung von **7,5 kW (rund 10 PS)** – unabhängig von der 15-PS-Regel für Verbrenner. Für ein Elektroboot mit mehr als 7,5 kW brauchst du also schon heute einen Führerschein, auch wenn ein vergleichbar starkes Boot mit Verbrennungsmotor noch führerscheinfrei wäre.
 
 Das soll sich mit der geplanten Sportschifffahrtsverordnung ändern: Künftig soll für alle Antriebsarten einheitlich die 15-PS-Grenze (11,03 kW) gelten, sodass auch stärkere E-Boote führerscheinfrei blieben. Ein verbindlicher Termin für das Inkrafttreten steht aber noch nicht fest. Den aktuellen Stand findest du in unserem Artikel zur [Sportbootführerschein-Reform 2026](/blog/sportbootfuehrerschein-reform-2026/).
 

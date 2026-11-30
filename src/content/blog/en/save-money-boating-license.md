@@ -3,7 +3,7 @@ title: "Saving Money on Your Boating Licence – the 5 Best Tips"
 seoTitle: "Saving Money on Your Boating Licence"
 description: "The German boating licence doesn't have to be expensive. With these 5 tips you'll pay noticeably less for SBF Coastal and Inland – without cutting quality."
 date: 2026-06-01
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Preparation"]
 readingTime: 6
 lang: en
@@ -13,7 +13,7 @@ faq:
   - question: "How much does the German boating licence cost in total?"
     answer: "Depending on the route you take, between 200 and 1,000 euros, with SBF Inland ranging from 200 to 650 euros and SBF Coastal from 220 to 700 euros. Theory preparation is the biggest variable cost."
   - question: "How much do I save with the combined Inland and Coastal exam?"
-    answer: "The combined exam costs 178.61 euros instead of 279.16 euros for both exams separately, saving around 100 euros on exam fees alone. You also only need to learn the 72 identical basic questions once instead of twice."
+    answer: "The combined exam costs 178.61 euros. Separately you pay 279.16 euros if you start with Inland and 231.81 euros if you start with Coastal. That saves around 53 to 100 euros on exam fees alone. You also only need to learn the 72 identical basic questions once instead of twice."
   - question: "Is a learning app worth it compared to a boating school theory course?"
     answer: "Yes, an in-person course costs between 250 and 400 euros, while a learning app with the complete official ELWIS question catalogue costs only 7 to 12 euros. The exam itself is always the same, no matter how you prepared."
   - question: "What does the cheapest route to the SBF Coastal cost?"
@@ -23,7 +23,7 @@ howTo:
   description: "Five concrete steps to pay noticeably less for theory, practical training and the exam when getting your German boating licence."
   steps:
     - name: "Take the combined exam instead of two separate exams"
-      text: "Take the Inland and Coastal exam on the same day: the combined exam costs €178.61 instead of €279.16 for both licences separately, and you only learn the 72 identical basic questions once."
+      text: "Take the Inland and Coastal exam on the same day: the combined exam costs €178.61 instead of €279.16 (Inland first) or €231.81 (Coastal first), and you only learn the 72 identical basic questions once."
     - name: "Learn theory with an app instead of a boating school"
       text: "A learning app with the complete ELWIS question catalogue costs €7–12 instead of €250–400 for an in-person course – the exam itself is exactly the same either way."
     - name: "Book practical lessons separately"
@@ -47,7 +47,7 @@ Before we get to the saving tips, here's the current cost breakdown for 2026:
 | Practical training | €50–150 | €50–200 | €80–250 |
 | Medical certificate | €30–65 | €30–65 | €30–65 |
 | Passport photo | €5–15 | €5–15 | €5–15 |
-| **Total** | **€200–650** | **€220–700** | **€280–770** |
+| **Total** | **€216–761** | **€233–828** | **€294–959** |
 
 The medical certificate is issued on the official form set out in the boating licence regulation (SpFV). It is usually not covered by statutory health insurance: the practice bills it privately under the German medical fee schedule (GOÄ), so the price depends on the practice and the scope of the examination. The range in the table is a rough estimate, so ask beforehand. What the doctor checks, and how glasses, hearing aids or pre-existing conditions are handled, is explained in [getting the German boating licence with a health condition](/en/blog/boating-license-with-a-health-condition-medical-certificate/).
 
@@ -58,9 +58,10 @@ The biggest variable cost is theory preparation – and that's exactly where the
 If you'll need both licences in the long run (or think you might), take the **combined Inland + Coastal exam on a single day**.
 
 **The math:**
-- Separately: €130.78 (Inland) + €148.38 (Coastal) = **€279.16**
+- Separately, Inland first: €130.78 (Inland) + €148.38 (Coastal) = **€279.16**
+- Separately, Coastal first: €148.38 (Coastal) + €83.43 (Inland, because the practical exam is waived and the theory is shortened) = **€231.81**
 - Combined: **€178.61**
-- **Savings: around €100** on exam fees alone
+- **Savings: around €53 to €100** on exam fees alone
 
 On top of that: the [72 basic questions](/en/sbf-basic-questions/) are identical for both licences. You learn them once instead of twice – which saves time, too.
 
