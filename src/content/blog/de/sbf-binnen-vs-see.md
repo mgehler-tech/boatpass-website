@@ -79,13 +79,13 @@ Empfehlung der meisten Bootsschulen: Beginne mit dem **SBF See** (schwieriger), 
 
 ## Welchen soll ich zuerst machen?
 
-**Nur auf Binnengewässern in Deutschland fahren?** → SBF Binnen reicht
+**Nur auf Binnengewässern in Deutschland fahren?** Der SBF Binnen reicht.
 
-**Küstenurlaub in Kroatien, Griechenland oder Ostsee planen?** → SBF See
+**Küstenurlaub in Kroatien, Griechenland oder Ostsee planen?** Du brauchst den SBF See.
 
-**Langfristig beides wollen?** → Mach die Kombiprüfung, spar dir die 100 € und die Doppelvorbereitung
+**Langfristig beides wollen?** Mach die Kombiprüfung, spar dir die 100 € und die Doppelvorbereitung
 
-**Noch unsicher, welche Gewässer?** → Starte mit SBF Binnen (günstiger, einfacher) und ergänze später den SBF See
+**Noch unsicher, welche Gewässer?** Starte mit SBF Binnen (günstiger, einfacher) und ergänze später den SBF See
 
 Wer über das Küstenrevier hinaus will, kann auf dem SBF See aufbauen: Der [Sportküstenschifferschein (SKS)](/blog/sportkuestenschifferschein-sks/) ist der nächste Schritt für Törns weiter vor der Küste und bei vielen Vercharterern im Ausland Pflicht.
 

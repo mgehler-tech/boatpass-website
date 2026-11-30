@@ -94,7 +94,7 @@ In narrow channels and on inland waterways, special rules apply:
 
 For give-way questions, a fixed scheme helps:
 
-1. **What am I, what is the other?** (power, sail, fishing …) → check the hierarchy.
+1. **What am I, what is the other?** (power, sail, fishing …) Check the hierarchy.
 2. **Same type:** determine the encounter (head-on / crossing / overtaking).
 3. Apply the **starboard rule** or **windward/leeward**.
 4. **When in doubt, give way** – safety over being right.

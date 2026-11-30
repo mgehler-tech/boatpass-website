@@ -10,10 +10,10 @@
    Seite seitlich herauszuschieben. Tabellen bleiben außen vor. */
 @media (max-width: 767.98px) {
   main :is(p, li, dt, dd, .pg-link, .pg-card-text, .pg-bullet-text, .cq-tbox-v) { overflow-wrap: anywhere; }
-  main :is(dt, dd) { hyphens: auto; }
+  main :is(dt, dd, .cq-tbox-v, .pg-row-text) { hyphens: auto; }
 }
 @media (max-width: 359.98px) {
-  main :is(p, li, .cq-tbox-v) { hyphens: auto; }
+  main :is(p, li) { hyphens: auto; }
   main :is(h1, h2, h3) { hyphens: manual; }
 }
 
@@ -59,7 +59,7 @@
   word-spacing: var(--h-ws);
   font-stretch: 84%;
   font-weight: 760;
-  font-size: clamp(2.4rem, 4.6vw, 4rem);
+  font-size: clamp(var(--h-t8), 4.6vw, 4rem);
   line-height: 0.98;
   letter-spacing: -0.02em;
   color: var(--h-ink);
@@ -214,7 +214,7 @@
   word-spacing: var(--h-ws);
   font-stretch: 84%;
   font-weight: 700;
-  font-size: clamp(1.5rem, 2.4vw, 1.9rem);
+  font-size: clamp(var(--h-t6), 2.4vw, var(--h-t7));
   line-height: 1.15;
   letter-spacing: -0.01em;
   color: var(--h-ink);

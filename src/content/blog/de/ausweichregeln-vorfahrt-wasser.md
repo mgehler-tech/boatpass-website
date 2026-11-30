@@ -94,7 +94,7 @@ Im engen Fahrwasser und auf Binnenschifffahrtsstraßen gelten Sonderregeln:
 
 Bei Ausweichfragen hilft ein festes Schema:
 
-1. **Was bin ich, was ist der andere?** (Motor, Segel, Fischer …) → Rangordnung prüfen.
+1. **Was bin ich, was ist der andere?** (Motor, Segel, Fischer …) Rangordnung prüfen.
 2. **Bei gleichem Typ:** Begegnung (entgegengesetzt / kreuzend / überholen) bestimmen.
 3. **Steuerbord-Regel** oder **Luv/Lee** anwenden.
 4. **Im Zweifel ausweichen** – Sicherheit vor Recht haben.

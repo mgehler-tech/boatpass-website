@@ -236,7 +236,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   .hh-sub {
     margin: 28px 0 0;
     max-width: 46ch;
-    font-size: clamp(1.05rem, 1.3vw, 1.2rem);
+    font-size: clamp(var(--h-t4), 1.3vw, var(--h-t5));
     line-height: 1.6;
     color: var(--h-muted);
     text-wrap: pretty;
@@ -375,10 +375,15 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     }
   }
 
+  /* Englische Namen sind länger; bei 320 px ragt "LRC" sonst aus der Pille. */
+  @media (max-width: 339.98px) {
+    .hh-chip { padding: 0 9px; }
+  }
+
   /* Schmales Desktop-Paneel (1024 bis rund 1100 px): Die fünf vollen Namen
-     brauchen 432 px, sonst ragt "LRC" über die Pille hinaus. */
+     brauchen 432 px (englisch 448), sonst ragt "LRC" über die Pille hinaus. */
   @media (min-width: 1024px) {
-    @container (max-width: 440px) {
+    @container (max-width: 452px) {
       .hh-chip-pre {
         position: absolute;
         width: 1px;

@@ -20,10 +20,10 @@ const text = de
   : `The BoatPass app adds memory aids for the questions, an exam simulation with timer and pass mark and mistake training that repeats only the questions you are unsure of${see ? ', plus all 15 chartwork tasks' : ''}.`;
 ---
 
-<aside class="cq-app" aria-label={de ? 'BoatPass-App' : 'BoatPass app'}>
+<div class="cq-app">
   <div>
     <p class="cq-app-title">{title}</p>
     <p class="cq-app-text">{text}</p>
   </div>
   <StoreCta lang={lang} position={position} label={de ? 'Kostenlos starten' : 'Start for free'} />
-</aside>
+</div>

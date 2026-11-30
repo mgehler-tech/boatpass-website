@@ -46,7 +46,7 @@ A few reference points:
 <li><span class="ar-bft-n"><span class="sr-only">Bft </span>5</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:42%"></i></span><span class="ar-bft-t"><strong>fresh breeze</strong><span>Moderate waves, whitecaps everywhere.</span></span></li>
 <li class="is-warn"><span class="ar-bft-n"><span class="sr-only">Bft </span>6</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:50%"></i></span><span class="ar-bft-t"><strong>strong breeze</strong><em>strong-wind warning</em><span>Larger waves, foam crests.</span></span></li>
 <li class="is-warn"><span class="ar-bft-n"><span class="sr-only">Bft </span>8</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:67%"></i></span><span class="ar-bft-t"><strong>gale</strong><em>gale warning</em><span>Distinctly higher waves with streaks of spray.</span></span></li>
-<li><span class="ar-bft-n"><span class="sr-only">Bft </span>12</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:100%"></i></span><span class="ar-bft-t"><strong>hurricane</strong><span>The sea is completely white, the air full of foam and spray.</span></span></li>
+<li class="is-warn"><span class="ar-bft-n"><span class="sr-only">Bft </span>12</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:100%"></i></span><span class="ar-bft-t"><strong>hurricane</strong><span>The sea is completely white, the air full of foam and spray.</span></span></li>
 </ul>
 
 **Note:** strong-wind warning from **6 Bft**, gale warning from **8 Bft**. You should [know these thresholds by heart](/en/blog/hardest-sbf-exam-questions/).
@@ -77,7 +77,7 @@ These thermal winds are most pronounced in calm, settled weather.
 
 Even without a forecast you can "read" the weather:
 
-- **Falling barometer:** the pressure is dropping → a low is approaching, the weather worsens, often with freshening wind.
+- **Falling barometer:** the pressure is dropping, a low is approaching, the weather worsens, often with freshening wind.
 - **Rising barometer:** better, more settled weather.
 - **Lowering, thickening cloud:** often the herald of a warm front.
 - **Gusts and shifting wind:** can indicate a passing front.
@@ -93,7 +93,7 @@ Before every trip, the **marine weather report** is part of your preparation. It
 1. **Memorize the Beaufort thresholds** (6 = strong wind, 8 = gale).
 2. **Understand highs/lows and isobars** – close isobars = a lot of wind.
 3. **Imprint the baric wind law** and **land/sea breeze** with a simple sketch.
-4. **Learn weather signs** as cause-and-effect pairs (falling pressure → bad weather).
+4. **Learn weather signs** as cause-and-effect pairs (falling pressure means bad weather).
 
 Afterwards, test yourself with the [SBF Coastal weather exam questions](/en/sbf-coastal-exam-questions/weather/), complete with answers and explanations.
 

@@ -46,7 +46,7 @@ Einige Orientierungspunkte:
 <li><span class="ar-bft-n"><span class="sr-only">Bft </span>5</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:42%"></i></span><span class="ar-bft-t"><strong>frische Brise</strong><span>Mäßige Wellen, überall Schaumköpfe.</span></span></li>
 <li class="is-warn"><span class="ar-bft-n"><span class="sr-only">Bft </span>6</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:50%"></i></span><span class="ar-bft-t"><strong>starker Wind</strong><em>Starkwindwarnung</em><span>Größere Wellen, Schaumkämme.</span></span></li>
 <li class="is-warn"><span class="ar-bft-n"><span class="sr-only">Bft </span>8</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:67%"></i></span><span class="ar-bft-t"><strong>stürmischer Wind</strong><em>Sturmwarnung</em><span>Deutlich höhere Wellen mit Gischtstreifen. Bft 9 heißt „Sturm“, Bft 8 noch nicht.</span></span></li>
-<li><span class="ar-bft-n"><span class="sr-only">Bft </span>12</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:100%"></i></span><span class="ar-bft-t"><strong>Orkan</strong><span>See vollständig weiß, Luft voller Schaum und Gischt.</span></span></li>
+<li class="is-warn"><span class="ar-bft-n"><span class="sr-only">Bft </span>12</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:100%"></i></span><span class="ar-bft-t"><strong>Orkan</strong><span>See vollständig weiß, Luft voller Schaum und Gischt.</span></span></li>
 </ul>
 
 **Merke:** Starkwindwarnung ab **6 Bft**, Sturmwarnung ab **8 Bft**. Diese Schwellen solltest du auswendig kennen – die Frage nach der Starkwindwarnung gehört zu den [schwierigsten SBF-Prüfungsfragen](/blog/schwierigste-sbf-pruefungsfragen/) überhaupt.
@@ -77,7 +77,7 @@ Diese thermischen Winde sind bei ruhiger Großwetterlage am stärksten ausgeprä
 
 Auch ohne Vorhersage kannst du das Wetter „lesen":
 
-- **Fallendes Barometer:** Der Luftdruck sinkt → ein Tief naht, das Wetter verschlechtert sich, oft mit auffrischendem Wind.
+- **Fallendes Barometer:** Der Luftdruck sinkt, ein Tief naht, das Wetter verschlechtert sich, oft mit auffrischendem Wind.
 - **Steigendes Barometer:** besseres, beständigeres Wetter.
 - **Aufziehende, tiefer werdende Bewölkung:** häufig Vorbote einer Warmfront.
 - **Böen und drehender Wind:** können auf eine durchziehende Front hinweisen.
@@ -93,7 +93,7 @@ Vor jeder Fahrt gehört der **Seewetterbericht** zur Vorbereitung. Er nennt unte
 1. **Beaufort-Schwellen** (6 = Starkwind, 8 = Sturm) auswendig lernen.
 2. **Hoch/Tief und Isobaren** verstehen – enge Isobaren = viel Wind.
 3. **Barisches Windgesetz** und **Land-/Seewind** mit einer einfachen Skizze einprägen.
-4. **Wetterzeichen** als Ursache-Wirkung-Paare lernen (fallender Druck → schlechtes Wetter).
+4. **Wetterzeichen** als Ursache-Wirkung-Paare lernen (fallender Druck heißt schlechtes Wetter).
 
 Zum Abfragen eignen sich anschließend die [Wetter-Prüfungsfragen zum SBF See](/sbf-see-pruefungsfragen/wetter/) mit Antworten und Erklärungen.
 

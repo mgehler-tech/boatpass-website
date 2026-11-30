@@ -203,7 +203,7 @@ const lastGroup = groups[groups.length - 1].key;
     word-spacing: var(--h-ws);
     font-stretch: 82%;
     font-weight: 720;
-    font-size: clamp(2.4rem, 4vw, 3.2rem);
+    font-size: clamp(var(--h-t8), 4vw, 3.2rem);
     line-height: 1;
     color: var(--h-ink);
   }
@@ -212,6 +212,7 @@ const lastGroup = groups[groups.length - 1].key;
     font-stretch: 100%;
     font-size: var(--h-t1);
     font-weight: 400;
+    word-spacing: normal;
     color: var(--h-muted);
   }
   .hp-plan-sub { margin: 0; font-size: var(--h-t3); color: var(--h-muted); }
@@ -243,7 +244,7 @@ const lastGroup = groups[groups.length - 1].key;
     word-spacing: var(--h-ws);
     font-stretch: 84%;
     font-weight: 700;
-    font-size: clamp(1.4rem, 2.2vw, 1.8rem);
+    font-size: clamp(var(--h-t6), 2.2vw, var(--h-t7));
     line-height: 1.1;
     color: var(--h-ink);
   }

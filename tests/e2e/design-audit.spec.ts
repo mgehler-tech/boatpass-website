@@ -85,6 +85,17 @@ test.describe('Schmale Schirme', () => {
   });
 });
 
+test('Schein-Tabs im Hero passen auf jeder Breite in die Pille', async ({ page }) => {
+  for (const path of ['/', '/en/']) {
+    for (const width of [320, 360, 375, 768, 1023, 1024, 1060, 1100, 1140, 1280]) {
+      await page.setViewportSize({ width, height: 740 });
+      await page.goto(path);
+      const tabs = page.locator('.hh-chips');
+      expect(await tabs.evaluate(el => el.scrollWidth - el.clientWidth), `${path} ${width}`).toBeLessThanOrEqual(0);
+    }
+  }
+});
+
 test.describe('Navigation', () => {
   for (const { path, trigger, crumb } of [
     { path: '/sbf-binnen/', trigger: '#licenses-trigger', crumb: '/fuehrerscheine/' },

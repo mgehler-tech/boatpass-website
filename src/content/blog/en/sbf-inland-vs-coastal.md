@@ -76,13 +76,13 @@ Most instructors recommend starting with **SBF Coastal** (harder), then the inla
 
 ## Which should you get?
 
-**Only planning to boat on German inland waterways?** → [SBF Inland](/en/sbf-inland/) is sufficient
+**Only planning to boat on German inland waterways?** [SBF Inland](/en/sbf-inland/) is sufficient.
 
-**Planning coastal holidays in Croatia, Greece, or the Baltic?** → [SBF Coastal](/en/sbf-coastal/)
+**Planning coastal holidays in Croatia, Greece, or the Baltic?** You need [SBF Coastal](/en/sbf-coastal/).
 
-**Want flexibility for both?** → Combined exam saves money and preparation time
+**Want flexibility for both?** The combined exam saves money and preparation time
 
-**Still unsure?** → Start with SBF Inland (cheaper, easier) and add coastal later
+**Still unsure?** Start with SBF Inland (cheaper, easier) and add coastal later
 
 If you want to go beyond coastal waters, you can build on the SBF Coastal: the [SKS (Sportküstenschifferschein)](/en/blog/sks-coastal-skippers-license/) is the next step for trips further offshore and is required by many charter companies abroad.
 
