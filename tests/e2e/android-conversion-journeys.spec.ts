@@ -1,0 +1,89 @@
+import { test, expect, devices } from '@playwright/test';
+import { PLAY_STORE_URL } from '../../src/data/stores';
+
+// Only the UA/viewport/touch bits, not `defaultBrowserType` — the project
+// always runs on chromium (see store-routing.spec.ts).
+const { defaultBrowserType: _android, ...pixel7 } = devices['Pixel 7'];
+
+/**
+ * Android is the only device on which the generic app CTAs actually end at
+ * Google Play: desktop gets the store chooser /app/ (conversion-journeys.spec)
+ * and iPhone gets the App Store (mobile-conversion-journeys.spec). So far only
+ * the homepage hero, the FAQ banner and a blog CTA were checked on Android
+ * (store-routing.spec) — the Pricing, SBF Binnen, SBF See and License Finder
+ * journeys never verified that an Android visitor ends on the Play Store.
+ *
+ * The License Finder result is injected after load and picks its store link
+ * itself, so it is a separate code path from the BaseLayout device switch.
+ */
+const PLAY = `a[href="${PLAY_STORE_URL}"]`;
+const NOT_PLAY = 'a[href="/app/"], a[href*="apps.apple.com"]:not([data-store])';
+
+test.describe('Android Homepage → Pricing → Play Store CTA', () => {
+  test.use({ ...pixel7 });
+
+  test('hamburger menu → Preise leads to pricing CTAs that open Google Play', async ({ page }) => {
+    await page.goto('/');
+    await expect(page.locator('html')).toHaveAttribute('data-platform', 'android');
+    await page.locator('#mobile-menu-btn').click();
+    await expect(page.locator('#mobile-menu')).toHaveClass(/open/);
+
+    await page.locator('.mobile-nav-link', { hasText: 'Preise' }).click();
+    await expect(page).toHaveURL(/#pricing$/);
+
+    expect(await page.locator(`#pricing ${PLAY}`).count()).toBeGreaterThan(0);
+    await expect(page.locator('#pricing').locator(NOT_PLAY)).toHaveCount(0);
+  });
+});
+
+for (const { name, href } of [
+  { name: 'SBF Binnen', href: '/sbf-binnen/' },
+  { name: 'SBF See', href: '/sbf-see/' },
+]) {
+  test.describe(`Android Navigation → ${name} → Play Store CTA`, () => {
+    test.use({ ...pixel7 });
+
+    test(`hamburger menu → Führerscheine accordion leads to ${name} with a Google Play CTA`, async ({ page }) => {
+      await page.goto('/');
+      await page.locator('#mobile-menu-btn').click();
+      await expect(page.locator('#mobile-menu')).toHaveClass(/open/);
+
+      await page.locator('.mobile-accordion-trigger', { hasText: 'Führerscheine' }).click();
+      const link = page.locator(`#mobile-acc-body a[href="${href}"]`);
+      await expect(link).toBeVisible();
+      await link.click();
+      await expect(page).toHaveURL(new RegExp(`${href}$`));
+
+      await expect(page.locator(`main ${PLAY}`).first()).toBeVisible();
+      await expect(page.locator('main').locator(NOT_PLAY)).toHaveCount(0);
+    });
+  });
+}
+
+test.describe('Android License Finder → Recommendation → Play Store CTA', () => {
+  test.use({ ...pixel7 });
+
+  test('configurator result shows Google Play prices and a Google Play CTA', async ({ page }) => {
+    await page.goto('/tools/welcher-bootsfuehrerschein/');
+
+    await page.locator('.cfg-opt', { hasText: 'Beides' }).click();
+    await page.locator('.cfg-opt', { hasText: 'Verbrenner über 15 PS' }).click();
+    await page.locator('.cfg-opt', { hasText: 'Nein' }).click();
+
+    const result = page.locator('#cfg-result');
+    await expect(result).toBeVisible();
+
+    const recommendationLinks = result.locator('a.res-card');
+    await expect(recommendationLinks).toHaveCount(2);
+    await expect(result.locator('.res-bundle')).toContainText('16,98 €');
+
+    // The injected result CTA must open Google Play directly on Android.
+    await expect(result.locator(PLAY)).toHaveCount(1);
+    await expect(result.locator(NOT_PLAY)).toHaveCount(0);
+
+    // Next step: the recommendation card leads into the licence page.
+    const firstHref = await recommendationLinks.first().getAttribute('href');
+    await recommendationLinks.first().click();
+    await expect(page).toHaveURL(new RegExp(`${firstHref}$`));
+  });
+});
