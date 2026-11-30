@@ -47,6 +47,10 @@
 
   --h-display: 'Archivo Variable', 'Inter Variable', 'Inter', system-ui, sans-serif;
   --h-sans: 'Inter Variable', 'Inter', system-ui, sans-serif;
+  /* Archivo in 84 % Breite hat ein sehr schmales Leerzeichen (0,14 em, Inter
+     0,26 em): „Der schnellste" klebte zusammen. Jede Regel, die --h-display
+     setzt, setzt auch word-spacing auf diesen Wert. */
+  --h-ws: 0.08em;
   --h-ease: cubic-bezier(0.22, 1, 0.36, 1);
   /* Radien: Karten weich, Bedienelemente als Pille, kleine Marken dazwischen. */
   --h-r: 16px;
@@ -120,6 +124,11 @@ html.dark {
   white-space: nowrap;
   transition: background-color 0.2s ease, transform 0.35s var(--h-ease);
 }
+/* Schmale Bildschirme und große Schrift: Der Text darf umbrechen, sonst ragt
+   der Button aus dem Bild und die ganze Seite scrollt seitwärts. */
+@media (max-width: 479.98px) {
+  .h-btn { max-width: 100%; padding-block: 8px; line-height: 1.2; white-space: normal; }
+}
 .h-btn:hover { background: var(--h-btn-hover); }
 .h-btn:active { transform: translateY(1px); }
 .h-btn:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; }
@@ -143,6 +152,27 @@ html.dark {
   font-size: 14px;
 }
 
+/* Zweitbutton neben dem Store-Button: gleiche Höhe, nur Kontur. */
+.h-btn2 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 56px;
+  padding: 8px 24px;
+  border: 1px solid var(--h-line-2);
+  border-radius: var(--h-r-pill);
+  background: none;
+  font: 650 16px/1.2 var(--h-sans);
+  color: var(--h-ink);
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+.h-btn2:hover { border-color: var(--h-blue); }
+.h-btn2:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; }
+/* Pillen-Button ohne Icon-Kreis: gleiche Innenabstände links und rechts. */
+.h-btn--plain { justify-content: center; padding: 8px 26px; border: 0; cursor: pointer; }
 /* ── Segment-Pille (Header: DE|EN und Hell|Dunkel) ───────────────────
    Zwei gleich große Optionen in einer flachen Pille; die aktive Option
    steht als Karte darauf. Die Trefferfläche jeder Option reicht unsichtbar

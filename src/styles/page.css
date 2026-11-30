@@ -27,9 +27,25 @@
   text-transform: uppercase;
   color: var(--h-blue-ink);
 }
+/* Brotkrumen über dem Titel. Unter 640 px nur die Ebene darüber, als
+   Zurück-Link; die Trefferfläche reicht auf jeder Breite über 44 px. */
+.pg-crumbs ol { display: flex; flex-wrap: wrap; gap: 0 6px; margin: 0; padding: 0; list-style: none; }
+.pg-crumbs li { display: inline-flex; align-items: center; gap: 6px; font: 500 14px/1.4 var(--h-sans); color: var(--h-muted); }
+.pg-crumbs li + li::before { content: '/'; color: var(--h-line-2); }
+.pg-crumbs a { position: relative; display: inline-flex; align-items: center; gap: 4px; color: var(--h-blue-ink); text-decoration: none; }
+.pg-crumbs a::after { content: ''; position: absolute; inset: -13px -4px; }
+.pg-crumbs a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.pg-crumbs a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; border-radius: 4px; }
+.pg-crumbs-back { display: none; transform: rotate(180deg); }
+@media (max-width: 639.98px) {
+  .pg-crumbs li:not(.is-parent) { display: none; }
+  .pg-crumbs li.is-parent::before { content: none; }
+  .pg-crumbs-back { display: block; margin-left: -4px; }
+}
 .pg-title {
-  margin: 14px 0 0;
+  margin: 12px 0 0;
   font-family: var(--h-display);
+  word-spacing: var(--h-ws);
   font-stretch: 84%;
   font-weight: 760;
   font-size: clamp(2.4rem, 4.6vw, 4rem);
@@ -120,6 +136,7 @@
 .pg-aside-title {
   margin: 0 0 8px;
   font-family: var(--h-display);
+  word-spacing: var(--h-ws);
   font-stretch: 84%;
   font-weight: 700;
   font-size: 1.2rem;
@@ -179,6 +196,7 @@
 .pg-main .content-section-title {
   margin: 0 0 14px;
   font-family: var(--h-display);
+  word-spacing: var(--h-ws);
   font-stretch: 84%;
   font-weight: 700;
   font-size: clamp(1.5rem, 2.4vw, 1.9rem);
@@ -250,6 +268,7 @@
 .pg-kpi {
   margin: 0 0 4px;
   font-family: var(--h-display);
+  word-spacing: var(--h-ws);
   font-stretch: 84%;
   font-weight: 720;
   font-size: 26px;
@@ -380,6 +399,7 @@ html.dark .pg-table { --pg-shadow: rgba(0, 0, 0, 0.55); }
   gap: 8px;
   margin: 0;
   font-family: var(--h-display);
+  word-spacing: var(--h-ws);
   font-stretch: 84%;
   font-weight: 720;
   font-size: 32px;
@@ -403,6 +423,7 @@ html.dark .pg-cta .h-btn:hover { background: var(--h-btn-hover); }
 .pg-fee-price { margin: 0; font: 700 16px/1.4 var(--h-sans); color: var(--h-ink); white-space: nowrap; }
 .pg-fee-price--accent {
   font-family: var(--h-display);
+  word-spacing: var(--h-ws);
   font-stretch: 84%;
   font-weight: 720;
   font-size: 22px;
@@ -441,6 +462,7 @@ html.dark .pg-cta .h-btn:hover { background: var(--h-btn-hover); }
 .pg-banner .pg-eyebrow { color: var(--h-on-deep-muted); }
 .pg-banner-title {
   font-family: var(--h-display);
+  word-spacing: var(--h-ws);
   font-stretch: 84%;
   font-weight: 700;
   font-size: 22px;
@@ -491,6 +513,7 @@ a.license-card:focus-visible { outline: 3px solid var(--h-blue); outline-offset:
 .license-title {
   margin-bottom: 10px;
   font-family: var(--h-display);
+  word-spacing: var(--h-ws);
   font-stretch: 84%;
   font-weight: 700;
   font-size: 22px;
@@ -586,6 +609,7 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .city-name {
   margin: 0 0 10px;
   font-family: var(--h-display);
+  word-spacing: var(--h-ws);
   font-stretch: 84%;
   font-weight: 720;
   font-size: 22px;

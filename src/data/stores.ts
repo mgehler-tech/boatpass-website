@@ -26,8 +26,11 @@ export const smartAppPath = (lang: Lang) => (lang === 'de' ? '/app/' : '/en/app/
 
 export const storeBadge = {
   play: {
-    de: { src: '/images/google-play-badge-1_de_.png', alt: 'Jetzt bei Google Play' },
-    en: { src: '/images/google-play-badge-2_en_.png', alt: 'Get it on Google Play' },
+    // artW/artH: sichtbares Motiv in der 646×250-px-Datei. Google liefert die
+    // Sprachfassungen mit unterschiedlich viel Schutzraum; daraus rechnet
+    // StoreBadges die Größe, bei der beide Badges gleich hoch sind.
+    de: { src: '/images/google-play-badge-1_de_.png', alt: 'Jetzt bei Google Play', artW: 646, artH: 192 },
+    en: { src: '/images/google-play-badge-2_en_.png', alt: 'Get it on Google Play', artW: 564, artH: 168 },
   },
   ios: {
     de: { src: '/images/app-store-badge-de.svg', alt: 'Laden im App Store' },

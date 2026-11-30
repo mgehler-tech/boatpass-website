@@ -6,8 +6,9 @@
 // BaseLayout lässt sie unverändert.
 //
 // Markenrichtlinien: Badges unverändert, App-Store-Badge mind. 40 px hoch.
-// Das Google-Play-PNG enthält rundum Schutzraum, deshalb wird es größer
-// gerendert und per negativem Margin optisch auf Badge-Höhe gebracht.
+// Das Google-Play-PNG enthält je Sprache unterschiedlich viel Schutzraum
+// (artW/artH in stores.ts). Es wird so groß gerendert, dass sein Motiv genau
+// die Badge-Höhe hat; der seitliche Rest fällt per negativem Margin weg.
 import { PLAY_STORE_URL, appStoreUrl, storeBadge, type Lang } from '../data/stores';
 
 interface Props {
@@ -28,13 +29,16 @@ const { lang, height = 44, position, align = 'start', eager = false, id, class: 
 const ios = storeBadge.ios[lang];
 const play = storeBadge.play[lang];
 const loading = eager ? 'eager' : 'lazy';
-const playHeight = Math.round(height * 1.5);
+const playScale = 250 / play.artH;
+const playHeight = Math.round(height * playScale);
+// Seitlicher Schutzraum als Anteil der Badge-Höhe.
+const playPad = ((646 - play.artW) / 2 / 250) * playScale;
 ---
 
 <div
   class:list={['store-badges', align === 'center' && 'store-badges--center', className]}
   data-cta-position={position}
-  style={`--sb-h:${Math.max(40, height)}px`}
+  style={`--sb-h:${Math.max(40, height)}px;--sb-scale:${playScale.toFixed(4)};--sb-pad:${playPad.toFixed(4)}`}
 >
   <a
     id={id ? `${id}-ios` : undefined}
@@ -75,11 +79,11 @@ const playHeight = Math.round(height * 1.5);
     transition: transform 0.2s ease;
   }
   .store-badge:hover { transform: translateY(-2px); }
-  .store-badge:focus-visible { outline: 2px solid #3366FF; outline-offset: 3px; }
+  .store-badge:focus-visible { outline: 2px solid var(--h-blue); outline-offset: 3px; }
   .store-badge img { display: block; height: var(--sb-h); width: auto; }
   .store-badge--play img {
-    height: calc(var(--sb-h) * 1.5);
-    margin: 0 calc(var(--sb-h) * -0.1);
+    height: calc(var(--sb-h) * var(--sb-scale));
+    margin: 0 calc(var(--sb-h) * var(--sb-pad) * -1);
   }
   :global(html[data-platform='android']) .store-badge--play { order: -1; }
   @media (prefers-reduced-motion: reduce) {

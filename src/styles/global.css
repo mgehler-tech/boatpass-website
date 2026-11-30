@@ -50,6 +50,13 @@
     overflow-wrap: break-word;
   }
 
+  /* Die weichen Trennstriche in Überschriften (src/integrations/typography.mjs)
+     sind für schmale Bildschirme gedacht. Ab 640 px passt jedes Wort in die
+     Zeile; text-wrap: balance würde sonst ohne Not trennen. */
+  @media (min-width: 640px) {
+    h1, h2 { hyphens: none; }
+  }
+
   /* Sichtbarer, markenkonformer Fokus-Ring für die Tastatur-Navigation.
      Nur :focus-visible → erscheint bei Tastaturfokus, nicht bei Maus/Touch.
      outline (statt box-shadow) wird von overflow:hidden-Karten nicht

@@ -13,6 +13,7 @@ import Icon from '../Icon.astro';
 import QuestionList from './QuestionList.astro';
 import TopicNav from './TopicNav.astro';
 import CatalogSourcesNote from './CatalogSourcesNote.astro';
+import { PLAY_STORE_URL } from '../../data/stores';
 import {
   CATALOGS, TOPICS, CATALOG_VALID_FROM, topicQuestions, topicUrl, practiceUrl,
   type Lang, type Topic,
@@ -99,7 +100,6 @@ const description = isBasis
 const heading = isBasis
   ? (de ? 'SBF Basisfragen – alle 72 Fragen' : 'SBF basic questions – all 72')
   : topic!.title[lang];
-const eyebrow = isBasis ? (de ? 'SBF Binnen & See · Basisfragen' : 'SBF Inland & Coastal · Basic questions') : (de ? `${name} Prüfungsfragen` : `${name} exam questions`);
 const lede = isBasis
   ? (de
     ? 'Die 72 Basisfragen stehen gleichlautend in beiden Katalogen, im SBF Binnen und im SBF See. In der Theorieprüfung kommen 7 davon dran, mindestens 5 musst du richtig haben.'
@@ -168,6 +168,9 @@ const faqSchema = {
 const listTitle = isBasis
   ? (de ? `Alle ${count} Basisfragen` : `All ${count} basic questions`)
   : (de ? `Alle ${count} Fragen zum Thema` : `All ${count} questions in this topic`);
+const topicsTitle = isBasis
+  ? (de ? 'Themen der Basisfragen' : 'Topics of the basic questions')
+  : (de ? `Themen ${name}` : `${name} topics`);
 ---
 
 <BaseLayout title={title} description={description} lang={lang} altUrl={`${SITE}${path(other)}`}>
@@ -175,33 +178,45 @@ const listTitle = isBasis
   <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   {isBasis && <script is:inline type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
 
-  <PageHead lang={lang} eyebrow={eyebrow} lede={lede} cta ctaLabel={de ? 'Kostenlos Fragen üben' : 'Practise for free'}>
+  <PageHead lang={lang} eyebrow={isBasis ? (de ? 'Basisfragen' : 'Basic questions') : topic!.title[lang]} lede={lede}>
     {heading}
+    {/* Üben geht hier auf der Seite: Der erste Button startet den Selbsttest,
+        der Store kommt als zweiter. Ohne JavaScript springt er zur Liste. */}
+    <Fragment slot="actions">
+      <a class="h-btn h-btn--plain" href={de ? '#fragen' : '#questions'} data-cq-start>{de ? 'Selbst testen' : 'Test yourself'}</a>
+      <a class="h-btn2" href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" data-cta-position="page-head">{de ? 'In der App üben' : 'Practise in the app'}<span class="sr-only h-off-desktop">{de ? '(öffnet in neuem Tab)' : '(opens in a new tab)'}</span></a>
+    </Fragment>
   </PageHead>
 
   <PageLayout>
-    <PageFacts slot="aside" lang={lang} title={de ? 'Auf einen Blick' : 'At a glance'} items={facts} product={isBasis ? undefined : product} />
+    {/* Desktop: Themen als Liste in der klebenden Seitenspalte. Unter 1024 px
+        eine aufklappbare Zeile über den Fragen, sonst lägen zwölf Chips und
+        die Faktenkarte vor der ersten Frage. */}
+    <Fragment slot="aside">
+      <div class="pg-aside-card cq-tcard">
+        <h2 class="pg-aside-title">{topicsTitle}</h2>
+        {isBasis ? <TopicNav lang={lang} catalog="basis" variant="list" /> : <TopicNav lang={lang} catalog={catalog as 'binnen' | 'see'} current={topic!.key} variant="list" />}
+      </div>
+      <PageFacts lang={lang} title={de ? 'Auf einen Blick' : 'At a glance'} items={facts} product={isBasis ? undefined : product} />
+    </Fragment>
 
-    <section class="pg-section">
-      {isBasis ? (
+    <section class="pg-section cq-tsection">
+      <details class="cq-tbox">
+        <summary>
+          <span class="cq-tbox-k">{de ? 'Thema' : 'Topic'}</span>
+          <span class="cq-tbox-v">{isBasis ? (de ? 'Basisfragen' : 'Basic questions') : topic!.title[lang]}</span>
+          <span class="cq-tbox-n h-num">{isBasis ? `${TOPICS.basis.length}` : (de ? `${list.indexOf(topic!) + 1} von ${list.length}` : `${list.indexOf(topic!) + 1} of ${list.length}`)}</span>
+        </summary>
+        {isBasis ? <TopicNav lang={lang} catalog="basis" variant="list" /> : <TopicNav lang={lang} catalog={catalog as 'binnen' | 'see'} current={topic!.key} variant="list" />}
+      </details>
+      {isBasis && (
         <>
-          <h2 class="pg-h2 pg-h2--sm">{de ? 'Themen der Basisfragen' : 'Topics of the basic questions'}</h2>
-          <ul class="cq-topics">
-            {TOPICS.basis.map(t => (
-              <li><a href={`#${t.slug[lang]}`}>{t.title[lang]}<span class="cq-count">{t.numbers.length}</span></a></li>
-            ))}
-          </ul>
           <p class="pg-p pg-p--after">
             {de ? 'Die spezifischen Fragen nach Themen: ' : 'The specific questions by topic: '}
             <a class="pg-inline-link" href={CATALOGS.binnen.hub[lang]}>{de ? 'SBF Binnen Prüfungsfragen' : 'SBF Inland exam questions'}</a>
             {de ? ' und ' : ' and '}
             <a class="pg-inline-link" href={CATALOGS.see.hub[lang]}>{de ? 'SBF See Prüfungsfragen' : 'SBF Coastal exam questions'}</a>.
           </p>
-        </>
-      ) : (
-        <>
-          <h2 class="pg-h2 pg-h2--sm">{de ? `Alle Themen ${name}` : `All ${name} topics`}</h2>
-          <TopicNav lang={lang} catalog={catalog as 'binnen' | 'see'} current={topic!.key} />
         </>
       )}
     </section>

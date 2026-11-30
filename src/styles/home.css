@@ -58,6 +58,7 @@
   margin: 0;
   max-width: 17ch;
   font-family: var(--h-display);
+  word-spacing: var(--h-ws);
   font-stretch: 84%;
   font-weight: 720;
   font-size: clamp(2.3rem, 5.2vw, 4.4rem);

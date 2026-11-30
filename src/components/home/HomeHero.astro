@@ -219,6 +219,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   .hh-title {
     margin: 0;
     font-family: var(--h-display);
+    word-spacing: var(--h-ws);
     font-stretch: 80%;
     font-weight: 760;
     /* Größe folgt der Spaltenbreite (cqi): „führerschein." bricht nie mitten
@@ -378,6 +379,21 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
       overflow: hidden;
       clip-path: inset(50%);
       white-space: nowrap;
+    }
+  }
+
+  /* Schmales Desktop-Paneel (1024 bis rund 1100 px): Die fünf vollen Namen
+     brauchen 432 px, sonst ragt "LRC" über die Pille hinaus. */
+  @media (min-width: 1024px) {
+    @container (max-width: 440px) {
+      .hh-chip-pre {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
     }
   }
 

@@ -35,7 +35,19 @@ const strings = {
   submitShort: de ? 'Abgeben' : 'Hand in',
   next: de ? 'Nächste offene' : 'Next unanswered',
   progress: de ? 'Fortschritt' : 'Progress',
-  unanswered: de ? 'Noch {n} Fragen offen. Trotzdem abgeben?' : '{n} questions still open. Hand in anyway?',
+  // Übersicht und Rückfrage vor der Abgabe (eigener Dialog statt window.confirm).
+  overview: de ? 'Übersicht' : 'Overview',
+  openMany: de ? 'Noch {n} Fragen offen' : '{n} questions still open',
+  openOne: de ? 'Noch eine Frage offen' : 'One question still open',
+  openNone: de ? 'Alle Fragen beantwortet' : 'All questions answered',
+  openText: de ? 'Offene Fragen zählen als falsch. Tippe auf eine Nummer, um hinzuspringen.' : 'Open questions count as wrong. Tap a number to jump to it.',
+  doneText: de ? 'Tippe auf eine Nummer, um eine Antwort zu prüfen, oder gib den Bogen ab.' : 'Tap a number to check an answer, or hand in the paper.',
+  goOn: de ? 'Weiter bei Frage {n}' : 'Continue with question {n}',
+  handInAnyway: de ? 'Trotzdem abgeben' : 'Hand in anyway',
+  stateDone: de ? 'beantwortet' : 'answered',
+  stateOpen: de ? 'offen' : 'open',
+  sheetTitle: t.official(0).replace('0', '{n}'),
+  randomTitle: de ? 'Zufallsbogen' : 'Random paper',
   pass: de ? 'Bestanden' : 'Passed',
   fail: de ? 'Noch nicht bestanden' : 'Not passed yet',
   line: de ? '{part}: {score} von {total} richtig (nötig: {min})' : '{part}: {score} of {total} correct (needed: {min})',
@@ -63,6 +75,9 @@ const maxMinutes = { plain: 45, segel: 60 };
 ---
 
 <section class="pg-section" data-pt data-src={`/catalog-data/${catalog}-${lang}.json`} data-strings={JSON.stringify(strings)} data-catalog={catalog} data-max={JSON.stringify(binnen ? maxMinutes : { plain: 60, segel: 60 })}>
+  {/* Auswahl: verschwindet, sobald ein Bogen läuft, und kommt mit „Neuen Bogen
+      wählen" zurück. Sonst hinge sie nach der Abgabe halb unter der Kopfzeile. */}
+  <div data-pt-intro>
   <h2 class="pg-h2">{de ? 'Fragebogen wählen' : 'Choose a paper'}</h2>
   <noscript>
     <p class="pg-p">
@@ -85,10 +100,12 @@ const maxMinutes = { plain: 45, segel: 60 };
         {t.segel}
       </label>
     )}
-    <button type="submit" class="h-btn pt-start">{t.start}</button>
+    <button type="submit" class="h-btn h-btn--plain pt-start">{t.start}</button>
   </form>
+  </div>
 
   <div class="pt-run pt-hidden" data-pt-run>
+    <h2 class="pg-h2" data-pt-title></h2>
     <form data-pt-form novalidate>
       {/* Klebende Leiste im Formular: Der Bogen ist am Handy ~24.000 px lang,
           der Abgeben-Knopf unten allein ist dort kaum erreichbar. Die Leiste
@@ -96,7 +113,10 @@ const maxMinutes = { plain: 45, segel: 60 };
           und ein zweites Abgeben, das denselben Submit-Pfad (mit Rückfrage bei
           offenen Fragen) nimmt wie der Knopf am Ende. */}
       <div class="pt-bar" data-pt-bar>
-        <p class="pt-progress h-num" aria-live="off"><span data-pt-count></span> · <span data-pt-time>00:00</span></p>
+        <p class="pt-progress h-num" aria-live="off">
+          <button type="button" class="pt-overview" data-pt-overview><span data-pt-count></span><span class="sr-only">, {strings.overview}</span></button>
+          <span class="pt-time" data-pt-time>00:00</span>
+        </p>
         <div class="pt-bar-actions">
           <button type="button" class="pt-bar-btn" data-pt-next>{strings.next}</button>
           <button type="submit" class="pt-bar-btn pt-bar-btn--primary" data-pt-bar-submit>{strings.submitShort}</button>
@@ -106,9 +126,29 @@ const maxMinutes = { plain: 45, segel: 60 };
         </div>
       </div>
       <div data-pt-questions></div>
-      <button type="submit" class="h-btn pt-submit">{strings.submit}</button>
+      <button type="submit" class="h-btn h-btn--plain pt-submit">{strings.submit}</button>
     </form>
   </div>
+
+  {/* Übersicht über alle Fragen und zugleich die Rückfrage vor der Abgabe. Am
+      Handy ein Bogen von unten, sonst mittig. Der native dialog bringt
+      Fokusfalle, Esc und Rückgabe des Fokus mit. */}
+  <dialog class="pt-dialog" data-pt-dialog aria-labelledby={`pt-dialog-${catalog}`}>
+    <div class="pt-dialog-box">
+      <h3 class="pt-dialog-title" id={`pt-dialog-${catalog}`} data-pt-dialog-title></h3>
+      <p class="pt-dialog-text" data-pt-dialog-text></p>
+      <ol class="pt-map h-num" data-pt-map></ol>
+      <p class="pt-legend" aria-hidden="true"><span class="is-done">{strings.stateDone}</span><span>{strings.stateOpen}</span></p>
+      <div class="pt-dialog-actions">
+        <button type="button" class="h-btn h-btn--plain" data-pt-dialog-next></button>
+        <button type="button" class="h-btn2" data-pt-dialog-submit></button>
+      </div>
+      <div class="pt-dialog-foot">
+        <button type="button" class="pt-link" data-pt-dialog-abort>{de ? 'Anderen Bogen wählen' : 'Choose another paper'}</button>
+        <button type="button" class="pt-link" data-pt-dialog-close>{de ? 'Schließen' : 'Close'}</button>
+      </div>
+    </div>
+  </dialog>
 
   <div class="pt-result pt-hidden" data-pt-result tabindex="-1">
     <p class="pt-result-title" data-pt-verdict></p>
@@ -127,7 +167,7 @@ const maxMinutes = { plain: 45, segel: 60 };
             : `In the Boatpass app you practise with a timed exam simulation, mistake training for exactly the questions you just missed and memory aids for every question${binnen ? '' : ', plus all 15 chartwork tasks'}.`}
         </p>
       </div>
-      <StoreCta lang={lang} position="practice-result" label={de ? 'Kostenlos laden' : 'Download for free'} />
+      <StoreCta lang={lang} position="practice-result" label={de ? 'Kostenlos starten' : 'Start for free'} />
     </div>
   </div>
 </section>
@@ -169,6 +209,12 @@ const maxMinutes = { plain: 45, segel: 60 };
     const meter = root.querySelector<HTMLElement>('[data-pt-meter]')!;
     const nextBtn = root.querySelector<HTMLButtonElement>('[data-pt-next]')!;
     const barSubmit = root.querySelector<HTMLButtonElement>('[data-pt-bar-submit]')!;
+    const intro = root.querySelector<HTMLElement>('[data-pt-intro]')!;
+    const title = root.querySelector<HTMLElement>('[data-pt-title]')!;
+    const dialog = root.querySelector<HTMLDialogElement>('[data-pt-dialog]')!;
+    const map = root.querySelector<HTMLElement>('[data-pt-map]')!;
+    const dlgNext = dialog.querySelector<HTMLButtonElement>('[data-pt-dialog-next]')!;
+    const dlgSubmit = dialog.querySelector<HTMLButtonElement>('[data-pt-dialog-submit]')!;
     let data: Data | undefined;
     let current: { q: Q; order: number[] }[] = [];
     let started = 0;
@@ -204,6 +250,7 @@ const maxMinutes = { plain: 45, segel: 60 };
     };
     const showBar = (on: boolean) => {
       bar.classList.toggle('pt-hidden', !on);
+      if (!on) document.documentElement.classList.remove('pt-running');
       if (!on) run.style.removeProperty('--pt-bar-h');
       list.querySelectorAll('.pt-q.is-target').forEach(f => f.classList.remove('is-target'));
     };
@@ -290,7 +337,10 @@ const maxMinutes = { plain: 45, segel: 60 };
         updateCount();
         count.textContent = s.error;
       }
+      const sheet = String(fd.get('sheet'));
+      title.textContent = sheet === 'random' ? s.randomTitle : fill(s.sheetTitle, { n: sheet });
       result.classList.add('pt-hidden');
+      intro.classList.add('pt-hidden');
       // Neuer Start ohne „Neuen Bogen wählen": Leiste und unteren Knopf wieder zeigen.
       form.querySelector<HTMLButtonElement>('.pt-submit')!.hidden = current.length === 0;
       showBar(true);
@@ -308,9 +358,8 @@ const maxMinutes = { plain: 45, segel: 60 };
       (e.target as HTMLElement).closest('.pt-q')?.classList.remove('is-target');
     });
 
-    nextBtn.addEventListener('click', () => {
-      const next = current.find(c => !isAnswered(c));
-      const fs = next && list.querySelector<HTMLElement>(`fieldset[data-n="${next.q.n}"]`);
+    const goTo = (c: { q: Q } | undefined) => {
+      const fs = c && list.querySelector<HTMLElement>(`fieldset[data-n="${c.q.n}"]`);
       if (!fs) return;
       measureBar();
       list.querySelectorAll('.pt-q.is-target').forEach(f => f.classList.remove('is-target'));
@@ -320,9 +369,49 @@ const maxMinutes = { plain: 45, segel: 60 };
       // (Fragetext) als Gruppennamen vor, Pfeiltasten wählen direkt eine Antwort.
       // preventScroll, weil das Scrollen oben samt scroll-margin schon läuft.
       jumping = true;
-      fs.querySelector<HTMLInputElement>('input')?.focus({ preventScroll: true });
+      (fs.querySelector<HTMLInputElement>('input:checked') ?? fs.querySelector<HTMLInputElement>('input'))?.focus({ preventScroll: true });
       jumping = false;
-    });
+    };
+    nextBtn.addEventListener('click', () => goTo(current.find(c => !isAnswered(c))));
+
+    // ── Übersicht ──
+    const openDialog = () => {
+      const open = current.filter(c => !isAnswered(c));
+      dialog.querySelector('[data-pt-dialog-title]')!.textContent =
+        open.length === 0 ? s.openNone : open.length === 1 ? s.openOne : fill(s.openMany, { n: open.length });
+      dialog.querySelector('[data-pt-dialog-text]')!.textContent = open.length ? s.openText : s.doneText;
+      map.replaceChildren(...current.map((c, i) => {
+        const done = isAnswered(c);
+        const b = el('button', done ? 'is-done' : undefined, String(i + 1));
+        b.type = 'button';
+        b.setAttribute('aria-label', `${s.question} ${i + 1}, ${done ? s.stateDone : s.stateOpen}`);
+        b.addEventListener('click', () => { dialog.close(); goTo(c); });
+        const li = el('li');
+        li.append(b);
+        return li;
+      }));
+      const first = open[0];
+      dlgNext.hidden = !first;
+      if (first) dlgNext.textContent = fill(s.goOn, { n: current.indexOf(first) + 1 });
+      dlgSubmit.textContent = first ? s.handInAnyway : s.submit;
+      dialog.showModal();
+    };
+    root.querySelector('[data-pt-overview]')!.addEventListener('click', openDialog);
+    dlgNext.addEventListener('click', () => { dialog.close(); goTo(current.find(c => !isAnswered(c))); });
+    dlgSubmit.addEventListener('click', () => { dialog.close(); finish(); });
+    dialog.querySelector('[data-pt-dialog-close]')!.addEventListener('click', () => dialog.close());
+    dialog.querySelector('[data-pt-dialog-abort]')!.addEventListener('click', () => { dialog.close(); reset(); });
+    // Klick neben die Karte schließt (Ziel ist dann der dialog selbst).
+    dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+
+    // Handy: Solange die Leiste klebt, weicht die Kopfzeile. Beide zusammen
+    // belegten ein Fünftel des Bildschirms (Regel dazu in catalog.css).
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => {
+        const stuck = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+        document.documentElement.classList.toggle('pt-running', stuck && !bar.classList.contains('pt-hidden'));
+      }).observe(title);
+    }
 
     // WCAG 2.4.11 (Fokus nicht verdeckt): Beim Zurück-Tabben landet die
     // fokussierte Antwort sonst unter der klebenden Leiste. Dann so weit
@@ -337,8 +426,11 @@ const maxMinutes = { plain: 45, segel: 60 };
 
     form.addEventListener('submit', e => {
       e.preventDefault();
-      const open = current.filter(c => !form.querySelector(`input[name="q${c.q.n}"]:checked`)).length;
-      if (open > 0 && !window.confirm(fill(s.unanswered, { n: open }))) return;
+      if (current.some(c => !isAnswered(c))) openDialog();
+      else finish();
+    });
+
+    function finish() {
       clearInterval(timer);
       const score = { basis: 0, spec: 0, segeln: 0 };
       const total = { basis: 0, spec: 0, segeln: 0 };
@@ -385,16 +477,21 @@ const maxMinutes = { plain: 45, segel: 60 };
       showBar(false);
       result.classList.remove('pt-hidden');
       run.parentElement?.insertBefore(result, run);
-      result.focus();
+      result.focus({ preventScroll: true });
       result.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
-    });
+    }
 
-    result.querySelector('[data-pt-again]')!.addEventListener('click', () => {
+    result.querySelector('[data-pt-again]')!.addEventListener('click', () => reset());
+
+    function reset() {
+      clearInterval(timer);
+      showBar(false);
       run.classList.add('pt-hidden');
       result.classList.add('pt-hidden');
+      intro.classList.remove('pt-hidden');
       form.querySelector<HTMLButtonElement>('.pt-submit')!.hidden = false;
       setup.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
       setup.querySelector('select')?.focus();
-    });
+    }
   }
 </script>

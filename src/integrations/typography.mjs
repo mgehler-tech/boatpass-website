@@ -1,0 +1,105 @@
+// @ts-check
+// Typografie-Schritt nach dem Build: arbeitet nur auf Textknoten der fertigen
+// HTML-Seiten. So gilt er auch für Blogartikel, die automatisch entstehen, und
+// niemand muss beim Schreiben an Sonderzeichen denken.
+//
+// 1. „9,99 €": geschütztes Leerzeichen, damit Zahl und Eurozeichen nie in zwei
+//    Zeilen stehen.
+// 2. Deutsche Seiten: „Wort" und „Wort” enden mit “. Markdown (smartypants)
+//    schließt sonst englisch.
+// 3. Überschriften: weiche Trennstriche in langen Komposita. Ohne sie bricht
+//    der Browser auf dem Handy mitten im Wort („Sportbootführerschei-n").
+//    Feste Liste statt hyphens:auto, weil die Trennmuster nicht in jedem
+//    Browser geladen sind.
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const NBSP = '\u00A0';
+const SHY = '\u00AD';
+
+// Wortstämme mit Trennstellen. Endungen (-s, -n, -en …) hängen von selbst an.
+// Längere Stämme zuerst, damit „Binnenschifffahrtsstraße" vor „Binnenschifffahrt" greift.
+const STEMS = [
+  'Sportküsten|schiffer|schein', 'Sportboot|führer|schein', 'Boots|führer|schein', 'Sportboot|führer', 'Sportboot|fahrer',
+  'Binnen|schifffahrts|straßen|ordnung', 'Binnen|schifffahrts|straße', 'Binnen|schifffahrt|straße', 'See|schifffahrts|straßen|ordnung', 'See|schifffahrts|straße', 'Bundes|wasser|straße', 'Landes|wasser|straße',
+  'Binnen|schifffahrts|funk', 'Binnen|schiffs|register', 'Binnen|schifffahrt', 'Berufs|schifffahrt', 'Sport|schifffahrt',
+  'Schifffahrts|zeichen', 'Schifffahrts|hindernis', 'Schifffahrts|ordnung', 'Schifffahrts|recht',
+  'Kollisions|verhütungs|regel', 'Verkehrs|trennungs|gebiet', 'Verkehrs|trennung', 'Verkehrs|beschränkung', 'Verkehrs|vorschrift', 'Verkehrs|richtung',
+  'Selbst|bedienungs|schleuse', 'Schleusen|durchfahrt', 'Schleusen|vorhafen', 'Schleusen|signal', 'Schleusen|kammer', 'Brücken|durchfahrt',
+  'Bootshaft|pflicht|versicherung', 'Boots|versicherung', 'Kasko|versicherung', 'Versicherungs|risiko',
+  'Geschwindigkeits|berechnung', 'Geschwindigkeits|begriff', 'Höchst|geschwindigkeit', 'Geschwindig|keit',
+  'Sicherheits|ausrüstung', 'Sicherheits|information', 'Sicherheits|maßnahme', 'Sicht|beeinträchtigung', 'Grund|ausrüstung',
+  'Registrierungs|pflicht', 'Feststellungs|pflicht', 'Fahrerlaubnis|pflicht', 'Führerschein|pflicht', 'Beobachter|pflicht', 'Aufsichts|pflicht', 'Sorgfalts|pflicht', 'Ausweich|pflicht', 'ausweich|pflichtig', 'kurshalte|pflichtig', 'Kurshalte|pflichtig',
+  'Nutzungs|bedingung', 'Nutzungs|voraussetzung', 'Datenschutz|erklärung', 'Prüfungs|bedingung', 'Prüfungs|simulation', 'Prüfungs|anmeldung', 'Prüfungs|gebühr', 'Prüfungs|ordnung', 'Prüfungs|relevanz', 'prüfungs|relevant', 'Wiederholungs|prüfung', 'Prüfungs|frage',
+  'Navigations|aufgabe', 'Navigations|besteck', 'Navigations|licht', 'Navigations|frage', 'Satelliten|navigation', 'Koppel|navigation', 'Identifikations|system',
+  'Magnetkompass|ablenkung', 'Magnet|kompass', 'Besteck|versetzung', 'Deviations|tabelle', 'Strom|versetzung',
+  'Kurzstrecken|zeugnis', 'Funkbetriebs|zeugnis', 'Sprechfunk|zeugnis', 'Befähigungs|nachweis', 'Fachkunde|nachweis', 'Sachkunde|nachweis', 'Führungs|zeugnis', 'Verbands|schein', 'Jugend|segelschein',
+  'Gewässer|verunreinigung', 'Gewässer|abschnitt', 'Wasserschutz|polizei', 'Wassersport|fahrzeug', 'Wassersport|anhänge', 'Wasser|motorrad', 'Naturschutz|gebiet', 'Befahrens|möglichkeit', 'Befahrens|regelung',
+  'Propeller|drehrichtung', 'Unterwasser|reinigung', 'Unterwasser|schiff', 'Landstrom|versorgung', 'Verbrennungs|motor', 'Verbrennungs|verletzung', 'Wellenschlag|schaden', 'Wellenschlag|schäden',
+  'Schallsignal|anlage', 'Nebelsignal|gerät', 'Seenot|signalmittel', 'Nordkardinal|zeichen', 'Kardinal|zeichen', 'Positions|laterne', 'Positions|licht', 'Zweifarben|laterne', 'Quermarken|feuer', 'Fischerei|fahrzeug', 'Maschinen|fahrzeug', 'Maschinen|antrieb', 'Antriebs|maschine',
+  'Küsten|verkehrszone', 'Küsten|gewässer', 'Binnen|gewässer', 'Einzel|gefahrenstelle', 'Betonnungs|richtung', 'Bezugs|wasserstand', 'Hochwasser|marke', 'Niedrigwasser|zeit', 'Durchfahrts|höhe',
+  'Pflicht|ausstattung', 'Ausstattungs|merkmal', 'Kennzeichnungs|art', 'Boots|kennzeichen', 'Boots|fahrschule', 'Wasser|fahrschule', 'Übergabe|protokoll', 'Winterlager|vertrag', 'Flaggen|zertifikat', 'Ersatz|ausfertigung', 'Ordnungs|widrigkeit', 'Fahr|untüchtigkeit',
+  'Wetter|information', 'Wetter|entwicklung', 'See|wetterbericht', 'Starkwind|warnung', 'Gewitter|verhalten', 'Sonder|veranstaltung', 'Sonder|vorschrift', 'Sonder|regelung', 'Schnellfahr|korridor', 'Verhaltens|maßregel', 'Verwechslungs|gefahr', 'Verwechslungs|falle',
+  'manövrier|behindert', 'manövrier|unfähig', 'Manövrier|fähigkeit', 'Manövrier|unfähig', 'Entscheidungs|hilfe', 'Gesamt|fragenkatalog', 'Fragen|korrektur', 'Segel|zusatzfrage', 'Kosten|vergleich', 'Anmelde|voraussetzung', 'Voraus|setzung', 'Vergleichs|tabelle', 'Übersichts|tabelle', 'Auftriebs|klasse', 'Rettungs|weste', 'Bearbeitungs|dauer', 'Gelegenheits|lerner', 'Besondere|rheiten',
+].sort((a, b) => b.length - a.length);
+
+const stemRe = new RegExp(`(?<![\\p{L}${SHY}])(?:${STEMS.map((s) => s.replaceAll('|', '')).join('|')})`, 'gu');
+const stemMap = new Map(STEMS.map((s) => [s.replaceAll('|', ''), s.replaceAll('|', SHY)]));
+
+const INLINE = new Set(['a', 'b', 'strong', 'em', 'i', 'span', 'small', 'code', 'mark', 'abbr', 's', 'u', 'sup', 'sub', 'wbr']);
+const RAW = new Set(['script', 'style', 'textarea', 'pre', 'svg', 'title']);
+
+/** @param {string} html */
+export function polish(html) {
+  const german = /<html[^>]*\slang="de"/.test(html);
+  let raw = '';
+  let heading = 0;
+  let quoteOpen = false;
+  return html.replace(/<!--[\s\S]*?-->|<\/?([a-zA-Z][\w-]*)\b[^>]*>|[^<]+/g, (token, /** @type {string | undefined} */ tag) => {
+    if (token.startsWith('<!--')) return token;
+    if (tag) {
+      const name = tag.toLowerCase();
+      const closing = token[1] === '/';
+      if (raw) { if (closing && name === raw) raw = ''; return token; }
+      if (RAW.has(name) && !closing && !token.endsWith('/>')) { raw = name; return token; }
+      if (/^h[1-3]$/.test(name)) heading += closing ? -1 : 1;
+      if (!INLINE.has(name)) quoteOpen = false;
+      return token;
+    }
+    if (raw) return token;
+    let text = token.replace(/(\d)(?: |&#160;)€/g, `$1${NBSP}€`);
+    if (german && /[„"”]|&quot;/.test(text)) {
+      text = text.replace(/„|“|”|"|&quot;/g, (q) => {
+        if (q === '„') { quoteOpen = true; return q; }
+        if (q === '“') { quoteOpen = false; return q; }
+        if (quoteOpen) { quoteOpen = false; return '“'; }
+        return q;
+      });
+    }
+    if (heading > 0) text = text.replace(stemRe, (m) => stemMap.get(m) ?? m);
+    return text;
+  });
+}
+
+/** @param {string} dir @returns {string[]} */
+function htmlFiles(dir) {
+  return readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? htmlFiles(join(dir, e.name)) : e.name.endsWith('.html') ? [join(dir, e.name)] : []);
+}
+
+/** @returns {import('astro').AstroIntegration} */
+export default function typography() {
+  return {
+    name: 'boatpass-typography',
+    hooks: {
+      'astro:build:done': ({ dir }) => {
+        for (const file of htmlFiles(fileURLToPath(dir))) {
+          const html = readFileSync(file, 'utf8');
+          const out = polish(html);
+          if (out !== html) writeFileSync(file, out);
+        }
+      },
+    },
+  };
+}

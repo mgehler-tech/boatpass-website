@@ -450,7 +450,7 @@ const homeHref = getLocalizedPath(lang, '/');
     -webkit-backdrop-filter: blur(20px);
     backdrop-filter: blur(20px);
     border-bottom: 1px solid var(--h-line);
-    transition: background-color 0.3s var(--h-ease), border-color 0.3s var(--h-ease);
+    transition: background-color 0.3s var(--h-ease), border-color 0.3s var(--h-ease), transform 0.25s var(--h-ease);
   }
   :global(html.dark) .site-header {
     background: var(--h-deep);
@@ -571,6 +571,16 @@ const homeHref = getLocalizedPath(lang, '/');
     .site-header-bar { gap: 8px; }
     .site-actions { gap: 4px; }
     .site-actions :global(.h-seg-opt) { min-width: 28px; padding: 0 5px; }
+  }
+  /* Unter 350 px fehlen 13 px für den Menü-Button: engere Abstände statt
+     eines Elements weniger (DE|EN gehört auf jede Breite). */
+  @media (max-width: 349.98px) {
+    .site-header-bar { gap: 4px; padding-inline: 12px; }
+    .site-actions { gap: 2px; }
+    .site-actions :global(.h-seg-opt) { min-width: 25px; padding: 0 3px; }
+    .site-cta.h-btn--sm { padding: 0 9px; }
+    .logo-link { gap: 5px; font-size: 18px; }
+    .logo-link :global(img) { width: 24px; height: 24px; }
   }
   @media (min-width: 1024px) {
     .site-nav { display: flex; }

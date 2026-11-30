@@ -258,7 +258,7 @@ export const en: Translations = {
   // verbatim from the English app screenshots.
   home: {
     newTab: '(opens in a new tab)',
-    heroData: 'Official question catalogues 2026',
+    heroData: 'Official question catalogues',
     heroNote: 'Start without an account, 15 free questions a day. After that a one-off purchase instead of a subscription, for iPhone, iPad and Android.',
     ratingOutOf: 'out of 5 stars',
     ratingCountLabel: 'ratings · iOS & Android',

@@ -1,8 +1,10 @@
 ---
-// Fragenliste einer Themenseite: Kopfzeile mit Selbsttest-Schalter, Karten,
-// nach der zehnten Frage ein Hinweis auf die App. Ohne JavaScript bleibt die
-// Liste eine lesbare Übersicht mit markierter richtiger Antwort; der Schalter
-// erscheint erst mit Skript (.h-js-only).
+// Fragenliste einer Themenseite: klebende Kopfzeile mit Umschalter „Mit Lösung
+// lesen | Selbst testen" und Fortschritt, Karten, dazwischen Hinweise auf die
+// App. Ohne JavaScript bleibt die Liste eine lesbare Übersicht mit markierter
+// richtiger Antwort; der Umschalter erscheint erst mit Skript (.h-js-only).
+// Der gewählte Modus gilt für die Sitzung, damit man von Thema zu Thema im
+// Selbsttest bleibt.
 import QuestionCard from './QuestionCard.astro';
 import AppTeaser from './AppTeaser.astro';
 import type { CatalogKey, CatalogQuestion, Lang } from '../../data/catalog';
@@ -25,22 +27,27 @@ interface Props {
 
 const { lang, catalog, title, groups, product } = Astro.props;
 const de = lang === 'de';
-const teaserAfter = 10;
+// Ein Hinweis nach der fünften Frage, danach alle 20.
+const teaserAt = (n: number) => n === 5 || (n > 5 && n % 20 === 5);
 let index = 0;
 ---
 
-<section class="pg-section">
-  <div class="cq-toolbar">
-    <h2 class="pg-h2">{title}</h2>
-    <button type="button" class="cq-toggle h-js-only" aria-pressed="false" data-cq-toggle>
-      <span class="cq-toggle-track" aria-hidden="true"></span>
-      {de ? 'Selbst testen' : 'Test yourself'}
-    </button>
-    <p class="cq-toolbar-hint">
-      {de
-        ? 'Antwort A ist im amtlichen Katalog immer die richtige. Mit „Selbst testen“ werden die Antworten gemischt und erst nach deiner Wahl aufgelöst.'
-        : 'In the official catalogue answer A is always the correct one. “Test yourself” shuffles the answers and only reveals them after you choose.'}
-    </p>
+<section class="pg-section cq-section-list" id={de ? 'fragen' : 'questions'}>
+  <h2 class="pg-h2">{title}</h2>
+  <p class="cq-toolbar-hint">
+    {de
+      ? 'Antwort A ist im amtlichen Katalog immer die richtige. Im Selbsttest werden die Antworten gemischt und erst nach deiner Wahl aufgelöst.'
+      : 'In the official catalogue answer A is always the correct one. The self-test shuffles the answers and only reveals them after you choose.'}
+  </p>
+  <div class="cq-toolbar h-js-only" data-cq-bar>
+    <div class="cq-modes" role="group" aria-label={de ? 'Ansicht der Fragen' : 'Question view'}>
+      <button type="button" class="cq-mode" aria-pressed="true" data-cq-mode="read">{de ? 'Mit Lösung lesen' : 'Read with answers'}</button>
+      <button type="button" class="cq-mode" aria-pressed="false" data-cq-mode="test">{de ? 'Selbst testen' : 'Test yourself'}</button>
+    </div>
+    <div class="cq-progress" data-cq-progress hidden>
+      <span class="cq-progress-track" aria-hidden="true"><span class="cq-progress-fill"></span></span>
+      <span class="cq-progress-text h-num" data-cq-progress-text data-template={de ? '{n} von {total} beantwortet, {right} richtig' : '{n} of {total} answered, {right} correct'}></span>
+    </div>
   </div>
 
   <div class="cq-list" data-cq-list data-right={de ? 'Richtig!' : 'Correct!'} data-wrong={de ? 'Leider falsch. Die richtige Antwort ist grün markiert.' : 'Not quite. The correct answer is marked green.'}>
@@ -57,7 +64,7 @@ let index = 0;
           return (
             <>
               <QuestionCard lang={lang} catalog={catalog} q={q} />
-              {index === teaserAfter && <AppTeaser lang={lang} product={product} />}
+              {teaserAt(index) && <AppTeaser lang={lang} product={product} />}
             </>
           );
         })}
@@ -68,6 +75,7 @@ let index = 0;
 
 <script>
   const keys = ['A', 'B', 'C', 'D'];
+  const STORE = 'cq-mode';
 
   function shuffle<T>(items: T[]): T[] {
     const a = [...items];
@@ -78,58 +86,100 @@ let index = 0;
     return a;
   }
 
+  // Im Selbsttest werden die Antworten im DOM umgestellt, nicht nur optisch per
+  // order: Sonst läse ein Screenreader die richtige Antwort immer zuerst vor
+  // und die Tab-Reihenfolge passte nicht zum Bild (WCAG 1.3.2, 2.4.3).
   function setMode(list: HTMLElement, test: boolean) {
     list.dataset.mode = test ? 'test' : 'read';
     for (const card of list.querySelectorAll<HTMLElement>('[data-q]')) {
       delete card.dataset.answered;
       const verdict = card.querySelector<HTMLElement>('.cq-verdict');
       if (verdict) { verdict.hidden = true; verdict.textContent = ''; delete verdict.dataset.state; }
-      const answers = [...card.querySelectorAll<HTMLElement>('.cq-a')];
-      const order = test ? shuffle(answers.map((_, i) => i)) : answers.map((_, i) => i);
-      answers.forEach((li, i) => {
+      const ol = card.querySelector<HTMLElement>('.cq-answers');
+      if (!ol) continue;
+      const answers = [...ol.querySelectorAll<HTMLElement>('.cq-a')];
+      answers.forEach((li, i) => { li.dataset.i ??= String(i); });
+      const official = [...answers].sort((a, b) => Number(a.dataset.i) - Number(b.dataset.i));
+      const order = test ? shuffle(official) : official;
+      order.forEach((li, i) => {
+        ol.append(li);
         li.classList.remove('is-chosen-wrong');
-        li.style.order = test ? String(order[i]) : '';
         const key = li.querySelector('.cq-key');
-        if (key) key.textContent = keys[test ? order[i] : i];
+        if (key) key.textContent = keys[i];
         if (test) { li.setAttribute('role', 'button'); li.tabIndex = 0; }
         else { li.removeAttribute('role'); li.removeAttribute('tabindex'); }
       });
     }
   }
 
-  function answer(list: HTMLElement, li: HTMLElement) {
-    if (list.dataset.mode !== 'test') return;
-    const card = li.closest<HTMLElement>('[data-q]');
-    if (!card || card.dataset.answered) return;
-    card.dataset.answered = '';
-    const right = li.hasAttribute('data-correct');
-    if (!right) li.classList.add('is-chosen-wrong');
-    card.querySelectorAll<HTMLElement>('.cq-a').forEach(a => { a.removeAttribute('role'); a.removeAttribute('tabindex'); });
-    const verdict = card.querySelector<HTMLElement>('.cq-verdict');
-    if (verdict) {
-      verdict.hidden = false;
-      verdict.dataset.state = right ? 'right' : 'wrong';
-      verdict.textContent = (right ? list.dataset.right : list.dataset.wrong) ?? '';
-    }
-  }
-
   for (const list of document.querySelectorAll<HTMLElement>('[data-cq-list]')) {
-    const toggle = list.closest('section')?.querySelector<HTMLButtonElement>('[data-cq-toggle]');
-    toggle?.addEventListener('click', () => {
-      const on = toggle.getAttribute('aria-pressed') !== 'true';
-      toggle.setAttribute('aria-pressed', String(on));
-      setMode(list, on);
-    });
+    const section = list.closest<HTMLElement>('section');
+    const modes = [...(section?.querySelectorAll<HTMLButtonElement>('[data-cq-mode]') ?? [])];
+    const progress = section?.querySelector<HTMLElement>('[data-cq-progress]');
+    const text = section?.querySelector<HTMLElement>('[data-cq-progress-text]');
+    const total = list.querySelectorAll('[data-q]').length;
+    let done = 0;
+    let right = 0;
+
+    const paint = () => {
+      if (!progress || !text) return;
+      progress.hidden = list.dataset.mode !== 'test';
+      progress.style.setProperty('--cq-done', total ? String(done / total) : '0');
+      text.textContent = (text.dataset.template ?? '')
+        .replace('{n}', String(done)).replace('{total}', String(total)).replace('{right}', String(right));
+    };
+
+    const apply = (mode: 'read' | 'test') => {
+      modes.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cqMode === mode)));
+      done = 0;
+      right = 0;
+      setMode(list, mode === 'test');
+      paint();
+      try { sessionStorage.setItem(STORE, mode); } catch { /* privates Fenster */ }
+    };
+
+    const answer = (li: HTMLElement) => {
+      if (list.dataset.mode !== 'test') return;
+      const card = li.closest<HTMLElement>('[data-q]');
+      if (!card || card.dataset.answered !== undefined) return;
+      card.dataset.answered = '';
+      const ok = li.hasAttribute('data-correct');
+      done += 1;
+      if (ok) right += 1;
+      if (!ok) li.classList.add('is-chosen-wrong');
+      card.querySelectorAll<HTMLElement>('.cq-a').forEach(a => { a.removeAttribute('role'); a.removeAttribute('tabindex'); });
+      const verdict = card.querySelector<HTMLElement>('.cq-verdict');
+      if (verdict) {
+        verdict.hidden = false;
+        verdict.dataset.state = ok ? 'right' : 'wrong';
+        verdict.textContent = (ok ? list.dataset.right : list.dataset.wrong) ?? '';
+      }
+      paint();
+    };
+
+    modes.forEach(b => b.addEventListener('click', () => {
+      if (b.getAttribute('aria-pressed') !== 'true') apply(b.dataset.cqMode as 'read' | 'test');
+    }));
+    // „Selbst testen" im Seitenkopf: Modus an, der Anker scrollt zur Liste.
+    document.querySelectorAll<HTMLElement>('[data-cq-start]').forEach(a => a.addEventListener('click', () => {
+      if (list.dataset.mode !== 'test') apply('test');
+    }));
     list.addEventListener('click', e => {
       const li = (e.target as HTMLElement).closest<HTMLElement>('.cq-a');
-      if (li) answer(list, li);
+      if (li) answer(li);
     });
     list.addEventListener('keydown', e => {
       if (e.key !== 'Enter' && e.key !== ' ') return;
       const li = (e.target as HTMLElement).closest<HTMLElement>('.cq-a[role="button"]');
       if (!li) return;
       e.preventDefault();
-      answer(list, li);
+      answer(li);
     });
+
+    // Aus der Vorseite übernommener Selbsttest. Deep-Links auf eine Frage
+    // (#frage-12, z. B. aus dem Fragebogen) zeigen immer die Lösung.
+    let saved = '';
+    try { saved = sessionStorage.getItem(STORE) ?? ''; } catch { /* privates Fenster */ }
+    if (saved === 'test' && !/^#(frage|question)-/.test(location.hash)) apply('test');
   }
 </script>

@@ -278,7 +278,7 @@ export const de = {
   // catalogSources, damit keine Zahl doppelt gepflegt wird.
   home: {
     newTab: '(öffnet in neuem Tab)',
-    heroData: 'Amtliche Fragenkataloge 2026',
+    heroData: 'Amtliche Fragenkataloge',
     // Faktenzeile unter dem Button, ein Satz statt vier Häkchen.
     heroNote: 'Ohne Account starten, 15 Fragen täglich gratis. Danach Einmalkauf statt Abo, für iPhone, iPad und Android.',
     ratingOutOf: 'von 5 Sternen',
