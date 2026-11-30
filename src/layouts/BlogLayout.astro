@@ -181,6 +181,23 @@ const howToSchema = howTo
     }
   : null;
 
+// Artikel ohne eigenen Weg zu den Fragen bekommen unter dem Text eine kurze
+// Übungsbrücke (Audit 2, U16). Funk-Artikel führen zu den Funkzeugnissen, für
+// die es auf der Website keine Fragenseiten gibt.
+const hasPractice = /pruefungsfragen|basisfragen|navigationsaufgaben|exam-questions|basic-questions|navigation-tasks/.test(post.body ?? '');
+const isRadio = /funk|radio|ubi|lrc/i.test(post.id);
+const practiceLinks = hasPractice ? [] : isRadio
+  ? [
+      { href: lang === 'de' ? '/ubi/' : '/en/ubi/', label: lang === 'de' ? 'UBI-Fragen lernen' : 'Learn the UBI questions' },
+      { href: lang === 'de' ? '/src/' : '/en/src/', label: lang === 'de' ? 'SRC-Fragen lernen' : 'Learn the SRC questions' },
+      { href: lang === 'de' ? '/lrc/' : '/en/lrc/', label: lang === 'de' ? 'LRC-Fragen lernen' : 'Learn the LRC questions' },
+    ]
+  : [
+      { href: lang === 'de' ? '/sbf-basisfragen/' : '/en/sbf-basic-questions/', label: lang === 'de' ? '72 Basisfragen' : '72 basic questions' },
+      { href: lang === 'de' ? '/sbf-binnen-pruefungsfragen/fragebogen/' : '/en/sbf-inland-exam-questions/practice-test/', label: lang === 'de' ? 'Fragebogen Binnen' : 'Inland practice test' },
+      { href: lang === 'de' ? '/sbf-see-pruefungsfragen/fragebogen/' : '/en/sbf-coastal-exam-questions/practice-test/', label: lang === 'de' ? 'Fragebogen See' : 'Coastal practice test' },
+    ];
+
 const blogHref = lang === 'de' ? 'https://boatpass.de/blog/' : 'https://boatpass.de/en/blog/';
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -259,6 +276,13 @@ const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720)
         </nav>
       )}
     </div>
+
+    {practiceLinks.length > 0 && (
+      <p class="ar-practice">
+        <strong>{lang === 'de' ? 'Gleich üben:' : 'Practise now:'}</strong>
+        {practiceLinks.map((l) => <a class="pg-inline-link" href={l.href}>{l.label}</a>)}
+      </p>
+    )}
 
     <BlogInlineCta lang={lang} />
 
@@ -471,6 +495,8 @@ const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720)
   .article-body a:not(.h-btn):hover { text-decoration-thickness: 2px; }
   .article-body a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; border-radius: var(--h-r-xs); }
 
+  .ar-practice { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; margin: 32px 0 0; font-size: var(--h-t4); color: var(--h-ink); }
+  .ar-practice a { display: inline-flex; align-items: center; min-height: 44px; }
   .article-body blockquote { margin: 1.8em 0; padding: 18px 22px; border-radius: var(--h-r-md); background: var(--h-blue-wash); color: var(--h-text); }
   .article-body blockquote > :last-child { margin-bottom: 0; }
 

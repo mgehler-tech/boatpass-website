@@ -38,7 +38,7 @@ Anyone taking the Sportbootführerschein See (the German coastal recreational bo
 
 The **KVR** are the German version of the **International Regulations for Preventing Collisions at Sea 1972**, internationally called the **COLREGs** (*Collision Regulations*). They were agreed at the level of the International Maritime Organization (IMO) and therefore apply worldwide according to the same principles. That is their big advantage: a skipper from Denmark, a freighter from Asia, and you on your recreational boat all follow the same rules at sea.
 
-The goal of the COLREGs is simple: **prevent collisions**. To do this, they set out how vessels give way to each other, how you recognize them by day and night, and how they communicate using signals.
+The goal of the COLREGs is simple: **prevent collisions**. To do this, they set out how vessels give way to each other, how you recognise them by day and night, and how they communicate using signals.
 
 ## Where Do the COLREGs Apply?
 
@@ -69,9 +69,9 @@ These rules always apply, whether in clear visibility or fog:
 
 - **Rule 5 – Lookout:** every vessel must maintain a proper lookout at all times, by sight and hearing and by all available means.
 - **Rule 6 – Safe speed:** always proceed at a speed that lets you take proper avoiding action or stop within a distance appropriate to the prevailing circumstances.
-- **Rule 7 – Risk of collision:** a classic warning sign is a **steady bearing** with decreasing range. How to recognize it is shown in our article on [bearing and collision course](/en/blog/bearing-collision-course-cpa-explained/).
-- **Rule 8 – Action to avoid collision:** avoiding action must be taken **in good time**, be **clearly recognizable**, and be **large enough** for the other vessel to notice.
-- **Rule 9 – Narrow channels:** keep as far to the starboard side as practicable. Vessels under 20 meters in length and sailing vessels must not impede vessels that can navigate safely only within the channel.
+- **Rule 7 – Risk of collision:** a classic warning sign is a **steady bearing** with decreasing range. How to recognise it is shown in our article on [bearing and collision course](/en/blog/bearing-collision-course-cpa-explained/).
+- **Rule 8 – Action to avoid collision:** avoiding action must be taken **in good time**, be **clearly recognisable**, and be **large enough** for the other vessel to notice.
+- **Rule 9 – Narrow channels:** keep as far to the starboard side as practicable. Vessels under 20 metres in length and sailing vessels must not impede vessels that can navigate safely only within the channel.
 - **Rule 10 – Traffic separation schemes:** the "highways at sea," explained in detail in [traffic separation schemes at sea](/en/blog/traffic-separation-schemes-at-sea/).
 
 ## Part B, Section II: Who Gives Way?
@@ -93,7 +93,7 @@ In fog or heavy rain, when vessels **cannot see** each other, the give-way rules
 
 ## Parts C and D: Lights, Shapes, and Sound Signals
 
-**Part C (Rules 20 to 31)** sets out which **lights** a vessel shows at night and in restricted visibility, and which **shapes** (ball, cone, cylinder, diamond) it displays by day. This is how you recognize power-driven vessels, sailing vessels, tows, fishing vessels, or vessels at anchor. More in [navigation lights explained](/en/blog/navigation-lights-explained/).
+**Part C (Rules 20 to 31)** sets out which **lights** a vessel shows at night and in restricted visibility, and which **shapes** (ball, cone, cylinder, diamond) it displays by day. This is how you recognise power-driven vessels, sailing vessels, tows, fishing vessels, or vessels at anchor. More in [navigation lights explained](/en/blog/navigation-lights-explained/).
 
 **Part D (Rules 32 to 37)** governs **sound and light signals**. These include the manoeuvring signals under **Rule 34**, given by a power-driven vessel underway when vessels are in sight of one another: one short blast for "I am altering my course to starboard," two short blasts for "to port," and three short blasts for "I am operating astern propulsion." Also covered here are sound signals in restricted visibility (Rule 35) and **distress signals** (Rule 37 with Annex IV). Everything important is in [sound signals explained](/en/blog/sound-signals-sbf-explained/) and [distress signals at sea](/en/blog/distress-signals-at-sea/).
 

@@ -100,7 +100,7 @@ Who gives way to whom? When do you have right of way? The rules seem logical but
 
 ### 3. Seamanship and knots (practical)
 
-[Knots](/en/blog/most-important-knots-sbf/) cannot be learned by reading – only by physical practice. Buy a 1-meter piece of rope and put it on your desk. **Five minutes daily** is enough to reliably master the bowline, clove hitch, and figure-eight knot. In the practical exam, seven knots are requested from a list of nine, and you must tie and explain at least six of them correctly.
+[Knots](/en/blog/most-important-knots-sbf/) cannot be learned by reading – only by physical practice. Buy a 1-metre piece of rope and put it on your desk. **Five minutes daily** is enough to reliably master the bowline, clove hitch, and figure-eight knot. In the practical exam, seven knots are requested from a list of nine, and you must tie and explain at least six of them correctly.
 
 ## Why daily practice beats long sessions
 
@@ -113,7 +113,7 @@ The brain consolidates new information primarily **during sleep**. Someone who s
 The weekly plans above apply to SBF Inland. For [SBF Coastal (See)](/en/sbf-coastal/) you should plan a bit more time, for two reasons:
 
 - **More questions:** The official catalogue contains 285 questions (the same 72 basic questions plus 213 coastal-specific ones).
-- **Chart work:** On top of the question sheet you solve a navigation task with 9 questions, at least 7 of which must be correct. The catalogue contains 15 chart tasks for this. Converting courses, plotting bearings and measuring distances can only be learned by practicing with chart, course plotter and dividers, not by reading.
+- **Chart work:** On top of the question sheet you solve a navigation task with 9 questions, at least 7 of which must be correct. The catalogue contains 15 chart tasks for this. Converting courses, plotting bearings and measuring distances can only be learned by practising with chart, course plotter and dividers, not by reading.
 
 As a rule of thumb, plan **one to two extra weeks** for the navigation tasks and solve every chart task completely at least once. How the tasks are structured is covered in [SBF Coastal navigation tasks explained](/en/blog/sbf-coastal-navigation-tasks-explained/).
 

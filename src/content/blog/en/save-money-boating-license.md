@@ -25,7 +25,7 @@ howTo:
     - name: "Take the combined exam instead of two separate exams"
       text: "Take the Inland and Coastal exam on the same day: the combined exam costs €178.61 instead of €279.16 (Inland first) or €231.81 (Coastal first), and you only learn the 72 identical basic questions once."
     - name: "Learn theory with an app instead of a boating school"
-      text: "A learning app with the complete ELWIS question catalogue costs €7–12 instead of €250–400 for an in-person course – the exam itself is exactly the same either way."
+      text: "A learning app with the complete ELWIS question catalogue costs €7.99 to €9.99 instead of €250–400 for an in-person course – the exam itself is exactly the same either way."
     - name: "Book practical lessons separately"
       text: "Instead of a full package from a boating school, book just the practical training separately for €50–150 rather than a pricier combined theory-and-practice package."
     - name: "Pass on the first attempt"
@@ -73,7 +73,7 @@ By far the biggest lever. A theory course at a boating school costs between €2
 |---|---|
 | In-person course (weekend) | €250–400 |
 | Online video course | €40–100 |
-| Learning app (e.g. BoatPass) | €7–12 |
+| Learning app (e.g. BoatPass) | €7.99–9.99 |
 
 **Savings with an [app vs. in-person course](/en/blog/sbf-app-vs-boating-school/): €240–390**
 

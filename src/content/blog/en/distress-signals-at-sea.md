@@ -15,9 +15,9 @@ faq:
   - question: "Do you need a certificate to use distress signals?"
     answer: "In Germany, the red parachute rocket (category P2) requires the competence certificate, the Fachkundenachweis (FKN). The red hand flare and smaller smoke signals fall under the permit-free category P1 and are available from age 18 without a certificate."
   - question: "What non-pyrotechnic distress signals exist?"
-    answer: "These include the spoken MAYDAY call on Channel 16, the DSC alert, SOS in Morse code, a continuous sound from a sound-signaling device, the flag signal NC, and slowly raising and lowering outstretched arms. An EPIRB emergency beacon also counts."
+    answer: "These include the spoken MAYDAY call on Channel 16, the DSC alert, SOS in Morse code, a continuous sound from a sound-signalling device, the flag signal NC, and slowly raising and lowering outstretched arms. An EPIRB emergency beacon also counts."
   - question: "What should you do if you see a distress signal?"
-    answer: "Anyone who notices a distress signal is obliged to render assistance, as far as they can do so without serious danger to their own boat and crew. At a minimum, you should relay the distress case by radio on Channel 16 or by phone to the maritime rescue coordination center."
+    answer: "Anyone who notices a distress signal is obliged to render assistance, as far as they can do so without serious danger to their own boat and crew. At a minimum, you should relay the distress case by radio on Channel 16 or by phone to the maritime rescue coordination centre."
 ---
 
 Distress signals are mandatory knowledge for every recreational boater – and a recurring topic in the SBF theory exam. They indicate that a vessel is in distress and needs help. This article explains which signals exist, what they mean, and which ones you may use yourself.
@@ -30,7 +30,7 @@ The internationally valid distress signals are set out in the **Collision Regula
 
 Pyrotechnic distress signals produce a striking visual signal. They're the classic on board:
 
-- **Red parachute rocket (parachute flare):** rises several hundred meters, burns for about 40 seconds and is visible over a long distance. It serves to draw attention to an emergency from far away.
+- **Red parachute rocket (parachute flare):** rises several hundred metres, burns for about 40 seconds and is visible over a long distance. It serves to draw attention to an emergency from far away.
 - **Red hand flare:** burns with a bright red flame and marks your position at close range – for example when a rescue vessel is already in sight.
 - **Orange smoke signal:** produces dense orange smoke and serves to mark your position in daylight.
 
@@ -42,12 +42,15 @@ To buy and use the **red parachute rocket** (category P2) in Germany, you need t
 
 ## Non-pyrotechnic distress signals
 
-Besides pyrotechnics, the COLREGs recognize further distress signals that you may give without any special permission:
+![Two flags one above the other: blue and white chequered, below it blue, white, red, white, blue stripes](../../../assets/catalog/see/284.webp)
+*Flag signal: vessel in distress. [Official question 284](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/#question-284)*
+
+Besides pyrotechnics, the COLREGs recognise further distress signals that you may give without any special permission:
 
 - **Voice radio:** the spoken distress call **"MAYDAY"** on the VHF marine distress channel (Channel 16).
 - **DSC alert:** the digital distress alert via a VHF marine radio with a DSC controller.
-- **SOS** in Morse code (**● ● ● ▬ ▬ ▬ ● ● ●**), given with any signaling device (e.g. a lamp).
-- **A continuous sound** with a sound-signaling device (e.g. the foghorn).
+- **SOS** in Morse code (**● ● ● ▬ ▬ ▬ ● ● ●**), given with any signalling device (e.g. a lamp).
+- **A continuous sound** with a sound-signalling device (e.g. the foghorn).
 - **Flag signal "NC"** from the International Code of Signals.
 - A signal consisting of a **square flag** with a **ball** (or anything resembling a ball) above or below it.
 - **Slowly raising and lowering arms outstretched to each side** – probably the simplest distress signal, which anyone can give without equipment.
@@ -58,13 +61,13 @@ Besides pyrotechnics, the COLREGs recognize further distress signals that you ma
 
 ## What to do if you see a distress signal
 
-Anyone who notices a distress signal is **obliged to render assistance**, as far as they can help without serious danger to their own boat and crew. At a minimum you should relay the distress case by radio (Channel 16) or by phone to the maritime rescue coordination center so that professional rescuers are alerted.
+Anyone who notices a distress signal is **obliged to render assistance**, as far as they can help without serious danger to their own boat and crew. At a minimum you should relay the distress case by radio (Channel 16) or by phone to the maritime rescue coordination centre so that professional rescuers are alerted.
 
 ## Learning distress signals properly
 
-The theory exam is mainly about **recognizing the signals and matching them to their meaning** – which color stands for what, and which signal you may give yourself. You can practice exactly these questions in the BoatPass app, separated by [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/). With answers and explanations, you'll also find them among the [SBF Inland exam questions on sound and distress signals](/en/sbf-inland-exam-questions/sound-and-distress-signals/) and the [SBF Coastal questions on distress signals and seamanship](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/).
+The theory exam is mainly about **recognising the signals and matching them to their meaning** – which colour stands for what, and which signal you may give yourself. You can practice exactly these questions in the BoatPass app, separated by [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/). With answers and explanations, you'll also find them among the [SBF Inland exam questions on sound and distress signals](/en/sbf-inland-exam-questions/sound-and-distress-signals/) and the [SBF Coastal questions on distress signals and seamanship](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/).
 
-The acoustic counterparts in normal operation – who gives which sound and when – are summarized in our article on [sound signals for the boating licence](/en/blog/sound-signals-sbf-explained/). And how to perform a man-overboard manoeuvre in an emergency is covered in our [MOB guide](/en/blog/man-overboard-maneuver/).
+The acoustic counterparts in normal operation – who gives which sound and when – are summarised in our article on [sound signals for the boating licence](/en/blog/sound-signals-sbf-explained/). And how to perform a man-overboard manoeuvre in an emergency is covered in our [MOB guide](/en/blog/man-overboard-maneuver/).
 
 ## Conclusion
 
@@ -72,6 +75,6 @@ The most important distress signals are listed in COLREGs Annex IV: red parachut
 
 ## Sources
 
-- [German Collision Regulations (KVR), Rule 37](https://www.gesetze-im-internet.de/seestro_1972/regel_37.html) and [Annex IV](https://www.gesetze-im-internet.de/seestro_1972/anlage_iv.html) – internationally recognized distress signals and the ban on misuse
+- [German Collision Regulations (KVR), Rule 37](https://www.gesetze-im-internet.de/seestro_1972/regel_37.html) and [Annex IV](https://www.gesetze-im-internet.de/seestro_1972/anlage_iv.html) – internationally recognised distress signals and the ban on misuse
 - [First Ordinance to the Explosives Act (1. SprengV), § 1](https://www.gesetze-im-internet.de/sprengv_1/__1.html) – exemption for category P2 distress signals for holders of an official boating licence with instruction
 - [1. SprengV § 20](https://www.gesetze-im-internet.de/sprengv_1/__20.html) – minimum age for pyrotechnic articles (category P1: 18 years)

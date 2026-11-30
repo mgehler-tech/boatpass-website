@@ -13,7 +13,7 @@ faq:
   - question: "How do you call for help on board?"
     answer: "At sea, by radio on the international distress and calling channel VHF channel 16, giving the boat's name, position, nature of the emergency and number of people on board, or by phone via the Europe-wide emergency number 112 if you have mobile signal. Give your position as precisely as possible, for example with GPS coordinates or distinctive landmarks."
   - question: "What do you do if someone on board isn't breathing normally?"
-    answer: "Call for help, then immediately start chest compressions in the center of the chest at 100 to 120 compressions per minute with a depth of about 5 to 6 centimeters for adults. If trained, alternate 30 compressions with 2 rescue breaths, and use a defibrillator as early as possible if one is available."
+    answer: "Call for help, then immediately start chest compressions in the centre of the chest at 100 to 120 compressions per minute with a depth of about 5 to 6 centimetres for adults. If trained, alternate 30 compressions with 2 rescue breaths, and use a defibrillator as early as possible if one is available."
   - question: "What helps with hypothermia on board?"
     answer: "Get the person out of the wind and wet, replace wet clothing with dry clothing, and insulate them with blankets or sleeping bags, protecting the head and torso in particular. Rewarm slowly and carefully, avoid massaging the limbs, and call for help if hypothermia is severe or the person is unconscious."
   - question: "What should be in a boat's first aid kit?"
@@ -25,14 +25,14 @@ howTo:
     - name: "Call for help"
       text: "Call for help, ideally in parallel with treatment, through a second person if one is available."
     - name: "Start chest compressions"
-      text: "Press hard and fast in the center of the chest, at a rate of about 100 to 120 compressions per minute and a depth of about 5 to 6 centimeters for adults."
+      text: "Press hard and fast in the centre of the chest, at a rate of about 100 to 120 compressions per minute and a depth of about 5 to 6 centimetres for adults."
     - name: "Add rescue breaths if trained to do so"
       text: "Alternate 30 compressions with 2 breaths, until professional help takes over or the person starts breathing normally again. After a drowning accident, start with five rescue breaths."
     - name: "Use a defibrillator if available"
       text: "If a defibrillator (AED) is on board or nearby, use it as early as possible, the device will guide you through its use with voice prompts."
 ---
 
-On the water, help is often further away than on land: there's no ambulance arriving within minutes, only a radio call, a transit time, and sometimes a rescue boat that still has to get underway. That's exactly why, in an emergency, every skipper is initially on their own. This article summarizes the first aid basics that matter most on board and how to respond correctly in the most common emergencies.
+On the water, help is often further away than on land: there's no ambulance arriving within minutes, only a radio call, a transit time, and sometimes a rescue boat that still has to get underway. That's exactly why, in an emergency, every skipper is initially on their own. This article summarises the first aid basics that matter most on board and how to respond correctly in the most common emergencies.
 
 ## Why every skipper needs first aid knowledge
 
@@ -43,7 +43,7 @@ First aid isn't a topic of its own in the SBF (Sportbootführerschein, the Germa
 The first step in any emergency isn't treatment, it's assessing the situation:
 
 - **Protect yourself first:** don't put yourself in danger. A second casualty helps no one.
-- **Secure the situation:** get the engine out of harm's way, stabilize the boat, and if possible assign other crew members clear tasks (calling for help, fetching equipment, taking the helm).
+- **Secure the situation:** get the engine out of harm's way, stabilise the boat, and if possible assign other crew members clear tasks (calling for help, fetching equipment, taking the helm).
 - **Check responsiveness:** speak loudly to the person and gently shake their shoulders. If there's no reaction, they're unconscious.
 - **Check breathing:** carefully tilt the head back, clear the airway, and watch, listen, and feel for breathing movements for a few seconds.
 
@@ -57,7 +57,7 @@ Once it's clear that professional help is needed, the call for help takes priori
 - **By phone:** in Germany, on both coastal and inland waters, you can also reach emergency services via the Europe-wide emergency number **112**, provided you have mobile signal.
 - **Give your position as precisely as possible:** GPS coordinates, a chart reference, or distinctive landmarks help rescuers find you quickly.
 
-For the other recognized distress signals and when you're allowed to use them, see the article [Distress Signals at Sea](/en/blog/distress-signals-at-sea/).
+For the other recognised distress signals and when you're allowed to use them, see the article [Distress Signals at Sea](/en/blog/distress-signals-at-sea/).
 
 ## Recovery position and resuscitation
 
@@ -66,7 +66,7 @@ If a person is unconscious but breathing normally, place them in the **recovery 
 If the person isn't breathing normally, immediate action is required:
 
 1. **Call for help**, ideally in parallel with treatment, through a second person if one is available.
-2. **Start chest compressions:** press hard and fast in the center of the chest, at a rate of about **100 to 120 compressions per minute** and a depth of about **5 to 6 centimeters** for adults.
+2. **Start chest compressions:** press hard and fast in the centre of the chest, at a rate of about **100 to 120 compressions per minute** and a depth of about **5 to 6 centimetres** for adults.
 3. **Add rescue breaths if trained to do so:** alternate **30 compressions with 2 breaths**, until professional help takes over or the person starts breathing normally again.
 4. **If a defibrillator (AED) is on board or nearby**, use it as early as possible, the device will guide you through its use with voice prompts.
 
@@ -90,7 +90,7 @@ Cold water, or sustained wind and wet conditions, cool the body down faster than
 
 ### Seasickness
 
-Unpleasant but rarely dangerous: nausea, dizziness, and vomiting caused by the boat's motion. It helps to get fresh air, look at the horizon or the shore, find a calm spot near the boat's center of motion, and drink enough fluids. Anyone prone to seasickness should take preventive medication well before departure, since it works considerably less well once symptoms have already started.
+Unpleasant but rarely dangerous: nausea, dizziness, and vomiting caused by the boat's motion. It helps to get fresh air, look at the horizon or the shore, find a calm spot near the boat's centre of motion, and drink enough fluids. Anyone prone to seasickness should take preventive medication well before departure, since it works considerably less well once symptoms have already started.
 
 ### Heatstroke and sunstroke
 
@@ -121,7 +121,7 @@ A well-stocked, waterproof first aid kit belongs on every boat, whether or not o
 
 The most effective first aid measure is the one you never end up needing. A short safety briefing for the crew before casting off belongs on every boat: where the first aid kit is, where the life jackets are stowed, how the life raft or dinghy works, and who takes on which task in an emergency. Properly fitting life jackets for crew and guests are the single most important piece of preventive equipment, which buoyancy class suits which use is covered in the article [Choosing the Right Life Jacket](/en/blog/life-jacket-buoyancy-classes/). Once you've walked through these points, you'll react noticeably calmer and faster in a real emergency, because nobody has to search or figure things out on the spot.
 
-First aid training itself isn't part of the written exam content, but you can specifically train the actual exam questions on safety on board, distress signals, and correct behavior in emergencies using the official ELWIS question catalogue in the BoatPass app, covering both [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/).
+First aid training itself isn't part of the written exam content, but you can specifically train the actual exam questions on safety on board, distress signals, and correct behaviour in emergencies using the official ELWIS question catalogue in the BoatPass app, covering both [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/).
 
 ## Handing over to the rescue services
 
@@ -129,7 +129,7 @@ When a rescue boat, helicopter, or paramedics arrive on scene, a short, clear ha
 
 ## Conclusion
 
-First aid on board follows the same basic principles as on land, but comes with a few extra challenges: less space, motion, cold, and wet conditions, and help that takes longer to arrive than you're used to. If you're confident in protecting yourself, calling for help, the recovery position, and the basics of resuscitation, and can recognize common on-board emergencies like hypothermia, seasickness, or burns, you'll be able to bridge those critical first minutes until professional help takes over.
+First aid on board follows the same basic principles as on land, but comes with a few extra challenges: less space, motion, cold, and wet conditions, and help that takes longer to arrive than you're used to. If you're confident in protecting yourself, calling for help, the recovery position, and the basics of resuscitation, and can recognise common on-board emergencies like hypothermia, seasickness, or burns, you'll be able to bridge those critical first minutes until professional help takes over.
 
 ## Sources
 

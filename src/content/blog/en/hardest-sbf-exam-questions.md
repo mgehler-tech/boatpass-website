@@ -17,7 +17,7 @@ faq:
   - question: "Which questions are hardest in the SBF Inland exam?"
     answer: "The sailing questions are the hardest: the toughest SBF Inland question concerns trim errors on a dinghy on close-hauled courses, with an error rate of around 48%. Anyone who takes the SBF Inland under engine only doesn't have to answer the 47 sailing questions in the catalogue."
   - question: "Why are certain SBF questions answered incorrectly so often?"
-    answer: "There are three main reasons: the risk of confusion between similar answer options (for example with navigation lights and sound signals), mixing up inland and coastal rules when studying for both licences at once, and rarely practiced edge-case questions. Targeted mistake training helps avoid these errors."
+    answer: "There are three main reasons: the risk of confusion between similar answer options (for example with navigation lights and sound signals), mixing up inland and coastal rules when studying for both licences at once, and rarely practised edge-case questions. Targeted mistake training helps avoid these errors."
 ---
 
 Not all questions in the German boating licence exam are equally hard. Some questions are answered incorrectly by almost half of all candidates – even though they're manageable with the right preparation. Let's look at which questions have the highest error rates and how you can crack them.
@@ -87,9 +87,9 @@ Many questions have answer options that differ only in details. With navigation 
 
 Anyone learning both licences at the same time easily confuses inland rules with coastal rules. Example: [sound signals](/en/blog/sound-signals-sbf-explained/) sometimes have different meanings on inland waterways than at sea.
 
-### 3. Rarely practiced edge-case questions
+### 3. Rarely practised edge-case questions
 
-Some questions concern specialized knowledge that rarely comes up in everyday life – such as details of the Beaufort scale or specific regulations for certain vessel types. Anyone who only learns the main topics stumbles over these edge cases.
+Some questions concern specialised knowledge that rarely comes up in everyday life – such as details of the Beaufort scale or specific regulations for certain vessel types. Anyone who only learns the main topics stumbles over these edge cases.
 
 ## How to avoid the typical mistakes
 
@@ -111,7 +111,7 @@ If you're doing both licences at the same time, separate the learning phases. On
 
 ## Conclusion
 
-The hardest SBF questions in the [SBF Coastal exam questions](/en/sbf-coastal-exam-questions/) mainly concern meteorology, navigation lights and sound signals – in the [SBF Inland exam questions](/en/sbf-inland-exam-questions/) it's the sailing questions. The error rates (up to 48%) show that even committed candidates fail on certain questions. The key: targeted mistake training instead of blindly repeating all questions. In the BoatPass app, exactly the questions you don't yet have a firm grasp of are prioritized.
+The hardest SBF questions in the [SBF Coastal exam questions](/en/sbf-coastal-exam-questions/) mainly concern meteorology, navigation lights and sound signals – in the [SBF Inland exam questions](/en/sbf-inland-exam-questions/) it's the sailing questions. The error rates (up to 48%) show that even committed candidates fail on certain questions. The key: targeted mistake training instead of blindly repeating all questions. In the BoatPass app, exactly the questions you don't yet have a firm grasp of are prioritised.
 
 ## Sources
 

@@ -51,6 +51,9 @@ In narrow channels there are also overtaking signals: **▬ ▬ ●** ("I intend
 
 ### Signals in restricted visibility
 
+![Symbol of a ringing bell with the text 5 s](../../../assets/catalog/see/122.webp)
+*Vessel of less than 100 m at anchor. [Official question 122](/en/sbf-coastal-exam-questions/sound-signals-restricted-visibility/#question-122)*
+
 ["Restricted visibility"](/en/blog/how-to-behave-in-restricted-visibility-fog/) means visibility limited by fog, rain, snow or "thick weather". These signals serve the single message "**I am here**" and are **mandatory** – they're given at least **every two minutes**:
 
 | Signal | Meaning |
@@ -63,6 +66,9 @@ In narrow channels there are also overtaking signals: **▬ ▬ ●** ("I intend
 A vessel **at anchor** instead draws attention to itself by ringing the bell (about five seconds, at least every minute). You'll find the related exam questions with answers and explanations under [SBF Coastal sound signals and restricted visibility](/en/sbf-coastal-exam-questions/sound-signals-restricted-visibility/).
 
 ## Sound signals on inland waters
+
+![Red-bordered board with a black dot, below it a white supplementary board with a horizontal bar](../../../assets/catalog/binnen/24.webp)
+*Board: give one prolonged blast. [Official question 24](/en/sbf-basic-questions/#question-24)*
 
 On the inland waterways, the domain of the **[SBF Inland](/en/sbf-inland/)**, the COLREGs do **not** apply, but rather the Inland Waterways Regulations. For small craft these signals are important:
 
@@ -91,7 +97,7 @@ So always remember first: **am I at sea or on inland waters?** Only then do you 
 
 ## How to learn sound signals properly
 
-Sound signals are pure memorization with understanding. It's best to internalize the logic (one short blast = a course change to starboard, two short = to port) and then specifically practice the differences between Coastal and Inland. In the BoatPass app you can train exactly these questions repeatedly and focus your [mistake training](/en/sbf-coastal-exam-questions/) on the signals that aren't solid yet.
+Sound signals are pure memorisation with understanding. It's best to internalize the logic (one short blast = a course change to starboard, two short = to port) and then specifically practice the differences between Coastal and Inland. In the BoatPass app you can train exactly these questions repeatedly and focus your [mistake training](/en/sbf-coastal-exam-questions/) on the signals that aren't solid yet.
 
 Closely related are the visual counterparts – the lights and shapes of other vessels. How to tell them apart at night is covered in our article [Navigation lights explained](/en/blog/navigation-lights-explained/). And which sounds apply in an emergency is in our post on [distress signals at sea](/en/blog/distress-signals-at-sea/).
 

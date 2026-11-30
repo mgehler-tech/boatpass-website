@@ -62,7 +62,7 @@ The engine needs particular attention after winter storage before it's ready for
 
 - **Check the oil level and condition.** If an oil change was done before storage, a visual check is usually enough. If the oil looks milky or the level is low, resolve that before the first start.
 - **Check the spark plugs.** If the cylinders were treated with fogging oil in autumn, refit the spark plugs and check their condition before the first start, as described in our article on [outboard motor basic maintenance](/en/blog/outboard-motor-basic-maintenance/).
-- **Check the fuel system.** Fuel that sat in the tank over winter can lose quality. Filters and lines should be checked and replaced if needed, especially if no stabilizer was used.
+- **Check the fuel system.** Fuel that sat in the tank over winter can lose quality. Filters and lines should be checked and replaced if needed, especially if no stabiliser was used.
 - **Get the cooling system ready again.** If the cooling system was filled with antifreeze, it needs to be removed or flushed according to the manufacturer's instructions before the first trip. When starting the engine, check that the cooling water stream is visibly flowing.
 - **Take the first start-up carefully.** After a long idle period, start the engine with an external water supply or with the boat already in the water, never dry, and pay attention to unusual noises or smells.
 

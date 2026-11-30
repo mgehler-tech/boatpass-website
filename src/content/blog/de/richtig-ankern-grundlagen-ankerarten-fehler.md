@@ -91,6 +91,9 @@ Ein vor Anker liegendes Boot muss nachts erkennbar sein. Dafür führt es ein **
 
 ## Ankerplatz-Etikette: Rücksicht auf andere
 
+![Rot umrandete Tafel mit kopfstehendem Anker, rot durchgestrichen](../../../assets/catalog/binnen/22.webp)
+*Ankern verboten für alle Fahrzeuge. [Amtliche Frage 22](/sbf-basisfragen/#frage-22)*
+
 In beliebten Buchten liegen oft mehrere Boote gleichzeitig vor Anker, was ein paar zusätzliche Überlegungen erfordert:
 
 - **Genug Abstand zu bereits ankernden Booten halten:** Wer sich zu dicht neben ein bereits liegendes Boot setzt, riskiert, dass sich beide Schwoikreise überschneiden und die Boote bei Wind- oder Stromwechsel aneinander geraten.

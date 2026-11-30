@@ -23,7 +23,7 @@ const breadcrumbSchema = {
 const faqs = [
   {
     q: 'Was kostet der Sportbootführerschein insgesamt?',
-    a: 'Mit komplettem Kurs (Theorie + Praxis) solltest du 2026 je nach Anbieter und Region mit rund 500–650 € pro Schein rechnen. Online-Kurse inklusive Praxisausbildung gibt es ab etwa 340–400 €. Wer die Theorie selbstständig mit einer App lernt und nur die praktische Übung extern bucht, spart die teure Kursgebühr und kommt deutlich günstiger weg.',
+    a: 'Mit komplettem Kurs (Theorie + Praxis) solltest du 2026 je nach Anbieter und Region mit rund 500–650 € pro Schein insgesamt rechnen, Prüfung inklusive. Online-Kurse inklusive Praxisausbildung gibt es ab etwa 340–400 €. Wer die Theorie selbstständig mit einer App lernt und nur die praktische Übung extern bucht, spart die teure Kursgebühr und kommt deutlich günstiger weg.',
   },
   {
     q: 'Wie hoch sind die reinen Prüfungsgebühren?',
@@ -81,7 +81,7 @@ const faqSchema = {
         { k: 'Prüfungsgebühr Binnen', v: '130,78 €' },
         { k: 'Prüfungsgebühr See', v: '148,38 €' },
         { k: 'Kombi-Prüfung', v: '178,61 €' },
-        { k: 'Vorbereitungskurs', v: 'ca. 340–400 € aufwärts' },
+        { k: 'Mit Kurs insgesamt', v: 'rund 500–650 €, Prüfung inklusive' },
         { k: 'Theorie mit BoatPass', v: 'ab 9,99 €' },
       ]}
     />
@@ -93,7 +93,7 @@ const faqSchema = {
         Die Gesamtkosten für den <strong>Sportbootführerschein</strong> hängen vor allem davon ab, ob du einen Vorbereitungskurs besuchst oder die Theorie selbstständig lernst. Fest sind nur die <strong>amtlichen Prüfungsgebühren</strong> (130,78 € Binnen, 148,38 € See) – alles andere lässt sich beeinflussen.
       </p>
       <p class="pg-p">
-        Mit komplettem Kurs liegst du 2026 pro Schein bei rund <strong>500–650 €</strong>. Wer die Theorie selbst lernt und nur die Praxis extern übt, kommt mit <strong>Prüfungsgebühr + App ab ca. 141 €</strong> plus Übungskosten deutlich günstiger weg.
+        Mit komplettem Kurs liegst du 2026 pro Schein bei rund <strong>500–650 € insgesamt</strong>, Prüfung inklusive. Wer die Theorie selbst lernt und nur die Praxis extern übt, kommt mit <strong>Prüfungsgebühr + App ab ca. 141 €</strong> plus Übungskosten deutlich günstiger weg.
       </p>
       <CostBars lang="de" />
     </section>
@@ -107,7 +107,7 @@ const faqSchema = {
           { label: 'Prüfungsgebühr Binnen (Theorie + Praxis)', cells: ['130,78 €', 'Ja'] },
           { label: 'Prüfungsgebühr See (Theorie + Praxis)', cells: ['148,38 €', 'Ja'] },
           { label: 'Kombi-Prüfung Binnen + See', cells: ['178,61 € (statt 279,16 €)', 'Ja'] },
-          { label: 'Vorbereitungskurs (online/Fahrschule)', cells: ['ca. 340–400 € aufwärts', 'Optional'] },
+          { label: 'Vorbereitungskurs (online/Fahrschule)', cells: ['ab ca. 340–400 €, ohne Prüfung', 'Optional'] },
           { label: 'Lern-App / Fragenkatalog (BoatPass)', cells: [`9,99 € pro Katalog · ${priceText('bundleSbf', 'de')} Paket`, 'Optional'] },
           { label: 'Praktische Übungsstunden', cells: ['variabel (je nach Anbieter)', 'Empfohlen'] },
           { label: 'Nebenkosten (Passbild, Anmeldung)', cells: ['gering', 'Ja'] },

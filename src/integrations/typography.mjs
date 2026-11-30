@@ -10,7 +10,7 @@
 // 4. Schallsignale in Artikeln: ● und ▬ werden zu gezeichneten Zeichen
 //    (article.css), damit sie in jeder Schrift gleich aussehen und vorgelesen
 //    werden. Im Markdown bleiben die Zeichen stehen.
-// 3. Überschriften: weiche Trennstriche in langen Komposita. Ohne sie bricht
+// 3. Überschriften und Faktenwerte (dd): weiche Trennstriche in langen Komposita. Ohne sie bricht
 //    der Browser auf dem Handy mitten im Wort („Sportbootführerschei-n").
 //    Feste Liste statt hyphens:auto, weil die Trennmuster nicht in jedem
 //    Browser geladen sind.
@@ -81,7 +81,7 @@ export function polish(html) {
       if (raw) { if (closing && name === raw) raw = ''; return token; }
       if (name === 'body') inBody = !closing;
       if (RAW.has(name) && !closing && !token.endsWith('/>')) { raw = name; return token; }
-      if (/^h[1-3]$/.test(name)) heading += closing ? -1 : 1;
+      if (/^(h[1-3]|dd)$/.test(name)) heading += closing ? -1 : 1;
       if (!INLINE.has(name)) quoteOpen = false;
       return token;
     }
@@ -120,6 +120,9 @@ export function markdownFixes(html) {
       const cells = table.replace(/<th([^>]*)><\/th>/g, `<th$1><span class="sr-only">${german ? 'Merkmal' : 'Feature'}</span></th>`);
       return `<div class="ar-table" role="region" tabindex="0" aria-label="${label}">${cells}</div>`;
     })
+    // Amtliche Zeichnung mit Bildtext: im Markdown ein Bild, in der Zeile darunter
+    // der Text kursiv. Daraus wird eine Abbildung (article.css, .ar-sign).
+    .replace(/<p>(<img [^>]*>)\s*<em>([\s\S]*?)<\/em><\/p>/g, '<figure class="ar-sign">$1<figcaption>$2</figcaption></figure>')
     .replace(/<input type="checkbox" disabled(?:="")?\s*\/?>/g, '<span class="ar-box" aria-hidden="true"></span>');
 }
 

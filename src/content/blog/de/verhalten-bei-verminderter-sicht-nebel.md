@@ -10,7 +10,7 @@ lang: de
 author: "Marius Gehler"
 altSlug: "how-to-behave-in-restricted-visibility-fog"
 faq:
-  - question: "Was bedeutet „verminderte Sicht” rechtlich?"
+  - question: "Was bedeutet „verminderte Sicht“ rechtlich?"
     answer: "Verminderte Sicht liegt vor, wenn die Sichtweite durch Nebel, Regen, Schneefall oder ähnliche Ursachen nicht mehr ausreicht, um ein unerwartet auftauchendes Fahrzeug rechtzeitig zu erkennen und nach den normalen Ausweichregeln zu reagieren. Sie gilt unabhängig von Tageszeit und einer festen Meterzahl."
   - question: "Welche Geschwindigkeit ist bei verminderter Sicht vorgeschrieben?"
     answer: "Vorgeschrieben ist eine sichere Geschwindigkeit, bei der du rechtzeitig reagieren und notfalls rechtzeitig zum Stillstand kommen kannst. Ein Maschinenfahrzeug muss zudem seine Maschine für ein sofortiges Manöver bereithalten."

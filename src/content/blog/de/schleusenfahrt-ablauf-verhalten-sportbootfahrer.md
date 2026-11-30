@@ -44,6 +44,12 @@ Für dich als Bootsführer ist dieser technische Ablauf im Hintergrund weniger w
 
 ## Die Schleusensignale richtig lesen
 
+![Zwei rote Lichter nebeneinander](../../../assets/catalog/binnen/28.webp)
+*Brücke, Sperrwerk oder Schleuse geschlossen. [Amtliche Frage 28](/sbf-basisfragen/#frage-28)*
+
+![Zwei grüne Lichter nebeneinander](../../../assets/catalog/binnen/30.webp)
+*Einfahrt frei, Gegenverkehr gesperrt. [Amtliche Frage 30](/sbf-basisfragen/#frage-30)*
+
 An jeder Schleuse regeln Lichtsignale, wann Einfahrt und Ausfahrt erlaubt sind. Das System ist bundesweit einheitlich und folgt der Binnenschifffahrtsstraßen-Ordnung (ähnlich geregelte Sichtzeichen kennst du vielleicht schon von beweglichen Brücken, mehr dazu in unserem Artikel zu [Brücken- und Durchfahrtshöhen](/blog/bruecken-durchfahrtshoehen-binnengewaesser/)):
 
 - **Ein oder zwei rote Lichter:** Einfahrt verboten. Bleib auf Abstand und warte.

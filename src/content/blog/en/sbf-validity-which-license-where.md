@@ -14,7 +14,7 @@ faq:
   - question: "Up to where on the Elbe do I need the SBF Coastal?"
     answer: "From the mouth of the Elbe up to the Port of Hamburg, you need the SBF Coastal (the boundary is at Elbe km 638.98 on the right bank and km 633.35 on the left bank). The Port of Hamburg has a special legal status: under the boating licence regulation it counts as neither a maritime nor an inland waterway. In practice both the SBF Coastal and the SBF Inland are considered sufficient there, but we have not found an explicit regulation on this. Above the port, the SBF Inland applies."
   - question: "Is the German boating licence valid abroad?"
-    answer: "Yes. Since 2018 the SBF has been issued in credit-card format with the ICC (International Certificate of Competence) under UN Resolution No. 40 on the back. It is formally recognized by the 20-odd states that apply the resolution, including Croatia and the Netherlands; many other countries such as Greece, Italy, France and Spain accept it in practice."
+    answer: "Yes. Since 2018 the SBF has been issued in credit-card format with the ICC (International Certificate of Competence) under UN Resolution No. 40 on the back. It is formally recognised by the 20-odd states that apply the resolution, including Croatia and the Netherlands; many other countries such as Greece, Italy, France and Spain accept it in practice."
   - question: "How long is the SBF valid?"
     answer: "The German SBF with ICC is valid for life – no renewal or re-issue needed. That's an advantage over the licences of some other countries, which have to be renewed regularly."
   - question: "When do I need both licences?"
@@ -77,23 +77,23 @@ The Kiel Canal connects the North and Baltic Seas and is part of the maritime wa
 
 ### The ICC on the back
 
-Since 2018 the German boating licence in credit-card format has been issued with the **ICC (International Certificate of Competence)** on the back. This is an internationally recognized document under UN Resolution No. 40.
+Since 2018 the German boating licence in credit-card format has been issued with the **ICC (International Certificate of Competence)** on the back. This is an internationally recognised document under UN Resolution No. 40.
 
 **Important:** If you still have an old paper-format licence, it does not contain an ICC. You can have the licence re-issued in the new format by the DMYV or DSV.
 
-### Where is the ICC officially recognized?
+### Where is the ICC officially recognised?
 
-The ICC is officially recognized by the 20-odd states that apply Resolution No. 40 (22 according to UNECE, as of July 2024). Many other countries accept it in practice. Here is how it looks in the most important charter destinations:
+The ICC is officially recognised by the 20-odd states that apply Resolution No. 40 (22 according to UNECE, as of July 2024). Many other countries accept it in practice. Here is how it looks in the most important charter destinations:
 
 | Region | Recognition |
 |---|---|
-| **Croatia** | Officially recognized |
+| **Croatia** | Officially recognised |
 | **Greece** | Accepted in practice |
 | **Italy** | Accepted in practice |
 | **France** | Accepted in practice |
 | **Spain / Mallorca** | Accepted in practice |
 | **Turkey** | Not a Resolution 40 state, but foreign licences permitted by regulation (see below) |
-| **Netherlands** | Officially recognized |
+| **Netherlands** | Officially recognised |
 | **Caribbean, Seychelles, Thailand** | Unofficially accepted (sufficient to charter) |
 
 On Turkey: a new regulation on private boats has applied there since 17 July 2026. Under its Art. 14(3), foreigners staying in Turkey may operate their own boats and bareboat-chartered boats within the scope of their foreign licence. If the harbour office doubts a licence's authenticity or validity, it can have it verified by the issuing authority and prohibit its use until confirmation.
@@ -112,7 +112,7 @@ The combined exam saves €53 to €100 in exam fees, depending on which licence
 
 ## Conclusion
 
-The boundary between [SBF Coastal](/en/sbf-coastal/) and [SBF Inland](/en/sbf-inland/) does not run along the coastline but often far upriver. Anyone navigating the Elbe up to Hamburg needs the SBF Coastal. Abroad, [the German SBF with ICC is formally recognized in 20-odd states and accepted in many more](/en/blog/sbf-valid-abroad/), and it is valid for life. Anyone who wants to navigate flexibly on all waters should consider the combined exam.
+The boundary between [SBF Coastal](/en/sbf-coastal/) and [SBF Inland](/en/sbf-inland/) does not run along the coastline but often far upriver. Anyone navigating the Elbe up to Hamburg needs the SBF Coastal. Abroad, [the German SBF with ICC is formally recognised in 20-odd states and accepted in many more](/en/blog/sbf-valid-abroad/), and it is valid for life. Anyone who wants to navigate flexibly on all waters should consider the combined exam.
 
 ## Sources
 

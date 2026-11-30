@@ -81,7 +81,7 @@ When backing the trailer down, the rule is: slow and controlled, even with other
 5. **Tie up immediately** once the boat is floating free, at a dock, a mooring buoy, or with the person waiting in the boat.
 6. **Clear the ramp promptly** with the trailer so the next person in line can launch. Only park the empty rig in a suitable spot once you're clear of the ramp.
 
-Hauling the boat back out follows the same sequence in reverse: back the trailer into the water, guide the boat onto the keel rollers or winch it up centered, secure the bow eye, and only then leave the ramp and finish strapping the trailer down properly.
+Hauling the boat back out follows the same sequence in reverse: back the trailer into the water, guide the boat onto the keel rollers or winch it up centred, secure the bow eye, and only then leave the ramp and finish strapping the trailer down properly.
 
 ## Common mistakes when trailering and launching
 

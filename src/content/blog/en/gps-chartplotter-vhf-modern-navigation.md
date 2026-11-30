@@ -28,7 +28,7 @@ Anyone who sees a chartplotter with its own position display for the first time 
 
 ## GPS: How Satellite Navigation Works Onboard
 
-**GPS** stands for Global Positioning System, a satellite-based positioning system originally developed for military use and now freely available worldwide. A GPS receiver calculates your current position in latitude and longitude from the signal travel times of multiple satellites. On the water, GPS has long since become standard technology, since it works regardless of visibility or landmarks and shows your position accurate to within a few meters.
+**GPS** stands for Global Positioning System, a satellite-based positioning system originally developed for military use and now freely available worldwide. A GPS receiver calculates your current position in latitude and longitude from the signal travel times of multiple satellites. On the water, GPS has long since become standard technology, since it works regardless of visibility or landmarks and shows your position accurate to within a few metres.
 
 ### Position, Course Over Ground, and Speed Over Ground
 
@@ -64,7 +64,7 @@ Despite its advantages, AIS doesn't replace keeping a proper lookout. Not every 
 
 ## VHF Radio: Standard Equipment With Its Own Certificate
 
-A VHF radio is standard equipment on many boats, whether for communicating with other vessels, with locks and traffic centers, or, in an emergency, with search and rescue services. Unlike GPS or a chartplotter, the Sportbootführerschein alone is not enough to legally operate a radio: you need a separate, independent radio operator's certificate, depending on your cruising area either the [**UBI**](/en/ubi/) for inland waterways or the [**SRC**](/en/src/) for coastal waters. How both certificates are structured, what they cost, and which one fits your cruising area is explained in detail in [UBI or SRC – Which German Radio Licence Do You Need?](/en/blog/ubi-vs-src-radio-license/).
+A VHF radio is standard equipment on many boats, whether for communicating with other vessels, with locks and traffic centres, or, in an emergency, with search and rescue services. Unlike GPS or a chartplotter, the Sportbootführerschein alone is not enough to legally operate a radio: you need a separate, independent radio operator's certificate, depending on your cruising area either the [**UBI**](/en/ubi/) for inland waterways or the [**SRC**](/en/src/) for coastal waters. How both certificates are structured, what they cost, and which one fits your cruising area is explained in detail in [UBI or SRC – Which German Radio Licence Do You Need?](/en/blog/ubi-vs-src-radio-license/).
 
 Modern radios often include **DSC** (Digital Selective Calling), which lets you send an automatic distress call including your own GPS position at the press of a button. For DSC and AIS transponders to be clearly linked to a specific vessel, the boat needs its own **MMSI number** (Maritime Mobile Service Identity), which in Germany you apply for through the Bundesnetzagentur, the federal network agency. This number is tied to the boat and its radio equipment and should be in place before you first use a DSC-capable radio or an AIS transponder.
 

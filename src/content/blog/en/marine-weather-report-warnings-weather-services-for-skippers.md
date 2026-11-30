@@ -126,5 +126,5 @@ The DWD's marine weather report is the central official source for wind and gale
 
 - [Deutscher Wetterdienst – marine weather for the North Sea and Baltic (German)](https://www.dwd.de/DE/fachnutzer/schifffahrt/seewetter/nordostsee/_node.html) – marine weather reports several times a day, 5-day medium-range report once a day
 - [Deutscher Wetterdienst – NAVTEX (German)](https://www.dwd.de/DE/fachnutzer/schifffahrt/funkausstrahlung/navtex/_node.html) – broadcast times on 490 kHz (identifier L, German) and 518 kHz (English)
-- [Deutscher Wetterdienst – warning levels and color scale (German)](https://www.dwd.de/DE/wetter/warnungen_aktuell/kriterien/warnstufen.html) – four warning levels from yellow to purple
+- [Deutscher Wetterdienst – warning levels and colour scale (German)](https://www.dwd.de/DE/wetter/warnungen_aktuell/kriterien/warnstufen.html) – four warning levels from yellow to purple
 - [ELWIS – SBF See question catalogue, specific questions (German)](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – strong-wind warning for force 6 and 7, gale warning from force 8 (questions 267 and 268)

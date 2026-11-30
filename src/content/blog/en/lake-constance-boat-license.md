@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "bodensee-schifferpatent"
 faq:
   - question: "Is the SBF Binnen or SBF See enough for Lake Constance?"
-    answer: "Not permanently. Neither the SBF Binnen nor the SBF See alone entitles you to operate a licence-required motorboat on Lake Constance. The lake falls under the Bodensee-Schifffahrts-Ordnung (BSO, Lake Constance Navigation Regulations), which requires its own licence – the Bodensee-Schifferpatent (BSP). On application, however, the competent authority recognizes the SBF as a holiday permit (Ferienpatent) for up to 30 days per calendar year."
+    answer: "Not permanently. Neither the SBF Binnen nor the SBF See alone entitles you to operate a licence-required motorboat on Lake Constance. The lake falls under the Bodensee-Schifffahrts-Ordnung (BSO, Lake Constance Navigation Regulations), which requires its own licence – the Bodensee-Schifferpatent (BSP). On application, however, the competent authority recognises the SBF as a holiday permit (Ferienpatent) for up to 30 days per calendar year."
   - question: "What is the Bodensee-Schifferpatent?"
     answer: "The Bodensee-Schifferpatent (BSP) is a standalone boating licence valid only on Lake Constance. It comes in four categories: A for motorboats, B for passenger vessels, C for cargo vessels, and D for sailboats with more than 12 m² of sail area. For most recreational boaters, Category A is the relevant one."
   - question: "Do I have to start from scratch on the BSP if I already hold an SBF?"
@@ -25,7 +25,7 @@ howTo:
     - name: "Pass the theory exam"
       text: "Study the Bodensee-Schifffahrts-Ordnung (BSO): navigation and right-of-way rules, navigation signs, priority vessels, meteorology, and rules for water sports and nature reserves."
     - name: "Pass the practical exam"
-      text: "Demonstrate safe motorboat manoeuvring on the water, including Lake Constance-specific elements such as correct behavior around ferries and in harbour areas."
+      text: "Demonstrate safe motorboat manoeuvring on the water, including Lake Constance-specific elements such as correct behaviour around ferries and in harbour areas."
 ---
 
 Lake Constance (Bodensee) is one of Europe's most beautiful lakes – and a special case when it comes to boating licences. If you want to drive a motorboat on this large Alpine lake, you will quickly come across a term that surprises many SBF holders: the **Bodensee-Schifferpatent (BSP)**. What does it mean, and what does it imply for you if you already hold a German boating licence?
@@ -34,13 +34,13 @@ Lake Constance (Bodensee) is one of Europe's most beautiful lakes – and a spec
 
 Lake Constance is not an ordinary German inland waterway. It borders three countries: **Germany** (Baden-Württemberg and Bavaria), **Austria** (Vorarlberg), and **Switzerland**. This international geography has direct legal consequences for navigation on the lake.
 
-Instead of Germany's standard inland waterway regulations (BinSchStrO), the lake falls under the **Bodensee-Schifffahrts-Ordnung (BSO)** – an international navigation code jointly developed by Germany, Austria, and Switzerland. The BSO sets out the rules of navigation, the types of watercraft permitted, and – crucially – which boating licences are recognized on the lake.
+Instead of Germany's standard inland waterway regulations (BinSchStrO), the lake falls under the **Bodensee-Schifffahrts-Ordnung (BSO)** – an international navigation code jointly developed by Germany, Austria, and Switzerland. The BSO sets out the rules of navigation, the types of watercraft permitted, and – crucially – which boating licences are recognised on the lake.
 
 The outcome: the German [**SBF Binnen**](/en/sbf-inland/) (inland boating licence), which is valid on German inland waterways, is **not sufficient for Lake Constance**. A dedicated licence – the Bodensee-Schifferpatent – is required instead.
 
 ## What Is the Bodensee-Schifferpatent?
 
-The **Bodensee-Schifferpatent (BSP)** is a standalone boating licence that authorizes its holder to operate watercraft specifically on Lake Constance. It comes in several categories, each covering a different type of vessel:
+The **Bodensee-Schifferpatent (BSP)** is a standalone boating licence that authorises its holder to operate watercraft specifically on Lake Constance. It comes in several categories, each covering a different type of vessel:
 
 - **Category A**: vessels with mechanical propulsion over 4.4 kW (6 hp) – the classic motorboat licence
 - **Category B**: passenger vessels
@@ -68,11 +68,11 @@ Short answer: **No**, at least not permanently. Neither the [SBF Binnen](/en/sbf
 
 The SBF Binnen applies to German inland waterways but not to Lake Constance, since the lake falls under the BSO rather than German national inland regulations. The SBF See is designed for coastal and sea waters – Lake Constance is neither.
 
-There is one exception, the so-called **Ferienpatent** (holiday permit): on application, the competent authority recognizes a German SBF as a Lake Constance licence for a period of up to 30 days per calendar year (Art. 12.09 BSO).
+There is one exception, the so-called **Ferienpatent** (holiday permit): on application, the competent authority recognises a German SBF as a Lake Constance licence for a period of up to 30 days per calendar year (Art. 12.09 BSO).
 
 That might sound frustrating if you already hold one or both licences. The good news: holders of the **SBF See or the SBF Binnen for motor boats** are **exempt from the practical motorboat exam** when applying for the BSP, since you already have a nautical foundation. Check with the relevant authority or a sailing school at the lake before registering for the exam.
 
-For an overview of where the SBF Binnen and SBF See are recognized, see the article [SBF Inland vs. SBF Coastal – What's the Difference?](/en/blog/sbf-inland-vs-coastal/).
+For an overview of where the SBF Binnen and SBF See are recognised, see the article [SBF Inland vs. SBF Coastal – What's the Difference?](/en/blog/sbf-inland-vs-coastal/).
 
 ## How to Obtain the Bodensee-Schifferpatent
 
@@ -92,12 +92,12 @@ Official study materials are available, and many sailing schools at the lake off
 
 ### Practical Exam
 
-On the water, you need to demonstrate that you can manoeuvre a motorboat safely. The practical requirements resemble those of the SBF Binnen, but include some Lake Constance-specific elements – for example, the correct behavior when passing ferry routes or navigating busy harbour areas.
+On the water, you need to demonstrate that you can manoeuvre a motorboat safely. The practical requirements resemble those of the SBF Binnen, but include some Lake Constance-specific elements – for example, the correct behaviour when passing ferry routes or navigating busy harbour areas.
 
 ### Prerequisites
 
 - **Minimum age**: 18 years for Category A, 14 years for Category D (sailing)
-- **Medical fitness**: a medical certificate covering hearing, eyesight and color vision; the eyesight test can also be certified by an optician
+- **Medical fitness**: a medical certificate covering hearing, eyesight and colour vision; the eyesight test can also be certified by an optician
 
 The exact conditions differ slightly depending on which country's authority is issuing your patent. A direct inquiry with the relevant office avoids last-minute surprises.
 
@@ -113,15 +113,15 @@ For a broader introduction to wind scales and meteorology relevant to the SBF ex
 
 If you live near Lake Constance or visit regularly, the BSP is the natural complement to your existing boating licence. It opens up a cruising area with a truly distinctive character: crystal-clear water, Alpine panoramas, well-equipped marinas, and – on calm days – an almost limitless expanse.
 
-Existing SBF holders are not starting from scratch. You already know how to handle a boat, execute manoeuvres, and understand the basics of navigation. What's left is learning the **Lake Constance-specific rules**: the BSO, local protected areas, the behavior expected near commercial vessels.
+Existing SBF holders are not starting from scratch. You already know how to handle a boat, execute manoeuvres, and understand the basics of navigation. What's left is learning the **Lake Constance-specific rules**: the BSO, local protected areas, the behaviour expected near commercial vessels.
 
 **Charter sailors** should also be aware: if you want to rent a boat on Lake Constance – whether from a German, Austrian, or Swiss marina – you will need the BSP. Charter operators on the lake check for the BSP, not the SBF.
 
 ## International Recognition of the BSP
 
-The Bodensee-Schifferpatent is valid exclusively on Lake Constance. It does not authorize you to navigate other German inland waterways or coastal waters. For those, you still need the appropriate German SBF.
+The Bodensee-Schifferpatent is valid exclusively on Lake Constance. It does not authorise you to navigate other German inland waterways or coastal waters. For those, you still need the appropriate German SBF.
 
-The flip side is an important advantage: the BSP, being based on an international treaty, is recognized on the **entire** lake – including the Austrian and Swiss sections. With a German-issued BSP you can cruise the whole lake without needing additional national licences from Austria or Switzerland.
+The flip side is an important advantage: the BSP, being based on an international treaty, is recognised on the **entire** lake – including the Austrian and Swiss sections. With a German-issued BSP you can cruise the whole lake without needing additional national licences from Austria or Switzerland.
 
 ## Final Thoughts
 

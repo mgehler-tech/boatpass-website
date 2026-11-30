@@ -32,7 +32,7 @@ Which certificate you need depends on your area of operation: inland waters or t
 
 ## UBI: The VHF Certificate for Inland Waterways
 
-The [**UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk (UBI)**](/en/ubi/), roughly "VHF radio certificate for inland shipping radio," is the officially recognized authorization to operate and supervise a ship radio station on inland waterways. It is administered by the examination boards of the German Sailing Association (Deutscher Segler-Verband, DSV) and the German Motor Yacht Association (Deutscher Motoryachtverband, DMYV).
+The [**UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk (UBI)**](/en/ubi/), roughly "VHF radio certificate for inland shipping radio," is the officially recognised authorisation to operate and supervise a ship radio station on inland waterways. It is administered by the examination boards of the German Sailing Association (Deutscher Segler-Verband, DSV) and the German Motor Yacht Association (Deutscher Motoryachtverband, DMYV).
 
 ### Who Needs the UBI?
 
@@ -58,7 +58,7 @@ The official total fee for the UBI is made up of three components: admission to 
 
 ## SRC: The Short Range Certificate for Coastal Radio
 
-The [**Short Range Certificate (SRC)**](/en/src/), in German also referred to as a restricted radio operator's certificate, is the official authorization to participate in the [worldwide maritime radio service (GMDSS)](/en/blog/marine-radio-basics-beginners/) in the VHF band. It authorizes you to operate VHF marine radio equipment including **DSC** (Digital Selective Calling) in the coastal area, known as sea area A1.
+The [**Short Range Certificate (SRC)**](/en/src/), in German also referred to as a restricted radio operator's certificate, is the official authorisation to participate in the [worldwide maritime radio service (GMDSS)](/en/blog/marine-radio-basics-beginners/) in the VHF band. It authorises you to operate VHF marine radio equipment including **DSC** (Digital Selective Calling) in the coastal area, known as sea area A1.
 
 ### Who Needs the SRC?
 
@@ -68,7 +68,7 @@ The SRC is mandatory as soon as you use a VHF marine radio on board, whether per
 - Charter skippers, since many charter companies require the SRC for yachts equipped with a radio
 - Anyone who needs to be able to correctly transmit a DSC distress alert and a Mayday call in an emergency
 
-The SRC is administered by the examination boards of the German Sailing Association (DSV) and the German Motor Yacht Association (Deutscher Motoryachtverband, DMYV). It is **internationally recognized** and **valid indefinitely**.
+The SRC is administered by the examination boards of the German Sailing Association (DSV) and the German Motor Yacht Association (Deutscher Motoryachtverband, DMYV). It is **internationally recognised** and **valid indefinitely**.
 
 ### SRC Exam Structure
 

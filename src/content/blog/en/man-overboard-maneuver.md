@@ -1,6 +1,6 @@
 ---
-title: "Man-Overboard Maneuver: How to Nail It in the SBF Practical Exam"
-seoTitle: "Man-Overboard Maneuver: SBF Practical"
+title: "Man-Overboard Manoeuvre: How to Nail It in the SBF Practical Exam"
+seoTitle: "Man-Overboard Manoeuvre: SBF Practical"
 description: "The man-overboard manoeuvre is mandatory in the practical SBF exam. Step by step from the command and propeller protection to a controlled recovery."
 date: 2026-05-27
 updated: 2026-10-23
@@ -15,7 +15,7 @@ faq:
   - question: "Why do you steer the helm toward the casualty's side?"
     answer: "This swings the stern, and with it the propeller, away from the casualty, which is the single most important safety aspect of the whole manoeuvre. The turning propeller must never get near the person in the water."
   - question: "Why do you approach against wind and current in the MOB manoeuvre?"
-    answer: "Approaching against wind and current slows the boat and gives the best control over the final meters toward the casualty. This lets you stop right on course level with them without overrunning them."
+    answer: "Approaching against wind and current slows the boat and gives the best control over the final metres toward the casualty. This lets you stop right on course level with them without overrunning them."
   - question: "How many attempts do you get for mandatory manoeuvres in the SBF exam?"
     answer: "For every manoeuvre, including the man-overboard manoeuvre, you get two attempts in the exam. Even so, it is worth internalizing the procedure so it works on the first try."
 howTo:
@@ -54,7 +54,7 @@ As soon as the examiner calls "Man overboard!" (or "Buoy overboard to starboard/
 
 ### 2. Throttle back and steer the propeller away
 
-Immediately take off the throttle and put the **helm hard over towards the side of the casualty**. This swings the **stern – and with it the propeller – away from the casualty**. This is the single most important safety aspect of the whole maneuver: the turning propeller must never get near the person.
+Immediately take off the throttle and put the **helm hard over towards the side of the casualty**. This swings the **stern – and with it the propeller – away from the casualty**. This is the single most important safety aspect of the whole manoeuvre: the turning propeller must never get near the person.
 
 ### 3. Keep the casualty in view
 
@@ -66,7 +66,7 @@ Throw a buoyant **lifesaving device** (e.g. a lifebuoy or rescue collar) close t
 
 ### 5. Stop and approach
 
-Steer a controlled arc and approach the casualty **against wind and current**. This slows the boat and gives you the best control over the final meters. Regulate your speed so that you **stop on course level with the casualty** – coming to a halt right next to them, without overrunning them.
+Steer a controlled arc and approach the casualty **against wind and current**. This slows the boat and gives you the best control over the final metres. Regulate your speed so that you **stop on course level with the casualty** – coming to a halt right next to them, without overrunning them.
 
 ### 6. Recovery with the boat stopped
 

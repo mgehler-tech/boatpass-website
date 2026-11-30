@@ -10,7 +10,10 @@
    Seite seitlich herauszuschieben. Tabellen bleiben außen vor. */
 @media (max-width: 767.98px) {
   main :is(p, li, dt, dd, .pg-link, .pg-card-text, .pg-bullet-text, .cq-tbox-v) { overflow-wrap: anywhere; }
-  main :is(dt, dd, .cq-tbox-v, .pg-row-text) { hyphens: auto; }
+  main :is(.cq-tbox-v, .pg-row-text) { hyphens: auto; }
+  /* Kurze Werte nicht automatisch trennen („gan-zen", Audit 3, D6); lange Komposita
+     tragen feste Trennstellen aus typography.mjs. */
+  main :is(dt, dd) { hyphens: manual; }
 }
 @media (max-width: 359.98px) {
   main :is(p, li) { hyphens: auto; }
@@ -277,7 +280,8 @@
 .pg-card-label {
   margin: 0 0 8px;
   font: 650 var(--h-t3)/1.4 var(--h-sans);
-  color: var(--h-blue-ink);
+  /* Tinte statt Blau: Blau ist Links vorbehalten (Audit 2, G3). */
+  color: var(--h-ink);
 }
 .pg-card-title { margin: 0 0 6px; font: 650 var(--h-t4)/1.4 var(--h-sans); color: var(--h-ink); }
 .pg-card-text { margin: 0; font-size: var(--h-t3); line-height: 1.6; color: var(--h-muted); }
@@ -458,6 +462,10 @@ html.dark .pg-banner-cta { background: var(--h-btn); color: #fff; }
    Begleitspalte und begrenzt seine Abschnitte selbst auf 760 px. */
 .pg-layout--narrow { display: block; }
 .pg-layout--narrow .pg-main { max-width: 760px; }
+@media (min-width: 1024px) {
+  .pg-layout--narrow:has(> .pg-aside) { display: grid; grid-template: 'main aside' auto / minmax(0, 760px) minmax(200px, 300px); justify-content: space-between; gap: 48px; align-items: start; }
+}
+.pg-aside > .pg-aside-card + .pg-toc { margin-top: 20px; }
 
 /* Antwort-Kasten mit Icon davor (Fahrschul-Übersicht) */
 .pg-answer--icon { display: flex; align-items: flex-start; gap: 16px; }
@@ -477,6 +485,14 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-school-head { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 14px; }
 .pg-school-head .pg-row-icon { margin-top: 2px; }
 .pg-school-head .pg-card-title { margin-bottom: 2px; }
+.pg-school-name { color: inherit; text-decoration: none; }
+.pg-school-name:hover { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
+.pg-school-name:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; border-radius: var(--h-r-xs); }
+.pg-city-cta { margin-top: 24px; }
+/* Stadtseiten am Handy: erst die Fahrschulen, dann die Fakten (Audit 2, U10). */
+@media (max-width: 1023.98px) {
+  .pg-layout--read:has(> .pg-main > :is(#fahrschulen, #schools)) { grid-template-areas: 'main' 'aside'; }
+}
 .pg-school-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
 .pg-school-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 /* Website- und Telefon-Link bleiben mind. 44 px hohe Tap-Flächen (WCAG 2.5.5). */

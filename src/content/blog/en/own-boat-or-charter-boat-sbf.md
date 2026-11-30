@@ -17,7 +17,7 @@ faq:
   - question: "Who tends to benefit more from owning a boat rather than chartering?"
     answer: "Owning a boat tends to suit people who go out regularly and spontaneously over many years, have a fixed cruising area with a berth, and want to fit out their boat to their own taste. Anyone who mainly goes out on holiday or wants to try different cruising areas is usually better served by chartering."
   - question: "Are there middle options between owning and chartering?"
-    answer: "Yes, these include boat-sharing arrangements where several people share one boat, and owner-charter models where owners rent out their own boat during periods they are not using it. Such models can lower ongoing costs but bring their own organizational questions."
+    answer: "Yes, these include boat-sharing arrangements where several people share one boat, and owner-charter models where owners rent out their own boat during periods they are not using it. Such models can lower ongoing costs but bring their own organisational questions."
 ---
 
 You've passed the Sportbootführerschein, Germany's sport boat licence, or you're about to, and now the next question comes up: buy your own boat, or keep chartering? Both paths have their place, but they suit very different lifestyles. This article sorts out the key differences so you can make a call that actually fits how you boat, your budget, and your time.
@@ -42,7 +42,7 @@ That freedom comes at a price, and not just a financial one. Owning a boat bring
 
 Anyone choosing to buy a boat should plan realistically for this effort, not just the purchase price. For an overview of the costs directly tied to the licence itself, see [Save Money on Your Boating Licence](/en/blog/save-money-boating-license/); the purchase and running costs of the boat itself come on top and vary too much by boat type, age, and region to put a single figure on.
 
-There's also a point that's easy to underestimate: the time that simply managing a boat takes. If you handle the mooring contract, yard appointments, spare parts, and the annual technical check yourself, that costs time even when the boat isn't moving. Some owners consider that part of the hobby, others see it as a chore that gets in the way of actually sailing. That personal judgment matters at least as much as the raw cost question.
+There's also a point that's easy to underestimate: the time that simply managing a boat takes. If you handle the mooring contract, yard appointments, spare parts, and the annual technical check yourself, that costs time even when the boat isn't moving. Some owners consider that part of the hobby, others see it as a chore that gets in the way of actually sailing. That personal judgement matters at least as much as the raw cost question.
 
 ## Chartering: Flexibility Without Commitment
 
@@ -90,7 +90,7 @@ Every situation is individual, but a few broad tendencies can be named:
 - want to get to know different areas or boat types,
 - would rather avoid maintenance, admin, and winter storage.
 
-Between these two clear poles there are also middle paths: boat-sharing arrangements, where several people share one boat, or owner-charter models, where owners rent out their own boat to others during periods they're not using it themselves. Such models can lower ongoing costs, but bring their own organizational questions, for example around scheduling or liability for damage caused by other users.
+Between these two clear poles there are also middle paths: boat-sharing arrangements, where several people share one boat, or owner-charter models, where owners rent out their own boat to others during periods they're not using it themselves. Such models can lower ongoing costs, but bring their own organisational questions, for example around scheduling or liability for damage caused by other users.
 
 ## Conclusion
 

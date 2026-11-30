@@ -25,7 +25,7 @@ howTo:
     - name: "Kombiprüfung statt zwei einzelne Prüfungen"
       text: "Lege Binnen- und See-Prüfung an einem Tag ab: Die Kombiprüfung kostet 178,61 € statt 279,16 € (erst Binnen) bzw. 231,81 € (erst See) und du lernst die 72 identischen Basisfragen nur einmal."
     - name: "Theorie mit App statt Bootsschule lernen"
-      text: "Eine Lern-App mit dem vollständigen ELWIS-Fragenkatalog kostet 7–12 € statt 250–400 € für einen Präsenzkurs – die Prüfung selbst ist in jedem Fall dieselbe."
+      text: "Eine Lern-App mit dem vollständigen ELWIS-Fragenkatalog kostet 7,99 bis 9,99 € statt 250–400 € für einen Präsenzkurs – die Prüfung selbst ist in jedem Fall dieselbe."
     - name: "Praxisstunde separat buchen"
       text: "Statt eines Komplettpakets bei der Bootsschule buchst du nur die praktische Ausbildung separat für 50–150 € statt für ein teureres Theorie-Praxis-Paket."
     - name: "Beim ersten Versuch bestehen"
@@ -73,7 +73,7 @@ Der mit Abstand größte Hebel. Ein Theoriekurs bei einer Bootsschule kostet zwi
 |---|---|
 | Präsenzkurs (Wochenende) | 250–400 € |
 | Online-Videokurs | 40–100 € |
-| Lern-App (z. B. BoatPass) | 7–12 € |
+| Lern-App (z. B. BoatPass) | 7,99–9,99 € |
 
 **Ersparnis mit App vs. Präsenzkurs: 240–390 €**
 

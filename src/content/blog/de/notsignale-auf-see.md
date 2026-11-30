@@ -42,6 +42,9 @@ Für den Erwerb und die Verwendung der **roten Fallschirmrakete** (Kategorie P2)
 
 ## Nicht-pyrotechnische Notsignale
 
+![Zwei Flaggen übereinander: blau-weiß kariert, darunter blau-weiß-rot-weiß-blau gestreift](../../../assets/catalog/see/284.webp)
+*Flaggensignal: Fahrzeug in Seenot. [Amtliche Frage 284](/sbf-see-pruefungsfragen/seemannschaft-sicherheit-notsignale/#frage-284)*
+
 Neben der Pyrotechnik kennt die KVR weitere anerkannte Notzeichen, die du ohne besondere Erlaubnis abgeben darfst:
 
 - **Sprechfunk:** der gesprochene Notruf **„MAYDAY"** auf dem UKW-Seefunk-Notkanal (Kanal 16).

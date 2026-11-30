@@ -24,7 +24,7 @@ Fog banks often roll in surprisingly fast, and heavy rain or snowfall can cut vi
 
 ## What counts as "restricted visibility"?
 
-Restricted visibility exists whenever visibility is reduced by fog, rain, snowfall, haze, or similar causes. There is no fixed distance in meters that defines it. What matters is whether you can still keep a proper lookout with a genuinely clear field of view: if visibility no longer allows you to spot an unexpectedly appearing vessel early enough to react under the normal rules for vessels in sight of one another and avoid a collision, the special rules for restricted visibility apply. That threshold can already be reached in moderate fog, and it is not tied to one specific distance, since it also depends on your speed, traffic density, and the waters you are in.
+Restricted visibility exists whenever visibility is reduced by fog, rain, snowfall, haze, or similar causes. There is no fixed distance in metres that defines it. What matters is whether you can still keep a proper lookout with a genuinely clear field of view: if visibility no longer allows you to spot an unexpectedly appearing vessel early enough to react under the normal rules for vessels in sight of one another and avoid a collision, the special rules for restricted visibility apply. That threshold can already be reached in moderate fog, and it is not tied to one specific distance, since it also depends on your speed, traffic density, and the waters you are in.
 
 Important: the rules for restricted visibility apply regardless of whether it is day or night. COLREG rule 19 only applies while vessels are **not in sight of one another**; as soon as you can see the other vessel, the normal give-way rules apply again. As long as **you cannot be sure that other vessels see you in time and that you see them in time**, you are operating in restricted visibility.
 
@@ -36,7 +36,7 @@ The first and most important principle applies equally at sea and on inland wate
 
 This also means keeping a heightened **lookout**, using every means available: sight and hearing, and radar or AIS if you have them on board. Engine noise makes it harder to hear sound signals from other vessels, or acoustic aids such as whistle buoys and bell buoys. It is therefore worth slowing down and throttling back the engine as much as possible so you do not miss acoustic signals.
 
-## COLREG Rule 19: behavior at sea in restricted visibility
+## COLREG Rule 19: behaviour at sea in restricted visibility
 
 On sea waterways, **Rule 19 of the International Regulations for Preventing Collisions at Sea (COLREGs, known in Germany as the KVR)** specifically governs conduct in restricted visibility. Its key requirements:
 
@@ -81,11 +81,11 @@ These principles align with the general [right-of-way rules](/en/blog/right-of-w
 
 ## How this comes up in the exam
 
-The theory exam usually tests the underlying logic: what speed is required in restricted visibility, which sound signals must be given, and how a vessel that detects another only by radar or by ear should behave. Once you have internalized the core principles, safe speed, a heightened lookout, correct sound signals, and navigation lights even by day, you can work out most exam questions on the topic logically instead of memorizing isolated facts. Restricted visibility is part of the official ELWIS catalogue for both the [SBF Binnen](/en/sbf-inland/) (inland) and the [SBF See](/en/sbf-coastal/) (coastal) exam. The questions, with answers and explanations, are collected under [sound signals and restricted visibility (SBF Coastal)](/en/sbf-coastal-exam-questions/sound-signals-restricted-visibility/) and the [SBF Inland questions on weather, environment and safety](/en/sbf-inland-exam-questions/weather-environment-safety/). With the BoatPass app you can train exactly these questions and immediately see which connections still need more practice.
+The theory exam usually tests the underlying logic: what speed is required in restricted visibility, which sound signals must be given, and how a vessel that detects another only by radar or by ear should behave. Once you have internalized the core principles, safe speed, a heightened lookout, correct sound signals, and navigation lights even by day, you can work out most exam questions on the topic logically instead of memorising isolated facts. Restricted visibility is part of the official ELWIS catalogue for both the [SBF Binnen](/en/sbf-inland/) (inland) and the [SBF See](/en/sbf-coastal/) (coastal) exam. The questions, with answers and explanations, are collected under [sound signals and restricted visibility (SBF Coastal)](/en/sbf-coastal-exam-questions/sound-signals-restricted-visibility/) and the [SBF Inland questions on weather, environment and safety](/en/sbf-inland-exam-questions/weather-environment-safety/). With the BoatPass app you can train exactly these questions and immediately see which connections still need more practice.
 
 ## Conclusion
 
-Restricted visibility from fog, rain, or snow demands one thing above all from you as a recreational skipper: adapted, cautious behavior instead of routine. Reduce your speed, keep a heightened lookout, sound the required signals, and show your navigation lights even during the day. If you lack the necessary equipment, such as radar on inland waterways, heading for a mooring or anchorage without delay is mandatory there and the safer choice over pressing on uncertainly. Once you have internalized these principles, you will get through even an unexpectedly rolling-in fog bank safely, and you will keep a clear head both in the exam and out on the water.
+Restricted visibility from fog, rain, or snow demands one thing above all from you as a recreational skipper: adapted, cautious behaviour instead of routine. Reduce your speed, keep a heightened lookout, sound the required signals, and show your navigation lights even during the day. If you lack the necessary equipment, such as radar on inland waterways, heading for a mooring or anchorage without delay is mandatory there and the safer choice over pressing on uncertainly. Once you have internalized these principles, you will get through even an unexpectedly rolling-in fog bank safely, and you will keep a clear head both in the exam and out on the water.
 
 ## Sources
 

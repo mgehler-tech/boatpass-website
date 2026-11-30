@@ -34,13 +34,13 @@ You want to get the German recreational boating licence (the **Sportbootführers
 
 ## What the medical certificate confirms
 
-To be admitted to the exam, the examination committee requires the **medical certificate for boating licence applicants**. You can get the form from the DMYV or DSV. It confirms your physical and health suitability and specifically covers **vision**, **color discrimination** and **hearing**. All formal requirements are covered in [Boating Licence Requirements](/en/blog/boating-license-requirements/), and the details of the vision test in [Eyesight Test for the German Boating Licence](/en/blog/eyesight-test-boating-license-requirements-process/).
+To be admitted to the exam, the examination committee requires the **medical certificate for boating licence applicants**. You can get the form from the DMYV or DSV. It confirms your physical and health suitability and specifically covers **vision**, **colour discrimination** and **hearing**. All formal requirements are covered in [Boating Licence Requirements](/en/blog/boating-license-requirements/), and the details of the vision test in [Eyesight Test for the German Boating Licence](/en/blog/eyesight-test-boating-license-requirements-process/).
 
-What matters here: the certificate is a **medical judgment in each individual case**. The doctor records the results and confirms whether you are suitable in their view. A visit to your GP is enough, a specialist is not required. The certificate is valid for 12 months, and costs usually range from 30 to 65 euros depending on the practice.
+What matters here: the certificate is a **medical judgement in each individual case**. The doctor records the results and confirms whether you are suitable in their view. A visit to your GP is enough, a specialist is not required. The certificate is valid for 12 months, and costs usually range from 30 to 65 euros depending on the practice.
 
 ## Suitable does not mean "perfectly healthy"
 
-Many people shy away even from the appointment because they assume any diagnosis is a deal breaker. That is not the idea. The decisive question is whether you meet the demands of operating a recreational boat: you need to recognize lights, buoys and other vessels, perceive sound signals and calls, and react reliably in critical situations.
+Many people shy away even from the appointment because they assume any diagnosis is a deal breaker. That is not the idea. The decisive question is whether you meet the demands of operating a recreational boat: you need to recognise lights, buoys and other vessels, perceive sound signals and calls, and react reliably in critical situations.
 
 Whether a particular condition stands in the way depends heavily on the **individual case**: how pronounced it is, whether it is well treated, and whether aids make the difference. That is why this article deliberately does not offer a blanket "allowed or forbidden" list for individual diagnoses. Anyone who claims to have one owes you the proof. The assessment of your doctor is what counts.
 
@@ -54,13 +54,13 @@ Many limitations can be compensated with aids:
 
 A practical tip from life on board: carry a **spare**. A second pair of glasses or spare batteries for the hearing aid take up no room and save you from an unpleasant situation, for example if your glasses go overboard.
 
-## Vision, color vision, hearing: the three tested areas
+## Vision, colour vision, hearing: the three tested areas
 
 Since the certificate covers exactly these areas, an honest look is worthwhile.
 
-### Vision and color vision
+### Vision and colour vision
 
-The minimum visual acuity and the handling of red-green color deficiency are described in detail in the vision test article. In short: poor eyesight or a color deficiency does not automatically rule you out, what matters are the minimum values set out in the regulation. Color plays a big role for lights and buoyage, more in [Navigation Lights Explained](/en/blog/navigation-lights-explained/).
+The minimum visual acuity and the handling of red-green colour deficiency are described in detail in the vision test article. In short: poor eyesight or a colour deficiency does not automatically rule you out, what matters are the minimum values set out in the regulation. Colour plays a big role for lights and buoyage, more in [Navigation Lights Explained](/en/blog/navigation-lights-explained/).
 
 ### Hearing
 

@@ -72,7 +72,7 @@ The **key difference**: SBF Coastal includes a **[written navigation task](/en/s
 
 If you want both licences long-term: **do them together**. A combined exam costs only ~€179 in exam fees instead of ~€279 (€131 + €148, Inland first) or ~€232 (€148 + €83, Coastal first) separately – saving around €53 to €100 on the exam fee alone.
 
-Most instructors recommend starting with **SBF Coastal** (harder), then the inland exam becomes much easier – because the 72 [base questions](/en/sbf-basic-questions/) that appear in both exams are already well-practiced.
+Most instructors recommend starting with **SBF Coastal** (harder), then the inland exam becomes much easier – because the 72 [base questions](/en/sbf-basic-questions/) that appear in both exams are already well-practised.
 
 ## Which should you get?
 

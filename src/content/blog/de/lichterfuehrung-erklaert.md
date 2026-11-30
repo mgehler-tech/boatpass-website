@@ -63,6 +63,12 @@ Zusammen ergeben Topplicht (225°) und Hecklicht (135°) genau 360° – das Boo
 
 ## Maschinenfahrzeug in Fahrt
 
+![Nachtbild: Fahrzeug mit einem Topplicht, Seitenlichtern und Hecklicht](../../../assets/catalog/see/91.webp)
+*Maschinenfahrzeug in Fahrt von weniger als 50 m Länge. [Amtliche Frage 91](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/#frage-91)*
+
+![Nachtbild: Fahrzeug mit zwei Topplichtern, Seitenlichtern und Hecklicht](../../../assets/catalog/see/92.webp)
+*Maschinenfahrzeug in Fahrt von 50 m und mehr Länge. [Amtliche Frage 92](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/#frage-92)*
+
 Ein Maschinenfahrzeug (Motorboot) in Fahrt führt:
 
 - **Topplicht** (vorn, weiß)
@@ -103,6 +109,9 @@ Bestimmte Fahrzeuge führen zusätzliche **Rundumlichter**, an denen du ihren Zu
 Welches dieser Fahrzeuge bei einer Begegnung Vorrang hat und wer ausweichen muss, ergibt sich aus den [Ausweichregeln auf dem Wasser](/blog/ausweichregeln-vorfahrt-wasser/).
 
 ### Vor Anker
+
+![Nachtbild: Fahrzeug mit je einem weißen Licht vorn und hinten, Ankerkette und beleuchtetem Deck](../../../assets/catalog/see/115.webp)
+*Fahrzeug von 100 m und mehr Länge vor Anker. [Amtliche Frage 115](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/#frage-115)*
 
 Ein vor Anker liegendes Fahrzeug unter 50 m Länge führt ein **weißes Rundumlicht** (Ankerlicht) dort, wo es am besten gesehen wird. Größere Fahrzeuge (ab 50 m) führen zwei – eines vorn, eines achtern, das vordere höher. So erkennst du nachts ein ankerndes Schiff an einem einzelnen weißen Rundumlicht ohne Fahrtlichter (KVR Regel 30).
 

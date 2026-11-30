@@ -21,7 +21,7 @@ howTo:
       text: "Note that the complete application must reach the examination board no later than one week before the exam date."
 faq:
   - question: "What is the most common mistake in the SBF theory exam?"
-    answer: "Learning light and sound signals only superficially is the most common failure point. Many variations look similar but have different meanings, so understanding the underlying logic works better than memorizing lists."
+    answer: "Learning light and sound signals only superficially is the most common failure point. Many variations look similar but have different meanings, so understanding the underlying logic works better than memorising lists."
   - question: "Which mistake causes the most failures in the practical exam?"
     answer: "Neglecting knots is the number one failure point in the practical exam. Candidates who only practice the bowline, clove hitch, figure-eight, and square knot once or twice often struggle under exam pressure anyway."
   - question: "What does the SBF exam consist of?"
@@ -50,11 +50,11 @@ When you see **red light** on a vessel on a crossing course, it is on your starb
 - Three short blasts (···): "My engines are going astern"
 - Five short blasts (·····): at sea a warning signal ("I do not understand your intentions"), on inland waterways "I cannot be overtaken"
 
-**Solution:** Don't memorize these as lists – understand the logic. The BoatPass app automatically shows your weakest categories more often. Aim for under 20% error rate on light signals before your exam. You can drill them with the [SBF Inland exam questions on lights and day signals](/en/sbf-inland-exam-questions/lights-and-day-signals/).
+**Solution:** Don't memorise these as lists – understand the logic. The BoatPass app automatically shows your weakest categories more often. Aim for under 20% error rate on light signals before your exam. You can drill them with the [SBF Inland exam questions on lights and day signals](/en/sbf-inland-exam-questions/lights-and-day-signals/).
 
-## Mistake 2: Memorizing answers instead of understanding rules
+## Mistake 2: Memorising answers instead of understanding rules
 
-Exam questions can be phrased differently than practice questions. Candidates who only memorize trip over variants. This is especially common with right-of-way rules:
+Exam questions can be phrased differently than practice questions. Candidates who only memorise trip over variants. This is especially common with right-of-way rules:
 
 - A sailboat under engine power is treated as a **motor vessel** – it does NOT have right of way over other motor vessels. And on inland waterways, every small craft, even under sail, must leave room for larger vessels
 - Commercial shipping has priority on German federal waterways

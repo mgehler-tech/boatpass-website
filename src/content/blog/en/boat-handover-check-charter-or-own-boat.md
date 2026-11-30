@@ -27,7 +27,7 @@ howTo:
     - name: "Walk around the boat"
       text: "Inspect the hull, superstructure, mooring lines, fenders and anchor for damage and take dated photos of anything unusual."
     - name: "Check the safety equipment"
-      text: "Make sure life jackets, fire extinguisher, first-aid kit, signaling devices, bilge pump and radio are on board and working."
+      text: "Make sure life jackets, fire extinguisher, first-aid kit, signalling devices, bilge pump and radio are on board and working."
     - name: "Test engine and technology"
       text: "Check fuel, oil, an engine test run, onboard electrics, lights, instruments and steering."
     - name: "Use the briefing and do a test run"
@@ -75,7 +75,7 @@ This deserves particular care, because in the worst case you will really need it
 - **Life-saving equipment:** There should be a suitable life jacket available for every person on board, in the right size, for example for children. Check for visible defects and have the jackets explained. More in [Choosing the Right Life Jacket](/en/blog/life-jacket-buoyancy-classes/).
 - **Fire extinguishers:** Where are they, and do they look ready for use? Is there any sign of an inspection?
 - **First aid kit:** Is it complete and accessible? Basics are in [First Aid on Board](/en/blog/first-aid-on-board/).
-- **Signaling devices and tools:** Which signals are on board, and are they still in date? For pyrotechnics see [Pyrotechnic Distress Signals](/en/blog/fkn-pyrotechnic-distress-signals/). Basic tools and a spare parts kit are useful too.
+- **Signalling devices and tools:** Which signals are on board, and are they still in date? For pyrotechnics see [Pyrotechnic Distress Signals](/en/blog/fkn-pyrotechnic-distress-signals/). Basic tools and a spare parts kit are useful too.
 - **Bailing:** Do the bilge pump or hand pump work, and do you know where they are?
 - **Communication:** Is there a VHF radio or another means of communication on board, and how is it operated? To operate a marine radio you need the matching radio certificate – on inland waters the [UBI](/en/ubi/), at sea the [SRC or LRC](/en/lrc/). Basics are in [Marine Radio Basics for Beginners](/en/blog/marine-radio-basics-beginners/).
 
@@ -99,13 +99,13 @@ Test the **navigation lights**, the bilge pump and every consumer you will need 
 
 ### Steering
 
-Turn the helm from lock to lock and watch for smoothness and play. Ask whether the boat has any quirks, such as pronounced prop walk or sluggish response in reverse. An unfamiliar type of boat handles differently from the one you practiced on.
+Turn the helm from lock to lock and watch for smoothness and play. Ask whether the boat has any quirks, such as pronounced prop walk or sluggish response in reverse. An unfamiliar type of boat handles differently from the one you practised on.
 
 ## Step 5: Briefing and test run
 
 A good charter company offers a **briefing**. Use it actively: do not only listen, operate the important things yourself, from starting the engine to using the pumps and the radio. Ask about local features, such as shallows, currents or narrow passages near the harbour.
 
-If possible, do a **short test run** in a sheltered area. Try starting off, stopping, reversing and a turn in tight space. That helps you judge the boat's behavior before it counts. For first manoeuvres in harbour, [Docking and Undocking: Harbour Manoeuvres for Beginners](/en/blog/docking-undocking-harbor-maneuvers/) is a good addition. Talking through a man-overboard manoeuvre with your crew also pays off, see [Man Overboard Manoeuvre](/en/blog/man-overboard-maneuver/).
+If possible, do a **short test run** in a sheltered area. Try starting off, stopping, reversing and a turn in tight space. That helps you judge the boat's behaviour before it counts. For first manoeuvres in harbour, [Docking and Undocking: Harbour Manoeuvres for Beginners](/en/blog/docking-undocking-harbor-maneuvers/) is a good addition. Talking through a man-overboard manoeuvre with your crew also pays off, see [Man Overboard Manoeuvre](/en/blog/man-overboard-maneuver/).
 
 ## Step 6: Handover protocol and return
 

@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "sbf-pruefung-anmelden"
 faq:
   - question: "Who administers the SBF exam?"
-    answer: "In Germany, the SBF exams are organized by the Deutscher Segler-Verband (DSV) and the Deutscher Motoryachtverband (DMYV). Both are appointed by the Federal Ministry of Transport (BMV) to administer the recreational boating licence exams; the exams themselves are identical in content."
+    answer: "In Germany, the SBF exams are organised by the Deutscher Segler-Verband (DSV) and the Deutscher Motoryachtverband (DMYV). Both are appointed by the Federal Ministry of Transport (BMV) to administer the recreational boating licence exams; the exams themselves are identical in content."
   - question: "Which documents do I need to register for the SBF exam?"
     answer: "Usually a completed application form from the responsible association (DSV or DMYV), a biometric passport photo, a medical certificate of vision and hearing, and a copy of your valid car driving licence. If you don't submit a driving licence, the examination board may ask for a police clearance certificate (section 7 SpFV). If you are under 18, you also need the consent of your legal guardians."
   - question: "Can I register for the SBF exam without a boating school?"
@@ -38,11 +38,11 @@ howTo:
       text: "Master the theory, practice the manoeuvres and knots."
 ---
 
-You've studied the theory and practiced the manoeuvres – now all that's left is registering for the exam. This often raises questions: Who do I register with? Which documents do I need? And what does it cost? This article walks you step by step through registering for the [Sportbootführerschein exam](/en/sbf-exam/).
+You've studied the theory and practised the manoeuvres – now all that's left is registering for the exam. This often raises questions: Who do I register with? Which documents do I need? And what does it cost? This article walks you step by step through registering for the [Sportbootführerschein exam](/en/sbf-exam/).
 
 ## Who Administers the Exam?
 
-In Germany the SBF exams are organized by two appointed associations:
+In Germany the SBF exams are organised by two appointed associations:
 
 - **DSV** – German Sailing Association (Deutscher Segler-Verband)
 - **DMYV** – German Motor Yachting Association (Deutscher Motoryachtverband)

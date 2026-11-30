@@ -23,13 +23,13 @@ A car steers with its front wheels, brakes reliably on a dry road and stays exac
 
 ## Why a boat behaves differently from a car
 
-The key difference: a boat has **no fixed contact with the ground**. It floats in a medium that may itself be moving, while the wind acts on it at the same time. That leads to three principles worth keeping in mind for every maneuver:
+The key difference: a boat has **no fixed contact with the ground**. It floats in a medium that may itself be moving, while the wind acts on it at the same time. That leads to three principles worth keeping in mind for every manoeuvre:
 
 - **Steering needs water flow.** A rudder or a steerable drive only works when water flows past it or the propeller produces thrust.
 - **A boat steers with its stern.** The rudder sits at the back, so the stern is pushed sideways and the bow turns in the desired direction.
 - **A boat has no brakes.** All you have is coasting and reverse thrust. The distance to a standstill is always longer than beginners expect.
 
-These principles apply to a small motorboat on a lake just as much as to a sailing yacht under engine. How strong each effect is varies by boat type, but the basic behavior stays the same.
+These principles apply to a small motorboat on a lake just as much as to a sailing yacht under engine. How strong each effect is varies by boat type, but the basic behaviour stays the same.
 
 ## Understanding rudder angle and rudder effect
 
@@ -37,7 +37,7 @@ These principles apply to a small motorboat on a lake just as much as to a saili
 
 ### Speed through the water is what counts
 
-A rudder blade creates a sideways force because the passing water is deflected by it. The faster the water flows, the stronger the effect. This explains a lot of harbour maneuvering: **at very low speed the boat responds sluggishly**, and when stationary it does not respond at all. What matters is speed **through the water**, not over ground. If you motor slowly against a current, the boat may hardly move over ground yet still steer well.
+A rudder blade creates a sideways force because the passing water is deflected by it. The faster the water flows, the stronger the effect. This explains a lot of harbour manoeuvring: **at very low speed the boat responds sluggishly**, and when stationary it does not respond at all. What matters is speed **through the water**, not over ground. If you motor slowly against a current, the boat may hardly move over ground yet still steer well.
 
 ### Propeller wash as your secret weapon
 

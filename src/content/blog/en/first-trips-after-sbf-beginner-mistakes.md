@@ -89,7 +89,7 @@ A short safety briefing before casting off takes two minutes and is part of good
 
 ## Mistake 6: Rules in your head, but not in the moment
 
-In the exam you know who has to give way. On the water the situation arrives quickly, and you need to recognize it, assess it and act. Many beginners hesitate or rely on the other vessel to give way.
+In the exam you know who has to give way. On the water the situation arrives quickly, and you need to recognise it, assess it and act. Many beginners hesitate or rely on the other vessel to give way.
 
 What helps:
 

@@ -13,14 +13,14 @@ howTo:
   name: "How to Learn Weather for the SBF See Exam"
   description: "Four steps to systematically learn the weather topics covered in the SBF See exam."
   steps:
-    - name: "Memorize the Beaufort thresholds"
-      text: "Memorize the Beaufort thresholds: force 6 for strong wind, force 8 for gale."
+    - name: "Memorise the Beaufort thresholds"
+      text: "Memorise the Beaufort thresholds: force 6 for strong wind, force 8 for gale."
     - name: "Understand highs and lows"
       text: "Understand highs, lows, and isobars – close isobars mean strong wind."
     - name: "Imprint the wind law"
       text: "Imprint the baric wind law and land/sea breeze with a simple sketch."
     - name: "Learn weather signs"
-      text: "Learn weather signs as cause-and-effect pairs, such as falling pressure signaling worsening weather."
+      text: "Learn weather signs as cause-and-effect pairs, such as falling pressure signalling worsening weather."
 faq:
   - question: "At what Beaufort force does a strong-wind warning apply?"
     answer: "A strong-wind warning applies from Beaufort force 6, and a gale warning from force 8. You should know these two thresholds by heart for the SBF See exam."
@@ -32,7 +32,7 @@ faq:
     answer: "A falling barometer indicates dropping air pressure, which points to an approaching low and worsening weather, often with freshening wind."
 ---
 
-Weather is a safety factor at sea – and therefore a fixed part of the [SBF See](/en/sbf-coastal/) theory exam. You don't need to become a meteorologist, but you do need to understand the basics: estimating wind forces, telling a low from a high, and recognizing warning signs. This article explains the key topics concisely.
+Weather is a safety factor at sea – and therefore a fixed part of the [SBF See](/en/sbf-coastal/) theory exam. You don't need to become a meteorologist, but you do need to understand the basics: estimating wind forces, telling a low from a high, and recognising warning signs. This article explains the key topics concisely.
 
 ## The Beaufort Scale
 
@@ -73,7 +73,7 @@ On the coast, the different heating of land and water creates daily wind systems
 
 These thermal winds are most pronounced in calm, settled weather.
 
-## Recognizing Weather Signs
+## Recognising Weather Signs
 
 Even without a forecast you can "read" the weather:
 
@@ -90,7 +90,7 @@ Before every trip, the **marine weather report** is part of your preparation. It
 
 ## How to Learn Weather
 
-1. **Memorize the Beaufort thresholds** (6 = strong wind, 8 = gale).
+1. **Memorise the Beaufort thresholds** (6 = strong wind, 8 = gale).
 2. **Understand highs/lows and isobars** – close isobars = a lot of wind.
 3. **Imprint the baric wind law** and **land/sea breeze** with a simple sketch.
 4. **Learn weather signs** as cause-and-effect pairs (falling pressure means bad weather).

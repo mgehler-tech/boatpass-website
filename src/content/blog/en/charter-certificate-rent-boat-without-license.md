@@ -13,7 +13,7 @@ faq:
   - question: "What is the charter certificate?"
     answer: "The charter certificate, officially the Charterbescheinigung, lets you operate a rented boat on certain designated German inland waters without a Sportbootführerschein. You get a briefing from the rental company instead of weeks of training."
   - question: "What are the requirements for the charter certificate?"
-    answer: "The boat must have fixed sleeping berths, be shorter than 15 meters and no faster than 12 km/h, and carry no more than 12 people. The minimum age is generally 16 years. A theoretical and practical briefing of at least three hours by the rental company is also required."
+    answer: "The boat must have fixed sleeping berths, be shorter than 15 metres and no faster than 12 km/h, and carry no more than 12 people. The minimum age is generally 16 years. A theoretical and practical briefing of at least three hours by the rental company is also required."
   - question: "Which waters is the charter certificate valid on?"
     answer: "It is valid only on expressly approved inland waters, most importantly the Mecklenburg Lake District with the Müritz and the Kleinseenplatte. Parts of Brandenburg also have approved charter areas."
   - question: "Where does the charter certificate reach its limits?"
