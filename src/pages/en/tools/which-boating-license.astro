@@ -58,7 +58,7 @@ const decisionRows = [
   { plan: 'Motorboat over 15 hp · inland + coast', licence: 'SBF Inland + SBF Coastal (combined exam)', radio: 'UBI + SRC/LRC' },
   { plan: 'Motorboat up to 15 hp / 11.03 kW (combustion) or up to 7.5 kW (electric)', licence: 'no SBF legally required*', radio: 'UBI/SRC only if a radio is on board' },
   { plan: 'Sailing boat without (auxiliary) engine', licence: 'no SBF required*', radio: 'SRC only if a marine radio is on board' },
-  { plan: 'Lake Constance (engine from 6 hp or sail area from 12 m²)', licence: 'Bodenseeschifferpatent', radio: 'UBI if a radio is on board' },
+  { plan: 'Lake Constance (engine above 4.4 kW/6 hp or sail area above 12 m²)', licence: 'Bodenseeschifferpatent', radio: 'UBI if a radio is on board' },
 ];
 
 const faqs = [
@@ -68,7 +68,7 @@ const faqs = [
   },
   {
     q: 'Do I need a licence for a boat under 15 hp?',
-    a: 'No. For recreational boats with a combustion engine up to 15 hp (11.03 kW) no official recreational boating licence is required in Germany. For electric drives the limit is lower – the requirement already applies from 7.5 kW (around 10 hp). Exceptions also apply on some waters such as the Rhine and Lake Constance. For rentals, charter companies often still require proof (e.g. a charter certificate).',
+    a: 'No. For recreational boats with a combustion engine up to 15 hp (11.03 kW) no official recreational boating licence is required in Germany. For electric drives the limit is lower – the requirement already applies above 7.5 kW (around 10 hp). The limits apply on all federal inland and coastal waterways, including the Rhine. Lake Constance and one section of the Spree in Berlin have their own rules. For rentals, charter companies often still require proof (e.g. a charter certificate).',
   },
   {
     q: 'Which radio certificate do I need for my boat?',
@@ -76,7 +76,7 @@ const faqs = [
   },
   {
     q: 'Which licence applies on Lake Constance?',
-    a: 'On Lake Constance the Bodenseeschifferpatent applies. It is mandatory for motorboats from 6 hp and for sailing boats from 12 m² of sail area – the rules therefore differ from the rest of the inland area.',
+    a: 'On Lake Constance the Bodenseeschifferpatent applies. It is mandatory for motorboats above 4.4 kW (6 hp) and for sailing boats with more than 12 m² of sail area – the rules therefore differ from the rest of the inland area.',
   },
 ];
 
@@ -167,7 +167,7 @@ const howToSchema = {
             <span class="cfg-guide-num" aria-hidden="true">2</span>
             <div>
               <h3 class="cfg-guide-k">Engine power</h3>
-              <p class="cfg-guide-v">A licence is required above 15 hp for combustion engines and above 7.5 kW for electric drives. Sailing boats without an engine need no SBF.</p>
+              <p class="cfg-guide-v">A licence is required above 15 hp for combustion engines and above 7.5 kW for electric drives. Sailing boats without an engine need no SBF, except on certain waters in Berlin and Brandenburg.</p>
             </div>
           </li>
           <li>
@@ -190,7 +190,7 @@ const howToSchema = {
       </p>
       <PageTable cols={['Your plan', 'Licence', 'Radio certificate']} rows={decisionRows.map((r) => ({ label: r.plan, cells: [r.licence, r.radio] }))} />
       <p class="pg-note pg-note--sm pg-note--after">
-        * In Germany the licence requirement applies from more than 15 hp (11.03 kW) – for electric drives already from 7.5 kW (around 10 hp). A reform aims to unify this limit technology-neutrally at 11.03 kW, but has not yet come into force. Different rules apply on individual waters (Rhine, Lake Constance).
+        * In Germany the licence requirement applies from more than 15 hp (11.03 kW) – for electric drives already above 7.5 kW (around 10 hp). A reform aims to unify this limit technology-neutrally at 11.03 kW, but has not yet come into force. Different rules apply on Lake Constance and one section of the Spree in Berlin. For sailing boats over 6 m² without an engine, the SBF Inland is only mandatory on the Berlin and Brandenburg waters listed in annex 8 of the SpFV (e.g. Wannsee, Müggelsee, Tegeler See).
       </p>
     </section>
 
@@ -500,13 +500,13 @@ const howToSchema = {
         const recs = [];
         const a = answers;
         if (a.revier === 'bodensee') {
-          recs.push({ cat: 'Boating licence', name: 'Bodenseeschifferpatent', href: '/en/licenses/', sub: 'Mandatory licence for Lake Constance (engine from 6 hp / sail from 12 m²). BoatPass module in preparation.', soon: true });
+          recs.push({ cat: 'Boating licence', name: 'Bodenseeschifferpatent', href: '/en/licenses/', sub: 'Mandatory licence for Lake Constance (engine above 4.4 kW / sail above 12 m²). BoatPass module in preparation.', soon: true });
         } else if (a.motor === 'ueber') {
           if (a.revier === 'binnen') recs.push(FS.binnen);
           else if (a.revier === 'see') recs.push(FS.see);
           else if (a.revier === 'beides') { recs.push(FS.binnen); recs.push(FS.see); }
         } else {
-          recs.push({ cat: 'Boating licence', name: 'No mandatory licence', href: '/en/licenses/', sub: 'Below the licence threshold (15 hp for combustion, 7.5 kW for electric) no SBF is required. Exceptions apply on the Rhine/Lake Constance; a charter certificate may be needed for rentals.', info: true });
+          recs.push({ cat: 'Boating licence', name: 'No mandatory licence', href: '/en/licenses/', sub: 'Below the licence threshold (15 hp for combustion, 7.5 kW for electric) no SBF is required. Exceptions apply on Lake Constance, on the Spree in central Berlin and for sailors on certain Berlin waters; a charter certificate may be needed for rentals.', info: true });
         }
         if (a.funk && a.funk !== 'nein') {
           const seeFunk = a.funk === 'weltweit' ? FUNK.lrc : FUNK.src;

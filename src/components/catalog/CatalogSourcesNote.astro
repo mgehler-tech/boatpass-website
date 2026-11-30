@@ -32,11 +32,11 @@ const name = (k: 'binnen' | 'see') => CATALOGS[k].name[lang];
         </>
       ))}
       {de
-        ? `, gültig seit ${CATALOG_VALID_FROM.de}. Herausgeber ist das Bundesministerium für Digitales und Verkehr (BMDV), bekannt gemacht im Verkehrsblatt.`
-        : `, valid since ${CATALOG_VALID_FROM.en}. Issued by the German Federal Ministry for Digital and Transport (BMDV) and published in the Verkehrsblatt.`}
+        ? `, gültig seit ${CATALOG_VALID_FROM.de}. Herausgeber ist das Bundesverkehrsministerium, bekannt gemacht im Verkehrsblatt.`
+        : `, valid since ${CATALOG_VALID_FROM.en}. Issued by the German Federal Ministry of Transport and published in the Verkehrsblatt.`}
     </li>
     <li>
-      {de ? 'Geltende Fassung: Bekanntmachungen des BMDV vom 28.04.2023 zur Änderung der Kataloge ' : 'Current version: BMDV notices of 28 April 2023 amending the catalogues '}
+      {de ? 'Geltende Fassung: Bekanntmachungen des damaligen BMDV (heute BMV) vom 28.04.2023 zur Änderung der Kataloge ' : 'Current version: notices of the then BMDV (now BMV) of 28 April 2023 amending the catalogues '}
       {official.map((k, i) => (
         <>
           {i > 0 && (de ? ' und ' : ' and ')}

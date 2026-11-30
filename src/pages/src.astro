@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: 'SRC oder UBI – welches Funkzeugnis brauche ich?',
-    a: 'Das SRC ist das UKW-Seefunkzeugnis mit DSC für den Küstenbereich (Seegebiet A1), das UBI ist für den UKW-Sprechfunk auf Binnenschifffahrtsstraßen zuständig. Beide sind nicht gegenseitig anrechenbar. Wer auf hoher See außerhalb der UKW-Reichweite funken will, benötigt das umfangreichere LRC.',
+    a: 'Das SRC ist das UKW-Seefunkzeugnis mit DSC für den Küstenbereich (Seegebiet A1), das UBI ist für den UKW-Sprechfunk auf Binnenschifffahrtsstraßen zuständig. Keines ersetzt das andere, die Prüfung zum zweiten Zeugnis ist aber verkürzt: UBI-Inhaber können das SRC durch eine Ergänzungsprüfung erwerben, SRC-Inhaber das UBI. Wer auf hoher See außerhalb der UKW-Reichweite funken will, benötigt das umfangreichere LRC.',
   },
   {
     q: 'Ab welchem Alter kann ich das SRC machen und wie lange ist es gültig?',
@@ -105,11 +105,13 @@ const definedTermSchema = {
 };
 
 const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Betriebsverfahren', desc: 'Gesprächsabwicklung, Prioritäten & Sprechprozeduren', count: 48, icon: 'microphone' },
-  { name: 'DSC-Verfahren', desc: 'Digital Selective Calling, Notfall-DSC & Empfang', count: 38, icon: 'wifi' },
-  { name: 'Not- & Sicherheitsverkehr', desc: 'Mayday, Pan-Pan, Sécurité & Koordination', count: 34, icon: 'shield' },
-  { name: 'Funkvorschriften', desc: 'ITU-Vorschriften, Frequenzen & Zertifizierung', count: 30, icon: 'scale' },
-  { name: 'Gerätekunde & Technik', desc: 'Aufbau, Bedienung & Wartung von UKW-Geräten', count: 30, icon: 'satellite' },
+  { name: 'Mobiler Seefunkdienst & GMDSS', desc: 'Grundlagen, Seegebiete, Zeugnisse & Vorschriften', count: 23, icon: 'scale' },
+  { name: 'Funkeinrichtungen & Seefunkstellen', desc: 'Geräte, Antennen, Stromversorgung & Kennungen', count: 29, icon: 'satellite' },
+  { name: 'Digitaler Selektivruf (DSC)', desc: 'MMSI, DSC-Alarm & Empfang', count: 16, icon: 'wifi' },
+  { name: 'UKW-Sprechfunk', desc: 'Kanäle, Reichweite & Sprechfunkpraxis', count: 16, icon: 'microphone' },
+  { name: 'Betriebsverfahren & Rangfolgen', desc: 'Not-, Dringlichkeits-, Sicherheits- & Routineverkehr', count: 31, icon: 'shield' },
+  { name: 'NAVTEX & Warnnachrichten', desc: 'Nautische und meteorologische Warnnachrichten', count: 9, icon: 'cloud' },
+  { name: 'Suche & Rettung (SAR)', desc: 'SAR, Seenotfunkbake (EPIRB) & SART', count: 56, icon: 'lifebuoy' },
 ];
 ---
 
@@ -243,8 +245,8 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
           <p class="pg-card-sub">UKW-Sprechfunk Binnen</p>
           <ul class="pg-checklist">
             <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Binnenfunk (Flüsse, Kanäle)</li>
-            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />AIS Binnenschifffahrt</li>
-            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />Nicht für Seefunk gültig</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />ATIS-Kennung</li>
+            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />Kein GMDSS, Seefunk nur auf Bundeswasserstraßen der Zonen 1 und 2</li>
           </ul>
         </div>
         <div class="pg-card">
@@ -258,7 +260,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
       </div>
       <p class="pg-note pg-note--after">
-        Für die allermeisten Küstenreviere ist das <strong>SRC</strong> das richtige Zeugnis. Wer auf hoher See funken will, braucht das <a href="/lrc/" class="pg-inline-link">LRC</a>; für Binnengewässer ist das <a href="/ubi/" class="pg-inline-link">UBI</a> zuständig. SRC und UBI sind nicht gegenseitig anrechenbar.
+        Für die allermeisten Küstenreviere ist das <strong>SRC</strong> das richtige Zeugnis. Wer auf hoher See funken will, braucht das <a href="/lrc/" class="pg-inline-link">LRC</a>; für Binnengewässer ist das <a href="/ubi/" class="pg-inline-link">UBI</a> zuständig. SRC und UBI ersetzen sich nicht, für das jeweils zweite Zeugnis reicht aber eine Ergänzungsprüfung.
       </p>
     </section>
 

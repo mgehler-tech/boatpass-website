@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: 'What requirements do I need for the SBF exam?',
-    a: 'For the SBF Inland the minimum age is 16. You register with the responsible examination board (e.g. DMYV). A preparation course is not required – you can prepare entirely on your own.',
+    a: 'For the SBF Inland the minimum age is 16. You register with the responsible examination board of the DMYV or DSV. A preparation course is not required – you can prepare entirely on your own.',
   },
 ];
 
@@ -62,7 +62,7 @@ const howToSchema = {
     {
       "@type": "HowToStep",
       "name": "Register with the examination board",
-      "text": "Register with the responsible examination board (e.g. DMYV). For the SBF Inland the minimum age is 16. A preparation course is not required – you can prepare entirely on your own.",
+      "text": "Register with the responsible examination board of the DMYV or DSV. For the SBF Inland the minimum age is 16. A preparation course is not required – you can prepare entirely on your own.",
     },
     {
       "@type": "HowToStep",
@@ -112,7 +112,7 @@ const howToSchema = {
         { k: 'Theory Coastal', v: '39 questions · 60 min (incl. navigation)' },
         { k: 'Pass mark', v: '5 of 7 basic, 18 of 23 specific (coastal: 7 of 9 navigation)' },
         { k: 'Minimum age', v: '16 years' },
-        { k: 'Registration', v: 'Exam board (DMYV)' },
+        { k: 'Registration', v: 'Exam board (DMYV/DSV)' },
       ]}
     />
 
@@ -131,7 +131,7 @@ const howToSchema = {
     <section class="pg-section">
       <h2 class="pg-h2">Theory and practice – two exam parts</h2>
       <p class="pg-p">
-        The <strong>boating licence exam</strong> consists of two separate parts: a <strong>theory exam</strong> (multiple-choice paper) and a <strong>practical exam</strong> on the water. You have to pass both to receive the licence. The exam is administered by a recognized examination board (e.g. DMYV).
+        The <strong>boating licence exam</strong> consists of two separate parts: a <strong>theory exam</strong> (multiple-choice paper) and a <strong>practical exam</strong> on the water. You have to pass both to receive the licence. The exam is administered by a recognized examination board of the DMYV or DSV.
       </p>
       <p class="pg-p">
         A preparation course is <strong>not required</strong> – you can learn the theory independently with the official question catalogue.
@@ -151,7 +151,7 @@ const howToSchema = {
         </div>
         <div class="pg-card">
           <p class="pg-card-label">SBF Coastal</p>
-          <div class="pg-card-text">39 questions · 60 minutes<br>30 standard questions like Inland<br>+ 9 navigation task questions (at least 7 correct)</div>
+          <div class="pg-card-text">39 questions · 60 minutes<br>7 basic + 23 coastal questions<br>+ 9 navigation task questions (at least 7 correct)</div>
         </div>
       </div>
     </section>
@@ -196,7 +196,7 @@ const howToSchema = {
         </div>
         <div class="pg-card">
           <p class="pg-card-label">Registration</p>
-          <p class="pg-card-text">with the examination board (DMYV)</p>
+          <p class="pg-card-text">with the examination board (DMYV or DSV)</p>
         </div>
         <div class="pg-card">
           <p class="pg-card-label">Course requirement</p>
@@ -218,7 +218,7 @@ const howToSchema = {
       <p class="pg-p">
         To be admitted to the exam, the examination board needs these documents along with the application:
       </p>
-      <div class="pg-cards pg-cards--3">
+      <div class="pg-cards pg-cards--4">
         <div class="pg-card">
           <p class="pg-card-label">ID</p>
           <p class="pg-card-text">Valid ID card or passport</p>
@@ -230,6 +230,10 @@ const howToSchema = {
         <div class="pg-card">
           <p class="pg-card-label">Medical certificate</p>
           <p class="pg-card-text">Official form with eyesight and hearing test, valid for 12 months; under the regulation the doctor sends it directly to the board</p>
+        </div>
+        <div class="pg-card">
+          <p class="pg-card-label">Car driving licence</p>
+          <p class="pg-card-text">Copy of your valid licence; without one, a police clearance certificate if the board asks for it</p>
         </div>
       </div>
       <p class="pg-p pg-p--after">

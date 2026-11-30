@@ -29,7 +29,7 @@ const breadcrumbSchema = {
 const faqs = [
   {
     q: 'Ab wann brauche ich den SBF Binnen?',
-    a: 'Der SBF Binnen ist Pflicht für Sportboote mit mehr als 11,03 kW (15 PS) Antriebsleistung auf Binnenschifffahrtsstraßen. Bei Elektroantrieben greift die Führerscheinpflicht bereits ab 7,5 kW. Eine geplante Reform soll die Grenze technologieneutral auf 11,03 kW vereinheitlichen, ist aber noch nicht in Kraft getreten. Auf einzelnen Revieren wie dem Rhein können strengere regionale Regeln gelten.',
+    a: 'Der SBF Binnen ist Pflicht für Sportboote mit mehr als 11,03 kW (15 PS) Antriebsleistung auf Binnenschifffahrtsstraßen. Bei Elektroantrieben greift die Führerscheinpflicht bereits über 7,5 kW. Eine geplante Reform soll die Grenze technologieneutral auf 11,03 kW vereinheitlichen, ist aber noch nicht in Kraft getreten. Die Grenzen gelten auf allen Binnenschifffahrtsstraßen, auch auf dem Rhein (§ 5 SpFV).',
   },
   {
     q: 'Wie läuft die SBF-Binnen-Theorieprüfung ab?',
@@ -108,7 +108,7 @@ const courseSchema = {
 // Direktvergleich Binnen vs. See als Entscheidungshilfe
 const compare = [
   { label: 'Revier', binnen: 'Flüsse, Kanäle & Binnenseen', see: 'Küstengewässer Nord- & Ostsee' },
-  { label: 'Pflicht ab', binnen: '11,03 kW (15 PS)', see: '11,03 kW (15 PS)' },
+  { label: 'Pflicht', binnen: 'über 11,03 kW (15 PS)', see: 'über 11,03 kW (15 PS)' },
   { label: 'Bootslänge', binnen: 'unter Motor max. 20 m', see: 'keine Begrenzung' },
   { label: 'Theorieprüfung', binnen: '30 Fragen · 45 Min', see: '30 Fragen + Navigation · 60 Min' },
   { label: 'Navigationsaufgabe', binnen: '–', see: 'ja (Kartenaufgabe)' },
@@ -118,11 +118,11 @@ const compare = [
 
 const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
   { name: 'Schifffahrtsrecht', desc: 'Vorfahrtregeln, Lichterführung & Wasserstraßenordnung', count: 124, icon: 'scale' },
-  { name: 'Navigation', desc: 'Karten, Kurse, Positionen & Peilungen', count: 52, icon: 'compass' },
+  { name: 'Navigation', desc: 'Fahrregeln, Fahrwasser, Lichter & Betonnung', count: 52, icon: 'compass' },
   { name: 'Sicherheit', desc: 'Rettungsausrüstung, Notsignale & Sicherheitsverhalten', count: 39, icon: 'shield' },
   { name: 'Signale & Zeichen', desc: 'Schallzeichen, Sichtzeichen & Flaggen', count: 28, icon: 'bell' },
-  { name: 'Wetterkunde', desc: 'Wind, Wetter & Vorhersage', count: 6, icon: 'cloud' },
-  { name: 'Allgemein', desc: 'Allgemeine Grundlagen & Seemannschaft', count: 4, icon: 'document' },
+  { name: 'Wetterkunde', desc: 'Wind, Wetter & Vorhersage', count: 5, icon: 'cloud' },
+  { name: 'Allgemein & Seemannschaft', desc: 'Grundlagen & Verhalten an Bord', count: 5, icon: 'document' },
   { name: 'Segeln', desc: 'Segelspezifische Fragen für den Geltungsbereich Segeln', count: 47, icon: 'sailboat' },
 ];
 ---
@@ -178,10 +178,10 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Was ist der SBF Binnen?</h2>
       <p class="pg-p">
-        Der <strong>Sportbootführerschein Binnen (SBF Binnen)</strong> ist die amtliche Fahrerlaubnis für Motorboote auf deutschen Binnenschifffahrtsstraßen – Flüsse, Kanäle und Binnenseen. Er ist Pflicht für Boote mit mehr als <strong>11,03 kW (15 PS) Motorleistung</strong>. Für Elektromotoren gilt bisher eine Grenze von 7,5 kW – eine geplante Reform soll die Schwelle technologieneutral auf einheitlich 11,03 kW anheben, ist aber noch nicht in Kraft getreten. Auf einigen Revieren (z. B. dem Rhein) gelten strengere regionale Grenzen. Wo genau die Grenze verläuft und wann du <a href="/blog/boot-fahren-ohne-fuehrerschein-15-ps/" class="pg-inline-link">ganz ohne Führerschein fahren darfst</a>, erklären wir im Detail.
+        Der <strong>Sportbootführerschein Binnen (SBF Binnen)</strong> ist die amtliche Fahrerlaubnis für Motorboote auf deutschen Binnenschifffahrtsstraßen – Flüsse, Kanäle und Binnenseen. Er ist Pflicht für Boote mit mehr als <strong>11,03 kW (15 PS) Motorleistung</strong>. Für Elektromotoren gilt bisher eine Grenze von 7,5 kW – eine geplante Reform soll die Schwelle technologieneutral auf einheitlich 11,03 kW anheben, ist aber noch nicht in Kraft getreten. Die Grenzen gelten auf allen Binnenschifffahrtsstraßen, auch auf dem Rhein. Wo genau die Grenze verläuft und wann du <a href="/blog/boot-fahren-ohne-fuehrerschein-15-ps/" class="pg-inline-link">ganz ohne Führerschein fahren darfst</a>, erklären wir im Detail.
       </p>
       <p class="pg-p">
-        Das Mindestalter beträgt 16 Jahre. Der Schein wird vom DMYV abgenommen und ist unbegrenzt gültig.
+        Das Mindestalter beträgt 16 Jahre. Die Prüfung nehmen DMYV und DSV ab, der Schein ist unbegrenzt gültig.
       </p>
     </section>
 
@@ -215,7 +215,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Ablauf: von der Anmeldung bis zur Praxis</h2>
       <p class="pg-p">
-        Du meldest dich bei einem anerkannten Prüfungsausschuss (z. B. DMYV) an. Zuerst legst du die Theorieprüfung ab, danach folgt die <strong>praktische Prüfung</strong> auf dem Wasser.
+        Du meldest dich bei einem anerkannten Prüfungsausschuss von DMYV oder DSV an. Zuerst legst du die Theorieprüfung ab, danach folgt die <strong>praktische Prüfung</strong> auf dem Wasser.
       </p>
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
@@ -273,11 +273,11 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
         <div class="pg-card">
           <p class="pg-card-title">Voraussetzungen</p>
-          <p class="pg-card-text">Mindestalter 16 Jahre. Der Schein wird vom DMYV abgenommen und gilt unbegrenzt.</p>
+          <p class="pg-card-text">Mindestalter 16 Jahre. Die Prüfung nehmen DMYV und DSV ab, der Schein gilt unbegrenzt.</p>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">Regionale Grenzen</p>
-          <p class="pg-card-text">Auf dem Bodensee gilt eigenes Recht mit niedrigerer Grenze, und einzelne Zonen wie ein Abschnitt der Spree in Berlin verlangen immer einen Schein – vorher prüfen.</p>
+          <p class="pg-card-text">Auf dem Bodensee gilt eigenes Recht mit niedrigerer Grenze, und auf der Spree in Berlin-Mitte brauchst du auch unter 11,04 kW einen Schein und mindestens 3,69 kW – vorher prüfen.</p>
         </div>
       </div>
     </section>
@@ -306,7 +306,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         Der offizielle Fragenkatalog umfasst {categories.reduce((s, c) => s + c.count, 0)} Fragen in {categories.length} Themengebieten – übe gezielt nach Schwachstellen.
       </p>
       <p class="pg-note pg-note--sm">
-        Quelle: amtlicher Fragenkatalog (DSV/DMYV) auf <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
+        Quelle: amtlicher Fragenkatalog des Bundesverkehrsministeriums auf <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
       </p>
       <div class="pg-rows">
         {categories.map(c => (

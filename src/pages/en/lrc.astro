@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: 'What does the LRC cost?',
-    a: 'The official exam fee for the LRC varies by association and federal state and is around €188–207. An optional preparation course costs an additional €300–500 but is not mandatory. These fees are independent of the BoatPass LRC learning module (one-time ' + priceText('lrc', 'en') + ').',
+    a: 'The official exam fee for the LRC is €187.48. If you already hold the SRC, you pay €138.63. The fees are the same throughout Germany. An optional preparation course costs an additional €300–500 but is not mandatory. These fees are independent of the BoatPass LRC learning module (one-time ' + priceText('lrc', 'en') + ').',
   },
   {
     q: 'From what age can I take the LRC?',
@@ -105,12 +105,12 @@ const definedTermSchema = {
 };
 
 const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'VHF & operating procedures', desc: 'Marine radio, DSC, speaking procedures & GMDSS overview', count: 19, icon: 'microphone' },
-  { name: 'MF & HF', desc: 'MF/HF radio, NAVTEX & transmission procedures', count: 15, icon: 'wifi' },
-  { name: 'Satellite radio', desc: 'GMDSS satellite, Inmarsat, EPIRB & SART', count: 13, icon: 'satellite' },
-  { name: 'Distress & safety traffic', desc: 'Mayday, distress DSC & SAR coordination', count: 11, icon: 'shield' },
-  { name: 'Radio regulations', desc: 'ITU Radio Regulations, sea areas A1–A4 & certification', count: 10, icon: 'scale' },
-  { name: 'English & phonetics', desc: 'Distress English, phonetic alphabet & distress calls', count: 8, icon: 'document' },
+  { name: 'Maritime service, satellites & GMDSS', desc: 'Basics, sea areas & satellite services', count: 14, icon: 'scale' },
+  { name: 'Radio equipment & ship stations', desc: 'Certificates & what they entitle you to', count: 4, icon: 'search' },
+  { name: 'Digital Selective Calling (DSC)', desc: 'DSC on MF and HF', count: 6, icon: 'bell' },
+  { name: 'MF/HF radiotelephony', desc: 'MF/HF radiotelephony & radio propagation', count: 16, icon: 'wifi' },
+  { name: 'Operating procedures', desc: 'Distress, urgency and safety traffic', count: 10, icon: 'microphone' },
+  { name: 'Inmarsat', desc: 'Satellite systems, distress alerts & traffic handling', count: 26, icon: 'satellite' },
 ];
 
 ---
@@ -144,7 +144,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Question catalogue', v: '76 questions' },
         { k: 'Theory', v: '20 min, pass from 11 correct' },
         { k: 'Practical', v: 'Operating GMDSS equipment' },
-        { k: 'Exam fee', v: 'approx. €188–207' },
+        { k: 'Exam fee', v: '€187.48' },
         { k: 'Minimum age', v: '18 years (application)' },
       ]}
     />
@@ -179,7 +179,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <h2 class="pg-h2">How BoatPass helps with the LRC</h2>
       <div class="pg-rows">
         {([
-          { icon: 'book', title: 'Complete LRC question catalogue', desc: 'All official LRC questions – including the SRC part and the LRC extension – always up to date.' },
+          { icon: 'book', title: 'Complete LRC question catalogue', desc: 'All 76 official LRC questions, always up to date. You practise the SRC catalogue in the SRC module.' },
           { icon: 'target', title: 'Exam simulation', desc: 'Practice under real conditions: written theory exam with a passing threshold and time pressure.' },
           { icon: 'refresh', title: 'Mistake training', desc: 'Only practice your weak spots – no time lost on content you\'ve already learned.' },
           { icon: 'chart', title: 'Progress by category', desc: 'See which LRC topics you have a firm grasp of and where there are still gaps.' },
@@ -283,7 +283,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
             <p class="pg-fee-label">Admission, exam & issuance</p>
             <p class="pg-fee-desc">Official fee via DSV / DMYV (theory + practice + certificate)</p>
           </div>
-          <p class="pg-fee-price h-num">approx. €188</p>
+          <p class="pg-fee-price h-num">€187.48</p>
         </div>
         <div class="pg-fee">
           <div>
@@ -294,7 +294,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
       </div>
       <p class="pg-note pg-note--sm pg-note--after">
-        The exact exam fee varies by association and federal state (approx. €188–207). A preparation course is not required – you can also learn the theory independently with the official question catalogue. These official fees are independent of the BoatPass LRC learning module (one-time {priceText('lrc', 'en')}).
+        If you already hold the SRC, you pay €138.63. The fees are the same throughout Germany. A preparation course is not required – you can also learn the theory independently with the official question catalogue. These official fees are independent of the BoatPass LRC learning module (one-time {priceText('lrc', 'en')}).
       </p>
     </section>
 

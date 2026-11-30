@@ -37,9 +37,9 @@ function licenceDescription(variant: 'coastal' | 'inland' | 'both', name: string
     return `For the coastal waters around ${name} you need the Sportbootführerschein See (SBF Coastal). It covers the maritime waterways of the North Sea and the Baltic Sea.`;
   }
   if (variant === 'inland') {
-    return `For the inland waters around ${name} you need the Sportbootführerschein Binnen (SBF Inland) for boats above 15 HP. It is valid on rivers, canals and lakes throughout Germany.`;
+    return `For the inland waters around ${name} you need the Sportbootführerschein Binnen (SBF Inland) for boats above 15 HP. It is valid on federal inland waterways; on state waters and many lakes, state law applies.`;
   }
-  return `${name} gives you access to both inland and coastal waters. For rivers and lakes you need the SBF Inland, for the coast the SBF Coastal. Many boat schools offer a combined course for both licences.`;
+  return `${name} gives you access to both inland and coastal waters. For inland waterways you need the SBF Inland, for coastal waterways the SBF Coastal. Many boat schools offer a combined course for both licences.`;
 }
 
 // Sidebar facts, taken verbatim from the city data (spec round 3, 3.3).
@@ -105,7 +105,7 @@ const faqSchema = city.faq.length > 0 ? {
     <section class="pg-section">
       <h2 class="pg-h2">Waterways in {city.name}</h2>
       <p class="pg-p">
-        {city.waterways.en} – {licenceDescription(city.variant, city.name)}
+        {city.waterways.en}. {city.licenceNote?.en ?? licenceDescription(city.variant, city.name)}
       </p>
       <div class="pg-cards pg-cards--2">
         <div class="pg-card">
@@ -129,7 +129,7 @@ const faqSchema = city.faq.length > 0 ? {
       <h2 class="pg-h2">Boat Schools in {city.name}</h2>
       <p class="pg-p">
         {city.schools.length > 0
-          ? `Here are ${city.schools.length} boat schools in ${city.name} that offer boat licence training.`
+          ? `${city.schools.length === 1 ? 'Here is one boat school' : `Here are ${city.schools.length} boat schools`} in ${city.name} that ${city.schools.length === 1 ? 'offers' : 'offer'} boat licence training.`
           : `There are several boat schools in ${city.name} that prepare you for the boat licence exam.`}
       </p>
 

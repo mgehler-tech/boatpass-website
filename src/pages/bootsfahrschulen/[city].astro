@@ -58,9 +58,9 @@ function licenceDescription(variant: 'coastal' | 'inland' | 'both', name: string
     return `Für die Küstengewässer rund um ${name} brauchst du den Sportbootführerschein See (SBF See). Er berechtigt zur Fahrt auf den Seeschifffahrtsstraßen von Nord- und Ostsee.`;
   }
   if (variant === 'inland') {
-    return `Für die Binnengewässer rund um ${name} brauchst du den Sportbootführerschein Binnen (SBF Binnen) ab 15 PS. Er gilt auf Flüssen, Kanälen und Seen in ganz Deutschland.`;
+    return `Für die Binnengewässer rund um ${name} brauchst du den Sportbootführerschein Binnen (SBF Binnen) bei mehr als 15 PS. Er gilt auf den Binnenschifffahrtsstraßen des Bundes; auf Landesgewässern und vielen Seen gilt Landesrecht.`;
   }
-  return `In ${name} sind sowohl Binnengewässer als auch Küstengewässer erreichbar. Für Flüsse und Seen brauchst du den SBF Binnen, für die Küste den SBF See. Viele Fahrschulen bieten die Kombination beider Scheine an.`;
+  return `In ${name} sind sowohl Binnengewässer als auch Küstengewässer erreichbar. Für Binnenschifffahrtsstraßen brauchst du den SBF Binnen, für Seeschifffahrtsstraßen den SBF See. Viele Fahrschulen bieten die Kombination beider Scheine an.`;
 }
 
 function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; label: string }[] {
@@ -107,7 +107,7 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
     <section class="pg-section">
       <h2 class="pg-h2">Gewässer in {city.name}</h2>
       <p class="pg-p">
-        {city.waterways.de} – {licenceDescription(city.variant, city.name)}
+        {city.waterways.de}. {city.licenceNote?.de ?? licenceDescription(city.variant, city.name)}
       </p>
       <div class="pg-cards pg-cards--2">
         <div class="pg-card">
@@ -131,7 +131,7 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
       <h2 class="pg-h2">Bootsfahrschulen in {city.name}</h2>
       <p class="pg-p">
         {city.schools.length > 0
-          ? `Hier findest du ${city.schools.length} Bootsfahrschulen in ${city.name}, die auf den Sportbootführerschein vorbereiten.`
+          ? `Hier findest du ${city.schools.length === 1 ? 'eine Bootsfahrschule' : `${city.schools.length} Bootsfahrschulen`} in ${city.name}, die auf den Sportbootführerschein ${city.schools.length === 1 ? 'vorbereitet' : 'vorbereiten'}.`
           : `In ${city.name} gibt es mehrere Bootsfahrschulen, die auf den Sportbootführerschein vorbereiten.`}
       </p>
 

@@ -2,7 +2,7 @@
  * Amtliche Fragenkataloge je Lizenz – eine Quelle für die Lizenzseiten
  * (CatalogSources).
  *
- * Lizenz-Namen, Stände und Links sind amtlich verifiziert (Stand Oktober 2026).
+ * Lizenz-Namen, Stände und Links sind amtlich verifiziert (Stand November 2026).
  * Verlinkt sind die kanonischen ELWIS-Seiten bzw. für den UBI die Seite der
  * ausgebenden Stelle (ABVT der WSV), die stets die gültige Fassung zeigen.
  * Die Texte (Katalog-Bezeichnung, "gültig seit") kommen aus i18n/catalogSources.
@@ -32,12 +32,15 @@ export function catalogRows(lang: Lang): CatalogRow[] {
 }
 
 /**
- * "Stand dieser Übersicht" – wird beim Build aus dem aktuellen Datum gesetzt,
- * so ist die Angabe bei jedem Deploy ehrlich aktuell.
+ * "Stand dieser Übersicht" – Datum der letzten Prüfung an den amtlichen Quellen.
+ * Bewusst fest eingetragen: ein Build-Datum würde eine Prüfung vortäuschen, die
+ * nicht stattgefunden hat. Bei jeder neuen Prüfung hier aktualisieren.
  */
-export function catalogPageStand(lang: Lang, now = new Date()): string {
+export const CATALOGS_CHECKED = new Date(2026, 10, 30);
+
+export function catalogPageStand(lang: Lang, checked = CATALOGS_CHECKED): string {
   const months = lang === 'de'
     ? ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
     : ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-  return `${months[now.getMonth()]} ${now.getFullYear()}`;
+  return `${months[checked.getMonth()]} ${checked.getFullYear()}`;
 }

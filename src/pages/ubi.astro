@@ -61,7 +61,7 @@ const courseSchema = {
 const faqs = [
   {
     q: 'Wie viele Fragen hat die UBI-Prüfung und wie viele muss ich richtig haben?',
-    a: 'Die theoretische UBI-Prüfung besteht aus einem Bogen mit 22 Multiple-Choice-Fragen, den du in 60 Minuten beantwortest – bestanden ab 17 richtigen Antworten. Dazu kommt ein praktischer Teil mit Pflichtaufgaben wie ATIS-Einstellung, Gerätekunde sowie Not-, Dringlichkeits- und Sicherheitsmeldungen. BoatPass trainiert den vollständigen amtlichen Fragenkatalog mit 130 Fragen.',
+    a: 'Die theoretische UBI-Prüfung besteht aus einem Bogen mit 22 Multiple-Choice-Fragen, den du in 60 Minuten beantwortest – bestanden ab 17 richtigen Antworten. Dazu kommt ein praktischer Teil aus Textaufnahme, Textabgabe und Bedienung des Geräts mit Fallbeispielen. BoatPass trainiert den vollständigen amtlichen Fragenkatalog mit 130 Fragen.',
   },
   {
     q: 'Was kostet das UBI?',
@@ -77,7 +77,7 @@ const faqs = [
   },
   {
     q: 'UBI oder SRC – welches Funkzeugnis brauche ich?',
-    a: 'Das UBI ist für den UKW-Sprechfunk auf Binnenschifffahrtsstraßen zuständig, das SRC für den UKW-Seefunk im Küstenbereich. Beide sind nicht gegenseitig anrechenbar. Wer bereits ein Seefunkzeugnis (SRC oder LRC) besitzt, dem werden die theoretische und praktische UBI-Prüfung jedoch verkürzt.',
+    a: 'Das UBI ist für den UKW-Sprechfunk auf Binnenschifffahrtsstraßen zuständig, das SRC für den UKW-Seefunk im Küstenbereich. Keines ersetzt das andere, die Prüfung zum zweiten Zeugnis ist aber verkürzt: Mit SRC oder LRC legst du fürs UBI nur eine Ergänzungsprüfung ab (10 Fragen in 30 Minuten, bestanden ab 8 Punkten), und auch UBI-Inhaber können das SRC durch eine Ergänzungsprüfung erwerben.',
   },
 ];
 
@@ -104,11 +104,11 @@ const definedTermSchema = {
 };
 
 const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Verkehrskreise', desc: 'Kanal- und Revierfunk, Streckenfunk auf Binnenwasserstraßen', count: 30, icon: 'wifi' },
-  { name: 'Betriebsverfahren', desc: 'Gesprächsabwicklung, Prioritäten & Sprechprozeduren', count: 29, icon: 'microphone' },
-  { name: 'ATIS & Technik', desc: 'Automatische Senderidentifizierung und Gerätekunde', count: 25, icon: 'satellite' },
-  { name: 'Notruf & Sicherheit', desc: 'Notrufe, Dringlichkeits- und Sicherheitsverkehr', count: 24, icon: 'shield' },
-  { name: 'Funk & Regelwerk', desc: 'Frequenzen, Lizenzrecht & Funkvorschriften', count: 22, icon: 'scale' },
+  { name: 'Binnenschifffahrtsfunk', desc: 'Grundlagen, Zeugnisse, Zuständigkeiten & Vorschriften', count: 24, icon: 'scale' },
+  { name: 'Funkeinrichtungen & Schiffsfunkstellen', desc: 'Geräte, ATIS, Sendeleistung & Bedienung', count: 30, icon: 'satellite' },
+  { name: 'Verkehrskreise', desc: 'Schiff–Schiff, Nautische Information, Schiff–Hafenbehörde & Funkverkehr an Bord', count: 25, icon: 'wifi' },
+  { name: 'Sprechfunk', desc: 'Gesprächsabwicklung, Kanäle & Sprechprozeduren', count: 29, icon: 'microphone' },
+  { name: 'Betriebsverfahren & Rangfolgen', desc: 'Not-, Dringlichkeits- und Sicherheitsverkehr', count: 22, icon: 'shield' },
 ];
 ---
 
@@ -140,7 +140,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       items={[
         { k: 'Fragenkatalog', v: '130 Fragen' },
         { k: 'Theorie', v: '60 Min, bestanden ab 17 richtig' },
-        { k: 'Prüfungsform', v: 'Schriftlich + praktisch (DSV)' },
+        { k: 'Prüfungsform', v: 'Schriftlich + praktisch (DMYV/DSV)' },
         { k: 'Prüfungsgebühr', v: '108,71 €' },
         { k: 'Mindestalter', v: '15 Jahre' },
       ]}
@@ -155,7 +155,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <div class="pg-answer">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
-          Das UBI (UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk) berechtigt zum Bedienen von UKW-Funkanlagen auf Binnenschifffahrtsstraßen. Die Prüfung besteht aus einem theoretischen Teil mit <strong>22 Multiple-Choice-Fragen in 60 Minuten</strong> – bestanden <strong>ab 17 richtigen Antworten</strong> – und einem praktischen Teil mit Pflichtaufgaben (ATIS-Einstellung, Gerätekunde sowie Not-, Dringlichkeits- und Sicherheitsmeldungen). Mindestalter: 15 Jahre. BoatPass trainiert den vollständigen amtlichen Fragenkatalog (130 Fragen) mit Prüfungssimulation und Fehlertraining.
+          Das UBI (UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk) berechtigt zum Bedienen von UKW-Funkanlagen auf Binnenschifffahrtsstraßen. Die Prüfung besteht aus einem theoretischen Teil mit <strong>22 Multiple-Choice-Fragen in 60 Minuten</strong> – bestanden <strong>ab 17 richtigen Antworten</strong> – und einem praktischen Teil mit Pflichtaufgaben (Textaufnahme, Textabgabe und Gerätebedienung mit Fallbeispielen). Mindestalter: 15 Jahre. BoatPass trainiert den vollständigen amtlichen Fragenkatalog (130 Fragen) mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
     </section>
@@ -164,7 +164,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Was ist das UBI?</h2>
       <p class="pg-p">
-        Das <strong>UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk (UBI)</strong> ist die amtliche bzw. amtlich anerkannte Erlaubnis zum Bedienen und Beaufsichtigen einer Schiffsfunkstelle auf Binnenschifffahrtsstraßen. Die Prüfung wird von den Prüfungsausschüssen des Deutschen Segler-Verbands (DSV) abgenommen. Mindestalter: 15 Jahre.
+        Das <strong>UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk (UBI)</strong> ist die amtliche bzw. amtlich anerkannte Erlaubnis zum Bedienen und Beaufsichtigen einer Schiffsfunkstelle auf Binnenschifffahrtsstraßen. Die Prüfung nehmen die Prüfungsausschüsse des Deutschen Motoryachtverbands (DMYV) und des Deutschen Segler-Verbands (DSV) ab. Mindestalter: 15 Jahre.
       </p>
       <p class="pg-p">
         Das UBI ist <strong>unabhängig vom SBF Binnen</strong> – du kannst es separat erwerben. In der Praxis empfiehlt sich jedoch die gemeinsame Vorbereitung, da viele Binnenschiffer beide Zeugnisse benötigen.
@@ -225,7 +225,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <h2 class="pg-h2">UBI-Prüfung: Aufbau & Inhalte</h2>
       <div class="pg-kvs">
         <div class="pg-kv"><p class="pg-kv-k">Theorie</p><p class="pg-kv-v">Multiple Choice, Revier- & Betriebskunde</p></div>
-        <div class="pg-kv"><p class="pg-kv-k">Praxis</p><p class="pg-kv-v">Sprechübungen, Notrufe & Verfahren</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Praxis</p><p class="pg-kv-v">Textaufnahme, Textabgabe & Gerätebedienung</p></div>
       </div>
       <div class="pg-card pg-card--soft">
         <p class="pg-note">
@@ -235,7 +235,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <div class="pg-card pg-card--note pg-card--hint">
         <span class="pg-row-icon pg-row-icon--hint"><Icon name="lightbulb" size={20} strokeWidth={1.75} /></span>
         <p class="pg-note">
-          <strong>Schon ein Seefunkzeugnis?</strong> Für Inhaber des <a href="/src/" class="pg-inline-link">SRC</a> oder <a href="/lrc/" class="pg-inline-link">LRC</a> sind die theoretische und die praktische UBI-Prüfung verkürzt – beide Prüfungen sind ggf. sogar an einem Tag möglich.
+          <strong>Schon ein Seefunkzeugnis?</strong> Für Inhaber des <a href="/src/" class="pg-inline-link">SRC</a> oder <a href="/lrc/" class="pg-inline-link">LRC</a> sind die theoretische und die praktische UBI-Prüfung verkürzt (Theorie: 10 Fragen in 30 Minuten) – beide Prüfungen sind ggf. sogar an einem Tag möglich.
         </p>
       </div>
     </section>
