@@ -71,6 +71,13 @@ Neue Tags nur, wenn wirklich nötig und konsistent in beiden Sprachen.
   nicht als Aufzählung oder Trenner. Stattdessen kurzen Bindestrich „–" oder Komma/Punkt verwenden.
 - **Schreibweisen:** Die App heißt „BoatPass" (großes P). Englisch britisch: licence, catalogue,
   harbour, manoeuvre (Slugs bleiben, wie sie sind). Preise „9,99 €" bzw. „€9.99".
+- **Amtliche Zeichnungen:** Geht es um Tonnen, Tafeln, Lichter, Signalkörper oder Flaggen, gehört
+  die Zeichnung aus `src/assets/catalog/` dazu. Bild und kursiver Bildtext stehen in einem Absatz,
+  der Build macht daraus eine Abbildung:
+  `![Motiv beschreiben](../../../assets/catalog/see/194.webp)` und in der nächsten Zeile
+  `*Bedeutung in einem Satz. [Amtliche Frage 194](/sbf-see-pruefungsfragen/…/#frage-194)*`.
+  Den Alternativtext aus `src/data/figure-alts.ts` übernehmen.
+- **Preise der App** nie schätzen, sondern aus `src/data/stores.ts` nehmen.
 - **Keine Zeichen als Icons** (→ ✓ ✗ ★). Pfeile nur in Formeln (MgK → rwK) und Menüpfaden.
 - **Anschaulich statt Aufzählung:** Skalen, Lichter, Signale und Knoten als Baustein zeigen. Vorlagen
   stehen in `wetterkunde-beaufort.md`, `lichterfuehrung-*.md`, `schallsignale-*.md` und

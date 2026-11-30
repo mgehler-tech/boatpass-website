@@ -342,7 +342,7 @@ const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
     .hj-shot-phone { --pw: 204px; margin-inline: auto; }
     /* Nur der gezeigte Screen steht im Layout: Die anderen laden erst beim
        Antippen (Audit 3, E2) und stehen nicht im Zugänglichkeitsbaum (X11). */
-    .hj-inline { display: none; opacity: 1; }
+    .hj-shot .hj-inline { display: none; opacity: 1; }
     .hj-step:not([data-picked]) .hj-inline.is-mobile,
     .hj-step[data-picked] .hj-inline.is-active { display: block; }
     .hj-try { display: grid; gap: 0; margin: 16px 0 0; font-size: var(--h-t4); color: var(--h-muted); }
