@@ -34,9 +34,9 @@ const licences: { name: string; text: string; href: string; questions: string; p
   },
 ];
 const radio = [
-  { href: de ? '/ubi/' : '/en/ubi/', name: 'UBI', text: de ? 'Binnenfunk auf Flüssen, Kanälen und Seen' : 'Inland radio on rivers, canals and lakes', extra: `${p.catalog3Questions} ${q}`, product: 'ubi' as ProductKey },
-  { href: de ? '/src/' : '/en/src/', name: 'SRC', text: de ? 'Seefunk an der Küste, mit DSC' : 'Marine radio on the coast, with DSC', extra: `${p.srcQuestions} ${q}`, product: 'src' as ProductKey },
-  { href: de ? '/lrc/' : '/en/lrc/', name: 'LRC', text: de ? 'Seefunk weltweit, Kurzwelle und Satellit' : 'Marine radio worldwide, HF and satellite', extra: `${p.lrcQuestions} ${q}`, product: 'lrc' as ProductKey },
+  { href: de ? '/ubi/' : '/en/ubi/', name: 'UBI', text: de ? 'Binnenfunk auf Flüssen, Kanälen und Seen' : 'Inland radio on rivers, canals and lakes', long: de ? 'UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk' : 'VHF radio certificate for inland waterways', extra: `${p.catalog3Questions} ${q}`, product: 'ubi' as ProductKey },
+  { href: de ? '/src/' : '/en/src/', name: 'SRC', text: de ? 'Seefunk an der Küste, mit DSC' : 'Marine radio on the coast, with DSC', long: de ? 'Beschränkt gültiges Funkbetriebszeugnis' : 'Short Range Certificate', extra: `${p.srcQuestions} ${q}`, product: 'src' as ProductKey },
+  { href: de ? '/lrc/' : '/en/lrc/', name: 'LRC', text: de ? 'Seefunk weltweit, Kurzwelle und Satellit' : 'Marine radio worldwide, HF and satellite', long: de ? 'Allgemeines Funkbetriebszeugnis' : 'Long Range Certificate', extra: `${p.lrcQuestions} ${q}`, product: 'lrc' as ProductKey },
 ];
 ---
 

@@ -130,7 +130,8 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: var(--h-stbd);
+  /* Blau, nicht grün: Der Balken zeigt, wie weit man ist, nicht wie gut (Audit 2, G5). */
+  background: var(--h-blue);
   transform: scaleX(var(--cq-done, 0));
   transform-origin: left center;
   transition: transform 0.25s var(--h-ease);
@@ -202,7 +203,7 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
   align-items: flex-start;
   gap: 12px;
   padding: 10px 12px;
-  border: 1px solid var(--h-line);
+  border: 1px solid var(--h-line-field);
   border-radius: var(--h-r-sm);
   font-size: var(--h-t3);
   line-height: 1.5;
@@ -244,25 +245,36 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
    Reiner Layout-Feinschliff – Farben und Font-Weights des Corporate Designs
    bleiben unverändert. */
 @media (max-width: 479px) {
-  .cq-a { flex-wrap: wrap; }
+  .cq-a, .cq-pick { flex-wrap: wrap; }
   .cq-a-text { flex-basis: calc(100% - 38px); }
-  .cq-tag { align-self: flex-start; margin-left: 38px; }
+  .cq-a, .cq-pick { row-gap: 2px; }
+  .cq-tag { align-self: flex-start; margin-left: 38px; padding-inline: 0; }
 }
 .cq-x { margin: 16px 0 0; padding: 14px 0 0; border-top: 1px solid var(--h-line); }
 .cq-x-label { margin: 0 0 4px; font: 500 var(--h-t2)/1.4 var(--h-sans); color: var(--h-muted); }
 .cq-x-text { margin: 0; font-size: var(--h-t3); line-height: 1.6; color: var(--h-text); }
 
 /* Selbsttest: richtige Antwort und Erklärung verdeckt, bis eine Antwort gewählt ist. */
-.cq-btn {
-  all: unset;
+.cq-list[data-mode='test'] .cq-a { padding: 0; }
+.cq-pick {
   display: flex;
+  flex: 1;
   align-items: flex-start;
   gap: 12px;
-  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: var(--h-r-sm);
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
   cursor: pointer;
 }
-.cq-btn:focus-visible { outline: 2px solid var(--h-blue); outline-offset: 4px; border-radius: var(--h-r-xs); }
-.cq-list[data-mode='test'] .cq:not([data-answered]) .cq-a.is-correct { border-color: var(--h-line); background: none; color: var(--h-text); }
+.cq-pick[aria-disabled='true'] { cursor: default; }
+.cq-pick:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 1px; }
+.cq-tag--mine { color: var(--h-port-ink); }
+.cq-list[data-mode='test'] .cq:not([data-answered]) .cq-a.is-correct { border-color: var(--h-line-field); background: none; color: var(--h-text); }
 .cq-list[data-mode='test'] .cq:not([data-answered]) .cq-a.is-correct .cq-key { border-color: var(--h-line); background: none; color: var(--h-muted); }
 .cq-list[data-mode='test'] .cq:not([data-answered]) .cq-tag,
 .cq-list[data-mode='test'] .cq:not([data-answered]) .cq-x { display: none; }
@@ -301,10 +313,11 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
   min-height: 44px;
   min-width: 220px;
   padding: 8px 12px;
-  border: 1px solid var(--h-line);
+  border: 1px solid var(--h-line-field);
   border-radius: var(--h-r-sm);
   background: var(--h-card);
-  font: 500 var(--h-t3)/1.3 var(--h-sans);
+  /* 16 px: Darunter vergrößert das iPhone die Seite beim Antippen (Audit 3, J3). */
+  font: 500 max(16px, var(--h-t3))/1.3 var(--h-sans);
   color: var(--h-ink);
 }
 .pt-start, .pt-submit { cursor: pointer; border: 0; }
@@ -452,19 +465,6 @@ html.dark .pt-dialog::backdrop { background: rgb(0 0 0 / 0.7); }
 .pt-hidden { display: none !important; }
 .cq-more { margin: 10px 0 0; font-size: var(--h-t2); }
 .cq-more a { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
-/* ── Hinweis auf Merkhilfe und ganze Erklärung: ruhiger Textlink ────── */
-.cq-unlock {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: var(--h-blue-ink);
-  font: 600 var(--h-t3)/1.4 var(--h-sans);
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 4px;
-}
-.cq-unlock:hover { text-decoration-thickness: 2px; }
-
 /* Fragebogen: Fieldset als Karte, Radio-Antworten im Stil der Antwortzeilen */
 .pt-check { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font: 500 var(--h-t3)/1.4 var(--h-sans); color: var(--h-ink); cursor: pointer; }
 .pt-check input { width: 18px; height: 18px; accent-color: var(--h-blue); }
@@ -484,6 +484,26 @@ fieldset.pt-q .cq-num { display: block; }
 .pt-opt.is-correct .cq-key, .pt-opt.is-correct:has(input:checked) .cq-key { border-color: var(--h-stbd); background: var(--h-stbd); color: #fff; }
 .pt-opt.is-chosen-wrong, .pt-opt.is-chosen-wrong:has(input:checked) { border-color: var(--h-port); background: var(--h-port-wash); }
 .pt-opt.is-chosen-wrong .cq-key, .pt-opt.is-chosen-wrong:has(input:checked) .cq-key { border-color: var(--h-port); background: var(--h-port); color: #fff; }
+.pt-tag { display: block; margin-top: 4px; font: 650 var(--h-t1)/1.5 var(--h-sans); color: var(--h-stbd-ink); }
+.is-chosen-wrong .pt-tag { color: var(--h-port-ink); }
+.pt-title:focus, .pt-q:focus { outline: none; }
+.pt-time.is-over { color: var(--h-port-ink); }
+.pt-resume { display: grid; gap: 4px; margin: 0 0 24px; padding: 20px; border: 1px solid var(--h-blue); border-radius: var(--h-r); background: var(--h-card); }
+.pt-resume[hidden] { display: none; }
+.pt-resume-title { margin: 0; font: 650 var(--h-t4)/1.4 var(--h-sans); color: var(--h-ink); }
+.pt-resume-text { margin: 0; font-size: var(--h-t3); color: var(--h-text); }
+.pt-resume-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-top: 12px; }
+.pt-dialog-box[hidden] { display: none; }
+.pt-map--result { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
+.pt-map--result button { display: flex; align-items: center; justify-content: center; gap: 4px; }
+.pt-map--result .is-right { border-color: var(--h-stbd); color: var(--h-stbd-ink); background: var(--h-stbd-wash); }
+.pt-map--result .is-wrong { border-color: var(--h-port); color: var(--h-port-ink); background: var(--h-port-wash); }
+.pt-legend--result span { display: inline-flex; align-items: center; gap: 6px; }
+.pt-legend--result span::before { content: none; }
+.pt-legend--result .is-right { color: var(--h-stbd-ink); }
+.pt-legend--result .is-wrong { color: var(--h-port-ink); }
+.pt-bar-btn[aria-pressed='true'] { border-color: var(--h-blue); background: var(--h-blue-wash); }
+@media (min-width: 640px) { .pt-map--result { grid-template-columns: repeat(10, minmax(0, 1fr)); } }
 .pt-result { margin-bottom: 24px; scroll-margin-top: 96px; }
 .pt-result:focus { outline: none; }
 .pt-result-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: 0 0 20px; }
@@ -526,4 +546,16 @@ fieldset.pt-q .cq-num { display: block; }
 @media (max-height: 480px) {
   .cq-toolbar, .pt-bar { position: static; }
   html.pt-running .site-header { transform: none; }
+}
+
+/* ── Windows-Kontrastmodus (Audit 3, X3) ─────────────────────────────── */
+@media (forced-colors: active) {
+  .pt-opt:has(input:checked), .cq-a.is-chosen-wrong, .cq-a.is-correct { outline: 3px solid Highlight; outline-offset: -1px; }
+  .cq-list[data-mode='test'] .cq:not([data-answered]) .cq-a.is-correct { outline: 0; }
+  .pt-opt:has(input:checked) .cq-key { background: Highlight; color: HighlightText; forced-color-adjust: none; }
+  .pt-map .is-done { border: 2px solid Highlight; }
+  .pt-map button { border: 1px solid ButtonText; }
+  .cq-progress-fill, .pt-meter-fill { background: Highlight; forced-color-adjust: none; }
+  .cq-progress-track, .pt-meter { outline: 1px solid CanvasText; }
+  .cq-mode[aria-pressed='true'], .pt-bar-btn[aria-pressed='true'] { background: Highlight; color: HighlightText; forced-color-adjust: none; }
 }

@@ -6,6 +6,7 @@
 // /catalog-data/<katalog>-<sprache>.json; Erklärungen gibt es dort nicht,
 // jede falsche Antwort verlinkt die Frage auf ihrer Themenseite.
 import StoreCta from '../home/StoreCta.astro';
+import Icon from '../Icon.astro';
 import type { Lang } from '../../data/catalog';
 
 interface Props {
@@ -65,6 +66,21 @@ const strings = {
   open: de ? 'Nicht beantwortet' : 'Not answered',
   more: de ? 'Frage mit Erklärung ansehen' : 'See question with explanation',
   error: de ? 'Die Fragen konnten nicht geladen werden. Bitte lade die Seite neu.' : 'The questions could not be loaded. Please reload the page.',
+  // Restzeit statt Stoppuhr (Audit 2, U2). Nach Ablauf nur ein Hinweis, der Bogen bleibt offen.
+  left: de ? 'noch {t} min' : '{t} min left',
+  over: de ? 'Zeit abgelaufen' : 'Time is up',
+  // Auswertung: Lösung steht als Text in der Zeile, nicht nur in der Farbe (X2).
+  tagRight: de ? 'Richtige Antwort' : 'Correct answer',
+  tagChosenRight: de ? 'Deine Antwort, richtig' : 'Your answer, correct',
+  tagChosenWrong: de ? 'Deine Antwort, falsch' : 'Your answer, wrong',
+  stateRight: de ? 'richtig' : 'correct',
+  stateWrong: de ? 'falsch' : 'wrong',
+  onlyWrong: de ? 'Nur falsche zeigen ({n})' : 'Show wrong only ({n})',
+  showAll: de ? 'Alle Fragen zeigen' : 'Show all questions',
+  // Angefangener Bogen in der Sitzung (U1) und Rückfrage vor dem Verwerfen (U4).
+  resume: de ? '{title}: {n} von {total} beantwortet' : '{title}: {n} of {total} answered',
+  dropMany: de ? 'Deine {n} Antworten gehen dabei verloren.' : 'Your {n} answers will be lost.',
+  dropOne: de ? 'Deine Antwort geht dabei verloren.' : 'Your answer will be lost.',
   firstWrong: de ? 'Zur ersten falschen Antwort' : 'Go to the first wrong answer',
 };
 // Bearbeitungszeit laut ELWIS-Bewertungsschlüssel: Binnen 45 Minuten, mit Segeln 60.
@@ -83,6 +99,16 @@ const maxMinutes = { plain: 45, segel: 60 };
         : 'The practice test needs JavaScript. All questions with answers are also available without JavaScript on the topic pages below.'}
     </p>
   </noscript>
+  {/* Angefangener Bogen: Antworten und Zeit liegen in der Sitzung, ein Neuladen
+      oder ein vom Handy verworfener Tab kostet nichts mehr (Audit 2, U1). */}
+  <div class="pt-resume" data-pt-resume hidden>
+    <p class="pt-resume-title">{de ? 'Angefangener Bogen' : 'Paper in progress'}</p>
+    <p class="pt-resume-text h-num" data-pt-resume-text></p>
+    <div class="pt-resume-actions">
+      <button type="button" class="h-btn h-btn--plain" data-pt-resume-go>{de ? 'Weitermachen' : 'Continue'}</button>
+      <button type="button" class="pt-link" data-pt-resume-drop>{de ? 'Verwerfen' : 'Discard'}</button>
+    </div>
+  </div>
   <form class="pt-setup h-js-only" data-pt-setup>
     <div class="pt-field">
       <label for={`pt-sheet-${catalog}`}>{t.sheet}</label>
@@ -102,7 +128,7 @@ const maxMinutes = { plain: 45, segel: 60 };
   </div>
 
   <div class="pt-run pt-hidden" data-pt-run>
-    <h2 class="pg-h2" data-pt-title></h2>
+    <h2 class="pg-h2 pt-title" data-pt-title tabindex="-1"></h2>
     <form data-pt-form novalidate>
       {/* Klebende Leiste im Formular: Der Bogen ist am Handy ~24.000 px lang,
           der Abgeben-Knopf unten allein ist dort kaum erreichbar. Die Leiste
@@ -112,7 +138,7 @@ const maxMinutes = { plain: 45, segel: 60 };
       <div class="pt-bar" data-pt-bar>
         <p class="pt-progress h-num" aria-live="off">
           <button type="button" class="pt-overview" data-pt-overview><span data-pt-count></span><span class="sr-only">, {strings.overview}</span></button>
-          <span class="pt-time" data-pt-time>00:00</span>
+          <span class="pt-time" data-pt-time></span>
         </p>
         <div class="pt-bar-actions">
           <button type="button" class="pt-bar-btn" data-pt-next>{strings.next}</button>
@@ -131,7 +157,16 @@ const maxMinutes = { plain: 45, segel: 60 };
       Handy ein Bogen von unten, sonst mittig. Der native dialog bringt
       Fokusfalle, Esc und Rückgabe des Fokus mit. */}
   <dialog class="pt-dialog" data-pt-dialog aria-labelledby={`pt-dialog-${catalog}`}>
-    <div class="pt-dialog-box">
+    {/* Rückfrage vor dem Verwerfen, im selben Bogen (U4). */}
+    <div class="pt-dialog-box" data-pt-confirm hidden>
+      <h3 class="pt-dialog-title">{de ? 'Anderen Bogen wählen?' : 'Choose another paper?'}</h3>
+      <p class="pt-dialog-text" data-pt-confirm-text></p>
+      <div class="pt-dialog-actions">
+        <button type="button" class="h-btn h-btn--plain" data-pt-confirm-back>{de ? 'Zurück zum Bogen' : 'Back to the paper'}</button>
+        <button type="button" class="h-btn2" data-pt-confirm-drop>{de ? 'Antworten verwerfen' : 'Discard answers'}</button>
+      </div>
+    </div>
+    <div class="pt-dialog-box" data-pt-main>
       <h3 class="pt-dialog-title" id={`pt-dialog-${catalog}`} data-pt-dialog-title></h3>
       <p class="pt-dialog-text" data-pt-dialog-text></p>
       <ol class="pt-map h-num" data-pt-map></ol>
@@ -147,11 +182,19 @@ const maxMinutes = { plain: 45, segel: 60 };
     </div>
   </dialog>
 
+  <template data-pt-icon="right"><Icon name="check" size={14} strokeWidth={3} /></template>
+  <template data-pt-icon="wrong"><Icon name="xmark" size={14} strokeWidth={3} /></template>
+
   <div class="pt-result pt-hidden" data-pt-result tabindex="-1">
     <p class="pt-result-title" data-pt-verdict></p>
     <ul class="pt-result-lines" data-pt-lines></ul>
     <p class="pg-p" data-pt-text></p>
+    {/* Nummernraster: von falsch zu falsch springen (U3). */}
+    <ol class="pt-map pt-map--result h-num" data-pt-result-map aria-label={de ? 'Ergebnis je Frage' : 'Result per question'}></ol>
+    <p class="pt-legend pt-legend--result" aria-hidden="true"><span class="is-right"><Icon name="check" size={12} strokeWidth={3} />{strings.stateRight}</span><span class="is-wrong"><Icon name="xmark" size={12} strokeWidth={3} />{strings.stateWrong}</span></p>
     <div class="pt-result-actions">
+      <button type="button" class="pt-bar-btn" aria-pressed="false" data-pt-only-wrong hidden></button>
+      <button type="button" class="pt-bar-btn" data-pt-repeat>{de ? 'Diesen Bogen wiederholen' : 'Repeat this paper'}</button>
       <button type="button" class="cq-toggle pt-again" data-pt-again>{de ? 'Neuen Bogen wählen' : 'Choose a new paper'}</button>
       <a class="pg-inline-link" href="#" data-pt-first-wrong hidden>{strings.firstWrong}</a>
     </div>
@@ -217,12 +260,52 @@ const maxMinutes = { plain: 45, segel: 60 };
     let started = 0;
     let timer = 0;
     let withSegel = false;
+    let sheetId = 'random';
+    const STORE = `pt-${location.pathname}`;
+    const resume = root.querySelector<HTMLElement>('[data-pt-resume]')!;
+    const onlyWrong = root.querySelector<HTMLButtonElement>('[data-pt-only-wrong]')!;
+    const icon = (k: 'right' | 'wrong') => root.querySelector<HTMLTemplateElement>(`[data-pt-icon="${k}"]`)!.content.cloneNode(true);
+    const sheetTitle = (id: string) => (id === 'random' ? s.randomTitle : fill(s.sheetTitle, { n: id }));
+    type Saved = { sheet: string; segel: boolean; sec: number; items: [number, number[], string | null][] };
     let jumping = false;
 
-    const elapsed = () => {
-      const sec = Math.floor((Date.now() - started) / 1000);
-      return `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
+    const seconds = () => Math.floor((Date.now() - started) / 1000);
+    const mmss = (sec: number) => `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
+    const elapsed = () => mmss(seconds());
+    const tick = () => {
+      const left = (withSegel ? max.segel : max.plain) * 60 - seconds();
+      clock.textContent = left > 0 ? fill(s.left, { t: mmss(left) }) : s.over;
+      clock.classList.toggle('is-over', left <= 0);
     };
+    const startClock = (sec: number) => {
+      started = Date.now() - sec * 1000;
+      clearInterval(timer);
+      timer = window.setInterval(tick, 1000);
+      tick();
+    };
+
+    // Zwischenstand in der Sitzung. Ohne Antwort gibt es nichts zu sichern.
+    const save = () => {
+      try {
+        if (!current.some(isAnswered)) return;
+        const state: Saved = {
+          sheet: sheetId, segel: withSegel, sec: seconds(),
+          items: current.map(c => [c.q.n, c.order, form.querySelector<HTMLInputElement>(`input[name="q${c.q.n}"]:checked`)?.value ?? null]),
+        };
+        sessionStorage.setItem(STORE, JSON.stringify(state));
+      } catch { /* privates Fenster */ }
+    };
+    const readSaved = (): Saved | null => {
+      try { return JSON.parse(sessionStorage.getItem(STORE) ?? 'null') as Saved | null; } catch { return null; }
+    };
+    const drop = () => { try { sessionStorage.removeItem(STORE); } catch { /* privates Fenster */ } };
+    const offerResume = () => {
+      const st = readSaved();
+      resume.hidden = !st;
+      if (st) resume.querySelector('[data-pt-resume-text]')!.textContent =
+        fill(s.resume, { title: sheetTitle(st.sheet), n: st.items.filter(i => i[2] !== null).length, total: st.items.length });
+    };
+    let active = false;
     const isAnswered = (c: { q: Q }) => Boolean(form.querySelector(`input[name="q${c.q.n}"]:checked`));
     // Weiches Scrollen nur ohne Bewegungsreduktion (WCAG 2.3.3, PRODUCT.md).
     const scrollBehavior = (): ScrollBehavior => (window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
@@ -280,9 +363,9 @@ const maxMinutes = { plain: 45, segel: 60 };
         .filter((q): q is Q => Boolean(q));
     }
 
-    function render(qs: Q[]) {
+    function render(qs: Q[], orders?: number[][]) {
       list.replaceChildren();
-      current = qs.map(q => ({ q, order: shuffle([0, 1, 2, 3]) }));
+      current = qs.map((q, i) => ({ q, order: orders?.[i] ?? shuffle([0, 1, 2, 3]) }));
       let lastPart = '';
       current.forEach(({ q, order }, idx) => {
         if (q.part !== lastPart) {
@@ -334,8 +417,16 @@ const maxMinutes = { plain: 45, segel: 60 };
         updateCount();
         count.textContent = s.error;
       }
-      const sheet = String(fd.get('sheet'));
-      title.textContent = sheet === 'random' ? s.randomTitle : fill(s.sheetTitle, { n: sheet });
+      sheetId = String(fd.get('sheet'));
+      drop();
+      begin(0);
+    });
+
+    // Bogen zeigen: frisch gestartet, wiederholt oder aus der Sitzung geholt.
+    function begin(sec: number) {
+      active = current.length > 0;
+      title.textContent = sheetTitle(sheetId);
+      list.classList.remove('is-only-wrong');
       result.classList.add('pt-hidden');
       intro.classList.add('pt-hidden');
       // Neuer Start ohne „Neuen Bogen wählen": Leiste und unteren Knopf wieder zeigen.
@@ -343,15 +434,46 @@ const maxMinutes = { plain: 45, segel: 60 };
       showBar(true);
       run.classList.remove('pt-hidden');
       measureBar();
-      started = Date.now();
-      clearInterval(timer);
-      timer = window.setInterval(() => { clock.textContent = elapsed(); }, 1000);
-      clock.textContent = '00:00';
+      startClock(sec);
+      // Der Start wird angesagt: Fokus auf die Überschrift des Bogens (Audit 3, X1).
+      title.focus({ preventScroll: true });
       run.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+      if (active) window.plausible?.('paper_start', { props: { catalog: root.dataset.catalog!, paper: sheetId === 'random' ? 'random' : 'official' } });
+    }
+
+    offerResume();
+    root.querySelector('[data-pt-resume-drop]')!.addEventListener('click', () => {
+      drop();
+      offerResume();
+      setup.querySelector('select')?.focus();
     });
+    root.querySelector('[data-pt-resume-go]')!.addEventListener('click', async () => {
+      const st = readSaved();
+      if (!st) return;
+      try {
+        const d = await load();
+        const byN = new Map(d.questions.map(q => [q.n, q]));
+        const items = st.items.filter(i => byN.has(i[0]));
+        sheetId = st.sheet;
+        withSegel = st.segel;
+        render(items.map(i => byN.get(i[0])!), items.map(i => i[1]));
+        for (const [n, , v] of items) {
+          const input = v === null ? null : form.querySelector<HTMLInputElement>(`input[name="q${n}"][value="${v}"]`);
+          if (input) input.checked = true;
+        }
+        updateCount();
+        begin(st.sec);
+      } catch {
+        resume.querySelector('[data-pt-resume-text]')!.textContent = s.error;
+      }
+    });
+    // Zurück aus dem Seitenspeicher des Browsers: Zeit lief nicht mit, Stand bleibt.
+    window.addEventListener('pagehide', () => { if (active) save(); });
+    document.addEventListener('visibilitychange', () => { if (active && document.hidden) save(); });
 
     form.addEventListener('change', e => {
       updateCount();
+      save();
       (e.target as HTMLElement).closest('.pt-q')?.classList.remove('is-target');
     });
 
@@ -372,6 +494,9 @@ const maxMinutes = { plain: 45, segel: 60 };
     nextBtn.addEventListener('click', () => goTo(current.find(c => !isAnswered(c))));
 
     // ── Übersicht ──
+    const main = dialog.querySelector<HTMLElement>('[data-pt-main]')!;
+    const confirmBox = dialog.querySelector<HTMLElement>('[data-pt-confirm]')!;
+    const showConfirm = (on: boolean) => { confirmBox.hidden = !on; main.hidden = on; };
     const openDialog = () => {
       const open = current.filter(c => !isAnswered(c));
       dialog.querySelector('[data-pt-dialog-title]')!.textContent =
@@ -387,6 +512,7 @@ const maxMinutes = { plain: 45, segel: 60 };
         li.append(b);
         return li;
       }));
+      showConfirm(false);
       const first = open[0];
       dlgNext.hidden = !first;
       if (first) dlgNext.textContent = fill(s.goOn, { n: current.indexOf(first) + 1 });
@@ -397,7 +523,15 @@ const maxMinutes = { plain: 45, segel: 60 };
     dlgNext.addEventListener('click', () => { dialog.close(); goTo(current.find(c => !isAnswered(c))); });
     dlgSubmit.addEventListener('click', () => { dialog.close(); finish(); });
     dialog.querySelector('[data-pt-dialog-close]')!.addEventListener('click', () => dialog.close());
-    dialog.querySelector('[data-pt-dialog-abort]')!.addEventListener('click', () => { dialog.close(); reset(); });
+    dialog.querySelector('[data-pt-dialog-abort]')!.addEventListener('click', () => {
+      const n = current.filter(isAnswered).length;
+      if (!n) { dialog.close(); reset(); return; }
+      dialog.querySelector('[data-pt-confirm-text]')!.textContent = n === 1 ? s.dropOne : fill(s.dropMany, { n });
+      showConfirm(true);
+      confirmBox.querySelector<HTMLButtonElement>('[data-pt-confirm-back]')!.focus();
+    });
+    dialog.querySelector('[data-pt-confirm-back]')!.addEventListener('click', () => dialog.close());
+    dialog.querySelector('[data-pt-confirm-drop]')!.addEventListener('click', () => { dialog.close(); reset(); });
     // Klick neben die Karte schließt (Ziel ist dann der dialog selbst).
     dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
 
@@ -432,7 +566,11 @@ const maxMinutes = { plain: 45, segel: 60 };
       const score = { basis: 0, spec: 0, segeln: 0 };
       const total = { basis: 0, spec: 0, segeln: 0 };
       let firstWrong: HTMLElement | null = null;
-      for (const { q } of current) {
+      let wrongCount = 0;
+      const cells: HTMLElement[] = [];
+      active = false;
+      drop();
+      for (const [idx, { q }] of current.entries()) {
         const fs = list.querySelector<HTMLElement>(`fieldset[data-n="${q.n}"]`)!;
         const chosen = form.querySelector<HTMLInputElement>(`input[name="q${q.n}"]:checked`);
         const ok = chosen?.value === '0';
@@ -440,13 +578,38 @@ const maxMinutes = { plain: 45, segel: 60 };
         if (ok) score[q.part]++;
         fs.querySelectorAll('input').forEach(i => { i.disabled = true; });
         fs.querySelectorAll<HTMLElement>('.pt-opt').forEach(l => {
-          if (l.dataset.orig === '0') l.classList.add('is-correct');
-          else if (l.contains(chosen)) l.classList.add('is-chosen-wrong');
+          const mine = chosen !== null && l.contains(chosen);
+          const good = l.dataset.orig === '0';
+          if (!good && !mine) return;
+          l.classList.add(good ? 'is-correct' : 'is-chosen-wrong');
+          // Haken oder Kreuz statt Buchstabe, dazu die Lösung als Text.
+          l.querySelector('.cq-key')!.replaceChildren(icon(good ? 'right' : 'wrong'));
+          l.querySelector('.cq-a-text')!.append(
+            el('span', 'sr-only', '. '),
+            el('span', 'pt-tag', good ? (mine ? s.tagChosenRight : s.tagRight) : s.tagChosenWrong),
+          );
         });
+        fs.dataset.ok = String(ok);
+        const cell = el('button', ok ? 'is-right' : 'is-wrong', String(idx + 1));
+        cell.type = 'button';
+        cell.setAttribute('aria-label', `${s.question} ${idx + 1}, ${ok ? s.stateRight : s.stateWrong}`);
+        cell.append(icon(ok ? 'right' : 'wrong'));
+        cell.addEventListener('click', () => {
+          if (ok) setOnlyWrong(false);
+          list.querySelectorAll('.pt-q.is-target').forEach(f => f.classList.remove('is-target'));
+          fs.classList.add('is-target');
+          fs.tabIndex = -1;
+          fs.focus({ preventScroll: true });
+          fs.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+        });
+        const li = el('li');
+        li.append(cell);
+        cells.push(li);
         const verdict = el('p', 'cq-verdict', ok ? s.right : chosen ? s.wrong : s.open);
         verdict.dataset.state = ok ? 'right' : 'wrong';
         fs.append(verdict);
         if (!ok) {
+          wrongCount++;
           fs.id = `pt-wrong-${q.n}`;
           firstWrong ??= fs;
           const more = el('p', 'cq-more');
@@ -456,9 +619,14 @@ const maxMinutes = { plain: 45, segel: 60 };
           fs.append(more);
         }
       }
+      root.querySelector('[data-pt-result-map]')!.replaceChildren(...cells);
+      onlyWrong.dataset.n = String(wrongCount);
+      onlyWrong.hidden = wrongCount === 0 || wrongCount === current.length;
+      setOnlyWrong(false);
       const parts = (['basis', 'spec', 'segeln'] as const).filter(p => total[p] > 0);
       const pass = parts.every(p => score[p] >= MIN[p]);
       result.dataset.pass = String(pass);
+      window.plausible?.('paper_submit', { props: { catalog: root.dataset.catalog!, pass: String(pass), right: score.basis + score.spec + score.segeln } });
       result.querySelector('[data-pt-verdict]')!.textContent = pass ? s.pass : s.fail;
       const lines = result.querySelector<HTMLElement>('[data-pt-lines]')!;
       lines.replaceChildren(
@@ -478,10 +646,30 @@ const maxMinutes = { plain: 45, segel: 60 };
       result.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
     }
 
+    // „Nur falsche zeigen": blendet richtige Fragen und leere Teilüberschriften aus.
+    function setOnlyWrong(on: boolean) {
+      onlyWrong.setAttribute('aria-pressed', String(on));
+      onlyWrong.textContent = on ? s.showAll : fill(s.onlyWrong, { n: onlyWrong.dataset.n ?? '' });
+      let head: HTMLElement | null = null;
+      for (const node of list.children as HTMLCollectionOf<HTMLElement>) {
+        if (node.classList.contains('pt-part')) { head = node; node.hidden = on; continue; }
+        node.hidden = on && node.dataset.ok === 'true';
+        if (!node.hidden && head) head.hidden = false;
+      }
+    }
+    onlyWrong.addEventListener('click', () => setOnlyWrong(onlyWrong.getAttribute('aria-pressed') !== 'true'));
+    // Derselbe Bogen noch einmal, Antworten neu gemischt (auch beim Zufallsbogen).
+    result.querySelector('[data-pt-repeat]')!.addEventListener('click', () => {
+      render(current.map(c => c.q));
+      begin(0);
+    });
     result.querySelector('[data-pt-again]')!.addEventListener('click', () => reset());
 
     function reset() {
       clearInterval(timer);
+      active = false;
+      drop();
+      offerResume();
       showBar(false);
       run.classList.add('pt-hidden');
       result.classList.add('pt-hidden');

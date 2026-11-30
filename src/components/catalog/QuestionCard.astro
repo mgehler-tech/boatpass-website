@@ -1,10 +1,8 @@
 ---
 // Eine Katalogfrage als Karte: Nummer, Frage, Abbildungen, die vier Antworten
 // in amtlicher Reihenfolge (a ist richtig und markiert) und der Anriss der
-// BoatPass-Erklärung. Der Rest der Erklärung und die Merkhilfe stehen nur in
-// der App; darauf weist ein ruhiger Textlink hin. Die frühere verschwommene
-// Fläche mit Schloss stand unter jeder Frage (72-mal auf einer Seite) und
-// übertönte die Erklärung selbst.
+// BoatPass-Erklärung. Auf die App weist nur die Karte alle paar Fragen hin
+// (AppTeaser), nicht mehr jede einzelne Frage (Audit 2, U13).
 // Im Selbsttest (QuestionList) mischt ein Skript die Reihenfolge und verdeckt
 // Markierung und Erklärung bis zur Antwort.
 import { FIGURE_ALT } from '../../data/figure-alts';
@@ -30,13 +28,6 @@ const sectionLabel: Record<string, { de: string; en: string }> = {
   see: { de: 'Spezifische Frage See', en: 'Specific question Coastal' },
 };
 const section = sectionLabel[catalog === 'basis' ? 'basis' : q.section];
-const unlock = q.more && q.mn
-  ? (de ? 'Ganze Erklärung und Merkhilfe in der App' : 'Full explanation and memory aid in the app')
-  : q.more
-    ? (de ? 'Ganze Erklärung in der App' : 'Full explanation in the app')
-    : q.mn
-      ? (de ? 'Merkhilfe in der App' : 'Memory aid in the app')
-      : null;
 ---
 
 <article class="cq" id={anchor} data-q>
@@ -71,8 +62,5 @@ const unlock = q.more && q.mn
   <div class="cq-x">
     <p class="cq-x-label">{de ? 'Erklärung von BoatPass' : 'Explanation by BoatPass'}</p>
     <p class="cq-x-text">{q.x[lang]}</p>
-    {unlock && (
-      <a class="cq-unlock" href={de ? '/app/' : '/en/app/'} data-cta-position="catalog-question">{unlock}</a>
-    )}
   </div>
 </article>

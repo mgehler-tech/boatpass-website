@@ -137,7 +137,8 @@ const current = (href: string) => (href === currentPath ? 'page' : undefined);
 const [latest] = (await getCollection('blog', (e) => e.data.lang === lang))
   .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 const latestHref = (de ? '/blog/' : '/en/blog/') + latest.id.replace(lang + '/', '') + '/';
-const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).day, width: 400, format: 'webp', quality: 70 })).src;
+const latestPhoto = leadPhoto(latest);
+const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: latestPhoto.day, width: 400, format: 'webp', quality: 70 })).src : null);
 ---
 
 <header class="site-header" data-hero={transparentAtTop ? '' : undefined}>
@@ -215,8 +216,8 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
               </div>
             ))}
           </div>
-          <a href={latestHref} class="nav-mega-promo nav-mega-promo--article">
-            <img src={latestImg} alt="" width="400" height="225" loading="lazy" decoding="async" />
+          <a href={latestHref} class:list={['nav-mega-promo', latestImg && 'nav-mega-promo--article']}>
+            {latestImg && <img src={latestImg} alt="" width="400" height="225" loading="lazy" decoding="async" />}
             <span class="nav-mega-promo-eyebrow">{de ? 'Neu im Ratgeber' : 'Latest guide'}</span>
             <span class="nav-mega-promo-title">{latest.data.title}</span>
             <span class="nav-mega-promo-cta">{de ? 'Lesen' : 'Read'}<Icon name="chevronRight" size={14} strokeWidth={2.25} /></span>

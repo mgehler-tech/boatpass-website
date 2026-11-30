@@ -5,7 +5,6 @@ import PageLayout from '../../components/page/PageLayout.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import Icon from '../../components/Icon.astro';
 import CityLists from '../../components/CityLists.astro';
-import PageStage from '../../components/page/PageStage.astro';
 import { cities } from '../../data/boat-schools';
 import PageFaq from '../../components/page/PageFaq.astro';
 
@@ -66,10 +65,20 @@ const faqSchema = {
     lede="Mit BoatPass lernst du die komplette Theorie für den Sportbootführerschein. Für die praktische Ausbildung auf dem Wasser brauchst du eine Bootsfahrschule – finde die passende in deiner Stadt."
   >
     Bootsfahrschule<br />in deiner Nähe
-    <PageStage slot="media" lang="de" photo="see" />
   </PageHead>
 
   <PageLayout variant="wide">
+
+    <!-- Städte-Grid -->
+    <section class="pg-section">
+      <h2 class="pg-h2">
+        {cities.length} Städte, nach Revier sortiert
+      </h2>
+      <p class="pg-p">
+        Wähle deine Stadt und erfahre alles über Gewässer, Prüfungsorte und Bootsfahrschulen vor Ort.
+      </p>
+      <CityLists lang="de" />
+    </section>
 
     <!-- Info-Box -->
     <div class="pg-answer pg-answer--icon">
@@ -83,17 +92,6 @@ const faqSchema = {
         </p>
       </div>
     </div>
-
-    <!-- Städte-Grid -->
-    <section class="pg-section">
-      <h2 class="pg-h2">
-        {cities.length} Städte, nach Revier sortiert
-      </h2>
-      <p class="pg-p">
-        Wähle deine Stadt und erfahre alles über Gewässer, Prüfungsorte und Bootsfahrschulen vor Ort.
-      </p>
-      <CityLists lang="de" />
-    </section>
 
     <!-- FAQ -->
     <section class="pg-section">

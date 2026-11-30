@@ -9,6 +9,7 @@ import PageFaq from '../components/page/PageFaq.astro';
 import '../styles/page.css';
 import '../styles/article.css';
 import type { CollectionEntry } from 'astro:content';
+import { relatedPosts } from '../data/related';
 import { getCollection, render } from 'astro:content';
 
 interface Props {
@@ -32,55 +33,12 @@ const showToc = tocItems.length >= 4;
 const tocLabel = lang === 'de' ? 'Inhalt' : 'Contents';
 const tocCount = lang === 'de' ? `${tocItems.length} Abschnitte` : `${tocItems.length} sections`;
 
-// Verwandte Artikel: gleiche Sprache. Gewichtet nach gemeinsamen Tags, dann nach
-// thematischer Titel-/Slug-Überschneidung, zuletzt nach Datum. Max. 3.
-// Cross-Linking zwischen Blogposts gegen "Sackgassen-Seiten" (verbessert Crawling/Indexierung).
-// Hintergrund: Jeder Artikel trägt derzeit nur einen Tag, dadurch ist die Tag-Übereinstimmung
-// immer 0 oder 1 und der Block fiel faktisch auf reine Datums-Sortierung zurück (die drei
-// jüngsten Artikel desselben Tags, unabhängig vom Thema). Ein zusätzlicher Score aus
-// gemeinsamen Schlagwörtern in Titel und Slug bringt jetzt die thematisch passendsten
-// Nachbarartikel nach vorne und stärkt so die internen Themen-Cluster (SBF Binnen, SBF See,
-// Funkzeugnis) für Crawler und Leser.
-const RELATED_STOPWORDS = new Set([
-  // DE
-  'der', 'die', 'das', 'und', 'oder', 'ein', 'eine', 'einen', 'einem', 'einer', 'eines',
-  'im', 'in', 'am', 'an', 'auf', 'aus', 'bei', 'beim', 'mit', 'von', 'vom', 'vor', 'fuer',
-  'zum', 'zur', 'den', 'dem', 'des', 'ist', 'sind', 'wie', 'was', 'wer', 'wo', 'wann',
-  'warum', 'ueber', 'unter', 'nach', 'als', 'auch', 'nicht', 'man', 'dein', 'deine', 'sich',
-  'mehr', 'pro', 'bis', 'ohne', 'gegen', 'werden', 'muss', 'musst', 'kann', 'sowie',
-  // EN
-  'the', 'and', 'for', 'with', 'from', 'are', 'was', 'were', 'how', 'what', 'who', 'where',
-  'when', 'why', 'your', 'you', 'not', 'more', 'about', 'into', 'than', 'then', 'that', 'this',
-  'these', 'those', 'its', 'without', 'against', 'need', 'must', 'can',
-]);
-const normalizeToken = (s: string) =>
-  s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss');
-const relatedTokens = (title: string, id: string) =>
-  new Set(
-    normalizeToken(`${title} ${id.replace(/^(de|en)\//, '').replace(/-/g, ' ')}`)
-      .replace(/[^a-z0-9]+/g, ' ')
-      .split(' ')
-      .filter((w) => w.length > 2 && !RELATED_STOPWORDS.has(w))
-  );
-const selfTokens = relatedTokens(title, post.id);
-const relatedCandidates = await getCollection('blog', (e) => e.data.lang === lang && e.id !== post.id);
-const relatedPosts = relatedCandidates
-  .map((p) => {
-    const candTokens = relatedTokens(p.data.title, p.id);
-    let overlap = 0;
-    for (const t of candTokens) if (selfTokens.has(t)) overlap++;
-    return { p, shared: p.data.tags.filter((t) => tags.includes(t)).length, overlap };
-  })
-  .sort(
-    (a, b) =>
-      b.shared - a.shared || b.overlap - a.overlap || b.p.data.date.getTime() - a.p.data.date.getTime()
-  )
-  .slice(0, 3)
-  .map(({ p }) => ({
-    title: p.data.title,
-    readingTime: p.data.readingTime,
-    href: (lang === 'de' ? '/blog/' : '/en/blog/') + p.id.replace(/^(de|en)\//, '') + '/',
-  }));
+// Verwandte Artikel über gemeinsame Schlagworte (src/data/related.ts).
+const related = relatedPosts(post, await getCollection('blog')).map((p) => ({
+  title: p.data.title,
+  readingTime: p.data.readingTime,
+  href: (lang === 'de' ? '/blog/' : '/en/blog/') + p.id.replace(/^(de|en)\//, '') + '/',
+}));
 // Auto-generierte, gebrandete OG-Karte pro Artikel (siehe src/pages/og/blog/[...route].png.ts).
 // Frontmatter `image` überschreibt sie bei Bedarf. Eigene Hero-Bilder werden als 1600×900
 // abgelegt (siehe Hero-<img> unten) – die generierte Karte ist immer 1200×630.
@@ -228,8 +186,8 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": lang === 'de' ? 'Startseite' : 'Home', "item": lang === 'de' ? 'https://boatpass.de/' : 'https://boatpass.de/en/' },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": blogHref },
+    { "@type": "ListItem", "position": 1, "name": lang === 'de' ? 'Start' : 'Home', "item": lang === 'de' ? 'https://boatpass.de/' : 'https://boatpass.de/en/' },
+    { "@type": "ListItem", "position": 2, "name": lang === 'de' ? 'Ratgeber' : 'Guides', "item": blogHref },
     { "@type": "ListItem", "position": 3, "name": title, "item": Astro.url.href },
   ],
 };
@@ -325,11 +283,11 @@ const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720)
       </section>
 
       <!-- Verwandte Artikel: cross-linking zwischen Blogposts -->
-      {relatedPosts.length > 0 && (
+      {related.length > 0 && (
         <section>
           <h2 class="pg-h2 pg-h2--sm">{lang === 'de' ? 'Verwandte Artikel' : 'Related articles'}</h2>
           <ul class="pg-related ar-related">
-            {relatedPosts.map(r => (
+            {related.map(r => (
               <li>
                 <a href={r.href}>
                   <span>{r.title}</span>
@@ -520,11 +478,16 @@ const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720)
 
   /* Tabellen: Haarlinien statt Zebra. Schmal scrollt nur die Tabelle. */
   .article-body table { width: 100%; margin-bottom: 1.6em; border-collapse: collapse; font-size: var(--h-t3); line-height: 1.5; }
+  /* Rahmen aus typography.mjs: scrollt allein und ist per Tastatur erreichbar. */
+  .article-body .ar-table { margin-bottom: 1.6em; overflow-x: auto; border-radius: var(--h-r-xs); }
+  .article-body .ar-table table { margin-bottom: 0; }
+  .article-body .ar-table:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; }
+  .article-body .ar-box { display: inline-block; width: 15px; height: 15px; margin-right: 10px; border: 2px solid var(--h-line-field); border-radius: 4px; vertical-align: -2px; }
+  .article-body .contains-task-list { padding-left: 0; list-style: none; }
   .article-body th { padding: 10px 14px 10px 0; border-bottom: 1px solid var(--h-line-2); text-align: left; font-weight: 650; color: var(--h-ink); }
   .article-body td { padding: 10px 14px 10px 0; border-bottom: 1px solid var(--h-line); vertical-align: top; }
   .article-body tr > :last-child { padding-right: 0; }
   @media (max-width: 700px) {
-    .article-body table { display: block; overflow-x: auto; }
     .article-body :is(th, td) { min-width: 116px; }
   }
 

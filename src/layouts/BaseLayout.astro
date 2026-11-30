@@ -52,7 +52,7 @@ const { title, description, lang, ogImage, ogImageWidth, ogImageHeight, type, sh
     // Fotos mit Tag- und Abendfassung: nur die Quellen der gewählten Darstellung gelten.
     window.__themeMedia = function () {
       var dark = document.documentElement.classList.contains('dark');
-      var list = document.querySelectorAll('source[data-scheme]');
+      var list = document.querySelectorAll('source[data-scheme],meta[data-scheme]');
       for (var i = 0; i < list.length; i++) {
         var media = (list[i].getAttribute('data-scheme') === 'dark') === dark ? list[i].getAttribute('data-media') || 'all' : 'not all';
         if (list[i].media !== media) list[i].media = media;

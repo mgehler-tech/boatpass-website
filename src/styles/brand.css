@@ -290,3 +290,11 @@ html[data-platform='ios'] .h-on-other { display: none; }
 html[data-platform='ios'] .h-on-ios { display: inline; }
 html[data-platform='desktop'] .h-off-desktop { display: none; }
 .h-btn-mark svg { color: var(--h-btn); }
+
+/* ── Windows-Kontrastmodus (Audit 3, X3): Hier ersetzt das System alle Farben,
+   Flächen verschwinden. Knöpfe, Menüknopf und Auswahl brauchen dann Rahmen. */
+@media (forced-colors: active) {
+  .h-btn, .h-btn2 { border: 2px solid ButtonText; }
+  .hamburger-line { background: ButtonText !important; forced-color-adjust: none; }
+  .h-seg-opt[aria-current], .h-seg-opt[aria-pressed='true'] { background: Highlight; color: HighlightText; forced-color-adjust: none; }
+}

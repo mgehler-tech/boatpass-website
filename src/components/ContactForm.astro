@@ -94,6 +94,7 @@ const t = lang === 'de'
       busy(false);
       if (res.ok) {
         form.hidden = true;
+        window.plausible?.('contact_sent');
         show(ok, text.ok ?? '');
       } else {
         show(error, text.fail ?? '');

@@ -46,11 +46,11 @@ let index = 0;
     </div>
     <div class="cq-progress" data-cq-progress hidden>
       <span class="cq-progress-track" aria-hidden="true"><span class="cq-progress-fill"></span></span>
-      <span class="cq-progress-text h-num" data-cq-progress-text data-template={de ? '{n} von {total} beantwortet, {right} richtig' : '{n} of {total} answered, {right} correct'}></span>
+      <span class="cq-progress-text h-num" data-cq-progress-text data-template={de ? '{n} von {total}: {right} richtig, {wrong} falsch' : '{n} of {total}: {right} correct, {wrong} wrong'}></span>
     </div>
   </div>
 
-  <div class="cq-list" data-cq-list data-right={de ? 'Richtig!' : 'Correct!'} data-wrong={de ? 'Leider falsch. Die richtige Antwort ist grün markiert.' : 'Not quite. The correct answer is marked green.'}>
+  <div class="cq-list" data-cq-list data-right={de ? 'Richtig!' : 'Correct!'} data-catalog={catalog} data-mine={de ? 'Deine Antwort' : 'Your answer'} data-wrong={de ? 'Leider falsch. Die richtige Antwort ist grün markiert.' : 'Not quite. The correct answer is marked green.'}>
     {groups.map(g => (
       <>
         {g.title && (
@@ -106,8 +106,20 @@ let index = 0;
         li.classList.remove('is-chosen-wrong');
         const key = li.querySelector('.cq-key');
         if (key) key.textContent = keys[i];
-        if (test) { li.setAttribute('role', 'button'); li.tabIndex = 0; }
-        else { li.removeAttribute('role'); li.removeAttribute('tabindex'); }
+        li.querySelector('.cq-tag--mine')?.remove();
+        // Echte Knöpfe im li: Die Liste bleibt eine Liste (Audit 2, Z1), und der
+        // Fokus bleibt nach der Wahl auf der Antwort (Audit 3, X1).
+        let btn = li.querySelector<HTMLButtonElement>('.cq-pick');
+        if (test) {
+          if (!btn) {
+            btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'cq-pick';
+            btn.append(...li.childNodes);
+            li.append(btn);
+          }
+          btn.removeAttribute('aria-disabled');
+        } else if (btn) btn.replaceWith(...btn.childNodes);
       });
     }
   }
@@ -126,7 +138,7 @@ let index = 0;
       progress.hidden = list.dataset.mode !== 'test';
       progress.style.setProperty('--cq-done', total ? String(done / total) : '0');
       text.textContent = (text.dataset.template ?? '')
-        .replace('{n}', String(done)).replace('{total}', String(total)).replace('{right}', String(right));
+        .replace('{n}', String(done)).replace('{total}', String(total)).replace('{right}', String(right)).replace('{wrong}', String(done - right));
     };
 
     const apply = (mode: 'read' | 'test') => {
@@ -147,7 +159,14 @@ let index = 0;
       done += 1;
       if (ok) right += 1;
       if (!ok) li.classList.add('is-chosen-wrong');
-      card.querySelectorAll<HTMLElement>('.cq-a').forEach(a => { a.removeAttribute('role'); a.removeAttribute('tabindex'); });
+      card.querySelectorAll<HTMLElement>('.cq-pick').forEach(b => b.setAttribute('aria-disabled', 'true'));
+      if (!ok) {
+        const tag = document.createElement('span');
+        tag.className = 'cq-tag cq-tag--mine';
+        tag.textContent = list.dataset.mine ?? '';
+        (li.querySelector('.cq-pick') ?? li).append(tag);
+      }
+      if (done === 1) window.plausible?.('selftest_start', { props: { catalog: list.dataset.catalog ?? '' } });
       const verdict = card.querySelector<HTMLElement>('.cq-verdict');
       if (verdict) {
         verdict.hidden = false;
@@ -167,13 +186,6 @@ let index = 0;
     list.addEventListener('click', e => {
       const li = (e.target as HTMLElement).closest<HTMLElement>('.cq-a');
       if (li) answer(li);
-    });
-    list.addEventListener('keydown', e => {
-      if (e.key !== 'Enter' && e.key !== ' ') return;
-      const li = (e.target as HTMLElement).closest<HTMLElement>('.cq-a[role="button"]');
-      if (!li) return;
-      e.preventDefault();
-      answer(li);
     });
 
     // Aus der Vorseite übernommener Selbsttest. Deep-Links auf eine Frage
