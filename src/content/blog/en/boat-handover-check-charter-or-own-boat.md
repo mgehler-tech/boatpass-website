@@ -23,7 +23,7 @@ howTo:
   description: "How to check a charter boat or your own boat before the first trip in six steps."
   steps:
     - name: "Clarify papers and responsibilities"
-      text: "Check that your license fits the boat and cruising area, ask to see the boat documents, clarify insurance and deductible, and note the charter company's emergency number."
+      text: "Check that your licence fits the boat and cruising area, ask to see the boat documents, clarify insurance and deductible, and note the charter company's emergency number."
     - name: "Walk around the boat"
       text: "Inspect the hull, superstructure, mooring lines, fenders and anchor for damage and take dated photos of anything unusual."
     - name: "Check the safety equipment"
@@ -48,11 +48,11 @@ With a **charter boat** there is a second layer: existing scratches, dents or br
 
 Before looking at the boat itself, sort out the formalities. It pays not to take anything for granted:
 
-- **Your own license:** Does your license match the boat and the cruising area? For inland waters you usually need the [SBF Inland](/en/sbf-inland/), for coastal and sea waters the [SBF Coastal](/en/sbf-coastal/). Which license applies where is explained in [SBF Validity: Which License Where](/en/blog/sbf-validity-which-license-where/).
+- **Your own licence:** Does your licence match the boat and the cruising area? For inland waters you usually need the [SBF Inland](/en/sbf-inland/), for coastal and sea waters the [SBF Coastal](/en/sbf-coastal/). Which licence applies where is explained in [SBF Validity: Which Licence Where](/en/blog/sbf-validity-which-license-where/).
 - **Boat papers:** Ask which documents belong to the boat and should be on board. Exactly which are required depends on the area, boat type and ownership. If in doubt, ask the charter company or the responsible authority instead of guessing.
 - **Insurance:** With charter, ask what the company's insurance covers and what deductible applies in case of damage. For your own boat, [Boat Insurance for Sport Boats](/en/blog/boat-insurance-for-sportboats-what-makes-sense/) explains what matters.
 - **Cruising area and restrictions:** Are there areas the company excludes, or rules on weather, night trips and crew?
-- **Contacts:** Note the number for breakdowns and emergencies at the charter company or harbor office.
+- **Contacts:** Note the number for breakdowns and emergencies at the charter company or harbour office.
 
 ## Step 2: Walk around the boat
 
@@ -103,9 +103,9 @@ Turn the helm from lock to lock and watch for smoothness and play. Ask whether t
 
 ## Step 5: Briefing and test run
 
-A good charter company offers a **briefing**. Use it actively: do not only listen, operate the important things yourself, from starting the engine to using the pumps and the radio. Ask about local features, such as shallows, currents or narrow passages near the harbor.
+A good charter company offers a **briefing**. Use it actively: do not only listen, operate the important things yourself, from starting the engine to using the pumps and the radio. Ask about local features, such as shallows, currents or narrow passages near the harbour.
 
-If possible, do a **short test run** in a sheltered area. Try starting off, stopping, reversing and a turn in tight space. That helps you judge the boat's behavior before it counts. For first maneuvers in harbor, [Docking and Undocking: Harbor Maneuvers for Beginners](/en/blog/docking-undocking-harbor-maneuvers/) is a good addition. Talking through a man-overboard maneuver with your crew also pays off, see [Man Overboard Maneuver](/en/blog/man-overboard-maneuver/).
+If possible, do a **short test run** in a sheltered area. Try starting off, stopping, reversing and a turn in tight space. That helps you judge the boat's behavior before it counts. For first manoeuvres in harbour, [Docking and Undocking: Harbour Manoeuvres for Beginners](/en/blog/docking-undocking-harbor-maneuvers/) is a good addition. Talking through a man-overboard manoeuvre with your crew also pays off, see [Man Overboard Manoeuvre](/en/blog/man-overboard-maneuver/).
 
 ## Step 6: Handover protocol and return
 
@@ -132,7 +132,7 @@ With your own boat you carry more responsibility but also have more freedom. Bes
 
 So you forget nothing, here is the flow in short:
 
-1. Clarify license, boat papers, insurance and contact numbers.
+1. Clarify licence, boat papers, insurance and contact numbers.
 2. Walk around: check and photograph hull, superstructure, lines, fenders, anchor.
 3. Check safety equipment: jackets, extinguishers, first aid, signals, bilge pump, radio.
 4. Test technology: fuel, oil, test run, lights, instruments, steering.
@@ -142,7 +142,7 @@ So you forget nothing, here is the flow in short:
 
 ## Conclusion
 
-A handover check costs a little time but saves stress, money and, in an emergency, safety. If you check papers, equipment and technology systematically, use the briefing actively and take the handover protocol seriously, you start your first trip more relaxed. That holds for a charter boat as much as for your own. The check does not replace a professional survey or a question to the charter company, but it is a solid foundation. If you are still preparing for the exam, you can practice the [SBF Inland exam questions](/en/sbf-inland-exam-questions/) and [SBF Coastal exam questions](/en/sbf-coastal-exam-questions/) with the Boatpass app in exam mode, using the official ELWIS question catalog, so that at your first handover you have not only the boat but also the rules firmly under control.
+A handover check costs a little time but saves stress, money and, in an emergency, safety. If you check papers, equipment and technology systematically, use the briefing actively and take the handover protocol seriously, you start your first trip more relaxed. That holds for a charter boat as much as for your own. The check does not replace a professional survey or a question to the charter company, but it is a solid foundation. If you are still preparing for the exam, you can practice the [SBF Inland exam questions](/en/sbf-inland-exam-questions/) and [SBF Coastal exam questions](/en/sbf-coastal-exam-questions/) with the BoatPass app in exam mode, using the official ELWIS question catalogue, so that at your first handover you have not only the boat but also the rules firmly under control.
 
 ## Sources
 

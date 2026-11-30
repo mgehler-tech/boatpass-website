@@ -101,8 +101,8 @@ export const APP_PICKS: { ids: string[]; need: { de: string; en: string }; label
 export const LEARNING_APPS: LearningApp[] = [
   {
     id: 'boatpass',
-    name: 'Boatpass',
-    vendor: 'Boatpass',
+    name: 'BoatPass',
+    vendor: 'BoatPass',
     playUrl: PLAY_STORE_URL,
     appStoreUrl: APP_STORE_URL,
     website: 'https://boatpass.de/',
@@ -399,7 +399,7 @@ export function appById(id: string): LearningApp {
 }
 
 /**
- * Boatpass-Rating für die MobileApplication-Schema der Startseite.
+ * BoatPass-Rating für die MobileApplication-Schema der Startseite.
  * Manuell gepflegt statt per Live-Scraping (Google liefert Play-Store-Ratings
  * an Datacenter-/CI-IPs wie GitHub Actions nicht zuverlässig aus – Stand DATA_AS_OF).
  */
@@ -416,13 +416,13 @@ export function formatRating(score: number): string {
 /** Anzeige: immer zwei Nachkommastellen, damit dieselbe Note überall gleich aussieht (5,00). */
 export const displayRating = (score: number, lang: 'de' | 'en') => score.toFixed(2).replace('.', lang === 'de' ? ',' : '.');
 
-export function getBoatpassRating(): AppRating | null {
+export function getBoatPassRating(): AppRating | null {
   const app = appById('boatpass');
   if (!app.rating || !app.ratingCount) return null;
   return { score: app.rating, ratings: app.ratingCount };
 }
 
-export function getBoatpassIosRating(): AppRating | null {
+export function getBoatPassIosRating(): AppRating | null {
   const app = appById('boatpass');
   if (!app.iosRating || !app.iosRatingCount) return null;
   return { score: app.iosRating, ratings: app.iosRatingCount };
@@ -434,10 +434,10 @@ export const MIN_STORE_RATINGS = 10;
 export type StoreKey = 'ios' | 'play';
 
 /** Store-Bewertungen für die Anzeige (Footer): nur Stores mit genug Bewertungen, Reihenfolge ios, play. */
-export function getBoatpassStoreRatingsForDisplay(): { store: StoreKey; rating: AppRating }[] {
+export function getBoatPassStoreRatingsForDisplay(): { store: StoreKey; rating: AppRating }[] {
   const all: { store: StoreKey; rating: AppRating | null }[] = [
-    { store: 'ios', rating: getBoatpassIosRating() },
-    { store: 'play', rating: getBoatpassRating() },
+    { store: 'ios', rating: getBoatPassIosRating() },
+    { store: 'play', rating: getBoatPassRating() },
   ];
   return all.filter(
     (r): r is { store: StoreKey; rating: AppRating } => r.rating !== null && r.rating.ratings >= MIN_STORE_RATINGS,
@@ -460,7 +460,7 @@ function storeRatings(app: LearningApp): AppRating | null {
 }
 
 /** Google Play + App Store zusammen – für Hero und strukturierte Daten. */
-export function getBoatpassCombinedRating(): AppRating | null {
+export function getBoatPassCombinedRating(): AppRating | null {
   return storeRatings(appById('boatpass'));
 }
 

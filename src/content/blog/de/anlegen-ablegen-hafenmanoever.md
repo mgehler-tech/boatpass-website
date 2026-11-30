@@ -102,7 +102,7 @@ Fender schützen den Rumpf, ersetzen aber kein sauberes Manöver. Ein paar Grund
 
 An- und Ablegen lernst du in erster Linie praktisch, am Steuer und am Steg. Die Theorie dazu (Kräfte, Ablaufplanung, Begriffe wie Vor- und Achterspring) gehört aber ebenso zur Prüfungsvorbereitung. Wie die gesamte praktische Prüfung aufgebaut ist und welche weiteren Manöver verlangt werden, zeigt der Überblick [SBF Prüfung: so läuft sie ab](/sbf-pruefung-ablauf/). Für das ebenfalls prüfungsrelevante Mann-über-Bord-Manöver findest du eine Schritt-für-Schritt-Anleitung im Artikel [Mann-über-Bord-Manöver](/blog/mann-ueber-bord-manoever/), und welche Knoten du dafür sicher beherrschen solltest, steht im Beitrag zu den [wichtigsten Knoten für den SBF](/blog/wichtigste-knoten-sbf/).
 
-Die Theoriefragen rund um Manöver, Vorfahrtsregeln und Verhalten im Hafen kannst du gezielt mit dem offiziellen ELWIS-Fragenkatalog in der [Boatpass-App](/sbf-see-pruefungsfragen/) im Prüfungsmodus üben, praktisch geübt wird das Manövrieren dagegen am besten direkt auf dem Wasser, idealerweise mit einem erfahrenen Fahrlehrer oder Skipper an Bord.
+Die Theoriefragen rund um Manöver, Vorfahrtsregeln und Verhalten im Hafen kannst du gezielt mit dem offiziellen ELWIS-Fragenkatalog in der [BoatPass-App](/sbf-see-pruefungsfragen/) im Prüfungsmodus üben, praktisch geübt wird das Manövrieren dagegen am besten direkt auf dem Wasser, idealerweise mit einem erfahrenen Fahrlehrer oder Skipper an Bord.
 
 ## Fazit
 

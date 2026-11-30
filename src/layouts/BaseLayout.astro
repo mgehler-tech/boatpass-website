@@ -124,8 +124,8 @@ const { title, description, lang, ogImage, ogImageWidth, ogImageHeight, type, sh
     <Header lang={lang} altUrl={altUrl} hasAlternate={hasAlternate} currentPath={currentPath} transparentAtTop={heroHeader} />
     <main id="main-content">
       <slot />
+      {showCta && <CtaBanner lang={lang} />}
     </main>
-    {showCta && <CtaBanner lang={lang} />}
     <Footer lang={lang} />
     <script>
       import { initThemeToggles } from '../scripts/theme-toggle';

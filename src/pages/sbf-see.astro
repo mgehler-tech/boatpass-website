@@ -38,7 +38,7 @@ const faqs = [
   },
   {
     q: 'Was ist die Navigationsaufgabe?',
-    a: 'In der Navigationsaufgabe arbeitest du mit einer amtlichen Übungsseekarte: Kurse ablesen und umrechnen, Peilungen eintragen, den eigenen Standort bestimmen und Distanz, Zeit und Geschwindigkeit berechnen. Gezeiten kommen darin nicht vor. Sie gilt als anspruchsvollster Teil der Prüfung – deshalb übst du sie bei Boatpass gezielt und getrennt vom Fragebogen.',
+    a: 'In der Navigationsaufgabe arbeitest du mit einer amtlichen Übungsseekarte: Kurse ablesen und umrechnen, Peilungen eintragen, den eigenen Standort bestimmen und Distanz, Zeit und Geschwindigkeit berechnen. Gezeiten kommen darin nicht vor. Sie gilt als anspruchsvollster Teil der Prüfung – deshalb übst du sie bei BoatPass gezielt und getrennt vom Fragebogen.',
   },
   {
     q: 'Welche Voraussetzungen muss ich erfüllen?',
@@ -83,7 +83,7 @@ const courseSchema = {
   "inLanguage": "de",
   "provider": {
     "@type": "Organization",
-    "name": "Boatpass",
+    "name": "BoatPass",
     "url": "https://boatpass.de",
   },
   "educationalLevel": "Beginner",
@@ -130,7 +130,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 
 <BaseLayout
   title="SBF See lernen – Sportbootführerschein See App"
-  description="Lerne für den SBF See mit der Boatpass-App: offizieller ELWIS-Fragenkatalog, realistische Prüfungssimulation & Navigationsaufgaben. Kostenlos starten."
+  description="Lerne für den SBF See mit der BoatPass-App: offizieller ELWIS-Fragenkatalog, realistische Prüfungssimulation & Navigationsaufgaben. Kostenlos starten."
   lang="de"
   altUrl="https://boatpass.de/en/sbf-coastal/"
 >
@@ -170,7 +170,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <div class="pg-answer">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
-          Der SBF See (Sportbootführerschein See) ist die amtliche Fahrerlaubnis für Sportboote auf den Seeschifffahrtsstraßen von Nord- und Ostsee. Die Theorieprüfung umfasst <strong>39 Fragen in 60 Minuten</strong>: einen Fragebogen mit 30 Fragen (mind. <strong>5 von 7 Basis- und 18 von 23 spezifischen Fragen</strong> richtig) sowie eine Navigationsaufgabe mit 9 Fragen (mind. 7 richtig). Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog See; Boatpass trainiert alle Inhalte inklusive Navigation mit Prüfungssimulation und Fehlertraining.
+          Der SBF See (Sportbootführerschein See) ist die amtliche Fahrerlaubnis für Sportboote auf den Seeschifffahrtsstraßen von Nord- und Ostsee. Die Theorieprüfung umfasst <strong>39 Fragen in 60 Minuten</strong>: einen Fragebogen mit 30 Fragen (mind. <strong>5 von 7 Basis- und 18 von 23 spezifischen Fragen</strong> richtig) sowie eine Navigationsaufgabe mit 9 Fragen (mind. 7 richtig). Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog See; BoatPass trainiert alle Inhalte inklusive Navigation mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
     </section>
@@ -188,11 +188,11 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 
     <!-- Wie die App hilft: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
     <section class="pg-section">
-      <h2 class="pg-h2">So hilft Boatpass beim SBF See</h2>
+      <h2 class="pg-h2">So hilft BoatPass beim SBF See</h2>
       <div class="pg-rows">
         {([
           { icon: 'book', title: 'Vollständiger ELWIS-Katalog See', desc: 'Alle offiziellen Fragen für den SBF See – inklusive Navigation – immer auf aktuellem Stand.' },
-          { icon: 'compass', title: 'Navigationsfragen gezielt üben', desc: 'Die Navigationsaufgaben sind der schwierigste Teil. Boatpass trainiert sie separat.' },
+          { icon: 'compass', title: 'Navigationsfragen gezielt üben', desc: 'Die Navigationsaufgaben sind der schwierigste Teil. BoatPass trainiert sie separat.' },
           { icon: 'target', title: 'Prüfungssimulation', desc: 'Echte Prüfungsbedingungen: 39 Fragen, 60 Minuten, getrennte Bestehensgrenze – genau wie am Prüfungstag.' },
           { icon: 'refresh', title: 'Fehlertraining', desc: 'Nur die Fragen üben, die du noch nicht kennst – keine Zeit verschwenden.' },
         ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
@@ -261,7 +261,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
         <div class="pg-card">
           <p class="pg-kpi pg-kpi--accent">ab 9,99 €</p>
-          <p class="pg-card-text">Theorie lernen mit Boatpass</p>
+          <p class="pg-card-text">Theorie lernen mit BoatPass</p>
         </div>
       </div>
       <PageLink lang="de" href="/sbf-kosten/">Alle SBF-Kosten im Detail</PageLink>

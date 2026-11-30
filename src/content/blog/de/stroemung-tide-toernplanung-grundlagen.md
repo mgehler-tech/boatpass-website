@@ -100,7 +100,7 @@ Wer diese Schritte zur Routine macht, gewinnt spürbar an Sicherheit und Gelasse
 
 ## So kommt das Thema in der Prüfung vor
 
-Im theoretischen Teil des [SBF See](/sbf-see/) werden Grundbegriffe rund um [Gezeiten, Strömung und deren Auswirkung auf die Navigation](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/) abgefragt, häufig im Zusammenhang mit der [Navigationsaufgabe](/blog/sbf-see-navigationsaufgaben-erklaert/). Auch wenn die praktische Törnplanung über den reinen Prüfungsstoff hinausgeht, hilft ein solides Verständnis der Zusammenhänge, die entsprechenden Fragen im ELWIS-Fragenkatalog sicher zu beantworten. In der Boatpass-App kannst du die Fragen zu Gezeiten und Strömung gezielt üben und siehst direkt, wo noch Wissenslücken bestehen.
+Im theoretischen Teil des [SBF See](/sbf-see/) werden Grundbegriffe rund um [Gezeiten, Strömung und deren Auswirkung auf die Navigation](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/) abgefragt, häufig im Zusammenhang mit der [Navigationsaufgabe](/blog/sbf-see-navigationsaufgaben-erklaert/). Auch wenn die praktische Törnplanung über den reinen Prüfungsstoff hinausgeht, hilft ein solides Verständnis der Zusammenhänge, die entsprechenden Fragen im ELWIS-Fragenkatalog sicher zu beantworten. In der BoatPass-App kannst du die Fragen zu Gezeiten und Strömung gezielt üben und siehst direkt, wo noch Wissenslücken bestehen.
 
 ## Fazit
 

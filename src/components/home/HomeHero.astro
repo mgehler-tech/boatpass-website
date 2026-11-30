@@ -75,7 +75,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
       <div class="hh-copy">
         <h1 id="hh-title" class="hh-title">
           {t.hero.headline1}<br />
-          {t.hero.headline2}<br />
+          {t.hero.headline2 && <Fragment>{t.hero.headline2}<br /></Fragment>}
           <span class="hh-accent">{t.hero.headlineAccent}</span>
         </h1>
 

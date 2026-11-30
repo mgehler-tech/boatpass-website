@@ -95,7 +95,7 @@ Die Saison für Wassersport ist in Deutschland grundsätzlich auf die wärmeren 
 
 ## Fazit
 
-Deutschland bietet vom ruhigen Seenrevier bis zur tidenbeeinflussten Küste ein breites Spektrum an Wassersportmöglichkeiten, für die je nach Lage der SBF Binnen, der SBF See oder, am Bodensee, das BSP erforderlich ist. Wer sich vorab mit den Besonderheiten des gewünschten Reviers vertraut macht, plant nicht nur rechtlich sicherer, sondern findet auch leichter das passende Revier für den eigenen Erfahrungsstand. Für die Prüfungsvorbereitung, egal ob SBF Binnen oder SBF See, hilft dir die Boatpass-App mit dem offiziellen ELWIS-Fragenkatalog und einem realistischen Prüfungsmodus, damit du für dein Wunschrevier bestens gerüstet bist.
+Deutschland bietet vom ruhigen Seenrevier bis zur tidenbeeinflussten Küste ein breites Spektrum an Wassersportmöglichkeiten, für die je nach Lage der SBF Binnen, der SBF See oder, am Bodensee, das BSP erforderlich ist. Wer sich vorab mit den Besonderheiten des gewünschten Reviers vertraut macht, plant nicht nur rechtlich sicherer, sondern findet auch leichter das passende Revier für den eigenen Erfahrungsstand. Für die Prüfungsvorbereitung, egal ob SBF Binnen oder SBF See, hilft dir die BoatPass-App mit dem offiziellen ELWIS-Fragenkatalog und einem realistischen Prüfungsmodus, damit du für dein Wunschrevier bestens gerüstet bist.
 
 ## Quellen
 

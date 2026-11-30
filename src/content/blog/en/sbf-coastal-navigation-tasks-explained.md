@@ -17,13 +17,13 @@ faq:
   - question: "Which tools am I allowed to bring to the SBF Coastal navigation task?"
     answer: "You need a course plotter (navigation triangle) for plotting and reading off courses, dividers for measuring distances, and a pencil and eraser. Under the German Recreational Boat Licence Regulation, the only permitted aids are a navigation triangle, a set square, a parallel ruler, a Portland plotter and dividers. A calculator is not allowed, so you work out time and speed calculations by hand."
   - question: "Which nautical chart is used in the SBF Coastal exam?"
-    answer: "All navigation tasks are based on the training chart D49 – a chart excerpt of the mouths of the Jade, Weser and Elbe. It is the official basis for all 15 navigation tasks in the official ELWIS question catalog."
+    answer: "All navigation tasks are based on the training chart D49 – a chart excerpt of the mouths of the Jade, Weser and Elbe. It is the official basis for all 15 navigation tasks in the official ELWIS question catalogue."
 howTo:
   name: "How to prepare for the navigation task"
   description: "Four steps to prepare specifically for the SBF Coastal navigation task."
   steps:
     - name: "Work through all 15 tasks"
-      text: "There are exactly 15 navigation tasks in the official question catalog – anyone who has worked through all 15 cleanly at least once knows every task type and every difficulty that can come up in the exam."
+      text: "There are exactly 15 navigation tasks in the official question catalogue – anyone who has worked through all 15 cleanly at least once knows every task type and every difficulty that can come up in the exam."
     - name: "Know the conversions by heart"
       text: "The formula rwK → mwK → MgK (and back) has to be solid. The most common mistakes happen with the signs of variation and deviation."
     - name: "Practice with the real chart"
@@ -32,7 +32,7 @@ howTo:
       text: "Learn the most important symbols of Chart 1 / INT 1 – lighthouses, buoys, depth contours, wrecks and restricted areas."
 ---
 
-For many candidates, the navigation task is the biggest hurdle of the [SBF Coastal license](/en/sbf-coastal/). It's what sets the SBF Coastal apart from the SBF Inland – and it requires a basic understanding of [working with a nautical chart](/en/blog/how-to-read-a-nautical-chart/). In this article we explain the exact structure, the task types and give tips for preparation. The solution for each task type, step by step and with worked examples, is on the page [SBF Coastal navigation tasks](/en/sbf-coastal-navigation-tasks/).
+For many candidates, the navigation task is the biggest hurdle of the [SBF Coastal licence](/en/sbf-coastal/). It's what sets the SBF Coastal apart from the SBF Inland – and it requires a basic understanding of [working with a nautical chart](/en/blog/how-to-read-a-nautical-chart/). In this article we explain the exact structure, the task types and give tips for preparation. The solution for each task type, step by step and with worked examples, is on the page [SBF Coastal navigation tasks](/en/sbf-coastal-navigation-tasks/).
 
 ## What is the navigation task?
 
@@ -46,11 +46,11 @@ Of the 9 navigation questions you have to answer **at least 7 correctly**. The n
 
 All navigation tasks are based on the **training chart D49** – a chart excerpt of the mouths of the Jade, Weser and Elbe (also known as training chart 49 or INT 1463). In the exam you receive a to-scale excerpt of this chart on which you plot courses, determine positions and enter bearings.
 
-The D49 isn't a practice chart that's only for studying – it's the official basis for all 15 navigation tasks in the official question catalog.
+The D49 isn't a practice chart that's only for studying – it's the official basis for all 15 navigation tasks in the official question catalogue.
 
 ## The official question catalog: 15 navigation tasks
 
-The question catalog from ELWIS (Electronic Waterways Information Service) contains exactly **15 navigation tasks**, each with its own chart excerpt. In the exam you get one of these 15 tasks – you don't know in advance which one.
+The question catalogue from ELWIS (Electronic Waterways Information Service) contains exactly **15 navigation tasks**, each with its own chart excerpt. In the exam you get one of these 15 tasks – you don't know in advance which one.
 
 From a pool of 15 possible sub-questions, 9 are selected for each task. This means: the question types repeat, but the specific values and positions change from task to task.
 
@@ -134,7 +134,7 @@ The questions on navigation marks and chart entries are pure knowledge questions
 
 ## Conclusion
 
-The navigation task in the SBF Coastal is demanding but manageable. There are exactly 15 tasks in the official question catalog, and the task types repeat. Anyone who works through all 15 tasks, masters the conversion formulas and practices with the real D49 chart is well prepared. In the Boatpass app you can train the navigation questions in a targeted way – separately from the rest of the question catalog.
+The navigation task in the SBF Coastal is demanding but manageable. There are exactly 15 tasks in the official question catalogue, and the task types repeat. Anyone who works through all 15 tasks, masters the conversion formulas and practices with the real D49 chart is well prepared. In the BoatPass app you can train the navigation questions in a targeted way – separately from the rest of the question catalogue.
 
 ## Sources
 

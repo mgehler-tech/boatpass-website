@@ -31,7 +31,7 @@ howTo:
 
 You may already know that channel 16 is the calling and distress channel and what MAYDAY means. The tricky part starts when you sit at the microphone for the first time: What do you say, and in which order? When do you switch channels? How do you end the conversation? This article walks you through a typical radio exchange with **example dialogues** and explains the rules behind it, so that radio procedure is second nature in real life and in the exam.
 
-A quick note up front: the examples follow **VHF marine radio** and its internationally common procedure. The exact wording, the channel plan for your area and the current rules are set out in the official question catalogue and in local waterway information. The dialogues here are **learning examples**, not a script to memorize word for word. (In inland radio, German is usually spoken, with "hier ist" instead of "this is". In Germany, the radio certificates are the SRC for sea and the UBI for inland waters, both separate from the Sportbootführerschein, the recreational boating license.)
+A quick note up front: the examples follow **VHF marine radio** and its internationally common procedure. The exact wording, the channel plan for your area and the current rules are set out in the official question catalogue and in local waterway information. The dialogues here are **learning examples**, not a script to memorize word for word. (In inland radio, German is usually spoken, with "hier ist" instead of "this is". In Germany, the radio certificates are the SRC for sea and the UBI for inland waters, both separate from the Sportbootführerschein, the recreational boating licence.)
 
 ## The basic idea: short, clear, one sender at a time
 
@@ -126,4 +126,4 @@ Which radio exam fits your waters is shown on the pages for [SRC](/en/src/) and 
 
 A radio conversation always follows the same pattern: **call** on the calling channel, **reply** with a channel proposal, **switch** to the working channel, a short **conversation** with clear terms and finally a clean **close** with "out" and a switch back to channel 16. The **distress call** follows an even stricter scheme that you should master before you need it. If you have practiced the sequences out loud, you will radio calmly day to day and purposefully in an emergency.
 
-The **Boatpass app** supports your [preparation for SRC and UBI](/en/radio-certificate-app/) with the official question catalogues, a realistic exam mode and targeted mistake training. That way channels, procedure words and the distress sequence are in your head when you pick up the microphone for the first time.
+The **BoatPass app** supports your [preparation for SRC and UBI](/en/radio-certificate-app/) with the official question catalogues, a realistic exam mode and targeted mistake training. That way channels, procedure words and the distress sequence are in your head when you pick up the microphone for the first time.

@@ -140,7 +140,7 @@ Buche den Prüfungstermin **vor** dem Ende deiner Lernphase. Eine konkrete Deadl
 
 Für den [SBF Binnen](/sbf-binnen/) sind bei realistischem Lernaufwand **4–5 Wochen** für die meisten Kandidaten ausreichend. Für den SBF See kommen ein bis zwei Wochen für die Kartenarbeit dazu. Der Schlüssel ist Regelmäßigkeit, nicht Intensität, und prüfungsreif bist du, wenn du Probeprüfungen wiederholt mit Puffer bestehst.
 
-Starte heute mit 15 Fragen in der [Boatpass-App](/app/): offizieller ELWIS-Fragenkatalog, Fehler-Tracking und ein Prüfungsmodus mit den echten Bestehensgrenzen, damit du jederzeit siehst, wie weit du bist.
+Starte heute mit 15 Fragen in der [BoatPass-App](/app/): offizieller ELWIS-Fragenkatalog, Fehler-Tracking und ein Prüfungsmodus mit den echten Bestehensgrenzen, damit du jederzeit siehst, wie weit du bist.
 
 ## Quellen
 

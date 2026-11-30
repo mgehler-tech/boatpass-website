@@ -187,7 +187,7 @@ Fünf Minuten täglich bringen mehr als eine lange Session vor der Prüfung. Kno
 
 ## Fazit
 
-Für die SBF-See-Praxis musst du von sieben verlangten Knoten aus der Liste der neun mindestens sechs sicher knüpfen und ihren Zweck erklären – Palstek, Rundtörn mit zwei halben Schlägen und das Belegen einer Klampe gehören zu den Wichtigsten. Mit einem Stück Tampen und ein paar Minuten täglich hast du sie schnell drauf. Während du die Praxis übst, kannst du die Theorie parallel in der Boatpass-App mit dem offiziellen ELWIS-Fragenkatalog trainieren – so bist du für beide Prüfungsteile vorbereitet.
+Für die SBF-See-Praxis musst du von sieben verlangten Knoten aus der Liste der neun mindestens sechs sicher knüpfen und ihren Zweck erklären – Palstek, Rundtörn mit zwei halben Schlägen und das Belegen einer Klampe gehören zu den Wichtigsten. Mit einem Stück Tampen und ein paar Minuten täglich hast du sie schnell drauf. Während du die Praxis übst, kannst du die Theorie parallel in der BoatPass-App mit dem offiziellen ELWIS-Fragenkatalog trainieren – so bist du für beide Prüfungsteile vorbereitet.
 
 ## Quellen
 

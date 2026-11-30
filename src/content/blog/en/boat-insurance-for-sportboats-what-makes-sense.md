@@ -34,13 +34,13 @@ faq:
     answer: "Generally not, on charter boats liability cover is usually part of the charter contract, often combined with a security deposit for smaller damages. Some charter companies also offer an optional damage waiver that reduces your deposit exposure in case of a claim."
 ---
 
-You've just passed your [Sportbootführerschein](/en/sbf-exam/), the German sport boat license, and a boat of your own is within reach. The next question comes up quickly: what insurance do you actually need? Unlike cars, boats in Germany aren't subject to a nationwide compulsory insurance law, but that doesn't mean you should skip the question. A single incident on the water can get expensive fast. This article walks you through the common building blocks and helps you judge what fits your situation.
+You've just passed your [Sportbootführerschein](/en/sbf-exam/), the German sport boat licence, and a boat of your own is within reach. The next question comes up quickly: what insurance do you actually need? Unlike cars, boats in Germany aren't subject to a nationwide compulsory insurance law, but that doesn't mean you should skip the question. A single incident on the water can get expensive fast. This article walks you through the common building blocks and helps you judge what fits your situation.
 
 ## Do you actually need boat insurance?
 
 The short answer: there's no general legal requirement for third-party liability insurance on boats in Germany, at least nothing comparable to the mandatory liability insurance for cars. That doesn't mean you're free of obligations in practice, though. Plenty of parties expect proof of liability cover before they let you on the water, including:
 
-- **Marinas and harbors**, before assigning you a berth.
+- **Marinas and harbours**, before assigning you a berth.
 - **Boating clubs**, as a condition of membership or for storing your boat.
 - **Charter companies**, if you [charter a boat](/en/blog/own-boat-or-charter-boat-sbf/) instead of buying one. Liability cover is usually already built into the charter contract or required separately.
 - **Foreign authorities and waters**, since some countries require proof of liability insurance on board. See our article on [SBF validity abroad](/en/blog/sbf-valid-abroad/) for more on this.
@@ -55,7 +55,7 @@ Things worth comparing between policies:
 
 - **Coverage limit**: how much does the policy pay out at most in case of a claim? A sufficiently high coverage limit matters more than a low premium.
 - **Geographic scope**: does the policy only cover inland waters, or also coastal and open sea, and in which countries? If you plan to travel abroad, clarify this in advance.
-- **Co-insured persons**: does the policy also cover other people who operate the boat with your permission, such as family members or friends with their own license?
+- **Co-insured persons**: does the policy also cover other people who operate the boat with your permission, such as family members or friends with their own licence?
 - **Boat type and engine power**: some policies differentiate by horsepower, boat type (motor or sailboat), or intended use.
 
 ## Hull insurance – protecting your own boat
@@ -79,11 +79,11 @@ Beyond liability and hull cover, many insurers offer additional building blocks 
 - **Legal protection insurance for water sports**: helps with legal disputes related to the boat, for example disagreements over damages or contract issues with boatyards and marinas.
 - **Salvage costs**: some policies include the cost of recovery after running aground or engine failure, which can be practical in tricky waters.
 
-Not every building block is necessary for every owner. Someone taking a small boat out on a lake occasionally has different needs than someone regularly sailing offshore with guests. It's also worth checking who is covered to operate the boat: some policies require that anyone at the helm hold a valid boating license, while others allow license-free operation under certain conditions, for example with small, low-powered boats. Clarify these details before signing, so there are no unpleasant surprises if something happens.
+Not every building block is necessary for every owner. Someone taking a small boat out on a lake occasionally has different needs than someone regularly sailing offshore with guests. It's also worth checking who is covered to operate the boat: some policies require that anyone at the helm hold a valid boating licence, while others allow licence-free operation under certain conditions, for example with small, low-powered boats. Clarify these details before signing, so there are no unpleasant surprises if something happens.
 
 ## What if you don't own a boat?
 
-If you don't own a boat but charter one, or use a [license-free boat under 15 hp](/en/blog/boating-without-license-15-hp/), you generally don't need your own boat insurance. On charter boats, liability cover is usually part of the charter contract, often combined with a security deposit that covers smaller damages. Still, it's worth checking the contract terms in advance: some charter companies offer an optional **damage waiver** that reduces your deposit exposure in case of a claim. These add-ons are voluntary, but worth considering, especially for less experienced skippers.
+If you don't own a boat but charter one, or use a [licence-free boat under 15 hp](/en/blog/boating-without-license-15-hp/), you generally don't need your own boat insurance. On charter boats, liability cover is usually part of the charter contract, often combined with a security deposit that covers smaller damages. Still, it's worth checking the contract terms in advance: some charter companies offer an optional **damage waiver** that reduces your deposit exposure in case of a claim. These add-ons are voluntary, but worth considering, especially for less experienced skippers.
 
 ## Motorboat or sailboat – do requirements differ?
 
@@ -98,7 +98,7 @@ Blanket price estimates aren't very useful, since the premium for boat insurance
 - **Boat value and replacement cost**: a higher-value boat generally means a higher premium, especially for hull cover.
 - **Engine power**: horsepower and engine type (outboard, inboard, auxiliary engine on a sailboat) factor into the assessment.
 - **Cruising area**: a purely inland area is often assessed differently than coastal waters or international trips.
-- **Skipper's age and experience**: some insurers take into account how long you've held your license and how much experience you have.
+- **Skipper's age and experience**: some insurers take into account how long you've held your licence and how much experience you have.
 - **Claims history and no-claims discount**: as with car insurance, a claim-free history can have a positive effect on the premium.
 - **Deductible**: a higher deductible typically lowers the ongoing premium.
 
@@ -120,7 +120,7 @@ Before committing to a policy, a structured comparison helps:
 
 ## Conclusion
 
-There's no legal requirement for boat insurance in Germany, but third-party liability cover is still the most sensible first building block for most owners, not least because marinas, clubs, and sometimes foreign authorities require it. Whether you add hull insurance, personal accident cover, or legal protection on top depends on the boat's value, how you use it, and your own risk tolerance. If you charter, most of these questions are handled for you, but it's still worth knowing the charter company's contract terms. Just as important as the right insurance is solid practical knowledge: the Boatpass app helps you prepare specifically for your SBF exam using the official ELWIS question catalog, so you're well prepared on the water too, insurance questions aside.
+There's no legal requirement for boat insurance in Germany, but third-party liability cover is still the most sensible first building block for most owners, not least because marinas, clubs, and sometimes foreign authorities require it. Whether you add hull insurance, personal accident cover, or legal protection on top depends on the boat's value, how you use it, and your own risk tolerance. If you charter, most of these questions are handled for you, but it's still worth knowing the charter company's contract terms. Just as important as the right insurance is solid practical knowledge: the BoatPass app helps you prepare specifically for your SBF exam using the official ELWIS question catalogue, so you're well prepared on the water too, insurance questions aside.
 
 ## Sources
 

@@ -15,7 +15,7 @@ faq:
   - question: "What is the 30-30 rule for thunderstorms?"
     answer: "Count the seconds between the flash and the thunder and divide by three, which gives you the storm's approximate distance in kilometers. As a rule of thumb, if fewer than 30 seconds pass between flash and thunder, you should get off the water or otherwise get to safety without delay. The second 30 refers to waiting: the danger is only considered over 30 minutes after the last thunder."
   - question: "What should I do if a thunderstorm catches me on the water?"
-    answer: "Head for the nearest safe harbor or a sheltered bay, put on life jackets, secure loose gear, and avoid contact with metal fittings such as the rail, shrouds, or mast while the storm passes. Stay as low in the boat as you can and don't go into the water."
+    answer: "Head for the nearest safe harbour or a sheltered bay, put on life jackets, secure loose gear, and avoid contact with metal fittings such as the rail, shrouds, or mast while the storm passes. Stay as low in the boat as you can and don't go into the water."
   - question: "Can lightning damage my boat even if no one on board is hurt?"
     answer: "Yes. A lightning strike can damage electronics, the compass, and the electrical system even when nobody on board is injured. After a strike, check the compass, navigation equipment, and hull for damage, and have it inspected by a professional if you're unsure."
 howTo:
@@ -26,8 +26,8 @@ howTo:
       text: "Watch for towering cumulonimbus clouds, a sky that darkens quickly, a falling barometer, freshening or shifting wind, and distant rumbles of thunder."
     - name: "Estimate the distance with the 30-30 rule"
       text: "Count the seconds between the flash and the thunder and divide by three. If fewer than 30 seconds pass between them, act promptly."
-    - name: "Head for a safe harbor and put on life jackets"
-      text: "Set a course for the nearest safe harbor or a sheltered bay and put on life jackets before conditions deteriorate."
+    - name: "Head for a safe harbour and put on life jackets"
+      text: "Set a course for the nearest safe harbour or a sheltered bay and put on life jackets before conditions deteriorate."
     - name: "Prepare the boat"
       text: "Secure loose gear, bring in fishing rods, keep portable electronics away from antennas, and brief everyone on board."
     - name: "Keep clear of metal fittings during the storm"
@@ -40,7 +40,7 @@ A glassy-calm lake, hardly any wind, and suddenly a dark wall of cloud builds on
 
 ## Why Thunderstorms Are Especially Dangerous on the Water
 
-On open water there are usually no taller objects than your boat. A mast, an antenna, or even a person standing upright can become the tallest point in the surrounding area, and lightning tends to strike exposed objects. On top of that, unlike on land, where you can retreat to a building or a car, on the water you're stuck with your boat. Heading back to the nearest safe harbor takes time, and that time can run short if a storm builds quickly.
+On open water there are usually no taller objects than your boat. A mast, an antenna, or even a person standing upright can become the tallest point in the surrounding area, and lightning tends to strike exposed objects. On top of that, unlike on land, where you can retreat to a building or a car, on the water you're stuck with your boat. Heading back to the nearest safe harbour takes time, and that time can run short if a storm builds quickly.
 
 Thunderstorms over water often come with **gusts**, sudden wind shifts, and heavy rain that reduce visibility and make the boat harder to handle. The combination of lightning risk, squally winds, and poor visibility is exactly why acting early and sensibly matters so much with this kind of weather.
 
@@ -66,7 +66,7 @@ As a guideline: if **fewer than 30 seconds** pass between the flash and the thun
 
 Once you've spotted a storm in time, every minute counts. Sensible steps include:
 
-- **Set a course for the nearest safe harbor or a sheltered bay.** If a harbor is no longer reachable in time, look for the most sheltered water you can find, away from open, exposed areas.
+- **Set a course for the nearest safe harbour or a sheltered bay.** If a harbour is no longer reachable in time, look for the most sheltered water you can find, away from open, exposed areas.
 - **Put on life jackets** before conditions deteriorate, not once the storm has already arrived.
 - **Secure loose gear** so nothing flies around or goes overboard in gusts or rough water.
 - **Move portable electronics away from antennas and metal fittings** where practical, and switch them off if you can.
@@ -92,7 +92,7 @@ Thunderstorms usually form when the air near the ground heats up strongly, which
 
 Even experienced skippers sometimes underestimate thunderstorms. Common mistakes include:
 
-- **Waiting too long to react.** If you only respond once the storm is nearly overhead, you often no longer have time to reach a safe harbor.
+- **Waiting too long to react.** If you only respond once the storm is nearly overhead, you often no longer have time to reach a safe harbour.
 - **Continuing the trip despite warning signs**, for example because you're determined to reach a planned destination.
 - **Staying in the water or swimming**, assuming the storm will pass before anything happens.
 - **Continuing to fish or hold other long, upright objects** as the storm approaches.
@@ -115,11 +115,11 @@ If lightning strikes near or directly on your boat, it can have consequences eve
 
 ## Thunderstorm Behavior and the SBF Exam
 
-Thunderstorms aren't a standalone exam topic with fixed memorization points the way the Beaufort scale or navigation lights are. But they fall under the broader area of **weather knowledge** and **good seamanship**, both of which play a role in the theory part of the [SBF Coastal](/en/sbf-coastal/) exam. If you can read weather signs like falling pressure or towering cloud formations, and you know how warning levels in marine weather reports work, you're well prepared both for the exam and for actual conditions on the water. You can practice the relevant weather questions from the [official ELWIS question catalog](/en/sbf-coastal-exam-questions/) in the Boatpass app.
+Thunderstorms aren't a standalone exam topic with fixed memorization points the way the Beaufort scale or navigation lights are. But they fall under the broader area of **weather knowledge** and **good seamanship**, both of which play a role in the theory part of the [SBF Coastal](/en/sbf-coastal/) exam. If you can read weather signs like falling pressure or towering cloud formations, and you know how warning levels in marine weather reports work, you're well prepared both for the exam and for actual conditions on the water. You can practice the relevant weather questions from the [official ELWIS question catalogue](/en/sbf-coastal-exam-questions/) in the BoatPass app.
 
 ## Conclusion
 
-Thunderstorms are one of the weather situations where caution and acting early make the real difference to safety on board. Knowing warning signs like towering clouds and falling pressure, using the 30-30 rule as a rough guide, and heading for a safe harbor in good time all cut the risk significantly. If a storm can't be avoided, keeping your distance from metal fittings, staying low in the boat, and keeping the crew calm will help you get through it safely.
+Thunderstorms are one of the weather situations where caution and acting early make the real difference to safety on board. Knowing warning signs like towering clouds and falling pressure, using the 30-30 rule as a rough guide, and heading for a safe harbour in good time all cut the risk significantly. If a storm can't be avoided, keeping your distance from metal fittings, staying low in the boat, and keeping the crew calm will help you get through it safely.
 
 ## Sources
 

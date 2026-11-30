@@ -16,14 +16,14 @@ const de = lang === 'de';
 const see = product === 'sbfSee';
 const title = de ? 'Lernen statt nur lesen' : 'Learn, don’t just read';
 const text = de
-  ? `In der Boatpass-App bekommst du Merkhilfen zu den Fragen, eine Prüfungssimulation mit Zeit und Bestehensgrenze und ein Fehlertraining, das nur deine Wackelkandidaten wiederholt${see ? ', dazu alle 15 Navigationsaufgaben' : ''}.`
-  : `The Boatpass app adds memory aids for the questions, an exam simulation with timer and pass mark and mistake training that repeats only the questions you are unsure of${see ? ', plus all 15 chartwork tasks' : ''}.`;
+  ? `In der BoatPass-App bekommst du Merkhilfen zu den Fragen, eine Prüfungssimulation mit Zeit und Bestehensgrenze und ein Fehlertraining, das nur deine Wackelkandidaten wiederholt${see ? ', dazu alle 15 Navigationsaufgaben' : ''}.`
+  : `The BoatPass app adds memory aids for the questions, an exam simulation with timer and pass mark and mistake training that repeats only the questions you are unsure of${see ? ', plus all 15 chartwork tasks' : ''}.`;
 ---
 
-<aside class="cq-app" aria-label={de ? 'Boatpass-App' : 'Boatpass app'}>
+<aside class="cq-app" aria-label={de ? 'BoatPass-App' : 'BoatPass app'}>
   <div>
     <p class="cq-app-title">{title}</p>
     <p class="cq-app-text">{text}</p>
   </div>
-  <StoreCta lang={lang} position={position} label={de ? 'Kostenlos laden' : 'Download for free'} />
+  <StoreCta lang={lang} position={position} label={de ? 'Kostenlos starten' : 'Start for free'} />
 </aside>

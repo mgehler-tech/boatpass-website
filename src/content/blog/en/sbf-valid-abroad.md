@@ -1,7 +1,7 @@
 ---
-title: "German Boat License Abroad: Croatia, Netherlands & Italy"
-seoTitle: "German Boat License Abroad: Where Valid"
-description: "Does your German SBF work in Croatia, the Netherlands, and Italy? ICC recognition, license requirements, and what documents to bring on your charter."
+title: "German Boat Licence Abroad: Croatia, Netherlands & Italy"
+seoTitle: "German Boat Licence Abroad: Where Valid"
+description: "Does your German SBF work in Croatia, the Netherlands, and Italy? ICC recognition, licence requirements, and what documents to bring on your charter."
 date: 2026-06-18
 updated: 2026-10-23
 tags: ["Exam Knowledge"]
@@ -190,7 +190,7 @@ Maritime regulations change. What is accurate today may be outdated after a new 
 
 The German SBF See in card format with its ICC Coastal endorsement gives you a solid foundation for sailing across Europe. Croatia and the Netherlands formally recognise the ICC, and Italy accepts it in practice – on charter yachts in all three countries, expect to also need the SRC wherever a VHF radio is on board. Prepare your documents well in advance, double-check requirements before you travel, and then enjoy the sailing.
 
-Still working towards your SBF? The **[Boatpass app](/)** trains you with the official ELWIS question catalogue in exam mode – so you can pass the licence exam and then put it to good use on the water.
+Still working towards your SBF? The **[BoatPass app](/)** trains you with the official ELWIS question catalogue in exam mode – so you can pass the licence exam and then put it to good use on the water.
 
 ## Sources
 

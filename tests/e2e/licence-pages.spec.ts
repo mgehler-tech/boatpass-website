@@ -1,8 +1,8 @@
 import { test, expect } from '@playwright/test';
 import { expectMigrated, noInline } from './helpers/migrated';
-import { formatRating, getBoatpassCombinedRating } from '../../src/data/apps';
+import { formatRating, getBoatPassCombinedRating } from '../../src/data/apps';
 
-const combined = getBoatpassCombinedRating()!;
+const combined = getBoatPassCombinedRating()!;
 const combinedDe = formatRating(combined.score).replace('.', ',');
 
 /**
@@ -99,7 +99,7 @@ test.describe('SBF Binnen vollständig', () => {
     await expect(page.locator('.pg-cards--4 .pg-card')).toHaveCount(4);
     await expect(page.locator('.pg-table table')).toHaveCount(1);
     await expect(page.locator('.pg-faq .pg-faq-item')).toHaveCount(5);
-    // Erste Zeilenliste ist seit dem Design-Audit 28.11.2026 „So hilft Boatpass" (4), die Kategorien (7) folgen später.
+    // Erste Zeilenliste ist seit dem Design-Audit 28.11.2026 „So hilft BoatPass" (4), die Kategorien (7) folgen später.
     await expect(page.locator('.pg-rows').first().locator('.pg-row')).toHaveCount(4);
     await expect(page.locator('.pg-section', { has: page.locator('h2', { hasText: 'Lernen nach Kategorie' }) }).locator('.pg-row')).toHaveCount(7);
     // 6 statt 30: die lange Linkliste hat erschlagen, der Rest steht im Ratgeber (Design-Audit 28.11.2026).
@@ -129,16 +129,16 @@ test.describe('Lizenzseiten: Produktabschnitt oben, kurze Linkliste', () => {
   // und was sie kostet. Der Produktabschnitt folgt deshalb direkt auf „Auf den Punkt" und
   // „Was ist …"; die Linkliste am Ende bleibt bei höchstens sechs Einträgen plus Ratgeber-Link.
   for (const [path, blog, product] of [
-    ['/sbf-binnen/', '/blog/', 'So hilft Boatpass beim SBF Binnen'],
-    ['/sbf-see/', '/blog/', 'So hilft Boatpass beim SBF See'],
-    ['/ubi/', '/blog/', 'So hilft Boatpass beim UBI'],
-    ['/src/', '/blog/', 'So hilft Boatpass beim SRC'],
-    ['/lrc/', '/blog/', 'So hilft Boatpass beim LRC'],
-    ['/en/sbf-inland/', '/en/blog/', 'How Boatpass helps with the SBF Inland'],
-    ['/en/sbf-coastal/', '/en/blog/', 'How Boatpass helps with the SBF Coastal'],
-    ['/en/ubi/', '/en/blog/', 'How Boatpass helps with the UBI'],
-    ['/en/src/', '/en/blog/', 'How Boatpass helps with the SRC'],
-    ['/en/lrc/', '/en/blog/', 'How Boatpass helps with the LRC'],
+    ['/sbf-binnen/', '/blog/', 'So hilft BoatPass beim SBF Binnen'],
+    ['/sbf-see/', '/blog/', 'So hilft BoatPass beim SBF See'],
+    ['/ubi/', '/blog/', 'So hilft BoatPass beim UBI'],
+    ['/src/', '/blog/', 'So hilft BoatPass beim SRC'],
+    ['/lrc/', '/blog/', 'So hilft BoatPass beim LRC'],
+    ['/en/sbf-inland/', '/en/blog/', 'How BoatPass helps with the SBF Inland'],
+    ['/en/sbf-coastal/', '/en/blog/', 'How BoatPass helps with the SBF Coastal'],
+    ['/en/ubi/', '/en/blog/', 'How BoatPass helps with the UBI'],
+    ['/en/src/', '/en/blog/', 'How BoatPass helps with the SRC'],
+    ['/en/lrc/', '/en/blog/', 'How BoatPass helps with the LRC'],
   ] as const) {
     test(path, async ({ page }) => {
       await page.goto(path);
@@ -238,7 +238,7 @@ test.describe('Funkseiten: Badge und Modul-Karte', () => {
     const cta = page.locator('.pg-cta');
     await expect(cta).toHaveCount(1);
     expect(await cta.evaluate(el => getComputedStyle(el).backgroundImage)).toBe('none');
-    await expect(cta.locator('h2')).toContainText('Boatpass UBI-Modul');
+    await expect(cta.locator('h2')).toContainText('BoatPass UBI-Modul');
     await expect(cta.locator('a[data-cta-position="page-module"]')).toBeVisible();
     // Geräteweiche entscheidet nach User-Agent, nicht nach Breite: Playwright-Chromium ist „desktop",
     // die drei generischen Play-Links (Kopf, Aside, Modul) stehen deshalb auf /app/.

@@ -74,7 +74,7 @@ Wer den Sportbootführerschein (SBF) machen möchte, muss dafür nicht erst das 
 
 Alle Voraussetzungen für die Anmeldung, vom ärztlichen Zeugnis bis zur Einverständniserklärung, haben wir ausführlich in unserem Artikel zu den [Voraussetzungen für den Sportbootführerschein](/blog/sportbootfuehrerschein-voraussetzungen/) zusammengefasst. Wichtig für Familien: **Minderjährige** brauchen für die Anmeldung zusätzlich die schriftliche **Einverständniserklärung eines Erziehungsberechtigten**, einen eigenständigen Zuverlässigkeitsnachweis brauchen sie in der Regel nicht.
 
-Wer den [SBF Binnen](/sbf-binnen/) oder [SBF See](/sbf-see/) frühzeitig ins Auge fasst, kann die Wartezeit bis zum Mindestalter gut für die theoretische Vorbereitung nutzen, etwa mit dem offiziellen ELWIS-Fragenkatalog in der Boatpass-App.
+Wer den [SBF Binnen](/sbf-binnen/) oder [SBF See](/sbf-see/) frühzeitig ins Auge fasst, kann die Wartezeit bis zum Mindestalter gut für die theoretische Vorbereitung nutzen, etwa mit dem offiziellen ELWIS-Fragenkatalog in der BoatPass-App.
 
 ## Vereins-Jugendsegelscheine: Üben unter Aufsicht
 
@@ -106,7 +106,7 @@ Damit die ersten Bootserfahrungen positiv bleiben, haben sich ein paar einfache 
 
 ## So kommt das Thema in der SBF-Prüfung vor
 
-Fragen zum Mindestalter und zu den Voraussetzungen für den Sportbootführerschein tauchen im theoretischen Teil der Prüfung eher selten direkt auf, sind aber wichtiges Hintergrundwissen für die Anmeldung. Häufiger geprüft werden dagegen die allgemeinen Sorgfalts- und Aufsichtspflichten des Schiffsführers, etwa im Zusammenhang mit der Sicherheit von Mitfahrern an Bord. Einen guten Einstieg bieten die [Prüfungsfragen zu Recht und Führerscheinpflicht im SBF Binnen](/sbf-binnen-pruefungsfragen/recht-fuehrerschein-wassersport/) und die [Fragen zu Recht und Grundregeln für den SBF See](/sbf-see-pruefungsfragen/recht-und-grundregeln/). Mit der **Boatpass-App** kannst du dich gezielt und mit dem offiziellen ELWIS-Fragenkatalog auf genau diese Themen vorbereiten, egal ob du selbst die Prüfung ablegst oder deinen Nachwuchs später begleitest.
+Fragen zum Mindestalter und zu den Voraussetzungen für den Sportbootführerschein tauchen im theoretischen Teil der Prüfung eher selten direkt auf, sind aber wichtiges Hintergrundwissen für die Anmeldung. Häufiger geprüft werden dagegen die allgemeinen Sorgfalts- und Aufsichtspflichten des Schiffsführers, etwa im Zusammenhang mit der Sicherheit von Mitfahrern an Bord. Einen guten Einstieg bieten die [Prüfungsfragen zu Recht und Führerscheinpflicht im SBF Binnen](/sbf-binnen-pruefungsfragen/recht-fuehrerschein-wassersport/) und die [Fragen zu Recht und Grundregeln für den SBF See](/sbf-see-pruefungsfragen/recht-und-grundregeln/). Mit der **BoatPass-App** kannst du dich gezielt und mit dem offiziellen ELWIS-Fragenkatalog auf genau diese Themen vorbereiten, egal ob du selbst die Prüfung ablegst oder deinen Nachwuchs später begleitest.
 
 ## Fazit
 

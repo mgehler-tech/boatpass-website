@@ -15,23 +15,18 @@ const playStoreUrl = PLAY_STORE_URL;
 
 <!-- h-container statt max-w-6xl/px-6: Der Banner steht damit auf denselben
      Kanten wie Seitenkopf und Inhaltsspalte der Unterseiten (1240 px, --h-gutter). -->
-<div class="h-container cta-banner-wrap">
+<section class="h-container cta-banner-wrap" aria-labelledby="cta-banner-title">
   <div class="cta-banner-card">
     <div class="cta-banner-text">
-      <h2 class="cta-banner-title">{t.ctaBanner.title}</h2>
+      <h2 class="cta-banner-title" id="cta-banner-title">{t.ctaBanner.title}</h2>
       <p class="cta-banner-subtitle">{t.ctaBanner.subtitle}</p>
     </div>
     <div class="cta-banner-action">
-      <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="bottom-banner" id="cta-banner-play" class="cta-banner-button">
-        <svg width="10" height="12" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M1.5 1.5L8.5 6L1.5 10.5V1.5Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-        </svg>
-        <span>{t.ctaBanner.cta}</span>
-      </a>
-      <p class="cta-banner-platforms">iPhone · iPad · Android</p>
+      <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="bottom-banner" id="cta-banner-play" class="h-btn h-btn--plain">{t.ctaBanner.cta}</a>
+      <p class="cta-banner-platforms">{lang === 'de' ? 'iPhone, iPad und Android' : 'iPhone, iPad and Android'}</p>
     </div>
   </div>
-</div>
+</section>
 
 <style>
   .cta-banner-wrap {
@@ -90,33 +85,8 @@ const playStoreUrl = PLAY_STORE_URL;
     flex-shrink: 0;
   }
 
-  /* Flacher Marken-Button wie .h-btn: Weiß auf --h-btn hält 4,7:1. */
-  .cta-banner-button {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    min-height: 52px;
-    background: var(--h-btn);
-    color: #fff;
-    font-size: 15px;
-    font-weight: 700;
-    padding: 0 28px;
-    border-radius: var(--h-r-pill);
-    text-decoration: none;
-    transition: background-color 0.2s ease, transform 0.35s var(--h-ease);
-  }
-
-  .cta-banner-button:hover {
-    background: var(--h-btn-hover);
-  }
-  .cta-banner-button:active {
-    transform: translateY(1px);
-  }
   /* Weißer Fokusring wie auf .h-deep der Startseite: Blau verschwände auf der dunklen Fläche. */
-  .cta-banner-button:focus-visible {
-    outline: 3px solid #fff;
-    outline-offset: 3px;
-  }
+  .cta-banner-action .h-btn:focus-visible { outline-color: #fff; }
 
   .cta-banner-platforms {
     margin-top: 10px;
@@ -142,13 +112,6 @@ const playStoreUrl = PLAY_STORE_URL;
     .cta-banner-action {
       width: 100%;
     }
-    .cta-banner-button {
-      width: 100%;
-      justify-content: center;
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .cta-banner-button { transition: none; }
+    .cta-banner-action .h-btn { width: 100%; }
   }
 </style>

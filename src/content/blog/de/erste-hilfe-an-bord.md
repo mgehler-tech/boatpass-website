@@ -121,7 +121,7 @@ Ein gut sortierter, wasserfest verstauter Verbandskasten gehört auf jedes Boot,
 
 Die wirksamste Erste-Hilfe-Maßnahme ist die, die gar nicht erst gebraucht wird. Eine kurze Sicherheitseinweisung für die Crew vor dem Ablegen gehört deshalb auf jedes Boot: Wo liegt der Verbandskasten, wo sind die Rettungswesten verstaut, wie funktioniert die Rettungsinsel oder das Rettungsboot, und wer übernimmt im Notfall welche Aufgabe. Passende Rettungswesten für Crew und Gäste sind dabei die wichtigste vorbeugende Ausrüstung überhaupt, welche Auftriebsklasse für welchen Einsatzzweck geeignet ist, erklärt der Beitrag [Die richtige Rettungsweste wählen](/blog/rettungsweste-auftriebsklassen/). Wer diese Punkte einmal durchgegangen ist, reagiert im echten Notfall spürbar ruhiger und schneller, weil niemand erst suchen oder überlegen muss.
 
-Die Erste-Hilfe-Ausbildung selbst ist zwar kein Bestandteil des theoretischen Prüfungsstoffs, die eigentlichen Prüfungsfragen zu Sicherheit an Bord, Notsignalen und richtigem Verhalten in Gefahrensituationen kannst du dagegen gezielt mit dem offiziellen ELWIS-Fragenkatalog in der Boatpass-App üben, getrennt nach [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/).
+Die Erste-Hilfe-Ausbildung selbst ist zwar kein Bestandteil des theoretischen Prüfungsstoffs, die eigentlichen Prüfungsfragen zu Sicherheit an Bord, Notsignalen und richtigem Verhalten in Gefahrensituationen kannst du dagegen gezielt mit dem offiziellen ELWIS-Fragenkatalog in der BoatPass-App üben, getrennt nach [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/).
 
 ## Übergabe an die Rettungskräfte
 

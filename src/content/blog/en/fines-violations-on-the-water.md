@@ -1,7 +1,7 @@
 ---
 title: "Fines and Violations on the Water: The Costliest Mistakes and Their Consequences"
 seoTitle: "Fines & Violations on the Water in Germany"
-description: "Boating without a license, alcohol, missing registration: which violations on the water get expensive fast, and when a fine turns into a criminal offense."
+description: "Boating without a licence, alcohol, missing registration: which violations on the water get expensive fast, and when a fine turns into a criminal offense."
 date: 2026-07-31
 updated: 2026-10-23
 tags: ["Exam Knowledge"]
@@ -10,17 +10,17 @@ lang: en
 author: "Marius Gehler"
 altSlug: "bussgelder-verstoesse-wasser"
 faq:
-  - question: "Is boating without the required license a criminal offense in Germany?"
-    answer: "Operating a recreational boat without the required license is a regulatory offense (Ordnungswidrigkeit), not automatically a crime. Violations of the Inland Waterways Order can be fined up to 10,000 euros under the Inland Waterways Transport Administration Act."
+  - question: "Is boating without the required licence a criminal offense in Germany?"
+    answer: "Operating a recreational boat without the required licence is a regulatory offense (Ordnungswidrigkeit), not automatically a crime. Violations of the Inland Waterways Order can be fined up to 10,000 euros under the Inland Waterways Transport Administration Act."
   - question: "Does hit-and-run law apply to boating accidents the same way it does on the road?"
     answer: "No. Section 142 of the German Criminal Code, which governs hit-and-run on the road, does not directly apply to shipping according to court rulings. Instead, the shipping regulations, such as Section 1.16(3) of the Inland Waterways Order, require everyone involved in a shipping accident to establish the consequences of the accident and disclose their identity. Violating that duty is a regulatory offense; if someone is injured, criminal offenses such as failure to render assistance can also apply."
-  - question: "Who decides on revoking a German recreational boating license?"
-    answer: "The Generaldirektion Wasserstraßen und Schifffahrt (GDWS), Germany's central inland waterways authority, decides on revoking a German recreational boating license, for the inland and coastal scope alike. Since the pre-2017 separate ordinances were merged into a single recreational boating license ordinance (SpFV), this same authority handles both, for example after repeated violations of conditions attached to the license."
+  - question: "Who decides on revoking a German recreational boating licence?"
+    answer: "The Generaldirektion Wasserstraßen und Schifffahrt (GDWS), Germany's central inland waterways authority, decides on revoking a German recreational boating licence, for the inland and coastal scope alike. Since the pre-2017 separate ordinances were merged into a single recreational boating licence ordinance (SpFV), this same authority handles both, for example after repeated violations of conditions attached to the licence."
   - question: "Can polluting a waterway with a boat be a criminal offense?"
     answer: "Yes. Unlawfully polluting a body of water, for example by discharging oil or bilge water, is a criminal offense under Section 324 of the German Criminal Code. It carries a prison sentence of up to five years or a fine, independent of any additional regulatory fines under the shipping regulations."
 ---
 
-A fine after a routine check on the water is annoying but manageable. Some violations, though, turn into something bigger: losing your [recreational boating license](/en/sbf-coastal/), a criminal case, or trouble with your boat insurer. Knowing which mistakes get expensive, and why, lets you avoid them deliberately. This article gives an overview of the most common violations on German waters, how they're legally classified, and their real consequences, no scaremongering, just the facts you need.
+A fine after a routine check on the water is annoying but manageable. Some violations, though, turn into something bigger: losing your [recreational boating licence](/en/sbf-coastal/), a criminal case, or trouble with your boat insurer. Knowing which mistakes get expensive, and why, lets you avoid them deliberately. This article gives an overview of the most common violations on German waters, how they're legally classified, and their real consequences, no scaremongering, just the facts you need.
 
 ## Regulatory Offense or Crime? The Distinction Matters
 
@@ -30,17 +30,17 @@ For shipping, the specific law does set a different amount. The **Inland Waterwa
 
 Some violations go beyond a mere regulatory offense and become a **criminal matter**, for example when someone endangers others, causes bodily harm, or damages the environment. In that case, a fine or prison sentence under the Criminal Code (StGB) applies, independent of any additional regulatory fine.
 
-## Boating Without the Required License
+## Boating Without the Required Licence
 
-Operating a recreational boat when you'd need a license for it, but don't hold one, violates the relevant shipping regulations. That applies equally on inland waters and at sea, once the thresholds for engine power or sail area that require an [SBF Binnen](/en/sbf-inland/) (inland license) or SBF See (coastal license) are exceeded. The violation is a regulatory offense within the framework described above, and it can also have consequences for your insurance cover, more on that further down. You can revise when a license becomes mandatory with the [law and licensing questions for the SBF Inland](/en/sbf-inland-exam-questions/law-licence-water-sports/).
+Operating a recreational boat when you'd need a licence for it, but don't hold one, violates the relevant shipping regulations. That applies equally on inland waters and at sea, once the thresholds for engine power or sail area that require an [SBF Binnen](/en/sbf-inland/) (inland licence) or SBF See (coastal licence) are exceeded. The violation is a regulatory offense within the framework described above, and it can also have consequences for your insurance cover, more on that further down. You can revise when a licence becomes mandatory with the [law and licensing questions for the SBF Inland](/en/sbf-inland-exam-questions/law-licence-water-sports/).
 
-Just as frustrating: if you hold the license but don't carry it with you, that too can be flagged during a check, even though this case is usually treated far more leniently than not holding a license at all. Always bring the physical license card on board, that includes chartering: charter companies usually ask for proof before handover anyway, and if they don't, a check on the water will.
+Just as frustrating: if you hold the licence but don't carry it with you, that too can be flagged during a check, even though this case is usually treated far more leniently than not holding a licence at all. Always bring the physical licence card on board, that includes chartering: charter companies usually ask for proof before handover anyway, and if they don't, a check on the water will.
 
-Whether your plans call for a license and your own boat, or a chartered boat with a skipper is the better fit, depends on your experience, cruising area, and budget. Our article on [owning your own boat versus chartering](/en/blog/own-boat-or-charter-boat-sbf/) weighs the pros and cons of both routes.
+Whether your plans call for a licence and your own boat, or a chartered boat with a skipper is the better fit, depends on your experience, cruising area, and budget. Our article on [owning your own boat versus chartering](/en/blog/own-boat-or-charter-boat-sbf/) weighs the pros and cons of both routes.
 
 ## Alcohol and Drugs at the Helm
 
-One of the costliest mistakes of all is operating a boat under the influence of alcohol or drugs. As on the road, operating a recreational boat with 0.5 per mille or more is already an administrative offense (Section 1.02 No. 7 BinSchStrO, Section 3(4) SeeSchStrO), and the legal situation reaches all the way to criminal liability under Section 315a StGB. We covered the topic in full detail, thresholds, and consequences in a dedicated article on the [blood alcohol limit on a boat](/en/blog/blood-alcohol-limit-boat/). The short version: anyone who operates a boat while unfit to do so and endangers others risks a fine, a prison sentence, and losing their license all at once, often made worse by losing insurance cover on top of it.
+One of the costliest mistakes of all is operating a boat under the influence of alcohol or drugs. As on the road, operating a recreational boat with 0.5 per mille or more is already an administrative offense (Section 1.02 No. 7 BinSchStrO, Section 3(4) SeeSchStrO), and the legal situation reaches all the way to criminal liability under Section 315a StGB. We covered the topic in full detail, thresholds, and consequences in a dedicated article on the [blood alcohol limit on a boat](/en/blog/blood-alcohol-limit-boat/). The short version: anyone who operates a boat while unfit to do so and endangers others risks a fine, a prison sentence, and losing their licence all at once, often made worse by losing insurance cover on top of it.
 
 ## Missing or Incorrect Boat Registration
 
@@ -52,7 +52,7 @@ Required safety equipment isn't optional either, and its absence is treated as a
 
 ## Ignoring Right-of-Way and Collision-Avoidance Rules
 
-Ignoring a right-of-way rule, for example failing to give way to a sailing vessel or maneuvering incorrectly in a narrow channel, is a regulatory offense regardless of whether a collision actually happens. If a collision does occur and causes damage or injury, what started as a simple offense quickly turns into a civil dispute over damages, and depending on severity, a criminal case as well. Our article on [right-of-way and collision-avoidance rules](/en/blog/right-of-way-collision-rules/) summarizes the key rules, they're a core topic in every recreational boating exam.
+Ignoring a right-of-way rule, for example failing to give way to a sailing vessel or manoeuvring incorrectly in a narrow channel, is a regulatory offense regardless of whether a collision actually happens. If a collision does occur and causes damage or injury, what started as a simple offense quickly turns into a civil dispute over damages, and depending on severity, a criminal case as well. Our article on [right-of-way and collision-avoidance rules](/en/blog/right-of-way-collision-rules/) summarizes the key rules, they're a core topic in every recreational boating exam.
 
 ## Ignoring Speed Limits and Protected Areas
 
@@ -68,7 +68,7 @@ A common misconception: unlike on the road, Section 142 StGB, Germany's classic 
 
 ## Received a Fine Notice: What to Do Now
 
-If a fine notice actually arrives after a check, it's worth taking a calm look at the details before you pay or object. First check whether the facts described are actually correct: which date, which waterway, which specific accusation is stated? Under Section 67(1) OWiG, you can file an objection against a fine notice within **two weeks** of receiving it, after that the notice becomes final. For simple matters, such as a registration deadline missed by a narrow margin, a straightforward inquiry to the relevant authority is often enough. If the matter involves a possible criminal offense, though, for example in connection with alcohol, an accident with injuries, or water pollution, it's worth getting legal advice early, since criminal and license-related consequences are at stake alongside the fine. Either way, don't let the deadline pass without at least checking whether an objection makes sense.
+If a fine notice actually arrives after a check, it's worth taking a calm look at the details before you pay or object. First check whether the facts described are actually correct: which date, which waterway, which specific accusation is stated? Under Section 67(1) OWiG, you can file an objection against a fine notice within **two weeks** of receiving it, after that the notice becomes final. For simple matters, such as a registration deadline missed by a narrow margin, a straightforward inquiry to the relevant authority is often enough. If the matter involves a possible criminal offense, though, for example in connection with alcohol, an accident with injuries, or water pollution, it's worth getting legal advice early, since criminal and licence-related consequences are at stake alongside the fine. Either way, don't let the deadline pass without at least checking whether an objection makes sense.
 
 ## The Consequences at a Glance
 
@@ -76,18 +76,18 @@ Making one of these mistakes often risks several consequences at once:
 
 - **Fine:** depending on the violation, anywhere from a smaller amount up to the statutory ceiling of 10,000 euros under the BinSchAufgG.
 - **Criminal proceedings:** possible in addition to a fine when others are endangered, bodily harm occurs, or the environment is damaged, with a fine or prison sentence.
-- **License revocation:** the Generaldirektion Wasserstraßen und Schifffahrt (GDWS) decides on revocation for both the inland and coastal license alike, for example after repeated or serious violations.
-- **Insurance cover:** many boat insurance policies reduce or refuse payouts for grossly negligent or intentional misconduct, such as operating without a valid license or under the influence of alcohol. Our article on [boat insurance for recreational boats](/en/blog/boat-insurance-for-sportboats-what-makes-sense/) explains what a sensible policy should cover.
+- **Licence revocation:** the Generaldirektion Wasserstraßen und Schifffahrt (GDWS) decides on revocation for both the inland and coastal licence alike, for example after repeated or serious violations.
+- **Insurance cover:** many boat insurance policies reduce or refuse payouts for grossly negligent or intentional misconduct, such as operating without a valid licence or under the influence of alcohol. Our article on [boat insurance for recreational boats](/en/blog/boat-insurance-for-sportboats-what-makes-sense/) explains what a sensible policy should cover.
 
 Taken together, these consequences show how something that looks minor at first can quickly turn into an expensive, drawn-out problem.
 
 ## How This Comes Up in the Exam
 
-In the theory portion of both the SBF Binnen and SBF See exams, a skipper's basic legal duties are regularly tested, including right-of-way rules, equipment requirements, and conduct after an accident. The [official ELWIS question catalog](/en/sbf-coastal-exam-questions/) tests less about specific fine amounts and more about understanding which duties exist and why. With the **Boatpass app**, you can practice exactly these questions in exam mode and get immediate feedback on where gaps remain, before it counts in the real [SBF exam](/en/sbf-exam/). The basic duties on sea waterways are collected in the [SBF Coastal exam questions on law and basic rules](/en/sbf-coastal-exam-questions/law-and-basic-rules/).
+In the theory portion of both the SBF Binnen and SBF See exams, a skipper's basic legal duties are regularly tested, including right-of-way rules, equipment requirements, and conduct after an accident. The [official ELWIS question catalogue](/en/sbf-coastal-exam-questions/) tests less about specific fine amounts and more about understanding which duties exist and why. With the **BoatPass app**, you can practice exactly these questions in exam mode and get immediate feedback on where gaps remain, before it counts in the real [SBF exam](/en/sbf-exam/). The basic duties on sea waterways are collected in the [SBF Coastal exam questions on law and basic rules](/en/sbf-coastal-exam-questions/law-and-basic-rules/).
 
 ## Conclusion
 
-The costliest mistakes on the water are rarely the most obvious ones. Boating without a license, alcohol at the helm, missing registration or safety equipment, ignored right-of-way rules, and environmental violations often feel minor in the moment, but they can lead to fines reaching five figures, the loss of your license, and in the worst case, criminal proceedings. Knowing and taking these basic legal duties seriously doesn't just make you a safer skipper, it also makes for a far more relaxed one, because you know exactly where you stand.
+The costliest mistakes on the water are rarely the most obvious ones. Boating without a licence, alcohol at the helm, missing registration or safety equipment, ignored right-of-way rules, and environmental violations often feel minor in the moment, but they can lead to fines reaching five figures, the loss of your licence, and in the worst case, criminal proceedings. Knowing and taking these basic legal duties seriously doesn't just make you a safer skipper, it also makes for a far more relaxed one, because you know exactly where you stand.
 
 ## Sources
 

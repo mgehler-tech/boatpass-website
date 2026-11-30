@@ -1,7 +1,7 @@
 ---
-title: "German Boating License With a Health Condition"
-seoTitle: "Boating License With a Health Condition"
-description: "What does the medical certificate for the German boating license really mean? Conditions, aids, limitations and what to clarify before you register."
+title: "German Boating Licence With a Health Condition"
+seoTitle: "Boating Licence With a Health Condition"
+description: "What does the medical certificate for the German boating licence really mean? Conditions, aids, limitations and what to clarify before you register."
 date: 2026-10-20
 updated: 2026-10-23
 tags: ["Exam Knowledge"]
@@ -10,7 +10,7 @@ lang: en
 author: "Marius Gehler"
 altSlug: "sportbootfuehrerschein-gesundheitliche-einschraenkung-aerztliches-zeugnis"
 faq:
-  - question: "Can I get the boating license with a chronic condition?"
+  - question: "Can I get the boating licence with a chronic condition?"
     answer: "There is no blanket answer. The medical certificate confirms your physical and health suitability to operate a recreational boat safely, and the examining doctor judges that case by case. Talk openly with the doctor before you register for the exam."
   - question: "May I operate a boat with glasses or a hearing aid?"
     answer: "Yes. Visual and hearing aids are permitted. If your sight or hearing is only sufficient with an aid, this is noted on the certificate, and you should wear the aid while operating the boat."
@@ -30,11 +30,11 @@ howTo:
       text: "If you are unsure about the procedure, ask the responsible committee before you register."
 ---
 
-You want to get the German recreational boating license (the **Sportbootführerschein**, or SBF) but live with a health condition, and you wonder whether that is possible at all. The good news first: the medical certificate is not a "healthy or out" test. It is an **assessment of whether you can operate a recreational boat safely**. This article explains what is behind the certificate, what role aids and conditions play, and how to prepare well.
+You want to get the German recreational boating licence (the **Sportbootführerschein**, or SBF) but live with a health condition, and you wonder whether that is possible at all. The good news first: the medical certificate is not a "healthy or out" test. It is an **assessment of whether you can operate a recreational boat safely**. This article explains what is behind the certificate, what role aids and conditions play, and how to prepare well.
 
 ## What the medical certificate confirms
 
-To be admitted to the exam, the examination committee requires the **medical certificate for boating license applicants**. You can get the form from the DMYV or DSV. It confirms your physical and health suitability and specifically covers **vision**, **color discrimination** and **hearing**. All formal requirements are covered in [Boating License Requirements](/en/blog/boating-license-requirements/), and the details of the vision test in [Eyesight Test for the German Boating License](/en/blog/eyesight-test-boating-license-requirements-process/).
+To be admitted to the exam, the examination committee requires the **medical certificate for boating licence applicants**. You can get the form from the DMYV or DSV. It confirms your physical and health suitability and specifically covers **vision**, **color discrimination** and **hearing**. All formal requirements are covered in [Boating Licence Requirements](/en/blog/boating-license-requirements/), and the details of the vision test in [Eyesight Test for the German Boating Licence](/en/blog/eyesight-test-boating-license-requirements-process/).
 
 What matters here: the certificate is a **medical judgment in each individual case**. The doctor records the results and confirms whether you are suitable in their view. A visit to your GP is enough, a specialist is not required. The certificate is valid for 12 months, and costs usually range from 30 to 65 euros depending on the practice.
 
@@ -64,11 +64,11 @@ The minimum visual acuity and the handling of red-green color deficiency are des
 
 ### Hearing
 
-On the water, **sound signals** are an essential part of communication, for example in fog or during maneuvers. Good to know: you are also admitted with a hearing aid, provided it brings your hearing to a sufficient level. The signals themselves are covered in [Sound Signals for the SBF Explained](/en/blog/sound-signals-sbf-explained/).
+On the water, **sound signals** are an essential part of communication, for example in fog or during manoeuvres. Good to know: you are also admitted with a hearing aid, provided it brings your hearing to a sufficient level. The signals themselves are covered in [Sound Signals for the SBF Explained](/en/blog/sound-signals-sbf-explained/).
 
 ### General physical fitness
 
-Beyond the three individual areas, the doctor confirms your general suitability. There are no rigid templates here, but an overall medical assessment. Complaints that could affect you while mooring, in an emergency or during maneuvers are exactly what you should discuss with the doctor.
+Beyond the three individual areas, the doctor confirms your general suitability. There are no rigid templates here, but an overall medical assessment. Complaints that could affect you while mooring, in an emergency or during manoeuvres are exactly what you should discuss with the doctor.
 
 ## How to prepare for the doctor's appointment
 
@@ -103,18 +103,18 @@ The certificate confirms your suitability at the time of the examination. After 
 
 Even with a limitation, a lot can be arranged safely. A few ideas that need no special rules:
 
-- **Brief your crew:** Show at least one other person how the engine, radio and rescue equipment work and what to do in an emergency. For the maneuver, see [Man Overboard Maneuver](/en/blog/man-overboard-maneuver/).
+- **Brief your crew:** Show at least one other person how the engine, radio and rescue equipment work and what to do in an emergency. For the manoeuvre, see [Man Overboard Manoeuvre](/en/blog/man-overboard-maneuver/).
 - **Wear a life jacket:** A suitable vest adds safety, more in [Life Jacket Buoyancy Classes](/en/blog/life-jacket-buoyancy-classes/).
 - **Drive calmly and plan ahead:** Careful planning of area, weather and the day's schedule gives you more reserves.
 - **Keep gear within reach:** Stow important items so you can reach them without contortions.
 
 ## Exam and preparation
 
-The theory part of the exam consists of questions from the official ELWIS catalog, which you can study calmly and at your own pace. That is an advantage especially if you are managing a limitation: you choose your study times and repeat as often as you need. Everything about the exam procedure is on the [exam procedure page](/en/sbf-exam/). With the **Boatpass app** you practice the official questions in exam mode, at home or on the go, in small sessions and with direct feedback on where you stand.
+The theory part of the exam consists of questions from the official ELWIS catalogue, which you can study calmly and at your own pace. That is an advantage especially if you are managing a limitation: you choose your study times and repeat as often as you need. Everything about the exam procedure is on the [exam procedure page](/en/sbf-exam/). With the **BoatPass app** you practice the official questions in exam mode, at home or on the go, in small sessions and with direct feedback on where you stand.
 
 ## Conclusion
 
-The medical certificate for the boating license is not a hurdle only the healthy can clear, but an individual assessment of whether you can operate a boat safely. Visual and hearing aids are expressly permitted, and conditions are noted on the certificate. Talk openly with your doctor, bring findings and aids, and clarify uncertainties with the examination committee in good time. After that, be honest with yourself, keep spares on board and only skipper when you feel fit. Then nothing stands between you and your [SBF Inland](/en/sbf-inland/) or [SBF Coastal](/en/sbf-coastal/).
+The medical certificate for the boating licence is not a hurdle only the healthy can clear, but an individual assessment of whether you can operate a boat safely. Visual and hearing aids are expressly permitted, and conditions are noted on the certificate. Talk openly with your doctor, bring findings and aids, and clarify uncertainties with the examination committee in good time. After that, be honest with yourself, keep spares on board and only skipper when you feel fit. Then nothing stands between you and your [SBF Inland](/en/sbf-inland/) or [SBF Coastal](/en/sbf-coastal/).
 
 ## Sources
 

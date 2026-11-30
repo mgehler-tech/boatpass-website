@@ -112,7 +112,7 @@ Ankern zählt zwar nicht zu den klassischen Pflichtmanövern der praktischen Pr�
 
 Für das prüfungsrelevante An- und Ablegen am Steg findest du eine Schritt-für-Schritt-Anleitung im Artikel [Anlegen und Ablegen: Hafenmanöver für Einsteiger](/blog/anlegen-ablegen-hafenmanoever/), und welche Knoten dir helfen, das Ankergeschirr sicher zu belegen, steht im Beitrag zu den [wichtigsten Knoten für den SBF](/blog/wichtigste-knoten-sbf/).
 
-Die Theoriefragen rund um Ankermanöver, Seezeichen und Verhalten am Ankerplatz kannst du gezielt mit dem offiziellen ELWIS-Fragenkatalog in der [Boatpass-App](/sbf-see-pruefungsfragen/) im Prüfungsmodus üben, das eigentliche Ankermanöver übst du am besten praktisch auf dem Wasser, idealerweise mit einem erfahrenen Fahrlehrer oder Skipper an Bord.
+Die Theoriefragen rund um Ankermanöver, Seezeichen und Verhalten am Ankerplatz kannst du gezielt mit dem offiziellen ELWIS-Fragenkatalog in der [BoatPass-App](/sbf-see-pruefungsfragen/) im Prüfungsmodus üben, das eigentliche Ankermanöver übst du am besten praktisch auf dem Wasser, idealerweise mit einem erfahrenen Fahrlehrer oder Skipper an Bord.
 
 ## Fazit
 

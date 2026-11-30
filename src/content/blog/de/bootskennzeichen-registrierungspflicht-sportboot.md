@@ -112,7 +112,7 @@ Zur Versicherung findest du eine Einordnung in [Bootsversicherung für Sportboot
 
 Ein einheitliches Bootsregister wie bei Autos gibt es nicht. Auf **Binnenschifffahrtsstraßen** müssen Kleinfahrzeuge grundsätzlich ein **amtliches oder amtlich anerkanntes Kennzeichen** führen, mit Ausnahmen etwa für muskelkraftbetriebene Boote, Beiboote, kleine Segelboote und sehr kleine Motorboote. Auf **Seeschifffahrtsstraßen** gelten andere Vorgaben, die du vorab beim Amt klären solltest. Das **Flaggenzertifikat** des BSH kann im Ausland helfen. Weil sich Vorgaben ändern und regional unterscheiden, lohnt der Anruf beim Amt oder Verband, bevor du ablegst.
 
-Die **Boatpass-App** hilft dir, dich mit dem amtlichen ELWIS-Fragenkatalog und dem Prüfungsmodus sicher auf die Prüfung vorzubereiten, damit du bei den Papieren am Boot später nur noch das Kennzeichen klären musst. Starte hier: [SBF See in der App](/sbf-see/) oder [SBF Binnen in der App](/sbf-binnen/).
+Die **BoatPass-App** hilft dir, dich mit dem amtlichen ELWIS-Fragenkatalog und dem Prüfungsmodus sicher auf die Prüfung vorzubereiten, damit du bei den Papieren am Boot später nur noch das Kennzeichen klären musst. Starte hier: [SBF See in der App](/sbf-see/) oder [SBF Binnen in der App](/sbf-binnen/).
 
 ## Quellen
 

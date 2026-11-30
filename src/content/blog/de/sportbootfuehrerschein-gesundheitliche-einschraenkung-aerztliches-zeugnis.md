@@ -110,7 +110,7 @@ Auch mit Einschränkung lässt sich vieles sicher organisieren. Ein paar Ideen, 
 
 ## Prüfung und Vorbereitung
 
-Der Theorieteil der Prüfung besteht aus Fragen aus dem offiziellen ELWIS-Katalog, den du in Ruhe und in deinem Tempo lernen kannst. Das ist gerade dann ein Vorteil, wenn du mit Einschränkungen umgehst: Du kannst deine Lernzeiten selbst wählen und so oft wiederholen, wie du brauchst. Alles zum Ablauf der Prüfung findest du auf der Seite [Prüfungsablauf](/sbf-pruefung-ablauf/) und im [FAQ](/faq/). Mit der **Boatpass-App** übst du die offiziellen Fragen im Prüfungsmodus, zu Hause oder unterwegs, in kleinen Einheiten und mit direkter Rückmeldung zu deinem Stand.
+Der Theorieteil der Prüfung besteht aus Fragen aus dem offiziellen ELWIS-Katalog, den du in Ruhe und in deinem Tempo lernen kannst. Das ist gerade dann ein Vorteil, wenn du mit Einschränkungen umgehst: Du kannst deine Lernzeiten selbst wählen und so oft wiederholen, wie du brauchst. Alles zum Ablauf der Prüfung findest du auf der Seite [Prüfungsablauf](/sbf-pruefung-ablauf/) und im [FAQ](/faq/). Mit der **BoatPass-App** übst du die offiziellen Fragen im Prüfungsmodus, zu Hause oder unterwegs, in kleinen Einheiten und mit direkter Rückmeldung zu deinem Stand.
 
 ## Fazit
 

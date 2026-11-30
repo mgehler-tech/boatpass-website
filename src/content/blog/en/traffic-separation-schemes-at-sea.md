@@ -67,7 +67,7 @@ Note: crossing at right angles does not release you from the other [right-of-way
 
 Traffic separation schemes organize the traffic of large ships and are relevant to recreational boaters mainly when crossing. The core rules from **COLREGs Rule 10**: travel with the direction of traffic, keep the separation zone clear, use the inshore traffic zone, do not impede large ships in the lane, and when necessary cross promptly with your **heading at right angles**. Anyone who has these points down and watches the traffic ahead moves safely even in busy areas.
 
-The **Boatpass app** helps you learn COLREGs Rule 10 and the other traffic rules at sea reliably, with the official exam questions, a realistic exam mode, and targeted mistake training, so that you react correctly in the exam and on the water.
+The **BoatPass app** helps you learn COLREGs Rule 10 and the other traffic rules at sea reliably, with the official exam questions, a realistic exam mode, and targeted mistake training, so that you react correctly in the exam and on the water.
 
 ## Sources
 

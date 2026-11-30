@@ -2,14 +2,14 @@ import { test, expect } from '@playwright/test';
 import {
   MIN_STORE_RATINGS,
   formatRating,
-  getBoatpassCombinedRating,
-  getBoatpassRating,
-  getBoatpassStoreRatingsForDisplay,
+  getBoatPassCombinedRating,
+  getBoatPassRating,
+  getBoatPassStoreRatingsForDisplay,
 } from '../../src/data/apps';
 
 // Bewertungen aus den Daten statt fest im Test: sonst bricht jeder Daten-Refresh die Suite.
-const combined = getBoatpassCombinedRating()!;
-const play = getBoatpassRating()!;
+const combined = getBoatPassCombinedRating()!;
+const play = getBoatPassRating()!;
 const fmt = (score: number, lang: 'de' | 'en') => formatRating(score).replace('.', lang === 'de' ? ',' : '.');
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
@@ -303,7 +303,7 @@ test.describe('Header', () => {
 
 test.describe('Footer', () => {
   test('only stores with enough ratings are shown, no icons, no theme toggle', async ({ page }) => {
-    const shown = getBoatpassStoreRatingsForDisplay();
+    const shown = getBoatPassStoreRatingsForDisplay();
     expect(shown.every(r => r.rating.ratings >= MIN_STORE_RATINGS)).toBe(true);
     await page.goto('/');
     await expect(page.locator('footer .footer-rating')).toHaveCount(shown.length);

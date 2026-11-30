@@ -72,7 +72,7 @@ Der mit Abstand größte Hebel. Ein Theoriekurs bei einer Bootsschule kostet zwi
 |---|---|
 | Präsenzkurs (Wochenende) | 250–400 € |
 | Online-Videokurs | 40–100 € |
-| Lern-App (z. B. Boatpass) | 7–12 € |
+| Lern-App (z. B. BoatPass) | 7–12 € |
 
 **Ersparnis mit App vs. Präsenzkurs: 240–390 €**
 
@@ -120,7 +120,7 @@ Vergleiche mindestens 2–3 Anbieter in deiner Region, bevor du buchst.
 
 | Posten | Kosten |
 |---|---|
-| Boatpass-App (Vollzugang SBF See) | 9,99 € |
+| BoatPass-App (Vollzugang SBF See) | 9,99 € |
 | Ärztliches Zeugnis + Sehtest | ca. 30–65 € (je nach Praxis) |
 | Passfoto | ca. 10 € |
 | 1 Praxisstunde bei lokaler Bootsschule | ca. 80 € |

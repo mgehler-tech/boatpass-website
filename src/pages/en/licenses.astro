@@ -12,30 +12,30 @@ const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://boatpass.de/en/" },
-    { "@type": "ListItem", "position": 2, "name": "Licenses", "item": "https://boatpass.de/en/licenses/" },
+    { "@type": "ListItem", "position": 2, "name": "Licences", "item": "https://boatpass.de/en/licenses/" },
   ],
 };
 
 const faqs = [
   {
-    q: 'Which boating license do I need?',
+    q: 'Which boating licence do I need?',
     a: "It depends on the waters and engine power: for rivers, canals and lakes above 15 HP you need the SBF Inland, for the North and Baltic Sea coast the SBF Coastal. If there's a radio on board, UBI, SRC or LRC may also apply depending on the area. The free finder above shows you the right combination in 3 questions.",
   },
   {
-    q: 'How much does a boating license cost?',
-    a: 'The official exam fees in 2026 are €130.78 for the SBF Inland and €148.38 for the SBF Coastal. A full preparation course usually adds €500–650 per license; learning the theory yourself – for example with Boatpass at €9.99 per catalog – saves most of that.',
+    q: 'How much does a boating licence cost?',
+    a: 'The official exam fees in 2026 are €130.78 for the SBF Inland and €148.38 for the SBF Coastal. A full preparation course usually adds €500–650 per licence; learning the theory yourself – for example with BoatPass at €9.99 per catalogue – saves most of that.',
   },
   {
-    q: 'Do I have to take a course for the boating license?',
-    a: "No, a course isn't required for the theory exam. The official ELWIS question catalog is freely available, so you can study on your own – for example with an app like Boatpass. For the practical exam, some hands-on practice on the water is still a good idea.",
+    q: 'Do I have to take a course for the boating licence?',
+    a: "No, a course isn't required for the theory exam. The official ELWIS question catalogue is freely available, so you can study on your own – for example with an app like BoatPass. For the practical exam, some hands-on practice on the water is still a good idea.",
   },
   {
     q: 'Do I also need a radio certificate?',
     a: 'Only if there is a radio on board: UBI covers inland waters, SRC covers short-range coastal radio, and LRC covers worldwide marine radio. Without a radio on board, no additional certificate is required.',
   },
   {
-    q: 'Can I operate a boat without a license at all?',
-    a: 'Yes, a charter certificate lets you operate a rented boat without an SBF on designated inland waters such as the Mecklenburg Lake District. Boats up to 15 HP can also be operated with no license at all.',
+    q: 'Can I operate a boat without a licence at all?',
+    a: 'Yes, a charter certificate lets you operate a rented boat without an SBF on designated inland waters such as the Mecklenburg Lake District. Boats up to 15 HP can also be operated with no licence at all.',
   },
 ];
 
@@ -56,15 +56,15 @@ const definedTermSchema = {
   "@type": "DefinedTerm",
   "name": "Radio certificate",
   "alternateName": "Funkzeugnis",
-  "description": "A radio certificate is the official qualification required to operate marine or inland radio equipment on board – unlike the boating license itself, it's only needed if a radio is actually installed on board. Germany has three radio certificates: UBI, SRC and LRC.",
+  "description": "A radio certificate is the official qualification required to operate marine or inland radio equipment on board – unlike the boating licence itself, it's only needed if a radio is actually installed on board. Germany has three radio certificates: UBI, SRC and LRC.",
   "url": "https://boatpass.de/en/licenses/",
   "inLanguage": "en",
 };
 ---
 
 <BaseLayout
-  title="Boating Licenses Compared – Which One Fits You?"
-  description="All boating licenses at a glance: SBF Inland, SBF Coastal, costs and exam process – plus the radio certificates UBI, SRC and LRC. Find the right one."
+  title="Boating Licences Compared – Which One Fits You?"
+  description="All boating licences at a glance: SBF Inland, SBF Coastal, costs and exam process – plus the radio certificates UBI, SRC and LRC. Find the right one."
   lang="en"
   altUrl="https://boatpass.de/fuehrerscheine/"
 >
@@ -76,10 +76,10 @@ const definedTermSchema = {
   <!-- Seitenkopf und breite Spalte (Spec Runde 2, 5.3) -->
   <PageHead
     lang="en"
-    eyebrow="All Licenses"
-    lede="Inland waters or coast, motorboat or radio on board – find the right license here and everything you need to know to prepare."
+    eyebrow="All Licences"
+    lede="Inland waters or coast, motorboat or radio on board – find the right licence here and everything you need to know to prepare."
   >
-    Which license<br />fits you?
+    Which licence<br />fits you?
   </PageHead>
 
   <PageLayout variant="wide">
@@ -99,13 +99,13 @@ const definedTermSchema = {
     <section class="pg-section">
       <h2 class="pg-h2">What is a radio certificate?</h2>
       <p class="pg-p">
-        A <strong>radio certificate</strong> is the official qualification required to operate marine or inland radio equipment on board – unlike the boating license itself, it's only needed if a radio is actually installed on board. Germany has three radio certificates: the <a href="/en/ubi/" class="pg-inline-link">UBI</a> for VHF radio on inland waterways, the <a href="/en/src/" class="pg-inline-link">SRC</a> for coastal VHF marine radio with DSC, and the <a href="/en/lrc/" class="pg-inline-link">LRC</a> for worldwide marine radio, including MF/HF and satellite communication.
+        A <strong>radio certificate</strong> is the official qualification required to operate marine or inland radio equipment on board – unlike the boating licence itself, it's only needed if a radio is actually installed on board. Germany has three radio certificates: the <a href="/en/ubi/" class="pg-inline-link">UBI</a> for VHF radio on inland waterways, the <a href="/en/src/" class="pg-inline-link">SRC</a> for coastal VHF marine radio with DSC, and the <a href="/en/lrc/" class="pg-inline-link">LRC</a> for worldwide marine radio, including MF/HF and satellite communication.
       </p>
     </section>
 
     <!-- FAQ -->
     <section class="pg-section">
-      <h2 class="pg-h2">Frequently asked questions about boating licenses</h2>
+      <h2 class="pg-h2">Frequently asked questions about boating licences</h2>
       <PageFaq items={faqs} />
     </section>
 
@@ -113,12 +113,12 @@ const definedTermSchema = {
     <section class="pg-section pg-section--related">
       <h2 class="pg-h2 pg-h2--sm">Further reading</h2>
       <ul class="pg-related">
-        <li><a href="/en/blog/boating-license-requirements/">Requirements for a German boating license<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/eyesight-test-boating-license-requirements-process/">Eyesight test for the German boating license – requirements and process<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/blog/boating-license-requirements/">Requirements for a German boating licence<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/blog/eyesight-test-boating-license-requirements-process/">Eyesight test for the German boating licence – requirements and process<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/sbf-inland-vs-coastal/">SBF Inland vs. SBF Coastal – what's the difference?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/ubi-vs-src-radio-license/">UBI vs. SRC – which radio certificate do I need?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/charter-certificate-rent-boat-without-license/">Renting a boat without a license: the charter certificate<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/sbf-valid-abroad/">German boat license abroad: Croatia, Netherlands & Italy<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/blog/sbf-valid-abroad/">German boat licence abroad: Croatia, Netherlands & Italy<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
     </section>
 

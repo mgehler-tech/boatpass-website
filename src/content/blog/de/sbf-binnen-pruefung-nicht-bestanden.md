@@ -81,7 +81,7 @@ Nach einem nicht bestandenen Versuch ist der wichtigste Schritt, nicht einfach g
 - **Regelmäßig statt in großen Blöcken lernen.** Kurze, tägliche Lerneinheiten festigen Wissen zuverlässiger als seltene, dafür sehr lange Sessions. Weitere Tipps rund um Lernrhythmus und Prüfungsvorbereitung findest du im Artikel [Mit diesen 5 Tipps die SBF-Prüfung beim ersten Versuch bestehen](/blog/5-tipps-sbf-bestehen/), die genauso gut für die zweite Chance gelten.
 - **Praxis gezielt nachholen, nicht nur Theorie.** Ist der praktische Teil das Problem, hilft zusätzliches Üben auf dem Wasser mehr als noch mehr Theoriefragen zu wiederholen.
 
-Mit der Boatpass-App kannst du den vollständigen amtlichen [ELWIS-Fragenkatalog](/sbf-binnen-pruefungsfragen/) lernen und deine bisherigen Fehler gezielt nachtrainieren, statt dich nochmal komplett von vorne durch alle Fragen zu klicken. Der integrierte Prüfungsmodus simuliert die echten Prüfungsbedingungen mit Zeitlimit, damit du beim zweiten Anlauf sicherer auftrittst.
+Mit der BoatPass-App kannst du den vollständigen amtlichen [ELWIS-Fragenkatalog](/sbf-binnen-pruefungsfragen/) lernen und deine bisherigen Fehler gezielt nachtrainieren, statt dich nochmal komplett von vorne durch alle Fragen zu klicken. Der integrierte Prüfungsmodus simuliert die echten Prüfungsbedingungen mit Zeitlimit, damit du beim zweiten Anlauf sicherer auftrittst.
 
 ## Solltest du jetzt einen Kurs besuchen?
 

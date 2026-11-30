@@ -82,7 +82,7 @@ The theory is clear, but many boaters still hesitate when it comes to actually c
 - **Coastal sailing on the Baltic or North Sea:** Open water, changeable weather, real wave action. Here the self-righting **150N jacket** is mandatory kit, and the standard for SBF See practice.
 - **Ocean crossing or offshore racing:** Heavy oilskins, safety harness, potentially hours alone on deck before anyone notices you're missing. Only the **275N class** reliably self-rights under these conditions.
 
-One point gets underestimated in practice: even the best jacket doesn't help much if nobody on board knows how to get a person back aboard after they've gone over the side. Practise the [man-overboard maneuver](/en/blog/man-overboard-maneuver/) regularly, ideally in calm conditions, long before you actually need it.
+One point gets underestimated in practice: even the best jacket doesn't help much if nobody on board knows how to get a person back aboard after they've gone over the side. Practise the [man-overboard manoeuvre](/en/blog/man-overboard-maneuver/) regularly, ideally in calm conditions, long before you actually need it.
 
 ## Foam or Inflatable?
 
@@ -146,7 +146,7 @@ The four classes of EN ISO 12402 – 50N, 100N, 150N, and 275N – are clearly g
 
 Equally important: wear the jacket, and if it is inflatable, service it regularly.
 
-If you are working towards the German [Sportbootführerschein](/en/sbf-exam/) (SBF), the **Boatpass app** covers all questions from the official ELWIS exam catalogue – including safety equipment, skipper responsibilities, and emergency procedures – in a full exam simulator.
+If you are working towards the German [Sportbootführerschein](/en/sbf-exam/) (SBF), the **BoatPass app** covers all questions from the official ELWIS exam catalogue – including safety equipment, skipper responsibilities, and emergency procedures – in a full exam simulator.
 
 ## Sources
 

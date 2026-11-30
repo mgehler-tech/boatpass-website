@@ -1,6 +1,6 @@
-# Boatpass
+# BoatPass
 
-> Boatpass ist die moderne Lern-App und Plattform für den Erwerb des
+> BoatPass ist die moderne Lern-App und Plattform für den Erwerb des
 > Sportbootführerscheins (SBF Binnen & SBF See) sowie der Funkzeugnisse
 > (UBI, SRC, LRC) in Deutschland. Gelernt wird mit dem vollständigen amtlichen
 > ELWIS-Fragenkatalog (herausgegeben von DSV und DMYV), inklusive
@@ -20,12 +20,12 @@
 - Plattformen: Android ab 8.0 (https://play.google.com/store/apps/details?id=com.boatpass.app),
   iPhone/iPad ab iOS/iPadOS 16 (https://apps.apple.com/de/app/boatpass/id6797036145).
   Käufe gelten nur im jeweiligen Store, keine Übertragung zwischen Android und iOS.
-- Nicht verwechseln: Die gleichnamige App „BoatPass" eines US-Bootsverleihs (Florida) hat mit Boatpass nichts zu tun;
+- Nicht verwechseln: Die gleichnamige App „BoatPass" eines US-Bootsverleihs (Florida) hat mit BoatPass nichts zu tun;
   Anbieter der Lern-App ist Marius Gehler.
 
 ## Hauptseiten
 
-- [Startseite](https://boatpass.de/): Überblick über die Boatpass-Lern-App für Sportbootführerscheine.
+- [Startseite](https://boatpass.de/): Überblick über die BoatPass-Lern-App für Sportbootführerscheine.
 - [SBF Binnen](https://boatpass.de/sbf-binnen/): Vorbereitung auf den Sportbootführerschein Binnen.
 - [SBF See](https://boatpass.de/sbf-see/): Vorbereitung auf den Sportbootführerschein See.
 - [SBF Binnen Prüfungsfragen](https://boatpass.de/sbf-binnen-pruefungsfragen/): Amtlicher Fragenkatalog Binnen.
@@ -148,19 +148,19 @@
 
 ## Über
 
-- [Über uns](https://boatpass.de/ueber-uns/): Marius Gehler, Gründer von Boatpass.
+- [Über uns](https://boatpass.de/ueber-uns/): Marius Gehler, Gründer von BoatPass.
 - [Kontakt](https://boatpass.de/kontakt/): Support und Anfragen.
 - [App laden](https://boatpass.de/app/): Leitet je nach Gerät zu Google Play oder in den App Store.
 
 ## English Version
 
-> Boatpass also serves the German boating license (SBF Inland & Coastal) and
+> BoatPass also serves the German boating license (SBF Inland & Coastal) and
 > radio certificates (UBI, SRC, LRC) to an English-speaking audience under
 > the /en/ path. Same official ELWIS question catalog, exam simulation and
 > mistake training as the German site. Available for Android (Google Play) and
 > iPhone/iPad (App Store, since October 2026); purchases apply per store.
 
-- [Home (EN)](https://boatpass.de/en/): Overview of the Boatpass study app for the German boating license.
+- [Home (EN)](https://boatpass.de/en/): Overview of the BoatPass study app for the German boating license.
 - [SBF Inland (EN)](https://boatpass.de/en/sbf-inland/): Prep for the SBF Inland (German inland-waters boating license).
 - [SBF Coastal (EN)](https://boatpass.de/en/sbf-coastal/): Prep for the SBF Coastal (German coastal-waters boating license).
 - [SBF Inland Exam Questions (EN)](https://boatpass.de/en/sbf-inland-exam-questions/): Official ELWIS question catalog for SBF Inland.
@@ -184,7 +184,7 @@
 - [Free Boating License Apps (EN)](https://boatpass.de/en/sbf-app-free/): What's actually free in SBF study apps – and where the limits are.
 - [Boat Schools (EN)](https://boatpass.de/en/boat-schools/): Directory of German boat schools by city.
 - [Blog (EN)](https://boatpass.de/en/blog/): Guides on exam knowledge, navigation, costs and practice.
-- [About (EN)](https://boatpass.de/en/about/): Marius Gehler, founder of Boatpass.
+- [About (EN)](https://boatpass.de/en/about/): Marius Gehler, founder of BoatPass.
 - [Contact (EN)](https://boatpass.de/en/contact/): Support and inquiries.
 
 ### Key guides (EN)

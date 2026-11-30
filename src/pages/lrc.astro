@@ -36,7 +36,7 @@ const courseSchema = {
   "inLanguage": "de",
   "provider": {
     "@type": "Organization",
-    "name": "Boatpass",
+    "name": "BoatPass",
     "url": "https://boatpass.de",
   },
   "educationalLevel": "Advanced",
@@ -62,7 +62,7 @@ const courseSchema = {
 const faqs = [
   {
     q: 'Wie läuft die LRC-Prüfung ab?',
-    a: 'In der Theorie beantwortest du einen Fragebogen mit 14 LRC-Fragen in 20 Minuten – bestanden ab 11 richtigen Antworten. Wer noch kein SRC besitzt, bearbeitet zusätzlich den SRC-Fragebogen mit 24 Fragen. Dazu kommen ein Englisch-Diktat mit Übersetzung und ein praktischer Teil an den GMDSS-Geräten. Boatpass trainiert den amtlichen LRC-Fragenkatalog mit 76 Fragen.',
+    a: 'In der Theorie beantwortest du einen Fragebogen mit 14 LRC-Fragen in 20 Minuten – bestanden ab 11 richtigen Antworten. Wer noch kein SRC besitzt, bearbeitet zusätzlich den SRC-Fragebogen mit 24 Fragen. Dazu kommen ein Englisch-Diktat mit Übersetzung und ein praktischer Teil an den GMDSS-Geräten. BoatPass trainiert den amtlichen LRC-Fragenkatalog mit 76 Fragen.',
   },
   {
     q: 'Was ist der Unterschied zwischen LRC und SRC?',
@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: 'Was kostet das LRC?',
-    a: 'Die amtliche Prüfungsgebühr für das LRC variiert je nach Verband und Bundesland und liegt bei rund 188–207 €. Ein optionaler Vorbereitungskurs kostet zusätzlich etwa 300–500 €, ist aber nicht vorgeschrieben. Diese Gebühren sind unabhängig vom Boatpass LRC-Lernmodul (einmalig ' + priceText('lrc', 'de') + ').',
+    a: 'Die amtliche Prüfungsgebühr für das LRC variiert je nach Verband und Bundesland und liegt bei rund 188–207 €. Ein optionaler Vorbereitungskurs kostet zusätzlich etwa 300–500 €, ist aber nicht vorgeschrieben. Diese Gebühren sind unabhängig vom BoatPass LRC-Lernmodul (einmalig ' + priceText('lrc', 'de') + ').',
   },
   {
     q: 'Ab welchem Alter kann ich das LRC machen?',
@@ -116,7 +116,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 
 <BaseLayout
   title="LRC Funkzeugnis Lernapp – Long Range Certificate"
-  description={`LRC-Funkzeugnis lernen: Prüfungsaufbau, Inhalte und Kosten im Überblick. Boatpass LRC-Modul einmalig ab ${minPrice(['lrc'], 'de')} mit Prüfungssimulation – jetzt starten.`}
+  description={`LRC-Funkzeugnis lernen: Prüfungsaufbau, Inhalte und Kosten im Überblick. BoatPass LRC-Modul einmalig ab ${minPrice(['lrc'], 'de')} mit Prüfungssimulation – jetzt starten.`}
   lang="de"
   altUrl="https://boatpass.de/en/lrc/"
 >
@@ -134,7 +134,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     cta
   >
     LRC lernen –<br />Allgemeines Funkbetriebszeugnis
-    <span slot="badge">Boatpass LRC-Modul – jetzt verfügbar · einmalig&nbsp;<PlatformPrice product="lrc" lang="de" /></span>
+    <span slot="badge">BoatPass LRC-Modul – jetzt verfügbar · einmalig&nbsp;<PlatformPrice product="lrc" lang="de" /></span>
     <PageStage slot="media" lang="de" photo="funk" screen="lrc" />
     <PageStrip
       slot="after"
@@ -157,7 +157,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <div class="pg-answer">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
-          Das LRC (Long Range Certificate) ist das höchste Seefunkzeugnis der Sportschifffahrt und gilt weltweit für UKW, Grenz- und Kurzwelle sowie Satellitenfunk (alle Seegebiete A1–A4). Es baut auf dem SRC auf: In der Theorie wird ein Fragebogen mit <strong>14 LRC-Fragen in 20 Minuten</strong> beantwortet – bestanden <strong>ab 11 richtigen Antworten</strong>. Wer kein SRC besitzt, bearbeitet zusätzlich den SRC-Fragebogen (24 Fragen). Dazu kommen Englisch-Diktat mit Übersetzung und ein praktischer Teil. Boatpass trainiert den amtlichen LRC-Fragenkatalog (76 Fragen) mit Prüfungssimulation und Fehlertraining.
+          Das LRC (Long Range Certificate) ist das höchste Seefunkzeugnis der Sportschifffahrt und gilt weltweit für UKW, Grenz- und Kurzwelle sowie Satellitenfunk (alle Seegebiete A1–A4). Es baut auf dem SRC auf: In der Theorie wird ein Fragebogen mit <strong>14 LRC-Fragen in 20 Minuten</strong> beantwortet – bestanden <strong>ab 11 richtigen Antworten</strong>. Wer kein SRC besitzt, bearbeitet zusätzlich den SRC-Fragebogen (24 Fragen). Dazu kommen Englisch-Diktat mit Übersetzung und ein praktischer Teil. BoatPass trainiert den amtlichen LRC-Fragenkatalog (76 Fragen) mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
     </section>
@@ -173,9 +173,9 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </p>
     </section>
 
-    <!-- So hilft Boatpass beim LRC: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
+    <!-- So hilft BoatPass beim LRC: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
     <section class="pg-section">
-      <h2 class="pg-h2">So hilft Boatpass beim LRC</h2>
+      <h2 class="pg-h2">So hilft BoatPass beim LRC</h2>
       <div class="pg-rows">
         {([
           { icon: 'book', title: 'Vollständiger LRC-Fragenkatalog', desc: 'Alle offiziellen LRC-Fragen – inklusive SRC-Teil und LRC-Erweiterung – immer aktuell.' },
@@ -294,7 +294,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
       </div>
       <p class="pg-note pg-note--sm pg-note--after">
-        Die genaue Prüfungsgebühr variiert je nach Verband und Bundesland (ca. 188–207 €). Ein Vorbereitungskurs ist nicht vorgeschrieben – die Theorie kannst du auch eigenständig mit dem offiziellen Fragenkatalog lernen. Diese amtlichen Gebühren sind unabhängig vom Boatpass LRC-Lernmodul (einmalig {priceText('lrc', 'de')}).
+        Die genaue Prüfungsgebühr variiert je nach Verband und Bundesland (ca. 188–207 €). Ein Vorbereitungskurs ist nicht vorgeschrieben – die Theorie kannst du auch eigenständig mit dem offiziellen Fragenkatalog lernen. Diese amtlichen Gebühren sind unabhängig vom BoatPass LRC-Lernmodul (einmalig {priceText('lrc', 'de')}).
       </p>
     </section>
 
@@ -323,18 +323,18 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </div>
     </section>
 
-    <!-- Boatpass LRC-Modul verfügbar -->
+    <!-- BoatPass LRC-Modul verfügbar -->
     <section class="pg-section">
       <div class="pg-cta">
         <div class="pg-cta-text">
           <p class="pg-eyebrow">Jetzt verfügbar</p>
-          <h2 class="pg-h2">Boatpass LRC-Modul</h2>
-          <p class="pg-p">Das LRC-Modul für Boatpass ist da – mit dem gleichen Lernkonzept wie SBF Binnen & See: offizieller Fragenkatalog, Prüfungssimulation und gezieltes Fehlertraining. Einmalig <strong><PlatformPrice product="lrc" lang="de" /></strong>, kein Abo.</p>
+          <h2 class="pg-h2">BoatPass LRC-Modul</h2>
+          <p class="pg-p">Das LRC-Modul für BoatPass ist da – mit dem gleichen Lernkonzept wie SBF Binnen & See: offizieller Fragenkatalog, Prüfungssimulation und gezieltes Fehlertraining. Einmalig <strong><PlatformPrice product="lrc" lang="de" /></strong>, kein Abo.</p>
         </div>
         <div class="pg-cta-buy">
           <p class="pg-cta-price"><span class="h-num"><PlatformPrice product="lrc" lang="de" alt /></span> <span class="pg-cta-unit">Einmalkauf</span></p>
           <a class="h-btn h-btn--sm" href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="page-module">
-            LRC-Modul in der App freischalten
+            Kostenlos starten
             <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
             <span class="sr-only h-off-desktop">(öffnet in neuem Tab)</span>
           </a>
@@ -358,7 +358,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         <li><a href="/blog/ubi-vs-src-funkschein/">UBI, SRC oder LRC – welches Funkzeugnis brauchst du?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/ubi/">UBI – UKW-Sprechfunkzeugnis Binnen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/notsignale-auf-see/">Notsignale auf See: diese Seenotsignale musst du kennen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/sbf-see/">SBF See lernen mit Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/sbf-see/">SBF See lernen mit BoatPass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
       <PageLink lang="de" href="/blog/" class="pg-link--spaced">Alle Artikel im Ratgeber</PageLink>
     </section>

@@ -28,7 +28,7 @@ const binnen = catalog === 'binnen';
 const meta = CATALOGS[catalog];
 const name = meta.name[lang];
 
-// Titel ≤ 60 Zeichen inkl. „ | Boatpass“, Description 140–155 Zeichen mit Handlungsaufforderung.
+// Titel ≤ 60 Zeichen inkl. „ | BoatPass“, Description 140–155 Zeichen mit Handlungsaufforderung.
 const title = de ? `${name} Fragebogen online üben – Bögen 1–15` : `${name} practice test online – papers 1–15`;
 const description = de
   ? `${name} Fragebogen kostenlos online üben: amtliche Bögen 1–15 oder Zufallsbogen mit 30 Fragen, Auswertung wie in der Prüfung. Jetzt im Browser testen.`
@@ -68,14 +68,14 @@ const faqs = de
     { q: `Wann ist der ${name} Fragebogen bestanden?`, a: `Bestanden hast du mit mindestens 5 von 7 richtigen Basisfragen und mindestens 18 von 23 richtigen spezifischen Fragen. ${binnen ? 'Beim Ergänzungsbogen Segeln müssen mindestens 5 von 7 Fragen stimmen.' : 'Bei der Navigationsaufgabe müssen mindestens 7 von 9 Fragen stimmen.'}` },
     { q: `Wie viel Zeit hat man für den ${name} Fragebogen?`, a: binnen ? 'Für den SBF Binnen Fragebogen hast du 45 Minuten Zeit. Mit dem Ergänzungsbogen Segeln verlängert sich die Bearbeitungszeit auf 60 Minuten.' : 'Für den SBF See hast du 60 Minuten Zeit, die Navigationsaufgabe ist darin enthalten.' },
     { q: 'Kommen die Fragebögen so in der echten Prüfung dran?', a: `Ja, die 15 Fragebögen sind die amtliche Verteilung der Katalogfragen, und in der Prüfung bekommst du einen davon. Grundlage ist der amtliche Fragenkatalog in der Fassung, die seit ${CATALOG_VALID_FROM.de} gilt.` },
-    { q: `Kann ich den ${name} Fragebogen kostenlos online üben?`, a: `Ja, alle 15 amtlichen Bögen und ein Zufallsbogen lassen sich hier kostenlos im Browser üben und werden wie in der Prüfung ausgewertet.${binnen ? '' : ' Die Navigationsaufgaben übst du in der Boatpass-App.'}` },
+    { q: `Kann ich den ${name} Fragebogen kostenlos online üben?`, a: `Ja, alle 15 amtlichen Bögen und ein Zufallsbogen lassen sich hier kostenlos im Browser üben und werden wie in der Prüfung ausgewertet.${binnen ? '' : ' Die Navigationsaufgaben übst du in der BoatPass-App.'}` },
   ]
   : [
     { q: `How many practice papers are there for ${name}?`, a: `There are 15 official papers for ${name}, each with 30 questions: 7 basic and 23 specific questions. ${binnen ? 'If you add sailing, a supplementary paper adds 7 sailing questions.' : 'They are joined by a chartwork task on the training chart with 9 questions.'}` },
     { q: `What is the pass mark for the ${name} exam paper?`, a: `You pass with at least 5 of 7 basic questions and at least 18 of 23 specific questions correct. ${binnen ? 'On the sailing supplement, at least 5 of 7 questions must be correct.' : 'On the chartwork task, at least 7 of 9 questions must be correct.'}` },
     { q: `How much time do you get for the ${name} exam paper?`, a: binnen ? 'You get 45 minutes for the SBF Inland paper. With the sailing supplement, the time allowed is extended to 60 minutes.' : 'You get 60 minutes for the SBF Coastal exam, including the chartwork task.' },
     { q: 'Are these the papers used in the real exam?', a: `Yes, the 15 papers are the official distribution of the catalogue questions, and in the exam you get one of them. They are based on the official question catalogue in the version valid since ${CATALOG_VALID_FROM.en}.` },
-    { q: `Can I practise the ${name} exam paper online for free?`, a: `Yes, all 15 official papers and a random paper can be practised here for free in your browser, marked like the real exam.${binnen ? '' : ' You can practise the chartwork tasks in the Boatpass app.'}` },
+    { q: `Can I practise the ${name} exam paper online for free?`, a: `Yes, all 15 official papers and a random paper can be practised here for free in your browser, marked like the real exam.${binnen ? '' : ' You can practise the chartwork tasks in the BoatPass app.'}` },
   ];
 const faqSchema = {
   '@context': 'https://schema.org',
@@ -111,8 +111,8 @@ const faqSchema = {
       {!binnen && (
         <p class="pg-p">
           {de
-            ? 'Zum SBF See gehört außerdem die Navigationsaufgabe auf der Übungsseekarte mit 9 Fragen. Die kann ein Browser-Fragebogen nicht sinnvoll abbilden; alle 15 Navigationsaufgaben übst du in der Boatpass-App.'
-            : 'SBF Coastal also includes the chartwork task on the training chart with 9 questions. A browser test cannot do it justice; you can practise all 15 chartwork tasks in the Boatpass app.'}
+            ? 'Zum SBF See gehört außerdem die Navigationsaufgabe auf der Übungsseekarte mit 9 Fragen. Die kann ein Browser-Fragebogen nicht sinnvoll abbilden; alle 15 Navigationsaufgaben übst du in der BoatPass-App.'
+            : 'SBF Coastal also includes the chartwork task on the training chart with 9 questions. A browser test cannot do it justice; you can practise all 15 chartwork tasks in the BoatPass app.'}
         </p>
       )}
     </section>

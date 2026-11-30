@@ -36,7 +36,7 @@ faq:
     answer: "On vessels under 12 m in length, the masthead light must be visible for at least 2 nautical miles, sidelights for at least 1 nautical mile, and the sternlight and any all-round light for at least 2 nautical miles (COLREG Rule 22)."
 ---
 
-At night or in poor visibility you can only recognize other vessels by their lights – and you have to read from the light configuration what kind of vessel it is, where it's heading, and whether it might be restricted in maneuvering. Navigation lights are a core topic of the [SBF See](/en/sbf-coastal/) theory, and picture questions on this topic regularly trip up candidates in the exam. Here's the overview, including the famous memory rhymes.
+At night or in poor visibility you can only recognize other vessels by their lights – and you have to read from the light configuration what kind of vessel it is, where it's heading, and whether it might be restricted in manoeuvring. Navigation lights are a core topic of the [SBF See](/en/sbf-coastal/) theory, and picture questions on this topic regularly trip up candidates in the exam. Here's the overview, including the famous memory rhymes.
 
 ## The Basic Lights and Their Arcs
 
@@ -95,7 +95,7 @@ The missing masthead light is the decisive feature: if at night you see sideligh
 Certain vessels carry additional **all-round lights** that tell you their status. The classic mnemonics help:
 
 - <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="r"></i></span>**Red over red – the captain is dead:** two red all-round lights, one above the other = **not under command** (e.g. engine failure).
-- <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="w"></i><i class="r"></i></span>**Red – white – red:** three all-round lights (red-white-red, vertical) = **[restricted in ability to maneuver](/en/blog/right-of-way-collision-rules/)** (e.g. towing, dredging). A towing convoy carries its own extra lights on the tug and, where relevant, on the tow – see [Towing Convoys and Special Vessels](/en/blog/towing-convoys-special-vessels-day-shapes/) for the details.
+- <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="w"></i><i class="r"></i></span>**Red – white – red:** three all-round lights (red-white-red, vertical) = **[restricted in ability to manoeuvre](/en/blog/right-of-way-collision-rules/)** (e.g. towing, dredging). A towing convoy carries its own extra lights on the tug and, where relevant, on the tow – see [Towing Convoys and Special Vessels](/en/blog/towing-convoys-special-vessels-day-shapes/) for the details.
 - <span class="ar-lights" aria-hidden="true"><i class="g"></i><i class="w"></i></span>**Green over white – fishing at night:** a trawler at work.
 - <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="w"></i></span>**Red over white – fishing without trawl:** a fishing vessel not engaged in trawling (COLREG Rule 26c).
 - <span class="ar-lights" aria-hidden="true"><i class="w"></i><i class="r"></i></span>**White over red – pilot in sight:** a pilot vessel (COLREG Rule 29a).
@@ -126,11 +126,11 @@ From 12 m upward the requirements increase: the masthead light must then be visi
 
 Navigation lights can be derived from a few building blocks: masthead light (225°, forward), sidelights (green/red, 112.5° each) and sternlight (135°, aft). The masthead light distinguishes motor from sail, the minimum visibility ranges are fixed exam material, and the rhymes ("red over red – the captain is dead") help with the special lights. Once these building blocks are second nature, you'll also recognize unfamiliar light combinations reliably in the exam. To see how this knowledge applies on an actual [night passage](/en/blog/boating-at-night/), check out the companion article.
 
-The Boatpass app gives you the typical exam images straight from the official ELWIS question catalog, lets you practice them in exam mode under realistic conditions, and shows you right away which light combinations still trip you up.
+The BoatPass app gives you the typical exam images straight from the official ELWIS question catalogue, lets you practice them in exam mode under realistic conditions, and shows you right away which light combinations still trip you up.
 
 ## Sources
 
 - [German Collision Regulations (KVR), Rule 21](https://www.gesetze-im-internet.de/seestro_1972/regel_21.html) – definitions and arcs of masthead light, sidelights, sternlight and all-round light
 - [KVR Rule 22](https://www.gesetze-im-internet.de/seestro_1972/regel_22.html) – minimum visibility ranges of lights by vessel length
 - [KVR Rule 23](https://www.gesetze-im-internet.de/seestro_1972/regel_23.html) and [Rule 25](https://www.gesetze-im-internet.de/seestro_1972/regel_25.html) – lights for power-driven vessels (including under 12 m and 7 m) and sailing vessels
-- [KVR Rule 27](https://www.gesetze-im-internet.de/seestro_1972/regel_27.html) – vessels not under command and restricted in their ability to maneuver
+- [KVR Rule 27](https://www.gesetze-im-internet.de/seestro_1972/regel_27.html) – vessels not under command and restricted in their ability to manoeuvre

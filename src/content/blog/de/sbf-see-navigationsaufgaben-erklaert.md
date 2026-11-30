@@ -134,7 +134,7 @@ Die Fragen zu Schifffahrtszeichen und Seekarteneinträgen sind reine Wissensfrag
 
 ## Fazit
 
-Die Navigationsaufgabe beim SBF See ist anspruchsvoll, aber beherrschbar. Es gibt genau 15 Aufgaben im amtlichen Fragenkatalog, und die Aufgabentypen wiederholen sich. Wer alle 15 Aufgaben durcharbeitet, die Umrechnungsformeln beherrscht und mit der echten Seekarte D49 übt, ist gut vorbereitet. In der Boatpass-App kannst du die Navigationsfragen gezielt trainieren – getrennt vom restlichen Fragenkatalog.
+Die Navigationsaufgabe beim SBF See ist anspruchsvoll, aber beherrschbar. Es gibt genau 15 Aufgaben im amtlichen Fragenkatalog, und die Aufgabentypen wiederholen sich. Wer alle 15 Aufgaben durcharbeitet, die Umrechnungsformeln beherrscht und mit der echten Seekarte D49 übt, ist gut vorbereitet. In der BoatPass-App kannst du die Navigationsfragen gezielt trainieren – getrennt vom restlichen Fragenkatalog.
 
 ## Quellen
 

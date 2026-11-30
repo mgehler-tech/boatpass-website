@@ -15,22 +15,22 @@ faq:
   - question: "Do I have to retake the whole SBF Inland exam or just the part I failed?"
     answer: "Generally just the part you failed. For the SBF Inland, the theory exam (30 multiple-choice questions) and the practical exam are graded independently. However, a part you've already passed only stays valid for a limited time – under the Sportbootführerscheinverordnung, all exam parts must be passed within one year of starting the first part, so you should complete the missing part promptly."
   - question: "How should I prepare after failing an attempt?"
-    answer: "First honestly analyze what went wrong, then work specifically on your weak spots instead of aimlessly working through the entire question catalog again. For the theory exam, mistake-tracking and full practice exams under a time limit help; for the practical exam, extra practice of the maneuvers and knots on the water helps."
+    answer: "First honestly analyze what went wrong, then work specifically on your weak spots instead of aimlessly working through the entire question catalogue again. For the theory exam, mistake-tracking and full practice exams under a time limit help; for the practical exam, extra practice of the manoeuvres and knots on the water helps."
 howTo:
   name: "What to do after failing the SBF exam"
   description: "Four steps to actively and effectively start preparing for your retake after a failed attempt."
   steps:
     - name: "Ask for feedback if you can"
-      text: "Ask the examination board or the examiner which theory topics gave you trouble, or which maneuver didn't quite meet the standard in the practical exam."
+      text: "Ask the examination board or the examiner which theory topics gave you trouble, or which manoeuvre didn't quite meet the standard in the practical exam."
     - name: "Sort out your retake date early"
       text: "Since all parts must be passed within one year of starting the first part, it's worth arranging a new date sooner rather than putting the whole thing aside for a while."
     - name: "Be honest about what went wrong"
-      text: "Was it a gap in your preparation on certain topics, nerves under time pressure, or just bad luck with the questions or maneuver you got? Your honest answer determines how you should prepare for the retake."
+      text: "Was it a gap in your preparation on certain topics, nerves under time pressure, or just bad luck with the questions or manoeuvre you got? Your honest answer determines how you should prepare for the retake."
     - name: "Don't just go back to studying at random"
       text: "Clicking through more questions without knowing your actual weak spots wastes time. Targeted practice gets you much further than simply repeating what you already know."
 ---
 
-Didn't pass the [SBF Inland (SBF Binnen)](/en/sbf-inland/) exam and wondering what happens now? Here's the good news first: this isn't a disaster, and it's definitely not the end of your journey toward getting your boating license. Plenty of skippers who are out on the water today didn't pass one part of the exam on their first attempt. This article explains how a retake works, what to do right away, and how to prepare more effectively so it goes better next time.
+Didn't pass the [SBF Inland (SBF Binnen)](/en/sbf-inland/) exam and wondering what happens now? Here's the good news first: this isn't a disaster, and it's definitely not the end of your journey toward getting your boating licence. Plenty of skippers who are out on the water today didn't pass one part of the exam on their first attempt. This article explains how a retake works, what to do right away, and how to prepare more effectively so it goes better next time.
 
 ## Failed theory or practical? What it means for you
 
@@ -51,12 +51,12 @@ There's no legal cap on the number of attempts for the Sportbootführerschein. Y
 
 Instead of just being frustrated, it's worth taking a few active steps:
 
-1. **Ask for feedback if you can.** Ask the examination board or the examiner which theory topics gave you trouble, or which maneuver didn't quite meet the standard in the practical exam. Not every board gives detailed feedback, but it's always worth asking.
+1. **Ask for feedback if you can.** Ask the examination board or the examiner which theory topics gave you trouble, or which manoeuvre didn't quite meet the standard in the practical exam. Not every board gives detailed feedback, but it's always worth asking.
 2. **Sort out your retake date early.** Since all parts must be passed within one year of starting the first part, it's worth arranging a new date sooner rather than putting the whole thing aside for a while.
-3. **Be honest about what went wrong.** Was it a gap in your preparation on certain topics, nerves under time pressure, or just bad luck with the questions or maneuver you got? Your honest answer determines how you should prepare for the retake.
+3. **Be honest about what went wrong.** Was it a gap in your preparation on certain topics, nerves under time pressure, or just bad luck with the questions or manoeuvre you got? Your honest answer determines how you should prepare for the retake.
 4. **Don't just go back to studying at random.** Clicking through more questions without knowing your actual weak spots wastes time. Targeted practice gets you much further than simply repeating what you already know.
 
-It's also worth keeping in mind: failing an attempt is a completely normal part of the exam process and doesn't carry any further consequences for you. It doesn't affect whether you can register for other exams or licenses later, and it isn't recorded anywhere in a way that follows you. There's no reason to feel embarrassed about it or to set the whole thing aside out of frustration.
+It's also worth keeping in mind: failing an attempt is a completely normal part of the exam process and doesn't carry any further consequences for you. It doesn't affect whether you can register for other exams or licences later, and it isn't recorded anywhere in a way that follows you. There's no reason to feel embarrassed about it or to set the whole thing aside out of frustration.
 
 ## Common reasons the theory exam doesn't go well
 
@@ -64,20 +64,20 @@ Most candidates who fail the theory exam aren't missing basic understanding, the
 
 ## Failed the practical exam?
 
-The practical part rarely comes down to missing knowledge either, it's usually nerves, a lack of routine while being watched, or not enough practice right before the exam. Common stumbling blocks are the required knots, which suddenly don't feel as reliable under exam pressure as they did at home, or harbor maneuvers like docking and undocking, which are easier on your own familiar boat than on an unfamiliar exam boat. If your knot-tying still isn't solid, the article [The Most Important Knots for the SBF](/en/blog/most-important-knots-sbf/) gives you a compact overview. For the maneuvers themselves, [Docking and Undocking: Harbor Maneuvers for Beginners](/en/blog/docking-undocking-harbor-maneuvers/) walks through the steps again in detail.
+The practical part rarely comes down to missing knowledge either, it's usually nerves, a lack of routine while being watched, or not enough practice right before the exam. Common stumbling blocks are the required knots, which suddenly don't feel as reliable under exam pressure as they did at home, or harbour manoeuvres like docking and undocking, which are easier on your own familiar boat than on an unfamiliar exam boat. If your knot-tying still isn't solid, the article [The Most Important Knots for the SBF](/en/blog/most-important-knots-sbf/) gives you a compact overview. For the manoeuvres themselves, [Docking and Undocking: Harbour Manoeuvres for Beginners](/en/blog/docking-undocking-harbor-maneuvers/) walks through the steps again in detail.
 
-For the practical exam, one thing helps more than anything else: practicing repeatedly under realistic conditions, ideally with someone watching and giving you honest feedback, rather than just running through the maneuvers alone.
+For the practical exam, one thing helps more than anything else: practicing repeatedly under realistic conditions, ideally with someone watching and giving you honest feedback, rather than just running through the manoeuvres alone.
 
 ## How to prepare more effectively for your retake
 
 After a failed attempt, the most important step is not simply continuing exactly as before, but preparing in a more targeted way:
 
-- **Identify your weak spots systematically.** Instead of working through the entire question catalog again from the top, focus on the topics where you keep making mistakes. A mistake-tracking feature that automatically shows you the questions you get wrong more often saves a lot of time compared to reviewing everything at random.
+- **Identify your weak spots systematically.** Instead of working through the entire question catalogue again from the top, focus on the topics where you keep making mistakes. A mistake-tracking feature that automatically shows you the questions you get wrong more often saves a lot of time compared to reviewing everything at random.
 - **Practice under real exam conditions.** Before your next attempt, run through several [full practice exams](/en/sbf-inland-exam-questions/practice-test/) with a time limit and no looking things up, so the exam situation itself doesn't catch you off guard again.
 - **Study regularly instead of in big blocks.** Short, daily study sessions build knowledge more reliably than rare, very long ones. For more on study rhythm and exam prep, see [5 Tips to Pass the SBF Exam on Your First Try](/en/blog/5-tips-pass-sbf/), which apply just as well to a second attempt.
 - **Catch up on practical skills, not just theory.** If the practical part is the problem, extra time on the water helps more than reviewing even more theory questions.
 
-With the Boatpass app you can study the full official [ELWIS question catalog](/en/sbf-inland-exam-questions/) and specifically retrain the questions you've gotten wrong before, instead of clicking through the entire catalog again from scratch. The built-in exam mode simulates real exam conditions with a time limit, so you go into your next attempt feeling more confident.
+With the BoatPass app you can study the full official [ELWIS question catalogue](/en/sbf-inland-exam-questions/) and specifically retrain the questions you've gotten wrong before, instead of clicking through the entire catalogue again from scratch. The built-in exam mode simulates real exam conditions with a time limit, so you go into your next attempt feeling more confident.
 
 ## Should you take a course now?
 

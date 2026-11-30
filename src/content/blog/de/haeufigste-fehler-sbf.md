@@ -50,7 +50,7 @@ Wenn du auf kreuzendem Kurs auf ein anderes Boot blickst und **rotes Licht siehs
 - Drei kurze Töne (···): "Meine Maschine läuft rückwärts"
 - Fünf kurze Töne (·····): Warnsignal bei Gefahr
 
-**Lösung:** Lerne diese Regeln nicht auswendig, sondern verstehe die Logik dahinter. Übe mit Bildern und Diagrammen. Die Boatpass-App zeigt Schwachstellen automatisch öfter – Lichterführung sollte in deiner persönlichen Fehlerstatistik auf unter 20% Fehlerquote kommen. Gezielt trainieren kannst du das mit den [Prüfungsfragen zu Lichtern und Sichtzeichen im SBF Binnen](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/).
+**Lösung:** Lerne diese Regeln nicht auswendig, sondern verstehe die Logik dahinter. Übe mit Bildern und Diagrammen. Die BoatPass-App zeigt Schwachstellen automatisch öfter – Lichterführung sollte in deiner persönlichen Fehlerstatistik auf unter 20% Fehlerquote kommen. Gezielt trainieren kannst du das mit den [Prüfungsfragen zu Lichtern und Sichtzeichen im SBF Binnen](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/).
 
 ## Fehler 2: Auswendiglernen statt Verstehen
 
@@ -60,7 +60,7 @@ Die Prüfungsfragen können leicht anders formuliert sein als beim Lernen – we
 - Auf engen Fahrwassern gelten besondere Regeln – tiefgehende Fahrzeuge haben unter Umständen Vorrang.
 - Berufsschifffahrt hat auf Bundeswasserstraßen grundsätzlich Vorrang vor Sportbooten.
 
-**Lösung:** Lies bei jeder falsch beantworteten Frage die Erklärung durch. In der Boatpass-App ist jede Frage mit einer Erklärung versehen, die den Hintergrund erklärt – nicht nur die richtige Antwort zeigt.
+**Lösung:** Lies bei jeder falsch beantworteten Frage die Erklärung durch. In der BoatPass-App ist jede Frage mit einer Erklärung versehen, die den Hintergrund erklärt – nicht nur die richtige Antwort zeigt.
 
 ## Fehler 3: Knoten vernachlässigen – der häufigste Fehler in der Praxis
 

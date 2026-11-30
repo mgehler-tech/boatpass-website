@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "betonnung-nordsee-ostsee-unterschiede"
 faq:
   - question: "What does the direction of buoyage \"from seaward\" mean?"
-    answer: "The basic rule sets port-hand marks as red and starboard-hand marks as green, relative to an assumed direction of travel from seaward or upstream. This direction matches a vessel entering a harbor, river mouth, or cruising area from the open sea."
+    answer: "The basic rule sets port-hand marks as red and starboard-hand marks as green, relative to an assumed direction of travel from seaward or upstream. This direction matches a vessel entering a harbour, river mouth, or cruising area from the open sea."
   - question: "Why is the direction of buoyage usually easier to read in the North Sea than in the Baltic?"
     answer: "The North Sea is a tidal sea with a pronounced tidal range, so the direction from seaward usually coincides with the natural current. The Baltic Sea has virtually no tides, so that natural orientation is missing in many places."
   - question: "How do I find the direction of buoyage when it isn't obvious?"
@@ -24,7 +24,7 @@ Red to port, green to starboard, coming in from seaward: most SBF See candidates
 
 ## The Basic Rule: Buoyage "from Seaward"
 
-In the [lateral system of sea marks](/en/blog/sea-marks-lateral-system-explained/), Germany, as part of IALA Region A, follows a simple color code: port-hand marks are red, starboard-hand marks are green. Which side counts as port and which as starboard depends on an assumed direction of travel, the so-called **direction of buoyage**. The basic rule here is the direction "from seaward" or upstream, meaning the direction a vessel takes when entering a harbor, river mouth, or cruising area from the open sea.
+In the [lateral system of sea marks](/en/blog/sea-marks-lateral-system-explained/), Germany, as part of IALA Region A, follows a simple color code: port-hand marks are red, starboard-hand marks are green. Which side counts as port and which as starboard depends on an assumed direction of travel, the so-called **direction of buoyage**. The basic rule here is the direction "from seaward" or upstream, meaning the direction a vessel takes when entering a harbour, river mouth, or cruising area from the open sea.
 
 Buoys also carry numbers for orientation: starboard-hand marks get odd numbers, port-hand marks get even numbers, and the numbering increases in the direction of buoyage. Comparing the current buoy number with the previous one tells you which way the buoyage runs, even without reading your direction of travel off the chart.
 
@@ -32,15 +32,15 @@ This basic rule sounds simple, but it assumes there is a clear "from seaward" to
 
 ## The North Sea: Tides Provide the Direction
 
-Along the German North Sea coast, the direction of buoyage is usually intuitive. The North Sea is a tidal sea with a pronounced tidal range, and river mouths such as the Elbe, Weser, or Ems are regularly flooded and drained by incoming and outgoing water. The direction "from seaward" coincides here with the natural direction of travel, in which a vessel rides the flood tide from the open sea toward the harbor or upstream. That's why the direction of buoyage in most North Sea channels reveals itself almost automatically, once you know where "sea" is and where "land" or the harbor is.
+Along the German North Sea coast, the direction of buoyage is usually intuitive. The North Sea is a tidal sea with a pronounced tidal range, and river mouths such as the Elbe, Weser, or Ems are regularly flooded and drained by incoming and outgoing water. The direction "from seaward" coincides here with the natural direction of travel, in which a vessel rides the flood tide from the open sea toward the harbour or upstream. That's why the direction of buoyage in most North Sea channels reveals itself almost automatically, once you know where "sea" is and where "land" or the harbour is.
 
-This doesn't mean everything in the North Sea is automatically unambiguous. In the branching channels of the Wadden Sea in particular, with their many tidal creeks and secondary channels, it's always worth checking the chart, since not every tidal creek clearly leads "from seaward" or "toward land"; some connect two channels with each other. But the general logic of "from seaward toward land or harbor" gives you a reliable first orientation almost everywhere here. You can read more about the tides themselves in the article on the [rule of twelfths](/en/blog/tides-rule-of-twelfths/).
+This doesn't mean everything in the North Sea is automatically unambiguous. In the branching channels of the Wadden Sea in particular, with their many tidal creeks and secondary channels, it's always worth checking the chart, since not every tidal creek clearly leads "from seaward" or "toward land"; some connect two channels with each other. But the general logic of "from seaward toward land or harbour" gives you a reliable first orientation almost everywhere here. You can read more about the tides themselves in the article on the [rule of twelfths](/en/blog/tides-rule-of-twelfths/).
 
 ## The Baltic Sea: No Meaningful Tides, No Natural Direction
 
 The Baltic Sea, by contrast, has virtually no tides in the sense of a regular, pronounced tidal range. Changes in water level here are mostly caused by wind and air pressure rather than the lunar influence that drives the North Sea. Along long stretches of the Baltic coast, this means the natural current direction that buoyage relies on in the North Sea simply isn't there.
 
-For individual harbor approaches and river mouths on the Baltic, the direction is usually still obvious: "from seaward" toward the harbor or river mouth applies here too. It gets more difficult where a channel connects two sea areas, or where it's genuinely unclear which of the two sides counts as "seaward", for example in bays, the shallow lagoon waters typical of the German Baltic coast (Bodden), or canal and passage stretches. There's no tide-driven preferred direction to settle the question automatically.
+For individual harbour approaches and river mouths on the Baltic, the direction is usually still obvious: "from seaward" toward the harbour or river mouth applies here too. It gets more difficult where a channel connects two sea areas, or where it's genuinely unclear which of the two sides counts as "seaward", for example in bays, the shallow lagoon waters typical of the German Baltic coast (Bodden), or canal and passage stretches. There's no tide-driven preferred direction to settle the question automatically.
 
 ## When the Direction Isn't Obvious: The Chart Decides
 
@@ -54,7 +54,7 @@ The topic becomes especially tangible at the Kiel Canal (Nord-Ostsee-Kanal), whi
 
 ## Why the Direction of Buoyage Matters in Practice
 
-The direction of buoyage is more than a memory aid for the exam; it structures traffic in a channel much like a two-lane one-way system. Knowing which way the buoyage is "meant" to run also helps you judge where to expect oncoming or overtaking traffic, and which side you should keep to in order to follow the general keep-to-starboard practice in narrow channels. How the give-way and right-of-way rules on the water actually work is explained in the article [Right of Way and Collision Rules](/en/blog/right-of-way-collision-rules/). Especially in narrow, busy channels, such as approaches to major harbors or canals, misreading the direction of buoyage can quickly put you on the wrong side, with a corresponding risk in meeting situations.
+The direction of buoyage is more than a memory aid for the exam; it structures traffic in a channel much like a two-lane one-way system. Knowing which way the buoyage is "meant" to run also helps you judge where to expect oncoming or overtaking traffic, and which side you should keep to in order to follow the general keep-to-starboard practice in narrow channels. How the give-way and right-of-way rules on the water actually work is explained in the article [Right of Way and Collision Rules](/en/blog/right-of-way-collision-rules/). Especially in narrow, busy channels, such as approaches to major harbours or canals, misreading the direction of buoyage can quickly put you on the wrong side, with a corresponding risk in meeting situations.
 
 ## More Examples: Bays and Lagoon Waters of the Baltic
 
@@ -84,7 +84,7 @@ Once you've internalized that the direction of buoyage doesn't always match your
 
 ## Conclusion
 
-The lateral system itself is identical in the North Sea and the Baltic; colors, shapes, and topmarks don't differ. The decisive difference lies in the direction of buoyage: in the tidal North Sea, the "from seaward" direction usually emerges naturally from the tidal flow, while in the nearly tideless Baltic, that natural orientation is missing in many places, which is why the authorities fix the direction there and mark it on the chart with a dedicated arrow symbol. Once you've internalized that, you'll read chart excerpts more confidently in the exam, and you'll be less surprised in real channels when port and starboard suddenly sit differently than expected. In the Boatpass app, you can train exactly these kinds of buoyage chart questions with the official ELWIS question catalog, separated by [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/).
+The lateral system itself is identical in the North Sea and the Baltic; colors, shapes, and topmarks don't differ. The decisive difference lies in the direction of buoyage: in the tidal North Sea, the "from seaward" direction usually emerges naturally from the tidal flow, while in the nearly tideless Baltic, that natural orientation is missing in many places, which is why the authorities fix the direction there and mark it on the chart with a dedicated arrow symbol. Once you've internalized that, you'll read chart excerpts more confidently in the exam, and you'll be less surprised in real channels when port and starboard suddenly sit differently than expected. In the BoatPass app, you can train exactly these kinds of buoyage chart questions with the official ELWIS question catalogue, separated by [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/).
 
 ## Sources
 

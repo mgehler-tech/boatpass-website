@@ -1,7 +1,7 @@
 ---
-title: "Boating License Requirements – What You Need to Register"
-seoTitle: "Boating License Requirements in Germany"
-description: "All the requirements for the German boating license: minimum age, medical certificate, documents and exam registration – explained step by step."
+title: "Boating Licence Requirements – What You Need to Register"
+seoTitle: "Boating Licence Requirements in Germany"
+description: "All the requirements for the German boating licence: minimum age, medical certificate, documents and exam registration – explained step by step."
 date: 2026-04-15
 updated: 2026-10-23
 tags: ["Exam Knowledge"]
@@ -10,13 +10,13 @@ lang: en
 author: "Marius Gehler"
 altSlug: "sportbootfuehrerschein-voraussetzungen"
 faq:
-  - question: "What's the minimum age for the boating license?"
-    answer: "The SBF Inland under engine and the SBF Coastal are available from age 16, while the SBF Inland under sail is available from age 14. You can register for the exam as early as 15 years and 9 months (13 years and 9 months for sail), but you must have reached the minimum age by the time the license is handed over."
-  - question: "Do I need a medical certificate for the boating license?"
-    answer: "Yes. You need a medical certificate for boating license applicants confirming your eyesight, color vision and hearing. A visit to your GP is enough, the certificate is valid for 12 months, and it costs between about €30 and €65 depending on the doctor."
+  - question: "What's the minimum age for the boating licence?"
+    answer: "The SBF Inland under engine and the SBF Coastal are available from age 16, while the SBF Inland under sail is available from age 14. You can register for the exam as early as 15 years and 9 months (13 years and 9 months for sail), but you must have reached the minimum age by the time the licence is handed over."
+  - question: "Do I need a medical certificate for the boating licence?"
+    answer: "Yes. You need a medical certificate for boating licence applicants confirming your eyesight, color vision and hearing. A visit to your GP is enough, the certificate is valid for 12 months, and it costs between about €30 and €65 depending on the doctor."
   - question: "What documents do I need to register for the SBF exam?"
-    answer: "You need the application for admission to the exam (a form from the DMYV or DSV), the completed medical certificate, a biometric passport photo (35 × 45 mm), a copy of your car driving license or a police certificate of good conduct, and the exam fee. Minors also need a declaration of consent from a legal guardian."
-  - question: "Do I have to attend a course for the boating license?"
+    answer: "You need the application for admission to the exam (a form from the DMYV or DSV), the completed medical certificate, a biometric passport photo (35 × 45 mm), a copy of your car driving licence or a police certificate of good conduct, and the exam fee. Minors also need a declaration of consent from a legal guardian."
+  - question: "Do I have to attend a course for the boating licence?"
     answer: "No. Proof of course attendance isn't a requirement. Registration through the DMYV or DSV examination board is open to anyone who meets the formal requirements – whether you took a course or prepared with an app."
 howTo:
   name: "How to register for the SBF exam"
@@ -25,7 +25,7 @@ howTo:
     - name: "Find an exam date"
       text: "On the website of your regional examination board (e.g. DMYV exam center NRW, Bavaria, Schleswig-Holstein, etc.) you'll find the next dates."
     - name: "Gather the documents"
-      text: "Get all the documents from the checklist: application for admission, medical certificate, passport photo, and a copy of your car driving license or a certificate of good conduct."
+      text: "Get all the documents from the checklist: application for admission, medical certificate, passport photo, and a copy of your car driving licence or a certificate of good conduct."
     - name: "Submit your registration"
       text: "Submit the documents by post or online, depending on the examination board – usually one to two weeks before the exam date."
     - name: "Transfer the exam fee"
@@ -38,17 +38,17 @@ Before you can sit the [SBF exam](/en/sbf-exam/), you have to meet a few formal 
 
 ## Minimum age
 
-| License | Minimum age |
+| Licence | Minimum age |
 |---|---|
 | SBF Inland under engine | 16 years |
 | SBF Inland under sail | 14 years |
 | SBF Coastal | 16 years |
 
-**Important:** You can already register for the exam at **15 years and 9 months** (13 years and 9 months for sail) – on the exam day itself you don't yet have to have reached the minimum age, but you do by the time the license is handed over.
+**Important:** You can already register for the exam at **15 years and 9 months** (13 years and 9 months for sail) – on the exam day itself you don't yet have to have reached the minimum age, but you do by the time the licence is handed over.
 
 ## Physical fitness
 
-You need a **medical certificate for boating license applicants**. This is a special form that you can download from the DMYV (German Motor Yachting Association) or DSV (German Sailing Association).
+You need a **medical certificate for boating licence applicants**. This is a special form that you can download from the DMYV (German Motor Yachting Association) or DSV (German Sailing Association).
 
 ### What is checked?
 
@@ -56,7 +56,7 @@ You need a **medical certificate for boating license applicants**. This is a spe
 - **Color vision:** You have to be able to distinguish colors – important for recognizing lights and buoys.
 - **Hearing:** Sufficient hearing – with a hearing aid if needed.
 
-The doctor fills out the form and confirms your fitness. A visit to your GP is enough. The certificate is **valid for 12 months** – so don't have it issued too early. Under the recreational boating license regulation, the examining doctor sends the certificate in a sealed envelope directly to the examination board and you receive a copy (section 7(2) no. 4 SpFV). Some examination boards also accept it enclosed with the application in practice – ask yours which route it expects. If you obtained an SBF for the other area or propulsion type by exam within the last twelve months, it replaces the certificate.
+The doctor fills out the form and confirms your fitness. A visit to your GP is enough. The certificate is **valid for 12 months** – so don't have it issued too early. Under the recreational boating licence regulation, the examining doctor sends the certificate in a sealed envelope directly to the examination board and you receive a copy (section 7(2) no. 4 SpFV). Some examination boards also accept it enclosed with the application in practice – ask yours which route it expects. If you obtained an SBF for the other area or propulsion type by exam within the last twelve months, it replaces the certificate.
 
 **Cost:** Between €30 and €65 depending on the doctor. Many opticians offer the eye and hearing test free of charge.
 
@@ -64,8 +64,8 @@ The doctor fills out the form and confirms your fitness. A visit to your GP is e
 
 You have to prove your reliability. There are two ways to do this:
 
-1. **Copy of your car driving license** – if you have a car license, a copy is enough. You show the original on exam day.
-2. **Police certificate of good conduct** – if you don't have a car license, you apply for a "certificate of good conduct for submission to an authority" (document type O) at your local residents' registration office.
+1. **Copy of your car driving licence** – if you have a car licence, a copy is enough. You show the original on exam day.
+2. **Police certificate of good conduct** – if you don't have a car licence, you apply for a "certificate of good conduct for submission to an authority" (document type O) at your local residents' registration office.
 
 **Under 18**, no proof of reliability is usually required – instead a declaration of consent from a legal guardian is enough.
 
@@ -76,7 +76,7 @@ Here are all the documents you need:
 - [ ] **Application for admission to the exam** (form from the DMYV or DSV)
 - [ ] **Medical certificate** (filled out and signed by the doctor)
 - [ ] **1 passport photo** (biometric, 35 × 45 mm)
-- [ ] **Copy of car driving license** or police certificate of good conduct
+- [ ] **Copy of car driving licence** or police certificate of good conduct
 - [ ] **Exam fee** (bank transfer or, depending on the examination board, cash)
 - [ ] For minors: **declaration of consent** from a legal guardian
 
@@ -92,7 +92,7 @@ The exam is administered by the **examination boards of the DMYV and DSV** – n
 4. **Transfer the exam fee:** Together with the registration or as instructed by the examination board.
 5. **Wait for confirmation:** You'll receive an admission to the exam – with that you're registered.
 
-**Important:** You don't need any proof of course attendance. Registration is open to anyone who meets the formal requirements – whether you attended a course or prepared with a [boating license app](/en/).
+**Important:** You don't need any proof of course attendance. Registration is open to anyone who meets the formal requirements – whether you attended a course or prepared with a [boating licence app](/en/).
 
 ## Exam fees (as of 2026)
 
@@ -122,7 +122,7 @@ Documents usually have to arrive one to two weeks before the exam date, dependin
 
 ## Conclusion
 
-The requirements for the German boating license are manageable: minimum age 16 (engine) or 14 (sail), a medical certificate, a passport photo and proof of reliability. Registration goes directly through the examination board – attending a course is not a requirement. Anyone who ticks off the checklist and meets the examination board's registration deadline quickly handles the formal side – then all that counts is the preparation.
+The requirements for the German boating licence are manageable: minimum age 16 (engine) or 14 (sail), a medical certificate, a passport photo and proof of reliability. Registration goes directly through the examination board – attending a course is not a requirement. Anyone who ticks off the checklist and meets the examination board's registration deadline quickly handles the formal side – then all that counts is the preparation.
 
 ## Sources
 

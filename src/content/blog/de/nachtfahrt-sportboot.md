@@ -90,7 +90,7 @@ Wenn du zum ersten Mal im Dunkeln unterwegs bist, taste dich langsam heran:
 
 Eine Nachtfahrt mit dem Sportboot ist ein besonderes Erlebnis, verlangt aber mehr Vorbereitung und Ruhe als eine Fahrt bei Tag. Entscheidend sind vier Dinge: eine **sorgfältige Vorbereitung bei Tageslicht**, der **Schutz der Nachtsicht**, eine **saubere Orientierung** an Feuern, Seezeichen und Instrumenten sowie die konsequente Beachtung deiner Pflichten aus der KVR, also Lichterführung, sichere Geschwindigkeit und Ausguck. Wer langsam anfängt und ein bekanntes Revier wählt, sammelt schnell Sicherheit für weitere Fahrten nach Sonnenuntergang.
 
-Die **Boatpass-App** hilft dir, das nötige Grundlagenwissen sicher aufzubauen, von der Lichterführung über die Seezeichen bis zu den Ausweichregeln, mit den offiziellen Prüfungsfragen und realistischem Prüfungsmodus, damit du auch nachts weißt, was die Lichter um dich herum bedeuten.
+Die **BoatPass-App** hilft dir, das nötige Grundlagenwissen sicher aufzubauen, von der Lichterführung über die Seezeichen bis zu den Ausweichregeln, mit den offiziellen Prüfungsfragen und realistischem Prüfungsmodus, damit du auch nachts weißt, was die Lichter um dich herum bedeuten.
 
 ## Quellen
 

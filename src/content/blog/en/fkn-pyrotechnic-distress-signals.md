@@ -38,7 +38,7 @@ If you're boating in Germany, this German requirement (Sprengstoffrecht, the exp
 
 The Fachkundenachweis, or FKN for short, is a permit under German explosives law. It is set out in the **First Ordinance to the German Explosives Act (1. SprengV)**. Holding the FKN entitles you to acquire, possess, transport and, in an emergency, use certain pyrotechnic distress signals. Without this certificate, access to the more powerful signal devices is restricted, and acquiring or carrying them without it is an offense.
 
-The FKN is **not part of** the recreational boating license (SBF). It is, however, frequently offered alongside SBF training, since the two subjects overlap closely and many boating schools and water sports clubs run the courses in parallel. If you're already working on your SBF, taking the FKN at the same time saves you from having to catch up on it separately later.
+The FKN is **not part of** the recreational boating licence (SBF). It is, however, frequently offered alongside SBF training, since the two subjects overlap closely and many boating schools and water sports clubs run the courses in parallel. If you're already working on your SBF, taking the FKN at the same time saves you from having to catch up on it separately later.
 
 ## The P1 and P2 categories of pyrotechnic distress signals
 
@@ -64,7 +64,7 @@ Alongside the FKN there is also the broader **Sachkundenachweis (SKN)** for dist
 
 ## How to obtain the FKN
 
-The FKN is earned through an exam offered by water sports associations, boating schools and recognized training providers. It typically consists of a theoretical part, covering the legal basis, the categories and correct use of the signal devices, and a practical part, where safe handling of distress signals is practiced and demonstrated under supervision. Admission to the exam generally requires a minimum age of 16, and typically also holding a recreational boating license or a comparable qualification. Check directly with your boating school or water sports association for the exact admission requirements and available dates near you.
+The FKN is earned through an exam offered by water sports associations, boating schools and recognized training providers. It typically consists of a theoretical part, covering the legal basis, the categories and correct use of the signal devices, and a practical part, where safe handling of distress signals is practiced and demonstrated under supervision. Admission to the exam generally requires a minimum age of 16, and typically also holding a recreational boating licence or a comparable qualification. Check directly with your boating school or water sports association for the exact admission requirements and available dates near you.
 
 Once you pass, the FKN is **valid indefinitely**. No refresher or renewal is required, so the certificate stays valid for life. That sets it apart from equipment like fire extinguishers or life rafts, which need regular servicing or inspection, while the FKN itself remains an unchanging qualification once earned.
 
@@ -97,13 +97,13 @@ There is no single, legally mandated minimum equipment list for pyrotechnic sign
 
 ## FKN and the SBF exam: what you need to know
 
-The FKN itself is a separate exam and not part of the theoretical question catalog for the recreational boating license. Distress signals are, however, a fixed part of the SBF exam syllabus: you need to know which signal stands for what, and what the color and type of a signal mean. We've covered these distress-signal basics, independent of FKN categorization, in detail in the article [Distress Signals at Sea](/en/blog/distress-signals-at-sea/). For the SBF Coastal, the matching questions with answers and explanations are in the [exam questions on seamanship, safety and distress signals](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/), and for the SBF Inland in the [exam questions on sound and distress signals](/en/sbf-inland-exam-questions/sound-and-distress-signals/).
+The FKN itself is a separate exam and not part of the theoretical question catalogue for the recreational boating licence. Distress signals are, however, a fixed part of the SBF exam syllabus: you need to know which signal stands for what, and what the color and type of a signal mean. We've covered these distress-signal basics, independent of FKN categorization, in detail in the article [Distress Signals at Sea](/en/blog/distress-signals-at-sea/). For the SBF Coastal, the matching questions with answers and explanations are in the [exam questions on seamanship, safety and distress signals](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/), and for the SBF Inland in the [exam questions on sound and distress signals](/en/sbf-inland-exam-questions/sound-and-distress-signals/).
 
-You can practice the relevant exam questions on onboard safety and distress signals with the official ELWIS question catalog in the Boatpass app, split by [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/). That gives you solid SBF theory preparation, even though the FKN comes as a separate step.
+You can practice the relevant exam questions on onboard safety and distress signals with the official ELWIS question catalogue in the BoatPass app, split by [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/). That gives you solid SBF theory preparation, even though the FKN comes as a separate step.
 
 ## Common misconceptions about the FKN
 
-- **"The FKN is part of the boating license."** No, they're two separate certificates with different legal bases. The SBF tests your ability to operate a boat, the FKN tests safe handling of pyrotechnics.
+- **"The FKN is part of the boating licence."** No, they're two separate certificates with different legal bases. The SBF tests your ability to operate a boat, the FKN tests safe handling of pyrotechnics.
 - **"I also need the FKN for a red hand flare."** No, the red hand flare falls under category P1 and can be bought from age 18 without any certificate. Only the more powerful P2 devices, like the parachute signal rocket, require the FKN.
 - **"I don't need my own FKN on a charter boat."** If you personally buy, bring or transport P2 devices, the explosives-law requirement applies regardless of whether it's your own boat or a charter boat. It's worth clarifying with the charter company in advance who is responsible for the pyrotechnics already on board.
 - **"The FKN needs to be renewed regularly."** No, it's valid indefinitely and never needs refreshing.
@@ -114,6 +114,6 @@ The FKN governs access to the more powerful category P2 pyrotechnic distress sig
 
 ## Sources
 
-- [First Ordinance to the German Explosives Act (1. SprengV), Section 1](https://www.gesetze-im-internet.de/sprengv_1/__1.html) – acquisition, storage, use and transport of category P2 distress signals by holders of an official recreational boating license with documented instruction (para. 2)
+- [First Ordinance to the German Explosives Act (1. SprengV), Section 1](https://www.gesetze-im-internet.de/sprengv_1/__1.html) – acquisition, storage, use and transport of category P2 distress signals by holders of an official recreational boating licence with documented instruction (para. 2)
 - [1. SprengV, Section 20](https://www.gesetze-im-internet.de/sprengv_1/__20.html) and [Section 22](https://www.gesetze-im-internet.de/sprengv_1/__22.html) – minimum age of 18 for category P1, P2 devices supplied only to authorized persons
-- [DSV licence portal: FKN](https://www.sportbootfuehrerscheine.org/fuehrerscheine-funk/fkn-fachkundenachweis/) – P2 signal devices, minimum age 16, recreational boating license as a prerequisite, theory and practical exam
+- [DSV licence portal: FKN](https://www.sportbootfuehrerscheine.org/fuehrerscheine-funk/fkn-fachkundenachweis/) – P2 signal devices, minimum age 16, recreational boating licence as a prerequisite, theory and practical exam

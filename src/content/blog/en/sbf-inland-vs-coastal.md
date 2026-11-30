@@ -1,28 +1,28 @@
 ---
 title: "SBF Inland vs. SBF Coastal – What's the Difference?"
 seoTitle: "SBF Inland vs. SBF Coastal: Differences"
-description: "Which German boating license do you need? Coverage, exam differences, costs, and why combining both licenses is cheaper than doing them separately."
+description: "Which German boating licence do you need? Coverage, exam differences, costs, and why combining both licences is cheaper than doing them separately."
 date: 2026-04-22
 updated: 2026-10-23
-tags: ["License Comparison"]
+tags: ["Licence Comparison"]
 readingTime: 7
 lang: en
 author: "Marius Gehler"
 altSlug: "sbf-binnen-vs-see"
 faq:
   - question: "What's the difference between SBF Inland and SBF Coastal?"
-    answer: "SBF Inland is valid on German inland waterways – rivers, canals, and lakes. SBF Coastal is valid on coastal waterways, meaning the North Sea and Baltic coasts as well as international coastal waters. The two licenses do not substitute for each other."
+    answer: "SBF Inland is valid on German inland waterways – rivers, canals, and lakes. SBF Coastal is valid on coastal waterways, meaning the North Sea and Baltic coasts as well as international coastal waters. The two licences do not substitute for each other."
   - question: "Is the SBF Coastal exam harder than the SBF Inland exam?"
     answer: "Yes. SBF Coastal includes an additional written navigation task: you have to plot courses on a nautical chart, calculate bearings, and work with a compass. That makes the SBF Coastal exam more demanding than the SBF Inland theory alone."
   - question: "Can I combine SBF Inland and SBF Coastal?"
-    answer: "Yes. With a combined exam taken on the same day, you pay only about €179 in exam fees instead of €279 separately – a saving of around €100. The 72 base questions are identical for both licenses, so you only need to learn them once."
-  - question: "Which license should I get first?"
+    answer: "Yes. With a combined exam taken on the same day, you pay only about €179 in exam fees instead of €279 separately – a saving of around €100. The 72 base questions are identical for both licences, so you only need to learn them once."
+  - question: "Which licence should I get first?"
     answer: "SBF Inland is enough for inland waters in Germany, while coastal holidays require SBF Coastal. If you want both long-term, most boating schools recommend starting with the harder SBF Coastal exam; SBF Inland becomes noticeably easier afterward."
 ---
 
-When you start researching the German boating license, you'll quickly hit the key question: inland (Binnen) or coastal (See)? Both licenses cover motorboats – but on different waters. Here's everything you need to decide.
+When you start researching the German boating licence, you'll quickly hit the key question: inland (Binnen) or coastal (See)? Both licences cover motorboats – but on different waters. Here's everything you need to decide.
 
-## What does each license cover?
+## What does each licence cover?
 
 ### SBF Inland (Binnen)
 
@@ -45,7 +45,7 @@ Valid on German **coastal waterways** and coastal waters internationally:
 
 **Best for:** Coastal sailing holidays, chartering boats in Mediterranean or Baltic destinations.
 
-> **Important:** The two licenses do **not** substitute for each other. [SBF Inland only covers inland waterways](/en/blog/sbf-validity-which-license-where/); SBF Coastal only covers coastal waters.
+> **Important:** The two licences do **not** substitute for each other. [SBF Inland only covers inland waterways](/en/blog/sbf-validity-which-license-where/); SBF Coastal only covers coastal waters.
 
 ## Exam differences
 
@@ -70,7 +70,7 @@ The **key difference**: SBF Coastal includes a **[written navigation task](/en/s
 
 ### The combination tip
 
-If you want both licenses long-term: **do them together**. A combined exam costs only ~€179 in exam fees instead of ~€279 (€131 + €148) separately – saving €100 on the exam fee alone.
+If you want both licences long-term: **do them together**. A combined exam costs only ~€179 in exam fees instead of ~€279 (€131 + €148) separately – saving €100 on the exam fee alone.
 
 Most instructors recommend starting with **SBF Coastal** (harder), then the inland exam becomes much easier – because the 72 [base questions](/en/sbf-basic-questions/) that appear in both exams are already well-practiced.
 

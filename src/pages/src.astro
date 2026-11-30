@@ -36,7 +36,7 @@ const courseSchema = {
   "inLanguage": "de",
   "provider": {
     "@type": "Organization",
-    "name": "Boatpass",
+    "name": "BoatPass",
     "url": "https://boatpass.de",
   },
   "educationalLevel": "Beginner",
@@ -62,11 +62,11 @@ const courseSchema = {
 const faqs = [
   {
     q: 'Wie läuft die SRC-Prüfung ab?',
-    a: 'Die theoretische SRC-Prüfung umfasst einen Fragebogen mit 24 Multiple-Choice-Fragen in 30 Minuten – bestanden ab 19 richtigen Antworten. Dazu kommen die schriftliche Aufnahme einer Not-, Dringlichkeits- oder Sicherheitsmeldung sowie ein praktischer Teil mit vier Aufgaben am DSC-Funkgerät. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog mit 180 Fragen, den Boatpass vollständig trainiert.',
+    a: 'Die theoretische SRC-Prüfung umfasst einen Fragebogen mit 24 Multiple-Choice-Fragen in 30 Minuten – bestanden ab 19 richtigen Antworten. Dazu kommen die schriftliche Aufnahme einer Not-, Dringlichkeits- oder Sicherheitsmeldung sowie ein praktischer Teil mit vier Aufgaben am DSC-Funkgerät. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog mit 180 Fragen, den BoatPass vollständig trainiert.',
   },
   {
     q: 'Was kostet das SRC?',
-    a: 'Die amtliche Prüfungsgebühr für das SRC beträgt bei DSV/DMYV aktuell rund 127,88 € (Zulassung, Prüfung und Erteilung des Zeugnisses). Ein optionaler Vorbereitungskurs an einer Funkschule kostet zusätzlich etwa 250–350 €, ist aber nicht vorgeschrieben. Diese Gebühren sind unabhängig vom Boatpass SRC-Lernmodul (einmalig ' + priceText('src', 'de') + ').',
+    a: 'Die amtliche Prüfungsgebühr für das SRC beträgt bei DSV/DMYV aktuell rund 127,88 € (Zulassung, Prüfung und Erteilung des Zeugnisses). Ein optionaler Vorbereitungskurs an einer Funkschule kostet zusätzlich etwa 250–350 €, ist aber nicht vorgeschrieben. Diese Gebühren sind unabhängig vom BoatPass SRC-Lernmodul (einmalig ' + priceText('src', 'de') + ').',
   },
   {
     q: 'SRC oder UBI – welches Funkzeugnis brauche ich?',
@@ -78,7 +78,7 @@ const faqs = [
   },
   {
     q: 'Brauche ich für das SRC einen Funkkurs?',
-    a: 'Nein. Ein Vorbereitungskurs ist nicht vorgeschrieben – die Theorie kannst du eigenständig mit dem offiziellen Fragenkatalog lernen, zum Beispiel mit dem Boatpass SRC-Modul. Für den praktischen Teil empfiehlt sich vorab etwas Übung am DSC-Funkgerät.',
+    a: 'Nein. Ein Vorbereitungskurs ist nicht vorgeschrieben – die Theorie kannst du eigenständig mit dem offiziellen Fragenkatalog lernen, zum Beispiel mit dem BoatPass SRC-Modul. Für den praktischen Teil empfiehlt sich vorab etwas Übung am DSC-Funkgerät.',
   },
 ];
 
@@ -115,7 +115,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 
 <BaseLayout
   title="SRC Funkzeugnis Lernapp – Short Range Certificate"
-  description={`SRC-Funkzeugnis lernen: Prüfungsaufbau, Inhalte und Kosten im Überblick. Boatpass SRC-Modul einmalig ab ${minPrice(['src'], 'de')} mit Prüfungssimulation – jetzt starten.`}
+  description={`SRC-Funkzeugnis lernen: Prüfungsaufbau, Inhalte und Kosten im Überblick. BoatPass SRC-Modul einmalig ab ${minPrice(['src'], 'de')} mit Prüfungssimulation – jetzt starten.`}
   lang="de"
   altUrl="https://boatpass.de/en/src/"
 >
@@ -133,7 +133,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     cta
   >
     SRC lernen –<br />Kurzstreckenzeugnis Seefunk
-    <span slot="badge">Boatpass SRC-Modul – jetzt verfügbar · einmalig&nbsp;<PlatformPrice product="src" lang="de" /></span>
+    <span slot="badge">BoatPass SRC-Modul – jetzt verfügbar · einmalig&nbsp;<PlatformPrice product="src" lang="de" /></span>
     <PageStage slot="media" lang="de" photo="funk" screen="src" />
     <PageStrip
       slot="after"
@@ -156,7 +156,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <div class="pg-answer">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
-          Das SRC (Short Range Certificate) ist das UKW-Seefunkzeugnis mit DSC für den Küstenbereich (Seegebiet A1). Die theoretische Prüfung umfasst einen Fragebogen mit <strong>24 Multiple-Choice-Fragen in 30 Minuten</strong> – bestanden <strong>ab 19 richtigen Antworten</strong>. Dazu kommen die schriftliche Aufnahme einer Not-, Dringlichkeits- oder Sicherheitsmeldung sowie ein praktischer Teil mit vier Aufgaben am Funkgerät. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog (180 Fragen); Boatpass trainiert alle SRC-Inhalte mit Prüfungssimulation und Fehlertraining.
+          Das SRC (Short Range Certificate) ist das UKW-Seefunkzeugnis mit DSC für den Küstenbereich (Seegebiet A1). Die theoretische Prüfung umfasst einen Fragebogen mit <strong>24 Multiple-Choice-Fragen in 30 Minuten</strong> – bestanden <strong>ab 19 richtigen Antworten</strong>. Dazu kommen die schriftliche Aufnahme einer Not-, Dringlichkeits- oder Sicherheitsmeldung sowie ein praktischer Teil mit vier Aufgaben am Funkgerät. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog (180 Fragen); BoatPass trainiert alle SRC-Inhalte mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
     </section>
@@ -172,9 +172,9 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </p>
     </section>
 
-    <!-- So hilft Boatpass beim SRC: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
+    <!-- So hilft BoatPass beim SRC: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
     <section class="pg-section">
-      <h2 class="pg-h2">So hilft Boatpass beim SRC</h2>
+      <h2 class="pg-h2">So hilft BoatPass beim SRC</h2>
       <div class="pg-rows">
         {([
           { icon: 'book', title: 'Vollständiger SRC-Fragenkatalog', desc: 'Alle offiziellen SRC-Fragen für den Küstenbereich – vollständig abgedeckt, immer aktuell.' },
@@ -300,7 +300,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
       </div>
       <p class="pg-note pg-note--sm pg-note--after">
-        Die amtliche Prüfungsgebühr beträgt bei DSV/DMYV aktuell rund 127,88 €. Ein Vorbereitungskurs ist nicht vorgeschrieben – die Theorie kannst du auch eigenständig mit dem offiziellen Fragenkatalog lernen. Diese amtlichen Gebühren sind unabhängig vom Boatpass SRC-Lernmodul (einmalig {priceText('src', 'de')}).
+        Die amtliche Prüfungsgebühr beträgt bei DSV/DMYV aktuell rund 127,88 €. Ein Vorbereitungskurs ist nicht vorgeschrieben – die Theorie kannst du auch eigenständig mit dem offiziellen Fragenkatalog lernen. Diese amtlichen Gebühren sind unabhängig vom BoatPass SRC-Lernmodul (einmalig {priceText('src', 'de')}).
       </p>
     </section>
 
@@ -329,18 +329,18 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </div>
     </section>
 
-    <!-- Boatpass SRC-Modul verfügbar -->
+    <!-- BoatPass SRC-Modul verfügbar -->
     <section class="pg-section">
       <div class="pg-cta">
         <div class="pg-cta-text">
           <p class="pg-eyebrow">Jetzt verfügbar</p>
-          <h2 class="pg-h2">Boatpass SRC-Modul</h2>
-          <p class="pg-p">Das SRC-Modul für Boatpass ist da – mit dem gleichen Lernkonzept wie SBF Binnen & See: offizieller Fragenkatalog, Prüfungssimulation und gezieltes Fehlertraining. Einmalig <strong><PlatformPrice product="src" lang="de" /></strong>, kein Abo.</p>
+          <h2 class="pg-h2">BoatPass SRC-Modul</h2>
+          <p class="pg-p">Das SRC-Modul für BoatPass ist da – mit dem gleichen Lernkonzept wie SBF Binnen & See: offizieller Fragenkatalog, Prüfungssimulation und gezieltes Fehlertraining. Einmalig <strong><PlatformPrice product="src" lang="de" /></strong>, kein Abo.</p>
         </div>
         <div class="pg-cta-buy">
           <p class="pg-cta-price"><span class="h-num"><PlatformPrice product="src" lang="de" alt /></span> <span class="pg-cta-unit">Einmalkauf</span></p>
           <a class="h-btn h-btn--sm" href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="page-module">
-            SRC-Modul in der App freischalten
+            Kostenlos starten
             <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
             <span class="sr-only h-off-desktop">(öffnet in neuem Tab)</span>
           </a>
@@ -364,7 +364,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         <li><a href="/blog/seefunk-grundlagen-einsteiger/">Seefunk für Einsteiger: Kanäle, DSC und Notruf verstehen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/sprechfunk-praxis-beispieldialoge-anruf-antwort/">Sprechfunk in der Praxis: Beispieldialoge für Anruf und Antwort<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/notsignale-auf-see/">Notsignale auf See: diese Seenotsignale musst du kennen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/sbf-see/">SBF See lernen mit Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/sbf-see/">SBF See lernen mit BoatPass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
       <PageLink lang="de" href="/blog/" class="pg-link--spaced">Alle Artikel im Ratgeber</PageLink>
     </section>

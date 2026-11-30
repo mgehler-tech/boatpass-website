@@ -47,7 +47,7 @@ const appSchema = {
   "inLanguage": "de",
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-  "publisher": { "@type": "Organization", "name": "Boatpass", "url": "https://boatpass.de" },
+  "publisher": { "@type": "Organization", "name": "BoatPass", "url": "https://boatpass.de" },
 };
 
 // Statische, crawl- und zitierbare Entscheidungslogik – dieselbe Wahrheit wie der
@@ -501,7 +501,7 @@ const howToSchema = {
         const recs = [];
         const a = answers;
         if (a.revier === 'bodensee') {
-          recs.push({ cat: 'Sportbootführerschein', name: 'Bodenseeschifferpatent', href: '/fuehrerscheine/', sub: 'Pflichtschein für den Bodensee (Motor ab 6 PS / Segel ab 12 m²). Boatpass-Modul in Vorbereitung.', soon: true });
+          recs.push({ cat: 'Sportbootführerschein', name: 'Bodenseeschifferpatent', href: '/fuehrerscheine/', sub: 'Pflichtschein für den Bodensee (Motor ab 6 PS / Segel ab 12 m²). BoatPass-Modul in Vorbereitung.', soon: true });
         } else if (a.motor === 'ueber') {
           if (a.revier === 'binnen') recs.push(FS.binnen);
           else if (a.revier === 'see') recs.push(FS.see);
@@ -528,9 +528,9 @@ const howToSchema = {
           let aside;
           if (r.price) {
             aside = '<div class="res-price"><div class="res-price-num">' + r.price + '</div>' +
-              '<div class="res-price-note">einmalig in Boatpass</div></div>';
+              '<div class="res-price-note">einmalig in BoatPass</div></div>';
           } else if (r.soon) {
-            aside = '<span class="res-tag">Bald in Boatpass</span>';
+            aside = '<span class="res-tag">Bald in BoatPass</span>';
           } else {
             aside = '<span class="res-tag">Kein Kauf nötig</span>';
           }
@@ -561,10 +561,10 @@ const howToSchema = {
         }
 
         html += '<div class="res-actions">' +
-          '<a href="' + storeUrl + '"' + storeTarget + ' class="h-btn h-btn--sm" data-cta-position="finder-result">Jetzt mit Boatpass lernen' + CHEV_BTN + '</a>' +
+          '<a href="' + storeUrl + '"' + storeTarget + ' class="h-btn h-btn--sm" data-cta-position="finder-result">Kostenlos starten' + CHEV_BTN + '</a>' +
           '<button type="button" id="cfg-restart" class="cfg-restart-btn">Nochmal starten</button>' +
           '</div>';
-        html += '<p class="res-note">Preise gelten für den Vollzugang im jeweiligen Boatpass-Lernkatalog (Einmalkauf, kein Abo). Amtliche Prüfungs- und Verwaltungsgebühren sind nicht enthalten.</p>';
+        html += '<p class="res-note">Preise gelten für den Vollzugang im jeweiligen BoatPass-Lernkatalog (Einmalkauf, kein Abo). Amtliche Prüfungs- und Verwaltungsgebühren sind nicht enthalten.</p>';
         elResult.innerHTML = html;
         elResult.style.display = 'block';
         document.getElementById('cfg-restart').addEventListener('click', function () {

@@ -36,7 +36,7 @@ On the water, help is often further away than on land: there's no ambulance arri
 
 ## Why every skipper needs first aid knowledge
 
-First aid isn't a topic of its own in the SBF (Sportbootführerschein, the German powerboat/sailing license) written exam question catalogue, and unlike the medical fitness certificate, it isn't a separate admission requirement either. That's exactly why the topic often gets neglected during exam preparation, even though in real boating life it matters at least as much as navigation lights or right-of-way rules, since as skipper you're responsible for your entire crew. If you've taken a first aid course before, you already know the basics, but a few things are different on board: motion, cold, wet conditions, and the fact that professional help doesn't arrive within a few minutes.
+First aid isn't a topic of its own in the SBF (Sportbootführerschein, the German powerboat/sailing licence) written exam question catalogue, and unlike the medical fitness certificate, it isn't a separate admission requirement either. That's exactly why the topic often gets neglected during exam preparation, even though in real boating life it matters at least as much as navigation lights or right-of-way rules, since as skipper you're responsible for your entire crew. If you've taken a first aid course before, you already know the basics, but a few things are different on board: motion, cold, wet conditions, and the fact that professional help doesn't arrive within a few minutes.
 
 ## Stay calm and assess the situation
 
@@ -76,7 +76,7 @@ Resuscitation is physically demanding, and it's even harder on board due to the 
 
 ### Man overboard and near-drowning
 
-After a fall into the water, getting the person back on board safely comes first, we've described that maneuver itself in the article [Man Overboard Maneuver](/en/blog/man-overboard-maneuver/). Once the person is back on board, check responsiveness and breathing as described above. Important: even if the person initially seems responsive, their condition can still worsen after a fall into cold water, so they should be monitored closely and, if in doubt, seen by a doctor.
+After a fall into the water, getting the person back on board safely comes first, we've described that manoeuvre itself in the article [Man Overboard Manoeuvre](/en/blog/man-overboard-maneuver/). Once the person is back on board, check responsiveness and breathing as described above. Important: even if the person initially seems responsive, their condition can still worsen after a fall into cold water, so they should be monitored closely and, if in doubt, seen by a doctor.
 
 ### Hypothermia
 
@@ -109,7 +109,7 @@ Most minor injuries on board happen with lines, winches, hatches, or the engine:
 If someone gets a piece of food stuck in their windpipe, they may suddenly be unable to speak or cough and often clutch at their throat. If they can still cough forcefully, that's their most effective reflex, let them keep coughing. If that stops working:
 
 1. Lean the person's upper body forward and give **up to five firm blows between the shoulder blades**.
-2. If that doesn't help, apply **up to five abdominal thrusts (the Heimlich maneuver)** from behind: wrap your arms around the person's torso, place a fist just above the navel, and pull sharply inward and upward.
+2. If that doesn't help, apply **up to five abdominal thrusts (the Heimlich manoeuvre)** from behind: wrap your arms around the person's torso, place a fist just above the navel, and pull sharply inward and upward.
 3. Keep alternating back blows and abdominal thrusts until the obstruction clears or professional help takes over.
 4. If the person becomes unconscious during this, start chest compressions immediately as described above and call for help.
 
@@ -121,7 +121,7 @@ A well-stocked, waterproof first aid kit belongs on every boat, whether or not o
 
 The most effective first aid measure is the one you never end up needing. A short safety briefing for the crew before casting off belongs on every boat: where the first aid kit is, where the life jackets are stowed, how the life raft or dinghy works, and who takes on which task in an emergency. Properly fitting life jackets for crew and guests are the single most important piece of preventive equipment, which buoyancy class suits which use is covered in the article [Choosing the Right Life Jacket](/en/blog/life-jacket-buoyancy-classes/). Once you've walked through these points, you'll react noticeably calmer and faster in a real emergency, because nobody has to search or figure things out on the spot.
 
-First aid training itself isn't part of the written exam content, but you can specifically train the actual exam questions on safety on board, distress signals, and correct behavior in emergencies using the official ELWIS question catalogue in the Boatpass app, covering both [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/).
+First aid training itself isn't part of the written exam content, but you can specifically train the actual exam questions on safety on board, distress signals, and correct behavior in emergencies using the official ELWIS question catalogue in the BoatPass app, covering both [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/).
 
 ## Handing over to the rescue services
 

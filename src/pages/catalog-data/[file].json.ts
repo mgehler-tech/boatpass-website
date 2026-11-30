@@ -9,6 +9,7 @@
 import type { APIRoute, GetStaticPaths } from 'astro';
 import type { ImageMetadata } from 'astro';
 import { getImage } from 'astro:assets';
+import { FIGURE_ALT } from '../../data/figure-alts';
 import { QUESTIONS, SHEETS, questionUrl, figureWidth, type CatalogKey, type Lang } from '../../data/catalog';
 
 export const getStaticPaths = (() =>
@@ -30,7 +31,7 @@ async function pack(catalog: CatalogKey, lang: Lang, part: string) {
           const src = images[`/src/assets/catalog/${p}`].default;
           const width = figureWidth(src.width, src.height);
           const out = await getImage({ src, width, densities: [1, 2] });
-          return { src: out.src, srcset: out.srcSet.attribute, w: out.attributes.width, h: out.attributes.height };
+          return { src: out.src, srcset: out.srcSet.attribute, w: out.attributes.width, h: out.attributes.height, alt: FIGURE_ALT[p]?.[lang] ?? '' };
         }),
       ),
       url: questionUrl(catalog, q.n, lang),

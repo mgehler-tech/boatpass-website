@@ -1,10 +1,10 @@
 ---
-title: "Charter Certificate: Renting a Boat Without a License"
-seoTitle: "Charter Certificate: Rent Without a License"
+title: "Charter Certificate: Renting a Boat Without a Licence"
+seoTitle: "Charter Certificate: Rent Without a Licence"
 description: "The German charter certificate lets you rent a boat on certain inland waters without an SBF. Requirements, waters, rules and limits explained."
 date: 2026-06-02
 updated: 2026-10-23
-tags: ["License Comparison"]
+tags: ["Licence Comparison"]
 readingTime: 7
 lang: en
 author: "Marius Gehler"
@@ -17,14 +17,14 @@ faq:
   - question: "Which waters is the charter certificate valid on?"
     answer: "It is valid only on expressly approved inland waters, most importantly the Mecklenburg Lake District with the Müritz and the Kleinseenplatte. Parts of Brandenburg also have approved charter areas."
   - question: "Where does the charter certificate reach its limits?"
-    answer: "It is not valid for your own boat, outside the designated inland waters, at sea, abroad, or for boats over 15 m or faster than 12 km/h. Anyone who sails regularly or wants to charter abroad needs the proper SBF Binnen or SBF See license."
+    answer: "It is not valid for your own boat, outside the designated inland waters, at sea, abroad, or for boats over 15 m or faster than 12 km/h. Anyone who sails regularly or wants to charter abroad needs the proper SBF Binnen or SBF See licence."
 ---
 
 You want a boating holiday on the Müritz or the Mecklenburg Lake District – but [without taking the Sportbootführerschein first](/en/blog/boating-without-license-15-hp/)? It's possible: with the **charter certificate**. Here's what the Charterbescheinigung allows, what the requirements are, and where its limits lie.
 
 ## What Is the Charter Certificate?
 
-The charter certificate – officially the **Charterbescheinigung** – lets you operate a rented boat on certain designated **inland waters** that would otherwise require a license. You need **no Sportbootführerschein** for it.
+The charter certificate – officially the **Charterbescheinigung** – lets you operate a rented boat on certain designated **inland waters** that would otherwise require a licence. You need **no Sportbootführerschein** for it.
 
 Instead of weeks of training, you receive a **briefing** from the rental company on site and then the certificate. With it you may operate the boat for the duration of the rental.
 
@@ -54,7 +54,7 @@ Parts of Brandenburg also have charter areas. Exactly which stretches are approv
 The charter certificate comes with conditions that serve safety:
 
 - **No night travel:** you sail only in daylight.
-- **No travel from wind force 4:** on certain large lakes, such as the Müritz or the Plauer See, the boat stays in the harbor from 4 Beaufort.
+- **No travel from wind force 4:** on certain large lakes, such as the Müritz or the Plauer See, the boat stays in the harbour from 4 Beaufort.
 - **Life jackets:** on large lakes the crew must wear life jackets.
 - The general **traffic rules** (give-way rules, sea marks) of course still apply – they are part of the briefing. To brush up on the give-way rules beforehand, see the [SBF Inland questions on right of way and meeting](/en/sbf-inland-exam-questions/right-of-way-and-meeting/).
 
@@ -72,11 +72,11 @@ As soon as you sail regularly, own a boat, want to go to sea, or want to charter
 
 ## Charter Certificate or the SBF After All?
 
-The charter certificate is ideal for a **one-off boating holiday** on the lake district. But anyone who wants to sail more often is better served long-term by the **[SBF Binnen](/en/sbf-inland/)** (inland) or **[SBF See](/en/sbf-coastal/)** (coastal): the license is valid indefinitely, nationwide and – with the ICC endorsement – abroad too. The theory for it can now be learned conveniently via app.
+The charter certificate is ideal for a **one-off boating holiday** on the lake district. But anyone who wants to sail more often is better served long-term by the **[SBF Binnen](/en/sbf-inland/)** (inland) or **[SBF See](/en/sbf-coastal/)** (coastal): the licence is valid indefinitely, nationwide and – with the ICC endorsement – abroad too. The theory for it can now be learned conveniently via app.
 
 ## Conclusion
 
-With the charter certificate you can take a boating holiday on the Mecklenburg Lake District without a Sportbootführerschein – the boat may be at most 15 m long and 12 km/h fast, there's a short briefing and clear conditions like the night-travel ban and the wind limit. For your own boat, the sea, or abroad, however, you need the proper [SBF](/en/sbf-inland/). If you want to take the license, you can start for free in the Boatpass app with the official ELWIS question catalog for the theory exam.
+With the charter certificate you can take a boating holiday on the Mecklenburg Lake District without a Sportbootführerschein – the boat may be at most 15 m long and 12 km/h fast, there's a short briefing and clear conditions like the night-travel ban and the wind limit. For your own boat, the sea, or abroad, however, you need the proper [SBF](/en/sbf-inland/). If you want to take the licence, you can start for free in the BoatPass app with the official ELWIS question catalogue for the theory exam.
 
 ## Sources
 

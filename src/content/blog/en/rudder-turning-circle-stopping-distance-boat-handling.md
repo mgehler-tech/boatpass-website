@@ -1,7 +1,7 @@
 ---
 title: "Rudder, Turning Circle and Stopping Distance – How Boats Respond"
 seoTitle: "Rudder, Turning Circle and Stopping a Boat"
-description: "Why a boat has no brakes: rudder effect, pivot point, prop walk and stopping explained clearly, for safer maneuvers and the SBF practical exam in Germany."
+description: "Why a boat has no brakes: rudder effect, pivot point, prop walk and stopping explained clearly, for safer manoeuvres and the SBF practical exam in Germany."
 date: 2026-11-19
 tags: ["Exam Knowledge"]
 readingTime: 10
@@ -16,10 +16,10 @@ faq:
   - question: "How do I stop a boat?"
     answer: "A boat has no brakes. First you take off the throttle and let it coast. If that is not enough, you pause briefly in neutral, then engage reverse and apply throttle gradually. How long the stopping distance is depends heavily on the type of boat, its weight, speed, wind and current."
   - question: "Why does the stern swing out when turning?"
-    answer: "A boat turns around a pivot point that lies in the forward part of the hull when moving ahead. The stern therefore swings toward the outside of the turn. In tight harbors and near jetties you need to allow for this stern swing so you do not hit anything."
+    answer: "A boat turns around a pivot point that lies in the forward part of the hull when moving ahead. The stern therefore swings toward the outside of the turn. In tight harbours and near jetties you need to allow for this stern swing so you do not hit anything."
 ---
 
-A car steers with its front wheels, brakes reliably on a dry road and stays exactly where you park it. A boat does none of that. It steers with its stern, keeps gliding after you take off the throttle, gets pushed around by wind and current and turns around a point that shifts depending on how it is moving. Once you understand these quirks, you handle a boat more calmly, plan maneuvers ahead and find the practical exam for the German recreational boating license (**Sportbootführerschein**, SBF) much easier. This article explains how **rudder angle, turning circle and stopping distance** fit together and what that means for you at the helm.
+A car steers with its front wheels, brakes reliably on a dry road and stays exactly where you park it. A boat does none of that. It steers with its stern, keeps gliding after you take off the throttle, gets pushed around by wind and current and turns around a point that shifts depending on how it is moving. Once you understand these quirks, you handle a boat more calmly, plan manoeuvres ahead and find the practical exam for the German recreational boating licence (**Sportbootführerschein**, SBF) much easier. This article explains how **rudder angle, turning circle and stopping distance** fit together and what that means for you at the helm.
 
 ## Why a boat behaves differently from a car
 
@@ -37,7 +37,7 @@ These principles apply to a small motorboat on a lake just as much as to a saili
 
 ### Speed through the water is what counts
 
-A rudder blade creates a sideways force because the passing water is deflected by it. The faster the water flows, the stronger the effect. This explains a lot of harbor maneuvering: **at very low speed the boat responds sluggishly**, and when stationary it does not respond at all. What matters is speed **through the water**, not over ground. If you motor slowly against a current, the boat may hardly move over ground yet still steer well.
+A rudder blade creates a sideways force because the passing water is deflected by it. The faster the water flows, the stronger the effect. This explains a lot of harbour maneuvering: **at very low speed the boat responds sluggishly**, and when stationary it does not respond at all. What matters is speed **through the water**, not over ground. If you motor slowly against a current, the boat may hardly move over ground yet still steer well.
 
 ### Propeller wash as your secret weapon
 
@@ -47,7 +47,7 @@ In reverse this effect is largely missing, because the propeller pushes water fo
 
 ### Outboards and sterndrives
 
-**Outboard motors and sterndrives** have no separate rudder blade. You steer by swiveling the entire drive and thereby changing the direction of thrust. The consequence: **no thrust, hardly any steering.** Anyone who drifts toward a jetty in neutral while spinning the wheel notices this straight away. On the other hand, with the drive turned and short bursts of throttle you can maneuver very precisely, both ahead and astern.
+**Outboard motors and sterndrives** have no separate rudder blade. You steer by swiveling the entire drive and thereby changing the direction of thrust. The consequence: **no thrust, hardly any steering.** Anyone who drifts toward a jetty in neutral while spinning the wheel notices this straight away. On the other hand, with the drive turned and short bursts of throttle you can manoeuvre very precisely, both ahead and astern.
 
 ## Pivot point and turning circle
 
@@ -67,7 +67,7 @@ Its exact position depends on hull shape, weight distribution and speed. For pra
 
 Because the boat pivots near the front when moving ahead, **the stern swings toward the outside of the turn**. That is why you should not pass close to a jetty or a moored boat and turn away only at the last moment: the bow clears, but the stern swings toward the obstacle. Always leave enough room to the side for the stern swing when you turn away.
 
-When **leaving a berth** you can use this effect deliberately. If the boat is lying alongside a jetty, simply motoring ahead with the rudder over often fails, because the stern pushes into the jetty. It is frequently better to get the stern clear first, for example with the help of a spring line or by briefly going astern. You can read more in [Docking and Undocking – Harbor Maneuvers for Beginners](/en/blog/docking-undocking-harbor-maneuvers/).
+When **leaving a berth** you can use this effect deliberately. If the boat is lying alongside a jetty, simply motoring ahead with the rudder over often fails, because the stern pushes into the jetty. It is frequently better to get the stern clear first, for example with the help of a spring line or by briefly going astern. You can read more in [Docking and Undocking – Harbour Manoeuvres for Beginners](/en/blog/docking-undocking-harbor-maneuvers/).
 
 ### The turning circle
 
@@ -108,11 +108,11 @@ The **heavier** a boat, the more momentum it carries. That applies to the same b
 
 ### Stopping with reverse
 
-If coasting is not enough, you **stop the boat** actively: throttle off, a short pause in neutral, then engage reverse and apply throttle gradually. The pause in neutral is kinder to the gearbox and drive. Full throttle astern from high speed is not an everyday maneuver, at most an emergency measure. Remember prop walk here too: when you stop with reverse thrust, the stern swings to one side.
+If coasting is not enough, you **stop the boat** actively: throttle off, a short pause in neutral, then engage reverse and apply throttle gradually. The pause in neutral is kinder to the gearbox and drive. Full throttle astern from high speed is not an everyday manoeuvre, at most an emergency measure. Remember prop walk here too: when you stop with reverse thrust, the stern swings to one side.
 
 ### What stopping distance depends on
 
-There is no single figure for how far you travel before coming to a standstill. It depends on **speed, weight, hull shape, engine power, wind and current**. Going with the current you are faster over ground and need more distance; against the current you stop sooner. So always plan generously, and get to know how your boat stops in open water before you need it in a tight harbor.
+There is no single figure for how far you travel before coming to a standstill. It depends on **speed, weight, hull shape, engine power, wind and current**. Going with the current you are faster over ground and need more distance; against the current you stop sooner. So always plan generously, and get to know how your boat stops in open water before you need it in a tight harbour.
 
 ## Wind, current and shallow water
 
@@ -122,11 +122,11 @@ Besides rudder and propeller, external forces act on the boat. At low speed they
 - **Current:** it sets the whole boat. On rivers it often makes sense to come alongside heading into the current, because you can then move slowly over ground and still steer.
 - **Shallow water:** when there is little water under the keel, the boat can respond more sluggishly and the hull can sit deeper. In shallow stretches, for example on canals, keep your speed appropriately low.
 
-For all three the same rule applies: **assess them before the maneuver, not during it.** A quick look at flags, the water surface and floating objects tells you what to expect.
+For all three the same rule applies: **assess them before the manoeuvre, not during it.** A quick look at flags, the water surface and floating objects tells you what to expect.
 
 ## What this means for the practical exam
 
-In the practical exam for the [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) licenses you will be asked to perform maneuvers such as leaving a berth, coming alongside, turning in a confined space and the [man overboard maneuver](/en/blog/man-overboard-maneuver/). All of them depend directly on how well you judge rudder effect, pivot point, prop walk and stopping distance. You can find the exact exam procedure on the [SBF exam](/en/sbf-exam/) page.
+In the practical exam for the [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) licences you will be asked to perform manoeuvres such as leaving a berth, coming alongside, turning in a confined space and the [man overboard manoeuvre](/en/blog/man-overboard-maneuver/). All of them depend directly on how well you judge rudder effect, pivot point, prop walk and stopping distance. You can find the exact exam procedure on the [SBF exam](/en/sbf-exam/) page.
 
 Examiners mainly look for a **calm, forward-looking approach**. Typical moments where candidates start to sweat:
 
@@ -151,6 +151,6 @@ Repeat these exercises whenever you take over a different boat, such as a charte
 
 ## Conclusion
 
-A boat responds differently from a car: it steers with its stern, needs water flowing past the rudder or thrust from the drive, turns around a shifting pivot point and has no brakes. On top of that come prop walk and the forces of wind, current and shallow water. If you understand how these fit together, you plan maneuvers with enough room, go slowly but not too slowly, and use prop walk and propeller wash to your advantage. Most important of all is practice in open water before things get tight in the harbor.
+A boat responds differently from a car: it steers with its stern, needs water flowing past the rudder or thrust from the drive, turns around a shifting pivot point and has no brakes. On top of that come prop walk and the forces of wind, current and shallow water. If you understand how these fit together, you plan manoeuvres with enough room, go slowly but not too slowly, and use prop walk and propeller wash to your advantage. Most important of all is practice in open water before things get tight in the harbour.
 
-You can revise the theory on maneuvers, rudder effect and the rules of the road any time with the Boatpass app. It contains the official ELWIS question catalog and an exam mode for the [SBF Inland](/en/sbf-inland-exam-questions/) and [SBF Coastal](/en/sbf-coastal-exam-questions/). That way you go into the theory exam well prepared and into the practical exam with a clear head.
+You can revise the theory on manoeuvres, rudder effect and the rules of the road any time with the BoatPass app. It contains the official ELWIS question catalogue and an exam mode for the [SBF Inland](/en/sbf-inland-exam-questions/) and [SBF Coastal](/en/sbf-coastal-exam-questions/). That way you go into the theory exam well prepared and into the practical exam with a clear head.

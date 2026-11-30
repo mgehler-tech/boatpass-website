@@ -103,12 +103,12 @@ As soon as you notice a constant bearing, it is time to act, not to wait:
 
 - **Looking only once.** A single bearing without comparison over time says nothing about how the situation is actually developing.
 - **Relying on the other vessel's size.** Even though larger vessels have priority in certain situations, that does not excuse you from watching the situation yourself and acting if necessary.
-- **Confusing relative and true bearing.** If you change your own course, the relative bearing changes too, even though the actual risk hasn't changed. Keep this distinction in mind, especially while you are maneuvering yourself.
-- **Reacting too late.** Anyone who only acts once the distance is already small has little room left for a safe maneuver.
+- **Confusing relative and true bearing.** If you change your own course, the relative bearing changes too, even though the actual risk hasn't changed. Keep this distinction in mind, especially while you are manoeuvring yourself.
+- **Reacting too late.** Anyone who only acts once the distance is already small has little room left for a safe manoeuvre.
 
 ## Conclusion
 
-A constant bearing combined with a decreasing distance is one of the most reliable warning signs of a risk of collision on the water, with no electronics required. Anyone who takes bearings regularly, whether using a fixed reference point on their own boat or a handbearing compass, spots critical situations early and can react in time and unambiguously. CPA and TCPA are simply the technical, radar-based version of the same basic principle. In the Boatpass app you can practice the questions on collision avoidance and right-of-way rules with the official ELWIS question catalog.
+A constant bearing combined with a decreasing distance is one of the most reliable warning signs of a risk of collision on the water, with no electronics required. Anyone who takes bearings regularly, whether using a fixed reference point on their own boat or a handbearing compass, spots critical situations early and can react in time and unambiguously. CPA and TCPA are simply the technical, radar-based version of the same basic principle. In the BoatPass app you can practice the questions on collision avoidance and right-of-way rules with the official ELWIS question catalogue.
 
 ## Sources
 

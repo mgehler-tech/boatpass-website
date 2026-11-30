@@ -6,7 +6,7 @@
  * scripts/sync-catalog.mjs aus den Katalogdateien der Android-App. Frage und
  * Antworten auf Deutsch sind der amtliche Wortlaut (ELWIS, gültig seit
  * 01.08.2023, mit dem Katalog abgeglichen), Antwort a ist wie im Katalog
- * immer die richtige. Englisch und Erklärungen sind Boatpass-Texte; von den
+ * immer die richtige. Englisch und Erklärungen sind BoatPass-Texte; von den
  * Erklärungen steht hier nur der Anriss, der Rest und die Merkhilfen sind in
  * der App.
  *
@@ -29,7 +29,7 @@ export interface CatalogQuestion {
   q: L;
   /** Vier Antworten, die erste ist die richtige (amtliche Reihenfolge). */
   a: L[];
-  /** Anriss der Boatpass-Erklärung (erster Satz); der Rest steht nur in der App. */
+  /** Anriss der BoatPass-Erklärung (erster Satz); der Rest steht nur in der App. */
   x: L;
   /** Die Erklärung geht in der App weiter. */
   more: boolean;

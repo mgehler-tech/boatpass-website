@@ -20,8 +20,8 @@ export const de = {
     // ein Intervall alle 2,5 s das letzte Wort ("SBF Binnen." / "SBF See." …),
     // wodurch weder "Sportbootführerschein" darin vorkam noch die Überschrift
     // für Screenreader stabil war. Die Rotation sitzt jetzt in `licenses`.
-    headline1: 'Der schnellste',
-    headline2: 'Weg zum',
+    headline1: 'Dein Weg zum',
+    headline2: '',
     // Enthält nach "Sportboot" ein weiches Trennzeichen (U+00AD, unsichtbar).
     // Das Wort ist rund 11 px breit je Schriftgrößen-Pixel und passt ab 1024 px
     // Viewport nicht mehr in die Textspalte. Ohne vorgegebene Trennstelle greift
@@ -31,7 +31,7 @@ export const de = {
     headlineAccent: 'Sportboot­führerschein.',
     licenses: ['SBF Binnen', 'SBF See', 'UBI', 'SRC', 'LRC'],
     subline: 'Lern mit dem offiziellen Fragenkatalog – 3 Lernmodi, sofortiges Feedback, Prüfungssimulation. Kostenlos starten, kein Account nötig.',
-    cta: 'Kostenlos laden',
+    cta: 'Kostenlos starten',
     ctaIos: 'Kostenlos im App Store',
     stat1Num: 'Offiziell',
     stat1Label: 'Lizenzen',
@@ -103,7 +103,7 @@ export const de = {
     chip1: 'Amtliche Fragen',
     chip2: 'Persönlicher Support',
     cta: 'Warum ich BoatPass gebaut habe',
-    imageAlt: 'Marius Gehler, Entwickler von Boatpass, am Ruder eines Segelboots',
+    imageAlt: 'Marius Gehler, Entwickler von BoatPass, am Ruder eines Segelboots',
   },
   pricing: {
     chip: 'Preise',
@@ -265,12 +265,12 @@ export const de = {
   ctaBanner: {
     title: 'Bereit für deine Prüfung?',
     subtitle: '15 Fragen am Tag über alle Lizenzen, ohne Account und ohne Zahlungsdaten.',
-    cta: 'Kostenlos laden',
+    cta: 'Kostenlos starten',
   },
   blogInlineCta: {
     title: 'Lieber am Handy lernen?',
     subtitle: 'Der amtliche Fragenkatalog mit Erklärung zu jeder Antwort, kostenlos zum Testen.',
-    cta: 'App ansehen',
+    cta: 'Kostenlos starten',
   },
   // Startseite (Art Direction „Logbuch & Instrumente"). Nur Texte, die es in
   // den übrigen Namespaces noch nicht gibt – Überschriften, Preise,
@@ -290,14 +290,13 @@ export const de = {
     ratingSourceIos: 'Bewertungen im App Store',
     // Haupt-CTA je Gerät (StoreCta): Android, iPhone/iPad, sonst hero.cta.
     ctaPlay: 'Kostenlos bei Google Play',
-    phoneAlt: 'Boatpass App – Startbildschirm mit Lizenz, Fortschritt, Streak und Lernmodi',
+    phoneAlt: 'BoatPass App – Startbildschirm mit Lizenz, Fortschritt, Streak und Lernmodi',
     // Schein-Wähler im Hero: Chips wechseln Prüfungsfrage, Foto und Faktenzeile.
     heroPickerLabel: 'Lizenz wählen',
     // Prüfungsfrage im Hero (HeroQuestion): je Schein eine echte Frage zum Antippen.
     heroQuestionSource: 'Amtliche Frage {n}',
-    heroFigureAlt: 'Abbildung zu Frage {n}',
     heroQuestionHint: 'Echte Prüfungsfrage. Tippe auf eine Antwort.',
-    heroQuestionCta: 'In der App weiterlernen',
+    heroQuestionCta: 'Kostenlos starten',
     heroQuestionMore: 'Weitere Fragen hier probieren',
     heroQuestionScroll: 'Frage mit Erklärung und Merkhilfe',
     heroQuestions: 'Fragen',
@@ -335,7 +334,7 @@ export const de = {
     reviewsAll: 'Alle Bewertungen bei Google Play',
     reviewsAllIos: 'Alle Bewertungen im App Store',
     reviewsListLabel: 'Bewertungen von Lernenden',
-    founderPortraitAlt: 'Marius Gehler, Gründer von Boatpass, am Steuerstand eines Motorboots im Hafen',
+    founderPortraitAlt: 'Marius Gehler, Gründer von BoatPass, am Steuerstand eines Motorboots im Hafen',
     founderInsetAlt: 'Marius Gehler am Ruder eines Segelboots auf dem Wasser',
     founderContact: 'Schreib mir',
     freePrice: '0 €',
@@ -360,7 +359,7 @@ export const de = {
     minRead: 'Min.',
     qrTitle: 'Mit dem Handy scannen',
     qrText: 'Führt dich auf iPhone und Android direkt in den passenden Store.',
-    qrAlt: 'QR-Code zur Boatpass-App für iPhone und Android',
+    qrAlt: 'QR-Code zur BoatPass-App für iPhone und Android',
   },
 } as const;
 

@@ -4,7 +4,7 @@
 // (PageHead) sowie im Footer. Google Play und App Store zusammen, nach Anzahl gewichtet, wie im
 // Schema. Rendert nichts, solange es keine Bewertung gibt.
 import { useTranslations } from '../i18n/index';
-import { getBoatpassCombinedRating, displayRating } from '../data/apps';
+import { getBoatPassCombinedRating, displayRating } from '../data/apps';
 
 interface Props {
   lang: 'de' | 'en';
@@ -12,7 +12,7 @@ interface Props {
 
 const { lang } = Astro.props;
 const h = useTranslations(lang).home;
-const rating = getBoatpassCombinedRating();
+const rating = getBoatPassCombinedRating();
 const score = rating ? displayRating(rating.score, lang) : null;
 const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3-2.93 4.15-.6L8 1.5z';
 ---

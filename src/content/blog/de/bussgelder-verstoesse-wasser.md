@@ -83,7 +83,7 @@ Diese Kombination macht deutlich, warum sich eine vermeintliche Kleinigkeit schn
 
 ## So kommt das Thema in der SBF-Prüfung vor
 
-Im theoretischen Teil des SBF Binnen und des SBF See werden rechtliche Grundpflichten des Schiffsführers regelmäßig abgefragt, etwa zu Vorfahrtsregeln, Ausrüstungspflichten und dem Verhalten nach einem Unfall. Der [ELWIS-Fragenkatalog](/sbf-see-pruefungsfragen/) prüft dabei weniger konkrete Bußgeldsummen als vielmehr das Verständnis dafür, welche Pflichten überhaupt bestehen und warum. Mit der **Boatpass-App** kannst du genau diese Fragen im Prüfungsmodus üben und bekommst direkt Rückmeldung, wo noch Lücken bestehen, bevor es in der echten [SBF-Prüfung](/sbf-pruefung-ablauf/) darauf ankommt. Die Grundpflichten auf Seeschifffahrtsstraßen findest du gebündelt in den [SBF-See-Prüfungsfragen zu Recht und Grundregeln](/sbf-see-pruefungsfragen/recht-und-grundregeln/).
+Im theoretischen Teil des SBF Binnen und des SBF See werden rechtliche Grundpflichten des Schiffsführers regelmäßig abgefragt, etwa zu Vorfahrtsregeln, Ausrüstungspflichten und dem Verhalten nach einem Unfall. Der [ELWIS-Fragenkatalog](/sbf-see-pruefungsfragen/) prüft dabei weniger konkrete Bußgeldsummen als vielmehr das Verständnis dafür, welche Pflichten überhaupt bestehen und warum. Mit der **BoatPass-App** kannst du genau diese Fragen im Prüfungsmodus üben und bekommst direkt Rückmeldung, wo noch Lücken bestehen, bevor es in der echten [SBF-Prüfung](/sbf-pruefung-ablauf/) darauf ankommt. Die Grundpflichten auf Seeschifffahrtsstraßen findest du gebündelt in den [SBF-See-Prüfungsfragen zu Recht und Grundregeln](/sbf-see-pruefungsfragen/recht-und-grundregeln/).
 
 ## Fazit
 

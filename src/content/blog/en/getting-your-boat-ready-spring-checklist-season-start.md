@@ -137,7 +137,7 @@ A few mistakes show up again and again during the spring check:
 
 Checking over your own boat isn't part of the theoretical Sportbootführerschein (SBF) exam, but for most owners it's just as much a part of everyday boating life as [winterizing in autumn](/en/blog/winterizing-a-boat-checklist-for-winter-storage/) or [trailering and launching](/en/blog/trailering-and-launching-a-boat/). If you own a boat, it pays to plan realistically for the ongoing costs of maintenance, mooring, and gear from the start, our [full cost overview for the Sportbootführerschein](/en/sbf-costs/) gives you a starting point.
 
-For the theoretical exam itself, targeted practice with the official question catalog remains the most important building block. With the [Boatpass app](/en/sbf-inland-exam-questions/) you can study the original [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exam questions and test yourself in exam mode to see how ready you are, before turning your attention to getting your own boat ready for the season.
+For the theoretical exam itself, targeted practice with the official question catalogue remains the most important building block. With the [BoatPass app](/en/sbf-inland-exam-questions/) you can study the original [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exam questions and test yourself in exam mode to see how ready you are, before turning your attention to getting your own boat ready for the season.
 
 ## Conclusion
 

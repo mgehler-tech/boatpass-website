@@ -66,7 +66,7 @@ const legalLinks: FooterLink[] = [
 ];
 
 const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
-  { heading: de ? 'Lizenzen' : 'Licenses', links: licenseLinks },
+  { heading: de ? 'Lizenzen' : 'Licences', links: licenseLinks },
   // Ratgeber ist auf dem Handy über Menü und Startseite erreichbar; dort
   // bleibt die Spalte ausgeblendet, damit der Footer nicht zur Linkwand wird.
   { heading: de ? 'Ratgeber' : 'Guides', links: guideLinks, guides: true },
@@ -123,7 +123,7 @@ const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
 
     <!-- Rechtliches + Darstellung -->
     <div class="footer-legal">
-      <p class="footer-copyright">© {year} Boatpass</p>
+      <p class="footer-copyright">© {year} BoatPass</p>
       {legalLinks.map((link) => (
         <a href={link.href} class="footer-legal-link">{link.label}</a>
       ))}

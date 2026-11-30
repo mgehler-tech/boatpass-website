@@ -18,6 +18,7 @@
 //   hängen an --px (Screen-Breite / 272), der Screen skaliert wie ein Bild.
 //
 // Ohne JavaScript ist die richtige Antwort markiert und die Erklärung offen.
+import { FIGURE_ALT } from '../../data/figure-alts';
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import Icon from '../Icon.astro';
@@ -40,7 +41,7 @@ const idBase = `hhq-${lang}`;
 const items = HERO_QUESTIONS.map((item, i) => {
   const img = item.img ? images[`/src/assets/catalog/${item.img}`]?.default : undefined;
   if (item.img && !img) throw new Error(`Bild fehlt: ${item.img}`);
-  return { ...item, name: t.hero.licenses[i], image: img };
+  return { ...item, name: t.hero.licenses[i], image: img, alt: (item.img && FIGURE_ALT[item.img]?.[lang]) || '' };
 });
 ---
 
@@ -70,7 +71,7 @@ const items = HERO_QUESTIONS.map((item, i) => {
         <div class="hhq-fig">
           <Image
             src={item.image}
-            alt={h.heroFigureAlt.replace('{n}', String(item.number))}
+            alt={item.alt}
             widths={[240, 480, 640]}
             sizes="(min-width: 1024px) 300px, 340px"
             quality={80}

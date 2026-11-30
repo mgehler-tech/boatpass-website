@@ -1,5 +1,5 @@
 ---
-title: "Most Common Mistakes in the German Boating License Exam"
+title: "Most Common Mistakes in the German Boating Licence Exam"
 seoTitle: "Most Common SBF Exam Mistakes & How to Avoid"
 description: "The specific mistakes that cause most SBF candidates to fail – in theory, practical, and knot sections – and how you can avoid them on exam day."
 date: 2026-05-12
@@ -25,9 +25,9 @@ faq:
   - question: "Which mistake causes the most failures in the practical exam?"
     answer: "Neglecting knots is the number one failure point in the practical exam. Candidates who only practice the bowline, cleat hitch, figure-eight, and square knot once or twice often struggle under exam pressure anyway."
   - question: "What does the SBF exam consist of?"
-    answer: "It has three parts: a written theory exam with 30 multiple-choice questions in 45 minutes, a knot exam demonstrating the required knots correctly and quickly, and a practical exam with maneuvers like docking, undocking, and a man-overboard drill."
-  - question: "At what engine power do you need a boating license in Germany?"
-    answer: "A license is required above 11.03 kW, equivalent to 15 HP, for combustion engines, or 7.5 kW for electric motors. Operating a more powerful boat without a license risks fines and insurance problems."
+    answer: "It has three parts: a written theory exam with 30 multiple-choice questions in 45 minutes, a knot exam demonstrating the required knots correctly and quickly, and a practical exam with manoeuvres like docking, undocking, and a man-overboard drill."
+  - question: "At what engine power do you need a boating licence in Germany?"
+    answer: "A licence is required above 11.03 kW, equivalent to 15 HP, for combustion engines, or 7.5 kW for electric motors. Operating a more powerful boat without a licence risks fines and insurance problems."
 ---
 
 Many SBF candidates fail not because they didn't study, but because of avoidable, specific mistakes. Here are the most common ones, with concrete solutions.
@@ -50,7 +50,7 @@ When you see **red light** on a vessel on a crossing course, it is on your starb
 - Three short blasts (···): "My engines are going astern"
 - Five short blasts (·····): Warning signal – danger
 
-**Solution:** Don't memorize these as lists – understand the logic. The Boatpass app automatically shows your weakest categories more often. Aim for under 20% error rate on light signals before your exam. You can drill them with the [SBF Inland exam questions on lights and day signals](/en/sbf-inland-exam-questions/lights-and-day-signals/).
+**Solution:** Don't memorize these as lists – understand the logic. The BoatPass app automatically shows your weakest categories more often. Aim for under 20% error rate on light signals before your exam. You can drill them with the [SBF Inland exam questions on lights and day signals](/en/sbf-inland-exam-questions/lights-and-day-signals/).
 
 ## Mistake 2: Memorizing answers instead of understanding rules
 
@@ -60,7 +60,7 @@ Exam questions can be phrased differently than practice questions. Candidates wh
 - Commercial shipping has priority on German federal waterways
 - Special rules apply in narrow channels
 
-**Solution:** For every question you get wrong, read the explanation – not just the correct answer. The Boatpass app provides explanations for every question.
+**Solution:** For every question you get wrong, read the explanation – not just the correct answer. The BoatPass app provides explanations for every question.
 
 ## Mistake 3: Neglecting knots – the #1 failure in the practical exam
 
@@ -81,7 +81,7 @@ Studying questions individually doesn't prepare you for the actual exam experien
 The actual exam has three parts:
 1. **Theory exam** – written multiple choice, 30 questions, 45 minutes
 2. **Knot exam** – demonstrate required knots correctly and quickly
-3. **Practical exam** – maneuvers on the water: docking, undocking, man-overboard drill
+3. **Practical exam** – manoeuvres on the water: docking, undocking, man-overboard drill
 
 **Solution:** Complete at least three full mock exams before your real one. Use exam mode in the app – it replicates the real conditions exactly. You can also [practice the official SBF Inland question sheets online](/en/sbf-inland-exam-questions/practice-test/).
 
@@ -96,9 +96,9 @@ DMYV exam slots fill up weeks in advance – especially March through June befor
 
 The official exam fee for [SBF Inland](/en/sbf-inland/) is approximately **€131** (as of 05/2026).
 
-## Mistake 6: Misunderstanding license requirements
+## Mistake 6: Misunderstanding licence requirements
 
-Many believe small boats don't need a license. True – but only up to **11.03 kW (15 HP)** for combustion engines or **7.5 kW** for electric motors. Driving a more powerful boat without a license risks fines and insurance problems.
+Many believe small boats don't need a licence. True – but only up to **11.03 kW (15 HP)** for combustion engines or **7.5 kW** for electric motors. Driving a more powerful boat without a licence risks fines and insurance problems.
 
 The [minimum age](/en/blog/boating-license-requirements/) to independently operate a motorboat on German inland waterways is **16 years**.
 

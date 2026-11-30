@@ -108,7 +108,7 @@ Sobald du eine gleichbleibende Peilung feststellst, ist Handeln gefragt, nicht A
 
 ## Fazit
 
-Eine gleichbleibende Peilung bei abnehmendem Abstand ist eines der zuverlässigsten Warnzeichen für Kollisionsgefahr auf dem Wasser, ganz ohne Elektronik. Wer regelmäßig peilt, sei es mit einem festen Bezugspunkt am eigenen Boot oder mit dem Handpeilkompass, erkennt kritische Situationen frühzeitig und kann rechtzeitig und eindeutig reagieren. CPA und TCPA sind dabei nur die technische, radargestützte Variante desselben Grundprinzips. In der Boatpass-App kannst du die Fragen rund um Kollisionsverhütung und Ausweichregeln gezielt mit dem offiziellen ELWIS-Fragenkatalog üben.
+Eine gleichbleibende Peilung bei abnehmendem Abstand ist eines der zuverlässigsten Warnzeichen für Kollisionsgefahr auf dem Wasser, ganz ohne Elektronik. Wer regelmäßig peilt, sei es mit einem festen Bezugspunkt am eigenen Boot oder mit dem Handpeilkompass, erkennt kritische Situationen frühzeitig und kann rechtzeitig und eindeutig reagieren. CPA und TCPA sind dabei nur die technische, radargestützte Variante desselben Grundprinzips. In der BoatPass-App kannst du die Fragen rund um Kollisionsverhütung und Ausweichregeln gezielt mit dem offiziellen ELWIS-Fragenkatalog üben.
 
 ## Quellen
 

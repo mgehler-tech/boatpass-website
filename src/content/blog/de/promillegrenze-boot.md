@@ -126,7 +126,7 @@ Auf dem Boot gilt ab 0,5 Promille (bzw. 0,25 mg/l Atemalkohol) eine Ordnungswidr
 
 Die einfachste und sicherste Regel bleibt: **Als Schiffsführer trinkst du keinen Alkohol.** Wer entspannen und trinken möchte, gibt das Steuer rechtzeitig an eine nüchterne Person ab.
 
-Wenn du dich auf die [SBF-Prüfung](/sbf-pruefung-ablauf/) vorbereitest, hilft dir die **Boatpass-App** mit allen Prüfungsfragen aus dem offiziellen ELWIS-Fragenkatalog – auch zu Schiffsführerpflichten, Fahrtüchtigkeit und Verhaltensregeln auf dem Wasser, im Prüfungsmodus trainierbar.
+Wenn du dich auf die [SBF-Prüfung](/sbf-pruefung-ablauf/) vorbereitest, hilft dir die **BoatPass-App** mit allen Prüfungsfragen aus dem offiziellen ELWIS-Fragenkatalog – auch zu Schiffsführerpflichten, Fahrtüchtigkeit und Verhaltensregeln auf dem Wasser, im Prüfungsmodus trainierbar.
 
 ## Quellen
 

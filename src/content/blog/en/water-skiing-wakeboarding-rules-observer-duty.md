@@ -10,8 +10,8 @@ lang: en
 author: "Marius Gehler"
 altSlug: "wasserskifahren-wakeboarden-regeln-beobachterpflicht"
 faq:
-  - question: "Do I need a special license to tow someone water skiing?"
-    answer: "No, there's no separate license just for towing. You need the regular boating license for the boat and waterway you're on, either SBF Binnen (inland) or SBF See (coastal). On federal inland waterways, the Water Skiing Regulation also requires a second person on board as an observer."
+  - question: "Do I need a special licence to tow someone water skiing?"
+    answer: "No, there's no separate licence just for towing. You need the regular boating licence for the boat and waterway you're on, either SBF Binnen (inland) or SBF See (coastal). On federal inland waterways, the Water Skiing Regulation also requires a second person on board as an observer."
   - question: "Is an observer legally required for water skiing in Germany?"
     answer: "On federal inland waterways, yes. Under Section 3 of the Water Skiing Regulation (Wasserskiverordnung, WasSkiV), the skipper may only tow a water skier if a second suitable person is aboard as an observer who keeps the skier and the route in view at all times."
   - question: "Where in Germany am I allowed to water ski or wakeboard?"
@@ -64,11 +64,11 @@ Alongside classic water skiing and wakeboarding, inflatable towed attachments su
 
 ## Special Events: Jumps, Slalom, and Shows
 
-Anyone wanting to jump a ramp, use a slalom course, or put on a water ski show is operating outside normal in-the-wake towing. Under the WasSkiV, these activities aren't automatically permitted; they require a separate permit from the responsible authority. If you're planning an event or training session involving special maneuvers, sort out that permit early rather than improvising jumps on a regular water ski route.
+Anyone wanting to jump a ramp, use a slalom course, or put on a water ski show is operating outside normal in-the-wake towing. Under the WasSkiV, these activities aren't automatically permitted; they require a separate permit from the responsible authority. If you're planning an event or training session involving special manoeuvres, sort out that permit early rather than improvising jumps on a regular water ski route.
 
 ## Who's Allowed to Drive the Towing Boat
 
-There's no separate license for towing a water skier. The same boating license you already need for the boat and waterway applies, either [SBF Binnen](/en/sbf-inland/) or [SBF See](/en/sbf-coastal/), depending on where you're boating and how powerful the engine is. What matters is that the boat has enough engine power to pull a skier out of the water safely and get them up onto plane promptly, and that the full crew, including the observer, is aboard before you start.
+There's no separate licence for towing a water skier. The same boating licence you already need for the boat and waterway applies, either [SBF Binnen](/en/sbf-inland/) or [SBF See](/en/sbf-coastal/), depending on where you're boating and how powerful the engine is. What matters is that the boat has enough engine power to pull a skier out of the water safely and get them up onto plane promptly, and that the full crew, including the observer, is aboard before you start.
 
 ## Violations and Fines
 
@@ -76,7 +76,7 @@ Towing without an observer, operating outside approved areas, or ignoring the pe
 
 ## How This Topic Shows Up in the SBF Exam
 
-Water skiing and how to behave toward water sports participants are practical topics that can come up in the theory portion of both the SBF Binnen and SBF See exams, for example in questions about give-way duties, signs like E.17, or the correct behavior when meeting a towing boat. The [official ELWIS question catalog](/en/sbf-coastal-exam-questions/) tests less about the exact wording of the WasSkiV and more about the underlying logic: who has to give way to whom, and where extra caution is needed. You will find these questions with answers and explanations under the [SBF Inland questions on law and water sports](/en/sbf-inland-exam-questions/law-licence-water-sports/) and the [SBF Coastal questions on fairways and navigation marks](/en/sbf-coastal-exam-questions/fairways-and-navigation-marks/). You can practice exactly these questions in exam mode with the **Boatpass app** and see right away where any gaps remain before it counts in the real [SBF exam](/en/sbf-exam/).
+Water skiing and how to behave toward water sports participants are practical topics that can come up in the theory portion of both the SBF Binnen and SBF See exams, for example in questions about give-way duties, signs like E.17, or the correct behavior when meeting a towing boat. The [official ELWIS question catalogue](/en/sbf-coastal-exam-questions/) tests less about the exact wording of the WasSkiV and more about the underlying logic: who has to give way to whom, and where extra caution is needed. You will find these questions with answers and explanations under the [SBF Inland questions on law and water sports](/en/sbf-inland-exam-questions/law-licence-water-sports/) and the [SBF Coastal questions on fairways and navigation marks](/en/sbf-coastal-exam-questions/fairways-and-navigation-marks/). You can practice exactly these questions in exam mode with the **BoatPass app** and see right away where any gaps remain before it counts in the real [SBF exam](/en/sbf-exam/).
 
 ## Conclusion
 

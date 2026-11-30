@@ -38,7 +38,7 @@ A rule of thumb: **red** signals are light signals for alerting and close-range 
 
 ### Important: competence certificate for pyrotechnic signals
 
-To buy and use the **red parachute rocket** (category P2) in Germany, you need the **competence certificate (Fachkundenachweis, FKN)**. It is not part of the boating license, but is often taken at the same time. The **red hand flare** and smaller smoke signals, by contrast, fall under the permit-free category P1 and are available from age 18 without any certificate. For more on the categories, obtaining the FKN, and proper storage, see [Flares explained: the FKN certificate](/en/blog/fkn-pyrotechnic-distress-signals/).
+To buy and use the **red parachute rocket** (category P2) in Germany, you need the **competence certificate (Fachkundenachweis, FKN)**. It is not part of the boating licence, but is often taken at the same time. The **red hand flare** and smaller smoke signals, by contrast, fall under the permit-free category P1 and are available from age 18 without any certificate. For more on the categories, obtaining the FKN, and proper storage, see [Flares explained: the FKN certificate](/en/blog/fkn-pyrotechnic-distress-signals/).
 
 ## Non-pyrotechnic distress signals
 
@@ -62,9 +62,9 @@ Anyone who notices a distress signal is **obliged to render assistance**, as far
 
 ## Learning distress signals properly
 
-The theory exam is mainly about **recognizing the signals and matching them to their meaning** – which color stands for what, and which signal you may give yourself. You can practice exactly these questions in the Boatpass app, separated by [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/). With answers and explanations, you'll also find them among the [SBF Inland exam questions on sound and distress signals](/en/sbf-inland-exam-questions/sound-and-distress-signals/) and the [SBF Coastal questions on distress signals and seamanship](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/).
+The theory exam is mainly about **recognizing the signals and matching them to their meaning** – which color stands for what, and which signal you may give yourself. You can practice exactly these questions in the BoatPass app, separated by [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/). With answers and explanations, you'll also find them among the [SBF Inland exam questions on sound and distress signals](/en/sbf-inland-exam-questions/sound-and-distress-signals/) and the [SBF Coastal questions on distress signals and seamanship](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/).
 
-The acoustic counterparts in normal operation – who gives which sound and when – are summarized in our article on [sound signals for the boating license](/en/blog/sound-signals-sbf-explained/). And how to perform a man-overboard maneuver in an emergency is covered in our [MOB guide](/en/blog/man-overboard-maneuver/).
+The acoustic counterparts in normal operation – who gives which sound and when – are summarized in our article on [sound signals for the boating licence](/en/blog/sound-signals-sbf-explained/). And how to perform a man-overboard manoeuvre in an emergency is covered in our [MOB guide](/en/blog/man-overboard-maneuver/).
 
 ## Conclusion
 

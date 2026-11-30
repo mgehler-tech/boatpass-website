@@ -25,7 +25,7 @@ faq:
   - question: "Is there a right of way on the water like in road traffic?"
     answer: "No, on the water there is no right of way, only give-way and stand-on duties. The give-way vessel must take early and obvious action to keep clear, while the stand-on vessel must maintain her course and speed."
   - question: "Which vessel has to give way according to the hierarchy?"
-    answer: "A power-driven vessel gives way to a sailing vessel, the sailing vessel to a fishing vessel, the fishing vessel to a vessel restricted in her ability to maneuver, and everyone gives way to a vessel not under command. In short, whoever can maneuver more easily gives way to whoever has it harder."
+    answer: "A power-driven vessel gives way to a sailing vessel, the sailing vessel to a fishing vessel, the fishing vessel to a vessel restricted in her ability to manoeuvre, and everyone gives way to a vessel not under command. In short, whoever can manoeuvre more easily gives way to whoever has it harder."
   - question: "Who gives way when two motorboats cross paths?"
     answer: "The vessel that has the other on her starboard side must give way, ideally passing behind the other vessel. So if the other boat comes from your right, you give way while it remains the stand-on vessel."
   - question: "Who gives way when overtaking another boat?"
@@ -45,15 +45,15 @@ Important: even the stand-on vessel must act if a collision would otherwise beco
 
 ## The Hierarchy of Vessels
 
-Which vessel must give way follows a **hierarchy**. Principle: whoever can maneuver more easily gives way to whoever has it harder. From "must give way" (bottom) to "has priority" (top):
+Which vessel must give way follows a **hierarchy**. Principle: whoever can manoeuvre more easily gives way to whoever has it harder. From "must give way" (bottom) to "has priority" (top):
 
 1. **Vessel not under command** (e.g. engine failure) – highest priority
-2. **Vessel restricted in her ability to maneuver** (e.g. dredging, towing)
+2. **Vessel restricted in her ability to manoeuvre** (e.g. dredging, towing)
 3. **Vessel engaged in fishing**
 4. **Sailing vessel**
 5. **Power-driven vessel** – most likely to give way
 
-**Memory aid:** a power-driven vessel gives way to a sailing vessel, the sailing vessel to a fishing vessel, the fishing vessel to one restricted in maneuvering – and everyone to a vessel not under command.
+**Memory aid:** a power-driven vessel gives way to a sailing vessel, the sailing vessel to a fishing vessel, the fishing vessel to one restricted in manoeuvring – and everyone to a vessel not under command.
 
 > **Note for SBF See candidates:** COLREG Rule 18(d) also introduces the **vessel constrained by her draught** (three red [all-round lights](/en/blog/navigation-lights-explained/), vertical). Other vessels must not impede her safe passage. She is not ranked within the hierarchy above but is a separate special category.
 
@@ -103,7 +103,7 @@ In the practical exam the examiner asks typical situations: "A sailing boat is c
 
 ## Conclusion
 
-On the water there's no right of way, only the duties to give way and to stand on. The hierarchy (power gives way to sail gives way to fishing gives way to restricted gives way to not-under-command), the starboard rule for crossing motorboats, and "windward gives way to leeward" for sailing vessels are the key building blocks. Master the scheme and you'll solve most exam questions confidently. In the Boatpass app you can train the give-way and traffic-rule questions specifically with the official ELWIS question catalog.
+On the water there's no right of way, only the duties to give way and to stand on. The hierarchy (power gives way to sail gives way to fishing gives way to restricted gives way to not-under-command), the starboard rule for crossing motorboats, and "windward gives way to leeward" for sailing vessels are the key building blocks. Master the scheme and you'll solve most exam questions confidently. In the BoatPass app you can train the give-way and traffic-rule questions specifically with the official ELWIS question catalogue.
 
 ## Sources
 

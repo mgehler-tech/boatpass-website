@@ -32,7 +32,7 @@ howTo:
       text: "Short and long blasts stick better when you hear them."
 ---
 
-Anyone taking the Sportbootführerschein See (the German coastal recreational boating license, SBF Coastal) will sooner or later run into three letters: **KVR**. The Kollisionsverhütungsregeln, known internationally as the **COLREGs**, are the rulebook that decides at sea who gives way, which lights a vessel shows, and what a particular sound signal means. Many individual topics of the theory exam come straight from them. This overview shows you how the COLREGs are structured, where they apply, and which rules you really need to know, with links to our detailed articles on each area.
+Anyone taking the Sportbootführerschein See (the German coastal recreational boating licence, SBF Coastal) will sooner or later run into three letters: **KVR**. The Kollisionsverhütungsregeln, known internationally as the **COLREGs**, are the rulebook that decides at sea who gives way, which lights a vessel shows, and what a particular sound signal means. Many individual topics of the theory exam come straight from them. This overview shows you how the COLREGs are structured, where they apply, and which rules you really need to know, with links to our detailed articles on each area.
 
 ## What Are the COLREGs?
 
@@ -42,9 +42,9 @@ The goal of the COLREGs is simple: **prevent collisions**. To do this, they set 
 
 ## Where Do the COLREGs Apply?
 
-Under **Rule 1**, the COLREGs apply to all vessels on the **high seas** and in all waters connected to them that are **navigable by seagoing vessels**. Special rules made by the competent authorities for roadsteads, harbors, rivers, lakes, or inland waterways connected to the high seas remain unaffected.
+Under **Rule 1**, the COLREGs apply to all vessels on the **high seas** and in all waters connected to them that are **navigable by seagoing vessels**. Special rules made by the competent authorities for roadsteads, harbours, rivers, lakes, or inland waterways connected to the high seas remain unaffected.
 
-For Germany, one point is particularly important: on the **maritime waterways** (Seeschifffahrtsstraßen), the COLREGs also apply, but only **insofar as the German maritime waterways regulations (SeeSchStrO) do not specify otherwise**. The SeeSchStrO can therefore contain its own, overriding rules for particular stretches. On **inland waterways**, by contrast, the COLREGs do not apply; there the inland waterways regulations (BinSchStrO) are decisive. For where you are allowed to go with which license, see our page on the [SBF Coastal](/en/sbf-coastal/).
+For Germany, one point is particularly important: on the **maritime waterways** (Seeschifffahrtsstraßen), the COLREGs also apply, but only **insofar as the German maritime waterways regulations (SeeSchStrO) do not specify otherwise**. The SeeSchStrO can therefore contain its own, overriding rules for particular stretches. On **inland waterways**, by contrast, the COLREGs do not apply; there the inland waterways regulations (BinSchStrO) are decisive. For where you are allowed to go with which licence, see our page on the [SBF Coastal](/en/sbf-coastal/).
 
 ## How the COLREGs Are Structured
 
@@ -83,19 +83,19 @@ Rules 11 to 18 apply only when vessels are **in sight of one another**. They com
 - **Rule 14 – Head-on situation:** when two power-driven vessels meet on reciprocal courses, **both alter to starboard**.
 - **Rule 15 – Crossing situation:** between two power-driven vessels, the one that has the other on its **starboard side** keeps out of the way.
 - **Rules 16 and 17:** the **give-way vessel** acts early and substantially. The **stand-on vessel** keeps its course and speed. It may, however, act itself as soon as it becomes apparent that the give-way vessel is not taking appropriate action under the rules, and it must act when a collision cannot be avoided by the action of the give-way vessel alone.
-- **Rule 18 – Responsibilities between vessels:** the order of who gives way to whom. A power-driven vessel keeps out of the way of, among others, vessels not under command, vessels restricted in their ability to maneuver, vessels engaged in fishing, and sailing vessels. In addition, any vessel other than one not under command or restricted in its ability to maneuver must, if the circumstances permit, avoid impeding the safe passage of a **vessel constrained by her draft** showing the signals in Rule 28.
+- **Rule 18 – Responsibilities between vessels:** the order of who gives way to whom. A power-driven vessel keeps out of the way of, among others, vessels not under command, vessels restricted in their ability to manoeuvre, vessels engaged in fishing, and sailing vessels. In addition, any vessel other than one not under command or restricted in its ability to manoeuvre must, if the circumstances permit, avoid impeding the safe passage of a **vessel constrained by her draft** showing the signals in Rule 28.
 
 Details with examples are in our article on [right of way and collision rules](/en/blog/right-of-way-collision-rules/).
 
 ## Part B, Section III: Restricted Visibility
 
-In fog or heavy rain, when vessels **cannot see** each other, the give-way rules of Section II **do not apply**. Instead **Rule 19** applies: a safe speed adapted to visibility, engines ready for immediate maneuver, and sound signals under Part D. How to behave in practice is explained in [conduct in restricted visibility and fog](/en/blog/how-to-behave-in-restricted-visibility-fog/).
+In fog or heavy rain, when vessels **cannot see** each other, the give-way rules of Section II **do not apply**. Instead **Rule 19** applies: a safe speed adapted to visibility, engines ready for immediate manoeuvre, and sound signals under Part D. How to behave in practice is explained in [conduct in restricted visibility and fog](/en/blog/how-to-behave-in-restricted-visibility-fog/).
 
 ## Parts C and D: Lights, Shapes, and Sound Signals
 
 **Part C (Rules 20 to 31)** sets out which **lights** a vessel shows at night and in restricted visibility, and which **shapes** (ball, cone, cylinder, diamond) it displays by day. This is how you recognize power-driven vessels, sailing vessels, tows, fishing vessels, or vessels at anchor. More in [navigation lights explained](/en/blog/navigation-lights-explained/).
 
-**Part D (Rules 32 to 37)** governs **sound and light signals**. These include the maneuvering signals under **Rule 34**, given by a power-driven vessel underway when vessels are in sight of one another: one short blast for "I am altering my course to starboard," two short blasts for "to port," and three short blasts for "I am operating astern propulsion." Also covered here are sound signals in restricted visibility (Rule 35) and **distress signals** (Rule 37 with Annex IV). Everything important is in [sound signals explained](/en/blog/sound-signals-sbf-explained/) and [distress signals at sea](/en/blog/distress-signals-at-sea/).
+**Part D (Rules 32 to 37)** governs **sound and light signals**. These include the manoeuvring signals under **Rule 34**, given by a power-driven vessel underway when vessels are in sight of one another: one short blast for "I am altering my course to starboard," two short blasts for "to port," and three short blasts for "I am operating astern propulsion." Also covered here are sound signals in restricted visibility (Rule 35) and **distress signals** (Rule 37 with Annex IV). Everything important is in [sound signals explained](/en/blog/sound-signals-sbf-explained/) and [distress signals at sea](/en/blog/distress-signals-at-sea/).
 
 ## How to Learn the COLREGs Best
 
@@ -110,7 +110,7 @@ At first glance the COLREGs seem dry, but they are easy to structure:
 
 The collision regulations are the international constitution of traffic at sea. They apply on the high seas and connected navigable waters, supplemented on German maritime waterways by the SeeSchStrO. Their structure is logical: **Part A** covers principles and responsibility, **Part B** giving way in any visibility, in sight of one another, and in restricted visibility, **Part C** lights and shapes, and **Part D** sound and light signals. Once you know this structure, you can quickly place every exam question correctly.
 
-The **Boatpass app** trains you with the official SBF Coastal exam questions, including all COLREGs topics from the give-way rules to lights and sound signals, in a realistic exam mode and with targeted mistake training.
+The **BoatPass app** trains you with the official SBF Coastal exam questions, including all COLREGs topics from the give-way rules to lights and sound signals, in a realistic exam mode and with targeted mistake training.
 
 ## Sources
 

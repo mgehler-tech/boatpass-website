@@ -22,8 +22,8 @@ const breadcrumbSchema = {
 
 const faqs = [
   {
-    q: 'What does the German boating license cost in total?',
-    a: 'With a complete course (theory + practice) you should budget around €500–650 per license in 2026, depending on provider and region. Online courses including practical training start at about €340–400. Anyone who learns the theory independently with an app and only books the practical lessons externally saves the expensive course fee and gets through much cheaper.',
+    q: 'What does the German boating licence cost in total?',
+    a: 'With a complete course (theory + practice) you should budget around €500–650 per licence in 2026, depending on provider and region. Online courses including practical training start at about €340–400. Anyone who learns the theory independently with an app and only books the practical lessons externally saves the expensive course fee and gets through much cheaper.',
   },
   {
     q: 'How high are the pure exam fees?',
@@ -31,11 +31,11 @@ const faqs = [
   },
   {
     q: 'Can I save money on the SBF?',
-    a: 'Yes. The biggest cost block is the preparation course. Since the official ELWIS question catalog is freely available, you can learn the theory without an expensive course – e.g. with the Boatpass app for a one-time €9.99 per catalog (or ' + priceText('bundleSbf', 'en') + ' for both). For the practical part, a single day of practice on the water is often enough.',
+    a: 'Yes. The biggest cost block is the preparation course. Since the official ELWIS question catalogue is freely available, you can learn the theory without an expensive course – e.g. with the BoatPass app for a one-time €9.99 per catalogue (or ' + priceText('bundleSbf', 'en') + ' for both). For the practical part, a single day of practice on the water is often enough.',
   },
   {
     q: 'Is the combined Inland + Coastal exam cheaper?',
-    a: 'Yes. Anyone who takes the SBF Inland and SBF Coastal together pays less for the combined exam than for both individual exams. You also save on study material with the complete package of both catalogs.',
+    a: 'Yes. Anyone who takes the SBF Inland and SBF Coastal together pays less for the combined exam than for both individual exams. You also save on study material with the complete package of both catalogues.',
   },
 ];
 
@@ -51,8 +51,8 @@ const faqSchema = {
 ---
 
 <BaseLayout
-  title="German Boating License Costs 2026 – Full Guide"
-  description="What does the boating license cost in 2026? Exam fees, course & practice costs for SBF Inland, SBF Coastal and the combo license – plus top saving tips."
+  title="German Boating Licence Costs 2026 – Full Guide"
+  description="What does the boating licence cost in 2026? Exam fees, course & practice costs for SBF Inland, SBF Coastal and the combo licence – plus top saving tips."
   lang="en"
   altUrl="https://boatpass.de/sbf-kosten/"
 >
@@ -67,7 +67,7 @@ const faqSchema = {
     lede="Exam fees, course, practice and study material – here you see all the cost items for SBF Inland, SBF Coastal and the combination at a glance. Plus: how to save smartly."
     cta
   >
-    What does the<br />boating license cost?
+    What does the<br />boating licence cost?
   </PageHead>
 
   <PageLayout>
@@ -82,7 +82,7 @@ const faqSchema = {
         { k: 'Exam fee Coastal', v: '€148.38' },
         { k: 'Combined exam', v: '€178.61' },
         { k: 'Preparation course', v: 'approx. €340–400 upwards' },
-        { k: 'Theory with Boatpass', v: 'from €9.99' },
+        { k: 'Theory with BoatPass', v: 'from €9.99' },
       ]}
     />
 
@@ -90,10 +90,10 @@ const faqSchema = {
     <section class="pg-section">
       <h2 class="pg-h2">SBF costs at a glance</h2>
       <p class="pg-p">
-        The total cost of the <strong>German boating license</strong> depends above all on whether you attend a preparation course or learn the theory independently. Only the <strong>official exam fees</strong> are fixed (€130.78 Inland, €148.38 Coastal) – everything else you can influence.
+        The total cost of the <strong>German boating licence</strong> depends above all on whether you attend a preparation course or learn the theory independently. Only the <strong>official exam fees</strong> are fixed (€130.78 Inland, €148.38 Coastal) – everything else you can influence.
       </p>
       <p class="pg-p">
-        With a complete course you'll be at around <strong>€500–650</strong> per license in 2026. Anyone who learns the theory themselves and only practices the practical part externally gets through much cheaper with <strong>exam fee + app from approx. €141</strong> plus practice costs.
+        With a complete course you'll be at around <strong>€500–650</strong> per licence in 2026. Anyone who learns the theory themselves and only practices the practical part externally gets through much cheaper with <strong>exam fee + app from approx. €141</strong> plus practice costs.
       </p>
       <CostBars lang="en" />
     </section>
@@ -108,7 +108,7 @@ const faqSchema = {
           { label: 'Exam fee Coastal (theory + practice)', cells: ['€148.38', 'Yes'] },
           { label: 'Combined exam Inland + Coastal', cells: ['€178.61 (instead of €279.16)', 'Yes'] },
           { label: 'Preparation course (online/driving school)', cells: ['approx. €340–400 upwards', 'Optional'] },
-          { label: 'Learning app / question catalog (Boatpass)', cells: [`€9.99 per catalog · ${priceText('bundleSbf', 'en')} package`, 'Optional'] },
+          { label: 'Learning app / question catalogue (BoatPass)', cells: [`€9.99 per catalogue · ${priceText('bundleSbf', 'en')} package`, 'Optional'] },
           { label: 'Practical lessons', cells: ['variable (depending on provider)', 'Recommended'] },
           { label: 'Incidentals (passport photo, registration)', cells: ['low', 'Yes'] },
         ]}
@@ -142,10 +142,10 @@ const faqSchema = {
 
     <!-- How to save -->
     <section class="pg-section">
-      <h2 class="pg-h2">How to save on the boating license</h2>
+      <h2 class="pg-h2">How to save on the boating licence</h2>
       <div class="pg-rows">
         {[
-          { icon: 'phoneDevice', title: 'Learn the theory yourself', desc: 'The biggest cost block is the preparation course. With the official ELWIS catalog in the app you learn the theory independently – for a one-time €9.99 instead of several hundred euros in course fees.' },
+          { icon: 'phoneDevice', title: 'Learn the theory yourself', desc: 'The biggest cost block is the preparation course. With the official ELWIS catalogue in the app you learn the theory independently – for a one-time €9.99 instead of several hundred euros in course fees.' },
           { icon: 'target', title: 'Practice targeted, not broad', desc: 'With exam simulation and mistake training you pass on the first attempt – a retake means paying fees all over again.' },
           { icon: 'users', title: 'Use the combined exam', desc: 'If you need Inland and Coastal, the combined exam saves money compared to two separate attempts.' },
         ].map(f => (
@@ -172,8 +172,8 @@ const faqSchema = {
     <section class="pg-section pg-section--related">
       <h2 class="pg-h2 pg-h2--sm">Further reading</h2>
       <ul class="pg-related">
-        <li><a href="/en/sbf-inland/">Learn SBF Inland with Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/sbf-coastal/">Learn SBF Coastal with Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/sbf-inland/">Learn SBF Inland with BoatPass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/sbf-coastal/">Learn SBF Coastal with BoatPass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-exam/">SBF exam: how theory & practice work<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/save-money-boating-license/">Save money on your boating license: the 5 best tips<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/sbf-app-vs-boating-school/">SBF app vs. boating school – is a theory course worth it?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>

@@ -82,7 +82,7 @@ Wer die Ausweich- und Verhaltensregeln insgesamt sicher beherrscht, fährt auch 
 
 Wellenschlag und Sog sind mehr als eine Frage der Höflichkeit. Auf Binnenschifffahrtsstraßen schreibt **§ 6.20 BinSchStrO** ausdrücklich vor, die Geschwindigkeit so einzurichten, dass schädlicher Wellenschlag vermieden wird, und auf See gelten sichere Geschwindigkeit und gute Seemannschaft. Wer Schäden verursacht, haftet dafür und riskiert zusätzlich ein Bußgeld. Die gute Nachricht: Mit rechtzeitigem Gaswegnehmen, ausreichend Abstand und einem Blick auf die eigene Heckwelle lässt sich das meiste ganz einfach vermeiden.
 
-Die **Boatpass-App** hilft dir, die Verkehrsregeln auf dem Wasser sicher zu lernen, von der Vermeidung von Wellenschlag bis zu den Ausweichregeln, mit den offiziellen Prüfungsfragen und realistischem Prüfungsmodus, damit du rücksichtsvoll und regelkonform unterwegs bist.
+Die **BoatPass-App** hilft dir, die Verkehrsregeln auf dem Wasser sicher zu lernen, von der Vermeidung von Wellenschlag bis zu den Ausweichregeln, mit den offiziellen Prüfungsfragen und realistischem Prüfungsmodus, damit du rücksichtsvoll und regelkonform unterwegs bist.
 
 ## Quellen
 

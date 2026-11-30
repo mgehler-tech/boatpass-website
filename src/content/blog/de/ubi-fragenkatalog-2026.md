@@ -74,7 +74,7 @@ Bewährt hat sich, die Themenblöcke einzeln durchzuarbeiten, typische Fehlerque
 
 Zum 1. Oktober 2026 löst der UBI-Gesamtfragenkatalog 2026 die bisherige Fassung von 2018 ab. Die Themenbereiche bleiben grundsätzlich gleich, überarbeitet wurden einzelne Fragen, Fachbegriffe und Rechtsbezüge. Am deutlichsten sichtbar sind der Wechsel von MIB zu VDES beim digitalen Datenfunk und die neue Sprechfunktafel für die praktische Prüfung. Der Prüfungsaufbau selbst bleibt unverändert. Entscheidend für die Wahl des Katalogs ist immer dein Prüfungsdatum.
 
-Die **Boatpass-App** ist bereits auf dem neuen Stand: Du lernst mit dem aktuellen UBI-Gesamtfragenkatalog 2026, übst im realistischen Prüfungsmodus und trainierst gezielt deine Fehler, damit du sicher und gut vorbereitet in die Prüfung gehst, egal ob dein Termin vor oder nach dem 1. Oktober liegt.
+Die **BoatPass-App** ist bereits auf dem neuen Stand: Du lernst mit dem aktuellen UBI-Gesamtfragenkatalog 2026, übst im realistischen Prüfungsmodus und trainierst gezielt deine Fehler, damit du sicher und gut vorbereitet in die Prüfung gehst, egal ob dein Termin vor oder nach dem 1. Oktober liegt.
 
 ## Quellen
 

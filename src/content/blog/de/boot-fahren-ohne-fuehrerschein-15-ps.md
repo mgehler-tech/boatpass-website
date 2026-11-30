@@ -94,7 +94,7 @@ Viele machen beide Scheine in Kombination, weil die Theorie sich überschneidet 
 
 ## Fazit
 
-Bis 15 PS (11,03 kW) darfst du in Deutschland grundsätzlich ohne Führerschein Boot fahren, auf Binnengewässern ab 16 Jahren – aber Bodensee, einzelne Sonderzonen und Elektroantriebe über 7,5 kW haben eigene, niedrigere Grenzen. Sobald du mehr Leistung, das offene Meer oder ein Charterboot im Ausland ansteuerst, brauchst du den Sportbootführerschein. Prüf im Zweifel die Leistungsangabe deines Motors und die Regeln für dein Revier, bevor du ablegst. Wenn du weißt, dass der SBF ansteht, kannst du in der [Bootsführerschein-App Boatpass](/) kostenlos mit dem offiziellen ELWIS-Fragenkatalog starten und dich gezielt auf die Theorieprüfung vorbereiten.
+Bis 15 PS (11,03 kW) darfst du in Deutschland grundsätzlich ohne Führerschein Boot fahren, auf Binnengewässern ab 16 Jahren – aber Bodensee, einzelne Sonderzonen und Elektroantriebe über 7,5 kW haben eigene, niedrigere Grenzen. Sobald du mehr Leistung, das offene Meer oder ein Charterboot im Ausland ansteuerst, brauchst du den Sportbootführerschein. Prüf im Zweifel die Leistungsangabe deines Motors und die Regeln für dein Revier, bevor du ablegst. Wenn du weißt, dass der SBF ansteht, kannst du in der [Bootsführerschein-App BoatPass](/) kostenlos mit dem offiziellen ELWIS-Fragenkatalog starten und dich gezielt auf die Theorieprüfung vorbereiten.
 
 ## Quellen
 

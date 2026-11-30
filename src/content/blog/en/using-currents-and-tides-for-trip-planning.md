@@ -23,7 +23,7 @@ howTo:
   description: "Five steps to factor current and tide correctly into trip preparation on tidal waters."
   steps:
     - name: "Define the cruising area and route"
-      text: "Define the cruising area and route, including possible narrow passages, harbors, and alternative stops."
+      text: "Define the cruising area and route, including possible narrow passages, harbours, and alternative stops."
     - name: "Look up the tide table and current atlas"
       text: "Look up the tide table and, if available, a current atlas for the period of your trip."
     - name: "Identify a favorable current window"
@@ -34,7 +34,7 @@ howTo:
       text: "Check the latest forecast shortly before you set off, since wind and air pressure can shift the actual water level and current conditions away from the tabulated values."
 ---
 
-On tidal waters such as the North Sea, and on some rivers with tidal influence, choosing the right departure time can be the difference between a relaxed trip and a stressful one. Recreational skippers who factor current and tide into their planning not only save fuel and time, they also cut the risk of running aground or ending up in dangerous conditions at the wrong spot. This article walks through the basics of trip planning with current and tide in mind, for anyone holding a German boating license (Sportbootführerschein, SBF) or planning to sail tidal waters.
+On tidal waters such as the North Sea, and on some rivers with tidal influence, choosing the right departure time can be the difference between a relaxed trip and a stressful one. Recreational skippers who factor current and tide into their planning not only save fuel and time, they also cut the risk of running aground or ending up in dangerous conditions at the wrong spot. This article walks through the basics of trip planning with current and tide in mind, for anyone holding a German boating licence (Sportbootführerschein, SBF) or planning to sail tidal waters.
 
 ## Why current and tide shape your planning
 
@@ -56,7 +56,7 @@ A simple example: if your course runs largely parallel to the main current direc
 
 ## Current at narrow passages and channels
 
-Extra caution is needed at **narrow passages**: harbor entrances, river mouths, channels between sandbanks, or under bridges. Current can intensify considerably where the cross-section narrows, which makes maneuvering harder and changes how predictably your boat behaves. Before [docking or undocking](/en/blog/docking-undocking-harbor-maneuvers/) in a harbor with noticeable current, think through the maneuver in advance and consider how current and wind interact before you approach the narrow spot.
+Extra caution is needed at **narrow passages**: harbour entrances, river mouths, channels between sandbanks, or under bridges. Current can intensify considerably where the cross-section narrows, which makes manoeuvring harder and changes how predictably your boat behaves. Before [docking or undocking](/en/blog/docking-undocking-harbor-maneuvers/) in a harbour with noticeable current, think through the manoeuvre in advance and consider how current and wind interact before you approach the narrow spot.
 
 Current also matters when [anchoring](/en/blog/anchoring-basics-anchor-types-mistakes/): your boat will generally swing in the direction of whichever force, wind or current, is stronger, and that orientation can change significantly if the current reverses while you are anchored. If you don't account for this when choosing your anchoring spot and scope of chain, you risk the anchor breaking out as the boat swings.
 
@@ -90,7 +90,7 @@ Tide tables and current atlases describe the expected normal case, but the actua
 
 The following approach works well for planning a specific trip on tidal waters:
 
-1. **Define the cruising area and route**, including possible narrow passages, harbors, and alternative stops.
+1. **Define the cruising area and route**, including possible narrow passages, harbours, and alternative stops.
 2. **Look up the tide table and, if available, a current atlas** for the period of your trip.
 3. **Identify a favorable current window** that fits the planned route, and set your departure time around it.
 4. **Build in alternatives and buffer time** in case departure is delayed or the weather changes.
@@ -100,7 +100,7 @@ Making these steps a habit noticeably increases your safety and peace of mind, e
 
 ## How this comes up in the exam
 
-The theory part of the [SBF See](/en/sbf-coastal/) (the coastal license) covers the basic concepts around [tides, current, and their effect on navigation](/en/sbf-coastal-exam-questions/charts-navigation-tides/), often in connection with the [navigation task](/en/blog/sbf-coastal-navigation-tasks-explained/). While practical trip planning goes beyond the pure exam syllabus, a solid grasp of how these factors interact helps you answer the related questions in the official ELWIS question catalog with confidence. In the Boatpass app you can practice the questions on tides and current specifically and immediately see where any gaps in your knowledge remain.
+The theory part of the [SBF See](/en/sbf-coastal/) (the coastal licence) covers the basic concepts around [tides, current, and their effect on navigation](/en/sbf-coastal-exam-questions/charts-navigation-tides/), often in connection with the [navigation task](/en/blog/sbf-coastal-navigation-tasks-explained/). While practical trip planning goes beyond the pure exam syllabus, a solid grasp of how these factors interact helps you answer the related questions in the official ELWIS question catalogue with confidence. In the BoatPass app you can practice the questions on tides and current specifically and immediately see where any gaps in your knowledge remain.
 
 ## Conclusion
 
@@ -110,5 +110,5 @@ On many waters, current and tide are not a minor detail, they are a central fact
 
 - [BSH – The tides](https://www.bsh.de/DE/THEMEN/Wasserstand_und_Gezeiten/Gezeiten/gezeiten_node.html) – tide tables and tidal calendar, tidal streams and weather-related deviations from the predicted water level (German Federal Maritime and Hydrographic Agency)
 - [DWD – Tides on the North Sea and Baltic](https://www.dwd.de/DE/wetter/thema_des_tages/2026/3/15.html) – wind set-up and wind effects on the water level, only weak tides on the Baltic (German Weather Service)
-- [ELWIS – SBF See question catalog, specific questions](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – wind against tidal stream (question 233) and basic tidal terms (questions 249 to 255)
+- [ELWIS – SBF See question catalogue, specific questions](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – wind against tidal stream (question 233) and basic tidal terms (questions 249 to 255)
 - [German Recreational Boat Licence Regulation (SpFV), Annex 3](https://www.gesetze-im-internet.de/spfv/anlage_3.html) – tides as well as current and wind drift in the SBF Coastal syllabus (no. 2.3.1)

@@ -90,7 +90,7 @@ Wenn du dir noch unsicher bist, welcher Schein und welcher Geltungsbereich zu de
 
 ## Fazit
 
-Motor oder Segel ist mehr als eine Geschmacksfrage, sie entscheidet direkt darüber, wie viel Theorie du lernst und welche praktischen Fertigkeiten du nachweisen musst. Beim SBF Binnen bedeutet der Geltungsbereich Segeln zusätzliche 47 Fragen und eine eigene praktische Prüfung, beim SBF See ist die Trennung dagegen theoretisch nicht vorgesehen, während die praktische Segelerfahrung trotzdem gezielt geübt werden sollte. Überlege dir vor der Anmeldung ehrlich, wie du künftig fahren willst, das spart Lernzeit und unnötige Zusatzprüfungen. Mit der [Bootsführerschein-App von Boatpass](/) kannst du den kompletten offiziellen ELWIS-Fragenkatalog lernen, inklusive der Segelfragen, und gezielt im Prüfungsmodus üben, egal für welchen Geltungsbereich du dich entscheidest.
+Motor oder Segel ist mehr als eine Geschmacksfrage, sie entscheidet direkt darüber, wie viel Theorie du lernst und welche praktischen Fertigkeiten du nachweisen musst. Beim SBF Binnen bedeutet der Geltungsbereich Segeln zusätzliche 47 Fragen und eine eigene praktische Prüfung, beim SBF See ist die Trennung dagegen theoretisch nicht vorgesehen, während die praktische Segelerfahrung trotzdem gezielt geübt werden sollte. Überlege dir vor der Anmeldung ehrlich, wie du künftig fahren willst, das spart Lernzeit und unnötige Zusatzprüfungen. Mit der [Bootsführerschein-App von BoatPass](/) kannst du den kompletten offiziellen ELWIS-Fragenkatalog lernen, inklusive der Segelfragen, und gezielt im Prüfungsmodus üben, egal für welchen Geltungsbereich du dich entscheidest.
 
 ## Quellen
 

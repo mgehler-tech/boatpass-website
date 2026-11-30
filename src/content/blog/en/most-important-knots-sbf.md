@@ -1,5 +1,5 @@
 ---
-title: "The Most Important Knots for the German Boating License – Step by Step"
+title: "The Most Important Knots for the German Boating Licence – Step by Step"
 seoTitle: "The Most Important Knots for the SBF"
 description: "Which knots you must master for the SBF practical exam, what each one is used for and how to practice them. All exam-relevant knots explained."
 date: 2026-05-21
@@ -187,7 +187,7 @@ Five minutes a day beats one long session before the exam. Knots are pure practi
 
 ## Conclusion
 
-For the [SBF See](/en/sbf-coastal/) practical you must reliably tie at least six of the seven knots asked from the list of nine and explain their purpose – the bowline, the round turn with two half hitches, and cleating a line are among the most important. With a piece of rope and a few minutes a day you'll have them down quickly. While you practice the hands-on part, you can train the theory in parallel in the Boatpass app with the official ELWIS question catalog – so you're ready for both parts of the exam.
+For the [SBF See](/en/sbf-coastal/) practical you must reliably tie at least six of the seven knots asked from the list of nine and explain their purpose – the bowline, the round turn with two half hitches, and cleating a line are among the most important. With a piece of rope and a few minutes a day you'll have them down quickly. While you practice the hands-on part, you can train the theory in parallel in the BoatPass app with the official ELWIS question catalogue – so you're ready for both parts of the exam.
 
 ## Sources
 

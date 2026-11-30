@@ -105,7 +105,7 @@ Die [Kennzeichen und Signale an Brücken und Schleusen](/sbf-binnen-pruefungsfra
 
 ## Fazit
 
-Durchfahrtshöhen an Brücken sind kein starrer Wert, sondern immer eine Momentaufnahme, die vom aktuellen Wasserstand abhängt. Wer den Unterschied zwischen Bezugswasserstand und tatsächlichem Pegel kennt, Höhentafeln und Lichtzeichen richtig liest und die eigene Bootshöhe genau kennt, vermeidet böse Überraschungen unter der Brücke. In der [Boatpass-App](/sbf-binnen-pruefungsfragen/) kannst du dein Wissen zu Streckenkennzeichen und Signalen aus dem offiziellen Fragenkatalog gezielt trainieren und dich so optimal auf die SBF-Binnen-Prüfung vorbereiten.
+Durchfahrtshöhen an Brücken sind kein starrer Wert, sondern immer eine Momentaufnahme, die vom aktuellen Wasserstand abhängt. Wer den Unterschied zwischen Bezugswasserstand und tatsächlichem Pegel kennt, Höhentafeln und Lichtzeichen richtig liest und die eigene Bootshöhe genau kennt, vermeidet böse Überraschungen unter der Brücke. In der [BoatPass-App](/sbf-binnen-pruefungsfragen/) kannst du dein Wissen zu Streckenkennzeichen und Signalen aus dem offiziellen Fragenkatalog gezielt trainieren und dich so optimal auf die SBF-Binnen-Prüfung vorbereiten.
 
 ## Quellen
 

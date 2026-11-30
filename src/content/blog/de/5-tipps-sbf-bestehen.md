@@ -53,7 +53,7 @@ Die meisten Kandidaten lernen die Fragen – aber üben nie unter echten Bedingu
 
 Wer das nicht kennt, kann nervös werden und Flüchtigkeitsfehler machen – auch bei Fragen, die er eigentlich sicher beherrscht.
 
-**Was funktioniert:** Absolviere mindestens **3–5 vollständige Probeprüfungen** unter realen Bedingungen – ohne Pausen, ohne Nachschlagen. Der Prüfungsmodus der Boatpass-App simuliert genau diese Situation: 30 Fragen, 45 Minuten, Feedback erst am Ende. Zusätzlich kannst du die [amtlichen Fragebögen für den SBF Binnen online üben](/sbf-binnen-pruefungsfragen/fragebogen/).
+**Was funktioniert:** Absolviere mindestens **3–5 vollständige Probeprüfungen** unter realen Bedingungen – ohne Pausen, ohne Nachschlagen. Der Prüfungsmodus der BoatPass-App simuliert genau diese Situation: 30 Fragen, 45 Minuten, Feedback erst am Ende. Zusätzlich kannst du die [amtlichen Fragebögen für den SBF Binnen online üben](/sbf-binnen-pruefungsfragen/fragebogen/).
 
 ## Tipp 3: Trainiere gezielt deine Schwächen, nicht deine Stärken
 
@@ -65,7 +65,7 @@ Die Kategorien, die bei SBF-Kandidaten am häufigsten Probleme machen:
 - **Schallzeichen** – ein kurzer Ton bedeutet "ich weiche nach Steuerbord aus", zwei kurze Töne bedeuten "ich weiche nach Backbord aus". In der Prüfung kommen Varianten, die täuschend ähnlich wirken.
 - **[Ausweich- und Vorfahrtsregeln](/blog/ausweichregeln-vorfahrt-wasser/)** – wer muss ausweichen? Segelboote vor Motorbooten? Das stimmt nur teilweise – ein Motorboot, das einen engen Kanal durchfährt, hat andere Rechte als eines auf offener See.
 
-**Was funktioniert:** Nutze ein System, das dir zeigt, welche Fragen du wiederholt falsch beantwortest, und bringe dir diese gezielt erneut. Das Fehlertraining in der Boatpass-App macht genau das automatisch.
+**Was funktioniert:** Nutze ein System, das dir zeigt, welche Fragen du wiederholt falsch beantwortest, und bringe dir diese gezielt erneut. Das Fehlertraining in der BoatPass-App macht genau das automatisch.
 
 ## Tipp 4: Lerne täglich statt in Blöcken
 
@@ -79,7 +79,7 @@ Ein realistischer Zeitplan für den SBF Binnen:
 | Normaler Lerner | 30 Min | 4–5 Wochen |
 | Gelegenheitslerner | 20 Min | 6–8 Wochen |
 
-**Tipp:** Nutze die täglichen 15-Fragen der Boatpass-App als Aufwärmung – auch wenn du nur 10 Minuten Zeit hast. Regelmäßigkeit schlägt Intensität.
+**Tipp:** Nutze die täglichen 15-Fragen der BoatPass-App als Aufwärmung – auch wenn du nur 10 Minuten Zeit hast. Regelmäßigkeit schlägt Intensität.
 
 ## Tipp 5: Buche den Prüfungstermin früh – bevor du bereit bist
 
@@ -94,7 +94,7 @@ Die Prüfungsgebühr beim DMYV liegt für den SBF Binnen aktuell bei ca. **131 �
 
 ## Fazit
 
-Mit dem richtigen Prüfungsverständnis, regelmäßigem Lernen und gezieltem Schwächentraining ist der [SBF Binnen](/sbf-binnen/) gut zu schaffen – auch ohne Vorwissen. Starte kostenlos mit der Boatpass-App: 15 Fragen täglich, offizieller ELWIS-Fragenkatalog, Fehlertraining inklusive.
+Mit dem richtigen Prüfungsverständnis, regelmäßigem Lernen und gezieltem Schwächentraining ist der [SBF Binnen](/sbf-binnen/) gut zu schaffen – auch ohne Vorwissen. Starte kostenlos mit der BoatPass-App: 15 Fragen täglich, offizieller ELWIS-Fragenkatalog, Fehlertraining inklusive.
 
 ## Quellen
 

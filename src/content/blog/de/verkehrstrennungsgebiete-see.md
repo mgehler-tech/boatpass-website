@@ -67,7 +67,7 @@ Beachte: Das Queren im rechten Winkel entbindet dich nicht von den übrigen [Aus
 
 Verkehrstrennungsgebiete ordnen den Verkehr großer Schiffe und sind für Sportbootfahrer vor allem beim Queren relevant. Die Kernregeln aus **KVR Regel 10**: in Verkehrsrichtung fahren, die Trennzone freihalten, die Küstenverkehrszone nutzen, große Schiffe in der Einbahn nicht behindern und, wenn nötig, mit der **Kiellinie im rechten Winkel** zügig queren. Wer diese Punkte beherrscht und den Verkehr vorausschauend beobachtet, bewegt sich auch in stark befahrenen Revieren sicher.
 
-Die **Boatpass-App** hilft dir, KVR Regel 10 und die übrigen Verkehrsregeln auf See sicher zu lernen, mit den offiziellen Prüfungsfragen, realistischem Prüfungsmodus und gezieltem Fehlertraining, damit du in der Prüfung und auf dem Wasser richtig reagierst.
+Die **BoatPass-App** hilft dir, KVR Regel 10 und die übrigen Verkehrsregeln auf See sicher zu lernen, mit den offiziellen Prüfungsfragen, realistischem Prüfungsmodus und gezieltem Fehlertraining, damit du in der Prüfung und auf dem Wasser richtig reagierst.
 
 ## Quellen
 

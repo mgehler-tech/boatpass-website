@@ -88,7 +88,7 @@ Wer diese Gewohnheiten früh verinnerlicht, profitiert vom Komfort der modernen 
 
 GPS, Kartenplotter, AIS und Funkgerät haben die Navigation auf dem Wasser spürbar komfortabler und in vielen Situationen sicherer gemacht. Sie ersetzen aber nicht das Grundwissen, das du für den SBF See lernst: Wer Kurs, Distanz und Position mit Karte und Kompass sicher bestimmen kann, nutzt moderne Elektronik als sinnvolle Ergänzung und ist gleichzeitig für den Fall gewappnet, dass die Technik einmal ausfällt. Für den Betrieb eines Funkgeräts kommt zusätzlich das passende Sprechfunkzeugnis ins Spiel, das unabhängig vom Sportbootführerschein erworben werden muss.
 
-Die **Boatpass-App** hilft dir, die navigatorischen Grundlagen für den SBF See sicher zu verinnerlichen, mit dem vollständigen amtlichen ELWIS-Fragenkatalog und realistischer Prüfungssimulation, damit du auch ohne Kartenplotter jederzeit weißt, wo du stehst.
+Die **BoatPass-App** hilft dir, die navigatorischen Grundlagen für den SBF See sicher zu verinnerlichen, mit dem vollständigen amtlichen ELWIS-Fragenkatalog und realistischer Prüfungssimulation, damit du auch ohne Kartenplotter jederzeit weißt, wo du stehst.
 
 ## Quellen
 

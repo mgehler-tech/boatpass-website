@@ -99,7 +99,7 @@ Zum Abfragen eignen sich anschließend die [Wetter-Prüfungsfragen zum SBF See](
 
 ## Fazit
 
-Wetterkunde wirkt umfangreich, lässt sich aber auf wenige Kernpunkte reduzieren: die Beaufort-Skala mit ihren Wirkungen und Warnschwellen, der Unterschied zwischen Hoch und Tief, das barische Windgesetz und die thermischen Land-/Seewinde. Wer diese Bausteine versteht, beantwortet die Prüfungsfragen sicher. In der Boatpass-App kannst du die Wetterfragen gezielt mit dem offiziellen ELWIS-Fragenkatalog üben – inklusive der typischen Beaufort-Tabellen.
+Wetterkunde wirkt umfangreich, lässt sich aber auf wenige Kernpunkte reduzieren: die Beaufort-Skala mit ihren Wirkungen und Warnschwellen, der Unterschied zwischen Hoch und Tief, das barische Windgesetz und die thermischen Land-/Seewinde. Wer diese Bausteine versteht, beantwortet die Prüfungsfragen sicher. In der BoatPass-App kannst du die Wetterfragen gezielt mit dem offiziellen ELWIS-Fragenkatalog üben – inklusive der typischen Beaufort-Tabellen.
 
 ## Quellen
 

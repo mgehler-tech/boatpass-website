@@ -11,7 +11,7 @@
 import Icon from '../Icon.astro';
 import SectionHead from './SectionHead.astro';
 import { REVIEWS_DE, formatReviewDate, type Review, type ReviewStore } from '../../data/reviews';
-import { getBoatpassRating, getBoatpassIosRating, displayRating, type AppRating } from '../../data/apps';
+import { getBoatPassRating, getBoatPassIosRating, displayRating, type AppRating } from '../../data/apps';
 import { PLAY_STORE_URL, appStoreUrl } from '../../data/stores';
 import { useTranslations } from '../../i18n/index';
 
@@ -20,8 +20,8 @@ const h = t.home;
 
 // App Store zuerst, wie im Footer.
 const scores = [
-  { store: 'ios' as const, rating: getBoatpassIosRating(), label: h.ratingSourceIos },
-  { store: 'play' as const, rating: getBoatpassRating(), label: h.ratingSourcePlay },
+  { store: 'ios' as const, rating: getBoatPassIosRating(), label: h.ratingSourceIos },
+  { store: 'play' as const, rating: getBoatPassRating(), label: h.ratingSourcePlay },
 ].filter((s): s is { store: ReviewStore; rating: AppRating; label: string } => s.rating !== null);
 const fmt = (n: number) => displayRating(n, 'de');
 

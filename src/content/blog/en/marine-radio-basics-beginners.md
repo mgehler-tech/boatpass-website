@@ -16,11 +16,11 @@ faq:
     answer: "DSC stands for Digital Selective Calling. A DSC distress alert is sent at the push of a button over channel 70 and automatically transmits your identity (MMSI) and, if GPS is connected, your position. It is the digital precursor to the voice link."
   - question: "What do MAYDAY, PAN PAN, and SECURITE mean?"
     answer: "They are the three levels of urgency in voice radio: MAYDAY for a distress with danger to life or vessel, PAN PAN for an urgency message without immediate danger to life, and SECURITE for safety messages such as weather or navigation warnings."
-  - question: "Do I need a radio license to transmit?"
+  - question: "Do I need a radio licence to transmit?"
     answer: "Yes. For marine radio you usually need the SRC, and for inland radio the UBI. In a genuine emergency, however, anyone on board may use the radio to call for help, even without a certificate."
 ---
 
-A VHF radio is your most important tool on the water for calling help quickly in an emergency and for communicating with other vessels, locks, and harbors. For beginners, marine radio often feels confusing: many channels, abbreviations like DSC and MMSI, plus fixed procedures for distress calls. This article explains the key basics so you understand how radio works on board and what really matters.
+A VHF radio is your most important tool on the water for calling help quickly in an emergency and for communicating with other vessels, locks, and harbours. For beginners, marine radio often feels confusing: many channels, abbreviations like DSC and MMSI, plus fixed procedures for distress calls. This article explains the key basics so you understand how radio works on board and what really matters.
 
 ## Why a Radio on Board Matters So Much
 
@@ -30,7 +30,7 @@ It is worth knowing that VHF works **line of sight**, meaning roughly as far as 
 
 ## Marine Radio and Inland Radio: Two Separate Worlds
 
-Before we get to channels, a fundamental distinction: **marine (sea) radio** and **inland waterway radio** are two separate radio services with their own rules, channels, and certificates. For marine radio you usually need the [SRC](/en/src/), for inland radio the [UBI](/en/ubi/). Both are independent qualifications, separate from the Sportbootführerschein (the German recreational boating license). Which certificate suits your area is covered in detail in our article [UBI or SRC](/en/blog/ubi-vs-src-radio-license/).
+Before we get to channels, a fundamental distinction: **marine (sea) radio** and **inland waterway radio** are two separate radio services with their own rules, channels, and certificates. For marine radio you usually need the [SRC](/en/src/), for inland radio the [UBI](/en/ubi/). Both are independent qualifications, separate from the Sportbootführerschein (the German recreational boating licence). Which certificate suits your area is covered in detail in our article [UBI or SRC](/en/blog/ubi-vs-src-radio-license/).
 
 This post focuses on the basics of **marine VHF**, because that is where DSC and the internationally standardized distress procedures matter most. Much of it will also help you make sense of inland radio.
 
@@ -41,7 +41,7 @@ Marine VHF is divided into **channels**, each serving fixed purposes. For a star
 - **Channel 16** (156.800 MHz): the international **calling and distress channel**. You use it to make first contact and to transmit distress, urgency, and safety messages by voice. Channel 16 is not a chat channel: after first contact, you switch to a working channel for the actual conversation.
 - **Channel 70**: the channel for **DSC**, Digital Selective Calling. It carries the digital distress alert and digital calls. You **do not talk** on channel 70; it only transmits digital data.
 
-On top of that come **working channels** for ship-to-ship conversations, **area and harbor channels** for communicating with locks, bridges, and harbor masters, and channels for coast radio stations. Which channels apply in your area is listed in the official documents and area information. The exact channel allocation is part of radio training and the respective question catalog.
+On top of that come **working channels** for ship-to-ship conversations, **area and harbour channels** for communicating with locks, bridges, and harbour masters, and channels for coast radio stations. Which channels apply in your area is listed in the official documents and area information. The exact channel allocation is part of radio training and the respective question catalogue.
 
 ## DSC: The Digital Distress Call at the Push of a Button
 
@@ -81,11 +81,11 @@ Radio is a shared medium: only one station can transmit on a channel at a time. 
 
 Marine radio is not rocket science once you know the basics: **channel 16** is the calling and distress channel, **channel 70** carries the digital DSC alert, and **MAYDAY, PAN PAN, and SECURITE** mark the three levels of urgency. DSC makes the distress call fast and precise, but does not replace the voice distress call on channel 16. Once you understand these building blocks, you can use the radio confidently day to day and respond correctly in an emergency. For regular operation you need the right certificate, but in a genuine emergency all that counts is that help arrives.
 
-The **Boatpass app** helps you [prepare for the SRC and UBI](/en/radio-certificate-app/) with the complete official question catalogs, a realistic exam mode, and targeted mistake training, so that you have channels, DSC, and the distress procedures down cold before you pick up the microphone yourself.
+The **BoatPass app** helps you [prepare for the SRC and UBI](/en/radio-certificate-app/) with the complete official question catalogues, a realistic exam mode, and targeted mistake training, so that you have channels, DSC, and the distress procedures down cold before you pick up the microphone yourself.
 
 ## Sources
 
-- [SRC question catalog (ELWIS, PDF, German)](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Fragenkatalog-SRC-2018.pdf?__blob=publicationFile&v=3) – channel 16 (156.8 MHz) as calling and distress channel, channel 70 for DSC, nine-digit MMSI, and MAYDAY, PAN PAN and SECURITE
+- [SRC question catalogue (ELWIS, PDF, German)](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Fragenkatalog-SRC-2018.pdf?__blob=publicationFile&v=3) – channel 16 (156.8 MHz) as calling and distress channel, channel 70 for DSC, nine-digit MMSI, and MAYDAY, PAN PAN and SECURITE
 - [Federal Network Agency (Bundesnetzagentur) – maritime and inland waterway radio](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/SpezielleAnwendungen/Seefunk/start.html) – MMSI, call sign and ATIS number must be individually assigned before use
 - [ELWIS – radio certificates](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Sprechfunkzeugnisse-node.html) and [DSV licence portal: SRC](https://www.sportbootfuehrerscheine.org/fuehrerscheine-funk/src-short-range-certificate/) – SRC for marine radio, UBI for inland waterway radio; DSC distress alert, distress message and English component in the SRC exam
 - [Section 145 of the German Criminal Code (StGB)](https://www.gesetze-im-internet.de/stgb/__145.html) – misuse of distress calls and distress signals is a criminal offense

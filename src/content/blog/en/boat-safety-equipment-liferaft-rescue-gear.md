@@ -14,10 +14,10 @@ faq:
   - question: "Do I need a liferaft on a recreational boat?"
     answer: "On inland waters and on day trips close to shore, a liferaft is usually not carried. For trips further offshore or across open sea areas, however, it is an important piece of rescue equipment. What matters is the area, the distance from the coast, the water temperature and how quickly help can reach you."
   - question: "How often does a liferaft need servicing?"
-    answer: "A liferaft must be inspected and repacked by an approved service station as specified by the manufacturer, and at least every two years. This is also the answer the official SBF question catalog gives for inflatable life-saving equipment. The date of the next service is usually shown on the container or in the service record."
+    answer: "A liferaft must be inspected and repacked by an approved service station as specified by the manufacturer, and at least every two years. This is also the answer the official SBF question catalogue gives for inflatable life-saving equipment. The date of the next service is usually shown on the container or in the service record."
 ---
 
-Having life jackets on board is a given for most boaters. But what else belongs on a recreational boat so that you are not empty-handed in an emergency? This article gives you an overview of the most important **rescue equipment** and other **safety gear**, from lifebuoy and fire extinguisher to the **liferaft**, and shows you how to choose it to suit your boat and your waters. It is written with the German boating license, the **Sportbootführerschein (SBF)**, in mind.
+Having life jackets on board is a given for most boaters. But what else belongs on a recreational boat so that you are not empty-handed in an emergency? This article gives you an overview of the most important **rescue equipment** and other **safety gear**, from lifebuoy and fire extinguisher to the **liferaft**, and shows you how to choose it to suit your boat and your waters. It is written with the German boating licence, the **Sportbootführerschein (SBF)**, in mind.
 
 ## What is mandatory and what makes sense?
 
@@ -27,8 +27,8 @@ Four situations deserve a separate look:
 
 - **Rental boats:** For boats rented out on German inland waters, the rental company has its own obligations. The equipment listed in the boat certificate must be on board and ready for use. Still check it yourself at handover, as described in the article on the [boat handover check](/en/blog/boat-handover-check-charter-or-own-boat/).
 - **Boating abroad:** Many countries require a specific minimum set of equipment for recreational boats, often depending on the distance from the coast. Check with the authorities of the host country before your trip. The article [Is the SBF valid abroad?](/en/blog/sbf-valid-abroad/) is a good starting point.
-- **Lake Constance (Bodensee):** The Lake Constance shipping regulations set their own minimum equipment requirements, for example for rescue devices. Check with the responsible authority before you go. More about this area in the article on the [Lake Constance boat license](/en/blog/lake-constance-boat-license/).
-- **The exam:** The official SBF question catalog includes [questions on rescue equipment, fire on board and distress signals](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/). So what you learn here helps you on the water and in the exam.
+- **Lake Constance (Bodensee):** The Lake Constance shipping regulations set their own minimum equipment requirements, for example for rescue devices. Check with the responsible authority before you go. More about this area in the article on the [Lake Constance boat licence](/en/blog/lake-constance-boat-license/).
+- **The exam:** The official SBF question catalogue includes [questions on rescue equipment, fire on board and distress signals](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/). So what you learn here helps you on the water and in the exam.
 
 The overview below is therefore not based on a mandatory list but on one question: **what do you need to handle typical emergencies?** These include someone falling overboard, fire, water ingress, engine failure and, in the worst case, abandoning the boat.
 
@@ -47,7 +47,7 @@ If someone falls overboard, something buoyant has to go into the water quickly. 
 - **Rescue light:** A light on the rescue device makes the person easier to find at dusk and at night.
 - **Danbuoy:** At sea, a buoy with a pole and flag helps you keep the position of the accident in sight.
 
-Practice matters as much as equipment. How the maneuver itself works is covered in the article on the [man overboard maneuver](/en/blog/man-overboard-maneuver/). Before every trip, agree who throws the lifebuoy and who keeps their eyes on the person in the water.
+Practice matters as much as equipment. How the manoeuvre itself works is covered in the article on the [man overboard manoeuvre](/en/blog/man-overboard-maneuver/). Before every trip, agree who throws the lifebuoy and who keeps their eyes on the person in the water.
 
 ### Recovery: how does the person get back on board?
 
@@ -69,7 +69,7 @@ On inland waters and on day trips within sight of the coast, a liferaft is unusu
 
 - **Capacity:** The liferaft must be approved for the number of people on board.
 - **Standard and intended use:** Liferafts for recreational boats are available built to the **ISO 9650** series of standards, with different versions for coastal and offshore use. Choose a version that matches your sailing area.
-- **Servicing:** A liferaft must be inspected and repacked by an approved service station **as specified by the manufacturer, and at least every two years**. According to the official question catalog, this applies to all inflatable life-saving equipment, including automatic life jackets. You will usually find the date on the container. An overdue liferaft is a risk you should not rely on.
+- **Servicing:** A liferaft must be inspected and repacked by an approved service station **as specified by the manufacturer, and at least every two years**. According to the official question catalogue, this applies to all inflatable life-saving equipment, including automatic life jackets. You will usually find the date on the container. An overdue liferaft is a risk you should not rely on.
 - **Stowage:** The raft must be quick to reach and easy to get into the water. Containers on deck are often fitted with a **hydrostatic release unit**, which frees the raft if the boat sinks.
 - **Painter:** The painter (firing line) must be attached to the boat before you throw the raft, or it will drift away.
 
@@ -148,4 +148,4 @@ A short **safety briefing** before casting off is part of this, especially with 
 
 Safety equipment is not a checklist to tick off but an answer to the question of which emergencies can happen on your boat and in your waters. Life jackets, a lifebuoy within reach, a fire extinguisher, a way to remove water and an anchor form the basis almost everywhere. The further you get from the shore and from help, the more you add radio, distress signals, a radar reflector and finally a liferaft. Maintenance, practice and a short crew briefing matter just as much as buying the gear.
 
-If you are currently studying for the [SBF Coastal](/en/sbf-coastal/) or the [SBF Inland](/en/sbf-inland/) license, you can practice the questions on rescue equipment, fire on board and distress signals with the Boatpass app. It contains the official ELWIS question catalog and an exam mode that lets you rehearse the real exam situation.
+If you are currently studying for the [SBF Coastal](/en/sbf-coastal/) or the [SBF Inland](/en/sbf-inland/) licence, you can practice the questions on rescue equipment, fire on board and distress signals with the BoatPass app. It contains the official ELWIS question catalogue and an exam mode that lets you rehearse the real exam situation.

@@ -216,7 +216,7 @@
 .pg-note { margin: 0; font-size: 15px; line-height: 1.65; color: var(--h-muted); }
 .pg-note--sm { margin: -4px 0 20px; font-size: 14px; }
 .pg-inline-link { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
-.pg-card-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.pg-card-link { display: inline-block; margin-block: -10px; padding-block: 10px; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .pg-link--spaced { margin-top: 18px; }
 
 /* ── Antwort-Kasten („Auf den Punkt") ───────────────────────────────── */
@@ -279,7 +279,7 @@
 }
 .pg-kpi--accent { color: var(--h-blue-ink); }
 
-/* ── Zeilenlisten (Kategorien, So hilft Boatpass, Praxis-Brücke) ─────── */
+/* ── Zeilenlisten (Kategorien, So hilft BoatPass, Praxis-Brücke) ─────── */
 .pg-rows { display: flex; flex-direction: column; }
 .pg-row {
   display: flex;

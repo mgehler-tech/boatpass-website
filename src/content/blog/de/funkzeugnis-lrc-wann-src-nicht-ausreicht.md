@@ -118,7 +118,7 @@ Ein ehrlicher Blick auf die eigenen Pläne spart Zeit und Geld. Und wenn die Zie
 
 Das **SRC** genügt für den UKW-Funk im Küstenbereich und damit für die meisten Wassersportler in Deutschland. Das **LRC** wird relevant, sobald du außerhalb der UKW-Reichweite funken willst, mit Grenzwelle, Kurzwelle oder Satellit, etwa auf Langfahrt, Atlantiküberquerung oder Weltumseglung. Es schließt das SRC ein, deckt alle Seegebiete A1 bis A4 ab und bleibt zeitlich unbegrenzt gültig. Die Prüfung besteht aus Theorie, Englisch und einem praktischen Teil an den GMDSS-Geräten.
 
-Die **Boatpass-App** unterstützt dich mit dem amtlichen Fragenkatalog, einem Prüfungsmodus und gezieltem Fehlertraining dabei, dich sicher auf die Funkzeugnisse vorzubereiten. Das LRC-Lernmodul findest du hier: [LRC lernen in der App](/lrc/).
+Die **BoatPass-App** unterstützt dich mit dem amtlichen Fragenkatalog, einem Prüfungsmodus und gezieltem Fehlertraining dabei, dich sicher auf die Funkzeugnisse vorzubereiten. Das LRC-Lernmodul findest du hier: [LRC lernen in der App](/lrc/).
 
 ## Quellen
 

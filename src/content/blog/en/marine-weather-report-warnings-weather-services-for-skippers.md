@@ -81,7 +81,7 @@ Not every trip happens at sea, plenty of recreational skippers are out on inland
 - **Red:** severe weather warning, the forecast development is already dangerous.
 - **Violet:** warning of extreme severe weather with substantial risk to life and limb.
 
-You can find these warnings on the DWD's online warning map and in the **DWD WarnWetter app**. Many people also use the **NINA warning app** from Germany's Federal Office of Civil Protection and Disaster Assistance, which pushes weather warnings as notifications, useful for times when you're not actively checking your phone. The same basic rule applies for planning a trip on an inland lake or river as at sea: from Orange onward you should critically reconsider the trip, and at Red or Violet the boat belongs in a safe harbor rather than on the water.
+You can find these warnings on the DWD's online warning map and in the **DWD WarnWetter app**. Many people also use the **NINA warning app** from Germany's Federal Office of Civil Protection and Disaster Assistance, which pushes weather warnings as notifications, useful for times when you're not actively checking your phone. The same basic rule applies for planning a trip on an inland lake or river as at sea: from Orange onward you should critically reconsider the trip, and at Red or Violet the boat belongs in a safe harbour rather than on the water.
 
 ## Weather Apps as a Practical Addition
 
@@ -116,7 +116,7 @@ Weather information isn't an end in itself, it's the basis for concrete decision
 
 ## How This Comes Up in the Exam
 
-In the theory part of the [SBF See](/en/sbf-coastal/) exam, weather is tested as its own topic block, usually with questions on the Beaufort scale, warning levels, and basic weather signs. The concrete sources, such as NAVTEX or VHF weather broadcasts, are also important practical knowledge covered in the [official ELWIS question catalog](/en/sbf-coastal-exam-questions/). With the Boatpass app, you can practice these questions specifically and get immediate feedback on where gaps remain. For an overview of the weather questions with answers and explanations, see the [SBF Coastal exam questions on weather and weather reports](/en/sbf-coastal-exam-questions/weather/).
+In the theory part of the [SBF See](/en/sbf-coastal/) exam, weather is tested as its own topic block, usually with questions on the Beaufort scale, warning levels, and basic weather signs. The concrete sources, such as NAVTEX or VHF weather broadcasts, are also important practical knowledge covered in the [official ELWIS question catalogue](/en/sbf-coastal-exam-questions/). With the BoatPass app, you can practice these questions specifically and get immediate feedback on where gaps remain. For an overview of the weather questions with answers and explanations, see the [SBF Coastal exam questions on weather and weather reports](/en/sbf-coastal-exam-questions/weather/).
 
 ## Conclusion
 
@@ -127,4 +127,4 @@ The DWD's marine weather report is the central official source for wind and gale
 - [Deutscher Wetterdienst – marine weather for the North Sea and Baltic (German)](https://www.dwd.de/DE/fachnutzer/schifffahrt/seewetter/nordostsee/_node.html) – marine weather reports several times a day, 5-day medium-range report once a day
 - [Deutscher Wetterdienst – NAVTEX (German)](https://www.dwd.de/DE/fachnutzer/schifffahrt/funkausstrahlung/navtex/_node.html) – broadcast times on 490 kHz (identifier L, German) and 518 kHz (English)
 - [Deutscher Wetterdienst – warning levels and color scale (German)](https://www.dwd.de/DE/wetter/warnungen_aktuell/kriterien/warnstufen.html) – four warning levels from yellow to purple
-- [ELWIS – SBF See question catalog, specific questions (German)](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – strong-wind warning for force 6 and 7, gale warning from force 8 (questions 267 and 268)
+- [ELWIS – SBF See question catalogue, specific questions (German)](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – strong-wind warning for force 6 and 7, gale warning from force 8 (questions 267 and 268)

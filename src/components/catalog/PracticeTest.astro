@@ -6,7 +6,7 @@
 // /catalog-data/<katalog>-<sprache>.json; Erklärungen gibt es dort nicht,
 // jede falsche Antwort verlinkt die Frage auf ihrer Themenseite.
 import StoreCta from '../home/StoreCta.astro';
-import { CATALOGS, type Lang } from '../../data/catalog';
+import type { Lang } from '../../data/catalog';
 
 interface Props {
   lang: Lang;
@@ -64,9 +64,6 @@ const strings = {
   wrong: de ? 'Falsch' : 'Wrong',
   open: de ? 'Nicht beantwortet' : 'Not answered',
   more: de ? 'Frage mit Erklärung ansehen' : 'See question with explanation',
-  // Beschreibender Alt-Text mit amtlichem Prüfungsnamen (SBF Binnen/See) statt nur
-  // „Abbildung zu Frage 5" – gibt Screenreadern und Suchmaschinen den Katalog-Kontext.
-  figure: de ? `${CATALOGS[catalog].name.de} Prüfungsfrage {n} – Abbildung` : `${CATALOGS[catalog].name.en} exam question {n} – figure`,
   error: de ? 'Die Fragen konnten nicht geladen werden. Bitte lade die Seite neu.' : 'The questions could not be loaded. Please reload the page.',
   firstWrong: de ? 'Zur ersten falschen Antwort' : 'Go to the first wrong answer',
 };
@@ -163,8 +160,8 @@ const maxMinutes = { plain: 45, segel: 60 };
         <p class="cq-app-title">{de ? 'Weiter in der App' : 'Continue in the app'}</p>
         <p class="cq-app-text">
           {de
-            ? `In der Boatpass-App übst du mit Prüfungssimulation unter Zeitdruck, Fehlertraining für genau die Fragen von eben und Merkhilfen zu jeder Frage${binnen ? '' : ', dazu alle 15 Navigationsaufgaben'}.`
-            : `In the Boatpass app you practise with a timed exam simulation, mistake training for exactly the questions you just missed and memory aids for every question${binnen ? '' : ', plus all 15 chartwork tasks'}.`}
+            ? `In der BoatPass-App übst du mit Prüfungssimulation unter Zeitdruck, Fehlertraining für genau die Fragen von eben und Merkhilfen zu jeder Frage${binnen ? '' : ', dazu alle 15 Navigationsaufgaben'}.`
+            : `In the BoatPass app you practise with a timed exam simulation, mistake training for exactly the questions you just missed and memory aids for every question${binnen ? '' : ', plus all 15 chartwork tasks'}.`}
         </p>
       </div>
       <StoreCta lang={lang} position="practice-result" label={de ? 'Kostenlos starten' : 'Start for free'} />
@@ -173,7 +170,7 @@ const maxMinutes = { plain: 45, segel: 60 };
 </section>
 
 <script>
-  type Q = { n: number; part: 'basis' | 'spec' | 'segeln'; q: string; a: string[]; img: { src: string; srcset: string; w: number; h: number }[]; url: string };
+  type Q = { n: number; part: 'basis' | 'spec' | 'segeln'; q: string; a: string[]; img: { src: string; srcset: string; w: number; h: number; alt: string }[]; url: string };
   type Data = { sheets: number[][]; segelSheets?: number[][]; questions: Q[] };
   type Strings = Record<string, string>;
 
@@ -302,7 +299,7 @@ const maxMinutes = { plain: 45, segel: 60 };
           for (const im of q.img) {
             const img = el('img');
             img.src = im.src; img.srcset = im.srcset; img.width = im.w; img.height = im.h;
-            img.alt = fill(s.figure, { n: q.n }); img.decoding = 'async';
+            img.alt = im.alt; img.decoding = 'async';
             figs.append(img);
           }
           fs.append(figs);

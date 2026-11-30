@@ -1,5 +1,5 @@
 /**
- * Echte Rezensionen zur Boatpass-App aus Google Play und dem App Store.
+ * Echte Rezensionen zur BoatPass-App aus Google Play und dem App Store.
  *
  * Regeln für diese Datei:
  *

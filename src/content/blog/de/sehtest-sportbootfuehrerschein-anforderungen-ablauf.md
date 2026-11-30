@@ -106,7 +106,7 @@ Bestehst du die theoretische oder praktische Prüfung im ersten Anlauf nicht, mu
 
 ## Sehvermögen und die SBF-Prüfung
 
-Der Sehtest selbst ist keine Prüfungsfrage im theoretischen Teil, er ist eine formale Zulassungsvoraussetzung. Trotzdem hängt gutes Sehvermögen eng mit dem Prüfungsstoff zusammen: Wer Lichter, Tonnen und Signale nicht zuverlässig unterscheiden kann, hat es auch bei den entsprechenden Fragen aus dem [ELWIS-Fragenkatalog](/sbf-see-pruefungsfragen/) schwerer, praktisches Wissen mit der eigenen Wahrnehmung zu verknüpfen. Mit der **Boatpass-App** kannst du die offiziellen Prüfungsfragen zu Lichterführung, Betonnung und Signalen im Prüfungsmodus üben und siehst direkt, wo du noch Wissenslücken hast, unabhängig vom Sehtest, aber mit demselben Ziel: sicher unterwegs zu sein.
+Der Sehtest selbst ist keine Prüfungsfrage im theoretischen Teil, er ist eine formale Zulassungsvoraussetzung. Trotzdem hängt gutes Sehvermögen eng mit dem Prüfungsstoff zusammen: Wer Lichter, Tonnen und Signale nicht zuverlässig unterscheiden kann, hat es auch bei den entsprechenden Fragen aus dem [ELWIS-Fragenkatalog](/sbf-see-pruefungsfragen/) schwerer, praktisches Wissen mit der eigenen Wahrnehmung zu verknüpfen. Mit der **BoatPass-App** kannst du die offiziellen Prüfungsfragen zu Lichterführung, Betonnung und Signalen im Prüfungsmodus üben und siehst direkt, wo du noch Wissenslücken hast, unabhängig vom Sehtest, aber mit demselben Ziel: sicher unterwegs zu sein.
 
 ## Fazit
 

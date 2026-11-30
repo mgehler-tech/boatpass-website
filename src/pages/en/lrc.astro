@@ -31,12 +31,12 @@ const courseSchema = {
   "@context": "https://schema.org",
   "@type": "Course",
   "name": "LRC Exam Preparation – Long Range Certificate",
-  "description": "Preparation for the Long Range Certificate (LRC) exam, the general operator's certificate for worldwide marine radio (VHF, MF/HF, satellite) – with the official ELWIS question catalog (76 questions), exam simulation and mistake training.",
+  "description": "Preparation for the Long Range Certificate (LRC) exam, the general operator's certificate for worldwide marine radio (VHF, MF/HF, satellite) – with the official ELWIS question catalogue (76 questions), exam simulation and mistake training.",
   "url": "https://boatpass.de/en/lrc/",
   "inLanguage": "en",
   "provider": {
     "@type": "Organization",
-    "name": "Boatpass",
+    "name": "BoatPass",
     "url": "https://boatpass.de",
   },
   "educationalLevel": "Advanced",
@@ -62,7 +62,7 @@ const courseSchema = {
 const faqs = [
   {
     q: 'How does the LRC exam work?',
-    a: 'In the theory you answer a paper with 14 LRC questions in 20 minutes – passed from 11 correct answers. Anyone who does not yet hold an SRC additionally works through the SRC paper with 24 questions. Added to that are an English dictation with translation and a practical part on the GMDSS equipment. Boatpass trains the official LRC question catalog with 76 questions.',
+    a: 'In the theory you answer a paper with 14 LRC questions in 20 minutes – passed from 11 correct answers. Anyone who does not yet hold an SRC additionally works through the SRC paper with 24 questions. Added to that are an English dictation with translation and a practical part on the GMDSS equipment. BoatPass trains the official LRC question catalogue with 76 questions.',
   },
   {
     q: 'What is the difference between LRC and SRC?',
@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: 'What does the LRC cost?',
-    a: 'The official exam fee for the LRC varies by association and federal state and is around €188–207. An optional preparation course costs an additional €300–500 but is not mandatory. These fees are independent of the Boatpass LRC learning module (one-time ' + priceText('lrc', 'en') + ').',
+    a: 'The official exam fee for the LRC varies by association and federal state and is around €188–207. An optional preparation course costs an additional €300–500 but is not mandatory. These fees are independent of the BoatPass LRC learning module (one-time ' + priceText('lrc', 'en') + ').',
   },
   {
     q: 'From what age can I take the LRC?',
@@ -117,7 +117,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 
 <BaseLayout
   title="LRC Study App – Learn the Long Range Certificate"
-  description={`Learn the LRC radio certificate: exam format, contents and costs. Boatpass LRC module, one-time payment from ${minPrice(['lrc'], 'en')} with exam simulation – start today.`}
+  description={`Learn the LRC radio certificate: exam format, contents and costs. BoatPass LRC module, one-time payment from ${minPrice(['lrc'], 'en')} with exam simulation – start today.`}
   lang="en"
   altUrl="https://boatpass.de/lrc/"
 >
@@ -135,7 +135,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     cta
   >
     Learn LRC –<br />General Operator's Certificate
-    <span slot="badge">Boatpass LRC module – now available · one-time&nbsp;<PlatformPrice product="lrc" lang="en" /></span>
+    <span slot="badge">BoatPass LRC module – now available · one-time&nbsp;<PlatformPrice product="lrc" lang="en" /></span>
     <PageStage slot="media" lang="en" photo="funk" screen="lrc" />
     <PageStrip
       slot="after"
@@ -158,7 +158,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <div class="pg-answer">
         <p class="pg-answer-label">In a nutshell</p>
         <p class="pg-answer-text">
-          The LRC (Long Range Certificate) is the highest marine radio certificate in recreational boating and is valid worldwide for VHF, MF/HF and satellite radio (all sea areas A1–A4). It builds on the SRC: in the theory you answer a paper of <strong>14 LRC questions in 20 minutes</strong> – passed <strong>from 11 correct answers</strong>. Anyone without an SRC additionally works through the SRC paper (24 questions). Added to that are an English dictation with translation and a practical part. Boatpass trains the official LRC question catalog (76 questions) with exam simulation and mistake training.
+          The LRC (Long Range Certificate) is the highest marine radio certificate in recreational boating and is valid worldwide for VHF, MF/HF and satellite radio (all sea areas A1–A4). It builds on the SRC: in the theory you answer a paper of <strong>14 LRC questions in 20 minutes</strong> – passed <strong>from 11 correct answers</strong>. Anyone without an SRC additionally works through the SRC paper (24 questions). Added to that are an English dictation with translation and a practical part. BoatPass trains the official LRC question catalogue (76 questions) with exam simulation and mistake training.
         </p>
       </div>
     </section>
@@ -174,12 +174,12 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </p>
     </section>
 
-    <!-- How Boatpass helps with the LRC: placed right after the intro because visitors first want to know whether the app has the real questions (design audit 2026-11-28) -->
+    <!-- How BoatPass helps with the LRC: placed right after the intro because visitors first want to know whether the app has the real questions (design audit 2026-11-28) -->
     <section class="pg-section">
-      <h2 class="pg-h2">How Boatpass helps with the LRC</h2>
+      <h2 class="pg-h2">How BoatPass helps with the LRC</h2>
       <div class="pg-rows">
         {([
-          { icon: 'book', title: 'Complete LRC question catalog', desc: 'All official LRC questions – including the SRC part and the LRC extension – always up to date.' },
+          { icon: 'book', title: 'Complete LRC question catalogue', desc: 'All official LRC questions – including the SRC part and the LRC extension – always up to date.' },
           { icon: 'target', title: 'Exam simulation', desc: 'Practice under real conditions: written theory exam with a passing threshold and time pressure.' },
           { icon: 'refresh', title: 'Mistake training', desc: 'Only practice your weak spots – no time lost on content you\'ve already learned.' },
           { icon: 'chart', title: 'Progress by category', desc: 'See which LRC topics you have a firm grasp of and where there are still gaps.' },
@@ -197,7 +197,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </div>
     </section>
 
-    <!-- Source transparency: official question catalog -->
+    <!-- Source transparency: official question catalogue -->
     <CatalogSources lang="en" only="lrc" />
 
     <!-- Who needs it -->
@@ -294,7 +294,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
       </div>
       <p class="pg-note pg-note--sm pg-note--after">
-        The exact exam fee varies by association and federal state (approx. €188–207). A preparation course is not required – you can also learn the theory independently with the official question catalog. These official fees are independent of the Boatpass LRC learning module (one-time {priceText('lrc', 'en')}).
+        The exact exam fee varies by association and federal state (approx. €188–207). A preparation course is not required – you can also learn the theory independently with the official question catalogue. These official fees are independent of the BoatPass LRC learning module (one-time {priceText('lrc', 'en')}).
       </p>
     </section>
 
@@ -302,10 +302,10 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Learn by category</h2>
       <p class="pg-p">
-        The LRC question catalog comprises {categories.reduce((s, c) => s + c.count, 0)} questions across {categories.length} topic areas – practice in a targeted way based on your weak spots.
+        The LRC question catalogue comprises {categories.reduce((s, c) => s + c.count, 0)} questions across {categories.length} topic areas – practice in a targeted way based on your weak spots.
       </p>
       <p class="pg-note pg-note--sm">
-        Source: official question catalog on <a href="https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Sprechfunkzeugnisse-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
+        Source: official question catalogue on <a href="https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Sprechfunkzeugnisse-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
       </p>
       <div class="pg-rows">
         {categories.map(c => (
@@ -323,18 +323,18 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </div>
     </section>
 
-    <!-- Boatpass LRC module available -->
+    <!-- BoatPass LRC module available -->
     <section class="pg-section">
       <div class="pg-cta">
         <div class="pg-cta-text">
           <p class="pg-eyebrow">Now available</p>
-          <h2 class="pg-h2">Boatpass LRC module</h2>
-          <p class="pg-p">The LRC module for Boatpass is here – with the same learning concept as SBF Inland & Coastal: official question catalog, exam simulation and targeted mistake training. One-time <strong><PlatformPrice product="lrc" lang="en" /></strong>, no subscription.</p>
+          <h2 class="pg-h2">BoatPass LRC module</h2>
+          <p class="pg-p">The LRC module for BoatPass is here – with the same learning concept as SBF Inland & Coastal: official question catalogue, exam simulation and targeted mistake training. One-time <strong><PlatformPrice product="lrc" lang="en" /></strong>, no subscription.</p>
         </div>
         <div class="pg-cta-buy">
           <p class="pg-cta-price"><span class="h-num"><PlatformPrice product="lrc" lang="en" alt /></span> <span class="pg-cta-unit">one-time purchase</span></p>
           <a class="h-btn h-btn--sm" href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="page-module">
-            Unlock the LRC module in the app
+            Start for free
             <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
             <span class="sr-only h-off-desktop">(opens in new tab)</span>
           </a>
@@ -358,7 +358,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         <li><a href="/en/blog/ubi-vs-src-radio-license/">UBI or SRC – which radio certificate fits your boat?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/ubi/">UBI – VHF radio certificate inland<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/distress-signals-at-sea/">Distress signals at sea: what you need to know<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/sbf-coastal/">Learn SBF Coastal with Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/sbf-coastal/">Learn SBF Coastal with BoatPass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
       <PageLink lang="en" href="/en/blog/" class="pg-link--spaced">All articles in the guides</PageLink>
     </section>

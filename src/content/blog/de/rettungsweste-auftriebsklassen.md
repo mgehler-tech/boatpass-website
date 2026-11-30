@@ -146,7 +146,7 @@ Die vier Klassen nach EN ISO 12402 – 50N, 100N, 150N und 275N – sind klar na
 
 Genauso wichtig wie die richtige Klasse: die Weste tragen – und bei aufblasbaren Modellen regelmäßig warten.
 
-Wenn du dich auf die [SBF-Prüfung](/sbf-pruefung-ablauf/) vorbereitest – egal ob SBF Binnen oder SBF See –, hilft dir die **Boatpass-App** mit allen Fragen aus dem offiziellen ELWIS-Fragenkatalog – auch zu Sicherheitsausrüstung, Rettungsmitteln und Schiffsführerpflichten, im Prüfungsmodus trainierbar.
+Wenn du dich auf die [SBF-Prüfung](/sbf-pruefung-ablauf/) vorbereitest – egal ob SBF Binnen oder SBF See –, hilft dir die **BoatPass-App** mit allen Fragen aus dem offiziellen ELWIS-Fragenkatalog – auch zu Sicherheitsausrüstung, Rettungsmitteln und Schiffsführerpflichten, im Prüfungsmodus trainierbar.
 
 ## Quellen
 

@@ -28,7 +28,7 @@ Germany belongs to **IALA Region A**. This matters because the coloring of the l
 
 ## The Lateral System: Channel Boundaries
 
-Lateral sea marks mark the **sides of a channel**. The color tells you which side the mark is on – relative to the **direction "from seaward" (toward the harbor / upstream)**.
+Lateral sea marks mark the **sides of a channel**. The color tells you which side the mark is on – relative to the **direction "from seaward" (toward the harbour / upstream)**.
 
 ### Port Side: Red
 
@@ -109,10 +109,10 @@ The light color often matches the mark color: red port buoys show a red light, g
 
 ## Conclusion
 
-The sea-mark system looks confusing at first but follows clear rules: in the lateral system, when entering, red is to port and green to starboard; the cardinal system shows the safe passing side via its cone topmarks; and special marks are yellow. Once you understand the logic, there's hardly anything to memorize. In the Boatpass app you can train the [sea-mark and navigation questions](/en/sbf-coastal-exam-questions/fairways-and-navigation-marks/) specifically with the official ELWIS catalog – including the typical exam images.
+The sea-mark system looks confusing at first but follows clear rules: in the lateral system, when entering, red is to port and green to starboard; the cardinal system shows the safe passing side via its cone topmarks; and special marks are yellow. Once you understand the logic, there's hardly anything to memorize. In the BoatPass app you can train the [sea-mark and navigation questions](/en/sbf-coastal-exam-questions/fairways-and-navigation-marks/) specifically with the official ELWIS catalogue – including the typical exam images.
 
 ## Sources
 
 - [German Sea Waterways Regulations (SeeSchStrO), Annex I – navigation marks](https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html) – official description of lateral and cardinal marks, isolated danger, safe water and special marks, and light characteristics
 - [IALA Recommendation R1001 – The IALA Maritime Buoyage System](https://www.iala.int/product/r1001/) – the international buoyage system with Regions A and B
-- [ELWIS – SBF See question catalog, specific questions](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – official exam questions on channel sides, buoys and light characteristics
+- [ELWIS – SBF See question catalogue, specific questions](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – official exam questions on channel sides, buoys and light characteristics

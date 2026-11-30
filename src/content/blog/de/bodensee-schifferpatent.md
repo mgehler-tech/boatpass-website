@@ -129,7 +129,7 @@ Das Bodensee-Schifferpatent ist keine Bürokratie um des Bürokratie willen – 
 
 Der Mehraufwand hält sich in Grenzen: Wer den SBF bereits beherrscht, kennt die nautischen Grundlagen und muss nur die bodenseespezifischen Regeln dazulernen. Viele Bootsschulen am See bieten dafür kompakte Kurse an.
 
-Für die parallele Prüfungsvorbereitung – SBF-Theorie, Ausweichregeln, Seezeichen – empfiehlt sich die **Boatpass-App** mit dem offiziellen ELWIS-Fragenkatalog. So baust du dein Grundlagenwissen auf, bevor du dich in die bodenseespezifischen Inhalte vertiefst.
+Für die parallele Prüfungsvorbereitung – SBF-Theorie, Ausweichregeln, Seezeichen – empfiehlt sich die **BoatPass-App** mit dem offiziellen ELWIS-Fragenkatalog. So baust du dein Grundlagenwissen auf, bevor du dich in die bodenseespezifischen Inhalte vertiefst.
 
 ## Quellen
 

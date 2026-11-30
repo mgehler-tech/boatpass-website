@@ -101,11 +101,11 @@ Knowing these mistakes, and consciously avoiding them, cuts the risk of a bridge
 
 ## Why this matters for the SBF Inland exam
 
-[Signs and signals at bridges and locks](/en/sbf-inland-exam-questions/signboards-bridges-locks/), along with the basic understanding that clearance heights depend on the water level, are part of the route-knowledge material tested in the theory section of the SBF Inland exam. Once you understand the relationship between the current water level, the reference level, and the posted clearance, you'll be able to confidently answer the related questions in the [ELWIS question catalog](/en/sbf-inland-exam-questions/), and you'll be better prepared for real conditions on the water too.
+[Signs and signals at bridges and locks](/en/sbf-inland-exam-questions/signboards-bridges-locks/), along with the basic understanding that clearance heights depend on the water level, are part of the route-knowledge material tested in the theory section of the SBF Inland exam. Once you understand the relationship between the current water level, the reference level, and the posted clearance, you'll be able to confidently answer the related questions in the [ELWIS question catalogue](/en/sbf-inland-exam-questions/), and you'll be better prepared for real conditions on the water too.
 
 ## Conclusion
 
-Bridge clearance heights aren't a fixed number, they're always a snapshot that depends on the current water level. Once you understand the difference between the reference level and the actual water level, can read clearance boards and light signals correctly, and know your own boat's height precisely, you'll avoid nasty surprises under a bridge. In the [Boatpass app](/en/sbf-inland-exam-questions/) you can train your knowledge of route signs and signals from the official question catalog and get properly prepared for the SBF Inland exam.
+Bridge clearance heights aren't a fixed number, they're always a snapshot that depends on the current water level. Once you understand the difference between the reference level and the actual water level, can read clearance boards and light signals correctly, and know your own boat's height precisely, you'll avoid nasty surprises under a bridge. In the [BoatPass app](/en/sbf-inland-exam-questions/) you can train your knowledge of route signs and signals from the official question catalogue and get properly prepared for the SBF Inland exam.
 
 ## Sources
 

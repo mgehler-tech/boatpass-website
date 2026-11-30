@@ -8,22 +8,22 @@ import HomeFounder from '../components/home/HomeFounder.astro';
 import HomePricing from '../components/home/HomePricing.astro';
 import HomeGuide from '../components/home/HomeGuide.astro';
 import HomeFinalCta from '../components/home/HomeFinalCta.astro';
-import { getBoatpassCombinedRating } from '../data/apps';
+import { getBoatPassCombinedRating } from '../data/apps';
 import '../styles/home.css';
 // Display-Schrift der Startseite vorladen (nur das lateinische Subset, das
 // DE/EN tatsächlich braucht) – die H1 im Hero ist das größte Element.
 import archivoLatin from '@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2?url';
 
-const appRating = getBoatpassCombinedRating();
+const appRating = getBoatPassCombinedRating();
 
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "Boatpass",
-  "alternateName": "Boatpass – Sportbootführerschein App",
+  "name": "BoatPass",
+  "alternateName": "BoatPass – Sportbootführerschein App",
   "url": "https://boatpass.de",
   "inLanguage": "de-DE",
-  "publisher": { "@type": "Organization", "name": "Boatpass", "url": "https://boatpass.de" },
+  "publisher": { "@type": "Organization", "name": "BoatPass", "url": "https://boatpass.de" },
 };
 
 const faqs = [

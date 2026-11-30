@@ -123,7 +123,7 @@ Mit diesem Schema lassen sich die meisten [Prüfungsfragen zu Signalkörpern im 
 
 ## Fazit
 
-Signalkörper übersetzen die wichtigsten nächtlichen Lichterkombinationen in vier einfache Tagesformen: Ball, Kegel, Zylinder und Raute. Schub- und Schleppverbände, Fischereifahrzeuge, manövrierunfähige und manövrierbehinderte Fahrzeuge sowie tiefgangbehinderte, ankernde und aufgelaufene Schiffe lassen sich daran eindeutig erkennen, wenn du die Grundformen und ihre typischen Kombinationen einmal verinnerlicht hast. In der Boatpass-App kannst du genau diese Signalkörper-Fragen gezielt mit dem offiziellen ELWIS-Fragenkatalog üben, bis du jede Kombination auf Anhieb richtig zuordnest.
+Signalkörper übersetzen die wichtigsten nächtlichen Lichterkombinationen in vier einfache Tagesformen: Ball, Kegel, Zylinder und Raute. Schub- und Schleppverbände, Fischereifahrzeuge, manövrierunfähige und manövrierbehinderte Fahrzeuge sowie tiefgangbehinderte, ankernde und aufgelaufene Schiffe lassen sich daran eindeutig erkennen, wenn du die Grundformen und ihre typischen Kombinationen einmal verinnerlicht hast. In der BoatPass-App kannst du genau diese Signalkörper-Fragen gezielt mit dem offiziellen ELWIS-Fragenkatalog üben, bis du jede Kombination auf Anhieb richtig zuordnest.
 
 ## Quellen
 

@@ -48,7 +48,7 @@ The amount follows the [official fine catalogue for inland and sea waterways (BV
 - **Inland waterways:** **350 to 2,500 euros** (entry 22.210260)
 - **Sea shipping lanes:** **750 to 2,500 euros** (entry 33.103000)
 
-Within that range, the amount depends on the individual case, such as the BAC level and any prior offenses. If the maximum is not sufficient, the catalogue allows it to be exceeded. For other costly violations on the water – from boating without a license to leaving the scene of an accident – see our article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/).
+Within that range, the amount depends on the individual case, such as the BAC level and any prior offenses. If the maximum is not sufficient, the catalogue allows it to be exceeded. For other costly violations on the water – from boating without a licence to leaving the scene of an accident – see our article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/).
 
 ## Relative and Absolute Incapacity to Operate a Vessel
 
@@ -86,7 +86,7 @@ Operating a boat while impaired exposes you to several simultaneous risks:
 
 **Criminal prosecution:** From 0.3 per mille with visible impairment, or from 1.1 per mille, a conviction under § 316 StGB is possible; with a concrete danger to others, § 315a StGB applies – with fines or imprisonment depending on the severity.
 
-**License consequences:** A conviction for drunk boating can lead to the **revocation of the Sportbootführerschein (SBF)**. Since the inland and coastal license ordinances were merged into a single ordinance, the **Generaldirektion Wasserstraßen und Schifffahrt (GDWS)**, Germany's central federal waterways and shipping authority, decides on revocation for both the SBF Binnen and SBF See. Beyond that, the driver licensing authority may review – and potentially revoke – your **car driving license** if it concludes that a boating-related alcohol offense raises doubts about your general suitability as a driver.
+**Licence consequences:** A conviction for drunk boating can lead to the **revocation of the Sportbootführerschein (SBF)**. Since the inland and coastal licence ordinances were merged into a single ordinance, the **Generaldirektion Wasserstraßen und Schifffahrt (GDWS)**, Germany's central federal waterways and shipping authority, decides on revocation for both the SBF Binnen and SBF See. Beyond that, the driver licensing authority may review – and potentially revoke – your **car driving licence** if it concludes that a boating-related alcohol offense raises doubts about your general suitability as a driver.
 
 **Insurance consequences:** Most German **third-party liability and hull insurance policies for recreational boats** include clauses that exclude or severely reduce payouts if the skipper was under the influence at the time of an accident. In the worst case, you receive no compensation at all and remain personally liable for all damage caused to other boats, infrastructure, or third parties.
 
@@ -110,7 +110,7 @@ Alcohol is not the only substance that can impair a skipper. **Illegal drugs** a
 
 ## What the SBF Exam Tests on This Topic
 
-The ELWIS question catalog – the official question bank for the **[SBF Binnen](/en/sbf-inland/)** and [SBF See](/en/sbf-coastal/) exams – includes questions on alcohol, fitness to operate, and the skipper's legal responsibilities. Typical exam questions cover:
+The ELWIS question catalogue – the official question bank for the **[SBF Binnen](/en/sbf-inland/)** and [SBF See](/en/sbf-coastal/) exams – includes questions on alcohol, fitness to operate, and the skipper's legal responsibilities. Typical exam questions cover:
 
 - What are the skipper's obligations with regard to their own fitness to operate the vessel?
 - What must a skipper do if they realize they are no longer capable of operating the vessel safely?
@@ -122,11 +122,11 @@ For a broader overview of the most demanding topics in the exam, see our article
 
 ## Conclusion
 
-On the water, a fixed 0.5 per mille (or 0.25 mg/l breath alcohol) threshold applies as an administrative offense under the BinSchStrO or SeeSchStrO, with fines under the official catalogue of 350 to 2,500 euros inland and 750 to 2,500 euros at sea. From around 0.3 per mille with visible impairment, or at the latest from 1.1 per mille, it becomes a criminal offense under § 316 StGB, and under the stricter § 315a StGB if others are concretely endangered. The consequences range from administrative fines through criminal prosecution to loss of the boating license, the car driving license, and insurance coverage.
+On the water, a fixed 0.5 per mille (or 0.25 mg/l breath alcohol) threshold applies as an administrative offense under the BinSchStrO or SeeSchStrO, with fines under the official catalogue of 350 to 2,500 euros inland and 750 to 2,500 euros at sea. From around 0.3 per mille with visible impairment, or at the latest from 1.1 per mille, it becomes a criminal offense under § 316 StGB, and under the stricter § 315a StGB if others are concretely endangered. The consequences range from administrative fines through criminal prosecution to loss of the boating licence, the car driving licence, and insurance coverage.
 
 The simplest and safest rule remains: **As skipper, you do not drink.** Anyone who wants to relax with a drink passes the helm to a sober person in good time.
 
-If you're preparing for the [SBF exam](/en/sbf-exam/), the **Boatpass app** gives you access to all questions from the official ELWIS catalog – including skipper duties, fitness to operate, and conduct on the water – in a dedicated practice and exam mode.
+If you're preparing for the [SBF exam](/en/sbf-exam/), the **BoatPass app** gives you access to all questions from the official ELWIS catalogue – including skipper duties, fitness to operate, and conduct on the water – in a dedicated practice and exam mode.
 
 ## Sources
 
@@ -136,4 +136,4 @@ If you're preparing for the [SBF exam](/en/sbf-exam/), the **Boatpass app** give
 - [LTO: Karlsruhe shipping court of appeal lowers the threshold for absolute incapacity](https://www.lto.de/recht/nachrichten/n/olg-karlsruhe-schifffahrtgericht-ns-4-rv-22-ss-311-20-absolute-fahruntuechtigkeit-schifffsfuehrer) (German) – report on the judgment of 9 Nov 2020, ref. Ns 4 Rv 22 Ss 311/20 (1.1 instead of 1.3 per mille)
 - [Section 316 StGB](https://www.gesetze-im-internet.de/stgb/__316.html) and [Section 315a StGB](https://www.gesetze-im-internet.de/stgb/__315a.html) – penalties for drunk operation and for endangering shipping traffic (German)
 - [Fine catalogue for inland and sea waterways (BVKatBin-See)](https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BVKatBin-See.html) (German) – fine ranges for alcohol (entries 22.210260 and 33.103000)
-- [Sportbootführerscheinverordnung (SpFV), § 16](https://www.gesetze-im-internet.de/spfv/__16.html) – the GDWS as the authority that withdraws boating licenses (German)
+- [Sportbootführerscheinverordnung (SpFV), § 16](https://www.gesetze-im-internet.de/spfv/__16.html) – the GDWS as the authority that withdraws boating licences (German)

@@ -41,7 +41,7 @@ test.describe('Themenseiten', () => {
     await expect(card.locator('.cq-figs img')).toHaveCount(1);
     await expect(card.locator('.cq-figs img')).toHaveAttribute('alt', 'SBF Binnen Prüfungsfrage 120 – Abbildung');
     // Erklärung: nur ein Satz; der verschwommene Rest sind Platzhalter ohne Text.
-    await expect(card.locator('.cq-x-label')).toHaveText('Erklärung von Boatpass');
+    await expect(card.locator('.cq-x-label')).toHaveText('Erklärung von BoatPass');
     expect((await card.locator('.cq-x-text').innerText()).length).toBeLessThanOrEqual(202);
     await expect(card.locator('.cq-blur')).toHaveText('');
     await expect(card.locator('.cq-blur')).toHaveAttribute('aria-hidden', 'true');
@@ -62,8 +62,8 @@ test.describe('Themenseiten', () => {
     await expect(sources.locator('a[href*="elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html"]')).toHaveCount(1);
     await expect(sources).toContainText('gültig seit 01.08.2023');
     await expect(sources).toContainText('Antwort a immer die richtige');
-    await expect(sources).toContainText('teilweise von Boatpass nachgezeichnet');
-    await expect(sources).toContainText('© Boatpass');
+    await expect(sources).toContainText('teilweise von BoatPass nachgezeichnet');
+    await expect(sources).toContainText('© BoatPass');
     const schemas = await page.locator('script[type="application/ld+json"]').allTextContents();
     expect(schemas.some(s => s.includes('"BreadcrumbList"'))).toBe(true);
     expect(schemas.some(s => /"FAQPage"|"Quiz"/.test(s))).toBe(false);

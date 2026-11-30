@@ -49,8 +49,8 @@ const name = meta.name[lang];
 // Titel und Beschreibung. Fokus-Keyword (SBF Binnen / SBF See) steht vorn.
 // Die Längen schwanken mit dem Themennamen, deshalb wird aus mehreren
 // Formulierungen die erste gewählt, die im Zielkorridor liegt: Titel inkl.
-// „ | Boatpass“ 50–60 Zeichen, Description 140–155 Zeichen.
-const TITLE_SUFFIX = ' | Boatpass'.length;
+// „ | BoatPass“ 50–60 Zeichen, Description 140–155 Zeichen.
+const TITLE_SUFFIX = ' | BoatPass'.length;
 function fit(candidates: string[], min: number, max: number, extra = 0): string {
   const len = (s: string) => s.length + extra;
   return candidates.find(c => len(c) >= min && len(c) <= max)

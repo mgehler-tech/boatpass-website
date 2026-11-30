@@ -107,7 +107,7 @@ The two sources of error are easy to mix up in exam preparation, since they soun
 
 ## Typical exam questions on variation and deviation
 
-The theory part of the SBF Coastal exam regularly tests whether you understand the difference between variation and deviation: which one is location-dependent and which is vessel-dependent? Where does each value come from (the chart's compass rose versus the boat's deviation table)? How does a change of heading affect deviation, and why does variation stay unchanged in that case? And how are both values correctly combined when converting between the three course types? In the [Boatpass app](/en/sbf-coastal-exam-questions/) you can train exactly these questions from the official ELWIS question catalogue in exam mode. More questions on the compass, courses and charts are collected in the [SBF Coastal exam questions on charts, navigation and tides](/en/sbf-coastal-exam-questions/charts-navigation-tides/).
+The theory part of the SBF Coastal exam regularly tests whether you understand the difference between variation and deviation: which one is location-dependent and which is vessel-dependent? Where does each value come from (the chart's compass rose versus the boat's deviation table)? How does a change of heading affect deviation, and why does variation stay unchanged in that case? And how are both values correctly combined when converting between the three course types? In the [BoatPass app](/en/sbf-coastal-exam-questions/) you can train exactly these questions from the official ELWIS question catalogue in exam mode. More questions on the compass, courses and charts are collected in the [SBF Coastal exam questions on charts, navigation and tides](/en/sbf-coastal-exam-questions/charts-navigation-tides/).
 
 ## Conclusion
 
@@ -117,4 +117,4 @@ Variation and deviation are two distinct but related sources of error in a magne
 
 - [NOAA NCEI – Magnetic Declination](https://www.ncei.noaa.gov/products/magnetic-declination) – definition of variation, east positive and west negative, change with location and time
 - [BSH – recreational boat equipment, magnetic compass](https://www.bsh.de/DE/THEMEN/Schifffahrt/Sportschifffahrt/Sportbootausruestung/sportbootausruestung_node.html) – compass requirements and the recommended one-metre iron-free zone
-- [ELWIS – SBF See question catalog, specific questions](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – official exam questions on the deviation table and compass installation (questions 242 and 248)
+- [ELWIS – SBF See question catalogue, specific questions](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – official exam questions on the deviation table and compass installation (questions 242 and 248)

@@ -16,7 +16,7 @@ faq:
   - question: "Do I need the SRC first before taking the LRC?"
     answer: "No. If you do not hold an SRC, you additionally complete the SRC questionnaire during the LRC exam. The LRC includes the full scope of the SRC."
   - question: "How does the LRC exam work?"
-    answer: "The theory part is a questionnaire with 14 LRC questions in 20 minutes, passed with 11 correct answers. It is accompanied by an English part and a practical part on GMDSS equipment. The official LRC question catalog contains 76 questions."
+    answer: "The theory part is a questionnaire with 14 LRC questions in 20 minutes, passed with 11 correct answers. It is accompanied by an English part and a practical part on GMDSS equipment. The official LRC question catalogue contains 76 questions."
   - question: "How long is the LRC valid?"
     answer: "The LRC is examined by the DSV and DMYV examination boards, is internationally recognized and has no expiry date."
 ---
@@ -63,7 +63,7 @@ One legal detail you should always clarify separately: which radio equipment and
 
 ## What the LRC adds
 
-The LRC goes well beyond the SRC. The official question catalog contains **76 questions** and covers, among others, these topic blocks:
+The LRC goes well beyond the SRC. The official question catalogue contains **76 questions** and covers, among others, these topic blocks:
 
 - **VHF and operating procedures:** marine radio, DSC, voice procedures and GMDSS overview
 - **MF and HF:** MF/HF radio, NAVTEX and transmission methods
@@ -102,7 +102,7 @@ The LRC also helps with inland radio. Anyone who already holds a marine radio ce
 
 **"I can't take the LRC without an SRC."** You can. The exam is structured so that the SRC part is integrated.
 
-**"I'll pick it up on the side."** The catalog is smaller than the SRC catalog, but the topics are technically demanding. Satellite procedures and radio regulations take time. Plan your preparation deliberately.
+**"I'll pick it up on the side."** The catalogue is smaller than the SRC catalogue, but the topics are technically demanding. Satellite procedures and radio regulations take time. Plan your preparation deliberately.
 
 ## Is the LRC worth it for you?
 
@@ -118,10 +118,10 @@ An honest look at your own plans saves time and money. And if your goals grow, y
 
 The **SRC** is enough for VHF radio in coastal waters and therefore for most recreational boaters in Germany. The **LRC** becomes relevant once you want to communicate beyond VHF range using MF, HF or satellite, for example on a long voyage, an Atlantic crossing or a circumnavigation. It includes the SRC, covers all sea areas A1 to A4 and never expires. The exam consists of theory, English and a practical part on GMDSS equipment.
 
-The **Boatpass app** supports you with the official question catalog, an exam mode and targeted mistake training to prepare confidently for the radio certificates. You can find the LRC learning module here: [Learn the LRC in the app](/en/lrc/).
+The **BoatPass app** supports you with the official question catalogue, an exam mode and targeted mistake training to prepare confidently for the radio certificates. You can find the LRC learning module here: [Learn the LRC in the app](/en/lrc/).
 
 ## Sources
 
-- [ELWIS – Radio certificates (Sprechfunkzeugnisse)](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Sprechfunkzeugnisse-node.html) – official overview of the radio certificates and question catalogs
+- [ELWIS – Radio certificates (Sprechfunkzeugnisse)](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Sprechfunkzeugnisse-node.html) – official overview of the radio certificates and question catalogues
 - [Implementation guidelines for radio certificates (ELWIS, PDF, German)](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Durchfuehrungsrichtlinien-Funkbetriebszeugnisse/Durchfuehrungsrichtlinie.pdf?__blob=publicationFile&v=3) – exam procedure and pass marks
-- [DSV portal for boating licenses (Sportbootführerscheine)](https://www.sportbootfuehrerscheine.org/) – information on radio certificates, exams and fees
+- [DSV portal for boating licences (Sportbootführerscheine)](https://www.sportbootfuehrerscheine.org/) – information on radio certificates, exams and fees

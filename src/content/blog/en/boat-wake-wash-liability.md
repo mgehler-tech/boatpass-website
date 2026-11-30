@@ -13,7 +13,7 @@ faq:
   - question: "Am I responsible for damage caused by my wake?"
     answer: "Yes. As the party that caused it, you are generally liable for damage your wake or suction causes to other boats, docks, or installations. In addition, breaching the duty to avoid wake can be treated as a regulatory offense and fined."
   - question: "What do the German inland rules say about wake?"
-    answer: "Under § 6.20 of the German inland waterways regulations (BinSchStrO), a vessel must set its speed so that wake or suction capable of causing damage is avoided. Speed must be reduced in good time, for example before harbor entrances or near moored vessels."
+    answer: "Under § 6.20 of the German inland waterways regulations (BinSchStrO), a vessel must set its speed so that wake or suction capable of causing damage is avoided. Speed must be reduced in good time, for example before harbour entrances or near moored vessels."
   - question: "What is the difference between wake and suction?"
     answer: "Wake (or wash) is the bow and stern wave your boat creates, which hits other boats, docks, or the shore. Suction is the pulling effect when water is displaced alongside the moving boat. Both can endanger small craft and cause damage."
   - question: "Do I have to watch my wake at sea too?"
@@ -32,7 +32,7 @@ Every moving boat displaces water and produces two effects. The **wake** (or was
 - **Swimmers** are endangered, especially near the shore.
 - **On board** itself, an unexpected wave can knock people off their feet or throw objects overboard.
 
-The effect is especially strong in narrow channels, in harbors, and near berths, because the wave cannot run out but hits obstacles directly.
+The effect is especially strong in narrow channels, in harbours, and near berths, because the wave cannot run out but hits obstacles directly.
 
 ## The Rule: Avoid Wake (§ 6.20 BinSchStrO)
 
@@ -40,7 +40,7 @@ On German inland waterways, avoiding wake is explicitly regulated. Under **§ 6.
 
 The rule names situations calling for particular care, among them:
 
-- before a **harbor entrance**,
+- before a **harbour entrance**,
 - near a vessel **moored** to the bank or a landing stage, or one that is loading or unloading,
 - near a vessel lying at a **usual berth**,
 - near a **ferry that is not moving freely**,
@@ -64,7 +64,7 @@ In the event of damage, the party that caused it pays. Whoever causes damage thr
 
 On top of that comes the **public-law side**: breaching the duty to avoid wake can be treated as a **regulatory offense** and fined. The two can coincide, the fine for the rule breach and civil liability for the damage. A suitable boat liability insurance policy usually covers such damage, which is why it makes sense for recreational boaters. For which other offenses on the water can get expensive, see the article on [fines and offenses on the water](/en/blog/fines-violations-on-the-water/).
 
-A practical point: in a dispute, what matters is whether the wake was **avoidable**. So it pays to boat in an anticipatory and demonstrably considerate way, especially in critical areas such as harbors and berths.
+A practical point: in a dispute, what matters is whether the wake was **avoidable**. So it pays to boat in an anticipatory and demonstrably considerate way, especially in critical areas such as harbours and berths.
 
 ## How to Avoid Wake and Suction
 
@@ -76,17 +76,17 @@ A few habits keep your wave small and your boating considerate:
 - **Look astern:** watch your own stern wave and where it runs, especially near the shore.
 - **Mind the signs:** observe speed limits and signs put up to avoid wake.
 
-Anyone who has the collision and conduct rules down cold handles tight situations more confidently. A good foundation for that is preparing for the [SBF Inland](/en/sbf-inland/) license.
+Anyone who has the collision and conduct rules down cold handles tight situations more confidently. A good foundation for that is preparing for the [SBF Inland](/en/sbf-inland/) licence.
 
 ## Conclusion
 
 Wake and suction are more than a question of courtesy. On German inland waterways, **§ 6.20 BinSchStrO** explicitly requires setting your speed so that harmful wake is avoided, and at sea, safe speed and good seamanship apply. Whoever causes damage is liable for it and additionally risks a fine. The good news: with early throttle reduction, enough distance, and an eye on your own stern wave, most of it is easy to avoid.
 
-The **Boatpass app** helps you learn the traffic rules on the water reliably, from avoiding wake to the right-of-way rules, with the official exam questions and a realistic exam mode, so that you travel considerately and by the book.
+The **BoatPass app** helps you learn the traffic rules on the water reliably, from avoiding wake to the right-of-way rules, with the official exam questions and a realistic exam mode, so that you travel considerately and by the book.
 
 ## Sources
 
 - [German Inland Waterways Regulations (BinSchStrO), § 6.20](https://www.gesetze-im-internet.de/binschstro_2012/__6_20.html) – duty to avoid wake and suction, including the listed situations
 - [Ordinance introducing the BinSchStrO, § 13](https://www.gesetze-im-internet.de/binschstrev_2012/__13.html) – breach of § 6.20 as a regulatory offense
-- [Inland Navigation Act (BinSchG), § 92](https://www.gesetze-im-internet.de/binschprg/__92.html) and [German Civil Code (BGB), § 823](https://www.gesetze-im-internet.de/bgb/__823.html) – civil liability, including damage caused by a maneuver without a collision
+- [Inland Navigation Act (BinSchG), § 92](https://www.gesetze-im-internet.de/binschprg/__92.html) and [German Civil Code (BGB), § 823](https://www.gesetze-im-internet.de/bgb/__823.html) – civil liability, including damage caused by a manoeuvre without a collision
 - [German Sea Waterways Regulations (SeeSchStrO), § 26](https://www.gesetze-im-internet.de/seeschstro_1971/__26.html) – safe speed under COLREGs Rule 6 and avoiding suction and wake at sea

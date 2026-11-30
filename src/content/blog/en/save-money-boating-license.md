@@ -1,7 +1,7 @@
 ---
-title: "Saving Money on Your Boating License – the 5 Best Tips"
-seoTitle: "Saving Money on Your Boating License"
-description: "The German boating license doesn't have to be expensive. With these 5 tips you'll pay noticeably less for SBF Coastal and Inland – without cutting quality."
+title: "Saving Money on Your Boating Licence – the 5 Best Tips"
+seoTitle: "Saving Money on Your Boating Licence"
+description: "The German boating licence doesn't have to be expensive. With these 5 tips you'll pay noticeably less for SBF Coastal and Inland – without cutting quality."
 date: 2026-06-01
 updated: 2026-10-23
 tags: ["Preparation"]
@@ -10,22 +10,22 @@ lang: en
 author: "Marius Gehler"
 altSlug: "bootsfuehrerschein-kosten-sparen"
 faq:
-  - question: "How much does the German boating license cost in total?"
+  - question: "How much does the German boating licence cost in total?"
     answer: "Depending on the route you take, between 200 and 1,000 euros, with SBF Inland ranging from 200 to 650 euros and SBF Coastal from 220 to 700 euros. Theory preparation is the biggest variable cost."
   - question: "How much do I save with the combined Inland and Coastal exam?"
     answer: "The combined exam costs 178.61 euros instead of 279.16 euros for both exams separately, saving around 100 euros on exam fees alone. You also only need to learn the 72 identical basic questions once instead of twice."
   - question: "Is a learning app worth it compared to a boating school theory course?"
-    answer: "Yes, an in-person course costs between 250 and 400 euros, while a learning app with the complete official ELWIS question catalog costs only 7 to 12 euros. The exam itself is always the same, no matter how you prepared."
+    answer: "Yes, an in-person course costs between 250 and 400 euros, while a learning app with the complete official ELWIS question catalogue costs only 7 to 12 euros. The exam itself is always the same, no matter how you prepared."
   - question: "What does the cheapest route to the SBF Coastal cost?"
     answer: "Using an app, a medical certificate, a passport photo, one practical lesson, and the exam fee, the total comes to around 280 to 315 euros, depending on what your doctor charges for the certificate. That's less than half of what a complete course at a boating school costs."
 howTo:
-  name: "Saving money on your boating license: the 5 best tips"
-  description: "Five concrete steps to pay noticeably less for theory, practical training and the exam when getting your German boating license."
+  name: "Saving money on your boating licence: the 5 best tips"
+  description: "Five concrete steps to pay noticeably less for theory, practical training and the exam when getting your German boating licence."
   steps:
     - name: "Take the combined exam instead of two separate exams"
-      text: "Take the Inland and Coastal exam on the same day: the combined exam costs €178.61 instead of €279.16 for both licenses separately, and you only learn the 72 identical basic questions once."
+      text: "Take the Inland and Coastal exam on the same day: the combined exam costs €178.61 instead of €279.16 for both licences separately, and you only learn the 72 identical basic questions once."
     - name: "Learn theory with an app instead of a boating school"
-      text: "A learning app with the complete ELWIS question catalog costs €7–12 instead of €250–400 for an in-person course – the exam itself is exactly the same either way."
+      text: "A learning app with the complete ELWIS question catalogue costs €7–12 instead of €250–400 for an in-person course – the exam itself is exactly the same either way."
     - name: "Book practical lessons separately"
       text: "Instead of a full package from a boating school, book just the practical training separately for €50–150 rather than a pricier combined theory-and-practice package."
     - name: "Pass on the first attempt"
@@ -34,7 +34,7 @@ howTo:
       text: "Compare at least 2–3 boating schools in your region, since practical training – unlike the fixed exam fee – varies considerably by region and provider."
 ---
 
-Depending on the route you take, the German boating license costs between €200 and €1,000 – a wide range (the [full 2026 cost overview](/en/sbf-costs/) breaks down every item in detail). The exam fees are the same for everyone, but there's plenty to save on theory preparation and practical training. Here are the five tips that make the biggest difference.
+Depending on the route you take, the German boating licence costs between €200 and €1,000 – a wide range (the [full 2026 cost overview](/en/sbf-costs/) breaks down every item in detail). The exam fees are the same for everyone, but there's plenty to save on theory preparation and practical training. Here are the five tips that make the biggest difference.
 
 ## What does the SBF cost in total?
 
@@ -49,34 +49,34 @@ Before we get to the saving tips, here's the current cost breakdown for 2026:
 | Passport photo | €5–15 | €5–15 | €5–15 |
 | **Total** | **€200–650** | **€220–700** | **€280–770** |
 
-The medical certificate is issued on the official form set out in the boating licence regulation (SpFV). It is usually not covered by statutory health insurance: the practice bills it privately under the German medical fee schedule (GOÄ), so the price depends on the practice and the scope of the examination. The range in the table is a rough estimate, so ask beforehand. What the doctor checks, and how glasses, hearing aids or pre-existing conditions are handled, is explained in [getting the German boating license with a health condition](/en/blog/boating-license-with-a-health-condition-medical-certificate/).
+The medical certificate is issued on the official form set out in the boating licence regulation (SpFV). It is usually not covered by statutory health insurance: the practice bills it privately under the German medical fee schedule (GOÄ), so the price depends on the practice and the scope of the examination. The range in the table is a rough estimate, so ask beforehand. What the doctor checks, and how glasses, hearing aids or pre-existing conditions are handled, is explained in [getting the German boating licence with a health condition](/en/blog/boating-license-with-a-health-condition-medical-certificate/).
 
 The biggest variable cost is theory preparation – and that's exactly where the savings potential lies.
 
 ## Tip 1: Combined exam instead of two separate exams
 
-If you'll need both licenses in the long run (or think you might), take the **combined Inland + Coastal exam on a single day**.
+If you'll need both licences in the long run (or think you might), take the **combined Inland + Coastal exam on a single day**.
 
 **The math:**
 - Separately: €130.78 (Inland) + €148.38 (Coastal) = **€279.16**
 - Combined: **€178.61**
 - **Savings: around €100** on exam fees alone
 
-On top of that: the [72 basic questions](/en/sbf-basic-questions/) are identical for both licenses. You learn them once instead of twice – which saves time, too.
+On top of that: the [72 basic questions](/en/sbf-basic-questions/) are identical for both licences. You learn them once instead of twice – which saves time, too.
 
 ## Tip 2: Learn theory with an app instead of a boating school
 
-By far the biggest lever. A theory course at a boating school costs between €250 and €400. A [boating license app](/en/) with the complete official ELWIS question catalog costs a fraction of that.
+By far the biggest lever. A theory course at a boating school costs between €250 and €400. A [boating licence app](/en/) with the complete official ELWIS question catalogue costs a fraction of that.
 
 | Method | Theory cost |
 |---|---|
 | In-person course (weekend) | €250–400 |
 | Online video course | €40–100 |
-| Learning app (e.g. Boatpass) | €7–12 |
+| Learning app (e.g. BoatPass) | €7–12 |
 
 **Savings with an [app vs. in-person course](/en/blog/sbf-app-vs-boating-school/): €240–390**
 
-The key point: the exam is always the same – no matter how you prepared. With an app you learn exactly the questions that come up in the exam, because the question catalog is public.
+The key point: the exam is always the same – no matter how you prepared. With an app you learn exactly the questions that come up in the exam, because the question catalogue is public.
 
 A theory course is not mandatory. Anyone who can study with discipline doesn't need one.
 
@@ -87,7 +87,7 @@ Most boating schools offer packages of theory + practice. If you learn the theor
 Individual practical lessons cost between €50 and €150 – significantly less than a complete package. For the practical exam you need:
 - Casting off and coming alongside
 - Turning in a confined space
-- Man-overboard maneuver
+- Man-overboard manoeuvre
 - Demonstrating [knots](/en/blog/most-important-knots-sbf/) (six of seven requested knots must be tied correctly)
 
 Many candidates manage with **1–2 practical lessons**, especially if they already have experience on the water (e.g. as a passenger).
@@ -120,7 +120,7 @@ Compare at least 2–3 providers in your region before you book.
 
 | Item | Cost |
 |---|---|
-| Boatpass app (full access SBF Coastal) | €9.99 |
+| BoatPass app (full access SBF Coastal) | €9.99 |
 | Medical certificate + eye test | approx. €30–65 (depends on the practice) |
 | Passport photo | approx. €10 |
 | 1 practice lesson at a local boating school | approx. €80 |
@@ -139,7 +139,7 @@ For the [navigation task](/en/sbf-coastal-navigation-tasks/) you need a course p
 
 ## Conclusion
 
-The German boating license doesn't have to cost €700. If you learn the theory with an app, use the combined exam, and book the practical part separately, you'll get through for €275–400 – and you'll have passed the exact same exam as someone who paid double.
+The German boating licence doesn't have to cost €700. If you learn the theory with an app, use the combined exam, and book the practical part separately, you'll get through for €275–400 – and you'll have passed the exact same exam as someone who paid double.
 
 ## Sources
 
@@ -149,4 +149,4 @@ The German boating license doesn't have to cost €700. If you learn the theory 
 - [SpFV, Appendix 1 to Annex 2](https://www.gesetze-im-internet.de/spfv/anhang_1_zu_anlage_2.html) (German) – official form for the medical certificate (vision and hearing)
 - [German medical fee schedule (GOÄ)](https://www.gesetze-im-internet.de/go__1982/BJNR015220982.html) (German) – basis for private billing of medical certificates and examinations
 - [DSV/DMYV portal: SBF](https://www.sportbootfuehrerscheine.org/fuehrerscheine-funk/sbf-sportbootfuehrerschein/) (German) – no retake on the same day, exam must be completed within one year
-- [ELWIS – Coastal question catalog](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html) (German) – the 72 basic questions, which are also part of the Inland catalog
+- [ELWIS – Coastal question catalogue](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html) (German) – the 72 basic questions, which are also part of the Inland catalogue

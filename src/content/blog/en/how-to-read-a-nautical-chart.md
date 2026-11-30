@@ -50,9 +50,9 @@ Nautical charts come in different scales, depending on what they're meant for:
 
 - **Overview charts** cover large sea areas and are used for rough passage planning. They show little detail but a wide area.
 - **Coastal charts** are designed for coastal navigation and show significantly more detail, such as landmarks, sea marks and depth contours.
-- **Harbor plans** depict individual harbors and approaches at very fine resolution, including quay walls, berths and narrow channels.
+- **Harbour plans** depict individual harbours and approaches at very fine resolution, including quay walls, berths and narrow channels.
 
-The rule of thumb: **the larger the scale, the smaller the area shown, but the more detail you see.** In practice this means: use the overview chart for rough planning, and switch to the more detailed, larger-scale chart when you're actually navigating along the coast or entering a harbor.
+The rule of thumb: **the larger the scale, the smaller the area shown, but the more detail you see.** In practice this means: use the overview chart for rough planning, and switch to the more detailed, larger-scale chart when you're actually navigating along the coast or entering a harbour.
 
 Every chart shows its scale and chart number in the margin, along with notes on the reference system used and the publisher.
 
@@ -124,7 +124,7 @@ Many boats today also carry a chartplotter or a navigation app that displays the
 
 ## How to prepare
 
-[Chartwork questions](/en/sbf-coastal-exam-questions/charts-navigation-tides/) in the theory part of the SBF Coastal exam test exactly this basic understanding: recognizing symbols, correctly interpreting depth figures, and measuring distances correctly on the latitude scale. In the [Boatpass app](/en/sbf-coastal-exam-questions/) you can train the relevant questions from the official ELWIS question catalog, including the typical chart excerpts that also appear in the exam.
+[Chartwork questions](/en/sbf-coastal-exam-questions/charts-navigation-tides/) in the theory part of the SBF Coastal exam test exactly this basic understanding: recognizing symbols, correctly interpreting depth figures, and measuring distances correctly on the latitude scale. In the [BoatPass app](/en/sbf-coastal-exam-questions/) you can train the relevant questions from the official ELWIS question catalogue, including the typical chart excerpts that also appear in the exam.
 
 ## Conclusion
 
@@ -135,4 +135,4 @@ Being able to read a nautical chart means understanding its language of symbols,
 - [BSH – German chart datum](https://www.bsh.de/DE/THEMEN/Vermessung_und_Kartographie/Seekartennull/Deutsches_Seekartennull/deutsches-seekartennull_node.html) – reference level for charted depths: LAT in the North Sea, mean sea level in the Baltic
 - [BSH – chart portfolio](https://www.bsh.de/DE/PUBLIKATIONEN/Seekartenwerk/seekartenwerk-des-BSH_node.html) – official German nautical charts based on the symbol key Chart 1/INT 1
 - [BSH – Notices to Mariners (NfS)](https://www.bsh.de/DE/THEMEN/Schifffahrt/Nautische_Informationen/Nachrichten_fuer_Seefahrer/Nachrichten_fuer_Seefahrer_node.html) – weekly chart corrections
-- [ELWIS – SBF See question catalog, specific questions](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – official exam questions on depths, Chart 1/INT 1 and the nautical mile (questions 236 to 240)
+- [ELWIS – SBF See question catalogue, specific questions](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – official exam questions on depths, Chart 1/INT 1 and the nautical mile (questions 236 to 240)

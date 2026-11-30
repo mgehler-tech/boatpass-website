@@ -5,11 +5,15 @@ import Icon from './Icon.astro';
 import ThemeToggle from './ThemeToggle.astro';
 import appIcon from '../assets/images/app-icon.png';
 import { PLAY_STORE_URL } from '../data/stores';
+import { navSection } from '../data/breadcrumbs';
+import { leadPhoto } from '../data/blog-photos';
+import { getCollection } from 'astro:content';
+import { getImage } from 'astro:assets';
 
 /**
  * Kopfzeile aller Seiten (Spec docs/superpowers/specs/2026-10-17-premium-polish-design.md, 4.3;
  * Nachtrag 2026-11-28 in 2026-10-18-premium-round-2-design.md, Abschnitt 10).
- * Vier Einträge (Features · Preise · Führerscheine · Ratgeber), rechts die
+ * Vier Einträge (So lernst du · Preise · Führerscheine · Ratgeber), rechts die
  * DE|EN-Pille, die Hell|Dunkel-Pille (ThemeToggle, Verhalten in
  * src/scripts/theme-toggle.ts) und der CTA. Blog, FAQ und der App-Vergleich
  * liegen im Ratgeber-Menü.
@@ -122,6 +126,16 @@ const promo = {
 };
 
 const homeHref = getLocalizedPath(lang, '/');
+
+// Aktiver Menüpunkt: Seiten der Bereiche Führerscheine und Ratgeber.
+const section = navSection(currentPath);
+const current = (href: string) => (href === currentPath ? 'page' : undefined);
+
+// Im Ratgeber-Menü steht der neueste Artikel statt noch einmal des Schein-Finders.
+const [latest] = (await getCollection('blog', (e) => e.data.lang === lang))
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const latestHref = (de ? '/blog/' : '/en/blog/') + latest.id.replace(lang + '/', '') + '/';
+const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).day, width: 400, format: 'webp', quality: 70 })).src;
 ---
 
 <header class="site-header" data-hero={transparentAtTop ? '' : undefined}>
@@ -137,13 +151,13 @@ const homeHref = getLocalizedPath(lang, '/');
 
     <!-- Hauptnavigation (ab 1024px) -->
     <nav aria-label={de ? 'Hauptnavigation' : 'Main navigation'} class="site-nav">
-      <a href={`${homeHref}#features`} class="nav-link">Features</a>
+      <a href={`${homeHref}#features`} class="nav-link">{de ? 'So lernst du' : 'How it works'}</a>
       <a href={`${homeHref}#pricing`} class="nav-link">{de ? 'Preise' : 'Pricing'}</a>
 
       <!-- Führerscheine / Licences -->
       <div class="nav-dropdown">
-        <a id="licenses-trigger" href={de ? '/fuehrerscheine/' : '/en/licenses/'} class="nav-link nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
-          {de ? 'Führerscheine' : 'Licenses'}
+        <a id="licenses-trigger" href={de ? '/fuehrerscheine/' : '/en/licenses/'} class:list={['nav-link nav-dropdown-trigger', section === 'licences' && 'is-current']} aria-current={section === 'licences' ? 'true' : undefined} aria-haspopup="true" aria-expanded="false">
+          {de ? 'Führerscheine' : 'Licences'}
           <svg class="nav-caret" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
         <div id="licenses-menu" class="nav-mega nav-mega--licenses">
@@ -152,7 +166,7 @@ const homeHref = getLocalizedPath(lang, '/');
               <div class="nav-mega-col">
                 <div class="nav-mega-title">{group.title}</div>
                 {group.items.map(item => (
-                  <a href={item.href} class="nav-mega-item">
+                  <a href={item.href} class="nav-mega-item" aria-current={current(item.href)}>
                     <span class="nav-mega-label">{item.label}</span>
                     <span class="nav-mega-desc">{item.desc}</span>
                   </a>
@@ -175,7 +189,7 @@ const homeHref = getLocalizedPath(lang, '/');
 
       <!-- Ratgeber / Guides -->
       <div class="nav-dropdown">
-        <button id="guides-trigger" type="button" class="nav-link nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+        <button id="guides-trigger" type="button" class:list={['nav-link nav-dropdown-trigger', section === 'guides' && 'is-current']} aria-current={section === 'guides' ? 'true' : undefined} aria-haspopup="true" aria-expanded="false">
           {de ? 'Ratgeber' : 'Guides'}
           <svg class="nav-caret" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
@@ -185,7 +199,7 @@ const homeHref = getLocalizedPath(lang, '/');
               <div class="nav-mega-col">
                 <div class="nav-mega-title">{group.title}</div>
                 {group.items.map(item => (
-                  <a href={item.href} class="nav-mega-item">
+                  <a href={item.href} class="nav-mega-item" aria-current={current(item.href)}>
                     <span class="nav-mega-label">{item.label}</span>
                     <span class="nav-mega-desc">{item.desc}</span>
                   </a>
@@ -193,11 +207,11 @@ const homeHref = getLocalizedPath(lang, '/');
               </div>
             ))}
           </div>
-          <a href={promo.href} class="nav-mega-promo">
-            <span class="nav-mega-promo-eyebrow">{promo.eyebrow}</span>
-            <span class="nav-mega-promo-title">{promo.title}</span>
-            <span class="nav-mega-promo-desc">{promo.desc}</span>
-            <span class="nav-mega-promo-cta">{promo.cta}<Icon name="chevronRight" size={14} strokeWidth={2.25} /></span>
+          <a href={latestHref} class="nav-mega-promo nav-mega-promo--article">
+            <img src={latestImg} alt="" width="400" height="225" loading="lazy" decoding="async" />
+            <span class="nav-mega-promo-eyebrow">{de ? 'Neu im Ratgeber' : 'Latest guide'}</span>
+            <span class="nav-mega-promo-title">{latest.data.title}</span>
+            <span class="nav-mega-promo-cta">{de ? 'Lesen' : 'Read'}<Icon name="chevronRight" size={14} strokeWidth={2.25} /></span>
           </a>
         </div>
       </div>
@@ -229,13 +243,13 @@ const homeHref = getLocalizedPath(lang, '/');
   <!-- Mobiles Menü (unter 1024px) -->
   <div id="mobile-menu" class="mobile-menu-panel" aria-hidden="true" inert>
     <nav aria-label={de ? 'Mobile Navigation' : 'Mobile navigation'} class="mobile-menu-nav">
-      <a href={`${homeHref}#features`} class="mobile-nav-link">Features</a>
+      <a href={`${homeHref}#features`} class="mobile-nav-link">{de ? 'So lernst du' : 'How it works'}</a>
       <a href={`${homeHref}#pricing`} class="mobile-nav-link">{de ? 'Preise' : 'Pricing'}</a>
 
       <!-- Führerscheine -->
       <div class="mobile-accordion">
         <button type="button" class="mobile-accordion-trigger mobile-nav-link" aria-expanded="false" aria-controls="mobile-acc-body">
-          <span>{de ? 'Führerscheine' : 'Licenses'}</span>
+          <span>{de ? 'Führerscheine' : 'Licences'}</span>
           <span class="accordion-chevron" aria-hidden="true">
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
               <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
@@ -251,7 +265,7 @@ const homeHref = getLocalizedPath(lang, '/');
                 {i > 0 && <div class="mobile-divider"></div>}
                 <div class="mobile-subnav-heading">{group.title}</div>
                 {group.items.map(item => (
-                  <a href={item.href} class="mobile-nav-sublink">{item.label}</a>
+                  <a href={item.href} class="mobile-nav-sublink" aria-current={current(item.href)}>{item.label}</a>
                 ))}
               </>
             ))}
@@ -278,7 +292,7 @@ const homeHref = getLocalizedPath(lang, '/');
                 {i > 0 && <div class="mobile-divider"></div>}
                 <div class="mobile-subnav-heading">{group.title}</div>
                 {group.items.map(item => (
-                  <a href={item.href} class="mobile-nav-sublink">{item.label}</a>
+                  <a href={item.href} class="mobile-nav-sublink" aria-current={current(item.href)}>{item.label}</a>
                 ))}
               </>
             ))}
@@ -452,10 +466,6 @@ const homeHref = getLocalizedPath(lang, '/');
     border-bottom: 1px solid var(--h-line);
     transition: background-color 0.3s var(--h-ease), border-color 0.3s var(--h-ease), transform 0.25s var(--h-ease);
   }
-  :global(html.dark) .site-header {
-    background: var(--h-deep);
-    background: color-mix(in srgb, var(--h-deep) 78%, transparent);
-  }
   /* Startseite ganz oben: Kopfzeile liegt über Papier, keine Fläche nötig.
      Nur mit JavaScript (h-js aus dem BaseLayout): Ohne Skript gäbe es kein
      is-scrolled, und die Kopfzeile stünde beim Scrollen durchsichtig über
@@ -483,6 +493,7 @@ const homeHref = getLocalizedPath(lang, '/');
     flex-shrink: 0;
     align-items: center;
     gap: 8px;
+    min-height: 44px;
     font-size: 20px;
     font-weight: 800;
     letter-spacing: -0.5px;
@@ -511,6 +522,9 @@ const homeHref = getLocalizedPath(lang, '/');
   }
   .nav-link:hover,
   .nav-dropdown:focus-within .nav-dropdown-trigger { color: var(--h-ink); }
+  /* Standort: Der Bereich der aktuellen Seite trägt einen Strich unter dem Wort. */
+  .nav-link.is-current { color: var(--h-ink); font-weight: 600; box-shadow: inset 0 -2px 0 var(--h-blue); }
+  .nav-mega-item[aria-current] .nav-mega-label, .mobile-nav-sublink[aria-current] { color: var(--h-blue-ink); }
   .nav-caret { opacity: 0.6; transition: transform 0.3s var(--h-ease); }
   .nav-dropdown:hover .nav-caret,
   .nav-dropdown:focus-within .nav-caret { transform: rotate(180deg); }
@@ -667,6 +681,10 @@ const homeHref = getLocalizedPath(lang, '/');
     text-decoration: none;
     transition: transform 0.35s var(--h-ease);
   }
+  .nav-mega-promo--article { padding: 0 0 18px; overflow: hidden; }
+  .nav-mega-promo--article img { width: 100%; height: 112px; margin-bottom: 16px; object-fit: cover; }
+  .nav-mega-promo--article > span { margin-inline: 18px; }
+  .nav-mega-promo--article .nav-mega-promo-cta { margin-top: auto; padding-top: 14px; }
   :global(html.dark) .nav-mega-promo { background: #18213F; }
   .nav-mega-promo:hover { transform: translateY(-2px); }
   .nav-mega-promo-eyebrow { margin-bottom: 10px; font: 500 12px/1 var(--h-sans); color: var(--h-on-deep-muted); }
