@@ -13,11 +13,11 @@ faq:
   - question: "Wer nimmt die SBF-Prüfung ab?"
     answer: "Die SBF-Prüfungen werden in Deutschland vom Deutschen Segler-Verband (DSV) und vom Deutschen Motoryachtverband (DMYV) organisiert. Beide sind vom Bundesministerium für Verkehr (BMV) mit der Abnahme der Sportbootführerschein-Prüfungen beauftragt; inhaltlich sind die Prüfungen identisch."
   - question: "Welche Unterlagen brauche ich für die Anmeldung zur SBF-Prüfung?"
-    answer: "In der Regel ein ausgefülltes Antragsformular des zuständigen Verbands (DSV oder DMYV), ein biometrisches Passbild, ein ärztliches Zeugnis über Seh- und Hörvermögen, eine Kopie eines gültigen Personalausweises oder Reisepasses und – falls vorhanden – eine Kopie des Kfz-Führerscheins. Je nach Verband kann zusätzlich ein Auszug aus dem Fahreignungsregister nötig sein."
+    answer: "In der Regel ein ausgefülltes Antragsformular des zuständigen Verbands (DSV oder DMYV), ein biometrisches Passbild, ein ärztliches Zeugnis über Seh- und Hörvermögen und eine Kopie des gültigen Kfz-Führerscheins. Wer keinen Kfz-Führerschein vorlegt, braucht auf Verlangen des Prüfungsausschusses ein Führungszeugnis (§ 7 SpFV). Unter 18 Jahren kommt die Zustimmung der gesetzlichen Vertreter dazu."
   - question: "Kann ich mich ohne Bootsschule zur SBF-Prüfung anmelden?"
     answer: "Ja. Du kannst dich als Direktbewerber ohne Bootsschule direkt bei einem Prüfungsausschuss von DSV oder DMYV anmelden. Das ist günstiger, du musst dich aber selbst um Termin, Unterlagen und die korrekte Anmeldung kümmern – sinnvoll, wenn du autodidaktisch mit App und Büchern gelernt hast."
   - question: "Ab welchem Alter kann ich den SBF Binnen und SBF See machen?"
-    answer: "Der SBF Binnen und der SBF See sind jeweils ab 16 Jahren möglich. Die Prüfung kannst du oft schon kurz vor Erreichen des Mindestalters ablegen – ausgehändigt wird der Führerschein dann zum Geburtstag."
+    answer: "Der SBF Binnen unter Motor und der SBF See sind ab 16 Jahren möglich, der SBF Binnen unter Segel ab 14. Die Prüfung kannst du oft schon kurz vor Erreichen des Mindestalters ablegen – ausgehändigt wird der Führerschein dann zum Geburtstag."
 howTo:
   name: "Zur SBF-Prüfung anmelden"
   description: "So meldest du dich Schritt für Schritt zur Sportbootführerschein-Prüfung bei DSV oder DMYV an."
@@ -65,16 +65,18 @@ Für die Anmeldung zur SBF-Prüfung benötigst du in der Regel:
 
 - **Ausgefülltes Antragsformular** des zuständigen Verbands (DSV oder DMYV)
 - **Biometrisches Passbild** für den späteren Führerschein
-- **Ärztliches Zeugnis** über Seh- und Hörvermögen (Tauglichkeit) – nicht älter als meist 12 Monate
-- **Kopie eines gültigen Personalausweises oder Reisepasses** zum Altersnachweis
-- Falls vorhanden: **Kopie eines Kfz-Führerscheins** – manche Sehtest-/Formalitäten entfallen dann
-- Ggf. **Auszug aus dem Fahreignungsregister** (Flensburg), je nach Verband und Vorgaben
+- **Ärztliches Zeugnis** über Seh- und Hörvermögen (Tauglichkeit) – 12 Monate gültig; die Praxis schickt es direkt an den Prüfungsausschuss. Es entfällt nur, wenn du innerhalb des letzten Jahres den anderen SBF durch Prüfung erworben hast
+- **Kopie des gültigen Kfz-Führerscheins**. Er ersetzt nicht das ärztliche Zeugnis und den Sehtest
+- Ohne Kfz-Führerschein: auf Verlangen des Prüfungsausschusses ein **Führungszeugnis**
+- **Unter 18 Jahren:** Zustimmung der gesetzlichen Vertreter
+- **Personalausweis oder Reisepass** für den Prüfungstag
 
 Welche Dokumente genau verlangt werden, hängt vom Verband und Prüfungsort ab. Deine Bootsschule oder der Prüfungsausschuss gibt dir die aktuelle Liste.
 
 ## Mindestalter
 
-- **[SBF Binnen](/sbf-binnen/):** ab 16 Jahren
+- **[SBF Binnen](/sbf-binnen/) unter Motor:** ab 16 Jahren
+- **SBF Binnen unter Segel:** ab 14 Jahren
 - **[SBF See](/sbf-see/):** ab 16 Jahren
 
 Die Prüfung kannst du oft schon kurz **vor** Erreichen des Mindestalters ablegen – ausgehändigt wird der Führerschein dann zum Geburtstag.

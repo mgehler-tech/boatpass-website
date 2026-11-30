@@ -23,11 +23,11 @@ howTo:
       text: "Leite ab, wer nach den Ausweichregeln Vorrang hat und wie viel Abstand nötig ist."
 faq:
   - question: "Was sind Signalkörper und wofür werden sie verwendet?"
-    answer: "Signalkörper, auch Tagzeichen genannt, sind einfache schwarze Formen wie Ball, Kegel, Zylinder und Raute, die tagsüber am Mast oder Want gesetzt werden. Sie zeigen bei Tageslicht an, um was für ein Fahrzeug es sich handelt, wenn Positionslichter nicht sichtbar sind."
+    answer: "Signalkörper, auch Tagzeichen genannt, sind Formen wie Ball, Kegel, Zylinder und Raute, die tagsüber am Mast oder Want gesetzt werden. Nach den KVR sind sie schwarz, auf Binnenschifffahrtsstraßen führt ein Schleppverband gelbe Zeichen. Sie zeigen bei Tageslicht an, um was für ein Fahrzeug es sich handelt, wenn Positionslichter nicht sichtbar sind."
   - question: "Was ist der Unterschied zwischen Schubverband und Schleppverband bei den Signalkörpern?"
     answer: "Ein starr gekoppelter Schubverband wird nach den Kollisionsverhütungsregeln wie ein einziges Fahrzeug behandelt und führt entsprechend nur eine einzige Lichter- beziehungsweise Signalkörper-Kombination. Ein Schleppverband besteht dagegen aus zwei getrennt erkennbaren Einheiten, die jeweils eigene Signalkörper zeigen."
   - question: "Wann muss ein Schleppzug zusätzlich eine Raute führen?"
-    answer: "Überschreitet die Länge des Schleppzugs, gemessen vom Heck des schleppenden bis zum Ende des letzten geschleppten Fahrzeugs, 200 Meter, müssen sowohl das schleppende als auch das geschleppte Fahrzeug eine Raute führen. Ein schwer erkennbarer, teilweise getauchter geschleppter Gegenstand führt zusätzlich eine Raute an seinem äußersten Ende."
+    answer: "Auf See: Überschreitet die Länge des Schleppzugs, gemessen vom Heck des schleppenden bis zum Ende des letzten geschleppten Fahrzeugs, 200 Meter, müssen sowohl das schleppende als auch das geschleppte Fahrzeug eine Raute führen. Ein schwer erkennbarer, teilweise getauchter geschleppter Gegenstand führt zusätzlich eine Raute an seinem äußersten Ende. Auf Binnenschifffahrtsstraßen gibt es die Raute nicht: Dort führt der Schlepper einen gelben Zylinder, das geschleppte Fahrzeug einen gelben Ball (§ 3.09 BinSchStrO)."
   - question: "Wie unterscheidet man manövrierunfähig von manövrierbehindert am Signalkörper?"
     answer: "Manövrierunfähige Fahrzeuge, etwa bei Maschinenausfall, führen zwei schwarze Bälle übereinander. Manövrierbehinderte Fahrzeuge, etwa beim Baggern oder Schleppen eines schweren Verbands, führen drei Signalkörper in der Reihenfolge Ball-Raute-Ball."
 ---
@@ -57,11 +57,18 @@ Auf Binnenwasserstraßen begegnen dir häufig **Verbände**, also mehrere Fahrze
 
 Für dich als Beobachter ist der wichtigste Unterschied, wie das Fahrzeug lichtmäßig auftritt: Ein starr gekoppelter Schubverband wird nach den Kollisionsverhütungsregeln wie **ein einziges Fahrzeug** behandelt und führt entsprechend auch nur eine einzige Positionslichter-Kombination. Ein Schleppverband dagegen besteht aus zwei getrennt erkennbaren Einheiten, dem schleppenden und dem geschleppten Fahrzeug, die jeweils eigene Lichter zeigen. Wie diese Lichter im Einzelnen aussehen, erklärt der Artikel zur [Lichterführung](/blog/lichterfuehrung-erklaert/) genauer.
 
-Gerade auf großen Binnenwasserstraßen wie dem Rhein begegnen dir Schubverbände, die aus mehreren Leichtern bestehen und dadurch deutlich länger und breiter wirken als ein einzelnes Frachtschiff. Für dich als Sportbootführer bedeutet das: Halte bei solchen Verbänden reichlich Abstand und rechne damit, dass sie kaum ausweichen können, selbst wenn du formal Kurshalter wärst. Wie Schubverbände und andere Fahrzeuge auf Binnengewässern gekennzeichnet sind, übst du mit den [Fragen zu Lichtern und Sichtzeichen im SBF Binnen](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/).
+Gerade auf großen Binnenwasserstraßen wie dem Rhein begegnen dir Schubverbände, die aus mehreren Leichtern bestehen und dadurch deutlich länger und breiter wirken als ein einzelnes Frachtschiff. Für dich als Sportbootführer bedeutet das: Halte bei solchen Verbänden reichlich Abstand und rechne damit, dass sie kaum ausweichen können, denn als Kleinfahrzeug musst du ihnen auf Binnenschifffahrtsstraßen ohnehin immer den nötigen Raum lassen. Wie Schubverbände und andere Fahrzeuge auf Binnengewässern gekennzeichnet sind, übst du mit den [Fragen zu Lichtern und Sichtzeichen im SBF Binnen](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/).
 
-### Die Raute bei langen Schleppzügen
+### Schleppverbände auf Binnenschifffahrtsstraßen: gelber Zylinder und gelber Ball
 
-Für Schleppverbände gibt es eine zusätzliche Regel, die tagsüber gilt: Beträgt die Länge des Schleppzugs, gemessen vom Heck des schleppenden Fahrzeugs bis zum äußersten Ende des letzten geschleppten Fahrzeugs oder Gegenstands, **mehr als 200 Meter**, müssen sowohl das schleppende als auch das geschleppte Fahrzeug zusätzlich eine **Raute** dort führen, wo sie am besten zu sehen ist. Ist das letzte Geschleppte ein schwer erkennbares, teilweise getauchtes Fahrzeug oder ein solcher Gegenstand, führt es außerdem eine Raute an oder nahe dem äußersten Ende, damit du als Kreuzungspartner erkennst, wo der Schleppzug tatsächlich endet.
+Auf Binnenschifffahrtsstraßen gelten für Schleppverbände eigene Tagzeichen (§ 3.09 BinSchStrO), und genau die fragt der SBF Binnen ab (amtliche Fragen 121 und 122):
+
+- **Fahrzeug an der Spitze (Schlepper):** ein **gelber Zylinder**, oben und unten mit je einem schwarzen und einem weißen Streifen eingefasst, auf dem Vorschiff.
+- **Geschlepptes Fahrzeug:** ein **gelber Ball**.
+
+### Auf See: die Raute bei langen Schleppzügen
+
+Auf See gibt es für Schleppverbände eine zusätzliche Regel der KVR, die tagsüber gilt: Beträgt die Länge des Schleppzugs, gemessen vom Heck des schleppenden Fahrzeugs bis zum äußersten Ende des letzten geschleppten Fahrzeugs oder Gegenstands, **mehr als 200 Meter**, müssen sowohl das schleppende als auch das geschleppte Fahrzeug zusätzlich eine **Raute** dort führen, wo sie am besten zu sehen ist. Ist das letzte Geschleppte ein schwer erkennbares, teilweise getauchtes Fahrzeug oder ein solcher Gegenstand, führt es außerdem eine Raute an oder nahe dem äußersten Ende, damit du als Kreuzungspartner erkennst, wo der Schleppzug tatsächlich endet.
 
 Kann ein geschlepptes Fahrzeug, etwa ein unbemannter Ponton, die vorgeschriebenen Lichter oder Signalkörper aus baulichen Gründen nicht führen, müssen alle möglichen Maßnahmen getroffen werden, um es trotzdem zu beleuchten oder zumindest erkennbar zu machen. Für dich als Verkehrsteilnehmer bedeutet das in der Praxis: Siehst du eine Raute an einem sonst unauffälligen Fahrzeug oder Gegenstand, gehört es sehr wahrscheinlich zu einem Schleppverband, und du solltest reichlich Abstand zur gesamten Länge des Zuges halten, nicht nur zum sichtbaren Schlepper.
 

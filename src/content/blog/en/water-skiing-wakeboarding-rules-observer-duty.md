@@ -48,7 +48,7 @@ For the observer to actually do this job, the boat has to offer enough space for
 
 ## Permitted Times: Daylight and Good Visibility Only
 
-Water skiing on federal inland waterways is generally only allowed between **sunrise and sunset**, unless supplementary signs at the E.17 marker set different times. On coastal waterways, Section 31(3) of the SeeSchStrO is explicit: at night, in reduced visibility, and during specially announced closed periods, neither water skiing nor towing a water sports attachment is allowed. Both rules follow the same logic: the observer, the skipper, and other traffic all need to be able to see and recognize each other in good time.
+Water skiing on federal inland waterways is generally only allowed between **sunrise and sunset**, unless supplementary signs at the E.17 marker set different times, and only with **visibility of more than 1,000 m** (Section 1 WasSkiV). On coastal waterways, Section 31(3) of the SeeSchStrO is explicit: at night, in reduced visibility, and during specially announced closed periods, neither water skiing nor towing a water sports attachment is allowed. Both rules follow the same logic: the observer, the skipper, and other traffic all need to be able to see and recognize each other in good time.
 
 ## Behavior on the Water: Giving Way and Staying in the Wake
 
@@ -64,7 +64,7 @@ Alongside classic water skiing and wakeboarding, inflatable towed attachments su
 
 ## Special Events: Jumps, Slalom, and Shows
 
-Anyone wanting to jump a ramp, use a slalom course, or put on a water ski show is operating outside normal in-the-wake towing. Under the WasSkiV, these activities aren't automatically permitted; they require a separate permit from the responsible authority. If you're planning an event or training session involving special manoeuvres, sort out that permit early rather than improvising jumps on a regular water ski route.
+Anyone wanting to jump a ramp, use a slalom course, or put on a water ski show is operating outside normal in-the-wake towing. The WasSkiV itself requires a permit from the federal waterways directorate (GDWS) in two cases: when several people ski on bars or devices fixed to the side of the boat, and for kite or parachute flying (Section 4 WasSkiV). Events need approval under shipping law in any case. If you're planning an event or training session involving special manoeuvres, sort out that permit early rather than improvising jumps on a regular water ski route.
 
 ## Who's Allowed to Drive the Towing Boat
 

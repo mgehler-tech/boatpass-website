@@ -12,8 +12,8 @@ altSlug: "motorboot-oder-segelboot-welcher-sbf"
 faq:
   - question: "Does the SBF Inland distinguish between engine and sail?"
     answer: "Yes. The SBF Inland has two separate scopes: under engine and under sail. The sailing scope adds 47 additional sailing questions and its own practical exam. The minimum age is 16 under engine, but already 14 under sail."
-  - question: "Does the SBF Coastal cover engine and sail together?"
-    answer: "Yes. The SBF Coastal has no such split – the licence covers motorboats and sailboats on sea waterways together. The question catalogue contains 285 questions with no separate sailing block, and the minimum age is uniformly 16. You should still build up practical sailing experience deliberately."
+  - question: "Does the SBF Coastal also cover sailing?"
+    answer: "The SBF Coastal is a licence for boats with an engine (section 4 SpFV). Pure sailing is licence-free on sea waterways. A sailing yacht with more than 11.03 kW of engine power still requires the SBF Coastal. The question catalogue contains 285 questions with no separate sailing block, and the minimum age is uniformly 16. You should still build up practical sailing experience deliberately."
   - question: "Is it worth studying engine and sail together?"
     answer: "If you're not ready to commit, or you want to run both anyway, preparing for both together saves you a later add-on exam along with a new registration and fee, especially since the base questions are identical. If you're certain you'll only run a motorboat, you can skip the 47 sailing questions and the sailing practical."
 ---
@@ -22,7 +22,7 @@ Before you start preparing for the Sportbootführerschein, Germany's sport boat 
 
 ## SBF Inland Separates Under Engine and Under Sail
 
-The [SBF Inland](/en/sbf-inland/) has two separate scopes: **under engine** and **under sail**. If you only want to run a motorboat, you register for the exam under engine. If you also or exclusively want to sail, you additionally need the sailing scope, and that affects several things:
+The [SBF Inland](/en/sbf-inland/) has two separate scopes: **under engine** and **under sail**. If you only want to run a motorboat, you register for the exam under engine. If you also or exclusively want to sail, the sailing scope is the right one. For boats with more than 6 m² of sail area it is only mandatory on the Berlin and Brandenburg waters listed in annex 8 of the SpFV (for example Wannsee, Tegeler See and Müggelsee); charter companies and clubs often require it elsewhere, too. It affects several things:
 
 - **Minimum age:** the SBF Inland under engine requires a minimum age of 16, while the sailing scope can already be taken from age 14.
 - **Theory:** on top of the [72 base questions](/en/sbf-basic-questions/) and 181 specific inland questions, the sailing scope adds [47 further sailing questions](/en/sbf-inland-exam-questions/sailing/) that you have to learn separately.
@@ -30,11 +30,11 @@ The [SBF Inland](/en/sbf-inland/) has two separate scopes: **under engine** and 
 
 If you take the SBF Inland under engine only, you don't have to learn the sailing questions or prove sailing practice. The reverse also holds: if you only want to sail, you can in theory limit yourself to that scope, though in practice most sailing schools and instructors cover both scopes together, because many manoeuvres overlap.
 
-## SBF Coastal Covers Engine and Sail Together
+## SBF Coastal Only Covers the Engine
 
-The [SBF Coastal](/en/sbf-coastal/) doesn't have this split. The official question catalogue for the SBF Coastal contains 72 base questions and 213 specific coastal questions, 285 in total, with no separate block of sailing questions the way the SBF Inland catalogue has. The licence therefore covers both running a motorboat and sailing a boat on sea waterways. The minimum age is 16 across the board.
+The [SBF Coastal](/en/sbf-coastal/) doesn't have this split. The official question catalogue for the SBF Coastal contains 72 base questions and 213 specific coastal questions, 285 in total, with no separate block of sailing questions the way the SBF Inland catalogue has. It is a licence for recreational boats **with an engine** (section 4 SpFV). No licence is prescribed for pure sailing on sea waterways; a sailing yacht whose engine has more than 11.03 kW (15 HP), however, may only be operated with the SBF Coastal. The minimum age is 16 across the board.
 
-That doesn't mean sailing at sea requires no extra practice, quite the opposite: if you plan to sail on coastal waters, you should deliberately build up practical sailing experience, regardless of the fact that the theory catalogue doesn't separate it out. For more on how the SBF Coastal otherwise differs from the SBF Inland, for example the additional navigation task, see [SBF Inland vs. SBF Coastal](/en/blog/sbf-inland-vs-coastal/).
+That doesn't mean sailing at sea requires no extra practice, quite the opposite: if you plan to sail on coastal waters, you should deliberately build up practical sailing experience, because sailing is not examined in the SBF Coastal, neither in theory nor in practice. Voluntary certificates such as the SKS exist for that. For more on how the SBF Coastal otherwise differs from the SBF Inland, for example the additional navigation task, see [SBF Inland vs. SBF Coastal](/en/blog/sbf-inland-vs-coastal/).
 
 ## Theory Workload: How Much Extra Studying Does Sailing Add?
 
@@ -90,7 +90,7 @@ If you're still unsure which licence and scope actually fits what you have in mi
 
 ## Conclusion
 
-Engine or sail is more than a matter of taste, it directly determines how much theory you study and which practical skills you have to demonstrate. For the SBF Inland, the sailing scope means 47 additional questions and its own practical exam; for the SBF Coastal, that split doesn't exist in theory, even though practical sailing experience should still be built up deliberately. Think honestly, before you register, about how you actually plan to boat going forward, it saves study time and unnecessary add-on exams. With the [BoatPass boating licence app](/en/) you can study the complete official ELWIS question catalogue, sailing questions included, and practice in exam mode no matter which scope you choose.
+Engine or sail is more than a matter of taste, it directly determines how much theory you study and which practical skills you have to demonstrate. For the SBF Inland, the sailing scope means 47 additional questions and its own practical exam; the SBF Coastal only covers the engine, and you should still build up practical sailing experience deliberately. Think honestly, before you register, about how you actually plan to boat going forward, it saves study time and unnecessary add-on exams. With the [BoatPass boating licence app](/en/) you can study the complete official ELWIS question catalogue, sailing questions included, and practice in exam mode no matter which scope you choose.
 
 ## Sources
 

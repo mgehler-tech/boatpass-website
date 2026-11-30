@@ -10,7 +10,7 @@ author: "Marius Gehler"
 altSlug: "sbf-gueltigkeit-welcher-schein-wo"
 faq:
   - question: "Where is SBF Inland valid, and where is SBF Coastal valid?"
-    answer: "SBF Inland is valid on inland waterways (rivers, canals, and lakes inland), while SBF Coastal is valid on maritime waterways (coastal waters on the North and Baltic Sea, plus the lower reaches of certain rivers). The exact boundary is set by section 1 of the Maritime Traffic Regulations (Seeschifffahrtsstraßen-Ordnung, SeeSchStrO)."
+    answer: "SBF Inland is valid on inland waterways (federal waterways inland), while SBF Coastal is valid on maritime waterways (coastal waters on the North and Baltic Sea, plus the lower reaches of certain rivers). The exact boundary is set by section 1 of the Maritime Traffic Regulations (Seeschifffahrtsstraßen-Ordnung, SeeSchStrO)."
   - question: "Up to where on the Elbe do I need the SBF Coastal?"
     answer: "From the mouth of the Elbe up to the Port of Hamburg, you need the SBF Coastal (the boundary is at Elbe km 638.98 on the right bank and km 633.35 on the left bank). The Port of Hamburg has a special legal status: under the boating licence regulation it counts as neither a maritime nor an inland waterway. In practice both the SBF Coastal and the SBF Inland are considered sufficient there, but we have not found an explicit regulation on this. Above the port, the SBF Inland applies."
   - question: "Is the German boating licence valid abroad?"
@@ -18,14 +18,14 @@ faq:
   - question: "How long is the SBF valid?"
     answer: "The German SBF with ICC is valid for life – no renewal or re-issue needed. That's an advantage over the licences of some other countries, which have to be renewed regularly."
   - question: "When do I need both licences?"
-    answer: "When you want to navigate both coastal and inland waters. The combined exam saves around €100 in exam fees, and the 72 basic questions are identical for both licences."
+    answer: "When you want to navigate both coastal and inland waters. The combined exam saves around €53 to €100 in exam fees, depending on the order, and the 72 basic questions are identical for both licences."
 ---
 
 One of the most common questions around the German boating licence: where exactly is my licence valid? The answer isn't always intuitive – especially in the river estuaries on the coast and abroad there are pitfalls. Here's the complete overview. If you just want to quickly find out which licence you need for your plans, see our [licences overview](/en/licenses/).
 
 ## The basic rule
 
-- **SBF Inland** is valid on inland waterways – rivers, canals and lakes inland.
+- **SBF Inland** is valid on inland waterways – that is, on the rivers, canals and lakes that are federal waterways. On state waters, state law applies.
 - **SBF Coastal** is valid on maritime waterways – the coastal waters of the North and Baltic Sea as well as the lower reaches of certain rivers.
 
 The exact boundary is set by the **Maritime Traffic Regulations (Seeschifffahrtsstraßen-Ordnung, SeeSchStrO), § 1**. It defines precisely, for each river, the point from which the SBF Coastal applies and where the SBF Inland takes over. To see how the scope of the SeeSchStrO and the COLREGs comes up in the theory exam, look at the [SBF Coastal exam questions on law and basic rules](/en/sbf-coastal-exam-questions/law-and-basic-rules/).
@@ -66,10 +66,12 @@ The Kiel Canal connects the North and Baltic Seas and is part of the maritime wa
 | Warnow up to Rostock | SBF Coastal |
 | Kiel Canal | SBF Coastal |
 | Rhine, Danube, Mosel | SBF Inland |
-| Müritz, Chiemsee, Lake Constance* | SBF Inland |
+| Müritz | SBF Inland |
+| Lake Constance | Bodenseeschifferpatent* |
+| Chiemsee, Ammersee, Starnberger See | State law: no SBF prescribed, motorboats with combustion engines need a permit |
 | Berlin waters (Havel, Spree) | SBF Inland |
 
-*\*Lake Constance has its own regulation – there the [Lake Constance Boating Licence](/en/blog/lake-constance-boat-license/) (Bodenseeschifferpatent, BSP) is required.*
+*\*Lake Constance has its own regulation – above 4.4 kW of engine power or 12 m² of sail area, the [Lake Constance Boating Licence](/en/blog/lake-constance-boat-license/) (Bodenseeschifferpatent, BSP) is required.*
 
 ## SBF abroad: where is the German licence valid?
 

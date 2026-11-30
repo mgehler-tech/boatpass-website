@@ -53,8 +53,8 @@ Neben dem Wechsel zu Verbandsscheinen bringt die Sportschifffahrtsverordnung ein
 
 Bisher galt:
 
-- **Verbrennungsmotor:** Führerscheinpflicht ab 11,03 kW (15 PS)
-- **Elektromotor:** Führerscheinpflicht ab 7,5 kW (ca. 10 PS)
+- **Verbrennungsmotor:** Führerscheinpflicht über 11,03 kW (15 PS)
+- **Elektromotor:** Führerscheinpflicht über 7,5 kW (ca. 10 PS)
 
 Künftig gilt **einheitlich für alle Antriebsarten:** Führerscheinpflicht ab **11,03 kW (15 PS)**.
 

@@ -27,7 +27,7 @@ faq:
   - question: "Wie läuft die SBF-Prüfung ab?"
     answer: "Sie besteht aus drei Teilen: einer schriftlichen Theorieprüfung mit 30 Multiple-Choice-Fragen in 45 Minuten ohne Hilfsmittel, einer Knotenprüfung sowie einer praktischen Prüfung mit Manövern wie Anlegen, Ablegen und Boje-über-Bord."
   - question: "Ab welcher Motorleistung braucht man einen Sportbootführerschein?"
-    answer: "Ab einer Motorleistung von 11,03 kW, umgerechnet 15 PS, bei Verbrennungsmotoren beziehungsweise 7,5 kW bei Elektromotoren ist ein Führerschein Pflicht. Wer mit einem stärkeren Boot ohne Schein fährt, riskiert Bußgeld und Versicherungsprobleme."
+    answer: "Bei mehr als 11,03 kW Motorleistung, umgerechnet 15 PS, bei Verbrennungsmotoren beziehungsweise 7,5 kW bei Elektromotoren ist ein Führerschein Pflicht. Wer mit einem stärkeren Boot ohne Schein fährt, riskiert Bußgeld und Versicherungsprobleme."
 ---
 
 Jedes Jahr fallen viele SBF-Kandidaten bei der [SBF-Prüfung](/sbf-pruefung-ablauf/) durch – obwohl sie sich vorbereitet haben. Meistens stecken dieselben Fehler dahinter. Hier sind die häufigsten davon, konkret und mit Lösungen.
@@ -48,7 +48,7 @@ Wenn du auf kreuzendem Kurs auf ein anderes Boot blickst und **rotes Licht siehs
 - Ein kurzer Ton (·): "Ich weiche nach **Steuerbord** aus"
 - Zwei kurze Töne (··): "Ich weiche nach **Backbord** aus"
 - Drei kurze Töne (···): "Meine Maschine läuft rückwärts"
-- Fünf kurze Töne (·····): Warnsignal bei Gefahr
+- Fünf kurze Töne (·····): auf See Warnsignal („Ich verstehe deine Absicht nicht“), auf Binnenschifffahrtsstraßen „Man kann mich nicht überholen“
 
 **Lösung:** Lerne diese Regeln nicht auswendig, sondern verstehe die Logik dahinter. Übe mit Bildern und Diagrammen. Die BoatPass-App zeigt Schwachstellen automatisch öfter – Lichterführung sollte in deiner persönlichen Fehlerstatistik auf unter 20% Fehlerquote kommen. Gezielt trainieren kannst du das mit den [Prüfungsfragen zu Lichtern und Sichtzeichen im SBF Binnen](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/).
 
@@ -56,7 +56,7 @@ Wenn du auf kreuzendem Kurs auf ein anderes Boot blickst und **rotes Licht siehs
 
 Die Prüfungsfragen können leicht anders formuliert sein als beim Lernen – wer nur auswendig lernt, stolpert bei der kleinsten Variante. Das gilt besonders für **Ausweich- und Vorfahrtsregeln**:
 
-- Ein Segelboot hat **nicht** immer Vorfahrt vor einem Motorboot. Ein Segelboot, das seine Maschine eingeschaltet hat, gilt als Motorboot.
+- Ein Segelboot hat **nicht** immer Vorfahrt vor einem Motorboot. Ein Segelboot, das seine Maschine eingeschaltet hat, gilt als Motorboot. Und auf Binnenschifffahrtsstraßen muss jedes Kleinfahrzeug, auch unter Segel, den größeren Schiffen Raum lassen.
 - Auf engen Fahrwassern gelten besondere Regeln – tiefgehende Fahrzeuge haben unter Umständen Vorrang.
 - Berufsschifffahrt hat auf Bundeswasserstraßen grundsätzlich Vorrang vor Sportbooten.
 

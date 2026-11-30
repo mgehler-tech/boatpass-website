@@ -14,7 +14,7 @@ howTo:
   description: "Ein festes Schema für Ausweichfragen in der SBF-Prüfung – vom Fahrzeugtyp bis zur richtigen Ausweichregel."
   steps:
     - name: "Fahrzeugtypen bestimmen"
-      text: "Kläre, was du selbst bist und was der andere ist (Motor, Segel, Fischer …), und prüfe die Rangordnung."
+      text: "Kläre, was du selbst bist und was der andere ist (Motor, Segel, Fischer …), und prüfe die Rangordnung. Binnen weicht ein Kleinfahrzeug immer dem größeren Fahrzeug aus."
     - name: "Begegnungssituation bestimmen"
       text: "Bei gleichem Fahrzeugtyp bestimmst du, ob die Begegnung entgegengesetzt, kreuzend oder ein Überholvorgang ist."
     - name: "Regel anwenden"
@@ -25,14 +25,14 @@ faq:
   - question: "Gibt es auf dem Wasser eine Vorfahrt wie im Straßenverkehr?"
     answer: "Nein, auf dem Wasser gibt es keine Vorfahrt, sondern nur Ausweich- und Kurshaltepflicht. Der Ausweichpflichtige muss frühzeitig und deutlich ausweichen, der Kurshalter muss Kurs und Geschwindigkeit beibehalten."
   - question: "Welches Fahrzeug muss laut Rangordnung ausweichen?"
-    answer: "Grundsätzlich weicht ein Maschinenfahrzeug einem Segelfahrzeug aus, das Segelfahrzeug einem Fischereifahrzeug, das Fischereifahrzeug einem manövrierbehinderten Fahrzeug, und alle weichen einem manövrierunfähigen Fahrzeug aus. Wer leichter manövrieren kann, weicht also dem aus, der es schwerer hat."
+    answer: "Auf See weicht ein Maschinenfahrzeug einem Segelfahrzeug aus, das Segelfahrzeug einem Fischereifahrzeug, und alle drei weichen manövrierbehinderten und manövrierunfähigen Fahrzeugen aus (KVR Regel 18). Auf Binnenschifffahrtsstraßen müssen Kleinfahrzeuge allen übrigen Fahrzeugen Raum lassen, auch unter Segel (§ 6.02 BinSchStrO)."
   - question: "Wer muss ausweichen, wenn sich zwei Motorboote kreuzen?"
     answer: "Ausweichpflichtig ist, wer das andere Boot an Steuerbord hat, und sollte so ausweichen, dass er nach Möglichkeit hinter dem anderen Boot vorbeifährt. Kommt das andere Boot also von rechts, musst du ausweichen, während das andere Boot Kurshalter bleibt."
   - question: "Wer muss beim Überholen ausweichen?"
     answer: "Beim Überholen muss immer der Überholende ausweichen, unabhängig davon, ob es sich um ein Motor- oder Segelboot handelt. Überholer ist, wer sich einem anderen Fahrzeug aus einer Richtung von mehr als 22,5 Grad achterlicher als querab nähert."
 ---
 
-„Wer hat hier eigentlich Vorfahrt?" – diese Frage führt auf dem Wasser schnell in die Irre. Denn anders als im Straßenverkehr gibt es bei Booten **keine Vorfahrt**. Es gibt nur Ausweichregeln: Einer muss ausweichen, der andere hält Kurs. Dieser Artikel erklärt die wichtigsten Regeln der [Kollisionsverhütung (KVR)](/blog/kollisionsverhuetungsregeln-kvr-ueberblick/) – ein zentrales Thema in jeder [SBF-Prüfung](/sbf-pruefung-ablauf/), egal ob [SBF Binnen](/sbf-binnen/) oder [SBF See](/sbf-see/).
+„Wer hat hier eigentlich Vorfahrt?" – diese Frage führt auf dem Wasser schnell in die Irre. Denn anders als im Straßenverkehr gibt es bei Booten **keine Vorfahrt**. Es gibt nur Ausweichregeln: Einer muss ausweichen, der andere hält Kurs. Dieser Artikel erklärt die wichtigsten Regeln der [Kollisionsverhütung auf See (KVR)](/blog/kollisionsverhuetungsregeln-kvr-ueberblick/) und was auf Binnenschifffahrtsstraßen anders ist – ein zentrales Thema in jeder [SBF-Prüfung](/sbf-pruefung-ablauf/), ob [SBF Binnen](/sbf-binnen/) oder [SBF See](/sbf-see/).
 
 ## Vorfahrt? Gibt es nicht.
 
@@ -43,21 +43,29 @@ In den Kollisionsverhütungsregeln (KVR) spricht man bewusst nicht von Vorfahrt,
 
 Wichtig: Auch der Kurshalter muss handeln, wenn eine Kollision sonst unvermeidbar wird. Sicherheit geht immer vor Regel.
 
-## Die Rangordnung der Fahrzeuge
+## Die Rangordnung der Fahrzeuge auf See
 
-Welches Fahrzeug ausweichen muss, ergibt sich aus einer **Rangordnung**. Grundsatz: Wer leichter manövrieren kann, weicht dem aus, der es schwerer hat. Von „muss ausweichen" (unten) zu „hat Vorrang" (oben):
+Welches Fahrzeug auf See ausweichen muss, ergibt sich aus einer **Rangordnung** (KVR Regel 18). Grundsatz: Wer leichter manövrieren kann, weicht dem aus, der es schwerer hat. Von „muss ausweichen" (unten) zu „hat Vorrang" (oben):
 
-1. **Manövrierunfähiges Fahrzeug** (z. B. Maschinenausfall) – höchster Vorrang
-2. **Manövrierbehindertes Fahrzeug** (z. B. beim Baggern, Schleppen)
-3. **Fischereifahrzeug** (in Ausübung der Fischerei)
-4. **Segelfahrzeug**
-5. **Maschinenfahrzeug** – muss am ehesten ausweichen
+1. **Manövrierunfähiges Fahrzeug** (z. B. Maschinenausfall) und **manövrierbehindertes Fahrzeug** (z. B. beim Baggern) – höchster Vorrang, untereinander gibt es keine Rangfolge
+2. **Fischereifahrzeug** (in Ausübung der Fischerei)
+3. **Segelfahrzeug**
+4. **Maschinenfahrzeug** – muss am ehesten ausweichen
 
-**Merkhilfe:** Ein Maschinenfahrzeug weicht dem Segler aus, der Segler dem Fischer, der Fischer dem Manövrierbehinderten – und alle dem Manövrierunfähigen.
+**Merkhilfe:** Ein Maschinenfahrzeug weicht dem Segler aus, der Segler dem Fischer – und alle drei dem Manövrierbehinderten und dem Manövrierunfähigen.
 
 > **Hinweis SBF See:** KVR Regel 18d kennt zusätzlich das **tiefgangbehinderte Fahrzeug** (*vessel constrained by her draught* – drei rote Rundumlichter senkrecht). Andere Fahrzeuge dürfen seine sichere Durchfahrt nicht behindern. Es steht nicht formal in der Rangordnung oben, sondern ist eine eigenständige Sonderkategorie.
 
 > **Sonderfall Zugboot:** Außerhalb der allgemeinen Rangordnung gilt auf Seeschifffahrtsstraßen eine eigene Regel für Zugboote, die Wasserskiläufer oder Wassersportanhänge schleppen: Sie müssen grundsätzlich allen anderen Fahrzeugen ausweichen. Details dazu im Artikel [Wasserskifahren und Wakeboarden: Regeln, Beobachterpflicht und Kennzeichnung](/blog/wasserskifahren-wakeboarden-regeln-beobachterpflicht/).
+
+## Auf Binnenschifffahrtsstraßen: Kleinfahrzeuge weichen aus
+
+Die Rangordnung der KVR gilt auf See. Auf den Binnenschifffahrtsstraßen gilt die Binnenschifffahrtsstraßen-Ordnung, und dort zählt zuerst die Größe:
+
+- **Kleinfahrzeuge** (unter 20 m, also praktisch alle Sportboote) müssen **allen übrigen Fahrzeugen** den Raum lassen, den diese für Kurs und Manöver brauchen. Sie können nicht verlangen, dass ein großes Schiff ihnen ausweicht. Das gilt auch unter Segel (§ 6.02 BinSchStrO).
+- **Kleinfahrzeuge untereinander** (§ 6.02a): Motor weicht Segel und Muskelkraft aus, Muskelkraft weicht Segel aus.
+- **Zwei Motorboote:** entgegengesetzte Kurse beide nach Steuerbord; bei kreuzenden Kursen weicht aus, wer das andere an Steuerbord hat.
+- **Zwei Segelboote:** Wind von Backbord weicht Wind von Steuerbord, bei Wind von derselben Seite weicht Luv Lee.
 
 ## Zwei Maschinenfahrzeuge
 
@@ -84,7 +92,7 @@ Treffen zwei Segelboote aufeinander, entscheidet der Wind:
 
 ## Im engen Fahrwasser
 
-Im engen Fahrwasser und auf Binnenschifffahrtsstraßen gelten Sonderregeln:
+Im engen Fahrwasser gelten auf See Sonderregeln (KVR Regel 9):
 
 - Fahrzeuge müssen sich **so weit rechts wie möglich** halten.
 - Kleine Fahrzeuge (unter 20 m) und Segelfahrzeuge dürfen die Durchfahrt eines Fahrzeugs behindern, das **nur innerhalb des Fahrwassers** sicher fahren kann (z. B. großes Berufsschiff), **nicht**.
@@ -94,7 +102,7 @@ Im engen Fahrwasser und auf Binnenschifffahrtsstraßen gelten Sonderregeln:
 
 Bei Ausweichfragen hilft ein festes Schema:
 
-1. **Was bin ich, was ist der andere?** (Motor, Segel, Fischer …) Rangordnung prüfen.
+1. **Was bin ich, was ist der andere?** (Motor, Segel, Fischer …) Rangordnung prüfen. Im SBF Binnen zuerst fragen: Ist einer von beiden kein Kleinfahrzeug? Dann weicht das Kleinfahrzeug aus.
 2. **Bei gleichem Typ:** Begegnung (entgegengesetzt / kreuzend / überholen) bestimmen.
 3. **Steuerbord-Regel** oder **Luv/Lee** anwenden.
 4. **Im Zweifel ausweichen** – Sicherheit vor Recht haben.
@@ -103,7 +111,7 @@ In der Praxisprüfung fragt der Prüfer typische Situationen ab: „Da vorne kom
 
 ## Fazit
 
-Auf dem Wasser gibt es keine Vorfahrt, sondern Ausweich- und Kurshaltepflicht. Die Rangordnung (Maschine weicht Segel weicht Fischer weicht Manövrierbehindert weicht Manövrierunfähig), die Steuerbord-Regel bei kreuzenden Motorbooten und „Luv weicht Lee" bei Seglern sind die wichtigsten Bausteine. Wer das Schema beherrscht, löst die meisten Prüfungsfragen sicher. Eng mit den Ausweichregeln verzahnt sind die [Schallsignale](/blog/schallsignale-sbf-erklaert/) und die [Lichterführung](/blog/lichterfuehrung-erklaert/), mit denen Fahrzeuge ihre Absicht und Position ankündigen. In der BoatPass-App kannst du die Fragen zu Ausweichregeln und Verkehrsrecht gezielt mit dem offiziellen ELWIS-Fragenkatalog trainieren.
+Auf dem Wasser gibt es keine Vorfahrt, sondern Ausweich- und Kurshaltepflicht. Die Rangordnung auf See (Maschine weicht Segel weicht Fischer, alle weichen manövrierbehinderten und manövrierunfähigen Fahrzeugen), die Kleinfahrzeug-Regel auf Binnenschifffahrtsstraßen, die Steuerbord-Regel bei kreuzenden Motorbooten und „Luv weicht Lee" bei Seglern sind die wichtigsten Bausteine. Wer das Schema beherrscht, löst die meisten Prüfungsfragen sicher. Eng mit den Ausweichregeln verzahnt sind die [Schallsignale](/blog/schallsignale-sbf-erklaert/) und die [Lichterführung](/blog/lichterfuehrung-erklaert/), mit denen Fahrzeuge ihre Absicht und Position ankündigen. In der BoatPass-App kannst du die Fragen zu Ausweichregeln und Verkehrsrecht gezielt mit dem offiziellen ELWIS-Fragenkatalog trainieren.
 
 ## Quellen
 

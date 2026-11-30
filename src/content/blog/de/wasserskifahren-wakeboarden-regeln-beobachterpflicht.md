@@ -11,13 +11,13 @@ author: "Marius Gehler"
 altSlug: "water-skiing-wakeboarding-rules-observer-duty"
 faq:
   - question: "Brauche ich einen extra Schein, um jemanden beim Wasserskifahren zu ziehen?"
-    answer: "Nein, einen eigenen Schein fürs Schleppen gibt es nicht. Du brauchst den regulären Sportbootführerschein für das jeweilige Boot und Gewässer, also SBF Binnen oder SBF See. Zusätzlich schreibt die Wasserskiverordnung auf Bundeswasserstraßen vor, dass eine weitere Person als Beobachter an Bord ist."
+    answer: "Nein, einen eigenen Schein fürs Schleppen gibt es nicht. Du brauchst den regulären Sportbootführerschein für das jeweilige Boot und Gewässer, also SBF Binnen oder SBF See. Zusätzlich schreibt die Wasserskiverordnung auf Binnenschifffahrtsstraßen vor, dass eine weitere Person als Beobachter an Bord ist."
   - question: "Ist ein Beobachter beim Wasserskifahren gesetzlich vorgeschrieben?"
-    answer: "Auf Bundeswasserstraßen ja: Nach § 3 der Wasserskiverordnung (WasSkiV) darf der Bootsführer einen Wasserskiläufer nur schleppen, wenn eine weitere geeignete Person als Beobachter mitfährt, die den Läufer und die Strecke ständig im Blick behält."
+    answer: "Auf Binnenschifffahrtsstraßen ja: Nach § 3 der Wasserskiverordnung (WasSkiV) darf der Bootsführer einen Wasserskiläufer nur schleppen, wenn eine weitere geeignete Person als Beobachter mitfährt, die den Läufer und die Strecke ständig im Blick behält."
   - question: "Wo darf ich in Deutschland Wasserski fahren oder wakeboarden?"
-    answer: "Nur auf dafür freigegebenen Flächen. Auf Bundeswasserstraßen sind das mit dem Kennzeichen E.17 markierte Strecken, auf Seeschifffahrtsstraßen Flächen außerhalb des Fahrwassers, sofern sie nicht extra gesperrt sind. Auf vielen Landesgewässern gelten zusätzlich lokale Vorgaben der zuständigen Behörde."
+    answer: "Nur auf dafür freigegebenen Flächen. Auf Binnenschifffahrtsstraßen sind das mit dem Kennzeichen E.17 markierte Strecken, auf Seeschifffahrtsstraßen Flächen außerhalb des Fahrwassers, sofern sie nicht extra gesperrt sind. Auf vielen Landesgewässern gelten zusätzlich lokale Vorgaben der zuständigen Behörde."
   - question: "Muss der Wasserskiläufer eine Rettungsweste tragen?"
-    answer: "Die Wasserskiverordnung nennt kein bestimmtes Westenmodell, verlangt auf Bundeswasserstraßen aber eine Ausrüstung mit ausreichendem Auftrieb und Aufprallschutz (§ 1 WasSkiV). In der Praxis gehört eine Auftriebs- oder Prallschutzweste deshalb zur Standardausrüstung und ist auf vielen Gewässern zusätzlich durch lokale Vorschriften oder Vereinsregeln vorgeschrieben, aus Sicherheitsgründen ist sie ohnehin dringend zu empfehlen."
+    answer: "Die Wasserskiverordnung nennt kein bestimmtes Westenmodell, verlangt auf Binnenschifffahrtsstraßen aber eine Ausrüstung mit ausreichendem Auftrieb und Aufprallschutz (§ 1 WasSkiV). In der Praxis gehört eine Auftriebs- oder Prallschutzweste deshalb zur Standardausrüstung und ist auf vielen Gewässern zusätzlich durch lokale Vorschriften oder Vereinsregeln vorgeschrieben, aus Sicherheitsgründen ist sie ohnehin dringend zu empfehlen."
 ---
 
 Ein Sommertag, glattes Wasser, und hinter dem Boot zieht jemand seine ersten Schwünge auf dem Wakeboard. Wasserskifahren und Wakeboarden gehören zu den beliebtesten Wassersportarten hinter dem Motorboot, sind aber kein rechtsfreier Raum. Wo du überhaupt schleppen darfst, warum ein Beobachter an Bord Pflicht ist und was du sonst beachten musst, erklärt dieser Artikel.
@@ -26,9 +26,9 @@ Ein Sommertag, glattes Wasser, und hinter dem Boot zieht jemand seine ersten Sch
 
 Wasserskifahren ist in Deutschland nicht auf jedem Gewässer und nicht überall erlaubt, sondern nur auf ausdrücklich dafür freigegebenen Flächen. Welche Regeln gelten, hängt davon ab, auf welcher Art von Gewässer du unterwegs bist.
 
-### Bundeswasserstraßen: das Kennzeichen E.17
+### Binnenschifffahrtsstraßen: das Kennzeichen E.17
 
-Auf Bundeswasserstraßen regelt die **Wasserskiverordnung (WasSkiV)** das Wasserskilaufen. Danach ist Wasserskilaufen nur auf den Strecken und Wasserflächen erlaubt, die mit dem Schifffahrtszeichen **E.17** gekennzeichnet sind. Zusatzschilder an diesem Kennzeichen können die erlaubten Zeiten weiter einschränken. Fährst du außerhalb einer solchen markierten Strecke, ist das Schleppen eines Wasserskiläufers schlicht nicht erlaubt, unabhängig davon, wie ruhig das Gewässer gerade wirkt.
+Auf Binnenschifffahrtsstraßen regelt die **Wasserskiverordnung (WasSkiV)** das Wasserskilaufen. Danach ist Wasserskilaufen nur auf den Strecken und Wasserflächen erlaubt, die mit dem Schifffahrtszeichen **E.17** gekennzeichnet sind. Zusatzschilder an diesem Kennzeichen können die erlaubten Zeiten weiter einschränken. Fährst du außerhalb einer solchen markierten Strecke, ist das Schleppen eines Wasserskiläufers schlicht nicht erlaubt, unabhängig davon, wie ruhig das Gewässer gerade wirkt.
 
 Die Verordnung spricht vom „Wasserskilaufen", fasst darunter aber ausdrücklich alle Betätigungen, bei denen Personen von einem Fahrzeug gezogen mit oder ohne Wasserski oder auf sonstigen Gegenständen über das Wasser gleiten (§ 2 WasSkiV). Für das Wakeboarden gelten damit unmittelbar dieselben Regeln (Beobachterpflicht, Kennzeichnung, erlaubte Zeiten).
 
@@ -48,7 +48,7 @@ Damit der Beobachter seiner Aufgabe nachkommen kann, muss das Boot ausreichend P
 
 ## Erlaubte Zeiten: nur bei Tag und guter Sicht
 
-Wasserskifahren auf Bundeswasserstraßen ist grundsätzlich nur zwischen **Sonnenaufgang und Sonnenuntergang** erlaubt, sofern Zusatzschilder am Kennzeichen E.17 keine abweichenden Zeiten festlegen. Auf Seeschifffahrtsstraßen gilt nach § 31 Abs. 3 SeeSchStrO ausdrücklich: Bei Nacht, bei verminderter Sicht und während gesondert bekannt gemachter Sperrzeiten darf weder Wasserski gefahren noch ein Wassersportanhang geschleppt werden. Beide Regelungen verfolgen denselben Gedanken: Beobachter, Bootsführer und andere Verkehrsteilnehmer müssen einander bei ausreichender Sicht rechtzeitig erkennen können.
+Wasserskifahren auf Binnenschifffahrtsstraßen ist grundsätzlich nur zwischen **Sonnenaufgang und Sonnenuntergang** erlaubt, sofern Zusatzschilder am Kennzeichen E.17 keine abweichenden Zeiten festlegen, und nur bei einer **Sicht von mehr als 1.000 m** (§ 1 WasSkiV). Auf Seeschifffahrtsstraßen gilt nach § 31 Abs. 3 SeeSchStrO ausdrücklich: Bei Nacht, bei verminderter Sicht und während gesondert bekannt gemachter Sperrzeiten darf weder Wasserski gefahren noch ein Wassersportanhang geschleppt werden. Beide Regelungen verfolgen denselben Gedanken: Beobachter, Bootsführer und andere Verkehrsteilnehmer müssen einander bei ausreichender Sicht rechtzeitig erkennen können.
 
 ## Verhalten auf dem Wasser: Ausweichen und Kielwasser
 
@@ -60,11 +60,11 @@ Die WasSkiV verlangt, dass nur **verkehrssicheres Wasserskigerät** verwendet wi
 
 ## Wassersportanhänge: Tubing, Donuts und Bananenboote
 
-Neben klassischem Wasserski und Wakeboard erfreuen sich aufblasbare Wassersportanhänge wie Ringe, Donuts oder Bananenboote großer Beliebtheit, im Volksmund oft „Tubing" genannt. Auf Seeschifffahrtsstraßen behandelt § 31 SeeSchStrO das Schleppen solcher Anhänge im selben Paragrafen wie das Wasserskilaufen, es gelten also dieselben Regeln zu Fahrwasser, Zeiten und Kielwasser. Auf Bundeswasserstraßen fallen gezogene Ringe, Donuts und Bananenboote unter den Begriff des Wasserskilaufens in § 2 WasSkiV, es gelten also dieselben Regeln wie für Wasserski. Auf Landesgewässern lohnt sich ein Blick auf die örtlichen Vorgaben, da hier ähnliche Einschränkungen wie beim Wasserskifahren üblich sind. Im Zweifel gilt: Bei der zuständigen Wasserschutzpolizei oder dem Wasserstraßen- und Schifffahrtsamt vorab nachfragen, statt sich auf Vermutungen zu verlassen.
+Neben klassischem Wasserski und Wakeboard erfreuen sich aufblasbare Wassersportanhänge wie Ringe, Donuts oder Bananenboote großer Beliebtheit, im Volksmund oft „Tubing" genannt. Auf Seeschifffahrtsstraßen behandelt § 31 SeeSchStrO das Schleppen solcher Anhänge im selben Paragrafen wie das Wasserskilaufen, es gelten also dieselben Regeln zu Fahrwasser, Zeiten und Kielwasser. Auf Binnenschifffahrtsstraßen fallen gezogene Ringe, Donuts und Bananenboote unter den Begriff des Wasserskilaufens in § 2 WasSkiV, es gelten also dieselben Regeln wie für Wasserski. Auf Landesgewässern lohnt sich ein Blick auf die örtlichen Vorgaben, da hier ähnliche Einschränkungen wie beim Wasserskifahren üblich sind. Im Zweifel gilt: Bei der zuständigen Wasserschutzpolizei oder dem Wasserstraßen- und Schifffahrtsamt vorab nachfragen, statt sich auf Vermutungen zu verlassen.
 
 ## Sonderveranstaltungen: Sprünge, Slalom und Shows
 
-Wer Sprünge über eine Rampe fahren, eine Slalomstrecke nutzen oder eine Wasserski-Show veranstalten möchte, bewegt sich außerhalb des normalen Kielwasser-Betriebs. Solche Aktivitäten sind nach der WasSkiV nicht automatisch erlaubt, sondern bedürfen einer gesonderten Erlaubnis der zuständigen Behörde. Wer eine Veranstaltung oder ein Training mit besonderen Manövern plant, sollte sich frühzeitig um diese Genehmigung kümmern, statt spontan auf einer regulären Wasserski-Strecke Sprünge zu improvisieren.
+Wer Sprünge über eine Rampe fahren, eine Slalomstrecke nutzen oder eine Wasserski-Show veranstalten möchte, bewegt sich außerhalb des normalen Kielwasser-Betriebs. Die WasSkiV selbst verlangt eine Erlaubnis der Generaldirektion Wasserstraßen und Schifffahrt für zwei Fälle: wenn mehrere Personen an seitlich fest angebrachten Stangen oder Vorrichtungen laufen, und für das Drachen- oder Fallschirmfliegen (§ 4 WasSkiV). Veranstaltungen brauchen nach dem Schifffahrtsrecht ohnehin eine Genehmigung. Wer eine Veranstaltung oder ein Training mit besonderen Manövern plant, sollte sich frühzeitig um diese Genehmigung kümmern, statt spontan auf einer regulären Wasserski-Strecke Sprünge zu improvisieren.
 
 ## Wer das Zugboot fahren darf
 

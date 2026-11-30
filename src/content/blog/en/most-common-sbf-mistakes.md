@@ -48,7 +48,7 @@ When you see **red light** on a vessel on a crossing course, it is on your starb
 - One short blast (·): "I am altering my course to **starboard**"
 - Two short blasts (··): "I am altering my course to **port**"
 - Three short blasts (···): "My engines are going astern"
-- Five short blasts (·····): Warning signal – danger
+- Five short blasts (·····): at sea a warning signal ("I do not understand your intentions"), on inland waterways "I cannot be overtaken"
 
 **Solution:** Don't memorize these as lists – understand the logic. The BoatPass app automatically shows your weakest categories more often. Aim for under 20% error rate on light signals before your exam. You can drill them with the [SBF Inland exam questions on lights and day signals](/en/sbf-inland-exam-questions/lights-and-day-signals/).
 
@@ -56,7 +56,7 @@ When you see **red light** on a vessel on a crossing course, it is on your starb
 
 Exam questions can be phrased differently than practice questions. Candidates who only memorize trip over variants. This is especially common with right-of-way rules:
 
-- A sailboat under engine power is treated as a **motor vessel** – it does NOT have right of way over other motor vessels
+- A sailboat under engine power is treated as a **motor vessel** – it does NOT have right of way over other motor vessels. And on inland waterways, every small craft, even under sail, must leave room for larger vessels
 - Commercial shipping has priority on German federal waterways
 - Special rules apply in narrow channels
 

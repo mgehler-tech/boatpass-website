@@ -13,11 +13,11 @@ faq:
   - question: "Who administers the SBF exam?"
     answer: "In Germany, the SBF exams are organized by the Deutscher Segler-Verband (DSV) and the Deutscher Motoryachtverband (DMYV). Both are appointed by the Federal Ministry of Transport (BMV) to administer the recreational boating licence exams; the exams themselves are identical in content."
   - question: "Which documents do I need to register for the SBF exam?"
-    answer: "Usually a completed application form from the responsible association (DSV or DMYV), a biometric passport photo, a medical certificate of vision and hearing, a copy of a valid ID card or passport, and, if you have one, a copy of a car driving licence. Depending on the association, an extract from the driving aptitude register may also be required."
+    answer: "Usually a completed application form from the responsible association (DSV or DMYV), a biometric passport photo, a medical certificate of vision and hearing, and a copy of your valid car driving licence. If you don't submit a driving licence, the examination board may ask for a police clearance certificate (section 7 SpFV). If you are under 18, you also need the consent of your legal guardians."
   - question: "Can I register for the SBF exam without a boating school?"
     answer: "Yes. You can register as a direct applicant without a boating school, straight through a DSV or DMYV examination board. This is cheaper, but you have to arrange the date, documents and correct registration yourself – a sensible route if you studied entirely self-taught with an app and books."
   - question: "From what age can I take the SBF Binnen and SBF See?"
-    answer: "Both the SBF Binnen and the SBF See are available from age 16. You can often take the exam shortly before reaching that minimum age – the licence is then issued to you on your birthday."
+    answer: "The SBF Binnen under engine and the SBF See are available from age 16, the SBF Binnen under sail from age 14. You can often take the exam shortly before reaching that minimum age – the licence is then issued to you on your birthday."
 howTo:
   name: "Register for the SBF exam"
   description: "How to register step by step for the German boating licence (SBF) exam with DSV or DMYV."
@@ -65,16 +65,18 @@ To register for the SBF exam you generally need:
 
 - **A completed application form** from the responsible association (DSV or DMYV)
 - **A biometric passport photo** for the later licence
-- **A medical certificate** of vision and hearing (fitness) – usually no older than 12 months
-- **A copy of a valid ID card or passport** as proof of age
-- If available: **a copy of a car driving licence** – some eyesight tests/formalities may then be waived
-- Possibly **an extract from the driving aptitude register** (Flensburg), depending on the association and requirements
+- **A medical certificate** of vision and hearing (fitness) – valid for 12 months; the doctor sends it directly to the examination board. It is only waived if you passed the exam for the other SBF within the last year
+- **A copy of your valid car driving licence**. It does not replace the medical certificate and eyesight test
+- Without a car driving licence: **a police clearance certificate** if the examination board asks for it
+- **If you are under 18:** consent of your legal guardians
+- **ID card or passport** for exam day
 
 Exactly [which documents are required](/en/blog/boating-license-requirements/) depends on the association and exam location. Your boating school or the examination board will give you the current list.
 
 ## Minimum Age
 
-- **[SBF Binnen](/en/sbf-inland/):** from age 16
+- **[SBF Binnen](/en/sbf-inland/) under engine:** from age 16
+- **SBF Binnen under sail:** from age 14
 - **[SBF See](/en/sbf-coastal/):** from age 16
 
 You can often take the exam shortly **before** reaching the minimum age – the licence is then issued on your birthday.
