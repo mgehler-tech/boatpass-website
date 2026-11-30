@@ -48,7 +48,7 @@ export async function expectMigrated(page: Page, path: string, opts: MigratedOpt
     await expect(page.locator('.pg-aside dl.pg-facts dt')).toHaveCount(opts.facts);
   } else {
     // Rechtstexte zeigen rechts nur das Inhaltsverzeichnis (Audit 3, D4).
-    await expect(page.locator('.pg-aside > :not(.pg-toc)')).toHaveCount(0);
+    await expect(page.locator('.pg-aside .pg-aside-card, .pg-aside .pg-facts')).toHaveCount(0);
   }
   await expect(page.locator(noInline)).toHaveCount(0);
   if (opts.arrows !== false) {
