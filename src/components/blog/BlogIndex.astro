@@ -305,7 +305,7 @@ const breadcrumbSchema = {
 </style>
 
 <script>
-  import { matches } from '../../scripts/search-text';
+  import { matches as hit } from '../../scripts/search-text';
   /* Suche, Kategorie-Filter und „Mehr laden".
      - Gefiltert wird immer über ALLE Zeilen, nicht nur über die sichtbare Tranche.
      - Ohne Suche und Filter fehlt die erste Zeile: Sie steht als Aufmacher darüber.
@@ -337,7 +337,7 @@ const breadcrumbSchema = {
       const matches = rows.filter(row => {
         if (plain && row === lead) return false;
         const tags = (row.dataset.tags || '').split(',');
-        return (activeCat === 'all' || tags.includes(activeCat)) && matches(row.dataset.search || '', query);
+        return (activeCat === 'all' || tags.includes(activeCat)) && hit(row.dataset.search || '', query);
       });
       const limit = expanded || query !== '' ? Infinity : BATCH;
       const matchSet = new Set(matches);

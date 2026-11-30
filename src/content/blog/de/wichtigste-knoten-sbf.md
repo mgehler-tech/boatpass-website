@@ -55,7 +55,7 @@ Der Prüfer sagt dir den Knoten an – du knüpfst ihn und nennst den Verwendung
 ## Die neun prüfungsrelevanten Knoten
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/achtknoten.webp" alt="Zeichnung: Achtknoten" width="1200" height="1137" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/achtknoten-720.webp" srcset="/images/blog/knoten/achtknoten-360.webp 360w, /images/blog/knoten/achtknoten-720.webp 720w, /images/blog/knoten/achtknoten.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Achtknoten" width="1200" height="1137" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 1. Achtknoten
@@ -68,7 +68,7 @@ Der Achtknoten ist ein **Stopperknoten**. Er verhindert, dass eine Leine durch e
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/kreuzknoten.webp" alt="Zeichnung: Kreuzknoten" width="1160" height="1200" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/kreuzknoten-720.webp" srcset="/images/blog/knoten/kreuzknoten-360.webp 360w, /images/blog/knoten/kreuzknoten-720.webp 720w, /images/blog/knoten/kreuzknoten.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Kreuzknoten" width="1160" height="1200" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 2. Kreuzknoten
@@ -81,7 +81,7 @@ Der Kreuzknoten (auch Weberknoten) verbindet **zwei gleich starke Leinen**. Wich
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/webleinstek.webp" alt="Zeichnung: Webeleinstek" width="1200" height="727" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/webleinstek-720.webp" srcset="/images/blog/knoten/webleinstek-360.webp 360w, /images/blog/knoten/webleinstek-720.webp 720w, /images/blog/knoten/webleinstek.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Webeleinstek" width="1200" height="727" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 3. Webeleinstek (Webleinstek)
@@ -94,7 +94,7 @@ Der Webeleinstek ist ein schnell gelegter Festmacher an einem **Poller, Pfahl od
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/webleinstek_slip.webp" alt="Zeichnung: Webeleinstek auf Slip" width="1200" height="649" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/webleinstek_slip-720.webp" srcset="/images/blog/knoten/webleinstek_slip-360.webp 360w, /images/blog/knoten/webleinstek_slip-720.webp 720w, /images/blog/knoten/webleinstek_slip.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Webeleinstek auf Slip" width="1200" height="649" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 4. Webeleinstek auf Slip
@@ -107,7 +107,7 @@ Die „auf Slip"-Variante lässt sich durch Ziehen am losen Ende **schnell wiede
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/rundtoern.webp" alt="Zeichnung: Rundtörn mit zwei halben Schlägen" width="1200" height="655" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/rundtoern-720.webp" srcset="/images/blog/knoten/rundtoern-360.webp 360w, /images/blog/knoten/rundtoern-720.webp 720w, /images/blog/knoten/rundtoern.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Rundtörn mit zwei halben Schlägen" width="1200" height="655" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 5. Rundtörn mit zwei halben Schlägen
@@ -120,7 +120,7 @@ Ein sehr sicherer Festmacher: Ein voller Törn um den Poller nimmt die Last auf,
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/stopperstek.webp" alt="Zeichnung: Stopperstek" width="1200" height="703" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/stopperstek-720.webp" srcset="/images/blog/knoten/stopperstek-360.webp 360w, /images/blog/knoten/stopperstek-720.webp 720w, /images/blog/knoten/stopperstek.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Stopperstek" width="1200" height="703" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 6. Stopperstek
@@ -133,7 +133,7 @@ Mit dem Stopperstek schlägst du eine dünnere Leine an eine **dickere, unter Sp
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/palstek.webp" alt="Zeichnung: Palstek" width="1200" height="1092" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/palstek-720.webp" srcset="/images/blog/knoten/palstek-360.webp 360w, /images/blog/knoten/palstek-720.webp 720w, /images/blog/knoten/palstek.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Palstek" width="1200" height="1092" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 7. Palstek
@@ -146,7 +146,7 @@ Der Palstek ist der **wichtigste Knoten an Bord**. Er bildet eine feste, sich **
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/schotstek_einfach.webp" alt="Zeichnung: Einfacher Schotstek" width="1200" height="863" loading="lazy" decoding="async"><img src="/images/blog/knoten/schotstek_doppelt.webp" alt="Zeichnung: Doppelter Schotstek" width="1200" height="675" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/schotstek_einfach-720.webp" srcset="/images/blog/knoten/schotstek_einfach-360.webp 360w, /images/blog/knoten/schotstek_einfach-720.webp 720w, /images/blog/knoten/schotstek_einfach.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Einfacher Schotstek" width="1200" height="863" loading="lazy" decoding="async"><img src="/images/blog/knoten/schotstek_doppelt-720.webp" srcset="/images/blog/knoten/schotstek_doppelt-360.webp 360w, /images/blog/knoten/schotstek_doppelt-720.webp 720w, /images/blog/knoten/schotstek_doppelt.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Doppelter Schotstek" width="1200" height="675" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 8. Schotstek
@@ -159,7 +159,7 @@ Der Schotstek verbindet **zwei unterschiedlich dicke Leinen** – dort, wo der K
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/klampe.webp" alt="Zeichnung: Belegen einer Klampe" width="1200" height="485" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/klampe-720.webp" srcset="/images/blog/knoten/klampe-360.webp 360w, /images/blog/knoten/klampe-720.webp 720w, /images/blog/knoten/klampe.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Belegen einer Klampe" width="1200" height="485" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 9. Belegen einer Klampe (Klampenschlag)

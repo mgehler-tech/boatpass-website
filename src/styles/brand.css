@@ -11,6 +11,38 @@
    Präfix h-; Dunkelwerte unter html.dark (klassenbasiert, s. BaseLayout).
    ===================================================================== */
 
+/* Schriften. Archivo ist eine eigene Teilmenge (src/assets/fonts): Breite fest
+   84 %, Gewicht 600 bis 800, lateinische Zeichen, 21 statt 90 KB. Neu bauen mit
+   scripts/build-archivo.py. Die Ersatzschriften haben dieselbe Laufweite, damit
+   beim Schriftwechsel nichts springt. */
+@font-face {
+  font-family: 'Archivo Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600 800;
+  src: url('../assets/fonts/archivo-84-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Archivo Ersatz';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold');
+  size-adjust: 87.5%;
+  ascent-override: 100.3%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Inter Ersatz';
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('LiberationSans');
+  size-adjust: 106.1%;
+  ascent-override: 91.3%;
+  descent-override: 22.7%;
+  line-gap-override: 0%;
+}
+
+/* Android hat kein Arial; Werte für Roboto aus den Laufweiten gerechnet. */
+@font-face { font-family: 'Archivo Ersatz R'; src: local('Roboto Bold'), local('Roboto-Bold'); size-adjust: 92%; ascent-override: 95.4%; descent-override: 22.8%; line-gap-override: 0%; }
+@font-face { font-family: 'Inter Ersatz R'; src: local('Roboto'), local('Roboto-Regular'); size-adjust: 105.3%; ascent-override: 92%; descent-override: 22.9%; line-gap-override: 0%; }
+
 :root {
   --h-paper: #F0F4FA;
   --h-paper-2: #E6ECF5;
@@ -47,8 +79,8 @@
      (16:1) allein, deshalb keine Linie; im Dunkelmodus siehe unten. */
   --h-deep-edge: transparent;
 
-  --h-display: 'Archivo Variable', 'Inter Variable', 'Inter', system-ui, sans-serif;
-  --h-sans: 'Inter Variable', 'Inter', system-ui, sans-serif;
+  --h-display: 'Archivo Variable', 'Archivo Ersatz', 'Archivo Ersatz R', 'Inter Variable', system-ui, sans-serif;
+  --h-sans: 'Inter Variable', 'Inter Ersatz', 'Inter Ersatz R', system-ui, sans-serif;
   /* Archivo in 84 % Breite hat ein sehr schmales Leerzeichen (0,14 em, Inter
      0,26 em): „Der schnellste" klebte zusammen. Jede Regel, die --h-display
      setzt, setzt auch word-spacing auf diesen Wert. */

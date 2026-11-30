@@ -2,11 +2,12 @@
 // Hauptteil von /fuehrerscheine/ und /en/licenses/: die zwei Scheine fürs Steuer
 // als große Karten mit Foto, die drei Funkzeugnisse als Liste, Kosten und
 // Prüfung als Textlinks.
-import { getImage } from 'astro:assets';
+import ThemePicture from './ThemePicture.astro';
 import Icon from './Icon.astro';
 import PlatformPrice from './PlatformPrice.astro';
 import PageLinkRows from './page/PageLinkRows.astro';
 import { useTranslations } from '../i18n/index';
+import type { ImageMetadata } from 'astro';
 import type { ProductKey } from '../data/stores';
 import binnenDay from '../assets/images/hero/binnen-day.webp';
 import binnenDusk from '../assets/images/hero/binnen-dusk.webp';
@@ -18,20 +19,18 @@ const { lang } = Astro.props;
 const de = lang === 'de';
 const p = useTranslations(lang).pricing;
 const q = de ? 'Fragen' : 'questions';
-const img = (src: typeof binnenDay) => getImage({ src, widths: [640, 1024], sizes: '(min-width: 760px) 580px, 100vw', format: 'webp', quality: 72 });
-
-const licences: { name: string; text: string; href: string; questions: string; product: ProductKey; day: Awaited<ReturnType<typeof img>>; dusk: Awaited<ReturnType<typeof img>> }[] = [
+const licences: { name: string; text: string; href: string; questions: string; product: ProductKey; day: ImageMetadata; dusk: ImageMetadata }[] = [
   {
     name: de ? 'SBF Binnen' : 'SBF Inland',
     text: de ? 'Flüsse, Kanäle und Seen. Pflicht über 15 PS.' : 'Rivers, canals and lakes. Required above 15 HP.',
     href: de ? '/sbf-binnen/' : '/en/sbf-inland/',
-    questions: p.catalog1Questions, product: 'sbfBinnen', day: await img(binnenDay), dusk: await img(binnenDusk),
+    questions: p.catalog1Questions, product: 'sbfBinnen', day: binnenDay, dusk: binnenDusk,
   },
   {
     name: de ? 'SBF See' : 'SBF Coastal',
     text: de ? 'Nord- und Ostsee. Mit Navigationsaufgabe.' : 'North Sea and Baltic. Includes a navigation task.',
     href: de ? '/sbf-see/' : '/en/sbf-coastal/',
-    questions: p.catalog2Questions, product: 'sbfSee', day: await img(seeDay), dusk: await img(seeDusk),
+    questions: p.catalog2Questions, product: 'sbfSee', day: seeDay, dusk: seeDusk,
   },
 ];
 const radio = [
@@ -47,8 +46,7 @@ const radio = [
     {licences.map((l) => (
       <a class="lo-card" href={l.href}>
         <span class="lo-photo">
-          <img class="pg-day" src={l.day.src} srcset={l.day.srcSet.attribute} sizes="(min-width: 760px) 580px, 100vw" width="1024" height="1536" alt="" loading="lazy" decoding="async" />
-          <img class="pg-dusk" src={l.dusk.src} srcset={l.dusk.srcSet.attribute} sizes="(min-width: 760px) 580px, 100vw" width="1024" height="1536" alt="" loading="lazy" decoding="async" />
+          <ThemePicture day={l.day} dusk={l.dusk} widths={[640, 1024]} sizes="(min-width: 760px) 580px, 100vw" />
         </span>
         <span class="lo-body">
           <span class="lo-name">{l.name}<Icon name="chevronRight" size={20} strokeWidth={2.25} class="lo-go" /></span>

@@ -701,11 +701,6 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
   .pg-person figcaption { margin: 0; }
 }
 
-/* ── Tag-/Dämmerungsfoto: je Modus nur eines ─────────────────────────── */
-.pg-dusk { display: none !important; }
-html.dark .pg-dusk { display: block !important; }
-html.dark .pg-day { display: none !important; }
-
 /* ── Seitenkopf mit Bild (PageStage) und Faktenleiste (PageStrip) ─────── */
 .pg-head--media > .h-container { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px 56px; }
 .pg-head--media > .h-container::after, .pg-head--after > .h-container::after { content: none; }

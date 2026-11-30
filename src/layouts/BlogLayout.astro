@@ -1,4 +1,5 @@
 ---
+import { existsSync } from 'node:fs';
 import BaseLayout from './BaseLayout.astro';
 import BlogInlineCta from '../components/BlogInlineCta.astro';
 import Icon from '../components/Icon.astro';
@@ -232,6 +233,10 @@ const breadcrumbSchema = {
     { "@type": "ListItem", "position": 3, "name": title, "item": Astro.url.href },
   ],
 };
+
+// Kleine Fassungen des Titelbilds (scripts/blog-images.mjs), falls vorhanden.
+const variant = (w: number) => image?.replace(/\.\w+$/, `-${w}.webp`) ?? '';
+const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720), 1440: variant(1440) } : undefined;
 ---
 
 <BaseLayout title={metaTitle} description={description} lang={lang} type="article" hasAlternate={hasAlternate} altUrl={altUrl} ogImage={ogImage} ogImageWidth={ogImageWidth} ogImageHeight={ogImageHeight}>
@@ -259,7 +264,7 @@ const breadcrumbSchema = {
 
     <!-- Titelbild: nur wenn der Artikel eines im Frontmatter hinterlegt hat -->
     {image && (
-      <img class="ar-image" src={image} alt={imageAlt ?? ''} width="1600" height="900" loading="eager" decoding="async" fetchpriority="high" />
+      <img class="ar-image" src={small ? small[1440] : image} srcset={small ? `${small[720]} 720w, ${small[1440]} 1440w` : undefined} sizes="(min-width: 760px) 720px, 100vw" alt={imageAlt ?? ''} width="1600" height="900" loading="eager" decoding="async" fetchpriority="high" />
     )}
 
     <!-- Inhaltsverzeichnis unter 1200px: eingeklappt nach dem Artikelkopf, damit

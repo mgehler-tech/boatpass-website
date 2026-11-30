@@ -55,7 +55,7 @@ The examiner names the knot – you tie it and state its purpose. Speed is secon
 ## The Nine Exam-Relevant Knots
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/achtknoten.webp" alt="Drawing: Figure-Eight Knot" width="1200" height="1137" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/achtknoten-720.webp" srcset="/images/blog/knoten/achtknoten-360.webp 360w, /images/blog/knoten/achtknoten-720.webp 720w, /images/blog/knoten/achtknoten.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Drawing: Figure-Eight Knot" width="1200" height="1137" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 1. Figure-Eight Knot
@@ -68,7 +68,7 @@ The figure-eight is a **stopper knot**. It prevents a line from slipping through
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/kreuzknoten.webp" alt="Drawing: Reef Knot" width="1160" height="1200" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/kreuzknoten-720.webp" srcset="/images/blog/knoten/kreuzknoten-360.webp 360w, /images/blog/knoten/kreuzknoten-720.webp 720w, /images/blog/knoten/kreuzknoten.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Drawing: Reef Knot" width="1160" height="1200" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 2. Reef Knot (Square Knot)
@@ -81,7 +81,7 @@ The reef knot joins **two lines of equal thickness**. Important: both ends must 
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/webleinstek.webp" alt="Drawing: Clove Hitch" width="1200" height="727" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/webleinstek-720.webp" srcset="/images/blog/knoten/webleinstek-360.webp 360w, /images/blog/knoten/webleinstek-720.webp 720w, /images/blog/knoten/webleinstek.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Drawing: Clove Hitch" width="1200" height="727" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 3. Clove Hitch
@@ -94,7 +94,7 @@ The clove hitch is a quickly made fastening to a **bollard, post or rail**. It h
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/webleinstek_slip.webp" alt="Drawing: Clove Hitch on Slip" width="1200" height="649" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/webleinstek_slip-720.webp" srcset="/images/blog/knoten/webleinstek_slip-360.webp 360w, /images/blog/knoten/webleinstek_slip-720.webp 720w, /images/blog/knoten/webleinstek_slip.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Drawing: Clove Hitch on Slip" width="1200" height="649" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 4. Clove Hitch on Slip
@@ -107,7 +107,7 @@ The "on slip" version can be **released quickly** by pulling the loose end – h
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/rundtoern.webp" alt="Drawing: Round Turn and Two Half Hitches" width="1200" height="655" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/rundtoern-720.webp" srcset="/images/blog/knoten/rundtoern-360.webp 360w, /images/blog/knoten/rundtoern-720.webp 720w, /images/blog/knoten/rundtoern.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Drawing: Round Turn and Two Half Hitches" width="1200" height="655" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 5. Round Turn and Two Half Hitches
@@ -120,7 +120,7 @@ A very secure fastening: a full turn around the bollard takes the load, two half
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/stopperstek.webp" alt="Drawing: Rolling Hitch" width="1200" height="703" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/stopperstek-720.webp" srcset="/images/blog/knoten/stopperstek-360.webp 360w, /images/blog/knoten/stopperstek-720.webp 720w, /images/blog/knoten/stopperstek.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Drawing: Rolling Hitch" width="1200" height="703" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 6. Rolling Hitch (Stopperstek)
@@ -133,7 +133,7 @@ With the rolling hitch you attach a thinner line to a **thicker line under tensi
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/palstek.webp" alt="Drawing: Bowline" width="1200" height="1092" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/palstek-720.webp" srcset="/images/blog/knoten/palstek-360.webp 360w, /images/blog/knoten/palstek-720.webp 720w, /images/blog/knoten/palstek.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Drawing: Bowline" width="1200" height="1092" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 7. Bowline
@@ -146,7 +146,7 @@ The bowline is the **most important knot on board**. It forms a fixed, **non-tig
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/schotstek_einfach.webp" alt="Drawing: Single sheet bend" width="1200" height="863" loading="lazy" decoding="async"><img src="/images/blog/knoten/schotstek_doppelt.webp" alt="Drawing: Double sheet bend" width="1200" height="675" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/schotstek_einfach-720.webp" srcset="/images/blog/knoten/schotstek_einfach-360.webp 360w, /images/blog/knoten/schotstek_einfach-720.webp 720w, /images/blog/knoten/schotstek_einfach.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Drawing: Single sheet bend" width="1200" height="863" loading="lazy" decoding="async"><img src="/images/blog/knoten/schotstek_doppelt-720.webp" srcset="/images/blog/knoten/schotstek_doppelt-360.webp 360w, /images/blog/knoten/schotstek_doppelt-720.webp 720w, /images/blog/knoten/schotstek_doppelt.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Drawing: Double sheet bend" width="1200" height="675" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 8. Sheet Bend
@@ -159,7 +159,7 @@ The sheet bend joins **two lines of different thickness** – where the reef kno
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/klampe.webp" alt="Drawing: Cleating a Line" width="1200" height="485" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/klampe-720.webp" srcset="/images/blog/knoten/klampe-360.webp 360w, /images/blog/knoten/klampe-720.webp 720w, /images/blog/knoten/klampe.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Drawing: Cleating a Line" width="1200" height="485" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 9. Cleating a Line (Cleat Hitch)
