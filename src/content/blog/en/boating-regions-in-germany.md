@@ -74,7 +74,7 @@ Beyond the basic distinction between the SBF Inland, the SBF Coastal and the Lak
 
 ## Regions you can access without a licence
 
-Not every region strictly requires a boating licence. Up to 15 hp, you're allowed to operate a boat in Germany without a licence under certain conditions, though there are important exceptions and regional particulars. If you're interested in a smaller, lower-powered boat, or you'd rather gain some experience before taking the exam, you'll find the details in our article [Boating Without a Licence – The 15 HP Rule](/en/blog/boating-without-license-15-hp/).
+Not every region strictly requires a boating licence. Up to 15 hp (11.03 kW) with a combustion engine or 7.5 kW continuous power with an electric motor, you're allowed to operate a boat in Germany without a licence under certain conditions, though there are important exceptions and regional particulars. If you're interested in a smaller, lower-powered boat, or you'd rather gain some experience before taking the exam, you'll find the details in our article [Boating Without a Licence – The 15 HP Rule](/en/blog/boating-without-license-15-hp/).
 
 ## Which region fits you?
 
@@ -100,6 +100,6 @@ From calm lake regions to tidal coastlines, Germany offers a wide range of boati
 ## Sources
 
 - [Recreational Boat Licence Ordinance (SpFV), § 3](https://www.gesetze-im-internet.de/spfv/__3.html) and [§ 4](https://www.gesetze-im-internet.de/spfv/__4.html) – licence requirement on inland and maritime waterways
-- [SpFV, § 5](https://www.gesetze-im-internet.de/spfv/__5.html) – licence-free limit of 11.03 kW (15 hp) on all inland and maritime waterways
+- [SpFV, § 5](https://www.gesetze-im-internet.de/spfv/__5.html) – licence-free limit of 11.03 kW (15 hp), or 7.5 kW (S1 duty) for electric motors, on all inland and maritime waterways
 - [German Sea Waterways Regulations (SeeSchStrO), § 1](https://www.gesetze-im-internet.de/seeschstro_1971/__1.html) – definition of maritime waterways, including the Kiel Canal
 - [Lake Constance district office: shipping law on Lake Constance](https://bodenseekreis.de/fileadmin/02_verkehr_wirtschaft/schifffahrt/downloads/bootszulassung/info-schifffahrtsrecht-bodensee.pdf) – boating licence under the Lake Constance Shipping Regulations (PDF, German)

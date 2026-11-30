@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "erste-hilfe-an-bord"
 faq:
   - question: "How do you call for help on board?"
-    answer: "By radio on the international distress and calling channel VHF channel 16, giving the boat's name, position, nature of the emergency and number of people on board, or by phone via the Europe-wide emergency number 112 if you have mobile signal. Give your position as precisely as possible, for example with GPS coordinates or distinctive landmarks."
+    answer: "At sea, by radio on the international distress and calling channel VHF channel 16, giving the boat's name, position, nature of the emergency and number of people on board, or by phone via the Europe-wide emergency number 112 if you have mobile signal. Give your position as precisely as possible, for example with GPS coordinates or distinctive landmarks."
   - question: "What do you do if someone on board isn't breathing normally?"
     answer: "Call for help, then immediately start chest compressions in the center of the chest at 100 to 120 compressions per minute with a depth of about 5 to 6 centimeters for adults. If trained, alternate 30 compressions with 2 rescue breaths, and use a defibrillator as early as possible if one is available."
   - question: "What helps with hypothermia on board?"
@@ -53,7 +53,7 @@ This brief assessment determines which of the following measures is needed next.
 
 Once it's clear that professional help is needed, the call for help takes priority over almost everything else:
 
-- **By radio:** the international distress and calling channel is **VHF channel 16**. A Mayday call includes the boat's name, position, nature of the emergency, and the number of people on board.
+- **By radio:** the international distress and calling channel is **VHF channel 16**. A Mayday call includes the boat's name, position, nature of the emergency, and the number of people on board. That applies at sea. On inland waterways, radio traffic runs on channel 10 (ship to ship) and on the channels of the traffic centres and locks, in an emergency also with MAYDAY.
 - **By phone:** in Germany, on both coastal and inland waters, you can also reach emergency services via the Europe-wide emergency number **112**, provided you have mobile signal.
 - **Give your position as precisely as possible:** GPS coordinates, a chart reference, or distinctive landmarks help rescuers find you quickly.
 
@@ -137,4 +137,4 @@ First aid on board follows the same basic principles as on land, but comes with 
 - [European Resuscitation Council – Guidelines 2025](https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english) – drowning: five rescue breaths, then standard basic life support
 - [German Red Cross (DRK) – choking (German)](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/ersticken/) – up to five back blows and five abdominal thrusts, alternating
 - [German Red Cross (DRK) – burns (German)](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/) and [hypothermia (German)](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/erfrierungen-und-unterkuehlungen/) – cooling burns, slow rewarming, warm sugary drinks, no alcohol
-- [DGzRS – Maritime Rescue Co-ordination Centre Bremen (German)](https://www.dgzrs.de/crews-stationen/die-zentrale-der-seenotretter) – how to reach sea rescue in an emergency, including VHF channel 16
+- [DGzRS – Maritime Rescue Co-ordination Centre Bremen (German)](https://www.seenotretter.de/crews-stationen/rettungsleitstelle-see) – how to reach sea rescue in an emergency, including VHF channel 16

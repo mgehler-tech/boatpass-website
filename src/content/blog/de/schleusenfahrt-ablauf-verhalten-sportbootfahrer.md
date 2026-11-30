@@ -3,7 +3,7 @@ title: "Schleusenfahrt – Ablauf und Verhalten für Sportbootfahrer"
 seoTitle: "Schleusenfahrt: Ablauf & Verhalten"
 description: "Schleuse fahren mit dem Sportboot: Signale lesen, Verhalten in der Kammer, Selbstbedienungsschleusen und was du für die SBF-Binnen-Prüfung wissen musst."
 date: 2026-08-16
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 9
 lang: de
@@ -95,7 +95,7 @@ Ein häufiger Fehler ist zu hohe Fahrt bei der Einfahrt, insbesondere wenn die K
 
 ## So kommt Schleusenfahrt in der SBF-Prüfung vor
 
-Schleusen gehören zur Streckenkenntnis, die im theoretischen Teil der Prüfung zum [SBF Binnen](/sbf-binnen/) abgefragt wird. Typische Fragen betreffen die Bedeutung der Lichtsignale, das Vorrangverhältnis zwischen Berufs- und Sportschifffahrt sowie das grundsätzliche Verhalten beim Festmachen in der Kammer. Gesammelt mit Antworten und Erklärungen findest du sie bei den [SBF-Binnen-Prüfungsfragen zu Tafelzeichen, Brücken und Schleusen](/sbf-binnen-pruefungsfragen/tafelzeichen-bruecken-schleusen/). Der [ELWIS-Fragenkatalog](/sbf-binnen-pruefungsfragen/) verlangt hier weniger technisches Detailwissen zur Funktionsweise einer Schleuse als das sichere Erkennen der Signale und ein Verständnis dafür, warum bestimmte Verhaltensregeln gelten. Mit der **BoatPass-App** kannst du genau diese Fragen im Prüfungsmodus üben und siehst sofort, wo noch Unsicherheiten bestehen, bevor es in der echten [SBF-Prüfung](/sbf-pruefung-ablauf/) darauf ankommt.
+Das Verhalten an Schleusen wird im theoretischen Teil der Prüfung zum [SBF Binnen](/sbf-binnen/) abgefragt. Typische Fragen betreffen die Bedeutung der Lichtsignale, das Vorrangverhältnis zwischen Berufs- und Sportschifffahrt sowie das grundsätzliche Verhalten beim Festmachen in der Kammer. Gesammelt mit Antworten und Erklärungen findest du sie bei den [SBF-Binnen-Prüfungsfragen zu Tafelzeichen, Brücken und Schleusen](/sbf-binnen-pruefungsfragen/tafelzeichen-bruecken-schleusen/). Der [ELWIS-Fragenkatalog](/sbf-binnen-pruefungsfragen/) verlangt hier weniger technisches Detailwissen zur Funktionsweise einer Schleuse als das sichere Erkennen der Signale und ein Verständnis dafür, warum bestimmte Verhaltensregeln gelten. Mit der **BoatPass-App** kannst du genau diese Fragen im Prüfungsmodus üben und siehst sofort, wo noch Unsicherheiten bestehen, bevor es in der echten [SBF-Prüfung](/sbf-pruefung-ablauf/) darauf ankommt.
 
 ## Fazit
 

@@ -31,6 +31,9 @@ export function catalogRows(lang: Lang): CatalogRow[] {
   ];
 }
 
+/** Die 72 Basisfragen stehen in beiden SBF-Katalogen und zählen im Paket nur einmal. */
+export const SHARED_BASIS_QUESTIONS = 72;
+
 /**
  * "Stand dieser Übersicht" – Datum der letzten Prüfung an den amtlichen Quellen.
  * Bewusst fest eingetragen: ein Build-Datum würde eine Prüfung vortäuschen, die

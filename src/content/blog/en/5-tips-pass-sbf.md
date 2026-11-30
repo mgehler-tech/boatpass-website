@@ -3,7 +3,7 @@ title: "5 Tips to Pass Your German Boating Licence Exam First Try"
 seoTitle: "5 Tips to Pass the SBF Exam First Try"
 description: "Five concrete strategies for the SBF exam – with real facts about the exam format, scoring, and the most effective preparation methods to pass."
 date: 2026-04-29
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Preparation"]
 readingTime: 7
 lang: en
@@ -17,7 +17,7 @@ faq:
   - question: "How much should I study each day for the SBF?"
     answer: "Average learners need about 30 minutes daily over 4 to 5 weeks, while fast learners can do it in 2 to 3 weeks with 45 to 60 minutes daily. Short, regular sessions consolidate knowledge better than one long session on the weekend."
   - question: "When should I book my SBF exam slot?"
-    answer: "Book once you're roughly 60 to 70 percent prepared, since slots with DMYV and recognized clubs fill up weeks in advance, especially in spring before the boating season. Waiting until you feel fully ready can mean no available slots for up to 8 weeks."
+    answer: "Book once you're roughly 60 to 70 percent prepared, since slots with the DMYV and DSV examination boards fill up weeks in advance, especially in spring before the boating season. Waiting until you feel fully ready can mean no available slots for up to 8 weeks."
 howTo:
   name: "How to pass the SBF exam on your first try"
   description: "Five concrete steps for optimal SBF exam preparation – from understanding the exam structure to booking your exam slot."
@@ -63,7 +63,7 @@ The categories that cause the most trouble for SBF candidates:
 
 - **[Light signals](/en/blog/navigation-lights-explained/) (Lichterführung)** – Red = port side, green = starboard, white = stern. These rules seem simple but are frequently confused under pressure.
 - **Sound signals (Schallzeichen)** – One short blast = "I'm altering course to starboard." Two short blasts = "I'm altering course to port." These are tested with variants that look nearly identical.
-- **[Right-of-way rules](/en/blog/right-of-way-collision-rules/)** – Sailboats don't always have right of way. A sailboat with its engine on is treated as a motor vessel. Commercial shipping has priority on federal waterways.
+- **[Right-of-way rules](/en/blog/right-of-way-collision-rules/)** – Sailboats don't always have right of way. A sailboat with its engine on is treated as a motor vessel.
 
 **What works:** Use a system that tracks which questions you get wrong repeatedly and shows them more often. The BoatPass mistake training does this automatically.
 
@@ -83,7 +83,7 @@ Use the BoatPass app's daily 15 free questions as a warm-up – even on days whe
 
 ## Tip 5: Book your exam slot early – before you feel ready
 
-Exam slots with DMYV (the official licensing authority) and recognized clubs fill up weeks in advance – especially in spring (March–May) before the boating season. If you wait until you feel "ready," you may find no slots available for 8 weeks.
+Exam slots with the DMYV and DSV examination boards fill up weeks in advance – especially in spring (March–May) before the boating season. If you wait until you feel "ready," you may find no slots available for 8 weeks.
 
 **How to approach it:**
 1. Find the DMYV exam committee website for your region

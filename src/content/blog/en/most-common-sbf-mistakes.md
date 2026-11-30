@@ -18,12 +18,12 @@ howTo:
     - name: "Register in time"
       text: "Register once you're roughly 60–70% prepared – the deadline will motivate you to cover the rest."
     - name: "Watch the deadline"
-      text: "Note that depending on the examination board, fees must usually arrive one to two weeks before the exam."
+      text: "Note that the complete application must reach the examination board no later than one week before the exam date."
 faq:
   - question: "What is the most common mistake in the SBF theory exam?"
     answer: "Learning light and sound signals only superficially is the most common failure point. Many variations look similar but have different meanings, so understanding the underlying logic works better than memorizing lists."
   - question: "Which mistake causes the most failures in the practical exam?"
-    answer: "Neglecting knots is the number one failure point in the practical exam. Candidates who only practice the bowline, cleat hitch, figure-eight, and square knot once or twice often struggle under exam pressure anyway."
+    answer: "Neglecting knots is the number one failure point in the practical exam. Candidates who only practice the bowline, clove hitch, figure-eight, and square knot once or twice often struggle under exam pressure anyway."
   - question: "What does the SBF exam consist of?"
     answer: "It has three parts: a written theory exam with 30 multiple-choice questions in 45 minutes, a knot exam demonstrating the required knots correctly and quickly, and a practical exam with manoeuvres like docking, undocking, and a man-overboard drill."
   - question: "At what engine power do you need a boating licence in Germany?"
@@ -68,7 +68,7 @@ Knots are the **number one failure point in the practical SBF exam**. Candidates
 
 [Required knots](/en/blog/most-important-knots-sbf/) include:
 - **Bowline (Palstek)** – creates a fixed loop, essential for mooring
-- **Cleat hitch (Webleinstek)** – attaches a line to a cleat or bollard
+- **Clove hitch (Webleinstek)** – attaches a line to a bollard or post
 - **Figure-eight (Achtknoten)** – stopper knot
 - **Square knot (Kreuzknoten)** – joins two lines
 
@@ -92,7 +92,7 @@ DMYV exam slots fill up weeks in advance – especially March through June befor
 **Solution:**
 1. Check the DMYV exam committee website for your region
 2. Register once you're roughly **60–70%** prepared – the deadline will motivate you to cover the rest
-3. Note: depending on the examination board, fees must usually arrive one to two weeks before the exam
+3. Note: the complete application must reach the examination board no later than one week before the exam date
 
 The official exam fee for [SBF Inland](/en/sbf-inland/) is approximately **€131** (as of 05/2026).
 

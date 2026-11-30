@@ -3,7 +3,7 @@ title: "Navigating Locks: Procedure and Behavior for Recreational Boaters"
 seoTitle: "Navigating Locks: Procedure & Behavior"
 description: "Locking through with a recreational boat in Germany: signal lights, behavior in the chamber, self-service locks, and what you need for the SBF Inland exam."
 date: 2026-08-16
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 9
 lang: en
@@ -95,7 +95,7 @@ A frequent mistake is entering too fast, especially when the chamber already loo
 
 ## How This Shows Up in the SBF Exam
 
-Locks are part of the route-knowledge material (Streckenkenntnis) tested in the theory portion of the [SBF Inland](/en/sbf-inland/) exam. Typical questions cover the meaning of the light signals, the priority relationship between commercial and recreational traffic, and the basic rules for mooring inside the chamber. You'll find them collected, with answers and explanations, in the [SBF Inland exam questions on signboards, bridges and locks](/en/sbf-inland-exam-questions/signboards-bridges-locks/). The [official ELWIS question catalogue](/en/sbf-inland-exam-questions/) tests less about the technical workings of a lock and more about reliably recognizing the signals and understanding why certain behavioral rules exist. With the **BoatPass app**, you can practice exactly these questions in exam mode and immediately see where any gaps remain before it counts in the real [SBF exam](/en/sbf-exam/).
+How to behave at locks is tested in the theory portion of the [SBF Inland](/en/sbf-inland/) exam. Typical questions cover the meaning of the light signals, the priority relationship between commercial and recreational traffic, and the basic rules for mooring inside the chamber. You'll find them collected, with answers and explanations, in the [SBF Inland exam questions on signboards, bridges and locks](/en/sbf-inland-exam-questions/signboards-bridges-locks/). The [official ELWIS question catalogue](/en/sbf-inland-exam-questions/) tests less about the technical workings of a lock and more about reliably recognizing the signals and understanding why certain behavioral rules exist. With the **BoatPass app**, you can practice exactly these questions in exam mode and immediately see where any gaps remain before it counts in the real [SBF exam](/en/sbf-exam/).
 
 ## Conclusion
 

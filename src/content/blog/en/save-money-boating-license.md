@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "bootsfuehrerschein-kosten-sparen"
 faq:
   - question: "How much does the German boating licence cost in total?"
-    answer: "Depending on the route you take, between 200 and 1,000 euros, with SBF Inland ranging from 200 to 650 euros and SBF Coastal from 220 to 700 euros. Theory preparation is the biggest variable cost."
+    answer: "Depending on the route you take, between 200 and 1,000 euros, with SBF Inland ranging from around 215 to 760 euros and SBF Coastal from around 235 to 830 euros. Theory preparation is the biggest variable cost."
   - question: "How much do I save with the combined Inland and Coastal exam?"
     answer: "The combined exam costs 178.61 euros. Separately you pay 279.16 euros if you start with Inland and 231.81 euros if you start with Coastal. That saves around 53 to 100 euros on exam fees alone. You also only need to learn the 72 identical basic questions once instead of twice."
   - question: "Is a learning app worth it compared to a boating school theory course?"
@@ -87,7 +87,7 @@ Most boating schools offer packages of theory + practice. If you learn the theor
 
 Individual practical lessons cost between €50 and €150 – significantly less than a complete package. For the practical exam you need:
 - Casting off and coming alongside
-- Turning in a confined space
+- Further manoeuvres, such as turning in a confined space
 - Man-overboard manoeuvre
 - Demonstrating [knots](/en/blog/most-important-knots-sbf/) (six of seven requested knots must be tied correctly)
 

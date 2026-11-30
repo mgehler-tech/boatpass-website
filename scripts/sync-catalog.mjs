@@ -74,6 +74,13 @@ const OFFICIAL_REPLACE = {
   'see:234': [['Seekarte INT1', 'Seekarte INT 1']],
 };
 
+/** Berichtigte englische Übersetzungen falscher Antworten (Faktencheck 2 vom 30.11.2026). */
+const FIX_EN = {
+  'binnen:274': [['trim lines', 'telltales']],
+  'see:140': [['Sailing prohibited', 'Further passage prohibited']],
+  'see:244': [['without accounting for deviation', 'without accounting for compass error']],
+};
+
 function load(file) {
   return JSON.parse(readFileSync(join(ASSETS, file), 'utf8'));
 }
@@ -90,6 +97,15 @@ function applyOfficial(key, q) {
     // auch in der App; dann ist nichts mehr zu ersetzen.
     const done = [q.q, ...q.a].some(t => t.de.includes(to));
     if (!hit && !done) throw new Error(`${key}: Ersetzung „${from}“ nicht gefunden – App-Text geändert?`);
+  }
+  for (const [from, to] of FIX_EN[key] ?? []) {
+    let hit = false;
+    for (const t of q.a) {
+      if (t.en.includes(from)) { t.en = t.en.split(from).join(to); hit = true; }
+    }
+    if (!hit && !q.a.some(t => t.en.includes(to))) {
+      throw new Error(`${key}: Ersetzung „${from}“ nicht gefunden – App-Text geändert?`);
+    }
   }
 }
 

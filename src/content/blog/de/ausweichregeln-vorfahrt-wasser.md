@@ -96,7 +96,7 @@ Im engen Fahrwasser gelten auf See Sonderregeln (KVR Regel 9):
 
 - Fahrzeuge müssen sich **so weit rechts wie möglich** halten.
 - Kleine Fahrzeuge (unter 20 m) und Segelfahrzeuge dürfen die Durchfahrt eines Fahrzeugs behindern, das **nur innerhalb des Fahrwassers** sicher fahren kann (z. B. großes Berufsschiff), **nicht**.
-- Die durchgehende Schifffahrt im Fahrwasser hat in der Regel Vorrang.
+- Auf deutschen Seeschifffahrtsstraßen hat zusätzlich Vorfahrt, wer dem Fahrwasser folgt (§ 25 SeeSchStrO).
 
 ## So gehst du in der Prüfung vor
 

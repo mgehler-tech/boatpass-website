@@ -178,11 +178,11 @@ export const de = {
     cardFeatures: ['Amtlicher Fragenkatalog', 'Erklärung & Merkhilfe zu jeder Frage', 'Prüfungssimulation', 'Offline lernen'],
     bundleFeatures: ['Alles aus Binnen', 'Alles aus See', 'inkl. 15 Navigationsaufgaben', 'Offline lernen'],
     popular: 'Beliebt',
-    bundleInclusive: '720 Fragen aus beiden Katalogen',
+    bundleInclusive: '648 verschiedene Fragen aus beiden Katalogen',
     // Mobile-Redesign SBF: Tab-Switch (Binnen/See) + kompakte Einzelkarte + eigenes Bundle
     currentCatalog: 'Aktueller Katalog',
     priceNote: 'einmalig · kein Abo',
-    bundleTagline: 'Beide Fragenkataloge inkl. aller Lernfunktionen',
+    bundleTagline: 'Beide Fragenkataloge, gemeinsame Basisfragen zählen einmal',
     detailsLink: 'Details ansehen',
     bundleStrike: formatPrice((PRICES.sbfBinnen.android ?? 0) + (PRICES.sbfSee.android ?? 0), 'de'),
     bundleChoose: 'Paket holen',

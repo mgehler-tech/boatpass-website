@@ -13,7 +13,7 @@ faq:
   - question: "What is a traffic separation scheme?"
     answer: "A traffic separation scheme (TSS) is a kind of highway at sea: the opposing traffic of large ships is guided into separate one-way lanes, with a separation zone or line between them. It is marked on the nautical chart and governed by COLREGs Rule 10."
   - question: "How do I cross a traffic separation scheme correctly?"
-    answer: "If crossing cannot be avoided, you must cross a lane with your heading (keel line) at right angles to the general direction of traffic. This refers to the boat's orientation, regardless of current or set, so you leave the area as quickly and predictably as possible."
+    answer: "If crossing cannot be avoided, you must cross a lane with your heading (keel line) as nearly as practicable at right angles to the general direction of traffic. This refers to the boat's orientation, regardless of current or set, so you leave the area as quickly and predictably as possible."
   - question: "Are small boats allowed in the lane?"
     answer: "Vessels under 20 meters in length, sailing vessels, and fishing vessels may use the inshore traffic zone (COLREG rule 10 d), and for small boats it is usually the safer choice. In the lane, vessels under 20 meters and sailing vessels must not impede the safe passage of a power-driven vessel."
   - question: "What is the inshore traffic zone?"
@@ -50,7 +50,7 @@ Behavior in and near traffic separation schemes is governed by **Rule 10 of the 
 
 ## Crossing: The Right Way
 
-The most important point, and the one asked most often in the exam, is **crossing**. The principle: cross a traffic separation scheme **as little as possible**. If it cannot be avoided, there is a clear requirement: you cross the lane with your **heading (keel line) at right angles** to the general direction of traffic.
+The most important point, and the one asked most often in the exam, is **crossing**. The principle: cross a traffic separation scheme **as little as possible**. If it cannot be avoided, there is a clear requirement: you cross the lane with your **heading (keel line) as nearly as practicable at right angles** to the general direction of traffic.
 
 The detail matters: the right angle refers to the **orientation of the boat (keel line)**, not to the course over ground. Even if current or wind set you sideways, you keep the boat crosswise to the direction of traffic. This makes you **predictable** for commercial shipping, clearly shows that you are crossing rather than travelling along, and gets you out of the danger zone by the shortest route. Cross promptly and with sufficient speed, but wait to start until there is a safe gap in the traffic.
 
@@ -65,7 +65,7 @@ Note: crossing at right angles does not release you from the other [right-of-way
 
 ## Conclusion
 
-Traffic separation schemes organize the traffic of large ships and are relevant to recreational boaters mainly when crossing. The core rules from **COLREGs Rule 10**: travel with the direction of traffic, keep the separation zone clear, use the inshore traffic zone, do not impede large ships in the lane, and when necessary cross promptly with your **heading at right angles**. Anyone who has these points down and watches the traffic ahead moves safely even in busy areas.
+Traffic separation schemes organize the traffic of large ships and are relevant to recreational boaters mainly when crossing. The core rules from **COLREGs Rule 10**: travel with the direction of traffic, keep the separation zone clear, use the inshore traffic zone, do not impede large ships in the lane, and when necessary cross promptly with your **heading as nearly as practicable at right angles**. Anyone who has these points down and watches the traffic ahead moves safely even in busy areas.
 
 The **BoatPass app** helps you learn COLREGs Rule 10 and the other traffic rules at sea reliably, with the official exam questions, a realistic exam mode, and targeted mistake training, so that you react correctly in the exam and on the water.
 

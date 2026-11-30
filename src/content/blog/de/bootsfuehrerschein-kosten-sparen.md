@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "save-money-boating-license"
 faq:
   - question: "Wie viel kostet der Sportbootführerschein insgesamt?"
-    answer: "Je nach Weg zwischen 200 und 1.000 Euro, für den SBF Binnen liegt die Spanne bei 200 bis 650 Euro und für den SBF See bei 220 bis 700 Euro. Der größte variable Kostenpunkt ist die Theorievorbereitung."
+    answer: "Je nach Weg zwischen 200 und 1.000 Euro, für den SBF Binnen liegt die Spanne bei rund 215 bis 760 Euro und für den SBF See bei rund 235 bis 830 Euro. Der größte variable Kostenpunkt ist die Theorievorbereitung."
   - question: "Wie viel spare ich mit der Kombiprüfung Binnen und See?"
     answer: "Die Kombiprüfung kostet 178,61 Euro. Einzeln zahlst du 279,16 Euro, wenn du mit Binnen anfängst, und 231,81 Euro, wenn du mit See anfängst. Das spart rund 53 bis 100 Euro allein an Prüfungsgebühren. Zusätzlich lernst du die 72 identischen Basisfragen nur einmal statt zweimal."
   - question: "Lohnt sich eine Lern-App statt eines Theoriekurses bei der Bootsschule?"
@@ -87,7 +87,7 @@ Die meisten Bootsschulen bieten Pakete aus Theorie + Praxis an. Wenn du die Theo
 
 Einzelne Praxisstunden kosten zwischen 50 und 150 € – deutlich weniger als ein Komplettpaket. Für die praktische Prüfung brauchst du:
 - An- und Ablegen
-- Wenden auf engem Raum
+- weitere Manöver, zum Beispiel Wenden auf engem Raum
 - Mann-über-Bord-Manöver
 - [Knoten](/blog/wichtigste-knoten-sbf/) vorführen (von sieben verlangten Knoten müssen sechs sitzen)
 

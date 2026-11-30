@@ -86,7 +86,7 @@ Der Aufbau der Prüfung ist überschaubar, aber nicht trivial:
 - **Englisch:** Wie beim SRC gibt es einen Englisch-Teil mit Diktat und Übersetzung, denn der internationale Seefunk läuft auf Englisch.
 - **Praxis:** Ein praktischer Prüfungsteil an den GMDSS-Geräten, bei dem es auf die richtige Bedienung und die korrekte Reihenfolge der Handgriffe ankommt.
 
-Den Antrag kannst du ab **18 Jahren** stellen, am Prüfungstag musst du mindestens 17 Jahre und 9 Monate alt sein. Ein Vorbereitungskurs ist nicht vorgeschrieben, auch wenn manche Funkschulen ihn anbieten. Die amtliche Prüfungsgebühr ist bundesweit gleich und beträgt **187,48 Euro**. Wer das SRC schon hat, zahlt **138,63 Euro**. Ein optionaler Kurs kommt obendrauf. Prüfe die aktuellen Gebühren immer direkt bei der zuständigen Stelle, da sie sich ändern können.
+Zur Prüfung wirst du frühestens drei Monate vor deinem 18. Geburtstag zugelassen, also mit 17 Jahren und 9 Monaten. Das Zeugnis bekommst du ab **18 Jahren**. Ein Vorbereitungskurs ist nicht vorgeschrieben, auch wenn manche Funkschulen ihn anbieten. Die amtliche Prüfungsgebühr ist bundesweit gleich und beträgt **187,48 Euro**. Wer das SRC schon hat, zahlt **138,63 Euro**. Ein optionaler Kurs kommt obendrauf. Prüfe die aktuellen Gebühren immer direkt bei der zuständigen Stelle, da sie sich ändern können.
 
 ## Direkt zum LRC oder erst das SRC?
 

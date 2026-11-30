@@ -97,7 +97,7 @@ export const cities: BoatSchoolCity[] = [
     schools: [
       { name: 'Mobile Bootsfahrschule Hamburg', address: 'Schwarzenbergstr. 95, 21073 Hamburg', website: 'https://www.mobile-bootsfahrschule.de/schulungsort-hamburg/', licenses: ['SBF Binnen', 'SBF See', 'SKS', 'SRC', 'UBI'] },
       { name: 'Yachtschule Meridian', address: 'Hamburg-Rothenburgsort, an den Elbbrücken', website: 'https://yachtschule-meridian.de/', licenses: ['SBF Binnen', 'SBF See', 'SRC', 'UBI'] },
-      { name: 'Sportbootschule Nautilus', address: 'Hamburg', website: 'https://www.sportbootschule-nautilus.de/', licenses: ['SBF Binnen', 'SBF See', 'SRC', 'UBI', 'LRC'] },
+      { name: 'Sportbootschule Nautilus', address: 'Hamburg', website: 'https://www.sportbootschule-nautilus.de/', licenses: ['SBF Binnen', 'SBF See', 'SRC', 'UBI'] },
       { name: 'Yachtschule Buhlheller', address: 'Hamburg-Zentrum', website: 'https://buhlheller-yachting.de/', licenses: ['SBF Binnen', 'SBF See', 'SKS'] },
     ],
     faq: [
@@ -140,7 +140,6 @@ export const cities: BoatSchoolCity[] = [
     schools: [
       { name: 'Motorbootschule München', address: 'München / Starnberg', website: 'https://www.motorbootschule.com/', licenses: ['SBF Binnen', 'SBF See'] },
       { name: 'ONWATER Bootsschule', address: 'München / Chiemsee', website: 'https://www.onwater.de/standorte/chiemsee', licenses: ['SBF Binnen', 'SBF See'] },
-      { name: 'Tokon Yachtschule', address: 'München', website: 'https://tokon-yachtschule.de/', licenses: ['SBF Binnen', 'SBF See', 'SKS'] },
       { name: 'Weiss-Blau Segelschule', address: 'München', website: 'https://www.weiss-blau.de/', licenses: ['SBF Binnen', 'SBF See', 'SKS'] },
     ],
     faq: [
@@ -287,7 +286,6 @@ export const cities: BoatSchoolCity[] = [
     schools: [
       { name: 'Sportbootschule Kolumbus', address: 'Stuttgart / Bad Cannstatt / Besigheim', website: 'https://www.sportbootschule-kolumbus.de/standorte/bootsfuehrerschein-stuttgart', licenses: ['SBF Binnen', 'SBF See', 'SRC', 'UBI'] },
       { name: 'Sportbootschule Atlantik', address: 'Stuttgart / Esslingen / Ludwigsburg', website: 'https://www.sportbootschule-atlantik.de/', licenses: ['SBF Binnen', 'SBF See', 'SRC', 'UBI'] },
-      { name: 'Sportboot Service Stuttgart', address: 'Stuttgart', website: 'https://www.boot-online.net/', licenses: ['SBF Binnen', 'SBF See'] },
     ],
     faq: [
       {
@@ -319,9 +317,9 @@ export const cities: BoatSchoolCity[] = [
     },
     mapsQuery: 'Bootsfahrschule Kiel',
     schools: [
-      { name: 'Sportbootschule Mielke', address: 'Kiel', website: 'https://www.sportbootschule-mielke.de/', licenses: ['SBF Binnen', 'SBF See', 'SKS', 'SRC', 'UBI'] },
+      { name: 'Sportbootschule Mielke', address: 'Kiel', website: 'https://www.sportbootschule-mielke.de/', licenses: ['SBF Binnen', 'SBF See'] },
       { name: 'Ostseewassersport Poseidon', address: 'Kiel', website: 'https://www.ostseewassersport.de/ausbildung-in-kiel/', licenses: ['SBF Binnen', 'SBF See', 'SRC'] },
-      { name: 'WSS Zwischen den Meeren', address: 'Kiel', website: 'https://wss-zwischen-den-meeren.de/', licenses: ['SBF Binnen', 'SBF See', 'SKS', 'SRC', 'UBI', 'LRC'] },
+      { name: 'WSS Zwischen den Meeren', address: 'Kiel', website: 'https://wss-zwischen-den-meeren.de/', licenses: ['SBF Binnen', 'SBF See', 'SKS', 'SRC', 'UBI'] },
     ],
     faq: [
       {
@@ -390,7 +388,7 @@ export const cities: BoatSchoolCity[] = [
     },
     mapsQuery: 'Bootsfahrschule Bremen',
     schools: [
-      { name: 'Bremer Segelschule', address: 'Landrat-Christians-Str. 99, 28779 Bremen', website: 'https://www.bremer-segelschule.de/', phone: '0421 601655', licenses: ['SBF Binnen', 'SBF See', 'SKS'] },
+      { name: 'Bremer Segelschule', address: 'Martinistraße 68, 28195 Bremen', website: 'https://www.bremer-segelschule.de/', phone: '0421 4341485', licenses: ['SBF Binnen', 'SBF See', 'SKS', 'SRC', 'UBI'] },
       { name: 'BOOTSAUSBILDUNG.com', address: 'Bremen', website: 'https://www.bootsausbildung.com/', licenses: ['SBF Binnen', 'SBF See', 'SRC', 'UBI'] },
     ],
     faq: [
@@ -423,7 +421,7 @@ export const cities: BoatSchoolCity[] = [
     },
     mapsQuery: 'Bootsfahrschule Hannover',
     schools: [
-      { name: 'Yachtfahrschule Hannover', address: 'Hannover', website: 'https://www.yachtfahrschule.de/', licenses: ['SBF Binnen', 'SBF See', 'SKS'] },
+      { name: 'Yachtfahrschule Hannover', address: 'Hannover', website: 'https://www.yachtfahrschule.de/', licenses: ['SBF Binnen', 'SBF See', 'SRC', 'UBI'] },
       { name: 'Bootsfahrschule Yachthafen', address: 'Steinhuder Meer, Hannover Region', website: 'https://www.bootsfahrschule-yachthafen.de/', licenses: ['SBF Binnen', 'SBF See'] },
     ],
     faq: [
@@ -456,8 +454,8 @@ export const cities: BoatSchoolCity[] = [
     },
     mapsQuery: 'Bootsfahrschule Dresden',
     schools: [
-      { name: 'Yachtschule Dresden', address: 'Tharandter Str. 45a, 01159 Dresden', website: 'https://www.yachtschule-dresden.de/', phone: '0351 4272888', licenses: ['SBF Binnen', 'SBF See', 'SKS'] },
-      { name: 'Bootsschule Dresden', address: 'Dresden', website: 'https://www.bootsschule-dresden.de/', licenses: ['SBF Binnen', 'SBF See'] },
+      { name: 'Yachtschule Dresden', address: 'Tharandter Str. 45a, 01159 Dresden', website: 'https://www.yachtschule-dresden.de/', phone: '0351 4225550', licenses: ['SBF Binnen', 'SBF See', 'SKS'] },
+      { name: 'Bootsschule Dresden', address: 'Malterstraße 27, 01159 Dresden', website: 'https://www.bootsschule-dresden.de/', phone: '0171 3115549', licenses: ['SBF Binnen', 'SBF See', 'SKS', 'SRC', 'UBI'] },
     ],
     faq: [
       {

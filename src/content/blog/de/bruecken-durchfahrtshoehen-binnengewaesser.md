@@ -3,7 +3,7 @@ title: "Durchfahrtshöhen an Brücken – was du auf Binnengewässern beachten m
 seoTitle: "Durchfahrtshöhen an Brücken: SBF Binnen"
 description: "Warum Brückenhöhen vom Wasserstand abhängen, wie du Höhentafeln richtig liest und wo du aktuelle Durchfahrtshöhen für den SBF Binnen findest."
 date: 2026-07-15
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 9
 lang: de
@@ -48,9 +48,9 @@ Zusätzlich zur reinen Zahl kann an Brücken mit mehreren Öffnungen gekennzeich
 
 ## Lichtzeichen an beweglichen Brücken
 
-Klappbrücken, Hubbrücken und andere bewegliche Bauwerke regeln die Durchfahrt häufig zusätzlich über Lichtsignale, ähnlich einer Ampel: Ein rotes Licht bedeutet, dass die Durchfahrt gesperrt ist, ein grünes Licht signalisiert freie Fahrt. Bei manchen Anlagen läuft die Brücke nur zu bestimmten Zeiten oder auf Anfrage per Funk oder Telefon hoch, sodass du unter Umständen warten musst, bis die Brückenwärterin oder der Brückenwärter die Durchfahrt freigibt.
+Klappbrücken, Hubbrücken und andere bewegliche Bauwerke regeln die Durchfahrt häufig zusätzlich über Lichtsignale, ähnlich einer Ampel: Rote Lichter bedeuten in jeder Anordnung, dass du nicht durchfahren darfst, zwei grüne Lichter nebeneinander geben die Durchfahrt frei (§ 6.26 BinSchStrO). Eine Ausnahme gibt es: Zeigt die geschlossene Brücke zwei oder drei rote Lichter nebeneinander und darüber ein weißes Licht, darfst du durchfahren, wenn die Höhe und der Gegenverkehr es sicher zulassen. Bei manchen Anlagen läuft die Brücke nur zu bestimmten Zeiten oder auf Anfrage per Funk oder Telefon hoch, sodass du unter Umständen warten musst, bis die Brückenwärterin oder der Brückenwärter die Durchfahrt freigibt.
 
-Halte dich in jedem Fall an das jeweils gezeigte Signal und fahre niemals bei rotem Licht durch, selbst wenn die Brücke aus deiner Sicht bereits weit genug geöffnet erscheint. Die genauen Bedeutungen der Sicht- und Schallzeichen an Wasserstraßen, einschließlich der Zeichen an Brücken und Schleusen, gehören in Deutschland zum festen Prüfungsstoff der Streckenkenntnis beim SBF Binnen.
+Halte dich in jedem Fall an das jeweils gezeigte Signal und fahre ohne dieses weiße Zusatzlicht niemals bei Rot durch, selbst wenn die Brücke aus deiner Sicht bereits weit genug geöffnet erscheint. Die genauen Bedeutungen der Sicht- und Schallzeichen an Wasserstraßen, einschließlich der Zeichen an Brücken und Schleusen, gehören in Deutschland zum festen Prüfungsstoff beim SBF Binnen.
 
 ## Deine eigene Durchfahrtshöhe kennen
 
@@ -101,7 +101,7 @@ Wer diese Fehler kennt und bewusst vermeidet, reduziert das Risiko einer Kollisi
 
 ## Prüfungsrelevanz für den SBF Binnen
 
-Die [Kennzeichen und Signale an Brücken und Schleusen](/sbf-binnen-pruefungsfragen/tafelzeichen-bruecken-schleusen/) sowie das grundsätzliche Verständnis dafür, dass Durchfahrtshöhen wasserstandsabhängig sind, gehören zur Streckenkenntnis, die im theoretischen Teil der SBF-Binnen-Prüfung abgefragt wird. Wer die Zusammenhänge zwischen Pegelstand, Bezugswasserstand und angezeigter Höhe einmal verstanden hat, kann entsprechende Fragen im [ELWIS-Fragenkatalog](/sbf-binnen-pruefungsfragen/) sicher beantworten und ist zugleich für die Praxis auf dem Wasser besser vorbereitet.
+Die [Kennzeichen und Signale an Brücken und Schleusen](/sbf-binnen-pruefungsfragen/tafelzeichen-bruecken-schleusen/) werden im theoretischen Teil der SBF-Binnen-Prüfung abgefragt, die Fragen dazu stehen im [ELWIS-Fragenkatalog](/sbf-binnen-pruefungsfragen/). Den Bezugswasserstand und die Berechnung der Durchfahrtshöhe fragt der Katalog nicht ab. Für die Praxis auf dem Wasser solltest du den Zusammenhang zwischen Pegelstand, Bezugswasserstand und angezeigter Höhe trotzdem kennen.
 
 ## Fazit
 
