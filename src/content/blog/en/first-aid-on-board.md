@@ -134,7 +134,7 @@ First aid on board follows the same basic principles as on land, but comes with 
 ## Sources
 
 - [German Red Cross (DRK) – CPR (German)](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/herz-lungen-wiederbelebung/) – compression depth 5 to 6 cm, rate 100 to 120 per minute, ratio 30:2
-- [ERC Guidelines 2025, First Aid (PDF)](https://cprguidelines.eu/assets/guidelines/ERC-Guidelines-2025-First-Aid-public-comments-1.pdf) – drowning: five rescue breaths, then standard basic life support
+- [European Resuscitation Council – Guidelines 2025](https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english) – drowning: five rescue breaths, then standard basic life support
 - [German Red Cross (DRK) – choking (German)](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/ersticken/) – up to five back blows and five abdominal thrusts, alternating
 - [German Red Cross (DRK) – burns (German)](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/) and [hypothermia (German)](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/erfrierungen-und-unterkuehlungen/) – cooling burns, slow rewarming, warm sugary drinks, no alcohol
 - [DGzRS – Maritime Rescue Co-ordination Centre Bremen (German)](https://www.dgzrs.de/crews-stationen/die-zentrale-der-seenotretter) – how to reach sea rescue in an emergency, including VHF channel 16

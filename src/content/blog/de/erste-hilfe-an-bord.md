@@ -134,7 +134,7 @@ Erste Hilfe an Bord folgt denselben Grundprinzipien wie an Land, kommt aber mit 
 ## Quellen
 
 - [DRK – Herz-Lungen-Wiederbelebung](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/herz-lungen-wiederbelebung/) – Drucktiefe 5 bis 6 cm, Frequenz 100 bis 120 pro Minute, Verhältnis 30:2
-- [ERC-Leitlinien 2025, Erste Hilfe (PDF, englisch)](https://cprguidelines.eu/assets/guidelines/ERC-Guidelines-2025-First-Aid-public-comments-1.pdf) – Ertrinken: fünf Beatmungen, danach Basismaßnahmen
+- [European Resuscitation Council – Leitlinien 2025 (englisch)](https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english) – Ertrinken: fünf Beatmungen, danach Basismaßnahmen
 - [DRK – Ersticken](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/ersticken/) – bis zu fünf Rückenschläge und fünf Oberbauchkompressionen im Wechsel
 - [DRK – Verbrennungen](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/) und [Unterkühlungen](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/erfrierungen-und-unterkuehlungen/) – Kühlen von Brandwunden, langsames Aufwärmen, warme gezuckerte Getränke, kein Alkohol
 - [DGzRS – Rettungsleitstelle See (MRCC Bremen)](https://www.dgzrs.de/crews-stationen/die-zentrale-der-seenotretter) – Erreichbarkeit im Seenotfall, unter anderem über UKW-Kanal 16

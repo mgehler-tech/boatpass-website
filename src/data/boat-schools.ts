@@ -78,8 +78,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'Elbe, Alster, Bille, Dove Elbe, Hamburg harbour and North Sea access',
     },
     licenceNote: {
-      de: 'In Hamburg treffen Binnen und See aufeinander: Auf der Elbe oberhalb des Hafens brauchst du den SBF Binnen, unterhalb der Hafengrenze (Tinsdal/Finkenwerder) den SBF See. Im Hafen selbst gilt Hamburger Hafenrecht.',
-      en: 'In Hamburg, inland and coastal waters meet: on the Elbe above the harbour you need the SBF Inland, below the harbour limit (Tinsdal/Finkenwerder) the SBF Coastal. Within the harbour itself, Hamburg\'s own harbour rules apply.',
+      de: 'In Hamburg treffen Binnen und See aufeinander: Auf der Elbe oberhalb des Hafens brauchst du den SBF Binnen, unterhalb der Hafengrenze (Tinsdal/Finkenwerder) den SBF See. Der Hafen dazwischen hat eine Sonderstellung: Dort gilt Hamburger Hafenrecht, das den Sportbootführerschein ebenfalls verlangt. In der Praxis reichen dort SBF See oder SBF Binnen.',
+      en: 'In Hamburg, inland and coastal waters meet: on the Elbe above the harbour you need the SBF Inland, below the harbour limit (Tinsdal/Finkenwerder) the SBF Coastal. The harbour in between has a special status: Hamburg\'s own harbour rules apply there, and they require a boating licence too. In practice, either the SBF Coastal or the SBF Inland is enough.',
     },
     intro: {
       de: 'Hamburg verbindet Binnengewässer und Seefahrt wie kaum eine andere Stadt. Auf der Alster segeln Hunderte Boote, über die Elbe erreicht man direkt die Nordsee. In Hamburgs zahlreichen Bootsfahrschulen kannst du sowohl den SBF Binnen als auch den SBF See machen.',
