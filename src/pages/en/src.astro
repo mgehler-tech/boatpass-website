@@ -4,7 +4,9 @@ import PracticeBridge from '../../components/PracticeBridge.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
-import PageFacts from '../../components/page/PageFacts.astro';
+import PageStage from '../../components/page/PageStage.astro';
+import PageStrip from '../../components/page/PageStrip.astro';
+import PageToc from '../../components/page/PageToc.astro';
 import PageLink from '../../components/page/PageLink.astro';
 import Icon from '../../components/Icon.astro';
 import CatalogSources from '../../components/CatalogSources.astro';
@@ -129,19 +131,14 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     lang="en"
     eyebrow="Short Range Certificate · Coastal Marine Radio"
     lede="The Short Range Certificate (SRC) is the most widely used marine radio certificate in recreational boating – mandatory for anyone who operates a VHF marine radio with DSC in the coastal area."
-    ctaLabel="Start learning SRC in the app"
     cta
   >
     Learn SRC –<br />Short Range Certificate
     <span slot="badge">Boatpass SRC module – now available · one-time&nbsp;<PlatformPrice product="src" lang="en" /></span>
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="en"
+    <PageStage slot="media" lang="en" photo="funk" screen="src" />
+    <PageStrip
+      slot="after"
       title="At a glance"
-      product="src"
       items={[
         { k: 'Question catalogue', v: '180 questions' },
         { k: 'Theory', v: '30 min, pass from 19 correct' },
@@ -150,13 +147,17 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Minimum age', v: '15 years' },
       ]}
     />
+  </PageHead>
+
+  <PageLayout>
+    <PageToc slot="aside" lang="en" />
 
     <!-- Answer snippet: short, quotable direct answer for search engines & AI -->
     <section class="pg-section">
       <div class="pg-answer">
         <p class="pg-answer-label">In a nutshell</p>
         <p class="pg-answer-text">
-          The SRC (Short Range Certificate) is the VHF marine radio certificate with DSC for the coastal area (sea area A1). The theory exam comprises a paper of 24 multiple-choice questions in 30 minutes – passed from 19 correct answers. Added to that are the written recording of a distress, urgency or safety message and a practical part with four tasks on the radio. The exam draws on the official ELWIS question catalog (180 questions); Boatpass trains all SRC content with exam simulation and mistake training.
+          The SRC (Short Range Certificate) is the VHF marine radio certificate with DSC for the coastal area (sea area A1). The theory exam comprises a paper of <strong>24 multiple-choice questions in 30 minutes</strong> – passed <strong>from 19 correct answers</strong>. Added to that are the written recording of a distress, urgency or safety message and a practical part with four tasks on the radio. The exam draws on the official ELWIS question catalog (180 questions); Boatpass trains all SRC content with exam simulation and mistake training.
         </p>
       </div>
     </section>
@@ -196,9 +197,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Source transparency: official question catalog -->
-    <section class="pg-section">
-      <CatalogSources lang="en" only="src" />
-    </section>
+    <CatalogSources lang="en" only="src" />
 
     <!-- Who needs it -->
     <section class="pg-section">
@@ -266,23 +265,10 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- Exam structure -->
     <section class="pg-section">
       <h2 class="pg-h2">SRC exam: structure & contents</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Theory</p>
-          <p class="pg-card-text">Written<br>Multiple-choice paper</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Practice</p>
-          <p class="pg-card-text">Operating a DSC radio<br>Distress, urgency & safety traffic</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">English</p>
-          <p class="pg-card-text">Receive & translate distress calls<br>Render German text into English</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Minimum age</p>
-          <p class="pg-card-text">from 15 years<br>admitted to the exam</p>
-        </div>
+      <div class="pg-kvs">
+        <div class="pg-kv"><p class="pg-kv-k">Theory</p><p class="pg-kv-v">Written, Multiple-choice paper</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Practice</p><p class="pg-kv-v">Operating a DSC radio, Distress, urgency & safety traffic</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">English</p><p class="pg-kv-v">Receive & translate distress calls, Render German text into English</p></div>
       </div>
       <div class="pg-card pg-card--soft">
         <p class="pg-note">

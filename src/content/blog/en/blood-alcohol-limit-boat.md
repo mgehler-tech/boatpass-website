@@ -32,6 +32,15 @@ The StVG itself does not apply to recreational boats. But the water has its own 
 
 Crossing the 0.5 per mille limit on inland waterways or coastal shipping lanes is, first, an **administrative offense** – similar in principle to the car rule, just under separate legislation with its own fine schedule instead of the StVG. From **1.1 per mille** onward it becomes a criminal offense regardless of the administrative fine (see below).
 
+<figure class="ar-limit">
+<ol>
+<li style="--at:27%"><strong>from 0.3 ‰</strong><span>a criminal offence if you show signs of impairment or handle the boat unsafely</span></li>
+<li style="--at:45%"><strong>from 0.5 ‰</strong><span>an administrative offence with a fine, even without any signs</span></li>
+<li class="is-max" style="--at:100%"><strong>from 1.1 ‰</strong><span>absolute unfitness, always a criminal offence</span></li>
+</ol>
+<figcaption>The three thresholds for skippers on German waters</figcaption>
+</figure>
+
 ## What the Fine Actually Costs
 
 The amount follows the [official fine catalogue for inland and sea waterways (BVKatBin-See)](https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BVKatBin-See.html) (German), a federal administrative regulation (as of 1 June 2023). For operating a boat at 0.5 per mille or 0.25 mg/l breath alcohol or more, it sets:

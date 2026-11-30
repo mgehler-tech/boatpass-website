@@ -1,0 +1,69 @@
+/* Grafikbausteine der Ratgeber-Artikel. Sie stehen als schlichtes HTML im
+   Markdown (DE und EN gleich), Farben nur über die --h-*-Tokens. */
+
+/* Knoten: Zeichnung aus der App neben Name und Verwendung. Die Zeichnungen
+   haben weißen Grund, deshalb auch im Dunkelmodus eine weiße Fläche. */
+.ar-knot { display: grid; gap: 14px; padding: 24px 0; border-top: 1px solid var(--h-line); }
+.ar-knot + .ar-knot { margin-top: 0; }
+.ar-knot figure { display: grid; gap: 12px; place-items: center; margin: 0; padding: 14px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: #fff; }
+.article-body .ar-knot img { max-width: 100%; max-height: 172px; width: auto; height: auto; border-radius: 0; object-fit: contain; }
+.article-body .ar-knot h3 { margin: 0 0 6px; }
+.article-body .ar-knot p { margin: 0 0 8px; font-size: 16px; line-height: 1.6; }
+@media (min-width: 640px) {
+  .ar-knot { grid-template-columns: 260px minmax(0, 1fr); gap: 28px; align-items: center; }
+  .ar-knot figure { min-height: 180px; }
+}
+
+/* Beaufort-Skala: Balkenlänge = Windstärke von 12 */
+.article-body .ar-bft { margin: 20px 0; padding: 8px 24px; list-style: none; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
+.article-body .ar-bft li { display: grid; grid-template-columns: 40px 150px minmax(0, 1fr); gap: 20px; align-items: center; margin: 0; padding: 13px 0; }
+.ar-bft li + li { border-top: 1px solid var(--h-line); }
+.ar-bft-n { font-family: var(--h-display); font-stretch: 84%; font-weight: 720; font-size: 28px; line-height: 1; color: var(--h-ink); font-variant-numeric: tabular-nums; }
+.ar-bft-bar { height: 12px; overflow: hidden; border-radius: var(--h-r-pill); background: var(--h-paper-2); }
+.ar-bft-bar i { display: block; height: 100%; border-radius: inherit; background: var(--h-blue); }
+.ar-bft .is-warn .ar-bft-bar i { background: var(--h-beacon); }
+.ar-bft-t { font-size: 15px; line-height: 1.45; color: var(--h-muted); }
+.ar-bft-t > span { display: block; }
+.ar-bft-t strong { margin-right: 10px; font-size: 16px; }
+.ar-bft-t em { display: inline-block; padding: 2px 9px; border-radius: var(--h-r-pill); background: var(--h-beacon-wash); font: 600 13px/1.4 var(--h-sans); color: var(--h-beacon-ink); }
+@media (max-width: 700px) {
+  .article-body .ar-bft { padding: 4px 18px; }
+  .article-body .ar-bft li { grid-template-columns: 34px minmax(0, 1fr); gap: 6px 14px; }
+  .ar-bft-n { grid-row: 1 / 3; align-self: start; padding-top: 2px; }
+  .ar-bft-t { grid-column: 2; grid-row: 1; }
+  .ar-bft-bar { grid-column: 2; grid-row: 2; height: 8px; }
+}
+
+/* Schallsignale: kurz = Punkt, lang = Balken. Aus ● und ▬ im Text macht der
+   Build-Schritt (integrations/typography.mjs) diese Zeichen. */
+.ar-sig { display: inline-flex; align-items: center; gap: 5px; height: 1em; padding: 0 2px; vertical-align: -0.1em; }
+.ar-sig i { width: 10px; height: 10px; border-radius: 50%; background: var(--h-blue-ink); }
+.ar-sig i.l { width: 30px; border-radius: var(--h-r-pill); }
+
+/* Lichter übereinander, wie man sie nachts sieht */
+.ar-lights { display: inline-grid; gap: 3px; margin-right: 12px; padding: 5px; border-radius: var(--h-r-pill); background: #0B1530; vertical-align: middle; }
+.ar-lights i { width: 10px; height: 10px; border-radius: 50%; }
+.ar-lights .r { background: #FF5A5A; }
+.ar-lights .g { background: #3FCF87; }
+.ar-lights .w { background: #FFF6DC; }
+
+/* Zeichnungen mit Bildunterschrift */
+.ar-fig { margin: 28px 0; padding: 18px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
+.ar-fig svg { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto; }
+.ar-fig path { fill: none; stroke-width: 16; }
+.ar-fig .l-top { stroke: var(--h-beacon); }
+.ar-fig .l-stern { stroke: var(--h-ink); }
+.ar-fig .l-stbd { stroke: var(--h-stbd); }
+.ar-fig .l-port { stroke: var(--h-port); }
+.ar-fig .l-boat { fill: var(--h-paper-2); stroke: var(--h-line-2); stroke-width: 1.5; }
+.ar-fig text { font: 600 14px/1 var(--h-sans); fill: var(--h-ink); }
+.ar-fig figcaption, .ar-limit figcaption { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--h-muted); text-align: center; }
+
+/* Promillegrenzen: drei Schwellen auf einer Skala */
+.ar-limit { margin: 28px 0; padding: 20px 24px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
+.article-body .ar-limit ol { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; }
+.article-body .ar-limit li { display: grid; gap: 4px; margin: 0; font-size: 15px; line-height: 1.5; color: var(--h-muted); }
+.ar-limit li::before { content: ''; width: var(--at); height: 10px; border-radius: var(--h-r-pill); background: var(--h-beacon); }
+.ar-limit li.is-max::before { background: var(--h-port); }
+.ar-limit strong { font-size: 17px; }
+.ar-limit figcaption { text-align: left; }

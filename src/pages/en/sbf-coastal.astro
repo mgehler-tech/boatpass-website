@@ -4,7 +4,10 @@ import PracticeBridge from '../../components/PracticeBridge.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
-import PageFacts from '../../components/page/PageFacts.astro';
+import PageTable from '../../components/page/PageTable.astro';
+import PageStage from '../../components/page/PageStage.astro';
+import PageStrip from '../../components/page/PageStrip.astro';
+import PageToc from '../../components/page/PageToc.astro';
 import PageLink from '../../components/page/PageLink.astro';
 import Icon from '../../components/Icon.astro';
 import CatalogSources from '../../components/CatalogSources.astro';
@@ -146,14 +149,10 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     cta
   >
     Learn SBF Coastal –<br />the smart study app
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="en"
+    <PageStage slot="media" lang="en" photo="see" screen="see" />
+    <PageStrip
+      slot="after"
       title="At a glance"
-      product="sbfSee"
       items={[
         { k: 'Theory exam', v: '39 questions · 60 min' },
         { k: 'Navigation task', v: '9 questions, at least 7 correct' },
@@ -162,13 +161,17 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Minimum age', v: '16 years' },
       ]}
     />
+  </PageHead>
+
+  <PageLayout>
+    <PageToc slot="aside" lang="en" />
 
     <!-- Answer-Snippet: short, quotable direct answer for search engines & AI -->
     <section class="pg-section">
       <div class="pg-answer">
         <p class="pg-answer-label">In short</p>
         <p class="pg-answer-text">
-          The SBF Coastal (German coastal boating license) is the official permit for recreational boats on the maritime waterways of the North and Baltic Sea. The theory exam covers 39 questions in 60 minutes: a paper of 30 questions (at least 5 of 7 basic and 18 of 23 specific questions correct) plus a navigation task with 9 questions (at least 7 correct). The exam draws on the official ELWIS coastal question catalog; Boatpass trains all content including navigation with exam simulation and mistake training.
+          The SBF Coastal (German coastal boating license) is the official permit for recreational boats on the maritime waterways of the North and Baltic Sea. The theory exam covers <strong>39 questions in 60 minutes</strong>: a paper of 30 questions (at least <strong>5 of 7 basic and 18 of 23 specific questions</strong> correct) plus a navigation task with 9 questions (at least 7 correct). The exam draws on the official ELWIS coastal question catalog; Boatpass trains all content including navigation with exam simulation and mistake training.
         </p>
       </div>
     </section>
@@ -208,35 +211,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Source transparency: official question catalog -->
-    <section class="pg-section">
-      <CatalogSources lang="en" only="see" />
-    </section>
-
-    <!-- Exam structure -->
-    <section class="pg-section">
-      <h2 class="pg-h2">SBF Coastal exam: structure & passing threshold</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Theory exam</p>
-          <p class="pg-card-text">39 questions · 60 minutes<br>incl. navigation</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Basic questions</p>
-          <p class="pg-card-text">7 questions<br>at least 5 correct</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Navigation questions</p>
-          <p class="pg-card-text">9 questions<br>at least 7 correct</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Question catalog</p>
-          <p class="pg-card-text">Official<br>ELWIS coastal catalog</p>
-        </div>
-      </div>
-      <p class="pg-note">
-        The SBF Coastal includes a <strong>navigation task</strong> – this is the most demanding part of the exam. How to solve each task type is shown in the overview <a href="/en/sbf-coastal-navigation-tasks/" class="pg-inline-link">SBF Coastal navigation tasks step by step</a>. Boatpass trains all question types in a targeted way. The official exam fee in 2026 is <strong>€148.38</strong> (theory + practice).
-      </p>
-    </section>
+    <CatalogSources lang="en" only="see" />
 
     <PracticeBridge variant="navigation" lang="en" />
 
@@ -245,6 +220,9 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <h2 class="pg-h2">Process: from registration to the practical part</h2>
       <p class="pg-p">
         You register with a recognized examination board (e.g. DMYV). First you take the theory exam incl. navigation task, then comes the <strong>practical exam</strong> on the water.
+      </p>
+      <p class="pg-p">
+        The SBF Coastal includes a <strong>navigation task</strong> – this is the most demanding part of the exam. How to solve each task type is shown in the overview <a href="/en/sbf-coastal-navigation-tasks/" class="pg-inline-link">SBF Coastal navigation tasks step by step</a>.
       </p>
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
@@ -318,27 +296,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         Coastal and Inland are two separate licenses. Anyone who wants to navigate both areas can take them together more cheaply in a
         <strong>combined exam</strong> (around €178.61 instead of twice separately).
       </p>
-      <!-- min-width activates the overflow-x wrapper's horizontal scroll on narrow screens (like AppComparisonTable/CatalogSources). Without it the table was squeezed to phone width instead, crushing the three columns into unreadable multi-line cells. -->
-      <div class="pg-table">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col"></th>
-              <th scope="col">SBF Inland</th>
-              <th scope="col">SBF Coastal</th>
-            </tr>
-          </thead>
-          <tbody>
-            {compare.map((row, i) => (
-              <tr>
-                <th scope="row">{row.label}</th>
-                <td>{row.binnen}</td>
-                <td>{row.see}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <PageTable hideFirst cols={['Feature', 'SBF Inland', 'SBF Coastal']} rows={compare.map((r) => ({ label: r.label, cells: [r.binnen, r.see] }))} />
       <PageLink lang="en" href="/en/sbf-inland/" class="pg-link--spaced">View SBF Inland in detail</PageLink>
     </section>
 

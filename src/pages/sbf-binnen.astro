@@ -3,7 +3,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageLayout from '../components/page/PageLayout.astro';
-import PageFacts from '../components/page/PageFacts.astro';
+import PageTable from '../components/page/PageTable.astro';
+import PageStage from '../components/page/PageStage.astro';
+import PageStrip from '../components/page/PageStrip.astro';
+import PageToc from '../components/page/PageToc.astro';
 import PageLink from '../components/page/PageLink.astro';
 import Icon from '../components/Icon.astro';
 import CatalogSources from '../components/CatalogSources.astro';
@@ -144,14 +147,10 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     cta
   >
     SBF Binnen lernen –<br />die smarte Lernapp
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="de"
+    <PageStage slot="media" lang="de" photo="binnen" screen="binnen" />
+    <PageStrip
+      slot="after"
       title="Auf einen Blick"
-      product="sbfBinnen"
       items={[
         { k: 'Fragenkatalog', v: '300 Fragen (253 Motor + 47 Segel)' },
         { k: 'Theorieprüfung', v: '30 Fragen · 45 Min' },
@@ -160,13 +159,17 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Mindestalter', v: '16 Jahre' },
       ]}
     />
+  </PageHead>
+
+  <PageLayout>
+    <PageToc slot="aside" lang="de" />
 
     <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
     <section class="pg-section">
       <div class="pg-answer">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
-          Der SBF Binnen (Sportbootführerschein Binnen) ist die amtliche Fahrerlaubnis für Motorboote mit mehr als 11,03 kW (15 PS) auf deutschen Binnenschifffahrtsstraßen. Die Theorieprüfung umfasst 30 Multiple-Choice-Fragen (7 Basis- + 23 spezifische Fragen) in 45 Minuten – bestanden ab 5 von 7 Basis- und 18 von 23 spezifischen Fragen richtig. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog (253 Fragen unter Motor, 300 mit den 47 Segelfragen); Boatpass trainiert alle Inhalte mit Prüfungssimulation und Fehlertraining.
+          Der SBF Binnen (Sportbootführerschein Binnen) ist die amtliche Fahrerlaubnis für Motorboote mit <strong>mehr als 11,03 kW (15 PS)</strong> auf deutschen Binnenschifffahrtsstraßen. Die Theorieprüfung umfasst <strong>30 Multiple-Choice-Fragen (7 Basis- + 23 spezifische Fragen) in 45 Minuten</strong> – bestanden ab <strong>5 von 7 Basis- und 18 von 23 spezifischen Fragen</strong> richtig. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog (253 Fragen unter Motor, 300 mit den 47 Segelfragen); Boatpass trainiert alle Inhalte mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
     </section>
@@ -206,35 +209,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
-    <section class="pg-section">
-      <CatalogSources lang="de" only="binnen" />
-    </section>
-
-    <!-- Prüfungsaufbau -->
-    <section class="pg-section">
-      <h2 class="pg-h2">SBF-Binnen-Prüfung: Aufbau & Bestehensgrenze</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Theorieprüfung</p>
-          <p class="pg-card-text">30 Fragen · 45 Minuten<br>Multiple Choice</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Basisfragen</p>
-          <p class="pg-card-text">7 Fragen<br>mind. 5 richtig</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Spezifische Fragen</p>
-          <p class="pg-card-text">23 Fragen<br>mind. 18 richtig</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Fragenkatalog</p>
-          <p class="pg-card-text">300 Fragen<br>253 Motor + 47 Segel</p>
-        </div>
-      </div>
-      <p class="pg-note">
-        Nach der Theorie folgt eine <strong>praktische Prüfung</strong> auf dem Wasser. Die amtliche Prüfungsgebühr für den SBF Binnen beträgt 2026 <strong>130,78 €</strong> (Theorie + Praxis).
-      </p>
-    </section>
+    <CatalogSources lang="de" only="binnen" />
 
     <!-- Ablauf: Praxis & Anmeldung -->
     <section class="pg-section">
@@ -314,27 +289,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         Binnen und See sind zwei eigenständige Scheine. Wer beide Reviere befahren will, kann sie in einer
         <strong>kombinierten Prüfung</strong> günstiger zusammen ablegen (rund 178,61 € statt zweimal einzeln).
       </p>
-      <!-- min-width aktiviert das horizontale Scrollen des overflow-x-Wrappers auf schmalen Screens (wie AppComparisonTable/CatalogSources). Ohne min-width wurde die Tabelle stattdessen auf Handybreite gequetscht: die drei Spalten brachen mehrzeilig um und wurden unleserlich. -->
-      <div class="pg-table">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col"></th>
-              <th scope="col">SBF Binnen</th>
-              <th scope="col">SBF See</th>
-            </tr>
-          </thead>
-          <tbody>
-            {compare.map((row, i) => (
-              <tr>
-                <th scope="row">{row.label}</th>
-                <td>{row.binnen}</td>
-                <td>{row.see}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <PageTable hideFirst cols={['Merkmal', 'SBF Binnen', 'SBF See']} rows={compare.map((r) => ({ label: r.label, cells: [r.binnen, r.see] }))} />
       <PageLink lang="de" href="/sbf-see/" class="pg-link--spaced">SBF See im Detail ansehen</PageLink>
     </section>
 

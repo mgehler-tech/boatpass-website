@@ -3,7 +3,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
-import PageFacts from '../../components/page/PageFacts.astro';
+import PageTable from '../../components/page/PageTable.astro';
+import PageStage from '../../components/page/PageStage.astro';
+import PageStrip from '../../components/page/PageStrip.astro';
+import PageToc from '../../components/page/PageToc.astro';
 import PageLink from '../../components/page/PageLink.astro';
 import Icon from '../../components/Icon.astro';
 import CatalogSources from '../../components/CatalogSources.astro';
@@ -144,14 +147,10 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     cta
   >
     Learn SBF Inland –<br />the smart study app
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="en"
+    <PageStage slot="media" lang="en" photo="binnen" screen="binnen" />
+    <PageStrip
+      slot="after"
       title="At a glance"
-      product="sbfBinnen"
       items={[
         { k: 'Question catalogue', v: '300 questions (253 engine + 47 sail)' },
         { k: 'Theory exam', v: '30 questions · 45 min' },
@@ -160,13 +159,17 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Minimum age', v: '16 years' },
       ]}
     />
+  </PageHead>
+
+  <PageLayout>
+    <PageToc slot="aside" lang="en" />
 
     <!-- Answer-Snippet: short, quotable direct answer for search engines & AI -->
     <section class="pg-section">
       <div class="pg-answer">
         <p class="pg-answer-label">In short</p>
         <p class="pg-answer-text">
-          The SBF Inland (German inland boating license) is the official permit for motorboats with more than 11.03 kW (15 HP) on German inland waterways. The theory exam consists of 30 multiple-choice questions (7 basic + 23 specific questions) in 45 minutes – passed with at least 5 of 7 basic and 18 of 23 specific questions correct. The exam draws on the official ELWIS question catalog (253 questions under engine, 300 including the 47 sailing questions); Boatpass trains all content with exam simulation and mistake training.
+          The SBF Inland (German inland boating license) is the official permit for motorboats with <strong>more than 11.03 kW (15 HP)</strong> on German inland waterways. The theory exam consists of <strong>30 multiple-choice questions (7 basic + 23 specific questions) in 45 minutes</strong> – passed with at least <strong>5 of 7 basic and 18 of 23 specific questions</strong> correct. The exam draws on the official ELWIS question catalog (253 questions under engine, 300 including the 47 sailing questions); Boatpass trains all content with exam simulation and mistake training.
         </p>
       </div>
     </section>
@@ -206,35 +209,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Source transparency: official question catalog -->
-    <section class="pg-section">
-      <CatalogSources lang="en" only="binnen" />
-    </section>
-
-    <!-- Exam structure -->
-    <section class="pg-section">
-      <h2 class="pg-h2">SBF Inland exam: structure & passing threshold</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Theory exam</p>
-          <p class="pg-card-text">30 questions · 45 minutes<br>Multiple choice</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Basic questions</p>
-          <p class="pg-card-text">7 questions<br>at least 5 correct</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Specific questions</p>
-          <p class="pg-card-text">23 questions<br>at least 18 correct</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Question catalog</p>
-          <p class="pg-card-text">300 questions<br>253 engine + 47 sail</p>
-        </div>
-      </div>
-      <p class="pg-note">
-        After the theory comes a <strong>practical exam</strong> on the water. The official exam fee for the SBF Inland in 2026 is <strong>€130.78</strong> (theory + practice).
-      </p>
-    </section>
+    <CatalogSources lang="en" only="binnen" />
 
     <!-- Process: practice & registration -->
     <section class="pg-section">
@@ -314,27 +289,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         Inland and Coastal are two separate licenses. Anyone who wants to navigate both areas can take them together more cheaply in a
         <strong>combined exam</strong> (around €178.61 instead of twice separately).
       </p>
-      <!-- min-width activates the overflow-x wrapper's horizontal scroll on narrow screens (like AppComparisonTable/CatalogSources). Without it the table was squeezed to phone width instead, crushing the three columns into unreadable multi-line cells. -->
-      <div class="pg-table">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col"></th>
-              <th scope="col">SBF Inland</th>
-              <th scope="col">SBF Coastal</th>
-            </tr>
-          </thead>
-          <tbody>
-            {compare.map((row, i) => (
-              <tr>
-                <th scope="row">{row.label}</th>
-                <td>{row.binnen}</td>
-                <td>{row.see}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <PageTable hideFirst cols={['Feature', 'SBF Inland', 'SBF Coastal']} rows={compare.map((r) => ({ label: r.label, cells: [r.binnen, r.see] }))} />
       <PageLink lang="en" href="/en/sbf-coastal/" class="pg-link--spaced">View SBF Coastal in detail</PageLink>
     </section>
 

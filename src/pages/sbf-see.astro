@@ -3,7 +3,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageLayout from '../components/page/PageLayout.astro';
-import PageFacts from '../components/page/PageFacts.astro';
+import PageTable from '../components/page/PageTable.astro';
+import PageStage from '../components/page/PageStage.astro';
+import PageStrip from '../components/page/PageStrip.astro';
+import PageToc from '../components/page/PageToc.astro';
 import PageLink from '../components/page/PageLink.astro';
 import Icon from '../components/Icon.astro';
 import PracticeBridge from '../components/PracticeBridge.astro';
@@ -145,14 +148,10 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     cta
   >
     SBF See lernen –<br />die smarte Lernapp
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="de"
+    <PageStage slot="media" lang="de" photo="see" screen="see" />
+    <PageStrip
+      slot="after"
       title="Auf einen Blick"
-      product="sbfSee"
       items={[
         { k: 'Theorieprüfung', v: '39 Fragen · 60 Min' },
         { k: 'Navigationsaufgabe', v: '9 Fragen, mind. 7 richtig' },
@@ -161,13 +160,17 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Mindestalter', v: '16 Jahre' },
       ]}
     />
+  </PageHead>
+
+  <PageLayout>
+    <PageToc slot="aside" lang="de" />
 
     <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
     <section class="pg-section">
       <div class="pg-answer">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
-          Der SBF See (Sportbootführerschein See) ist die amtliche Fahrerlaubnis für Sportboote auf den Seeschifffahrtsstraßen von Nord- und Ostsee. Die Theorieprüfung umfasst 39 Fragen in 60 Minuten: einen Fragebogen mit 30 Fragen (mind. 5 von 7 Basis- und 18 von 23 spezifischen Fragen richtig) sowie eine Navigationsaufgabe mit 9 Fragen (mind. 7 richtig). Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog See; Boatpass trainiert alle Inhalte inklusive Navigation mit Prüfungssimulation und Fehlertraining.
+          Der SBF See (Sportbootführerschein See) ist die amtliche Fahrerlaubnis für Sportboote auf den Seeschifffahrtsstraßen von Nord- und Ostsee. Die Theorieprüfung umfasst <strong>39 Fragen in 60 Minuten</strong>: einen Fragebogen mit 30 Fragen (mind. <strong>5 von 7 Basis- und 18 von 23 spezifischen Fragen</strong> richtig) sowie eine Navigationsaufgabe mit 9 Fragen (mind. 7 richtig). Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog See; Boatpass trainiert alle Inhalte inklusive Navigation mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
     </section>
@@ -207,35 +210,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
-    <section class="pg-section">
-      <CatalogSources lang="de" only="see" />
-    </section>
-
-    <!-- Prüfungsaufbau -->
-    <section class="pg-section">
-      <h2 class="pg-h2">SBF-See-Prüfung: Aufbau & Bestehensgrenze</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Theorieprüfung</p>
-          <p class="pg-card-text">39 Fragen · 60 Minuten<br>inkl. Navigation</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Basisfragen</p>
-          <p class="pg-card-text">7 Fragen<br>mind. 5 richtig</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Navigationsfragen</p>
-          <p class="pg-card-text">9 Fragen<br>mind. 7 richtig</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Fragenkatalog</p>
-          <p class="pg-card-text">Offizieller<br>ELWIS-Katalog See</p>
-        </div>
-      </div>
-      <p class="pg-note">
-        Der SBF See beinhaltet eine <strong>Navigationsaufgabe</strong> – das ist der anspruchsvollste Teil der Prüfung. Wie du jeden Aufgabentyp löst, zeigt die Übersicht <a href="/sbf-see-navigationsaufgaben/" class="pg-inline-link">SBF See Navigationsaufgaben Schritt für Schritt</a>. Boatpass trainiert alle Fragentypen gezielt. Die amtliche Prüfungsgebühr beträgt 2026 <strong>148,38 €</strong> (Theorie + Praxis).
-      </p>
-    </section>
+    <CatalogSources lang="de" only="see" />
 
     <!-- Praxis-Brücke: Kartenaufgaben digital meistern -->
     <PracticeBridge variant="navigation" />
@@ -245,6 +220,9 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <h2 class="pg-h2">Ablauf: von der Anmeldung bis zur Praxis</h2>
       <p class="pg-p">
         Du meldest dich bei einem anerkannten Prüfungsausschuss (z. B. DMYV) an. Zuerst legst du die Theorieprüfung inkl. Navigationsaufgabe ab, danach folgt die <strong>praktische Prüfung</strong> auf dem Wasser.
+      </p>
+      <p class="pg-p">
+        Der SBF See beinhaltet eine <strong>Navigationsaufgabe</strong> – das ist der anspruchsvollste Teil der Prüfung. Wie du jeden Aufgabentyp löst, zeigt die Übersicht <a href="/sbf-see-navigationsaufgaben/" class="pg-inline-link">SBF See Navigationsaufgaben Schritt für Schritt</a>.
       </p>
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
@@ -318,27 +296,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         See und Binnen sind zwei eigenständige Scheine. Wer beide Reviere befahren will, kann sie in einer
         <strong>kombinierten Prüfung</strong> günstiger zusammen ablegen (rund 178,61 € statt zweimal einzeln).
       </p>
-      <!-- min-width aktiviert das horizontale Scrollen des overflow-x-Wrappers auf schmalen Screens (wie AppComparisonTable/CatalogSources). Ohne min-width wurde die Tabelle stattdessen auf Handybreite gequetscht: die drei Spalten brachen mehrzeilig um und wurden unleserlich. -->
-      <div class="pg-table">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col"></th>
-              <th scope="col">SBF Binnen</th>
-              <th scope="col">SBF See</th>
-            </tr>
-          </thead>
-          <tbody>
-            {compare.map((row, i) => (
-              <tr>
-                <th scope="row">{row.label}</th>
-                <td>{row.binnen}</td>
-                <td>{row.see}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <PageTable hideFirst cols={['Merkmal', 'SBF Binnen', 'SBF See']} rows={compare.map((r) => ({ label: r.label, cells: [r.binnen, r.see] }))} />
       <PageLink lang="de" href="/sbf-binnen/" class="pg-link--spaced">SBF Binnen im Detail ansehen</PageLink>
     </section>
 

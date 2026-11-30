@@ -4,7 +4,9 @@ import PracticeBridge from '../../components/PracticeBridge.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
-import PageFacts from '../../components/page/PageFacts.astro';
+import PageStage from '../../components/page/PageStage.astro';
+import PageStrip from '../../components/page/PageStrip.astro';
+import PageToc from '../../components/page/PageToc.astro';
 import PageLink from '../../components/page/PageLink.astro';
 import Icon from '../../components/Icon.astro';
 import CatalogSources from '../../components/CatalogSources.astro';
@@ -128,19 +130,14 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     lang="en"
     eyebrow="VHF Radio Certificate (Inland)"
     lede="The VHF radio certificate for inland navigation (UBI) is mandatory for anyone who wants to operate a radio on board. Here you'll find everything about the exam – and how the Boatpass UBI module prepares you optimally."
-    ctaLabel="Start learning UBI in the app"
     cta
   >
     Learn UBI –<br />everything about the radio certificate
     <span slot="badge">Boatpass UBI module – now available · one-time&nbsp;<PlatformPrice product="ubi" lang="en" /></span>
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="en"
+    <PageStage slot="media" lang="en" photo="funk" screen="ubi" />
+    <PageStrip
+      slot="after"
       title="At a glance"
-      product="ubi"
       items={[
         { k: 'Question catalogue', v: '130 questions' },
         { k: 'Theory', v: '60 min, pass from 17 correct' },
@@ -149,13 +146,17 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Minimum age', v: '15 years' },
       ]}
     />
+  </PageHead>
+
+  <PageLayout>
+    <PageToc slot="aside" lang="en" />
 
     <!-- Answer snippet: short, quotable direct answer for search engines & AI -->
     <section class="pg-section">
       <div class="pg-answer">
         <p class="pg-answer-label">In a nutshell</p>
         <p class="pg-answer-text">
-          The UBI (VHF radio certificate for inland navigation) permits the operation of VHF radio equipment on inland waterways. The exam consists of a theory part with 22 multiple-choice questions in 60 minutes – passed from 17 correct answers – and a practical part with mandatory tasks (ATIS setup, equipment knowledge, and distress, urgency and safety messages). Minimum age: 15. Boatpass trains the complete official question catalog (130 questions) with exam simulation and mistake training.
+          The UBI (VHF radio certificate for inland navigation) permits the operation of VHF radio equipment on inland waterways. The exam consists of a theory part with <strong>22 multiple-choice questions in 60 minutes</strong> – passed <strong>from 17 correct answers</strong> – and a practical part with mandatory tasks (ATIS setup, equipment knowledge, and distress, urgency and safety messages). Minimum age: 15. Boatpass trains the complete official question catalog (130 questions) with exam simulation and mistake training.
         </p>
       </div>
     </section>
@@ -195,9 +196,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Source transparency: official question catalog -->
-    <section class="pg-section">
-      <CatalogSources lang="en" only="ubi" />
-    </section>
+    <CatalogSources lang="en" only="ubi" />
 
     <!-- Who needs it -->
     <section class="pg-section">
@@ -225,23 +224,9 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- Exam structure -->
     <section class="pg-section">
       <h2 class="pg-h2">UBI exam: structure & contents</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Exam format</p>
-          <p class="pg-card-text">Written + practical<br>DSV examination board</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Theory</p>
-          <p class="pg-card-text">Multiple choice<br>Area & operating knowledge</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Practice</p>
-          <p class="pg-card-text">Speaking exercises<br>Distress calls & procedures</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Exam fee</p>
-          <p class="pg-card-text">approx. €109<br>full exam (DSV)</p>
-        </div>
+      <div class="pg-kvs">
+        <div class="pg-kv"><p class="pg-kv-k">Theory</p><p class="pg-kv-v">Multiple choice, Area & operating knowledge</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Practice</p><p class="pg-kv-v">Speaking exercises, Distress calls & procedures</p></div>
       </div>
       <div class="pg-card pg-card--soft">
         <p class="pg-note">

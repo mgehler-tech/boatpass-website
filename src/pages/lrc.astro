@@ -3,7 +3,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageLayout from '../components/page/PageLayout.astro';
-import PageFacts from '../components/page/PageFacts.astro';
+import PageStage from '../components/page/PageStage.astro';
+import PageStrip from '../components/page/PageStrip.astro';
+import PageToc from '../components/page/PageToc.astro';
 import PageLink from '../components/page/PageLink.astro';
 import Icon from '../components/Icon.astro';
 import PracticeBridge from '../components/PracticeBridge.astro';
@@ -129,19 +131,14 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     lang="de"
     eyebrow="Long Range Certificate · Seefunk weltweit"
     lede="Das Long Range Certificate (LRC) ist das höchste Seefunkzeugnis der Sportschifffahrt – gültig für UKW, Grenz- und Kurzwelle sowie Satellitenfunk in allen Seegebieten weltweit."
-    ctaLabel="Jetzt LRC lernen in der App"
     cta
   >
     LRC lernen –<br />Allgemeines Funkbetriebszeugnis
     <span slot="badge">Boatpass LRC-Modul – jetzt verfügbar · einmalig&nbsp;<PlatformPrice product="lrc" lang="de" /></span>
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="de"
+    <PageStage slot="media" lang="de" photo="funk" screen="lrc" />
+    <PageStrip
+      slot="after"
       title="Auf einen Blick"
-      product="lrc"
       items={[
         { k: 'Fragenkatalog', v: '76 Fragen' },
         { k: 'Theorie', v: '20 Min, bestanden ab 11 richtig' },
@@ -150,13 +147,17 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Mindestalter', v: '18 Jahre (Antrag)' },
       ]}
     />
+  </PageHead>
+
+  <PageLayout>
+    <PageToc slot="aside" lang="de" />
 
     <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
     <section class="pg-section">
       <div class="pg-answer">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
-          Das LRC (Long Range Certificate) ist das höchste Seefunkzeugnis der Sportschifffahrt und gilt weltweit für UKW, Grenz- und Kurzwelle sowie Satellitenfunk (alle Seegebiete A1–A4). Es baut auf dem SRC auf: In der Theorie wird ein Fragebogen mit 14 LRC-Fragen in 20 Minuten beantwortet – bestanden ab 11 richtigen Antworten. Wer kein SRC besitzt, bearbeitet zusätzlich den SRC-Fragebogen (24 Fragen). Dazu kommen Englisch-Diktat mit Übersetzung und ein praktischer Teil. Boatpass trainiert den amtlichen LRC-Fragenkatalog (76 Fragen) mit Prüfungssimulation und Fehlertraining.
+          Das LRC (Long Range Certificate) ist das höchste Seefunkzeugnis der Sportschifffahrt und gilt weltweit für UKW, Grenz- und Kurzwelle sowie Satellitenfunk (alle Seegebiete A1–A4). Es baut auf dem SRC auf: In der Theorie wird ein Fragebogen mit <strong>14 LRC-Fragen in 20 Minuten</strong> beantwortet – bestanden <strong>ab 11 richtigen Antworten</strong>. Wer kein SRC besitzt, bearbeitet zusätzlich den SRC-Fragebogen (24 Fragen). Dazu kommen Englisch-Diktat mit Übersetzung und ein praktischer Teil. Boatpass trainiert den amtlichen LRC-Fragenkatalog (76 Fragen) mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
     </section>
@@ -196,9 +197,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
-    <section class="pg-section">
-      <CatalogSources lang="de" only="lrc" />
-    </section>
+    <CatalogSources lang="de" only="lrc" />
 
     <!-- Wer braucht es -->
     <section class="pg-section">
@@ -256,23 +255,11 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- Prüfungsaufbau -->
     <section class="pg-section">
       <h2 class="pg-h2">LRC-Prüfung: Aufbau & Inhalte</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Theorie</p>
-          <p class="pg-card-text">Schriftlich<br>Multiple Choice (SRC- + LRC-Bogen)</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Englisch</p>
-          <p class="pg-card-text">Notrufe empfangen & übersetzen<br>Texte senden (Phonetik)</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Praxis</p>
-          <p class="pg-card-text">Bedienung GMDSS-Geräte<br>DSC, Grenz-/Kurzwelle, Satellit</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Mindestalter</p>
-          <p class="pg-card-text">18 Jahre (Antrag)<br>am Prüfungstag ≥ 17 J. 9 Mon.</p>
-        </div>
+      <div class="pg-kvs">
+        <div class="pg-kv"><p class="pg-kv-k">Theorie</p><p class="pg-kv-v">Schriftlich, Multiple Choice (SRC- + LRC-Bogen)</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Englisch</p><p class="pg-kv-v">Notrufe empfangen & übersetzen, Texte senden (Phonetik)</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Praxis</p><p class="pg-kv-v">Bedienung GMDSS-Geräte, DSC, Grenz-/Kurzwelle, Satellit</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Mindestalter</p><p class="pg-kv-v">18 Jahre (Antrag), am Prüfungstag ≥ 17 J. 9 Mon.</p></div>
       </div>
       <div class="pg-card pg-card--soft">
         <p class="pg-note">

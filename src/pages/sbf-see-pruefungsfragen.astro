@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
+import PageStage from '../components/page/PageStage.astro';
 import PageFacts from '../components/page/PageFacts.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import CatalogHubTopics from '../components/catalog/CatalogHubTopics.astro';
@@ -65,10 +66,10 @@ const faqSchema = {
     lang="de"
     eyebrow="SBF See Prüfungsfragen"
     lede="Der komplette amtliche ELWIS-Katalog See – plus die Navigationsaufgabe mit realem Navigationsteil. Übe alle 39 Prüfungsfragen unter echten Bedingungen."
-    ctaLabel="Kostenlos Fragen üben"
     cta
   >
     SBF See Fragen –<br />inklusive Navigation üben
+    <PageStage slot="media" lang="de" photo="see" screen="see" />
   </PageHead>
 
   <PageLayout>
@@ -91,7 +92,7 @@ const faqSchema = {
       <div class="pg-answer">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
-          Der amtliche SBF-See-Fragenkatalog umfasst 285 Fragen (72 Basis- + 213 spezifische See-Fragen). Die Theorieprüfung besteht aus 39 Fragen in 60 Minuten: 30 Standardfragen (7 Basis + 23 spezifische) plus 9 Fragen zur Navigationsaufgabe auf der Seekarte. Bestanden hat, wer mindestens 5 von 7 Basisfragen, 18 von 23 spezifischen Fragen und 7 von 9 Navigationsfragen richtig hat. Boatpass trainiert den vollständigen ELWIS-Katalog inklusive realem Navigationsteil.
+          Der amtliche SBF-See-Fragenkatalog umfasst 285 Fragen (72 Basis- + 213 spezifische See-Fragen). Die Theorieprüfung besteht aus <strong>39 Fragen in 60 Minuten</strong>: 30 Standardfragen (7 Basis + 23 spezifische) plus 9 Fragen zur Navigationsaufgabe auf der Seekarte. Bestanden hat, wer mindestens <strong>5 von 7 Basisfragen</strong>, <strong>18 von 23 spezifischen Fragen</strong> und <strong>7 von 9 Navigationsfragen</strong> richtig hat. Boatpass trainiert den vollständigen ELWIS-Katalog inklusive realem Navigationsteil.
         </p>
       </div>
     </section>
@@ -187,7 +188,6 @@ const faqSchema = {
         <li><a href="/sbf-see/">SBF See lernen: Überblick & App<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-binnen-pruefungsfragen/">SBF Binnen Prüfungsfragen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-pruefung-ablauf/">SBF Prüfung: Ablauf von Theorie & Praxis<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/sbf-kosten/">Was kostet der Sportbootführerschein?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-see-navigationsaufgaben/">SBF See Navigationsaufgaben Schritt für Schritt<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/sbf-see-navigationsaufgaben-erklaert/">SBF See Navigationsaufgaben erklärt – Aufbau & Tipps<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/schwierigste-sbf-pruefungsfragen/">Die schwierigsten SBF-Prüfungsfragen – und wie du sie meisterst<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>

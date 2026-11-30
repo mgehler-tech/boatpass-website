@@ -40,12 +40,14 @@ The **Beaufort scale** divides wind force into levels from **0 (calm) to 12 (hur
 
 A few reference points:
 
-- **0 Bft (calm):** the sea is mirror-smooth.
-- **3 Bft (gentle breeze):** beginnings of foam, small waves.
-- **5 Bft (fresh breeze):** moderate waves, whitecaps everywhere.
-- **6 Bft (strong breeze):** larger waves, foam crests – from here there are **strong-wind warnings**.
-- **8 Bft (gale):** from here it's called a **gale**, distinctly higher waves with streaks of spray.
-- **12 Bft (hurricane):** the sea is completely white, the air full of foam and spray.
+<ul class="ar-bft">
+<li><span class="ar-bft-n"><span class="sr-only">Bft </span>0</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:3%"></i></span><span class="ar-bft-t"><strong>calm</strong><span>The sea is mirror-smooth.</span></span></li>
+<li><span class="ar-bft-n"><span class="sr-only">Bft </span>3</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:25%"></i></span><span class="ar-bft-t"><strong>gentle breeze</strong><span>Beginnings of foam, small waves.</span></span></li>
+<li><span class="ar-bft-n"><span class="sr-only">Bft </span>5</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:42%"></i></span><span class="ar-bft-t"><strong>fresh breeze</strong><span>Moderate waves, whitecaps everywhere.</span></span></li>
+<li class="is-warn"><span class="ar-bft-n"><span class="sr-only">Bft </span>6</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:50%"></i></span><span class="ar-bft-t"><strong>strong breeze</strong><em>strong-wind warning</em><span>Larger waves, foam crests.</span></span></li>
+<li class="is-warn"><span class="ar-bft-n"><span class="sr-only">Bft </span>8</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:67%"></i></span><span class="ar-bft-t"><strong>gale</strong><em>gale warning</em><span>Distinctly higher waves with streaks of spray.</span></span></li>
+<li><span class="ar-bft-n"><span class="sr-only">Bft </span>12</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:100%"></i></span><span class="ar-bft-t"><strong>hurricane</strong><span>The sea is completely white, the air full of foam and spray.</span></span></li>
+</ul>
 
 **Note:** strong-wind warning from **6 Bft**, gale warning from **8 Bft**. You should [know these thresholds by heart](/en/blog/hardest-sbf-exam-questions/).
 

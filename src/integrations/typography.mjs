@@ -7,6 +7,9 @@
 //    Zeilen stehen.
 // 2. Deutsche Seiten: „Wort" und „Wort” enden mit “. Markdown (smartypants)
 //    schließt sonst englisch.
+// 4. Schallsignale in Artikeln: ● und ▬ werden zu gezeichneten Zeichen
+//    (article.css), damit sie in jeder Schrift gleich aussehen und vorgelesen
+//    werden. Im Markdown bleiben die Zeichen stehen.
 // 3. Überschriften: weiche Trennstriche in langen Komposita. Ohne sie bricht
 //    der Browser auf dem Handy mitten im Wort („Sportbootführerschei-n").
 //    Feste Liste statt hyphens:auto, weil die Trennmuster nicht in jedem
@@ -78,6 +81,12 @@ export function polish(html) {
       });
     }
     if (heading > 0) text = text.replace(stemRe, (m) => stemMap.get(m) ?? m);
+    // 4. Schallsignale: „● ▬" wird zu gezeichneten Zeichen mit Vorlesetext.
+    text = text.replace(/[●▬](?:[ \u00A0]?[●▬])*/g, (sig) => {
+      const tones = [...sig].filter((c) => c === '●' || c === '▬');
+      const word = german ? { '●': 'kurz', '▬': 'lang' } : { '●': 'short', '▬': 'long' };
+      return `<span class="ar-sig" role="img" aria-label="${tones.map((c) => word[/** @type {'●' | '▬'} */ (c)]).join(', ')}">${tones.map((c) => (c === '●' ? '<i></i>' : '<i class="l"></i>')).join('')}</span>`;
+    });
     return text;
   });
 }

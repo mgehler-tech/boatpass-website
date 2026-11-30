@@ -3,6 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Icon from '../../../components/Icon.astro';
 import PageHead from '../../../components/page/PageHead.astro';
 import PageLayout from '../../../components/page/PageLayout.astro';
+import PageTable from '../../../components/page/PageTable.astro';
 import DisplayFontPreload from '../../../components/page/DisplayFontPreload.astro';
 import { PLAY_STORE_URL, appStoreUrl, bundleSaving, formatPrice, smartAppPath, storePrice, type Platform } from '../../../data/stores';
 import PageFaq from '../../../components/page/PageFaq.astro';
@@ -187,27 +188,7 @@ const howToSchema = {
       <p class="pg-p">
         Which boating licence and radio certificate for which plan – the most important cases as an overview.
       </p>
-      <!-- min-width activates the overflow-x wrapper's horizontal scroll on narrow screens (like AppComparisonTable/CatalogSources). Without it the table was squeezed to phone width instead, crushing the three columns into unreadable multi-line cells. -->
-      <div class="pg-table">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">Your plan</th>
-              <th scope="col">Licence</th>
-              <th scope="col">Radio certificate</th>
-            </tr>
-          </thead>
-          <tbody>
-            {decisionRows.map((row) => (
-              <tr>
-                <th scope="row">{row.plan}</th>
-                <td>{row.licence}</td>
-                <td>{row.radio}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <PageTable cols={['Your plan', 'Licence', 'Radio certificate']} rows={decisionRows.map((r) => ({ label: r.plan, cells: [r.licence, r.radio] }))} />
       <p class="pg-note pg-note--sm pg-note--after">
         * In Germany the licence requirement applies from more than 15 hp (11.03 kW) – for electric drives already from 7.5 kW (around 10 hp). A reform aims to unify this limit technology-neutrally at 11.03 kW, but has not yet come into force. Different rules apply on individual waters (Rhine, Lake Constance).
       </p>

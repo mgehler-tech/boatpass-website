@@ -1,0 +1,34 @@
+---
+// Städte der Fahrschul-Übersicht nach Revier: Küste (SBF See und Binnen lohnen
+// sich zusammen) und Flüsse und Seen (meist reicht der SBF Binnen).
+import PageLinkRows from './page/PageLinkRows.astro';
+import { cities } from '../data/boat-schools';
+
+interface Props { lang: 'de' | 'en' }
+const { lang } = Astro.props;
+const de = lang === 'de';
+const COAST = ['hamburg', 'bremen', 'kiel', 'rostock', 'luebeck'];
+const rows = (coast: boolean) => cities
+  .filter((c) => COAST.includes(c.slug) === coast)
+  .map((c) => ({ href: de ? `/bootsfahrschulen/${c.slug}/` : `/en/boat-schools/${c.slug}/`, name: c.name, text: c.waterways[lang] }));
+---
+
+<div class="cl">
+  <div>
+    <h3 class="pg-h3">{de ? 'Küste und Seenähe' : 'Coast and near the sea'}</h3>
+    <p class="pg-note">{de ? 'Hier lohnen sich SBF See und Binnen zusammen.' : 'Here it pays to do SBF Coastal and Inland together.'}</p>
+    <PageLinkRows lang={lang} rows={rows(true)} />
+  </div>
+  <div>
+    <h3 class="pg-h3">{de ? 'Flüsse und Seen' : 'Rivers and lakes'}</h3>
+    <p class="pg-note">{de ? 'Hier reicht meist der SBF Binnen.' : 'Here SBF Inland is usually enough.'}</p>
+    <PageLinkRows lang={lang} rows={rows(false)} />
+  </div>
+</div>
+
+<style>
+  .cl { display: grid; gap: 32px; align-items: start; margin-top: 20px; }
+  .cl .pg-h3 { font-size: 18px; }
+  .cl .pg-note { margin-bottom: 14px; }
+  @media (min-width: 900px) { .cl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>

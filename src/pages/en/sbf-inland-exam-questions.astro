@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
+import PageStage from '../../components/page/PageStage.astro';
 import PageFacts from '../../components/page/PageFacts.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import CatalogHubTopics from '../../components/catalog/CatalogHubTopics.astro';
@@ -65,10 +66,10 @@ const faqSchema = {
     lang="en"
     eyebrow="SBF Inland Exam Questions"
     lede="All 300 official ELWIS questions, sorted by topic with the correct answer. Learn with a real exam simulation and targeted mistake training – and head into the SBF Inland theory exam with confidence."
-    ctaLabel="Practice questions for free"
     cta
   >
     SBF Inland questions –<br />practice the official catalog
+    <PageStage slot="media" lang="en" photo="binnen" screen="binnen" />
   </PageHead>
 
   <PageLayout>
@@ -90,7 +91,7 @@ const faqSchema = {
       <div class="pg-answer">
         <p class="pg-answer-label">In a nutshell</p>
         <p class="pg-answer-text">
-          The official SBF Inland question catalog comprises 253 questions (72 basic + 181 specific inland questions); under sail, 47 sailing questions are added. In the theory exam, 30 questions are drawn from these (7 basic + 23 specific), to be solved in 45 minutes. You pass if you answer at least 5 of 7 basic questions and 18 of 23 specific questions correctly. Boatpass trains exactly this ELWIS catalog with exam simulation and mistake training.
+          The official SBF Inland question catalog comprises 253 questions (72 basic + 181 specific inland questions); under sail, 47 sailing questions are added. In the theory exam, <strong>30 questions</strong> are drawn from these (7 basic + 23 specific), to be solved <strong>in 45 minutes</strong>. You pass if you answer at least <strong>5 of 7 basic questions</strong> and <strong>18 of 23 specific questions</strong> correctly. Boatpass trains exactly this ELWIS catalog with exam simulation and mistake training.
         </p>
       </div>
     </section>

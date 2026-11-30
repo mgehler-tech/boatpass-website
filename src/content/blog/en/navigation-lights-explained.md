@@ -47,6 +47,18 @@ Each navigation light shines only over a specific **arc of the horizon** – whi
 - **Sidelights:** **112.5°** each – **green** to **starboard** (right), **red** to **port** (left).
 - **All-round light:** white (or colored) light, **360°**, visible all around.
 
+<figure class="ar-fig">
+<svg viewBox="-30 0 480 330" role="img" aria-label="Sectors of the navigation lights seen from above, bow pointing up">
+<path class="l-top" d="M99.8 207.1A118 118 0 1 1 320.2 207.1"/><path class="l-stern" d="M317.7 213.2A118 118 0 0 1 102.3 213.2"/>
+<path class="l-stbd" d="M212.6 73.0A92 92 0 0 1 295.9 197.8"/><path class="l-port" d="M124.1 197.8A92 92 0 0 1 207.4 73.0"/>
+<path class="l-boat" d="M210 112c17 20 24 44 24 68v26c0 6-4 10-10 10h-28c-6 0-10-4-10-10v-26c0-24 7-48 24-68Z"/>
+<text x="210" y="32" text-anchor="middle">Masthead light, white, 225°</text><text x="210" y="308" text-anchor="middle">Stern light, white, 135°</text>
+<text class="t-port" x="76" y="122" text-anchor="end"><tspan x="76">Port</tspan><tspan x="76" dy="18">red, 112.5°</tspan></text>
+<text class="t-stbd" x="344" y="122"><tspan x="344">Starboard</tspan><tspan x="344" dy="18">green, 112.5°</tspan></text>
+</svg>
+<figcaption>Sectors of the navigation lights seen from above, bow pointing up</figcaption>
+</figure>
+
 Together, the masthead light (225°) and sternlight (135°) add up to exactly 360° – so the boat is visible from every direction.
 
 ## Power-Driven Vessel Underway
@@ -82,11 +94,11 @@ The missing masthead light is the decisive feature: if at night you see sideligh
 
 Certain vessels carry additional **all-round lights** that tell you their status. The classic mnemonics help:
 
-- **Red over red – the captain is dead:** two red all-round lights, one above the other = **not under command** (e.g. engine failure).
-- **Red – white – red:** three all-round lights (red-white-red, vertical) = **[restricted in ability to maneuver](/en/blog/right-of-way-collision-rules/)** (e.g. towing, dredging). A towing convoy carries its own extra lights on the tug and, where relevant, on the tow – see [Towing Convoys and Special Vessels](/en/blog/towing-convoys-special-vessels-day-shapes/) for the details.
-- **Green over white – fishing at night:** a trawler at work.
-- **Red over white – fishing without trawl:** a fishing vessel not engaged in trawling (COLREG Rule 26c).
-- **White over red – pilot in sight:** a pilot vessel (COLREG Rule 29a).
+- <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="r"></i></span>**Red over red – the captain is dead:** two red all-round lights, one above the other = **not under command** (e.g. engine failure).
+- <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="w"></i><i class="r"></i></span>**Red – white – red:** three all-round lights (red-white-red, vertical) = **[restricted in ability to maneuver](/en/blog/right-of-way-collision-rules/)** (e.g. towing, dredging). A towing convoy carries its own extra lights on the tug and, where relevant, on the tow – see [Towing Convoys and Special Vessels](/en/blog/towing-convoys-special-vessels-day-shapes/) for the details.
+- <span class="ar-lights" aria-hidden="true"><i class="g"></i><i class="w"></i></span>**Green over white – fishing at night:** a trawler at work.
+- <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="w"></i></span>**Red over white – fishing without trawl:** a fishing vessel not engaged in trawling (COLREG Rule 26c).
+- <span class="ar-lights" aria-hidden="true"><i class="w"></i><i class="r"></i></span>**White over red – pilot in sight:** a pilot vessel (COLREG Rule 29a).
 
 ### At Anchor
 

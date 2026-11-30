@@ -32,6 +32,15 @@ Das StVG selbst gilt für Sportboote nicht. Trotzdem gibt es auch auf dem Wasser
 
 Wer die 0,5-Promille-Grenze auf Bundeswasserstraßen oder Seeschifffahrtsstraßen überschreitet, begeht zunächst eine **Ordnungswidrigkeit**, ähnlich wie beim Auto – nur eben nach einem eigenen Regelwerk mit eigenem Bußgeldrahmen statt nach dem StVG. Ab **1,1 Promille** wird daraus unabhängig von der Ordnungswidrigkeit eine Straftat (siehe unten).
 
+<figure class="ar-limit">
+<ol>
+<li style="--at:27%"><strong>ab 0,3 ‰</strong><span>strafbar, wenn Ausfallerscheinungen oder eine unsichere Fahrweise dazukommen</span></li>
+<li style="--at:45%"><strong>ab 0,5 ‰</strong><span>Ordnungswidrigkeit mit Bußgeld, auch ohne Auffälligkeiten</span></li>
+<li class="is-max" style="--at:100%"><strong>ab 1,1 ‰</strong><span>absolute Fahruntüchtigkeit, immer eine Straftat</span></li>
+</ol>
+<figcaption>Die drei Schwellen für Schiffsführer auf deutschen Gewässern</figcaption>
+</figure>
+
 ## Was das Bußgeld kostet
 
 Die Höhe richtet sich nach dem [Buß- und Verwarnungsgeldkatalog Binnen- und Seeschifffahrtsstraßen (BVKatBin-See)](https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BVKatBin-See.html), einer Verwaltungsvorschrift des Bundes (Stand 1. Juni 2023). Für das Führen eines Boots ab 0,5 Promille oder 0,25 mg/l Atemalkohol nennt er:

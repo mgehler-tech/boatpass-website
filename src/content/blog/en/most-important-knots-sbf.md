@@ -54,11 +54,22 @@ The examiner names the knot – you tie it and state its purpose. Speed is secon
 
 ## The Nine Exam-Relevant Knots
 
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/achtknoten.webp" alt="Drawing: Figure-Eight Knot" width="1200" height="1137" loading="lazy" decoding="async"></figure>
+<div>
+
 ### 1. Figure-Eight Knot
 
 The figure-eight is a **stopper knot**. It prevents a line from slipping through a block or eye. It's quick to tie and can be undone even under load.
 
 **Use:** as an end knot on a line so it doesn't run out.
+
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/kreuzknoten.webp" alt="Drawing: Reef Knot" width="1160" height="1200" loading="lazy" decoding="async"></figure>
+<div>
 
 ### 2. Reef Knot (Square Knot)
 
@@ -66,11 +77,25 @@ The reef knot joins **two lines of equal thickness**. Important: both ends must 
 
 **Use:** joining two lines of the same diameter, e.g. when reefing.
 
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/webleinstek.webp" alt="Drawing: Clove Hitch" width="1200" height="727" loading="lazy" decoding="async"></figure>
+<div>
+
 ### 3. Clove Hitch
 
 The clove hitch is a quickly made fastening to a **bollard, post or rail**. It holds well under steady load but should be secured.
 
 **Use:** making fast to a post, attaching fenders.
+
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/webleinstek_slip.webp" alt="Drawing: Clove Hitch on Slip" width="1200" height="649" loading="lazy" decoding="async"></figure>
+<div>
 
 ### 4. Clove Hitch on Slip
 
@@ -78,11 +103,25 @@ The "on slip" version can be **released quickly** by pulling the loose end – h
 
 **Use:** quick, releasable attachment, e.g. of fenders.
 
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/rundtoern.webp" alt="Drawing: Round Turn and Two Half Hitches" width="1200" height="655" loading="lazy" decoding="async"></figure>
+<div>
+
 ### 5. Round Turn and Two Half Hitches
 
 A very secure fastening: a full turn around the bollard takes the load, two half hitches secure the end. It holds even under changing load.
 
 **Use:** making fast to a bollard or ring, even in current and wind.
+
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/stopperstek.webp" alt="Drawing: Rolling Hitch" width="1200" height="703" loading="lazy" decoding="async"></figure>
+<div>
 
 ### 6. Rolling Hitch (Stopperstek)
 
@@ -90,11 +129,25 @@ With the rolling hitch you attach a thinner line to a **thicker line under tensi
 
 **Use:** load relief, e.g. temporarily taking over a loaded line.
 
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/palstek.webp" alt="Drawing: Bowline" width="1200" height="1092" loading="lazy" decoding="async"></figure>
+<div>
+
 ### 7. Bowline
 
 The bowline is the **most important knot on board**. It forms a fixed, **non-tightening loop** and can be undone even after heavy load. "The rabbit comes out of the hole, around the tree, and back down the hole" is the classic memory aid.
 
 **Use:** a fixed loop, e.g. for making fast over a bollard or as a rescue loop.
+
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/schotstek_einfach.webp" alt="Drawing: Single sheet bend" width="1200" height="863" loading="lazy" decoding="async"><img src="/images/blog/knoten/schotstek_doppelt.webp" alt="Drawing: Double sheet bend" width="1200" height="675" loading="lazy" decoding="async"></figure>
+<div>
 
 ### 8. Sheet Bend
 
@@ -102,11 +155,21 @@ The sheet bend joins **two lines of different thickness** – where the reef kno
 
 **Use:** joining two lines of different diameter.
 
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/klampe.webp" alt="Drawing: Cleating a Line" width="1200" height="485" loading="lazy" decoding="async"></figure>
+<div>
+
 ### 9. Cleating a Line (Cleat Hitch)
 
 Cleating a line is mandatory: the line is led in a figure eight around the cleat and secured with a locking turn. Done wrong, the line slips or jams.
 
 **Use:** making the line fast to a cleat on the boat or dock.
+
+</div>
+</section>
 
 ## Practice Tips
 

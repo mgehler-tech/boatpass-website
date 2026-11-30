@@ -47,6 +47,18 @@ Jedes Positionslicht leuchtet nur über einen bestimmten **Horizontbogen** – d
 - **Seitenlichter:** je **112,5°** – **grün** an **Steuerbord** (rechts), **rot** an **Backbord** (links).
 - **Rundumlicht:** weißes (oder farbiges) Licht, **360°**, rundum sichtbar.
 
+<figure class="ar-fig">
+<svg viewBox="-30 0 480 330" role="img" aria-label="Sektoren der Positionslichter, von oben gesehen, Bug nach oben">
+<path class="l-top" d="M99.8 207.1A118 118 0 1 1 320.2 207.1"/><path class="l-stern" d="M317.7 213.2A118 118 0 0 1 102.3 213.2"/>
+<path class="l-stbd" d="M212.6 73.0A92 92 0 0 1 295.9 197.8"/><path class="l-port" d="M124.1 197.8A92 92 0 0 1 207.4 73.0"/>
+<path class="l-boat" d="M210 112c17 20 24 44 24 68v26c0 6-4 10-10 10h-28c-6 0-10-4-10-10v-26c0-24 7-48 24-68Z"/>
+<text x="210" y="32" text-anchor="middle">Topplicht, weiß, 225°</text><text x="210" y="308" text-anchor="middle">Hecklicht, weiß, 135°</text>
+<text class="t-port" x="76" y="122" text-anchor="end"><tspan x="76">Backbord</tspan><tspan x="76" dy="18">rot, 112,5°</tspan></text>
+<text class="t-stbd" x="344" y="122"><tspan x="344">Steuerbord</tspan><tspan x="344" dy="18">grün, 112,5°</tspan></text>
+</svg>
+<figcaption>Sektoren der Positionslichter, von oben gesehen, Bug nach oben</figcaption>
+</figure>
+
 Zusammen ergeben Topplicht (225°) und Hecklicht (135°) genau 360° – das Boot ist also aus jeder Richtung sichtbar.
 
 ## Maschinenfahrzeug in Fahrt
@@ -82,11 +94,11 @@ Das fehlende Topplicht ist das entscheidende Merkmal: Wer nachts Seitenlichter, 
 
 Bestimmte Fahrzeuge führen zusätzliche **Rundumlichter**, an denen du ihren Zustand erkennst. Hier helfen die klassischen Eselsbrücken:
 
-- **Rot über Rot – das Schiff ist tot:** zwei rote Rundumlichter übereinander = **manövrierunfähig** (z. B. Maschinenausfall).
-- **Rot – Weiß – Rot:** drei Rundumlichter (rot-weiß-rot senkrecht) = **manövrierbehindert** (z. B. beim Schleppen, Baggern). Ein Schleppverband führt daneben eigene Zusatzlichter am Schlepper und ggf. am Anhang – Details dazu im Beitrag [Schleppverband und besondere Fahrzeuge erkennen](/blog/schleppverband-besondere-fahrzeuge-erkennen/).
-- **Grün über Weiß – Fischer bei der Arbeit:** Schleppnetzfischer (Trawler).
-- **Rot über Weiß – Fischer ohne Netz:** Fischereifahrzeug, das nicht mit Schleppnetz fischt (KVR Regel 26c).
-- **Weiß über Rot – Lotse heut Nacht:** Lotsenfahrzeug (KVR Regel 29a).
+- <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="r"></i></span>**Rot über Rot – das Schiff ist tot:** zwei rote Rundumlichter übereinander = **manövrierunfähig** (z. B. Maschinenausfall).
+- <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="w"></i><i class="r"></i></span>**Rot – Weiß – Rot:** drei Rundumlichter (rot-weiß-rot senkrecht) = **manövrierbehindert** (z. B. beim Schleppen, Baggern). Ein Schleppverband führt daneben eigene Zusatzlichter am Schlepper und ggf. am Anhang – Details dazu im Beitrag [Schleppverband und besondere Fahrzeuge erkennen](/blog/schleppverband-besondere-fahrzeuge-erkennen/).
+- <span class="ar-lights" aria-hidden="true"><i class="g"></i><i class="w"></i></span>**Grün über Weiß – Fischer bei der Arbeit:** Schleppnetzfischer (Trawler).
+- <span class="ar-lights" aria-hidden="true"><i class="r"></i><i class="w"></i></span>**Rot über Weiß – Fischer ohne Netz:** Fischereifahrzeug, das nicht mit Schleppnetz fischt (KVR Regel 26c).
+- <span class="ar-lights" aria-hidden="true"><i class="w"></i><i class="r"></i></span>**Weiß über Rot – Lotse heut Nacht:** Lotsenfahrzeug (KVR Regel 29a).
 
 Welches dieser Fahrzeuge bei einer Begegnung Vorrang hat und wer ausweichen muss, ergibt sich aus den [Ausweichregeln auf dem Wasser](/blog/ausweichregeln-vorfahrt-wasser/).
 

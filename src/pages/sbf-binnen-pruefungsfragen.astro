@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
+import PageStage from '../components/page/PageStage.astro';
 import PageFacts from '../components/page/PageFacts.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import CatalogHubTopics from '../components/catalog/CatalogHubTopics.astro';
@@ -65,10 +66,10 @@ const faqSchema = {
     lang="de"
     eyebrow="SBF Binnen Prüfungsfragen"
     lede="Alle 300 amtlichen ELWIS-Fragen, nach Themen sortiert und mit richtiger Antwort. Lern mit echter Prüfungssimulation und gezieltem Fehlertraining – und geh sicher in die SBF-Binnen-Theorieprüfung."
-    ctaLabel="Kostenlos Fragen üben"
     cta
   >
     SBF Binnen Fragen –<br />offiziellen Katalog üben
+    <PageStage slot="media" lang="de" photo="binnen" screen="binnen" />
   </PageHead>
 
   <PageLayout>
@@ -90,7 +91,7 @@ const faqSchema = {
       <div class="pg-answer">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
-          Der amtliche SBF-Binnen-Fragenkatalog umfasst 253 Fragen (72 Basis- + 181 spezifische Binnenfragen), unter Segel kommen 47 Segelfragen hinzu. In der Theorieprüfung werden daraus 30 Fragen gezogen (7 Basis + 23 spezifische), die in 45 Minuten zu lösen sind. Bestanden hat, wer mindestens 5 von 7 Basisfragen und 18 von 23 spezifischen Fragen richtig beantwortet. Boatpass trainiert exakt diesen ELWIS-Katalog mit Prüfungssimulation und Fehlertraining.
+          Der amtliche SBF-Binnen-Fragenkatalog umfasst 253 Fragen (72 Basis- + 181 spezifische Binnenfragen), unter Segel kommen 47 Segelfragen hinzu. In der Theorieprüfung werden daraus <strong>30 Fragen</strong> gezogen (7 Basis + 23 spezifische), die <strong>in 45 Minuten</strong> zu lösen sind. Bestanden hat, wer mindestens <strong>5 von 7 Basisfragen</strong> und <strong>18 von 23 spezifischen Fragen</strong> richtig beantwortet. Boatpass trainiert exakt diesen ELWIS-Katalog mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
     </section>

@@ -4,6 +4,8 @@ import PageHead from '../../../components/page/PageHead.astro';
 import PageLayout from '../../../components/page/PageLayout.astro';
 import DisplayFontPreload from '../../../components/page/DisplayFontPreload.astro';
 import Icon from '../../../components/Icon.astro';
+import CityLists from '../../../components/CityLists.astro';
+import PageStage from '../../../components/page/PageStage.astro';
 import { cities } from '../../../data/boat-schools';
 import PageFaq from '../../../components/page/PageFaq.astro';
 
@@ -63,6 +65,7 @@ const faqSchema = {
     lede="BoatPass covers the theory for your German boat licence. For practical training and exam registration, you need a boat school. Find one in your city below."
   >
     Boat Schools<br />Near You
+    <PageStage slot="media" lang="en" photo="see" />
   </PageHead>
 
   <PageLayout variant="wide">
@@ -83,22 +86,12 @@ const faqSchema = {
     <!-- City grid -->
     <section class="pg-section">
       <h2 class="pg-h2">
-        Boat Schools by City
+        {cities.length} cities, sorted by waters
       </h2>
       <p class="pg-p">
         Select your city to find boat schools, waterway information, exam locations and costs.
       </p>
-      <div class="city-grid">
-        {cities.map(city => (
-          <a href={`/en/boat-schools/${city.slug}/`} class="city-card">
-            <div class="city-icon"><Icon name="mapPin" size={26} strokeWidth={1.75} /></div>
-            <div class="city-name">{city.name}</div>
-            <span class="pg-pill">{city.state}</span>
-            <div class="city-waterways">{city.waterways.en}</div>
-            <div class="city-link">Learn more<Icon name="chevronRight" size={16} strokeWidth={2.25} /></div>
-          </a>
-        ))}
-      </div>
+      <CityLists lang="en" />
     </section>
 
     <!-- FAQ -->

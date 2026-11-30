@@ -4,7 +4,9 @@ import PracticeBridge from '../../components/PracticeBridge.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
-import PageFacts from '../../components/page/PageFacts.astro';
+import PageStage from '../../components/page/PageStage.astro';
+import PageStrip from '../../components/page/PageStrip.astro';
+import PageToc from '../../components/page/PageToc.astro';
 import PageLink from '../../components/page/PageLink.astro';
 import Icon from '../../components/Icon.astro';
 import CatalogSources from '../../components/CatalogSources.astro';
@@ -130,19 +132,14 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     lang="en"
     eyebrow="Long Range Certificate · Worldwide Marine Radio"
     lede="The Long Range Certificate (LRC) is the highest marine radio certificate in recreational boating – valid for VHF, MF/HF and satellite radio in all sea areas worldwide."
-    ctaLabel="Start learning LRC in the app"
     cta
   >
     Learn LRC –<br />General Operator's Certificate
     <span slot="badge">Boatpass LRC module – now available · one-time&nbsp;<PlatformPrice product="lrc" lang="en" /></span>
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="en"
+    <PageStage slot="media" lang="en" photo="funk" screen="lrc" />
+    <PageStrip
+      slot="after"
       title="At a glance"
-      product="lrc"
       items={[
         { k: 'Question catalogue', v: '76 questions' },
         { k: 'Theory', v: '20 min, pass from 11 correct' },
@@ -151,13 +148,17 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Minimum age', v: '18 years (application)' },
       ]}
     />
+  </PageHead>
+
+  <PageLayout>
+    <PageToc slot="aside" lang="en" />
 
     <!-- Answer snippet: short, quotable direct answer for search engines & AI -->
     <section class="pg-section">
       <div class="pg-answer">
         <p class="pg-answer-label">In a nutshell</p>
         <p class="pg-answer-text">
-          The LRC (Long Range Certificate) is the highest marine radio certificate in recreational boating and is valid worldwide for VHF, MF/HF and satellite radio (all sea areas A1–A4). It builds on the SRC: in the theory you answer a paper of 14 LRC questions in 20 minutes – passed from 11 correct answers. Anyone without an SRC additionally works through the SRC paper (24 questions). Added to that are an English dictation with translation and a practical part. Boatpass trains the official LRC question catalog (76 questions) with exam simulation and mistake training.
+          The LRC (Long Range Certificate) is the highest marine radio certificate in recreational boating and is valid worldwide for VHF, MF/HF and satellite radio (all sea areas A1–A4). It builds on the SRC: in the theory you answer a paper of <strong>14 LRC questions in 20 minutes</strong> – passed <strong>from 11 correct answers</strong>. Anyone without an SRC additionally works through the SRC paper (24 questions). Added to that are an English dictation with translation and a practical part. Boatpass trains the official LRC question catalog (76 questions) with exam simulation and mistake training.
         </p>
       </div>
     </section>
@@ -197,9 +198,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Source transparency: official question catalog -->
-    <section class="pg-section">
-      <CatalogSources lang="en" only="lrc" />
-    </section>
+    <CatalogSources lang="en" only="lrc" />
 
     <!-- Who needs it -->
     <section class="pg-section">
@@ -257,23 +256,11 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- Exam structure -->
     <section class="pg-section">
       <h2 class="pg-h2">LRC exam: structure & contents</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Theory</p>
-          <p class="pg-card-text">Written<br>Multiple choice (SRC + LRC papers)</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">English</p>
-          <p class="pg-card-text">Receive & translate distress calls<br>Send texts (phonetics)</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Practice</p>
-          <p class="pg-card-text">Operating GMDSS devices<br>DSC, MF/HF, satellite</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Minimum age</p>
-          <p class="pg-card-text">18 years (application)<br>on exam day ≥ 17 y. 9 mo.</p>
-        </div>
+      <div class="pg-kvs">
+        <div class="pg-kv"><p class="pg-kv-k">Theory</p><p class="pg-kv-v">Written, Multiple choice (SRC + LRC papers)</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">English</p><p class="pg-kv-v">Receive & translate distress calls, Send texts (phonetics)</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Practice</p><p class="pg-kv-v">Operating GMDSS devices, DSC, MF/HF, satellite</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Minimum age</p><p class="pg-kv-v">18 years (application), on exam day ≥ 17 y. 9 mo.</p></div>
       </div>
       <div class="pg-card pg-card--soft">
         <p class="pg-note">

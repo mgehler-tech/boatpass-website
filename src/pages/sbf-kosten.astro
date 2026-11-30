@@ -1,8 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import CostBars from '../components/CostBars.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
+import PageTable from '../components/page/PageTable.astro';
 import PageFacts from '../components/page/PageFacts.astro';
 import Icon from '../components/Icon.astro';
 import type { IconName } from '../icons';
@@ -63,7 +65,6 @@ const faqSchema = {
     lang="de"
     eyebrow="SBF Kosten"
     lede="Prüfungsgebühren, Kurs, Praxis und Lernmaterial – hier siehst du alle Kostenpunkte für SBF Binnen, SBF See und die Kombination im Überblick. Plus: wie du clever sparst."
-    ctaLabel="Theorie ab 9,99 € lernen"
     cta
   >
     Was kostet der<br />Sportbootführerschein?
@@ -94,60 +95,24 @@ const faqSchema = {
       <p class="pg-p">
         Mit komplettem Kurs liegst du 2026 pro Schein bei rund <strong>500–650 €</strong>. Wer die Theorie selbst lernt und nur die Praxis extern übt, kommt mit <strong>Prüfungsgebühr + App ab ca. 141 €</strong> plus Übungskosten deutlich günstiger weg.
       </p>
+      <CostBars lang="de" />
     </section>
 
     <!-- Kostentabelle -->
     <section class="pg-section">
       <h2 class="pg-h2">Die einzelnen Kostenpunkte</h2>
-      <!-- min-width aktiviert das horizontale Scrollen des overflow-x-Wrappers auf schmalen Screens (wie AppComparisonTable/CatalogSources). Ohne min-width wurde die Tabelle stattdessen auf Handybreite gequetscht: die drei Spalten brachen mehrzeilig um und wurden unleserlich. -->
-      <div class="pg-table">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">Kostenpunkt</th>
-              <th scope="col">Ungefähre Kosten</th>
-              <th scope="col">Pflicht?</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">Prüfungsgebühr Binnen (Theorie + Praxis)</th>
-              <td>130,78 €</td>
-              <td>Ja</td>
-            </tr>
-            <tr>
-              <th scope="row">Prüfungsgebühr See (Theorie + Praxis)</th>
-              <td>148,38 €</td>
-              <td>Ja</td>
-            </tr>
-            <tr>
-              <th scope="row">Kombi-Prüfung Binnen + See</th>
-              <td>178,61 € (statt 279,16 €)</td>
-              <td>Ja</td>
-            </tr>
-            <tr>
-              <th scope="row">Vorbereitungskurs (online/Fahrschule)</th>
-              <td>ca. 340–400 € aufwärts</td>
-              <td>Optional</td>
-            </tr>
-            <tr>
-              <th scope="row">Lern-App / Fragenkatalog (Boatpass)</th>
-              <td>9,99 € pro Katalog · {priceText('bundleSbf', 'de')} Paket</td>
-              <td>Optional</td>
-            </tr>
-            <tr>
-              <th scope="row">Praktische Übungsstunden</th>
-              <td>variabel (je nach Anbieter)</td>
-              <td>Empfohlen</td>
-            </tr>
-            <tr>
-              <th scope="row">Nebenkosten (Passbild, Anmeldung)</th>
-              <td>gering</td>
-              <td>Ja</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+      <PageTable
+        cols={['Kostenpunkt', 'Kosten', 'Pflicht?']}
+        rows={[
+          { label: 'Prüfungsgebühr Binnen (Theorie + Praxis)', cells: ['130,78 €', 'Ja'] },
+          { label: 'Prüfungsgebühr See (Theorie + Praxis)', cells: ['148,38 €', 'Ja'] },
+          { label: 'Kombi-Prüfung Binnen + See', cells: ['178,61 € (statt 279,16 €)', 'Ja'] },
+          { label: 'Vorbereitungskurs (online/Fahrschule)', cells: ['ca. 340–400 € aufwärts', 'Optional'] },
+          { label: 'Lern-App / Fragenkatalog (Boatpass)', cells: [`9,99 € pro Katalog · ${priceText('bundleSbf', 'de')} Paket`, 'Optional'] },
+          { label: 'Praktische Übungsstunden', cells: ['variabel (je nach Anbieter)', 'Empfohlen'] },
+          { label: 'Nebenkosten (Passbild, Anmeldung)', cells: ['gering', 'Ja'] },
+        ]}
+      />
       <p class="pg-note pg-note--sm pg-note--after">
         Die Prüfungsgebühren sind seit 2022 bundesweit einheitlich und bei allen Prüfungsausschüssen von DSV und DMYV gleich (Stand Oktober 2026, Quelle: <a href="https://www.pa-muenchen.de/gebuehren/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Gebührentabelle des Prüfungsausschusses München</a>). Die Kombi-Gebühr von 178,61 € gilt für eine gemeinsame Prüfung; an getrennten Tagen nennt der <a href="https://www.pa-bremen.de/scheine/see/sportbootfuehrerschein-see.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Prüfungsausschuss Bremen/Hamburg</a> 185,67 €. Rechtsgrundlage ist die <a href="https://www.gesetze-im-internet.de/spfv/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Sportbootführerscheinverordnung</a>. Kurs- und Praxiskosten variieren je nach Anbieter und Region.
       </p>
@@ -210,12 +175,9 @@ const faqSchema = {
         <li><a href="/sbf-binnen/">SBF Binnen lernen mit Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-see/">SBF See lernen mit Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-pruefung-ablauf/">SBF Prüfung: Ablauf von Theorie & Praxis<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/faq/">Häufige Fragen zum Sportbootführerschein<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/bootsfuehrerschein-kosten-sparen/">Bootsführerschein-Kosten sparen: die 5 besten Spartipps<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/sbf-app-vs-bootsschule/">SBF-App vs. Bootsschule – lohnt sich ein Theoriekurs?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/sbf-eigenes-boot-oder-charterboot/">SBF mit eigenem Boot oder Charterboot – was passt zu wem?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/aussenborder-basiswartung/">Außenborder-Basiswartung – einfache Pflege für lange Lebensdauer<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/bootsversicherung-sportboote-sinnvoll/">Bootsversicherung: welche Policen für dein Boot wirklich sinnvoll sind<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
     </section>
 

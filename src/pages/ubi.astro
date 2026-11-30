@@ -3,7 +3,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageLayout from '../components/page/PageLayout.astro';
-import PageFacts from '../components/page/PageFacts.astro';
+import PageStage from '../components/page/PageStage.astro';
+import PageStrip from '../components/page/PageStrip.astro';
+import PageToc from '../components/page/PageToc.astro';
 import PageLink from '../components/page/PageLink.astro';
 import Icon from '../components/Icon.astro';
 import PracticeBridge from '../components/PracticeBridge.astro';
@@ -127,19 +129,14 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     lang="de"
     eyebrow="UKW-Sprechfunkzeugnis Binnen"
     lede="Das UKW-Sprechfunkzeugnis für Binnenschifffahrt (UBI) ist Pflicht für jeden, der Funk an Bord bedienen will. Hier erfährst du alles zur Prüfung – und wie dich das Boatpass UBI-Modul optimal vorbereitet."
-    ctaLabel="Jetzt UBI lernen in der App"
     cta
   >
     UBI lernen –<br />alles zum Sprechfunkzeugnis
     <span slot="badge">Boatpass UBI-Modul – jetzt verfügbar · einmalig&nbsp;<PlatformPrice product="ubi" lang="de" /></span>
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="de"
+    <PageStage slot="media" lang="de" photo="funk" screen="ubi" />
+    <PageStrip
+      slot="after"
       title="Auf einen Blick"
-      product="ubi"
       items={[
         { k: 'Fragenkatalog', v: '130 Fragen' },
         { k: 'Theorie', v: '60 Min, bestanden ab 17 richtig' },
@@ -148,13 +145,17 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Mindestalter', v: '15 Jahre' },
       ]}
     />
+  </PageHead>
+
+  <PageLayout>
+    <PageToc slot="aside" lang="de" />
 
     <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
     <section class="pg-section">
       <div class="pg-answer">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
-          Das UBI (UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk) berechtigt zum Bedienen von UKW-Funkanlagen auf Binnenschifffahrtsstraßen. Die Prüfung besteht aus einem theoretischen Teil mit 22 Multiple-Choice-Fragen in 60 Minuten – bestanden ab 17 richtigen Antworten – und einem praktischen Teil mit Pflichtaufgaben (ATIS-Einstellung, Gerätekunde sowie Not-, Dringlichkeits- und Sicherheitsmeldungen). Mindestalter: 15 Jahre. Boatpass trainiert den vollständigen amtlichen Fragenkatalog (130 Fragen) mit Prüfungssimulation und Fehlertraining.
+          Das UBI (UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk) berechtigt zum Bedienen von UKW-Funkanlagen auf Binnenschifffahrtsstraßen. Die Prüfung besteht aus einem theoretischen Teil mit <strong>22 Multiple-Choice-Fragen in 60 Minuten</strong> – bestanden <strong>ab 17 richtigen Antworten</strong> – und einem praktischen Teil mit Pflichtaufgaben (ATIS-Einstellung, Gerätekunde sowie Not-, Dringlichkeits- und Sicherheitsmeldungen). Mindestalter: 15 Jahre. Boatpass trainiert den vollständigen amtlichen Fragenkatalog (130 Fragen) mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
     </section>
@@ -194,9 +195,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
-    <section class="pg-section">
-      <CatalogSources lang="de" only="ubi" />
-    </section>
+    <CatalogSources lang="de" only="ubi" />
 
     <!-- Wer braucht es -->
     <section class="pg-section">
@@ -224,23 +223,9 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- Prüfungsaufbau -->
     <section class="pg-section">
       <h2 class="pg-h2">UBI-Prüfung: Aufbau & Inhalte</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Prüfungsform</p>
-          <p class="pg-card-text">Schriftlich + praktisch<br>DSV-Prüfungsausschuss</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Theorie</p>
-          <p class="pg-card-text">Multiple Choice<br>Revier- & Betriebskunde</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Praxis</p>
-          <p class="pg-card-text">Sprechübungen<br>Notrufe & Verfahren</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Prüfungsgebühr</p>
-          <p class="pg-card-text">ca. 109 €<br>Gesamtprüfung (DSV)</p>
-        </div>
+      <div class="pg-kvs">
+        <div class="pg-kv"><p class="pg-kv-k">Theorie</p><p class="pg-kv-v">Multiple Choice, Revier- & Betriebskunde</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Praxis</p><p class="pg-kv-v">Sprechübungen, Notrufe & Verfahren</p></div>
       </div>
       <div class="pg-card pg-card--soft">
         <p class="pg-note">

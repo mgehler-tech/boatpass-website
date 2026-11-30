@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
+import PageStage from '../components/page/PageStage.astro';
 import PageFacts from '../components/page/PageFacts.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import Icon from '../components/Icon.astro';
@@ -216,10 +217,10 @@ const mistakes = [
     lang="de"
     eyebrow="SBF See · Navigationsaufgabe"
     lede="Die Kartenaufgabe ist der Teil der SBF-See-Prüfung, den es beim Binnenschein nicht gibt. Hier steht, wie sie bewertet wird, welche Aufgabentypen vorkommen und wie du jeden davon Schritt für Schritt löst."
-    ctaLabel="Navigationsaufgaben üben"
     cta
   >
     SBF See Navigations&shy;aufgabe –<br />Schritt für Schritt
+    <PageStage slot="media" lang="de" photo="see" screen="see" />
   </PageHead>
 
   <PageLayout>
@@ -240,7 +241,7 @@ const mistakes = [
     <div class="pg-answer">
       <p class="pg-answer-label">Auf den Punkt</p>
       <p class="pg-answer-text">
-        In der Theorieprüfung zum SBF See löst du eine von 15 amtlichen Navigationsaufgaben auf der Übungskarte D49. Sie hat 9 Teilfragen, jede richtige Antwort gibt einen Punkt, bestanden ist ab 7 Punkten. Gefragt werden Kurse, Kursumrechnung, Peilungen, Positionen, Distanz, Zeit, Geschwindigkeit und Seekartenzeichen. Gezeiten kommen in der Aufgabe nicht vor.
+        In der Theorieprüfung zum SBF See löst du eine von 15 amtlichen Navigationsaufgaben auf der Übungskarte D49. Sie hat 9 Teilfragen, jede richtige Antwort gibt einen Punkt, bestanden ist <strong>ab 7 Punkten</strong>. Gefragt werden Kurse, Kursumrechnung, Peilungen, Positionen, Distanz, Zeit, Geschwindigkeit und Seekartenzeichen. Gezeiten kommen in der Aufgabe nicht vor.
       </p>
     </div>
 
@@ -387,12 +388,9 @@ const mistakes = [
         <li><a href="/blog/sbf-see-navigationsaufgaben-erklaert/">SBF See Navigationsaufgaben erklärt – Aufbau und Tipps<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/kursumrechnung-sbf-see/">Kursumrechnung beim SBF See: rwK, mwK und MgK<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/kompass-missweisung-deviation-erklaert/">Kompass, Missweisung und Deviation einfach erklärt<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/peilung-kollisionskurs-cpa-erklaert/">Peilung und Kollisionskurs erkennen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/seekarte-lesen-lernen/">Seekarte lesen lernen – Symbole, Tiefen, Maßstäbe<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/gezeiten-zwoelftelregel/">Gezeiten berechnen mit der Zwölftelregel<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-see-pruefungsfragen/">SBF See Prüfungsfragen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-see/">SBF See: alles zum Sportbootführerschein See<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/sbf-see-app/">SBF-See-Apps im Vergleich<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
     </section>
 

@@ -4,6 +4,8 @@ import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import Icon from '../../components/Icon.astro';
+import CityLists from '../../components/CityLists.astro';
+import PageStage from '../../components/page/PageStage.astro';
 import { cities } from '../../data/boat-schools';
 import PageFaq from '../../components/page/PageFaq.astro';
 
@@ -64,6 +66,7 @@ const faqSchema = {
     lede="Mit BoatPass lernst du die komplette Theorie für den Sportbootführerschein. Für die praktische Ausbildung auf dem Wasser brauchst du eine Bootsfahrschule – finde die passende in deiner Stadt."
   >
     Bootsfahrschule<br />in deiner Nähe
+    <PageStage slot="media" lang="de" photo="see" />
   </PageHead>
 
   <PageLayout variant="wide">
@@ -76,7 +79,7 @@ const faqSchema = {
         <p class="pg-card-text">
           <strong>BoatPass</strong> = Theorie lernen (offizieller ELWIS-Fragenkatalog, Prüfungssimulation, Fehlertraining).
           <strong>Bootsfahrschule</strong> = Praxisausbildung auf dem Wasser + Prüfungsanmeldung.
-          Beides zusammen ist der schnellste Weg zum Sportbootführerschein.
+          Beides zusammen bringt dich zum Sportbootführerschein.
         </p>
       </div>
     </div>
@@ -84,24 +87,12 @@ const faqSchema = {
     <!-- Städte-Grid -->
     <section class="pg-section">
       <h2 class="pg-h2">
-        Bootsfahrschulen nach Stadt
+        {cities.length} Städte, nach Revier sortiert
       </h2>
       <p class="pg-p">
         Wähle deine Stadt und erfahre alles über Gewässer, Prüfungsorte und Bootsfahrschulen vor Ort.
       </p>
-      <div class="city-grid">
-        {cities.map(city => (
-          <a href={`/bootsfahrschulen/${city.slug}/`} class="city-card">
-            <div class="city-icon">
-              <Icon name="mapPin" size={26} strokeWidth={1.75} />
-            </div>
-            <div class="city-name">{city.name}</div>
-            <span class="pg-pill">{city.state}</span>
-            <div class="city-waterways">{city.waterways.de}</div>
-            <div class="city-link">Mehr erfahren<Icon name="chevronRight" size={16} strokeWidth={2.25} /></div>
-          </a>
-        ))}
-      </div>
+      <CityLists lang="de" />
     </section>
 
     <!-- FAQ -->

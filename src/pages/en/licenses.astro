@@ -3,66 +3,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
+import LicenceOverview from '../../components/LicenceOverview.astro';
 import Icon from '../../components/Icon.astro';
-import type { IconName } from '../../icons';
-import { priceText } from '../../data/stores';
 import PageFaq from '../../components/page/PageFaq.astro';
-
-const available = [
-  {
-    icon: 'waves' as IconName,
-    title: 'SBF Inland',
-    tag: 'Rivers, canals & lakes',
-    desc: 'The boating license for inland waters – rivers, canals and lakes. Required for motorboats above 15 HP.',
-    href: '/en/sbf-inland/',
-  },
-  {
-    icon: 'sailboat' as IconName,
-    title: 'SBF Coastal',
-    tag: 'North & Baltic Sea',
-    desc: 'The license for coastal waters of the North and Baltic Sea. Its own exam with a navigation task.',
-    href: '/en/sbf-coastal/',
-  },
-  {
-    icon: 'banknotes' as IconName,
-    title: 'SBF Costs',
-    tag: 'Fees & saving tips',
-    desc: 'Exam fees, courses and practice at a glance – and how to save money while studying.',
-    href: '/en/sbf-costs/',
-  },
-  {
-    icon: 'document' as IconName,
-    title: 'Exam & Process',
-    tag: 'Theory & practice',
-    desc: 'How the theory and practical exams work, how to register and what counts on exam day.',
-    href: '/en/sbf-exam/',
-  },
-  {
-    icon: 'phone' as IconName,
-    title: 'UBI',
-    tag: 'VHF radio (inland)',
-    desc: 'The VHF radio certificate for inland navigation – now a module in the app, a one-time ' + priceText('ubi', 'en') + '.',
-    href: '/en/ubi/',
-  },
-  {
-    icon: 'satellite' as IconName,
-    title: 'SRC',
-    tag: 'Marine radio (coastal)',
-    desc: 'Short Range Certificate – VHF marine radio with DSC for the coastal area. A module in the app, one-time ' + priceText('src', 'en') + '.',
-    href: '/en/src/',
-  },
-  {
-    icon: 'globe' as IconName,
-    title: 'LRC',
-    tag: 'Marine radio (worldwide)',
-    desc: 'Long Range Certificate – the general operator\'s certificate for worldwide marine radio. A module in the app, one-time ' + priceText('lrc', 'en') + '.',
-    href: '/en/lrc/',
-  },
-];
-
-const soon = [
-  { icon: 'anchor' as IconName, title: 'Lake Constance Licence', desc: 'Mandatory licence for Lake Constance.', href: null },
-];
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -144,33 +87,13 @@ const definedTermSchema = {
     <!-- Finder banner -->
     <a href="/en/tools/which-boating-license/" class="pg-banner">
       <span class="pg-banner-text">
-        <span class="pg-eyebrow">Free finder</span>
         <span class="pg-banner-title">Not sure which licence you need?</span>
         <span class="pg-banner-sub">Answer 3 questions – instantly find the right licence and matching radio certificate.</span>
       </span>
       <span class="h-btn h-btn--sm pg-banner-cta">Start finder<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></span>
     </a>
 
-    <!-- Available -->
-    <section class="pg-section">
-      <h2 class="pg-h2">
-        Sportbootführerschein (SBF)
-      </h2>
-      <p class="pg-p">
-        With Boatpass you learn the complete theory – the detail pages explain each license in depth.
-      </p>
-      <div class="license-grid">
-        {available.map(c => (
-          <a href={c.href} class="license-card">
-            <div class="license-icon"><Icon name={c.icon} size={26} strokeWidth={1.75} /></div>
-            <div class="license-title">{c.title}</div>
-            <span class="license-tag">{c.tag}</span>
-            <div class="license-desc">{c.desc}</div>
-            <div class="license-link">Learn more<Icon name="chevronRight" size={16} strokeWidth={2.25} /></div>
-          </a>
-        ))}
-      </div>
-    </section>
+    <LicenceOverview lang="en" />
 
     <!-- What is a radio certificate -->
     <section class="pg-section">
@@ -178,36 +101,6 @@ const definedTermSchema = {
       <p class="pg-p">
         A <strong>radio certificate</strong> is the official qualification required to operate marine or inland radio equipment on board – unlike the boating license itself, it's only needed if a radio is actually installed on board. Germany has three radio certificates: the <a href="/en/ubi/" class="pg-inline-link">UBI</a> for VHF radio on inland waterways, the <a href="/en/src/" class="pg-inline-link">SRC</a> for coastal VHF marine radio with DSC, and the <a href="/en/lrc/" class="pg-inline-link">LRC</a> for worldwide marine radio, including MF/HF and satellite communication.
       </p>
-    </section>
-
-    <!-- Coming soon -->
-    <section>
-      <h2 class="pg-h2">
-        Coming soon
-      </h2>
-      <p class="pg-p">
-        We're working on more catalogs – special licenses like the Lake Constance licence are on the way.
-      </p>
-      <div class:list={["license-grid", { "license-grid--single": soon.length === 1 }]}>
-        {soon.map(c => (
-          c.href ? (
-            <a href={c.href} class="license-card license-card-soon">
-              <span class="license-soon-badge">soon</span>
-              <div class="license-icon"><Icon name={c.icon} size={26} strokeWidth={1.75} /></div>
-              <div class="license-title">{c.title}</div>
-              <div class="license-desc">{c.desc}</div>
-              <div class="license-link">Preview<Icon name="chevronRight" size={16} strokeWidth={2.25} /></div>
-            </a>
-          ) : (
-            <div class="license-card license-card-soon license-card-disabled">
-              <span class="license-soon-badge">soon</span>
-              <div class="license-icon"><Icon name={c.icon} size={26} strokeWidth={1.75} /></div>
-              <div class="license-title">{c.title}</div>
-              <div class="license-desc">{c.desc}</div>
-            </div>
-          )
-        ))}
-      </div>
     </section>
 
     <!-- FAQ -->
@@ -222,14 +115,9 @@ const definedTermSchema = {
       <ul class="pg-related">
         <li><a href="/en/blog/boating-license-requirements/">Requirements for a German boating license<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/eyesight-test-boating-license-requirements-process/">Eyesight test for the German boating license – requirements and process<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/minimum-age-children-boat-germany/">What minimum age applies to children driving a boat in Germany?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/recreational-boating-license-reform-2026/">Recreational Boating License Reform 2026: what's changing and what stays the same<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/replacing-a-lost-or-damaged-boating-license/">Replacing a lost or damaged boating license<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/sbf-inland-vs-coastal/">SBF Inland vs. SBF Coastal – what's the difference?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/motorboat-or-sailboat-which-sbf/">Motorboat or sailboat – which SBF is right for you?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/ubi-vs-src-radio-license/">UBI vs. SRC – which radio certificate do I need?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/charter-certificate-rent-boat-without-license/">Renting a boat without a license: the charter certificate<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/sks-coastal-skippers-license/">Sports Coastal Skipper's License (SKS): the next stage after the SBF Coastal<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/sbf-valid-abroad/">German boat license abroad: Croatia, Netherlands & Italy<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
     </section>

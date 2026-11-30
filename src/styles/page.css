@@ -160,10 +160,19 @@
   padding-top: 16px;
   border-top: 1px solid var(--h-line);
 }
-.pg-aside-price { margin: 0 0 12px; font-size: 14px; line-height: 1.5; color: var(--h-muted); }
+.pg-aside-price { margin: 0; font-size: 14px; line-height: 1.5; color: var(--h-muted); }
 .pg-aside-price strong { color: var(--h-ink); font-weight: 650; }
 @media (min-width: 1024px) {
   .pg-aside-buy { display: block; }
+}
+@media (max-width: 1023.98px) {
+  .pg-aside-card { padding: 18px 20px; }
+  .pg-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 20px; }
+  .pg-fact:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (min-width: 640px) and (max-width: 1023.98px) {
+  .pg-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .pg-fact:last-child:nth-child(odd) { grid-column: auto; }
 }
 
 /* ── Textlink mit Chevron (ersetzt „→"-Links) ───────────────────────── */
@@ -269,42 +278,6 @@
   color: var(--h-ink);
 }
 .pg-kpi--accent { color: var(--h-blue-ink); }
-
-/* ── Tabelle ────────────────────────────────────────────────────────── */
-/* Die dreispaltigen Tabellen tragen min-width: 640px und scrollen auf
-   schmalen Screens horizontal (s. Kommentar in den Tool-/Vergleichsseiten).
-   Ohne Hinweis sah die abgeschnittene Spalte aber wie ein Textfehler aus,
-   nicht wie scrollbarer Inhalt. Die reinen CSS-Scroll-Schatten blenden am
-   überlaufenden Rand einen weichen Schatten ein und an den Scroll-Enden
-   wieder aus – so ist auf dem Handy erkennbar, dass sich die Tabelle (und
-   die wichtige Führerschein-/Kosten-Spalte) seitlich weiterschieben lässt.
-   background-attachment local/scroll trägt die Mechanik; der Schatten ist
-   ein neutraler Tintenton, keine Markenfarbe. */
-.pg-table {
-  --pg-fade: rgb(from var(--h-card) r g b / 0);
-  --pg-shadow: rgba(11, 21, 48, 0.16);
-  overflow-x: auto;
-  border: 1px solid var(--h-line);
-  border-radius: var(--h-r);
-  background-color: var(--h-card);
-  background-image:
-    linear-gradient(to right, var(--h-card), var(--pg-fade)),
-    linear-gradient(to left, var(--h-card), var(--pg-fade)),
-    radial-gradient(farthest-side at 0 50%, var(--pg-shadow), rgb(from var(--pg-shadow) r g b / 0)),
-    radial-gradient(farthest-side at 100% 50%, var(--pg-shadow), rgb(from var(--pg-shadow) r g b / 0));
-  background-position: 0 0, 100% 0, 0 0, 100% 0;
-  background-size: 34px 100%, 34px 100%, 16px 100%, 16px 100%;
-  background-repeat: no-repeat;
-  background-attachment: local, local, scroll, scroll;
-}
-html.dark .pg-table { --pg-shadow: rgba(0, 0, 0, 0.55); }
-.pg-table table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px; }
-.pg-table th, .pg-table td { padding: 13px 18px; text-align: left; vertical-align: top; }
-.pg-table thead th { background: var(--h-paper-2); font-weight: 700; color: var(--h-ink); }
-.pg-table tbody tr { border-top: 1px solid var(--h-line); }
-.pg-table tbody th { font-weight: 600; color: var(--h-ink); }
-.pg-table td { color: var(--h-text); }
-
 
 /* ── Zeilenlisten (Kategorien, So hilft Boatpass, Praxis-Brücke) ─────── */
 .pg-rows { display: flex; flex-direction: column; }
@@ -466,87 +439,6 @@ html.dark .pg-banner-cta { background: var(--h-btn); color: #fff; }
   .pg-banner-cta { justify-content: center; }
 }
 
-/* ── Lizenzkarten der Übersicht (vorher Seiten-Styles mit Festfarben) ──── */
-.license-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
-.license-grid--single { grid-template-columns: minmax(0, 400px); }
-.license-card {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  padding: 26px;
-  border: 1px solid var(--h-line);
-  border-radius: var(--h-r);
-  background: var(--h-card);
-  color: inherit;
-  text-decoration: none;
-  transition: transform 0.35s var(--h-ease), box-shadow 0.35s var(--h-ease), border-color 0.2s ease;
-}
-a.license-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--h-line-2);
-  box-shadow: 0 18px 44px -30px rgba(11, 21, 48, 0.3);
-}
-a.license-card:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; }
-.license-icon {
-  display: grid;
-  place-items: center;
-  width: 52px;
-  height: 52px;
-  margin-bottom: 16px;
-  border-radius: var(--h-r-md);
-  background: var(--h-blue-wash);
-  color: var(--h-blue-ink);
-}
-.license-title {
-  margin-bottom: 10px;
-  font-family: var(--h-display);
-  word-spacing: var(--h-ws);
-  font-stretch: 84%;
-  font-weight: 700;
-  font-size: 22px;
-  line-height: 1.15;
-  color: var(--h-ink);
-}
-.license-tag {
-  align-self: flex-start;
-  margin-bottom: 12px;
-  padding: 3px 10px;
-  border: 1px solid var(--h-line);
-  border-radius: var(--h-r-pill);
-  font: 600 12px/1.4 var(--h-sans);
-  color: var(--h-blue-ink);
-}
-.license-desc { flex-grow: 1; margin-bottom: 18px; font-size: 15px; line-height: 1.6; color: var(--h-muted); }
-.license-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font: 650 14px/1.4 var(--h-sans);
-  color: var(--h-blue-ink);
-  transition: gap 0.3s var(--h-ease);
-}
-a.license-card:hover .license-link { gap: 10px; }
-.license-card-soon { background: var(--h-paper-2); }
-.license-soon-badge {
-  position: absolute;
-  top: 18px;
-  right: 18px;
-  padding: 3px 10px;
-  border: 1px solid var(--h-line);
-  border-radius: var(--h-r-pill);
-  font: 600 11px/1.4 var(--h-sans);
-  color: var(--h-muted);
-  background: var(--h-card);
-}
-/* Nicht verlinkte „bald"-Karte: kein Opacity auf der ganzen Karte – das drückte
-   Beschreibung und Badge unter 4.5:1 (WCAG 1.4.3). Gedimmt wird nur das Icon;
-   der „bald"-Badge und der fehlende Link signalisieren den Status. */
-.license-card-disabled { cursor: default; }
-.license-card-disabled .license-icon { opacity: 0.6; }
-@media (prefers-reduced-motion: reduce) {
-  .pg-banner, .license-card, .license-link { transition: none; }
-}
-
 /* ── Schmale Variante (Infoseiten, FAQ; Spec Runde 3, 3.1) ──────────────
    Der Schein-Finder nutzt seit dem UX-Audit 2026-11-28 die breite Variante mit
    Begleitspalte und begrenzt seine Abschnitte selbst auf 760 px. */
@@ -566,48 +458,6 @@ a.license-card:hover .license-link { gap: 10px; }
 a.pg-card { display: block; text-decoration: none; transition: border-color 0.2s var(--h-ease), transform 0.2s var(--h-ease); }
 a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-card-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; font: 700 14px/1.4 var(--h-sans); color: var(--h-blue-ink); }
-.city-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
-.city-card {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  padding: 26px;
-  border: 1px solid var(--h-line);
-  border-radius: var(--h-r);
-  background: var(--h-card);
-  text-decoration: none;
-  transition: transform 0.2s var(--h-ease), border-color 0.2s var(--h-ease), box-shadow 0.2s var(--h-ease);
-}
-.city-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--h-line-2);
-  box-shadow: 0 16px 36px color-mix(in srgb, var(--h-ink) 10%, transparent);
-}
-.city-icon {
-  display: grid;
-  place-items: center;
-  width: 48px;
-  height: 48px;
-  margin-bottom: 16px;
-  border-radius: var(--h-r-md);
-  background: var(--h-blue-wash);
-  color: var(--h-blue-ink);
-}
-.city-name {
-  margin: 0 0 10px;
-  font-family: var(--h-display);
-  word-spacing: var(--h-ws);
-  font-stretch: 84%;
-  font-weight: 720;
-  font-size: 22px;
-  letter-spacing: -0.01em;
-  color: var(--h-ink);
-}
-.city-card .pg-pill { margin-bottom: 12px; }
-.city-waterways { flex-grow: 1; margin: 0 0 18px; font-size: 15px; line-height: 1.6; color: var(--h-muted); }
-.city-link { display: inline-flex; align-items: center; gap: 6px; font: 700 14px/1.4 var(--h-sans); color: var(--h-blue-ink); }
-.city-link svg { transition: transform 0.35s var(--h-ease); }
-.city-card:hover .city-link svg { transform: translateX(4px); }
 .pg-schools { display: flex; flex-direction: column; gap: 14px; margin-bottom: 20px; }
 .pg-school { padding: 20px 22px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
 .pg-school-head { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 14px; }
@@ -634,7 +484,7 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-school-link:hover { background: var(--h-blue-wash); border-color: var(--h-blue); }
 .pg-school-link--muted { color: var(--h-text); }
 .pg-school-link--muted:hover { background: var(--h-paper-2); border-color: var(--h-line-2); }
-@media (prefers-reduced-motion: reduce) { .city-card, .city-link svg, a.pg-card { transition: none; } }
+@media (prefers-reduced-motion: reduce) { a.pg-card { transition: none; } }
 
 /* ── Infoseiten (Runde 3b): Legal-Karten, Meta, Trenner, Schlüssel-Wert, Hinweise, Chips, Akkordeon, Porträt ── */
 .pg-card--legal { padding: 28px; }
@@ -832,3 +682,19 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-dusk { display: none !important; }
 html.dark .pg-dusk { display: block !important; }
 html.dark .pg-day { display: none !important; }
+
+/* ── Seitenkopf mit Bild (PageStage) und Faktenleiste (PageStrip) ─────── */
+.pg-head--media > .h-container { display: grid; gap: 28px 56px; }
+.pg-head--media > .h-container::after, .pg-head--after > .h-container::after { content: none; }
+.pg-head--media .pg-head-inner { min-width: 0; }
+.pg-head--after .pg-strip { grid-column: 1 / -1; }
+@media (max-width: 1023.98px) {
+  .pg-head--media.pg-head--after > .h-container { row-gap: 0; }
+  .pg-head--media.pg-head--after .pg-stage { margin-top: 28px; }
+  /* Am Handy sitzt die Leiste direkt auf der Bildkante. */
+  .pg-head--media.pg-head--after .pg-strip { position: relative; margin-top: 20px; }
+}
+@media (min-width: 1024px) {
+  .pg-head--media { padding-top: calc(64px + 40px); }
+  .pg-head--media > .h-container { grid-template-columns: minmax(0, 1fr) minmax(0, 520px); align-items: center; row-gap: 0; }
+}

@@ -3,7 +3,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageLayout from '../components/page/PageLayout.astro';
-import PageFacts from '../components/page/PageFacts.astro';
+import PageStage from '../components/page/PageStage.astro';
+import PageStrip from '../components/page/PageStrip.astro';
+import PageToc from '../components/page/PageToc.astro';
 import PageLink from '../components/page/PageLink.astro';
 import Icon from '../components/Icon.astro';
 import PracticeBridge from '../components/PracticeBridge.astro';
@@ -128,19 +130,14 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     lang="de"
     eyebrow="Short Range Certificate · Seefunk Küste"
     lede="Das Short Range Certificate (SRC) ist das meistgenutzte Seefunkzeugnis der Sportschifffahrt – Pflicht für jeden, der eine UKW-Seefunkanlage mit DSC im Küstenbereich bedient."
-    ctaLabel="Jetzt SRC lernen in der App"
     cta
   >
     SRC lernen –<br />Kurzstreckenzeugnis Seefunk
     <span slot="badge">Boatpass SRC-Modul – jetzt verfügbar · einmalig&nbsp;<PlatformPrice product="src" lang="de" /></span>
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="de"
+    <PageStage slot="media" lang="de" photo="funk" screen="src" />
+    <PageStrip
+      slot="after"
       title="Auf einen Blick"
-      product="src"
       items={[
         { k: 'Fragenkatalog', v: '180 Fragen' },
         { k: 'Theorie', v: '30 Min, bestanden ab 19 richtig' },
@@ -149,13 +146,17 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Mindestalter', v: '15 Jahre' },
       ]}
     />
+  </PageHead>
+
+  <PageLayout>
+    <PageToc slot="aside" lang="de" />
 
     <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
     <section class="pg-section">
       <div class="pg-answer">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
-          Das SRC (Short Range Certificate) ist das UKW-Seefunkzeugnis mit DSC für den Küstenbereich (Seegebiet A1). Die theoretische Prüfung umfasst einen Fragebogen mit 24 Multiple-Choice-Fragen in 30 Minuten – bestanden ab 19 richtigen Antworten. Dazu kommen die schriftliche Aufnahme einer Not-, Dringlichkeits- oder Sicherheitsmeldung sowie ein praktischer Teil mit vier Aufgaben am Funkgerät. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog (180 Fragen); Boatpass trainiert alle SRC-Inhalte mit Prüfungssimulation und Fehlertraining.
+          Das SRC (Short Range Certificate) ist das UKW-Seefunkzeugnis mit DSC für den Küstenbereich (Seegebiet A1). Die theoretische Prüfung umfasst einen Fragebogen mit <strong>24 Multiple-Choice-Fragen in 30 Minuten</strong> – bestanden <strong>ab 19 richtigen Antworten</strong>. Dazu kommen die schriftliche Aufnahme einer Not-, Dringlichkeits- oder Sicherheitsmeldung sowie ein praktischer Teil mit vier Aufgaben am Funkgerät. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog (180 Fragen); Boatpass trainiert alle SRC-Inhalte mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
     </section>
@@ -195,9 +196,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
-    <section class="pg-section">
-      <CatalogSources lang="de" only="src" />
-    </section>
+    <CatalogSources lang="de" only="src" />
 
     <!-- Wer braucht es -->
     <section class="pg-section">
@@ -266,23 +265,10 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- Prüfungsaufbau -->
     <section class="pg-section">
       <h2 class="pg-h2">SRC-Prüfung: Aufbau & Inhalte</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Theorie</p>
-          <p class="pg-card-text">Schriftlich<br>Multiple-Choice-Fragebogen</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Praxis</p>
-          <p class="pg-card-text">Bedienung am DSC-Funkgerät<br>Not-, Dringlichkeits- & Sicherheitsverkehr</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Englisch</p>
-          <p class="pg-card-text">Notrufe empfangen & übersetzen<br>Deutschen Text ins Englische übertragen</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Mindestalter</p>
-          <p class="pg-card-text">ab 15 Jahren<br>zur Prüfung zugelassen</p>
-        </div>
+      <div class="pg-kvs">
+        <div class="pg-kv"><p class="pg-kv-k">Theorie</p><p class="pg-kv-v">Schriftlich, Multiple-Choice-Fragebogen</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Praxis</p><p class="pg-kv-v">Bedienung am DSC-Funkgerät, Not-, Dringlichkeits- & Sicherheitsverkehr</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Englisch</p><p class="pg-kv-v">Notrufe empfangen & übersetzen, Deutschen Text ins Englische übertragen</p></div>
       </div>
       <div class="pg-card pg-card--soft">
         <p class="pg-note">

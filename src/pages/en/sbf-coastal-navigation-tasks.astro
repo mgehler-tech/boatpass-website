@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
+import PageStage from '../../components/page/PageStage.astro';
 import PageFacts from '../../components/page/PageFacts.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import Icon from '../../components/Icon.astro';
@@ -214,10 +215,10 @@ const mistakes = [
     lang="en"
     eyebrow="SBF Coastal · Navigation task"
     lede="The chart task is the part of the SBF Coastal exam that the inland licence does not have. Here is how it is marked, which task types come up and how to solve each of them step by step."
-    ctaLabel="Practise navigation tasks"
     cta
   >
     SBF Coastal navigation task –<br />step by step
+    <PageStage slot="media" lang="en" photo="see" screen="see" />
   </PageHead>
 
   <PageLayout>
@@ -238,7 +239,7 @@ const mistakes = [
     <div class="pg-answer">
       <p class="pg-answer-label">In short</p>
       <p class="pg-answer-text">
-        In the SBF Coastal theory exam you solve one of 15 official navigation tasks on training chart D49. It has 9 sub-questions, each correct answer earns one point, and you pass with 7 points. The questions cover courses, course conversion, bearings, positions, distance, time, speed and chart symbols. Tides do not come up in the task.
+        In the SBF Coastal theory exam you solve one of 15 official navigation tasks on training chart D49. It has 9 sub-questions, each correct answer earns one point, and you pass <strong>with 7 points</strong>. The questions cover courses, course conversion, bearings, positions, distance, time, speed and chart symbols. Tides do not come up in the task.
       </p>
     </div>
 
@@ -377,12 +378,9 @@ const mistakes = [
         <li><a href="/en/blog/sbf-coastal-navigation-tasks-explained/">SBF Coastal navigation tasks explained – structure and tips<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/course-conversion-sbf-coastal/">Course conversion for the SBF Coastal: true, magnetic and compass course<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/compass-variation-deviation-explained/">Magnetic compass, variation and deviation explained<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/bearing-collision-course-cpa-explained/">Bearing and collision course<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/how-to-read-a-nautical-chart/">How to read a nautical chart – symbols, depths and scale<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/tides-rule-of-twelfths/">Calculating tides with the rule of twelfths<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-coastal-exam-questions/">Practise SBF Coastal exam questions<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-coastal/">SBF Coastal: everything about the coastal licence<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/sbf-coastal-app/">SBF Coastal apps compared<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
     </section>
 

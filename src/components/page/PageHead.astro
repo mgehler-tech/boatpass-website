@@ -19,14 +19,13 @@ interface Props {
   lede: string;
   /** Store-Button mit Bewertungszeile unter der Lede. */
   cta?: boolean;
-  /** Feste Beschriftung des Buttons; Standard „Kostenlos starten" / „Start for free". */
-  ctaLabel?: string;
   /** data-cta-position für die Plausible-Store-Events. */
   position?: string;
 }
 
-const { lang, eyebrow, lede, cta = false, ctaLabel, position = 'page-head' } = Astro.props;
-const label = ctaLabel ?? (lang === 'de' ? 'Kostenlos starten' : 'Start for free');
+const { lang, eyebrow, lede, cta = false, position = 'page-head' } = Astro.props;
+// Überall dieselbe Beschriftung für den Weg in den Store.
+const label = lang === 'de' ? 'Kostenlos starten' : 'Start for free';
 const media = Astro.slots.has('media');
 const after = Astro.slots.has('after');
 ---
