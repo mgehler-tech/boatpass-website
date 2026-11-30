@@ -3,7 +3,7 @@ title: "Verkehrstrennungsgebiete: Regeln für Sportbootfahrer auf See"
 seoTitle: "Verkehrstrennungsgebiete auf See: SBF See"
 description: "Verkehrstrennungsgebiete auf See erklärt: Aufbau, KVR Regel 10 und wie du als Sportbootfahrer richtig querst, ausweichst und die Küstenverkehrszone nutzt."
 date: 2026-09-24
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -15,7 +15,7 @@ faq:
   - question: "Wie quere ich ein Verkehrstrennungsgebiet richtig?"
     answer: "Wenn sich das Queren nicht vermeiden lässt, musst du eine Einbahn mit der Kiellinie im rechten Winkel zur allgemeinen Verkehrsrichtung queren. Das gilt für die Ausrichtung des Boots, unabhängig von Strom oder Versatz, damit du den Bereich möglichst schnell und berechenbar verlässt."
   - question: "Dürfen kleine Boote in die Einbahn?"
-    answer: "Fahrzeuge unter 20 Meter Länge, Segelfahrzeuge und Fischereifahrzeuge dürfen die Küstenverkehrszone nutzen und sollten das auch tun. Fahrzeuge unter 20 Meter Länge und Segelfahrzeuge dürfen in der Einbahn die sichere Durchfahrt eines Maschinenfahrzeugs nicht behindern."
+    answer: "Fahrzeuge unter 20 Meter Länge, Segelfahrzeuge und Fischereifahrzeuge dürfen die Küstenverkehrszone nutzen (KVR Regel 10 d), und für kleine Boote ist sie meist die sicherere Wahl. Fahrzeuge unter 20 Meter Länge und Segelfahrzeuge dürfen in der Einbahn die sichere Durchfahrt eines Maschinenfahrzeugs nicht behindern."
   - question: "Was ist die Küstenverkehrszone?"
     answer: "Die Küstenverkehrszone ist der Bereich zwischen dem landseitigen Rand des Verkehrstrennungsgebiets und der Küste. Sie ist für kleine Fahrzeuge und den örtlichen Verkehr gedacht, damit sie nicht in die Einbahnen der großen Schifffahrt müssen."
 ---
@@ -43,7 +43,7 @@ Das Verhalten in und an Verkehrstrennungsgebieten regelt **Regel 10 der Kollisio
 - **In Verkehrsrichtung fahren:** Wer eine Einbahn benutzt, fährt in der dort vorgeschriebenen **allgemeinen Verkehrsrichtung**.
 - **Trennzone freihalten:** Die Trennzone oder Trennlinie darf grundsätzlich **nicht** befahren oder überquert werden, außer beim Queren oder beim Ein- und Austritt.
 - **Ein- und Austritt an den Enden:** Normalerweise trittst du an den **Enden** der Einbahn ein oder aus. Musst du seitlich einfädeln, dann in einem **möglichst kleinen Winkel** zur Verkehrsrichtung.
-- **Küstenverkehrszone nutzen:** Fahrzeuge unter **20 Meter** Länge, Segelfahrzeuge und Fischereifahrzeuge dürfen und sollen die **Küstenverkehrszone** benutzen, statt in die Einbahn zu fahren.
+- **Küstenverkehrszone nutzen:** Fahrzeuge unter **20 Meter** Länge, Segelfahrzeuge und Fischereifahrzeuge dürfen die **Küstenverkehrszone** benutzen. Für Sportboote ist sie meist die sicherere Wahl als die Einbahn.
 - **Nicht behindern:** Ein Fahrzeug unter 20 Meter Länge oder ein Segelfahrzeug darf die **sichere Durchfahrt eines Maschinenfahrzeugs** in der Einbahn **nicht behindern**.
 - **Besondere Vorsicht an den Enden:** In den An- und Abströmbereichen der Einbahnen, also an den Enden, ist besonders vorsichtig zu fahren.
 - **Ankern vermeiden:** In einem Verkehrstrennungsgebiet und in der Nähe seiner Enden soll nach Möglichkeit **nicht geankert** werden.

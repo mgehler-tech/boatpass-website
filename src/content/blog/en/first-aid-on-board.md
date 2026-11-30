@@ -3,7 +3,7 @@ title: "First Aid on Board: The Most Important Measures on the Water"
 seoTitle: "First Aid on Board: The Essentials"
 description: "First aid on a boat: how to call for help, the recovery position, resuscitation, and immediate measures for hypothermia, seasickness, and injuries."
 date: 2026-07-08
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Safety"]
 readingTime: 9
 lang: en
@@ -27,7 +27,7 @@ howTo:
     - name: "Start chest compressions"
       text: "Press hard and fast in the center of the chest, at a rate of about 100 to 120 compressions per minute and a depth of about 5 to 6 centimeters for adults."
     - name: "Add rescue breaths if trained to do so"
-      text: "Alternate 30 compressions with 2 breaths, until professional help takes over or the person starts breathing normally again."
+      text: "Alternate 30 compressions with 2 breaths, until professional help takes over or the person starts breathing normally again. After a drowning accident, start with five rescue breaths."
     - name: "Use a defibrillator if available"
       text: "If a defibrillator (AED) is on board or nearby, use it as early as possible, the device will guide you through its use with voice prompts."
 ---
@@ -74,9 +74,9 @@ Resuscitation is physically demanding, and it's even harder on board due to the 
 
 ## First aid for the most common emergencies on board
 
-### Man overboard and near-drowning
+### Man overboard and drowning
 
-After a fall into the water, getting the person back on board safely comes first, we've described that manoeuvre itself in the article [Man Overboard Manoeuvre](/en/blog/man-overboard-maneuver/). Once the person is back on board, check responsiveness and breathing as described above. Important: even if the person initially seems responsive, their condition can still worsen after a fall into cold water, so they should be monitored closely and, if in doubt, seen by a doctor.
+After a fall into the water, getting the person back on board safely comes first, we've described that manoeuvre itself in the article [Man Overboard Manoeuvre](/en/blog/man-overboard-maneuver/). Once the person is back on board, check responsiveness and breathing as described above. **If a drowned person isn't breathing normally, start with five rescue breaths** and then continue with 30 compressions and 2 breaths (ERC Guidelines 2025), because in drowning it is oxygen that is lacking first. Important: even if the person initially seems responsive, their condition can still worsen after a fall into cold water, so they should be monitored closely and, if in doubt, seen by a doctor.
 
 ### Hypothermia
 
@@ -134,6 +134,7 @@ First aid on board follows the same basic principles as on land, but comes with 
 ## Sources
 
 - [German Red Cross (DRK) – CPR (German)](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/herz-lungen-wiederbelebung/) – compression depth 5 to 6 cm, rate 100 to 120 per minute, ratio 30:2
+- [ERC Guidelines 2025, First Aid (PDF)](https://cprguidelines.eu/assets/guidelines/ERC-Guidelines-2025-First-Aid-public-comments-1.pdf) – drowning: five rescue breaths, then standard basic life support
 - [German Red Cross (DRK) – choking (German)](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/ersticken/) – up to five back blows and five abdominal thrusts, alternating
 - [German Red Cross (DRK) – burns (German)](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/) and [hypothermia (German)](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/erfrierungen-und-unterkuehlungen/) – cooling burns, slow rewarming, warm sugary drinks, no alcohol
 - [DGzRS – Maritime Rescue Co-ordination Centre Bremen (German)](https://www.dgzrs.de/crews-stationen/die-zentrale-der-seenotretter) – how to reach sea rescue in an emergency, including VHF channel 16

@@ -1,9 +1,9 @@
 ---
 title: "Kursumrechnung beim SBF See: rwK, mwK & MgK einfach erklärt"
 seoTitle: "Kursumrechnung SBF See: rwK, mwK, MgK"
-description: "rwK, mwK und MgK sicher umrechnen: Formel, Vorzeichen-Regel Ost/West und drei Rechenbeispiele für die SBF-See-Navigationsaufgabe – inklusive Beschickung."
+description: "rwK, mwK und MgK sicher umrechnen: Formel, Vorzeichen-Regel Ost/West und drei Rechenbeispiele für die SBF-See-Navigationsaufgabe – plus Beschickung für die Praxis."
 date: 2026-06-05
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 9
 lang: de
@@ -19,7 +19,7 @@ faq:
   - question: "Was ist der Unterschied zwischen rwK, mwK und MgK?"
     answer: "rwK ist der rechtweisende Kurs bezogen auf den geografischen Nordpol, mwK der missweisende Kurs bezogen auf den magnetischen Nordpol, und MgK die Anzeige deines Bordkompasses. Zwischen ihnen liegen die Korrekturen für Missweisung und Ablenkung."
   - question: "Was ist die Beschickung für Wind und Strom?"
-    answer: "Die Beschickung korrigiert den Versatz durch Wind (Abdrift) oder Strom, damit der tatsächlich gefahrene Kurs über Grund (KüG) erreicht wird. Sie wird wie Missweisung und Ablenkung mit Vorzeichen verrechnet: Versetzung nach Steuerbord zählt plus, nach Backbord minus."
+    answer: "Die Beschickung korrigiert den Versatz durch Wind (Abdrift) oder Strom, damit der tatsächlich gefahrene Kurs über Grund (KüG) erreicht wird. Sie wird wie Missweisung und Ablenkung mit Vorzeichen verrechnet: Versetzung nach Steuerbord zählt plus, nach Backbord minus. In den 15 amtlichen SBF-See-Navigationsaufgaben kommt sie nicht vor, im SKS schon."
   - question: "Wie viele der Navigationsfragen muss ich beim SBF See richtig lösen?"
     answer: "Die Navigationsaufgabe umfasst 9 Teilfragen, von denen du mindestens 7 richtig beantworten musst. Sie wird getrennt vom übrigen Fragenkatalog gewertet, die Kursumrechnung ist einer von mehreren möglichen Aufgabentypen darin."
 howTo:
@@ -99,7 +99,7 @@ Du steuerst also **077°** am Kompass, um über Grund den Kartenkurs zu halten �
 
 ## Beschickung für Wind und Strom
 
-Der rwK bringt dich nur dann ans Ziel, wenn weder Wind noch Strom das Boot versetzen. In der Praxis – und in einigen Navigationsaufgaben – kommt deshalb die **Beschickung** dazu:
+Der rwK bringt dich nur dann ans Ziel, wenn weder Wind noch Strom das Boot versetzen. In der Praxis kommt deshalb die **Beschickung** dazu. In den 15 amtlichen Navigationsaufgaben des SBF See wird sie nicht verlangt, in den SKS-Aufgaben schon:
 
 - **Beschickung für Strom (BS):** korrigiert den Stromversatz.
 - **Beschickung für Wind (BW):** korrigiert die Windabdrift (Abdrift).

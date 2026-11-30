@@ -3,7 +3,7 @@ title: "Most Common Mistakes in the German Boating Licence Exam"
 seoTitle: "Most Common SBF Exam Mistakes & How to Avoid"
 description: "The specific mistakes that cause most SBF candidates to fail – in theory, practical, and knot sections – and how you can avoid them on exam day."
 date: 2026-05-12
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 8
 lang: en

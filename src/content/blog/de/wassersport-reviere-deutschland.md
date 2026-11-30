@@ -3,7 +3,7 @@ title: "Wassersport-Reviere in Deutschland – wo darfst du mit dem SBF fahren?"
 seoTitle: "Wassersport-Reviere in Deutschland"
 description: "Bodensee, Mecklenburgische Seenplatte, Ostsee oder Rhein: die beliebtesten Wassersport-Reviere Deutschlands und welchen SBF du dort brauchst."
 date: 2026-07-22
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Vorbereitung"]
 readingTime: 9
 lang: de
@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "boating-regions-in-germany"
 faq:
   - question: "Welchen Führerschein brauche ich für die Mecklenburgische Seenplatte?"
-    answer: "Für die Mecklenburgische Seenplatte reicht der SBF Binnen, da es sich ausschließlich um Binnenschifffahrtsstraßen handelt."
+    answer: "Für die Mecklenburgische Seenplatte reicht auf den Bundeswasserstraßen (Müritz-Elde-Wasserstraße, Obere Havel-Wasserstraße und die großen Seen dazwischen) der SBF Binnen. Auf kleineren Landesgewässern gilt Landesrecht."
   - question: "Welcher Schein gilt auf dem Bodensee?"
     answer: "Auf dem Bodensee gilt statt des SBF das Bodensee-Schifferpatent (BSP), das nach einer eigenen internationalen Vereinbarung zwischen Deutschland, Österreich und der Schweiz geregelt ist."
   - question: "Brauche ich für die Ostsee den SBF See oder den SBF Binnen?"
@@ -24,13 +24,13 @@ Deutschland bietet eine überraschend große Bandbreite an Wassersport-Revieren,
 
 ## SBF Binnen oder SBF See – die Grundunterscheidung
 
-Bevor es um einzelne Reviere geht, kurz zur Grundregel: Der **[SBF Binnen](/sbf-binnen/)** gilt auf Binnenschifffahrtsstraßen, also auf Flüssen, Kanälen und Seen im Landesinneren. Der **[SBF See](/sbf-see/)** gilt auf Seeschifffahrtsstraßen, also an der Küste von Nord- und Ostsee sowie auf den Unterläufen einzelner Flüsse, die noch zu den Seeschifffahrtsstraßen zählen. Wo genau die Grenze zwischen beiden verläuft, zum Beispiel auf der Elbe oder der Trave, erklärt unser Artikel [SBF-Gültigkeit: Welcher Schein gilt wo?](/blog/sbf-gueltigkeit-welcher-schein-wo/) im Detail. Wenn du dir bei deinem konkreten Vorhaben unsicher bist, hilft dir unser [Bootsführerschein-Finder](/tools/welcher-bootsfuehrerschein/) mit wenigen Fragen weiter.
+Bevor es um einzelne Reviere geht, kurz zur Grundregel: Der **[SBF Binnen](/sbf-binnen/)** gilt auf Binnenschifffahrtsstraßen, also auf den Flüssen, Kanälen und Seen, die Bundeswasserstraßen sind. Der **[SBF See](/sbf-see/)** gilt auf Seeschifffahrtsstraßen, also an der Küste von Nord- und Ostsee sowie auf den Unterläufen einzelner Flüsse, die noch zu den Seeschifffahrtsstraßen zählen. Wo genau die Grenze zwischen beiden verläuft, zum Beispiel auf der Elbe oder der Trave, erklärt unser Artikel [SBF-Gültigkeit: Welcher Schein gilt wo?](/blog/sbf-gueltigkeit-welcher-schein-wo/) im Detail. Wenn du dir bei deinem konkreten Vorhaben unsicher bist, hilft dir unser [Bootsführerschein-Finder](/tools/welcher-bootsfuehrerschein/) mit wenigen Fragen weiter.
 
 ## Beliebte Binnenreviere
 
 ### Mecklenburgische Seenplatte
 
-Die Mecklenburgische Seenplatte rund um die Müritz ist eines der beliebtesten Binnenreviere Deutschlands. Zahlreiche Seen sind über Kanäle miteinander verbunden, sodass sich hier mehrtägige Törns planen lassen, ohne dass man den engeren Radius eines einzelnen Sees verlässt. Für das Revier reicht der **SBF Binnen**, da es sich ausschließlich um Binnenschifffahrtsstraßen handelt. Wegen der vielen kleinen Buchten und der oft dichten Freizeitschifffahrt im Sommer eignet sich die Region auch gut, um erste eigene Erfahrung nach der Prüfung zu sammeln, etwa mit einem gecharterten Boot.
+Die Mecklenburgische Seenplatte rund um die Müritz ist eines der beliebtesten Binnenreviere Deutschlands. Zahlreiche Seen sind über Kanäle miteinander verbunden, sodass sich hier mehrtägige Törns planen lassen, ohne dass man den engeren Radius eines einzelnen Sees verlässt. Für das Revier reicht auf den Bundeswasserstraßen der **SBF Binnen**. Auf kleineren Seen, die Landesgewässer sind, gilt Landesrecht; dort sind Motorboote teils gar nicht erlaubt. Wegen der vielen kleinen Buchten und der oft dichten Freizeitschifffahrt im Sommer eignet sich die Region auch gut, um erste eigene Erfahrung nach der Prüfung zu sammeln, etwa mit einem gecharterten Boot.
 
 ### Berlin und Brandenburg
 

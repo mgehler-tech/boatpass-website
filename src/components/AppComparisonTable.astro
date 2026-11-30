@@ -82,7 +82,7 @@ const platforms = (app: LearningApp) => [app.playUrl && 'Android', app.appStoreU
           <dl class="cmp-facts">
             <div><dt>{t.licenses}</dt><dd>{app.licenses.map(l => LICENSE_LABELS[l][lang]).join(', ')}{!app.singleApp && ` (${t.perLicence})`}</dd></div>
             <div><dt>{t.offline}</dt><dd>{offlineLabel(app.offline)}</dd></div>
-            <div><dt>{t.downloads}</dt><dd class="h-num">{app.downloads ?? t.unknown}</dd></div>
+            <div><dt>{t.downloads}</dt><dd class="h-num">{(de ? app.downloads : app.downloads?.replace(/\./g, ',')) ?? t.unknown}</dd></div>
           </dl>
           <p class="cmp-summary">{app.summary[lang]} <strong>{t.bestFor}:</strong> {app.bestFor[lang]}</p>
           {app.ratingNote && <p class="cmp-note">{app.ratingNote[lang].replace(/ ★/g, ` ${t.stars}`)}</p>}

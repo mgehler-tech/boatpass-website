@@ -3,7 +3,7 @@ title: "Erste Hilfe an Bord: Die wichtigsten Maßnahmen auf dem Wasser"
 seoTitle: "Erste Hilfe an Bord: Das Wichtigste"
 description: "Erste Hilfe auf dem Boot: Notruf absetzen, stabile Seitenlage, Wiederbelebung und Sofortmaßnahmen bei Unterkühlung, Seekrankheit und Verletzungen an Bord."
 date: 2026-07-08
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Sicherheit"]
 readingTime: 8
 lang: de
@@ -27,7 +27,7 @@ howTo:
     - name: "Herzdruckmassage beginnen"
       text: "Drücke kräftig und schnell in der Mitte des Brustkorbs, mit etwa 100 bis 120 Kompressionen pro Minute und einer Drucktiefe von etwa 5 bis 6 Zentimetern bei Erwachsenen."
     - name: "Beatmung ergänzen, wenn geübt"
-      text: "Wechsle im Verhältnis 30 Kompressionen zu 2 Beatmungen, bis professionelle Hilfe übernimmt oder die Person wieder normal atmet."
+      text: "Wechsle im Verhältnis 30 Kompressionen zu 2 Beatmungen, bis professionelle Hilfe übernimmt oder die Person wieder normal atmet. Nach einem Ertrinkungsunfall beginnst du mit fünf Beatmungen."
     - name: "Defibrillator einsetzen, falls vorhanden"
       text: "Setze einen an Bord oder in erreichbarer Nähe vorhandenen Defibrillator (AED) so früh wie möglich ein, das Gerät führt akustisch durch die Anwendung."
 ---
@@ -74,9 +74,9 @@ Wiederbelebung ist körperlich anstrengend, an Bord zusätzlich erschwert durch 
 
 ## Erste Hilfe bei den häufigsten Notfällen an Bord
 
-### Mann über Bord und Beinahe-Ertrinken
+### Mann über Bord und Ertrinken
 
-Nach einem Sturz ins Wasser steht zunächst die Rettung an Bord im Vordergrund, das eigentliche Manöver dazu haben wir im Beitrag [Mann-über-Bord-Manöver](/blog/mann-ueber-bord-manoever/) beschrieben. Ist die Person an Bord, prüfe Bewusstsein und Atmung wie oben beschrieben. Wichtig: Auch wenn die Person zunächst ansprechbar wirkt, kann sich nach einem Sturz ins kalte Wasser der Zustand noch verschlechtern, deshalb sollte sie in jedem Fall beobachtet und bei Unsicherheit ärztlich untersucht werden.
+Nach einem Sturz ins Wasser steht zunächst die Rettung an Bord im Vordergrund, das eigentliche Manöver dazu haben wir im Beitrag [Mann-über-Bord-Manöver](/blog/mann-ueber-bord-manoever/) beschrieben. Ist die Person an Bord, prüfe Bewusstsein und Atmung wie oben beschrieben. **Atmet eine ertrunkene Person nicht normal, beginnst du mit fünf Beatmungen** und machst dann mit 30 Kompressionen und 2 Beatmungen weiter (ERC-Leitlinien 2025), denn beim Ertrinken fehlt zuerst der Sauerstoff. Wichtig: Auch wenn die Person zunächst ansprechbar wirkt, kann sich nach einem Sturz ins kalte Wasser der Zustand noch verschlechtern, deshalb sollte sie in jedem Fall beobachtet und bei Unsicherheit ärztlich untersucht werden.
 
 ### Unterkühlung (Hypothermie)
 
@@ -134,6 +134,7 @@ Erste Hilfe an Bord folgt denselben Grundprinzipien wie an Land, kommt aber mit 
 ## Quellen
 
 - [DRK – Herz-Lungen-Wiederbelebung](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/herz-lungen-wiederbelebung/) – Drucktiefe 5 bis 6 cm, Frequenz 100 bis 120 pro Minute, Verhältnis 30:2
+- [ERC-Leitlinien 2025, Erste Hilfe (PDF, englisch)](https://cprguidelines.eu/assets/guidelines/ERC-Guidelines-2025-First-Aid-public-comments-1.pdf) – Ertrinken: fünf Beatmungen, danach Basismaßnahmen
 - [DRK – Ersticken](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/ersticken/) – bis zu fünf Rückenschläge und fünf Oberbauchkompressionen im Wechsel
 - [DRK – Verbrennungen](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/) und [Unterkühlungen](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/erfrierungen-und-unterkuehlungen/) – Kühlen von Brandwunden, langsames Aufwärmen, warme gezuckerte Getränke, kein Alkohol
 - [DGzRS – Rettungsleitstelle See (MRCC Bremen)](https://www.dgzrs.de/crews-stationen/die-zentrale-der-seenotretter) – Erreichbarkeit im Seenotfall, unter anderem über UKW-Kanal 16

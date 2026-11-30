@@ -3,7 +3,7 @@ title: "Kinder und Jugendliche am Steuer – ab wann dürfen sie ein Boot führe
 seoTitle: "Ab wann dürfen Kinder Boot fahren?"
 description: "Ruderboot, SUP, führerscheinfreier Motor oder Sportbootführerschein: Welches Mindestalter für Kinder und Jugendliche auf dem Wasser wirklich gilt."
 date: 2026-08-06
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de

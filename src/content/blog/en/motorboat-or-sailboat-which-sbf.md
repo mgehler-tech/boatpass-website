@@ -3,7 +3,7 @@ title: "Motorboat or Sailboat – Which SBF and Which Practical Training?"
 seoTitle: "Motorboat or Sailboat: Which SBF Do You Need?"
 description: "Engine or sail for the German boating licence? Differences in scope, theory, practical exam, and study effort, so you can make the right choice."
 date: 2026-07-15
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Preparation"]
 readingTime: 8
 lang: en

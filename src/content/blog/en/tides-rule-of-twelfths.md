@@ -3,7 +3,7 @@ title: "Calculating Tides with the Rule of Twelfths – Simply Explained"
 seoTitle: "Tides: The Rule of Twelfths Explained"
 description: "Rule of twelfths explained: estimate tidal range, high and low water and depth under the keel – with worked examples. Learn to calculate tides now."
 date: 2026-06-02
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 8
 lang: en
@@ -15,7 +15,7 @@ faq:
   - question: "How do you calculate water level with the rule of twelfths?"
     answer: "First divide the tidal range, the difference between high and low water height, by twelve. Then multiply that value by the matching share from the 1 – 2 – 3 – 3 – 2 – 1 sequence for each hour and add it to the low water height, or subtract it while the water is falling."
   - question: "How do you calculate the water under the keel?"
-    answer: "Water depth equals the charted depth relative to chart datum plus the current tidal height, minus the boat's draft. Always build in a safety margin, since wind and air pressure can make the real water level deviate from the forecast."
+    answer: "Water depth equals the charted depth relative to chart datum plus the current tidal height. Subtract the boat's draft and you get the water under the keel. Always build in a safety margin, since wind and air pressure can make the real water level deviate from the forecast."
   - question: "How accurate is the rule of twelfths?"
     answer: "It is an approximation that assumes a smooth, sine-like tidal curve and usually deviates by less than 2.5% of the tidal range. That accuracy is sufficient for passage planning, but the rule reaches its limits in areas with irregular tidal patterns like double high waters."
 howTo:
@@ -45,7 +45,7 @@ Before we start calculating, let's clarify the key terms:
 - **Tidal range:** the height difference between high and low water (tidal range = HW height − LW height).
 - **Chart datum (CD):** the reference level the depth figures on the nautical chart relate to. The tidal height is added to it to get the actual water depth.
 
-On most German coasts there are two high waters and two low waters per day. There are roughly **six hours** between one high water and the following low water. You can revise these terms with the [SBF Coastal exam questions on charts, navigation and tides](/en/sbf-coastal-exam-questions/charts-navigation-tides/).
+On Germany's North Sea coast there are generally two high waters and two low waters per day. In the Baltic Sea the tidal range is so small that tides play practically no role. There are roughly **six hours** between one high water and the following low water. You can revise these terms with the [SBF Coastal exam questions on charts, navigation and tides](/en/sbf-coastal-exam-questions/charts-navigation-tides/).
 
 ## The rule of twelfths
 
@@ -89,7 +89,9 @@ So at 11:00 the water stands about **2.5 m** above chart datum.
 
 In practice what counts is the actual water depth at a given spot. It's the **charted depth** (relative to chart datum) plus the **current tidal height**. Subtract your boat's **draft** from that, and you get the water under the keel:
 
-> Water depth = charted depth + tidal height − draft
+> Water depth = charted depth + tidal height
+>
+> Water under the keel = water depth − draft
 
 Always build in a **safety margin** – wind and air pressure can make the real water level deviate from the forecast.
 

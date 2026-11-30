@@ -3,7 +3,7 @@ title: "Children and Teenagers at the Helm: What Minimum Age Applies to Driving 
 seoTitle: "Minimum Age to Drive a Boat in Germany"
 description: "Rowing boat, SUP, unlicensed motor, or a boating licence: the minimum age that actually applies to children and teenagers on the water in Germany."
 date: 2026-08-06
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 8
 lang: en

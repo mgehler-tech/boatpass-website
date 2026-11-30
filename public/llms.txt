@@ -3,7 +3,7 @@
 > BoatPass ist die moderne Lern-App und Plattform für den Erwerb des
 > Sportbootführerscheins (SBF Binnen & SBF See) sowie der Funkzeugnisse
 > (UBI, SRC, LRC) in Deutschland. Gelernt wird mit dem vollständigen amtlichen
-> ELWIS-Fragenkatalog (herausgegeben von DSV und DMYV), inklusive
+> Fragenkatalog (herausgegeben vom Bundesverkehrsministerium, veröffentlicht über ELWIS), inklusive
 > originalgetreuer Prüfungssimulation und gezieltem Fehlertraining.
 > Einmaliger Kauf statt Abo. App für Android (Google Play) und iPhone/iPad (App Store,
 > seit Oktober 2026), Web-Plattform unter https://boatpass.de.
@@ -12,7 +12,7 @@
 
 - SBF Binnen Prüfungsbogen: 30 Fragen (7 Basis, davon mind. 5 richtig; 23 spezifisch, davon mind. 18 richtig), 45 Minuten.
 - SBF See Prüfungsbogen: 39 Fragen inkl. 9 Navigationsaufgaben (mind. 7 richtig), 60 Minuten.
-- Amtlicher Gesamtkatalog Binnen: 253 Fragen (+47 Segelfragen). See: 285 Fragen. Quelle: ELWIS (DSV/DMYV).
+- Amtlicher Gesamtkatalog Binnen: 253 Fragen (+47 Segelfragen). See: 285 Fragen. Quelle: Bundesverkehrsministerium, veröffentlicht über ELWIS.
 - Preise: kostenlos (15 Fragen/Tag), SBF Binnen 9,99 €, SBF See 9,99 € – einmaliger Kauf, kein Abo.
   Paket Binnen + See: 16,98 € bei Google Play, 16,99 € im App Store. Funkmodule: UBI und SRC je 7,99 € (Google Play)
   bzw. 8,99 € (App Store), LRC 9,99 € (Google Play) bzw. 7,99 € (App Store). Funk-Paket (UBI + SRC + LRC):
@@ -85,7 +85,7 @@
 - [SBF im Ausland gültig? Kroatien, Niederlande & Italien](https://boatpass.de/blog/sbf-im-ausland-gueltig/): Gilt dein Sportbootführerschein in Kroatien, den Niederlanden und Italien? Alles über ICC, Führerscheinpflicht und welche Dokumente du brauchst.
 - [SBF-Gültigkeit: Welcher Schein gilt wo?](https://boatpass.de/blog/sbf-gueltigkeit-welcher-schein-wo/): Wo gilt der SBF See, wo der SBF Binnen? Die genauen Grenzen an Elbe, Weser und Ostsee – plus Gültigkeit im Ausland mit dem ICC-Äquivalent erklärt.
 - [Sportbootführerschein-Reform 2026: Was sich ändert und was bleibt](https://boatpass.de/blog/sportbootfuehrerschein-reform-2026/): Die SBF-Reform 2026 ersetzt den Sportbootführerschein durch Verbandsscheine. Was das bedeutet, ob dein Schein gültig bleibt und was bei E-Motoren neu ist.
-- [UBI-Fragenkatalog 2026: Das ändert sich zum 1. Oktober](https://boatpass.de/blog/ubi-fragenkatalog-2026/): Neuer UBI-Fragenkatalog ab 1. Oktober 2026: VDES statt MIB, aktualisierte Rechtsbezüge, neue Sprechfunktafel. Was sich ändert und wie du dich vorbereitest.
+- [UBI-Fragenkatalog 2026: Das gilt seit dem 1. Oktober](https://boatpass.de/blog/ubi-fragenkatalog-2026/): Neuer UBI-Fragenkatalog seit 1. Oktober 2026: elf neue Fragen, viele Umformulierungen, neue Sprechfunktafel. Was sich geändert hat und wie du lernst.
 - [Bootsführerschein Kosten sparen – die 5 besten Spartipps](https://boatpass.de/blog/bootsfuehrerschein-kosten-sparen/): Der Sportbootführerschein muss nicht teuer sein. Mit diesen 5 Spartipps zahlst du für SBF See und Binnen deutlich weniger – ohne Qualitätsverlust.
 
 ### Weitere Ratgeber-Artikel
@@ -210,7 +210,7 @@
 - [German Boat License Abroad: Croatia, Netherlands & Italy](https://boatpass.de/en/blog/sbf-valid-abroad/): Does your German SBF work in Croatia, the Netherlands, and Italy? ICC recognition, license requirements, and what documents to bring on your charter.
 - [SBF Validity: Which License Is Valid Where?](https://boatpass.de/en/blog/sbf-validity-which-license-where/): Where is the SBF Coastal valid, where the SBF Inland? The exact boundaries on the Elbe, Weser and Baltic – plus validity abroad with the ICC.
 - [German Boating License Reform 2026: What's Changing and What Stays the Same](https://boatpass.de/en/blog/recreational-boating-license-reform-2026/): The 2026 reform replaces Germany's Sportbootführerschein with association-issued certificates. What it means and whether your existing license stays valid.
-- [UBI Question Catalog 2026: What Changes on October 1](https://boatpass.de/en/blog/ubi-question-catalog-2026/): New UBI question catalog from 1 October 2026: VDES replaces MIB, updated legal references and a new radio table. What changes and how to prepare.
+- [UBI Question Catalog 2026: What Applies Since October 1](https://boatpass.de/en/blog/ubi-question-catalog-2026/): New UBI question catalog since 1 October 2026: eleven new questions, many rewordings and a new radio procedure table. What changed and how to prepare.
 - [Saving Money on Your Boating License – the 5 Best Tips](https://boatpass.de/en/blog/save-money-boating-license/): The German boating license doesn't have to be expensive. With these 5 tips you'll pay noticeably less for SBF Coastal and Inland – without cutting quality.
 
 ### More guides (EN)

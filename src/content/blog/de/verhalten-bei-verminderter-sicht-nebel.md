@@ -3,7 +3,7 @@ title: "Verminderte Sicht und Nebel: Richtig verhalten mit dem Sportbootführers
 seoTitle: "Verminderte Sicht & Nebel: Richtig verhalten"
 description: "Nebel, Regen, Schneefall: Wie du bei verminderter Sicht sicher fährst, welche Regeln auf See und Binnen gelten und worauf es bei Schallsignalen ankommt."
 date: 2026-07-23
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 9
 lang: de

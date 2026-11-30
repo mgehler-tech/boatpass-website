@@ -3,7 +3,7 @@ title: "Water Skiing and Wakeboarding Behind the Boat: Rules, Observer Duty, and
 seoTitle: "Water Skiing & Wakeboarding Behind the Boat"
 description: "Water skiing and wakeboarding behind the boat in Germany: where it's allowed, why an observer on board is mandatory, and what the rules require."
 date: 2026-08-15
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 9
 lang: en

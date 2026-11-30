@@ -3,7 +3,7 @@ title: "Gezeiten berechnen mit der Zwölftelregel – einfach erklärt"
 seoTitle: "Zwölftelregel: Gezeiten berechnen + Beispiel"
 description: "Zwölftelregel einfach erklärt: So schätzt du Tidenhub, Hoch- und Niedrigwasser und die Wassertiefe ab – mit Rechenbeispiel. Jetzt Gezeiten berechnen lernen."
 date: 2026-06-02
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 8
 lang: de
@@ -15,7 +15,7 @@ faq:
   - question: "Wie berechne ich den Wasserstand mit der Zwölftelregel?"
     answer: "Zunächst wird der Tidenhub, also die Differenz zwischen Hoch- und Niedrigwasserhöhe, durch zwölf geteilt. Dieser Wert wird dann für jede Stunde mit dem passenden Anteil aus der Reihenfolge 1 – 2 – 3 – 3 – 2 – 1 multipliziert und zur Niedrigwasserhöhe addiert bzw. beim Fallen abgezogen."
   - question: "Wie berechne ich das Wasser unter dem Kiel?"
-    answer: "Die Wassertiefe ergibt sich aus der Kartentiefe bezogen auf Seekartennull plus der aktuellen Gezeitenhöhe, minus dem Tiefgang des Bootes. Dabei sollte immer eine Sicherheitsreserve eingeplant werden, da Wind und Luftdruck den realen Wasserstand von der Vorhersage abweichen lassen können."
+    answer: "Die Wassertiefe ergibt sich aus der Kartentiefe bezogen auf Seekartennull plus der aktuellen Gezeitenhöhe. Ziehst du den Tiefgang des Bootes ab, erhältst du das Wasser unter dem Kiel. Dabei sollte immer eine Sicherheitsreserve eingeplant werden, da Wind und Luftdruck den realen Wasserstand von der Vorhersage abweichen lassen können."
   - question: "Wie genau ist die Zwölftelregel?"
     answer: "Sie ist eine Näherung, die einen gleichmäßigen, sinusähnlichen Tidenverlauf unterstellt und meist unter 2,5 % vom Tidenhub abweicht. Für die Törnplanung reicht diese Genauigkeit aus, bei unregelmäßigem Tidenverlauf wie Doppelhochwasser stößt sie aber an ihre Grenzen."
 howTo:
@@ -45,7 +45,7 @@ Bevor es ans Rechnen geht, klären wir die wichtigsten Begriffe:
 - **Tidenhub:** der Höhenunterschied zwischen Hoch- und Niedrigwasser (Tidenhub = HW-Höhe − NW-Höhe).
 - **Seekartennull (SKN):** das Bezugsniveau, auf das sich die Tiefenangaben in der Seekarte beziehen. Die Gezeitenhöhe wird dazu addiert, um die tatsächliche Wassertiefe zu erhalten.
 
-An den meisten deutschen Küsten gibt es zwei Hoch- und zwei Niedrigwasser pro Tag. Zwischen einem Hoch- und dem folgenden Niedrigwasser liegen rund **sechs Stunden**. Diese Grundbegriffe kannst du mit den [Prüfungsfragen zu Seekarte, Navigation und Gezeiten (SBF See)](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/) wiederholen.
+An der deutschen Nordseeküste gibt es in der Regel zwei Hoch- und zwei Niedrigwasser pro Tag. In der Ostsee ist der Tidenhub so klein, dass Gezeiten dort praktisch keine Rolle spielen. Zwischen einem Hoch- und dem folgenden Niedrigwasser liegen rund **sechs Stunden**. Diese Grundbegriffe kannst du mit den [Prüfungsfragen zu Seekarte, Navigation und Gezeiten (SBF See)](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/) wiederholen.
 
 ## Die Zwölftelregel
 
@@ -89,7 +89,9 @@ Um 11:00 Uhr steht das Wasser also etwa **2,5 m** über Seekartennull.
 
 Für die Praxis zählt die tatsächliche Wassertiefe an einer Stelle. Sie ergibt sich aus der **Kartentiefe** (bezogen auf Seekartennull) plus der **aktuellen Gezeitenhöhe**. Ziehst du davon den **Tiefgang** deines Bootes ab, erhältst du das Wasser unter dem Kiel:
 
-> Wassertiefe = Kartentiefe + Gezeitenhöhe − Tiefgang
+> Wassertiefe = Kartentiefe + Gezeitenhöhe
+>
+> Wasser unter dem Kiel = Wassertiefe − Tiefgang
 
 Plane dabei immer eine **Sicherheitsreserve** ein – Wind und Luftdruck können den realen Wasserstand von der Vorhersage abweichen lassen.
 

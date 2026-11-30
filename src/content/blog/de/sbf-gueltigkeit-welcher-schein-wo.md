@@ -2,7 +2,7 @@
 title: "SBF-Gültigkeit: Welcher Schein gilt wo?"
 description: "Wo gilt der SBF See, wo der SBF Binnen? Die genauen Grenzen an Elbe, Weser und Ostsee – plus Gültigkeit im Ausland mit dem ICC-Äquivalent erklärt."
 date: 2026-05-23
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Führerschein-Vergleich"]
 readingTime: 7
 lang: de

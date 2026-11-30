@@ -3,7 +3,7 @@ title: "GPS, Kartenplotter und Funkgerät – moderne Navigation an Bord versteh
 seoTitle: "GPS, Kartenplotter & Funk: Navigation an Bord"
 description: "GPS, Kartenplotter, AIS und Funkgerät: So funktioniert moderne Bordelektronik – und warum die SBF-Prüfung trotzdem die Papierkarte verlangt."
 date: 2026-07-19
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 9
 lang: de
@@ -62,7 +62,7 @@ Es gibt reine **AIS-Empfänger**, die nur Signale anderer Schiffe darstellen, un
 
 Trotz aller Vorteile ersetzt AIS nicht den Ausguck. Nicht jedes Boot sendet ein AIS-Signal, insbesondere kleinere Sportboote ohne Transponder bleiben für dich unsichtbar. AIS ist deshalb eine wertvolle Zusatzinformation, aber kein vollständiges Bild des Verkehrsgeschehens.
 
-## Das Funkgerät: Pflichtausstattung mit eigenem Zeugnis
+## Das Funkgerät: Standardausstattung mit eigenem Zeugnis
 
 Ein UKW-Funkgerät gehört auf vielen Booten zur Standardausrüstung, sei es zur Kommunikation mit anderen Schiffen, mit Schleusen und Revierzentralen oder im Notfall mit dem Seenotrettungsdienst. Anders als bei GPS oder Kartenplotter reicht für den Betrieb eines Funkgeräts der Sportbootführerschein allein nicht aus: Du brauchst dafür ein eigenes, unabhängiges Sprechfunkzeugnis, je nach Fahrtgebiet das [**UBI**](/ubi/) für Binnengewässer oder das [**SRC**](/src/) für Küstengewässer. Wie beide Zeugnisse aufgebaut sind, was sie kosten und welches du für dein Revier brauchst, erklärt der Artikel [UBI oder SRC – welcher Funkschein passt zu deinem Boot?](/blog/ubi-vs-src-funkschein/) im Detail.
 

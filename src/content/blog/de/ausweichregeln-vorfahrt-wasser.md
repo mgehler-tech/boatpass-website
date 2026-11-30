@@ -3,7 +3,7 @@ title: "Ausweichregeln auf dem Wasser – wer muss ausweichen?"
 seoTitle: "Ausweichregeln: Wer muss ausweichen?"
 description: "Auf dem Wasser gibt es keine Vorfahrt, sondern Ausweichregeln. Wer ist ausweichpflichtig, wer Kurshalter? Die KVR-Grundregeln mit Merksätzen für den SBF."
 date: 2026-05-09
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de

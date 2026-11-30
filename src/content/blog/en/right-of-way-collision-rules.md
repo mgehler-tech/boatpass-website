@@ -3,7 +3,7 @@ title: "Right of Way on the Water – Who Has to Give Way?"
 seoTitle: "Right of Way on the Water: SBF Exam Rules"
 description: "On the water there is no right of way, only give-way rules. Who gives way, who stands on? The COLREG basics with memory aids for the SBF exam."
 date: 2026-05-09
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 8
 lang: en

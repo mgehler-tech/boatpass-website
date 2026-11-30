@@ -3,7 +3,7 @@ title: "Charter Certificate: Renting a Boat Without a Licence"
 seoTitle: "Charter Certificate: Rent Without a Licence"
 description: "The German charter certificate lets you rent a boat on certain inland waters without an SBF. Requirements, waters, rules and limits explained."
 date: 2026-06-02
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Licence Comparison"]
 readingTime: 7
 lang: en

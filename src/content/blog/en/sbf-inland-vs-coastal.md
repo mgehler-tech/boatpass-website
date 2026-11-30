@@ -3,7 +3,7 @@ title: "SBF Inland vs. SBF Coastal – What's the Difference?"
 seoTitle: "SBF Inland vs. SBF Coastal: Differences"
 description: "Which German boating licence do you need? Coverage, exam differences, costs, and why combining both licences is cheaper than doing them separately."
 date: 2026-04-22
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Licence Comparison"]
 readingTime: 7
 lang: en

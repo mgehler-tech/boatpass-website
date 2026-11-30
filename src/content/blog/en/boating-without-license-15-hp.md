@@ -3,7 +3,7 @@ title: "Boating Without a Licence – The 15-HP Rule Explained"
 seoTitle: "Boating Without a Licence: 15-HP Rule"
 description: "In Germany you can operate many motorboats up to 15 HP without a licence – with important exceptions. All the rules and when you need the SBF."
 date: 2026-05-04
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Licence Comparison"]
 readingTime: 8
 lang: en

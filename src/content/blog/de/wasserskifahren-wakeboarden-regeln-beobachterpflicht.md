@@ -3,7 +3,7 @@ title: "Wasserskifahren und Wakeboarden hinter dem Boot: Regeln, Beobachterpflic
 seoTitle: "Wasserski & Wakeboard hinter dem Boot"
 description: "Wasserski und Wakeboard hinter dem Boot: Wo es erlaubt ist, warum ein Beobachter an Bord Pflicht ist und was du beim Schleppen rechtlich beachten musst."
 date: 2026-08-15
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Vorbereitung", "Prüfungswissen"]
 readingTime: 9
 lang: de

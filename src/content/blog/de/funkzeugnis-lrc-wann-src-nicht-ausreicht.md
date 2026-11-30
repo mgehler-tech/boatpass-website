@@ -3,6 +3,7 @@ title: "Funkzeugnis LRC: Wann das SRC nicht mehr ausreicht"
 seoTitle: "Funkzeugnis LRC: Wann reicht das SRC nicht?"
 description: "Funkschein LRC erklärt: Wann das SRC nicht mehr reicht, was Seegebiete A1 bis A4 bedeuten, wie die LRC-Prüfung abläuft und für wen sich der Aufwand lohnt."
 date: 2026-10-28
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -40,8 +41,10 @@ Die Grenze zwischen SRC und LRC lässt sich am besten über die vier GMDSS-Seege
 
 - **A1:** Gebiet im Bereich mindestens einer UKW-Küstenfunkstelle mit durchgehend möglicher DSC-Notalarmierung. Das ist der küstennahe Bereich.
 - **A2:** Gebiet außerhalb von A1, aber im Bereich mindestens einer Grenzwellen-Küstenfunkstelle mit DSC-Alarmierung.
-- **A3:** Gebiet außerhalb von A1 und A2, aber im Versorgungsbereich der geostationären Satelliten (Inmarsat). Das deckt große Teile der Weltmeere ab, jedoch nicht die Polargebiete.
-- **A4:** Die verbleibenden Gebiete, im Wesentlichen die Polarregionen.
+- **A3:** Gebiet außerhalb von A1 und A2, aber im Versorgungsbereich eines anerkannten mobilen Satellitendienstes, für den das Schiff ausgerüstet ist (SOLAS-Fassung seit dem 1. Januar 2024). Mit Inmarsat sind das die Meere etwa zwischen 70° Nord und 70° Süd, mit Iridium praktisch alle Meere.
+- **A4:** Alle Gebiete außerhalb von A1, A2 und A3. Mit Inmarsat sind das im Wesentlichen die Polarregionen.
+
+Der amtliche LRC-Fragenkatalog (Fassung Februar 2024) fragt A3 noch nach der früheren Definition über die geostationären Inmarsat-Satelliten ab. Für die Prüfung lernst du also diese Fassung.
 
 Wichtig ist: Die Seegebiete beschreiben, wie ein Notruf abgesetzt und empfangen werden kann. Wo genau A1 an einer bestimmten Küste endet, hängt von der Ausstattung der Küstenfunkstellen ab. Die UKW-Reichweite ist grundsätzlich begrenzt, weil sich UKW-Wellen nahezu geradlinig ausbreiten. Antennenhöhe und Gegenstelle bestimmen, wie weit du kommst.
 
@@ -52,7 +55,7 @@ Das SRC deckt den UKW-Funk ab. Sobald du dich so weit von der Küste entfernst, 
 Konkret kommt das LRC ins Spiel, wenn du:
 
 - **Hochsee- oder Blauwassertörns** planst, bei denen du dauerhaft außerhalb der UKW-Reichweite unterwegs bist (Seegebiete A2 bis A4)
-- **Grenz- oder Kurzwellenfunk** an Bord nutzen willst, etwa um Wetterberichte zu empfangen oder mit anderen Yachten zu sprechen
+- **Grenz- oder Kurzwellenfunk** an Bord nutzen willst, etwa um mit anderen Yachten oder Küstenfunkstellen zu sprechen (der reine Empfang von Wetterberichten braucht kein Funkzeugnis)
 - **Satellitenkommunikation im GMDSS-Rahmen** bedienen willst, zum Beispiel Inmarsat
 - **Langfahrt, Atlantiküberquerung oder Weltumseglung** vorhast
 - ein **umfassendes, weltweit gültiges Seefunkzeugnis** besitzen möchtest, statt später nachzurüsten
@@ -63,14 +66,14 @@ Eine rechtliche Detailfrage solltest du immer separat klären: Welche Funkausrü
 
 ## Was das LRC zusätzlich lehrt
 
-Das LRC geht inhaltlich deutlich über das SRC hinaus. Der amtliche Fragenkatalog umfasst **76 Fragen** und deckt unter anderem diese Themenblöcke ab:
+Das LRC geht inhaltlich deutlich über das SRC hinaus. Der amtliche Fragenkatalog umfasst **76 Fragen** und ist in diese sechs Abschnitte gegliedert:
 
-- **UKW und Betriebsverfahren:** Seefunk, DSC, Sprechprozeduren und GMDSS-Überblick
-- **Grenz- und Kurzwelle:** MF/HF-Funk, NAVTEX und Übertragungsverfahren
-- **Satellitenfunk:** GMDSS-Satellitendienste, Inmarsat, EPIRB und SART
-- **Not- und Sicherheitsverkehr:** Mayday, Distress-DSC und die Koordination von Such- und Rettungsmaßnahmen
-- **Funkvorschriften:** ITU-Vollzugsordnung für den Funkdienst, Seegebiete A1 bis A4 und Zeugniswesen
-- **Englisch und Phonetik:** Seenot-Englisch, Buchstabiertafel und Notrufe
+- **Mobiler Seefunkdienst, Satelliten und GMDSS** (14 Fragen)
+- **Funkeinrichtungen und Seefunkstellen** (4 Fragen)
+- **Digitaler Selektivruf (DSC)** (6 Fragen)
+- **Grenz- und Kurzwellen-Sprechfunk und Funkwellenausbreitung** (16 Fragen)
+- **Betriebsverfahren** (10 Fragen)
+- **Inmarsat** (26 Fragen)
 
 Gerade die Satellitenthemen und das Zusammenspiel der verschiedenen Funkdienste sind neu, wenn du bisher nur UKW kennst. Du lernst, wie ein Notalarm über unterschiedliche Wege abgesetzt wird, und warum an Bord oft mehrere Kanäle zur Verfügung stehen sollen, falls einer ausfällt.
 
@@ -83,7 +86,7 @@ Der Aufbau der Prüfung ist überschaubar, aber nicht trivial:
 - **Englisch:** Wie beim SRC gibt es einen Englisch-Teil mit Diktat und Übersetzung, denn der internationale Seefunk läuft auf Englisch.
 - **Praxis:** Ein praktischer Prüfungsteil an den GMDSS-Geräten, bei dem es auf die richtige Bedienung und die korrekte Reihenfolge der Handgriffe ankommt.
 
-Den Antrag kannst du ab **18 Jahren** stellen, am Prüfungstag musst du mindestens 17 Jahre und 9 Monate alt sein. Ein Vorbereitungskurs ist nicht vorgeschrieben, auch wenn manche Funkschulen ihn anbieten. Die amtliche Prüfungsgebühr variiert je nach Verband und Bundesland und liegt grob im Bereich von etwa 188 bis 207 Euro. Ein optionaler Kurs kommt obendrauf. Prüfe die aktuellen Gebühren immer direkt bei der zuständigen Stelle, da sie sich ändern können.
+Den Antrag kannst du ab **18 Jahren** stellen, am Prüfungstag musst du mindestens 17 Jahre und 9 Monate alt sein. Ein Vorbereitungskurs ist nicht vorgeschrieben, auch wenn manche Funkschulen ihn anbieten. Die amtliche Prüfungsgebühr ist bundesweit gleich und beträgt **187,48 Euro**. Wer das SRC schon hat, zahlt **138,63 Euro**. Ein optionaler Kurs kommt obendrauf. Prüfe die aktuellen Gebühren immer direkt bei der zuständigen Stelle, da sie sich ändern können.
 
 ## Direkt zum LRC oder erst das SRC?
 

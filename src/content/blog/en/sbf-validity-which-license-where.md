@@ -2,7 +2,7 @@
 title: "SBF Validity: Which Licence Is Valid Where?"
 description: "Where is the SBF Coastal valid, where the SBF Inland? The exact boundaries on the Elbe, Weser and Baltic – plus validity abroad with the ICC."
 date: 2026-05-23
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Licence Comparison"]
 readingTime: 7
 lang: en

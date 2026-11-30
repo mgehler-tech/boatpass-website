@@ -3,7 +3,7 @@ title: "UBI oder SRC – welcher Funkschein passt zu deinem Boot?"
 seoTitle: "UBI oder SRC: Welcher Funkschein passt?"
 description: "UBI oder SRC? Wir erklären den Unterschied zwischen Binnenfunk und Seefunk, Prüfungsaufbau, Kosten und welches Sprechfunkzeugnis du wirklich brauchst."
 date: 2026-07-02
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -11,15 +11,15 @@ author: "Marius Gehler"
 altSlug: "ubi-vs-src-radio-license"
 faq:
   - question: "Was ist der Unterschied zwischen UBI und SRC?"
-    answer: "Der wichtigste Unterschied ist das Fahrtgebiet: Das UBI (UKW-Sprechfunkzeugnis für die Binnenschifffahrt) gilt auf Binnenschifffahrtsstraßen, das SRC (Short Range Certificate) für den Küstenbereich (Seegebiet A1). Beide Zeugnisse sind nicht gegenseitig anrechenbar."
+    answer: "Der wichtigste Unterschied ist das Fahrtgebiet: Das UBI (UKW-Sprechfunkzeugnis für die Binnenschifffahrt) gilt auf Binnenschifffahrtsstraßen, das SRC (Short Range Certificate) für den Küstenbereich (Seegebiet A1). Keines ersetzt das andere, für das zweite Zeugnis reicht aber eine verkürzte Ergänzungsprüfung."
   - question: "Brauche ich für mein Boot überhaupt ein Funkzeugnis?"
     answer: "Ja, sobald du eine UKW-Funkanlage an Bord bedienst. Der Sportbootführerschein allein reicht dafür nicht: Für Binnengewässer brauchst du das UBI, für den Küstenfunk das SRC. Beide sind eigenständige Qualifikationen, unabhängig vom SBF."
   - question: "Wie läuft die UBI-Prüfung ab und was kostet sie?"
-    answer: "Die UBI-Theorie besteht aus 22 Multiple-Choice-Fragen in 60 Minuten (mindestens 17 richtig) plus einem praktischen Teil mit ATIS-Einstellung, Gerätekunde und Notmeldungen. Die amtliche Gesamtgebühr liegt laut DSV bei rund 109 €."
+    answer: "Die UBI-Theorie besteht aus 22 Multiple-Choice-Fragen in 60 Minuten (mindestens 17 richtig) plus einem praktischen Teil mit Textaufnahme, Textabgabe und Gerätebedienung. Die amtliche Gesamtgebühr liegt laut DSV bei rund 109 €."
   - question: "Wie läuft die SRC-Prüfung ab und was kostet sie?"
     answer: "Die SRC-Theorie umfasst 24 Multiple-Choice-Fragen in 30 Minuten (mindestens 19 richtig), dazu ein praktischer Teil am DSC-Funkgerät und ein Englisch-Teil. Die amtliche Prüfungsgebühr bei DSV/DMYV liegt bei rund 128 €."
   - question: "Brauche ich beide Funkzeugnisse – UBI und SRC?"
-    answer: "Das hängt vom Fahrtgebiet ab. Nur auf Binnengewässern reicht das UBI, nur an der Küste das SRC. Wer beide Reviere befährt, braucht beide Zeugnisse – dann lohnt es sich, zuerst das SRC zu machen, weil die UBI-Prüfung danach verkürzt ist."
+    answer: "Das hängt vom Fahrtgebiet ab. Nur auf Binnengewässern reicht das UBI, nur an der Küste das SRC. Wer beide Reviere befährt, braucht beide Zeugnisse. Für das zweite reicht eine verkürzte Ergänzungsprüfung, egal mit welchem du anfängst."
 ---
 
 Sobald ein Funkgerät an Bord ist, reicht der Sportbootführerschein allein nicht mehr aus. Wer eine UKW-Funkanlage bedienen will, braucht dafür ein eigenes Funkzeugnis – und genau hier verwechseln viele angehende Skipper zwei Abkürzungen: **UBI** und **SRC**. Beide klingen ähnlich, regeln aber völlig unterschiedliche Reviere. Dieser Artikel erklärt, was hinter den beiden Zeugnissen steckt, wer welches braucht und wie du dich am besten vorbereitest.
@@ -46,7 +46,7 @@ Wichtig: Das UBI ist **unabhängig vom SBF Binnen**. Du kannst also den Sportboo
 
 ### Prüfungsaufbau UBI
 
-Die theoretische UBI-Prüfung besteht aus einem Bogen mit **22 Multiple-Choice-Fragen**, die in **60 Minuten** zu beantworten sind. Bestanden hat, wer mindestens **17 Fragen richtig** beantwortet. Dazu kommt ein praktischer Teil mit Pflichtaufgaben wie der ATIS-Einstellung (automatische Senderidentifizierung), Gerätekunde sowie der korrekten Durchführung von Not-, Dringlichkeits- und Sicherheitsmeldungen.
+Die theoretische UBI-Prüfung besteht aus einem Bogen mit **22 Multiple-Choice-Fragen**, die in **60 Minuten** zu beantworten sind. Bestanden hat, wer mindestens **17 Fragen richtig** beantwortet. Dazu kommt ein praktischer Teil aus Textaufnahme, Textabgabe und Bedienung des Geräts mit Fallbeispielen, darunter Not-, Dringlichkeits- und Sicherheitsmeldungen.
 
 Inhaltlich prüft das UBI unter anderem Verkehrskreise sowie Rangfolge und Arten des Funkverkehrs, Frequenzen und ihre Nutzung, das ATIS-System, Not-, Dringlichkeits- und Sicherheitsverkehr sowie Bedienung und Technik der Funkanlage. Der offizielle Fragenkatalog umfasst 130 Fragen.
 
@@ -74,7 +74,7 @@ Das SRC wird von den Prüfungsausschüssen des Deutschen Segler-Verbands (DSV) u
 
 Die theoretische SRC-Prüfung umfasst einen schriftlichen Fragebogen mit **24 Multiple-Choice-Fragen** in **30 Minuten**, bestanden ab **19 richtigen Antworten**. Dazu kommen die schriftliche Aufnahme einer Not-, Dringlichkeits- oder Sicherheitsmeldung sowie ein praktischer Teil mit vier Aufgaben am DSC-Funkgerät.
 
-Ein Besonderheit gegenüber dem UBI: Die SRC-Prüfung enthält einen **Englisch-Teil**. Hier musst du Notrufe empfangen und übersetzen sowie deutschen Text ins Englische übertragen können, da der internationale Seefunk auf Englisch abgewickelt wird.
+Eine Besonderheit gegenüber dem UBI: Die SRC-Prüfung enthält einen **Englisch-Teil**. Hier musst du Notrufe empfangen und übersetzen sowie deutschen Text ins Englische übertragen können, da der internationale Seefunk auf Englisch abgewickelt wird.
 
 Inhaltlich deckt der Fragenkatalog UKW-Seefunk und das GMDSS-System für das Seegebiet A1, DSC-Verfahren, Not-, Dringlichkeits- und Sicherheitsverkehr, Schiff-zu-Schiff- und Schiff-zu-Land-Kommunikation, die internationale Buchstabiertafel und Seenot-Englisch sowie die Funkvorschriften der ITU ab. Der amtliche Fragenkatalog umfasst 180 Fragen.
 
@@ -86,11 +86,11 @@ Die amtliche Prüfungsgebühr für Zulassung, Prüfung und Erteilung des Zeugnis
 
 ## UBI vs. SRC im direkten Vergleich
 
-Der wichtigste Unterschied zwischen beiden Zeugnissen ist das **Fahrtgebiet**: Das UBI gilt für Binnenschifffahrtsstraßen, das SRC für den Küstenbereich (Seegebiet A1). Beide Zeugnisse sind **nicht gegenseitig anrechenbar** – ein UBI ersetzt kein SRC und umgekehrt.
+Der wichtigste Unterschied zwischen beiden Zeugnissen ist das **Fahrtgebiet**: Das UBI gilt für Binnenschifffahrtsstraßen, das SRC für den Küstenbereich (Seegebiet A1). **Keines ersetzt das andere:** Das SRC gilt nicht im Binnenschifffahrtsfunk, das UBI nicht im GMDSS. Auf Bundeswasserstraßen der Zonen 1 und 2 berechtigt das UBI allerdings auch zur Teilnahme am mobilen Seefunkdienst.
 
 Auch inhaltlich unterscheiden sie sich deutlich. Das UBI dreht sich um Binnenrevierfunk, Streckenfunk und ATIS, das SRC um DSC-Verfahren, GMDSS und den englischsprachigen Notfunk. Die SRC-Prüfung ist mit 24 Fragen in 30 Minuten etwas straffer getaktet als die UBI-Prüfung mit 22 Fragen in 60 Minuten, dafür kommt beim SRC der zusätzliche Englisch-Teil hinzu.
 
-Eine gute Nachricht für alle, die beide Zeugnisse brauchen: Wer bereits ein Seefunkzeugnis wie das SRC oder das umfangreichere **LRC** besitzt, für den sind die theoretische und die praktische UBI-Prüfung verkürzt. Umgekehrt gilt: Wenn du zuerst das UBI machst, bringt dir das für die SRC-Prüfung keine Erleichterung, da die fachlichen Inhalte (DSC, GMDSS, Englisch) grundsätzlich anders sind.
+Eine gute Nachricht für alle, die beide Zeugnisse brauchen: Wer bereits ein Seefunkzeugnis wie das SRC oder das umfangreichere **LRC** besitzt, für den ist die UBI-Prüfung eine Ergänzungsprüfung: 10 Fragen in 30 Minuten, bestanden ab 8 Punkten. Auch umgekehrt gibt es eine Erleichterung: UBI-Inhaber können das SRC nach der Schiffssicherheitsverordnung durch eine Ergänzungsprüfung erwerben. Neu lernen musst du dafür vor allem DSC, GMDSS und den Englisch-Teil.
 
 ## Der praktische Teil: Was in der Prüfung wirklich zählt
 
@@ -102,7 +102,7 @@ Beim UBI gehören dazu die korrekte Einstellung des ATIS-Systems, allgemeine Ger
 
 Das hängt von deinem Fahrtgebiet ab. Wer ausschließlich auf Flüssen und Binnenseen unterwegs ist, kommt mit dem UBI aus. Wer ausschließlich an der Küste segelt oder motorbootet, braucht nur das SRC. Wenn du aber sowohl auf dem Rhein als auch auf der Ostsee mit Funkgerät unterwegs sein willst, etwa weil du dein Boot zwischen Binnenrevier und Küste bewegst oder auf beiden Gewässern chartern möchtest, brauchst du **beide Zeugnisse**.
 
-In diesem Fall bietet es sich an, zuerst das SRC zu machen, da dessen Inhalte umfangreicher sind, und danach vom Rabatt bei der UBI-Prüfung zu profitieren.
+In diesem Fall bietet es sich an, zuerst das SRC zu machen, da dessen Inhalte umfangreicher sind, und danach die kurze UBI-Ergänzungsprüfung abzulegen. Andersherum geht es auch.
 
 ## Und wenn ich aufs offene Meer will? Das LRC
 
@@ -116,7 +116,7 @@ Wenn du dich zusätzlich auf den [SBF Binnen](https://boatpass.de/sbf-binnen/) o
 
 ## Fazit
 
-UBI und SRC sind zwei eigenständige Sprechfunkzeugnisse für unterschiedliche Fahrtgebiete: Binnenschifffahrt beim UBI, Küstenfunk beim SRC. Beide sind unabhängig vom Sportbootführerschein, haben eigene Fragenkataloge und eigene Prüfungsmodalitäten. Wer nur auf einem der beiden Reviere unterwegs ist, braucht auch nur das jeweils passende Zeugnis. Wer beide Fahrtgebiete abdecken will, profitiert von der verkürzten UBI-Prüfung, wenn zuerst das SRC erworben wird.
+UBI und SRC sind zwei eigenständige Sprechfunkzeugnisse für unterschiedliche Fahrtgebiete: Binnenschifffahrt beim UBI, Küstenfunk beim SRC. Beide sind unabhängig vom Sportbootführerschein, haben eigene Fragenkataloge und eigene Prüfungsmodalitäten. Wer nur auf einem der beiden Reviere unterwegs ist, braucht auch nur das jeweils passende Zeugnis. Wer beide Fahrtgebiete abdecken will, legt für das zweite Zeugnis nur eine Ergänzungsprüfung ab.
 
 Die **BoatPass-App** hilft dir bei der [Vorbereitung auf UBI und SRC](/funkschein-app/) mit den vollständigen amtlichen Fragenkatalogen, Prüfungssimulation unter realistischen Bedingungen und gezieltem Fehlertraining, damit du sicher und gut vorbereitet in die Prüfung gehst.
 

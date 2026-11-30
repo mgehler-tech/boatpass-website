@@ -3,7 +3,7 @@ title: "SBF Coastal Navigation Tasks Explained – Structure, Task Types & Tips"
 seoTitle: "SBF Coastal Navigation Tasks Explained"
 description: "The navigation task is the toughest part of the SBF Coastal exam. How it is structured, which task types come up and how to prepare for them."
 date: 2026-06-03
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 9
 lang: en
@@ -62,7 +62,7 @@ The 15 possible sub-questions cover these areas:
 
 - **True course (rwK):** The course relative to the geographic North Pole. You read it from the chart with the course plotter or plot it in.
 - **Magnetic course (mwK):** The true course corrected for variation – the difference between the geographic and magnetic North Pole. The variation is given on the chart (compass rose).
-- **Compass course (MgK):** The magnetic course corrected for deviation – the ship's own magnetic disturbance. You take the deviation from a ship-specific table.
+- **Compass course (MgK):** The magnetic course corrected for deviation – the ship's own magnetic disturbance. In the exam the deviation is given in the task; on board you take it from the ship's deviation table.
 
 The conversion formula: **rwK = MgK + deviation + variation** (or the reverse, depending on the question).
 

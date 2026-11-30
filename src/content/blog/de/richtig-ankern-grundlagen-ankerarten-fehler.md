@@ -3,7 +3,7 @@ title: "Richtig ankern – Grundlagen, Ankerarten und häufige Fehler"
 seoTitle: "Richtig ankern: Ankerarten & Fehler"
 description: "Ankern lernen: welche Ankerarten es gibt, wie viel Kette oder Leine du steckst und welche Fehler beim Ankermanöver zu Dragen und Kollisionen führen."
 date: 2026-07-06
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Praxis"]
 readingTime: 8
 lang: de
@@ -47,7 +47,7 @@ Ein sicher liegender Anker ist die Grundlage für jede Pause auf dem Wasser, ob 
 Für Sportboote sind vor allem folgende Ankertypen verbreitet, jeder mit eigenen Stärken je nach Grundbeschaffenheit:
 
 - **Patentanker (z. B. Bügelanker, Pflugscharanker):** Diese modernen Ankerformen graben sich durch ihre Form gut in Sand und Schlick ein und richten sich meist selbstständig in Grabposition auf. Sie gehören zu den am weitesten verbreiteten Ankern auf Sportbooten.
-- **Draggen (Vierarmanker):** Ein klassischer Anker mit mehreren Armen, der gut in felsigem oder verkrautetem Grund greift, weil immer eine Spitze nach oben zeigt und sich verhaken kann. Auf glattem Sand- oder Schlickgrund hält er dagegen oft schlechter als ein moderner Patentanker.
+- **Draggen (Vierarmanker):** Ein klassischer Anker mit mehreren Armen, der gut in felsigem oder verkrautetem Grund greift, weil immer mindestens ein Arm nach unten zeigt und sich verhaken kann. Auf glattem Sand- oder Schlickgrund hält er dagegen oft schlechter als ein moderner Patentanker.
 - **Stockanker:** Der klassische Anker mit einem Quersteg (Stock) am Schaft. Er hält gut in vielen Böden, benötigt aber mehr Platz zum Stauen und Handling als klappbare Modelle.
 
 Welcher Anker am besten geeignet ist, hängt stark vom **Grund** des jeweiligen Ankerplatzes ab. Ein Blick in die Seekarte auf die Bodenbeschaffenheit (Sand, Schlick, Fels, Kraut) hilft bei der Wahl des Ankerplatzes und gibt einen Hinweis, mit welchem Ankertyp du am ehesten sicheren Halt findest.

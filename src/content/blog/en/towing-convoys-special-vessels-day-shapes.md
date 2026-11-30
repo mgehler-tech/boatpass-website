@@ -3,7 +3,7 @@ title: "Towing Convoys and Special Vessels – Recognizing Day Shapes"
 seoTitle: "Towing Convoys & Day Shapes Explained"
 description: "Pushed and towed convoys, fishing vessels, and special craft: balls, cones, diamonds, and cylinders as day shapes explained simply for the SBF exam."
 date: 2026-07-21
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 8
 lang: en

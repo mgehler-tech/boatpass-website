@@ -3,7 +3,7 @@ title: "Bootsführerschein Kosten sparen – die 5 besten Spartipps"
 seoTitle: "Bootsführerschein Kosten sparen: 5 Spartipps"
 description: "Der Sportbootführerschein muss nicht teuer sein. Mit diesen 5 Spartipps zahlst du für SBF See und Binnen deutlich weniger – ohne Qualitätsverlust."
 date: 2026-06-01
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Vorbereitung"]
 readingTime: 6
 lang: de

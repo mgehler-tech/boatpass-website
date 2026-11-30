@@ -3,7 +3,7 @@ title: "Restricted Visibility and Fog: How to Behave With Your Boating Licence"
 seoTitle: "Restricted Visibility & Fog: How to Behave"
 description: "Fog, rain, snow: how to navigate safely in restricted visibility, which rules apply at sea and inland, and what matters most with sound signals."
 date: 2026-07-23
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 9
 lang: en

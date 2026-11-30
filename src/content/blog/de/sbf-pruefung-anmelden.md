@@ -3,7 +3,7 @@ title: "SBF-Prüfung anmelden – Schritt für Schritt zu DSV & DMYV"
 seoTitle: "SBF-Prüfung anmelden: DSV & DMYV Ablauf"
 description: "Wie meldest du dich zur SBF-Prüfung an? Prüfungsorganisationen DSV und DMYV, nötige Unterlagen, Ablauf und Kosten – Schritt für Schritt erklärt."
 date: 2026-04-11
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Vorbereitung"]
 readingTime: 7
 lang: de

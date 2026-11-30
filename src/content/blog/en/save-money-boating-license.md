@@ -3,7 +3,7 @@ title: "Saving Money on Your Boating Licence – the 5 Best Tips"
 seoTitle: "Saving Money on Your Boating Licence"
 description: "The German boating licence doesn't have to be expensive. With these 5 tips you'll pay noticeably less for SBF Coastal and Inland – without cutting quality."
 date: 2026-06-01
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Preparation"]
 readingTime: 6
 lang: en

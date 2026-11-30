@@ -3,7 +3,7 @@ title: "Anchoring Basics – Anchor Types and Common Mistakes"
 seoTitle: "Anchoring Basics: Types and Mistakes"
 description: "How to anchor properly: which anchor types exist, how much chain or rode to pay out, and the mistakes that cause dragging anchors and collisions."
 date: 2026-07-06
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Practice"]
 readingTime: 9
 lang: en
@@ -47,7 +47,7 @@ A securely set anchor is the foundation for every break on the water, whether it
 For recreational boats, the following anchor types are the most widespread, each with its own strengths depending on the seabed:
 
 - **Modern anchors (e.g. plow-type, spade-type):** These modern anchor shapes dig well into sand and mud thanks to their design and usually orient themselves into digging position on their own. They're among the most common anchors found on recreational boats.
-- **Fluke-style four-armed anchors (grapnel-type):** A classic anchor with several arms that grips well in rocky or weedy ground, because one point always faces upward and can hook in. On smooth sand or mud, however, it often holds less reliably than a modern plow or spade anchor.
+- **Fluke-style four-armed anchors (grapnel-type):** A classic anchor with several arms that grips well in rocky or weedy ground, because at least one arm always points downward and can hook in. On smooth sand or mud, however, it often holds less reliably than a modern plow or spade anchor.
 - **Fisherman's anchor (stock anchor):** The classic anchor with a stock, a crossbar near the shank. It holds well in many types of seabed but needs more space to stow and handle than folding models.
 
 Which anchor works best depends heavily on the **seabed** at the chosen spot. A look at the nautical chart's bottom composition (sand, mud, rock, weed) helps you choose an anchorage and gives you a clue about which anchor type is most likely to hold securely there.

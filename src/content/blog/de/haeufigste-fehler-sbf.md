@@ -3,7 +3,7 @@ title: "Die häufigsten Fehler bei der SBF-Prüfung – und wie du sie vermeides
 seoTitle: "Häufigste Fehler in der SBF-Prüfung"
 description: "Diese konkreten Fehler machen die meisten SBF-Kandidaten beim Bootsführerschein – in Theorie, Praxis und Vorbereitung. So vermeidest du sie."
 date: 2026-05-12
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de

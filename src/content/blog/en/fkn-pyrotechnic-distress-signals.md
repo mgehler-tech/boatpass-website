@@ -3,7 +3,7 @@ title: "Flares Explained: The FKN Certificate for Distress Signals"
 seoTitle: "FKN Certificate: Pyrotechnic Flares Explained"
 description: "FKN competence certificate, categories P1 and P2, storage and expiry dates: everything you need to know about pyrotechnic distress signals on board."
 date: 2026-07-09
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Safety"]
 readingTime: 9
 lang: en
@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "fkn-pyrotechnik-seenotsignalmittel"
 faq:
   - question: "What is the FKN competence certificate?"
-    answer: "The Fachkundenachweis (FKN) is a permit under German explosives law (1. SprengV). It entitles you to acquire, possess, transport and, in an emergency, use certain pyrotechnic distress signals. The FKN is not part of the Sportbootführerschein, but it's often offered alongside SBF training."
+    answer: "The Fachkundenachweis (FKN) proves the instruction required by section 1(2) of the 1. SprengV. As the holder of an official recreational boating licence, you are then exempt from the permit requirement under German explosives law. It entitles you to acquire, possess, transport and, in an emergency, use certain pyrotechnic distress signals. The FKN is not part of the Sportbootführerschein, but it's often offered alongside SBF training."
   - question: "Which distress signals require the FKN?"
     answer: "The more powerful category P2 devices, above all the red parachute signal rocket. The red hand flare and smaller category P1 smoke signals, by contrast, can be bought from age 18 without any certificate. Rule of thumb: close range without a certificate (P1), longer range only with the FKN (P2)."
   - question: "Does the FKN need to be renewed regularly?"
@@ -25,7 +25,7 @@ howTo:
     - name: "Mind the wind direction"
       text: "Ignite the device to leeward, with the wind carrying sparks or smoke away from your own body and boat."
     - name: "Keep it pointed away from your body"
-      text: "Hold your arm and the device away from your body and face, down or to the side as instructed on the packaging."
+      text: "Hold your arm and the device out to leeward, away from your body and face, as instructed on the packaging."
     - name: "Dispose of it safely after use"
       text: "Let the burnt-out casing cool down, then dispose of it properly instead of throwing it in household waste."
 ---
@@ -36,7 +36,7 @@ If you're boating in Germany, this German requirement (Sprengstoffrecht, the exp
 
 ## What is the FKN?
 
-The Fachkundenachweis, or FKN for short, is a permit under German explosives law. It is set out in the **First Ordinance to the German Explosives Act (1. SprengV)**. Holding the FKN entitles you to acquire, possess, transport and, in an emergency, use certain pyrotechnic distress signals. Without this certificate, access to the more powerful signal devices is restricted, and acquiring or carrying them without it is an offense.
+The Fachkundenachweis, or FKN for short, is not a permit itself but the proof needed for an **exemption** from the permit requirement. The exemption is set out in the **First Ordinance to the German Explosives Act (1. SprengV, section 1(2))** and applies to holders of an official recreational boating licence who can prove that they have received instruction. Holding the FKN entitles you to acquire, possess, transport and, in an emergency, use certain pyrotechnic distress signals. Without this certificate, access to the more powerful signal devices is restricted, and acquiring or carrying them without it is an offense.
 
 The FKN is **not part of** the recreational boating licence (SBF). It is, however, frequently offered alongside SBF training, since the two subjects overlap closely and many boating schools and water sports clubs run the courses in parallel. If you're already working on your SBF, taking the FKN at the same time saves you from having to catch up on it separately later.
 
@@ -46,7 +46,7 @@ Pyrotechnic distress signals fall into two categories. This classification deter
 
 ### Category P1: no permit required
 
-Category P1 includes, among others, the **red hand flare** and certain smaller smoke signals. These devices can be bought and carried on board from **age 18 without any special certificate**. The red hand flare marks your position at close range, for example once a rescue vessel is already in sight, and is ignited with a short delay and held overhead on the leeward side.
+Category P1 includes, among others, the **red hand flare** and certain smaller smoke signals. These devices can be bought and carried on board from **age 18 without any special certificate**. The red hand flare marks your position at close range, for example once a rescue vessel is already in sight, ignites with a short delay and is held to leeward in such a way that the burning material hits neither your hand and eyes nor the boat (official FKN question 6).
 
 ### Category P2: FKN required
 
@@ -58,9 +58,9 @@ As a simple rule of thumb: **close range and lower hazard class without a certif
 
 In short: if you only carry red hand flares and the approved smaller smoke signals from category P1, you don't need the FKN at all. But as soon as a red parachute signal rocket is going aboard, whether on your own boat or a charter boat, the FKN is a prerequisite for legally possessing it. This matters especially for skippers heading into coastal waters or on longer passages, where the rocket's greater range can make the difference in a genuine emergency.
 
-## FKN vs. the more extensive Sachkundenachweis (SKN)
+## FKN and Sachkundenachweis (SKN): the difference
 
-Alongside the FKN there is also the broader **Sachkundenachweis (SKN)** for distress signals. The SKN includes everything the FKN covers but goes further in scope and depth, and is mainly relevant for commercial shipping or larger vessels. For most recreational boaters using the usual category P2 devices on their own or a chartered boat, the FKN is entirely sufficient.
+Alongside the FKN there is also the **Sachkundenachweis (SKN)**. It belongs to weapons law and is the proof required for a **calibre 4 (26.5 mm) signal pistol**: anyone who wants to own such a signal pistol permanently needs a firearms possession card (Waffenbesitzkarte) in addition to the certificate. For most recreational boaters using the usual category P2 devices on their own or a chartered boat, the FKN is entirely sufficient.
 
 ## How to obtain the FKN
 
@@ -86,7 +86,7 @@ The best preparation is of little use if you're unsure how to handle a device wh
 
 - **Read the instructions in advance**, not for the first time in an emergency. Every device comes with brief usage instructions that are hard to study calmly once you're under real stress.
 - **Mind the wind direction** and always ignite the device to leeward, with the wind carrying sparks or smoke away from your own body and boat.
-- **Keep your arm and the device pointed away from your body and face**, held down or to the side as instructed on the packaging when you ignite it.
+- **Keep your arm and the device pointed away from your body and face**, held out to leeward while igniting and burning, as instructed on the packaging.
 - **Dispose of it safely after use**, or let it cool down first, since burnt-out casings can still be hot.
 
 The practical part of the FKN exam trains exactly these movements under supervision, so you're not handling a signal device for the very first time in a real emergency.
