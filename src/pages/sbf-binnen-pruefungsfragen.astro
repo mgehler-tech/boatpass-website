@@ -5,6 +5,7 @@ import PageLayout from '../components/page/PageLayout.astro';
 import PageStage from '../components/page/PageStage.astro';
 import PageFacts from '../components/page/PageFacts.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
+import { practiceUrl } from '../data/catalog';
 import CatalogHubTopics from '../components/catalog/CatalogHubTopics.astro';
 import Icon from '../components/Icon.astro';
 import type { IconName } from '../icons';
@@ -66,9 +67,13 @@ const faqSchema = {
     lang="de"
     eyebrow="SBF Binnen Prüfungsfragen"
     lede="Alle 300 amtlichen ELWIS-Fragen, nach Themen sortiert und mit richtiger Antwort. Lern mit echter Prüfungssimulation und gezieltem Fehlertraining – und geh sicher in die SBF-Binnen-Theorieprüfung."
-    cta
+    stageFrom="desktop"
   >
-    SBF Binnen Fragen –<br />offiziellen Katalog üben
+    SBF Binnen Fragen<br />mit Lösung üben
+    <Fragment slot="actions">
+      <a class="h-btn h-btn--plain" href="#themen">Fragen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a class="h-btn2" href={practiceUrl('binnen', 'de')}>Fragebogen starten</a>
+    </Fragment>
     <PageStage slot="media" lang="de" photo="binnen" screen="binnen" />
   </PageHead>
 
@@ -85,6 +90,9 @@ const faqSchema = {
         { k: 'Spezifische Fragen', v: '23, mind. 18 richtig' },
       ]}
     />
+
+    <!-- Üben zuerst: alle Themen und der Fragebogen direkt unter dem Kopf -->
+    <CatalogHubTopics lang="de" catalog="binnen" />
 
     <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
     <section class="pg-section">
@@ -110,8 +118,6 @@ const faqSchema = {
       </p>
     </section>
 
-    <!-- Alle Fragen nach Themen (Prüfungsfragen-Hubs) -->
-    <CatalogHubTopics lang="de" catalog="binnen" />
 
     <!-- Aufbau der Prüfung -->
     <section class="pg-section">

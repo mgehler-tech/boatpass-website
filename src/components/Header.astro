@@ -479,6 +479,10 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
   }
+  /* Flache Bildschirme (Handy quer, 400 % Zoom): Die Kopfzeile scrollt mit weg. */
+  @media (max-height: 480px) {
+    .site-header { position: absolute; }
+  }
   .site-header-bar {
     display: flex;
     align-items: center;

@@ -131,10 +131,10 @@ const itemListSchema = {
   <PageHead lang={lang} eyebrow={badge} lede={heroIntro}>{h1}</PageHead>
 
   <PageLayout variant="wide">
-    <!-- Direktantwort: zitierfähig für Suchmaschinen und KI-Übersichten -->
-    <section class="pg-answer">
-      <p class="pg-answer-label">{t.answerLabel}</p>
-      <p class="pg-answer-text">{answer}</p>
+    <!-- Der Vergleich kommt zuerst: Dafür ist die Seite da. -->
+    <section class="pg-section">
+      <h2 class="pg-h2">{t.comparison}</h2>
+      <AppComparisonTable apps={apps} lang={lang} caption={tableCaption} />
     </section>
 
     <section class="pg-section pg-picks">
@@ -146,9 +146,10 @@ const itemListSchema = {
       </dl>
     </section>
 
-    <section class="pg-section">
-      <h2 class="pg-h2">{t.comparison}</h2>
-      <AppComparisonTable apps={apps} lang={lang} caption={tableCaption} />
+    <!-- Direktantwort: zitierfähig für Suchmaschinen und KI-Übersichten -->
+    <section class="pg-answer">
+      <p class="pg-answer-label">{t.answerLabel}</p>
+      <p class="pg-answer-text">{answer}</p>
     </section>
 
     <slot name="after-table" />
@@ -179,14 +180,6 @@ const itemListSchema = {
         </div>
       </div>
       <p class="pg-note pg-note--after"><strong>{t.transparency}:</strong> {t.transparencyText}</p>
-    </section>
-
-    <section class="pg-cta">
-      <div class="pg-cta-text">
-        <h2 class="pg-h2">{t.ctaTitle}</h2>
-        <p class="pg-p">{t.ctaText}</p>
-      </div>
-      <StoreBadges lang={lang} id="app-landing-cta" position="app-landing-cta" height={48} />
     </section>
 
     <section class="pg-section">

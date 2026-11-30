@@ -5,6 +5,7 @@ import PageLayout from '../components/page/PageLayout.astro';
 import PageStage from '../components/page/PageStage.astro';
 import PageFacts from '../components/page/PageFacts.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
+import { practiceUrl } from '../data/catalog';
 import CatalogHubTopics from '../components/catalog/CatalogHubTopics.astro';
 import Icon from '../components/Icon.astro';
 import type { IconName } from '../icons';
@@ -66,9 +67,13 @@ const faqSchema = {
     lang="de"
     eyebrow="SBF See Prüfungsfragen"
     lede="Der komplette amtliche ELWIS-Katalog See – plus die Navigationsaufgabe mit realem Navigationsteil. Übe alle 39 Prüfungsfragen unter echten Bedingungen."
-    cta
+    stageFrom="desktop"
   >
-    SBF See Fragen –<br />inklusive Navigation üben
+    SBF See Fragen üben,<br />mit Navigation
+    <Fragment slot="actions">
+      <a class="h-btn h-btn--plain" href="#themen">Fragen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a class="h-btn2" href={practiceUrl('see', 'de')}>Fragebogen starten</a>
+    </Fragment>
     <PageStage slot="media" lang="de" photo="see" screen="see" />
   </PageHead>
 
@@ -86,6 +91,9 @@ const faqSchema = {
         { k: 'Navigationsaufgabe', v: '9 Fragen, mind. 7 richtig' },
       ]}
     />
+
+    <!-- Üben zuerst: alle Themen und der Fragebogen direkt unter dem Kopf -->
+    <CatalogHubTopics lang="de" catalog="see" />
 
     <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
     <section class="pg-section">
@@ -111,8 +119,6 @@ const faqSchema = {
       </p>
     </section>
 
-    <!-- Alle Fragen nach Themen (Prüfungsfragen-Hubs) -->
-    <CatalogHubTopics lang="de" catalog="see" />
 
     <!-- Aufbau der Prüfung -->
     <section class="pg-section">

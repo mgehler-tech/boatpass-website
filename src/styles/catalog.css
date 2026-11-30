@@ -515,3 +515,15 @@ fieldset.pt-q .cq-num { display: block; }
 .cq-hub-row > svg { flex-shrink: 0; color: var(--h-blue-ink); }
 .cq-hub-row:hover .pg-row-title { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
 .cq-hub-practice { margin-top: 20px; }
+
+/* Fragenseiten am Handy: erst die Themen, dann die Fakten. */
+@media (max-width: 1023.98px) {
+  .pg-layout--read:has(> .pg-main > :is(#themen, #topics)) { grid-template-areas: 'main' 'aside'; }
+}
+
+/* ── Flache Bildschirme (Handy quer, 400 % Zoom) ─────────────────────────
+   Leisten laufen nicht mit, sonst bleibt für die Frage ein Streifen. */
+@media (max-height: 480px) {
+  .cq-toolbar, .pt-bar { position: static; }
+  html.pt-running .site-header { transform: none; }
+}

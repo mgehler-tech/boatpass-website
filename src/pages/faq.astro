@@ -233,17 +233,20 @@ const breadcrumbSchema = {
       </div>
     </nav>
 
+
+
     <div class="pg-search h-js-only">
       <label class="sr-only" for="faq-q">Häufige Fragen durchsuchen</label>
       <Icon name="search" size={20} strokeWidth={2} />
-      <input type="search" id="faq-q" placeholder="Frage suchen, z. B. „Mindestalter“" autocomplete="off" data-faq-search />
+      <input type="search" id="faq-q" placeholder="Frage suchen" autocomplete="off" data-faq-search />
     </div>
+    <p class="pg-search-count" data-faq-count role="status"></p>
     <p class="pg-p pg-search-none" data-faq-none role="status" hidden>Dazu steht hier noch nichts. <a class="pg-inline-link" href="/kontakt/">Schreib mir deine Frage</a></p>
 
     {categories.map((cat, i) => (
       <section id={cat.id} class="pg-section" data-faq-section>
         <h2 class="pg-h2">{cat.title}</h2>
-        <PageFaq items={cat.faqs.map((f) => ({ q: f.q, html: f.a }))} open={i === 0} />
+        <PageFaq items={cat.faqs.map((f) => ({ q: f.q, html: f.a }))} open={i === 0} anchors />
       </section>
     ))}
   </PageLayout>
@@ -251,17 +254,18 @@ const breadcrumbSchema = {
 
 <script>
   // Suche über alle Fragen und Antworten. Ohne Treffer führt der Weg zum Kontakt.
+  import { matches } from '../scripts/search-text';
   const input = document.querySelector<HTMLInputElement>('[data-faq-search]');
   const none = document.querySelector<HTMLElement>('[data-faq-none]');
+  const count = document.querySelector<HTMLElement>('[data-faq-count]');
   const sections = [...document.querySelectorAll<HTMLElement>('[data-faq-section]')];
-  const norm = (t: string) => t.toLowerCase().replace(/\u00AD/g, '');
   input?.addEventListener('input', () => {
-    const q = norm(input.value.trim());
+    const q = input.value;
     let hits = 0;
     for (const s of sections) {
       let inSection = 0;
       for (const d of s.querySelectorAll<HTMLDetailsElement>('details')) {
-        const ok = !q || norm(d.textContent ?? '').includes(q);
+        const ok = matches(d.textContent ?? '', q);
         d.hidden = !ok;
         if (ok) inSection++;
       }
@@ -269,5 +273,13 @@ const breadcrumbSchema = {
       hits += inSection;
     }
     if (none) none.hidden = hits > 0;
+    if (count) count.textContent = q.trim() && hits ? `${hits} Treffer` : '';
   });
+  // Eine verlinkte Antwort (#frage-…) klappt beim Aufruf auf.
+  const openTarget = () => {
+    const el = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+    if (el instanceof HTMLDetailsElement) { el.open = true; el.scrollIntoView({ block: 'center' }); }
+  };
+  openTarget();
+  window.addEventListener('hashchange', openTarget);
 </script>

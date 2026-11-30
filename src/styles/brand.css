@@ -22,6 +22,8 @@
   --h-rule: #0B1530;
   --h-line: rgba(11, 21, 48, 0.13);
   --h-line-2: rgba(11, 21, 48, 0.26);
+  /* Ränder von Feldern und Antworten: mindestens 3:1 (WCAG 1.4.11). */
+  --h-line-field: #717C93;
   --h-blue: #3366FF;
   /* Blau als Schrift: #3366FF erreicht auf dem Papierton nur 4,2:1. */
   --h-blue-ink: #2449D8;
@@ -87,6 +89,7 @@ html.dark {
   --h-rule: #D5DCEA;
   --h-line: rgba(213, 220, 234, 0.13);
   --h-line-2: rgba(213, 220, 234, 0.26);
+  --h-line-field: #6F7C99;
   --h-blue: #5B8CFF;
   --h-blue-ink: #86A8FF;
   --h-blue-wash: rgba(91, 140, 255, 0.12);

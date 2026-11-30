@@ -46,8 +46,9 @@ const stores = (app: LearningApp) => [
 const platforms = (app: LearningApp) => [app.playUrl && 'Android', app.appStoreUrl && 'iOS'].filter(Boolean).join(' · ') || t.unknown;
 ---
 
-<table class="cmp" data-cmp>
-  <caption>{caption}</caption>
+<p class="cmp-caption" id="cmp-caption">{caption}</p>
+<div class="cmp-frame">
+<table class="cmp" data-cmp aria-labelledby="cmp-caption">
   <thead>
     <tr>
       <th scope="col">{t.app}</th>
@@ -89,13 +90,14 @@ const platforms = (app: LearningApp) => [app.playUrl && 'Android', app.appStoreU
           <p class="cmp-links">
             {app.playUrl && <a href={app.playUrl} data-store="play" target="_blank" rel="noopener noreferrer">{t.play}<span class="sr-only"> {t.newTab}</span></a>}
             {app.appStoreUrl && <a href={app.appStoreUrl} data-store="ios" target="_blank" rel="noopener noreferrer">{t.ios}<span class="sr-only"> {t.newTab}</span></a>}
-            {app.website && <a href={app.website} target="_blank" rel="noopener noreferrer">{t.web}<span class="sr-only"> {t.newTab}</span></a>}
+            {app.website && <a href={app.isOwn && !de ? `${app.website.replace(/\/$/, '')}/en/` : app.website} target="_blank" rel="noopener noreferrer">{t.web}<span class="sr-only"> {t.newTab}</span></a>}
           </p>
         </td>
       </tr>
     </tbody>
   ))}
 </table>
+</div>
 <p class="pg-note pg-note--after">{t.asOf}</p>
 
 <script>
@@ -113,8 +115,9 @@ const platforms = (app: LearningApp) => [app.playUrl && 'Android', app.appStoreU
 </script>
 
 <style is:global>
-  .cmp { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); overflow: hidden; }
-  .cmp caption { caption-side: top; padding: 0 0 14px; text-align: left; font-size: var(--h-t3); line-height: 1.5; color: var(--h-muted); }
+  .cmp-frame { border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); overflow: hidden; }
+  .cmp { width: 100%; border-collapse: separate; border-spacing: 0; }
+  .cmp-caption { margin: 0 0 14px; font-size: var(--h-t3); line-height: 1.5; color: var(--h-muted); }
   .cmp thead th { padding: 14px 24px 12px; text-align: left; font: 500 var(--h-t2)/1.3 var(--h-sans); color: var(--h-muted); }
   .cmp-row > * { padding: 16px 24px; border-top: 1px solid var(--h-line); text-align: left; vertical-align: middle; font-size: var(--h-t3); line-height: 1.45; color: var(--h-text); }
   .cmp-row th { font-weight: 400; width: 26%; }
@@ -142,9 +145,9 @@ const platforms = (app: LearningApp) => [app.playUrl && 'Android', app.appStoreU
   .cmp-links a { display: inline-flex; align-items: center; min-height: 44px; font: 600 var(--h-t3)/1.3 var(--h-sans); color: var(--h-blue-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
   .cmp-app--own > tr > * { background: var(--h-blue-wash); }
   .cmp-app--own .cmp-vendor { font-weight: 600; color: var(--h-blue-ink); }
-  @media (max-width: 759.98px) {
-    .cmp, .cmp tbody, .cmp caption { display: block; }
-    .cmp { border: 0; border-radius: 0; background: none; overflow: visible; }
+  @media (max-width: 879.98px) {
+    .cmp, .cmp tbody { display: block; }
+    .cmp-frame { border: 0; border-radius: 0; background: none; overflow: visible; }
     .cmp thead { display: none; }
     .cmp tbody { overflow: hidden; border: 1px solid var(--h-line); border-bottom-width: 0; background: var(--h-card); }
     .cmp tbody:first-of-type { border-radius: var(--h-r) var(--h-r) 0 0; }
