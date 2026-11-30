@@ -45,6 +45,8 @@ const guideLinks: FooterLink[] = [
   { href: de ? '/sbf-pruefung-ablauf/' : '/en/sbf-exam/', label: de ? 'Prüfung & Ablauf' : 'Exam & Process' },
   { href: de ? '/sbf-binnen-pruefungsfragen/' : '/en/sbf-inland-exam-questions/', label: de ? 'Prüfungsfragen Binnen' : 'Inland Exam Questions' },
   { href: de ? '/sbf-see-pruefungsfragen/' : '/en/sbf-coastal-exam-questions/', label: de ? 'Prüfungsfragen See' : 'Coastal Exam Questions' },
+  { href: de ? '/sbf-binnen-pruefungsfragen/fragebogen/' : '/en/sbf-inland-exam-questions/practice-test/', label: de ? 'Fragebogen Binnen' : 'Inland Practice Test' },
+  { href: de ? '/sbf-see-pruefungsfragen/fragebogen/' : '/en/sbf-coastal-exam-questions/practice-test/', label: de ? 'Fragebogen See' : 'Coastal Practice Test' },
   { href: de ? '/sbf-see-navigationsaufgaben/' : '/en/sbf-coastal-navigation-tasks/', label: de ? 'Navigationsaufgaben See' : 'Coastal Navigation Tasks' },
   { href: de ? '/sbf-app/' : '/en/sbf-app/', label: de ? 'SBF-Apps im Vergleich' : 'Apps Compared' },
   { href: de ? '/sbf-app-kostenlos/' : '/en/sbf-app-free/', label: de ? 'Kostenlose SBF-Apps' : 'Free SBF Apps' },
@@ -67,8 +69,8 @@ const legalLinks: FooterLink[] = [
 
 const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
   { heading: de ? 'Lizenzen' : 'Licences', links: licenseLinks },
-  // Ratgeber ist auf dem Handy über Menü und Startseite erreichbar; dort
-  // bleibt die Spalte ausgeblendet, damit der Footer nicht zur Linkwand wird.
+  // Auf dem Handy steht die Ratgeber-Spalte unter den beiden anderen und
+  // läuft zweispaltig (Audit 2, U12).
   { heading: de ? 'Ratgeber' : 'Guides', links: guideLinks, guides: true },
   { heading: 'BoatPass', links: aboutLinks },
 ];
@@ -94,6 +96,7 @@ const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
                 <a
                   href={link.href}
                   data-store={link.store}
+                  data-cta-position={link.store ? 'footer-link' : undefined}
                   target={link.external ? '_blank' : undefined}
                   rel={link.external ? 'noopener noreferrer' : undefined}
                 >{link.label}</a>
@@ -172,7 +175,8 @@ const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
     .footer-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
   }
   @media (max-width: 639px) {
-    .footer-col--guides { display: none; }
+    .footer-col--guides { grid-column: 1 / -1; order: 1; }
+    .footer-col--guides .footer-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 20px; }
   }
   .footer-col-title { margin: 0 0 6px; font: 600 var(--h-t2)/1.4 var(--h-sans); color: var(--h-ink); }
   .footer-links { margin: 0; padding: 0; list-style: none; }

@@ -110,6 +110,8 @@ const guidesGroups: MegaGroup[] = [
   {
     title: t.nav.readGroup,
     items: [
+      { href: de ? '/sbf-binnen-pruefungsfragen/fragebogen/' : '/en/sbf-inland-exam-questions/practice-test/', label: de ? 'Fragebogen Binnen' : 'Inland practice test', desc: de ? 'Online mit Auswertung' : 'Online, with results' },
+      { href: de ? '/sbf-see-pruefungsfragen/fragebogen/' : '/en/sbf-coastal-exam-questions/practice-test/', label: de ? 'Fragebogen See' : 'Coastal practice test', desc: de ? 'Online mit Auswertung' : 'Online, with results' },
       { href: getLocalizedPath(lang, '/blog/'), label: t.nav.blog, desc: de ? 'Artikel rund ums Bootfahren' : 'Articles on boating' },
       { href: getLocalizedPath(lang, '/faq/'), label: t.nav.faq, desc: de ? 'Kurze Antworten' : 'Short answers' },
       { href: de ? '/sbf-app/' : '/en/sbf-app/', label: de ? 'Apps im Vergleich' : 'Apps compared', desc: de ? 'Zehn Apps nebeneinander' : 'Ten apps side by side' },
@@ -156,10 +158,16 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
 
       <!-- Führerscheine / Licences -->
       <div class="nav-dropdown">
-        <a id="licenses-trigger" href={de ? '/fuehrerscheine/' : '/en/licenses/'} class:list={['nav-link nav-dropdown-trigger', section === 'licences' && 'is-current']} aria-current={section === 'licences' ? 'true' : undefined} aria-haspopup="true" aria-expanded="false">
-          {de ? 'Führerscheine' : 'Licences'}
-          <svg class="nav-caret" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
+        <!-- Link und Menüknopf getrennt (Audit 3, X9): Der Link führt zur Übersicht,
+             der Pfeil öffnet das Menü. So kommt man auch per Touch hinein. -->
+        <div class="nav-split">
+          <a id="licenses-trigger" href={de ? '/fuehrerscheine/' : '/en/licenses/'} class:list={['nav-link nav-dropdown-trigger', section === 'licences' && 'is-current']} aria-current={section === 'licences' ? 'true' : undefined}>
+            {de ? 'Führerscheine' : 'Licences'}
+          </a>
+          <button id="licenses-toggle" type="button" class="nav-toggle" aria-expanded="false" aria-controls="licenses-menu" aria-label={de ? 'Menü Führerscheine' : 'Licences menu'}>
+            <svg class="nav-caret" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
         <div id="licenses-menu" class="nav-mega nav-mega--licenses">
           <div class="nav-mega-cols">
             {licensesGroups.map(group => (
@@ -189,7 +197,7 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
 
       <!-- Ratgeber / Guides -->
       <div class="nav-dropdown">
-        <button id="guides-trigger" type="button" class:list={['nav-link nav-dropdown-trigger', section === 'guides' && 'is-current']} aria-current={section === 'guides' ? 'true' : undefined} aria-haspopup="true" aria-expanded="false">
+        <button id="guides-trigger" type="button" class:list={['nav-link nav-dropdown-trigger', section === 'guides' && 'is-current']} aria-current={section === 'guides' ? 'true' : undefined} aria-expanded="false" aria-controls="guides-menu">
           {de ? 'Ratgeber' : 'Guides'}
           <svg class="nav-caret" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
@@ -259,6 +267,7 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
         <div id="mobile-acc-body" class="mobile-accordion-body">
           <div class="mobile-subnav">
             <a href={promo.href} class="mobile-nav-sublink mobile-nav-sublink--cta">{de ? 'Welcher Schein?' : 'Which licence?'}</a>
+            <a href={de ? '/fuehrerscheine/' : '/en/licenses/'} class="mobile-nav-sublink" aria-current={current(de ? '/fuehrerscheine/' : '/en/licenses/')}>{de ? 'Alle Scheine im Überblick' : 'All licences at a glance'}</a>
             <div class="mobile-divider"></div>
             {licensesGroups.map((group, i) => (
               <>
@@ -299,6 +308,8 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
           </div>
         </div>
       </div>
+
+      <a href={de ? '/kontakt/' : '/en/contact/'} class="mobile-nav-link" aria-current={current(de ? '/kontakt/' : '/en/contact/')}>{t.nav.contact}</a>
 
       <div class="mobile-menu-footer">
         <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" class="mobile-cta-btn h-btn h-btn--sm" data-cta-position="header">
@@ -370,6 +381,14 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
     btn?.focus();
   }
 
+  // iPad gedreht (Audit 3, J2): Ab 1024 px gibt es kein mobiles Menü mehr. Offen
+  // bliebe die Seite abgedunkelt und gesperrt, ohne sichtbaren Schließknopf.
+  window.matchMedia('(min-width: 1024px)').addEventListener?.('change', (e) => {
+    if (!e.matches || !menu?.classList.contains('open')) return;
+    closeMenu();
+    (document.querySelector('.logo-link') as HTMLElement | null)?.focus({ preventScroll: true });
+  });
+
   btn?.addEventListener('click', () => {
     menu?.classList.contains('open') ? closeMenu() : openMenu();
   });
@@ -423,7 +442,7 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
       const next = (e as FocusEvent).relatedTarget as Node | null;
       if (container.contains(next)) return;
       trigger.setAttribute('aria-expanded', 'false');
-      container.classList.remove('is-dismissed');
+      container.classList.remove('is-dismissed', 'is-open');
     });
 
     // Escape schließt das per Hover oder Fokus geöffnete Megamenü (WCAG 1.4.13:
@@ -432,20 +451,27 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
     // Lag der Fokus im Menü, springt er zurück auf den Auslöser.
     document.addEventListener('keydown', (e: KeyboardEvent) => {
       if (e.key !== 'Escape' || container.classList.contains('is-dismissed')) return;
-      if (!container.matches(':hover, :focus-within')) return;
+      if (!container.matches(':hover, :focus-within, .is-open')) return;
       if (container.contains(document.activeElement)) trigger.focus();
       container.classList.add('is-dismissed');
+      container.classList.remove('is-open');
       trigger.setAttribute('aria-expanded', 'false');
     });
     // Wieder öffnen: Maus verlässt das Dropdown oder der Auslöser wird erneut betätigt.
     container.addEventListener('mouseleave', () => container.classList.remove('is-dismissed'));
     trigger.addEventListener('click', () => {
-      if (!container.classList.contains('is-dismissed')) return;
-      container.classList.remove('is-dismissed');
-      trigger.setAttribute('aria-expanded', 'true');
+      // Touch (iPad Safari fokussiert Knöpfe beim Tippen nicht): Der Knopf schaltet selbst.
+      const open = container.classList.toggle('is-open');
+      if (open) container.classList.remove('is-dismissed');
+      trigger.setAttribute('aria-expanded', String(open || container.matches(':focus-within')));
+    });
+    document.addEventListener('pointerdown', (e: PointerEvent) => {
+      if (container.contains(e.target as Node) || !container.classList.contains('is-open')) return;
+      container.classList.remove('is-open');
+      trigger.setAttribute('aria-expanded', 'false');
     });
   }
-  wireDropdown('licenses-trigger');
+  wireDropdown('licenses-toggle');
   wireDropdown('guides-trigger');
 </script>
 
@@ -529,6 +555,21 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
   /* Standort: Der Bereich der aktuellen Seite trägt einen Strich unter dem Wort. */
   .nav-link.is-current { color: var(--h-ink); font-weight: 600; box-shadow: inset 0 -2px 0 var(--h-blue); }
   .nav-mega-item[aria-current] .nav-mega-label, .mobile-nav-sublink[aria-current] { color: var(--h-blue-ink); }
+  .nav-split { display: flex; align-items: center; gap: 1px; }
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 44px;
+    margin-right: -8px;
+    padding: 0;
+    border: 0;
+    border-radius: var(--h-r-sm);
+    background: none;
+    color: var(--h-text);
+    cursor: pointer;
+  }
   .nav-caret { opacity: 0.6; transition: transform 0.3s var(--h-ease); }
   .nav-dropdown:hover .nav-caret,
   .nav-dropdown:focus-within .nav-caret { transform: rotate(180deg); }
@@ -565,6 +606,7 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
 
   .logo-link:focus-visible,
   .nav-link:focus-visible,
+  .nav-toggle:focus-visible,
   .site-burger:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
 
   /* Unter 1024 px: Hell|Dunkel sitzt im mobilen Menü, die Leiste trägt
@@ -636,7 +678,8 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
   /* Unsichtbare Brücke über die Lücke, damit der Hover nicht abreißt */
   .nav-mega::before { content: ''; position: absolute; top: -12px; left: 0; right: 0; height: 12px; }
   .nav-dropdown:hover .nav-mega,
-  .nav-dropdown:focus-within .nav-mega {
+  .nav-dropdown:focus-within .nav-mega,
+  .nav-dropdown.is-open .nav-mega {
     opacity: 1;
     visibility: visible;
     transform: translateX(-50%) translateY(0);
@@ -790,6 +833,9 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
   }
   .mobile-subnav { display: flex; flex-direction: column; gap: 1px; overflow: hidden; padding: 2px 0 8px; }
   .accordion-open .mobile-accordion-body { grid-template-rows: 1fr; }
+  /* Zugeklappt nicht per Tab erreichbar (Audit 2, Z2; WCAG 2.4.7). */
+  .mobile-subnav { visibility: hidden; transition: visibility 0.3s; }
+  .accordion-open .mobile-subnav { visibility: visible; }
   .accordion-open .accordion-chevron { transform: rotate(180deg); border-color: var(--h-blue); }
 
   .mobile-nav-sublink {

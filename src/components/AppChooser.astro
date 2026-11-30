@@ -25,12 +25,14 @@ const de = lang === 'de';
 const i18n = useTranslations(lang);
 const p = i18n.pricing;
 const selfUrl = `https://boatpass.de${smartAppPath(lang)}`;
-const qrSvg = await QRCode.toString(selfUrl, {
+// Je ein QR-Code ohne und mit Paket; ?ref=… macht Scans vom Desktop messbar.
+const qrFor = (query: string) => QRCode.toString(`${selfUrl}?${query}`, {
   type: 'svg',
   margin: 0,
   errorCorrectionLevel: 'M',
   color: { dark: '#1A1F36', light: '#FFFFFF' },
 });
+const [qrSvg, qrSbf, qrFunk] = await Promise.all([qrFor('ref=qr_desktop'), qrFor('ref=qr_desktop&paket=sbf'), qrFor('ref=qr_desktop&paket=funk')]);
 
 const sum = (...counts: string[]) => counts.reduce((n, c) => n + Number(c), 0);
 const minSaving = (bundle: ProductKey, parts: ProductKey[]) =>
@@ -66,6 +68,8 @@ const t = de
       redirecting: 'Du wirst zum Store weitergeleitet …',
       devices: 'iPhone und iPad ab iOS 16, Android ab Version 8.0. Ein Kauf bei Google Play schaltet nichts auf dem iPhone frei und umgekehrt.',
       back: 'Zurück zur Startseite',
+      backPrices: 'Zurück zu den Preisen',
+      notRedirected: 'Nicht weitergeleitet?', notRedirectedLink: 'Hier entlang',
     }
   : {
       h1: 'Get BoatPass on your phone',
@@ -80,6 +84,8 @@ const t = de
       redirecting: 'Taking you to the store …',
       devices: 'iPhone and iPad with iOS 16 or later, Android 8.0 or later. A purchase on Google Play does not unlock anything on iPhone and vice versa.',
       back: 'Back to the homepage',
+      backPrices: 'Back to pricing',
+      notRedirected: 'Not redirected?', notRedirectedLink: 'Choose your store',
     };
 ---
 
@@ -96,7 +102,8 @@ const t = de
           <p class="pg-lede">{x.lede}</p>
         </div>
       ))}
-      <p class="ac-redirect" id="ac-redirect" hidden>{t.redirecting}</p>
+      <p class="ac-redirect" id="ac-redirect" role="status" hidden>{t.redirecting}</p>
+      <p class="ac-redirect" id="ac-manual" hidden>{t.notRedirected} <a class="pg-inline-link" href="#ac-badge">{t.notRedirectedLink}</a></p>
 
       <ol class="pg-steps ac-steps">
         <li><span><strong>{t.load[0]}</strong>{t.load[1]}</span></li>
@@ -109,11 +116,15 @@ const t = de
 
       <StoreBadges lang={lang} height={52} eager id="ac-badge" position="app-chooser" />
       <p class="pg-note ac-devices">{t.devices}</p>
-      <a class="ac-back" href={de ? '/' : '/en/'}>{t.back}</a>
+      <a class="ac-back" href={de ? '/' : '/en/'} data-ac="">{t.back}</a>
+      <a class="ac-back" href={de ? '/#pricing' : '/en/#pricing'} data-ac="sbf" hidden>{t.backPrices}</a>
+      <a class="ac-back" href={de ? '/#pricing' : '/en/#pricing'} data-ac="funk" hidden>{t.backPrices}</a>
     </div>
 
     <div class="ac-qr">
-      <div class="ac-qr-code" set:html={qrSvg} role="img" aria-label={`QR-Code: ${selfUrl}`} />
+      <div class="ac-qr-code" data-ac="" set:html={qrSvg} role="img" aria-label={`QR-Code: ${selfUrl}`} />
+      <div class="ac-qr-code" data-ac="sbf" hidden set:html={qrSbf} role="img" aria-label={`QR-Code: ${selfUrl}, ${pakete[0].name}`} />
+      <div class="ac-qr-code" data-ac="funk" hidden set:html={qrFunk} role="img" aria-label={`QR-Code: ${selfUrl}, ${pakete[1].name}`} />
       <p class="ac-qr-title">{t.qrTitle}</p>
       <p class="ac-qr-text">{t.qrText}</p>
     </div>
@@ -138,7 +149,8 @@ const t = de
       // Auch der Play-Badge der Seite (Desktop, ?stay) trägt den Referrer
       document.querySelectorAll('.ac a[href^="https://play.google.com/"]').forEach(function (a) { a.href = play; });
     }
-    if (/[?&]stay\b/.test(location.search)) return;
+    // Mit Paket bleibt die Seite stehen: Preis und Schritte zuerst, dann der Store.
+    if (paket || /[?&]stay\b/.test(location.search)) return;
     var platform = document.documentElement.getAttribute('data-platform');
     var target = platform === 'ios' ? iosUrl : platform === 'android' ? play : null;
     if (!target) return;
@@ -148,6 +160,7 @@ const t = de
     function go() { if (done) return; done = true; location.replace(target); }
     window.plausible('app_redirect', { props: ref ? { platform: platform, ref: ref } : { platform: platform }, callback: go });
     setTimeout(go, 800);
+    setTimeout(function () { note.hidden = true; document.getElementById('ac-manual').hidden = false; }, 2800);
   })();
 </script>
 

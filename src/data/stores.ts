@@ -16,6 +16,10 @@ export const APP_STORE_URL = `https://apps.apple.com/de/app/boatpass/id${APP_STO
 /** Ohne Länderkürzel leitet Apple auf die Storefront der Besucher:innen weiter. */
 export const APP_STORE_URL_INTL = `https://apps.apple.com/app/boatpass/id${APP_STORE_ID}`;
 
+/** Anbieter-Token für App-Store-Kampagnenlinks (App Store Connect, Analytics, Quellen).
+ *  Leer = Links bleiben ohne Kampagne, nur Google Play bekommt eine Quelle. */
+export const APP_STORE_PROVIDER_TOKEN = '';
+
 export type Lang = 'de' | 'en';
 export type Platform = 'android' | 'ios';
 

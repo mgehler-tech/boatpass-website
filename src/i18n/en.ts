@@ -3,12 +3,12 @@ import { storePrice, minPrice, formatPrice, bundleSaving, PRICES, ALL_PRODUCTS }
 
 export const en: Translations = {
   nav: {
-    blog: 'Blog',
+    blog: 'All articles',
     faq: 'FAQ',
     about: 'About',
     contact: 'Contact',
     getApp: 'Get App',
-    readGroup: 'Read & ask',
+    readGroup: 'Practise & read',
     language: 'Language',
   },
   hero: {

@@ -4,13 +4,13 @@ import { storePrice, minPrice, formatPrice, bundleSaving, PRICES, ALL_PRODUCTS }
 // abweicht, zeigen PlatformPrice.astro bzw. die Preis-Hinweise den passenden Wert).
 export const de = {
   nav: {
-    blog: 'Blog',
+    blog: 'Alle Artikel',
     faq: 'FAQ',
     about: 'Über uns',
     contact: 'Kontakt',
     getApp: 'App laden',
     // Dritte Gruppe im Ratgeber-Menü (Blog, FAQ)
-    readGroup: 'Lesen & Fragen',
+    readGroup: 'Üben & Lesen',
     // aria-label des Sprachlinks im Header; beginnt mit dem sichtbaren Text
     // „EN", damit der zugängliche Name das Label enthält (WCAG 2.5.3).
     language: 'Sprache',
