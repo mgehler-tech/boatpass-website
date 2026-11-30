@@ -194,3 +194,31 @@ test.describe('Inhalt', () => {
     }
   });
 });
+
+test('Store-Links bleiben mit Kampagne gültig, auch der englische App-Store-Link mit ?l=en-GB (K2)', async ({ page }) => {
+  await page.route(/apps\.apple\.com|play\.google\.com/, r => r.abort());
+  // Apple-Kampagnen sind erst mit Anbieter-Token aktiv; der Test setzt einen ein.
+  await page.route(u => u.hostname === 'localhost' && ['/', '/en/'].includes(u.pathname), async r => {
+    const res = await r.fetch();
+    await r.fulfill({ response: res, body: (await res.text()).replace('appleToken = ""', 'appleToken = "123456"') });
+  });
+  for (const path of ['/', '/en/']) {
+    await page.goto(path);
+    for (const store of ['ios', 'play'] as const) {
+      const link = page.locator(`.footer-links a[data-store="${store}"]`);
+      // Der Klick ergänzt die Kampagne; die Navigation selbst wird unterbunden.
+      const href = await link.evaluate((a: HTMLAnchorElement) => {
+        a.addEventListener('click', e => e.preventDefault());
+        a.click();
+        return a.href;
+      });
+      expect(href.split('?').length, href).toBeLessThanOrEqual(2);
+      const url = new URL(href);
+      if (store === 'play') expect(url.searchParams.get('referrer')).toBe(`utm_source=website&utm_medium=${path === '/' ? 'de' : 'en'}&utm_campaign=web_footer_link`);
+      else {
+        expect(url.searchParams.get('pt')).toBe('123456');
+        expect(url.searchParams.get('l')).toBe(path === '/en/' ? 'en-GB' : null);
+      }
+    }
+  }
+});

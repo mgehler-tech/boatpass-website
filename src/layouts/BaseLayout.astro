@@ -133,7 +133,7 @@ const { title, description, lang, ogImage, ogImageWidth, ogImageHeight, type, sh
         if (event === 'play_store_click' && link.href.indexOf('referrer=') === -1) {
           link.href += '&referrer=' + encodeURIComponent('utm_source=website&utm_medium=' + document.documentElement.lang + '&utm_campaign=' + campaign);
         } else if (event === 'app_store_click' && appleToken && link.href.indexOf('ct=') === -1) {
-          link.href += '?pt=' + appleToken + '&ct=' + campaign + '&mt=8';
+          link.href += (link.href.indexOf('?') === -1 ? '?' : '&') + 'pt=' + appleToken + '&ct=' + campaign + '&mt=8';
         }
         window.plausible(event, { props: props });
       });
