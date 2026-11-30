@@ -13,7 +13,7 @@ faq:
   - question: "Was ist ein Verkehrstrennungsgebiet?"
     answer: "Ein Verkehrstrennungsgebiet (VTG) ist eine Art Autobahn auf See: Der Gegenverkehr großer Schiffe wird in getrennte Einbahnen gelenkt, dazwischen liegt eine Trennzone oder Trennlinie. Es ist in der Seekarte eingezeichnet und in KVR Regel 10 geregelt."
   - question: "Wie quere ich ein Verkehrstrennungsgebiet richtig?"
-    answer: "Wenn sich das Queren nicht vermeiden lässt, musst du eine Einbahn mit der Kiellinie im rechten Winkel zur allgemeinen Verkehrsrichtung queren. Das gilt für die Ausrichtung des Boots, unabhängig von Strom oder Versatz, damit du den Bereich möglichst schnell und berechenbar verlässt."
+    answer: "Wenn sich das Queren nicht vermeiden lässt, musst du eine Einbahn möglichst mit der Kiellinie im rechten Winkel zur allgemeinen Verkehrsrichtung queren. Das gilt für die Ausrichtung des Boots, unabhängig von Strom oder Versatz, damit du den Bereich möglichst schnell und berechenbar verlässt."
   - question: "Dürfen kleine Boote in die Einbahn?"
     answer: "Fahrzeuge unter 20 Meter Länge, Segelfahrzeuge und Fischereifahrzeuge dürfen die Küstenverkehrszone nutzen (KVR Regel 10 d), und für kleine Boote ist sie meist die sicherere Wahl. Fahrzeuge unter 20 Meter Länge und Segelfahrzeuge dürfen in der Einbahn die sichere Durchfahrt eines Maschinenfahrzeugs nicht behindern."
   - question: "Was ist die Küstenverkehrszone?"
@@ -50,7 +50,7 @@ Das Verhalten in und an Verkehrstrennungsgebieten regelt **Regel 10 der Kollisio
 
 ## Queren: aber richtig
 
-Am wichtigsten und in der Prüfung am häufigsten gefragt ist das **Queren**. Grundsatz: Ein Verkehrstrennungsgebiet quert man **so wenig wie möglich**. Lässt es sich nicht vermeiden, gilt eine klare Vorgabe: Du querst die Einbahn mit der **Kiellinie im rechten Winkel** zur allgemeinen Verkehrsrichtung.
+Am wichtigsten und in der Prüfung am häufigsten gefragt ist das **Queren**. Grundsatz: Ein Verkehrstrennungsgebiet quert man **so wenig wie möglich**. Lässt es sich nicht vermeiden, gilt eine klare Vorgabe: Du querst die Einbahn möglichst mit der **Kiellinie im rechten Winkel** zur allgemeinen Verkehrsrichtung.
 
 Wichtig ist das Detail: Der rechte Winkel bezieht sich auf die **Ausrichtung des Bootes (Kiellinie)**, nicht auf den Kurs über Grund. Auch wenn Strom oder Wind dich versetzen, hältst du das Boot quer zur Verkehrsrichtung. So bist du für die Berufsschifffahrt **berechenbar**, zeigst deutlich, dass du querst und nicht mitfährst, und verlässt die Gefahrenzone auf dem kürzesten Weg. Quere zügig und mit ausreichender Fahrt, aber warte mit dem Queren, bis eine sichere Lücke im Verkehr da ist.
 
@@ -65,7 +65,7 @@ Beachte: Das Queren im rechten Winkel entbindet dich nicht von den übrigen [Aus
 
 ## Fazit
 
-Verkehrstrennungsgebiete ordnen den Verkehr großer Schiffe und sind für Sportbootfahrer vor allem beim Queren relevant. Die Kernregeln aus **KVR Regel 10**: in Verkehrsrichtung fahren, die Trennzone freihalten, die Küstenverkehrszone nutzen, große Schiffe in der Einbahn nicht behindern und, wenn nötig, mit der **Kiellinie im rechten Winkel** zügig queren. Wer diese Punkte beherrscht und den Verkehr vorausschauend beobachtet, bewegt sich auch in stark befahrenen Revieren sicher.
+Verkehrstrennungsgebiete ordnen den Verkehr großer Schiffe und sind für Sportbootfahrer vor allem beim Queren relevant. Die Kernregeln aus **KVR Regel 10**: in Verkehrsrichtung fahren, die Trennzone freihalten, die Küstenverkehrszone nutzen, große Schiffe in der Einbahn nicht behindern und, wenn nötig, möglichst mit der **Kiellinie im rechten Winkel** zügig queren. Wer diese Punkte beherrscht und den Verkehr vorausschauend beobachtet, bewegt sich auch in stark befahrenen Revieren sicher.
 
 Die **BoatPass-App** hilft dir, KVR Regel 10 und die übrigen Verkehrsregeln auf See sicher zu lernen, mit den offiziellen Prüfungsfragen, realistischem Prüfungsmodus und gezieltem Fehlertraining, damit du in der Prüfung und auf dem Wasser richtig reagierst.
 

@@ -96,7 +96,7 @@ In narrow channels at sea, special rules apply (COLREG rule 9):
 
 - Vessels must keep **as far to the right (starboard) as possible**.
 - Small vessels (under 20 m) and sailing vessels must **not impede** the passage of a vessel that can navigate **only within the channel** (e.g. a large commercial ship).
-- Through-traffic in the channel generally has priority.
+- On German sea waterways, vessels following the fairway additionally have right of way (section 25 SeeSchStrO).
 
 ## How to Approach Exam Questions
 

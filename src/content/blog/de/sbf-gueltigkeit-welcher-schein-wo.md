@@ -110,11 +110,11 @@ Der deutsche SBF mit ICC ist **lebenslang gültig** – keine Verlängerung, kei
 
 Wenn du sowohl auf Küstengewässern als auch auf Binnengewässern fahren willst, brauchst du **beide Scheine**. Ein typisches Szenario: Du charterst im Sommerurlaub auf der Ostsee (SBF See) und fährst am Wochenende auf der Müritz (SBF Binnen).
 
-Die Kombiprüfung spart dabei rund 100 € an Prüfungsgebühren – und die [72 Basisfragen](/sbf-basisfragen/) sind bei beiden Scheinen identisch, also lernst du sie nur einmal.
+Die Kombiprüfung spart dabei 53 bis 100 € an Prüfungsgebühren, je nachdem, welchen Schein du sonst zuerst machen würdest – und die [72 Basisfragen](/sbf-basisfragen/) sind bei beiden Scheinen identisch, also lernst du sie nur einmal.
 
 ## Fazit
 
-Die Grenze zwischen [SBF See](/sbf-see/) und [SBF Binnen](/sbf-binnen/) verläuft an den Flussmündungen – nicht an der Küstenlinie. Wer auf der Elbe bis Hamburg fährt, braucht den SBF See. Im Ausland ist der deutsche SBF mit ICC in gut 20 Staaten formell anerkannt, wird in vielen weiteren akzeptiert und ist lebenslang gültig. Wer flexibel auf allen Gewässern fahren will, sollte die Kombiprüfung in Betracht ziehen.
+Die Grenze zwischen [SBF See](/sbf-see/) und [SBF Binnen](/sbf-binnen/) verläuft nicht an der Küstenlinie, sondern oft weit flussaufwärts. Wer auf der Elbe bis Hamburg fährt, braucht den SBF See. Im Ausland ist der deutsche SBF mit ICC in gut 20 Staaten formell anerkannt, wird in vielen weiteren akzeptiert und ist lebenslang gültig. Wer flexibel auf allen Gewässern fahren will, sollte die Kombiprüfung in Betracht ziehen.
 
 ## Quellen
 

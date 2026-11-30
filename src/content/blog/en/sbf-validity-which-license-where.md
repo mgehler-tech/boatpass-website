@@ -108,11 +108,11 @@ For larger trips further offshore, many charter companies require the [SKS (Spor
 
 If you want to navigate both coastal and inland waters, you need **both licences**. A typical scenario: you charter on the Baltic during your summer holiday (SBF Coastal) and go out on the Müritz at the weekend (SBF Inland).
 
-The combined exam saves around €100 in exam fees – and the [72 basic questions](/en/sbf-basic-questions/) are identical for both licences, so you only learn them once.
+The combined exam saves €53 to €100 in exam fees, depending on which licence you would otherwise take first – and the [72 basic questions](/en/sbf-basic-questions/) are identical for both licences, so you only learn them once.
 
 ## Conclusion
 
-The boundary between [SBF Coastal](/en/sbf-coastal/) and [SBF Inland](/en/sbf-inland/) runs at the river mouths – not along the coastline. Anyone navigating the Elbe up to Hamburg needs the SBF Coastal. Abroad, [the German SBF with ICC is formally recognized in 20-odd states and accepted in many more](/en/blog/sbf-valid-abroad/), and it is valid for life. Anyone who wants to navigate flexibly on all waters should consider the combined exam.
+The boundary between [SBF Coastal](/en/sbf-coastal/) and [SBF Inland](/en/sbf-inland/) does not run along the coastline but often far upriver. Anyone navigating the Elbe up to Hamburg needs the SBF Coastal. Abroad, [the German SBF with ICC is formally recognized in 20-odd states and accepted in many more](/en/blog/sbf-valid-abroad/), and it is valid for life. Anyone who wants to navigate flexibly on all waters should consider the combined exam.
 
 ## Sources
 

@@ -161,11 +161,11 @@ export const en: Translations = {
     cardFeatures: ['Official question catalogue', 'Explanation & mnemonic for every question', 'Exam simulation', 'Learn offline'],
     bundleFeatures: ['Everything from Inland', 'Everything from Coastal', 'incl. 15 navigation tasks', 'Learn offline'],
     popular: 'Popular',
-    bundleInclusive: '720 questions from both catalogues',
+    bundleInclusive: '648 different questions from both catalogues',
     // Mobile redesign SBF: tab switch (inland/coastal) + compact single card + own bundle
     currentCatalog: 'Current catalogue',
     priceNote: 'one-time · no subscription',
-    bundleTagline: 'Both question catalogues incl. all study features',
+    bundleTagline: 'Both question catalogues, shared basic questions counted once',
     detailsLink: 'View details',
     bundleStrike: formatPrice((PRICES.sbfBinnen.android ?? 0) + (PRICES.sbfSee.android ?? 0), 'en'),
     bundleChoose: 'Get the bundle',

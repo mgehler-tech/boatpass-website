@@ -59,7 +59,7 @@ Ein Detail, das in der Praxis häufig übersehen wird: Bei verminderter Sicht mu
 
 ## Verminderte Sicht auf Binnenschifffahrtsstraßen
 
-Auf Binnenschifffahrtsstraßen gelten eigene Vorschriften für die Fahrt bei unsichtigem Wetter. Fahrzeuge dürfen dort grundsätzlich nur mit funktionierendem, für die Binnenschifffahrt zugelassenem **Radar** und passender **Funkausrüstung** weiterfahren. Die meisten Sportboote und Kleinfahrzeuge sind mit dieser Ausrüstung jedoch nicht ausgestattet.
+Auf Binnenschifffahrtsstraßen gelten eigene Vorschriften für die Fahrt bei unsichtigem Wetter. Fahrzeuge dürfen dort grundsätzlich nur mit funktionierendem, für die Binnenschifffahrt zugelassenem **Radar** und passender **Funkausrüstung** weiterfahren. Ausnahmen gelten nur auf einzelnen Wasserstraßen (§ 6.34 BinSchStrO). Die meisten Sportboote und Kleinfahrzeuge sind mit dieser Ausrüstung jedoch nicht ausgestattet.
 
 Für dich als Sportbootfahrer heißt das im Klartext: Kannst du kein Radar nutzen, musst du bei unsichtigem Wetter unverzüglich einen **sicheren Liegeplatz** aufsuchen und dort festmachen oder ankern, statt die Fahrt fortzusetzen. Dabei gilt: Die Geschwindigkeit beim Anlaufen des Liegeplatzes an die Sichtverhältnisse, den übrigen Verkehr und die örtlichen Gegebenheiten anpassen, und beim Stoppen möglichst nicht das Fahrwasser blockieren, damit andere, radargestützt fahrende Fahrzeuge weiterhin sicher passieren können. Wer sein Boot ohnehin regelmäßig auf belebten Binnenwasserstraßen bewegt, kennt dieses Prinzip bereits aus dem Umgang mit der Berufsschifffahrt: lieber frühzeitig und deutlich Platz machen, als auf ein knappes Passieren zu hoffen.
 

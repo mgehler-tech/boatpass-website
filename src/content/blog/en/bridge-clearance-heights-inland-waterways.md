@@ -3,7 +3,7 @@ title: "Bridge Clearance Heights on Inland Waterways – What You Need to Know"
 seoTitle: "Bridge Clearance on Inland Waterways"
 description: "Why bridge clearance depends on the water level, how to read clearance boards correctly, and where to find current data for the SBF Inland exam."
 date: 2026-07-15
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 9
 lang: en
@@ -48,9 +48,9 @@ At bridges with multiple spans, additional signage may indicate which opening is
 
 ## Light signals at movable bridges
 
-Bascule bridges, lift bridges, and other movable structures often regulate passage through light signals, similar to a traffic light: a red light means passage is closed, a green light means you're clear to proceed. Some bridges only open at set times or on request by radio or phone, so you may need to wait until the bridge operator gives you clearance to pass.
+Bascule bridges, lift bridges, and other movable structures often regulate passage through light signals, similar to a traffic light: red lights in any arrangement mean you must not pass, and two green lights side by side mean passage is open (section 6.26 BinSchStrO). There is one exception: if the closed bridge shows two or three red lights side by side with a white light above them, you may pass if the height and the oncoming traffic safely allow it. Some bridges only open at set times or on request by radio or phone, so you may need to wait until the bridge operator gives you clearance to pass.
 
-Always follow whatever signal is shown, and never pass on a red light, even if the bridge looks open enough from where you're sitting. The exact meaning of visual and sound signals on waterways, including signals at bridges and locks, is a fixed part of the route-knowledge material tested in the SBF Inland exam.
+Always follow whatever signal is shown, and never pass on red without this additional white light, even if the bridge looks open enough from where you're sitting. The exact meaning of visual and sound signals on waterways, including signals at bridges and locks, is a fixed part of the material tested in the SBF Inland exam.
 
 ## Know your own boat's height
 
@@ -101,7 +101,7 @@ Knowing these mistakes, and consciously avoiding them, cuts the risk of a bridge
 
 ## Why this matters for the SBF Inland exam
 
-[Signs and signals at bridges and locks](/en/sbf-inland-exam-questions/signboards-bridges-locks/), along with the basic understanding that clearance heights depend on the water level, are part of the route-knowledge material tested in the theory section of the SBF Inland exam. Once you understand the relationship between the current water level, the reference level, and the posted clearance, you'll be able to confidently answer the related questions in the [ELWIS question catalogue](/en/sbf-inland-exam-questions/), and you'll be better prepared for real conditions on the water too.
+[Signs and signals at bridges and locks](/en/sbf-inland-exam-questions/signboards-bridges-locks/) are tested in the theory section of the SBF Inland exam, and the questions are in the [ELWIS question catalogue](/en/sbf-inland-exam-questions/). The catalogue does not ask about the reference level or how to calculate clearance. For real conditions on the water, you should still understand how the current water level, the reference level and the posted clearance relate.
 
 ## Conclusion
 

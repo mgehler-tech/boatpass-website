@@ -3,7 +3,7 @@ title: "German Boating Licence Reform 2026: What's Changing and What Stays the S
 seoTitle: "German Boating Licence Reform 2026"
 description: "Germany's planned reform would replace the Sportbootführerschein with association certificates. What it means and whether your licence stays valid."
 date: 2026-07-25
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 8
 lang: en
@@ -34,7 +34,7 @@ These new documents are called **Verbandsscheine** (association certificates). T
 
 ## Timeline and transition periods
 
-The Federal Ministry of Transport (BMV) originally intended for the new regulation to enter into force at the beginning of the 2026 boating season. That date has since passed: the regulation remains under legal review – among other things over the question of whether a sovereign task like issuing licences can be delegated to private associations without formal authorization (Beleihung). No new binding date has been set as of August 2026; the transition period for the licensing system is currently targeted for around 01.01.2028.
+The Federal Ministry of Transport (BMV) originally intended for the new regulation to enter into force at the beginning of the 2026 boating season. That date has since passed: the regulation remains under legal review – among other things over the question of whether a sovereign task like issuing licences can be delegated to private associations without formal authorization (Beleihung). According to the latest public information (August 2026), no new binding date has been set; the transition period for the licensing system is currently targeted for around 01.01.2028.
 
 In practical terms, right now:
 
@@ -103,4 +103,4 @@ If you are on your way to getting your Sportbootführerschein, stay the course: 
 - [ELWIS – recreational boat licences](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node.html) – current legal situation
 - [Sportbootführerscheinverordnung (SpFV)](https://www.gesetze-im-internet.de/spfv/) – current version
 
-This article reflects the situation as of October 2026. No new regulation had entered into force by then.
+This article reflects the situation as of November 30, 2026. No new regulation had entered into force by then.

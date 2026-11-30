@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     q: 'Wie lange muss ich für den SBF Binnen lernen?',
-    a: 'Bei 20–30 Minuten täglich ist die Theorie meist in 3–5 Wochen sicher beherrschbar. Wer den kompletten Fragenkatalog systematisch durcharbeitet und Fehler gezielt nachübt, ist deutlich schneller prüfungsreif.',
+    a: 'Bei 30–45 Minuten täglich ist die Theorie meist in 3–6 Wochen sicher beherrschbar. Wer den kompletten Fragenkatalog systematisch durcharbeitet und Fehler gezielt nachübt, ist deutlich schneller prüfungsreif.',
   },
   {
     q: 'Gilt der SBF Binnen auch auf Nord- und Ostsee?',
@@ -109,11 +109,11 @@ const courseSchema = {
 const compare = [
   { label: 'Revier', binnen: 'Flüsse, Kanäle & Binnenseen', see: 'Küstengewässer Nord- & Ostsee' },
   { label: 'Pflicht', binnen: 'über 11,03 kW (15 PS)', see: 'über 11,03 kW (15 PS)' },
-  { label: 'Bootslänge', binnen: 'unter Motor max. 20 m', see: 'keine Begrenzung' },
+  { label: 'Bootslänge', binnen: 'unter Motor unter 20 m', see: 'keine Begrenzung' },
   { label: 'Theorieprüfung', binnen: '30 Fragen · 45 Min', see: '30 Fragen + Navigation · 60 Min' },
   { label: 'Navigationsaufgabe', binnen: '–', see: 'ja (Kartenaufgabe)' },
   { label: 'Prüfungsgebühr 2026', binnen: '130,78 €', see: '148,38 €' },
-  { label: 'Mindestalter', binnen: '16 Jahre', see: '16 Jahre' },
+  { label: 'Mindestalter', binnen: '16 Jahre (Segel 14)', see: '16 Jahre' },
 ];
 
 const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
@@ -156,7 +156,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Theorieprüfung', v: '30 Fragen · 45 Min' },
         { k: 'Bestehensgrenze', v: '5 von 7 Basis, 18 von 23 spezifisch' },
         { k: 'Prüfungsgebühr 2026', v: '130,78 €' },
-        { k: 'Mindestalter', v: '16 Jahre' },
+        { k: 'Mindestalter', v: '16 Jahre (Segel 14)' },
       ]}
     />
   </PageHead>
@@ -181,7 +181,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         Der <strong>Sportbootführerschein Binnen (SBF Binnen)</strong> ist die amtliche Fahrerlaubnis für Motorboote auf deutschen Binnenschifffahrtsstraßen – Flüsse, Kanäle und Binnenseen. Er ist Pflicht für Boote mit mehr als <strong>11,03 kW (15 PS) Motorleistung</strong>. Für Elektromotoren gilt bisher eine Grenze von 7,5 kW – eine geplante Reform soll die Schwelle technologieneutral auf einheitlich 11,03 kW anheben, ist aber noch nicht in Kraft getreten. Die Grenzen gelten auf allen Binnenschifffahrtsstraßen, auch auf dem Rhein. Wo genau die Grenze verläuft und wann du <a href="/blog/boot-fahren-ohne-fuehrerschein-15-ps/" class="pg-inline-link">ganz ohne Führerschein fahren darfst</a>, erklären wir im Detail.
       </p>
       <p class="pg-p">
-        Das Mindestalter beträgt 16 Jahre. Die Prüfung nehmen DMYV und DSV ab, der Schein ist unbegrenzt gültig.
+        Das Mindestalter beträgt 16 Jahre, nur unter Segel 14 Jahre. Die Prüfung nehmen DMYV und DSV ab, der Schein ist unbegrenzt gültig.
       </p>
     </section>
 
@@ -220,7 +220,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
           <p class="pg-card-title">Anmeldung</p>
-          <p class="pg-card-text">Antrag beim Prüfungsausschuss, Passbild und Ausweis – Mindestalter 16 Jahre.</p>
+          <p class="pg-card-text">Antrag beim Prüfungsausschuss, Passbild und Ausweis – Mindestalter 16 Jahre, nur unter Segel 14 Jahre.</p>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">Praktische Manöver</p>
@@ -264,7 +264,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Wo darf ich mit dem SBF Binnen fahren?</h2>
       <p class="pg-p">
-        Der SBF Binnen gilt auf den <strong>Binnenschifffahrtsstraßen</strong> Deutschlands – also Flüssen, Kanälen und Binnenseen. Unter Motor ist die Bootslänge auf <strong>20 Meter</strong> begrenzt; für längere Fahrzeuge brauchst du ein Sportschifferzeugnis. Für die Küstengewässer von Nord- und Ostsee ist er nicht gültig – dort gilt der SBF See.
+        Der SBF Binnen gilt auf den <strong>Binnenschifffahrtsstraßen</strong> Deutschlands – also Flüssen, Kanälen und Binnenseen. Unter Motor gilt er für Boote von <strong>weniger als 20 Metern</strong> Länge; für längere Fahrzeuge brauchst du ein Sportschifferzeugnis. Für die Küstengewässer von Nord- und Ostsee ist er nicht gültig – dort gilt der SBF See.
       </p>
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
@@ -273,7 +273,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
         <div class="pg-card">
           <p class="pg-card-title">Voraussetzungen</p>
-          <p class="pg-card-text">Mindestalter 16 Jahre. Die Prüfung nehmen DMYV und DSV ab, der Schein gilt unbegrenzt.</p>
+          <p class="pg-card-text">Mindestalter 16 Jahre, nur unter Segel 14 Jahre. Die Prüfung nehmen DMYV und DSV ab, der Schein gilt unbegrenzt.</p>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">Regionale Grenzen</p>

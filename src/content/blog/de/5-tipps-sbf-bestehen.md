@@ -3,7 +3,7 @@ title: "Mit diesen 5 Tipps besteht du die SBF-Prüfung beim ersten Versuch"
 seoTitle: "SBF-Prüfung bestehen: 5 Tipps zum Lernen"
 description: "Fünf konkrete Tipps für die optimale SBF-Prüfungsvorbereitung – mit echten Fakten zu Prüfungsaufbau, Lernmethoden und dem richtigen Lern-Timing."
 date: 2026-04-29
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Vorbereitung"]
 readingTime: 7
 lang: de
@@ -17,7 +17,7 @@ faq:
   - question: "Wie viel sollte ich täglich für den SBF lernen?"
     answer: "Normale Lerner kommen mit rund 30 Minuten täglich über 4 bis 5 Wochen aus, Schnelllerner schaffen es in 2 bis 3 Wochen mit 45 bis 60 Minuten täglich. Tägliches, kurzes Lernen festigt Wissen zuverlässiger als seltene lange Lernblöcke am Wochenende."
   - question: "Wann sollte ich meinen SBF-Prüfungstermin buchen?"
-    answer: "Am besten buchst du den Termin, wenn du etwa 60–70 % des Stoffs beherrschst, da Termine beim DMYV-Prüfungsausschuss oder bei anerkannten Vereinen oft 4 bis 8 Wochen im Voraus ausgebucht sind, besonders im Frühjahr. Theorie, Praxis und Knotenprüfung lassen sich oft am gleichen Tag ablegen."
+    answer: "Am besten buchst du den Termin, wenn du etwa 60–70 % des Stoffs beherrschst, da Termine bei den Prüfungsausschüssen von DMYV und DSV oft 4 bis 8 Wochen im Voraus ausgebucht sind, besonders im Frühjahr. Theorie, Praxis und Knotenprüfung lassen sich oft am gleichen Tag ablegen."
 howTo:
   name: "So bestehst du die SBF-Prüfung beim ersten Versuch"
   description: "Fünf konkrete Schritte für die optimale SBF-Prüfungsvorbereitung – vom Prüfungsaufbau bis zur Terminbuchung."
@@ -83,7 +83,7 @@ Ein realistischer Zeitplan für den SBF Binnen:
 
 ## Tipp 5: Buche den Prüfungstermin früh – bevor du bereit bist
 
-Das klingt kontraproduktiv, ist aber psychologisch entscheidend: **Eine konkrete Deadline motiviert**. Prüfungstermine beim DMYV oder bei anerkannten Vereinen können 4 bis 8 Wochen im Voraus ausgebucht sein, besonders im Frühjahr – wer zu lange wartet, hat plötzlich keine Wahl mehr beim Termin.
+Das klingt kontraproduktiv, ist aber psychologisch entscheidend: **Eine konkrete Deadline motiviert**. Prüfungstermine bei den Prüfungsausschüssen von DMYV und DSV können 4 bis 8 Wochen im Voraus ausgebucht sein, besonders im Frühjahr – wer zu lange wartet, hat plötzlich keine Wahl mehr beim Termin.
 
 **Wie du vorgehst:**
 1. Prüfe die Prüfungstermine in deiner Region auf der Website des zuständigen DMYV-Prüfungsausschusses

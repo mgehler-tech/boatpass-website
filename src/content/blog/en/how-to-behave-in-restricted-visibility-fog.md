@@ -59,7 +59,7 @@ One detail that is often overlooked in practice: in restricted visibility you mu
 
 ## Restricted visibility on inland waterways
 
-Inland waterways have their own regulations for navigating in poor visibility. Vessels there are generally only permitted to continue if they are equipped with functioning **radar** approved for inland navigation and matching **radio equipment**. Most recreational boats and small craft, however, do not carry this equipment.
+Inland waterways have their own regulations for navigating in poor visibility. Vessels there are generally only permitted to continue if they are equipped with functioning **radar** approved for inland navigation and matching **radio equipment**. Exceptions only apply on certain waterways (section 6.34 BinSchStrO). Most recreational boats and small craft, however, do not carry this equipment.
 
 For you as a recreational skipper, that means in plain terms: if you cannot use radar, you must, as soon as visibility becomes restricted, head for a **safe mooring or anchorage** without delay and make fast there, rather than continuing your passage. When doing so, adapt your speed on the approach to the visibility conditions, other traffic, and local circumstances, and once stopped, avoid blocking the fairway as much as possible, so that other vessels navigating by radar can still pass safely. If you regularly cruise busy inland waterways, this principle will already be familiar from dealing with commercial shipping traffic: it is better to give way clearly and early than to hope for a close pass.
 

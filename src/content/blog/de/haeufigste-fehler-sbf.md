@@ -18,7 +18,7 @@ howTo:
     - name: "Rechtzeitig buchen"
       text: "Buche den Termin, sobald du etwa 60–70 % des Stoffs beherrschst – das motiviert und gibt dir eine feste Deadline."
     - name: "Fristen beachten"
-      text: "Beachte, dass die Anmeldung je nach Prüfungsausschuss oft ein bis zwei Wochen vorher mit Prüfungsgebühr eingehen muss."
+      text: "Beachte, dass der vollständige Antrag spätestens eine Woche vor dem Prüfungstermin beim Prüfungsausschuss sein muss."
 faq:
   - question: "Was ist der häufigste Fehler in der SBF-Theorieprüfung?"
     answer: "Lichterführung und Schallzeichen nur oberflächlich zu lernen ist die häufigste Fehlerquelle. Viele Details wirken ähnlich, haben aber unterschiedliche Bedeutungen, deshalb hilft nur das Verständnis der Logik dahinter statt reines Auswendiglernen."
@@ -91,7 +91,7 @@ Prüfungstermine beim DMYV und bei anerkannten Prüfungsausschüssen sind oft **
 **Lösung:**
 1. Geh auf die Website des DMYV-Prüfungsausschusses in deiner Region
 2. Buche den Termin, sobald du etwa **60–70 %** des Stoffs beherrschst – der Termin motiviert und gibt dir eine konkrete Deadline
-3. Beachte: Die Anmeldung muss je nach Prüfungsausschuss oft **ein bis zwei Wochen vorher** mit Prüfungsgebühr eingehen
+3. Beachte: Der vollständige Antrag muss spätestens **eine Woche vor dem Prüfungstermin** beim Prüfungsausschuss sein
 
 Prüfe vor der Anmeldung außerdem, ob du alle [Voraussetzungen für den Sportbootführerschein](/blog/sportbootfuehrerschein-voraussetzungen/) erfüllst – vom Mindestalter bis zum ärztlichen Zeugnis.
 
