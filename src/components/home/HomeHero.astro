@@ -126,8 +126,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
             {licenses.map((l, i) => (
               <span class="hh-fact" data-license={l.key} hidden={i !== 0}>
                 <strong>{l.questions}</strong> {h.heroQuestions}
-                <span class="hh-fact-sep" aria-hidden="true">·</span>
-                {l.note}
+                <span class="hh-fact-note">{l.note}</span>
               </span>
             ))}
           </p>
@@ -151,12 +150,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     <!-- Amtliche Kataloge: eine ruhige Zeile, je ein Textlink zur Lizenzseite. -->
     <p class="hh-catalogs">
       <span class="hh-catalogs-label">{h.heroData}</span>
-      {catalogs.map((c, i) => (
-        <>
-          {i > 0 && <span class="hh-catalog-sep" aria-hidden="true">·</span>}
-          <a class="hh-catalog" href={c.href}>{c.name}</a>
-        </>
-      ))}
+      {catalogs.map((c) => <a class="hh-catalog" href={c.href}>{c.name}</a>)}
     </p>
   </div>
 </section>
@@ -179,13 +173,12 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
-    gap: 0 10px;
+    gap: 0 20px;
     margin: clamp(32px, 4vw, 48px) 0 0;
     font-size: 14px;
     color: var(--h-muted);
   }
   .hh-catalogs-label { margin-right: 6px; font-weight: 600; color: var(--h-ink); }
-  .hh-catalog-sep { color: var(--h-line-2); }
   .hh-catalog {
     display: inline-flex;
     align-items: center;
@@ -419,10 +412,9 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     text-wrap: balance;
   }
   .hh-fact strong { color: #0B1530; font-weight: 700; }
-  .hh-fact-sep { margin: 0 6px; color: #8A93AB; }
+  .hh-fact-note { display: inline-block; margin-left: 10px; }
   html.dark .hh-fact { background: rgba(11, 16, 36, 0.78); color: #C3CCE0; }
   html.dark .hh-fact strong { color: #fff; }
-  html.dark .hh-fact-sep { color: #6F7A96; }
   .hh-fact[hidden] { display: none; }
 
   /* ── Gerät ──

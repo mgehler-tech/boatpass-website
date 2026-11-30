@@ -9,7 +9,7 @@
 import StoreBadges from './StoreBadges.astro';
 import Icon from './Icon.astro';
 import { useTranslations, getLocalizedPath } from '../i18n/index';
-import { getBoatpassStoreRatingsForDisplay } from '../data/apps';
+import StoreRating from './StoreRating.astro';
 import { PLAY_STORE_URL, appStoreUrl } from '../data/stores';
 import { SOCIAL_CHANNELS } from '../data/social';
 
@@ -23,20 +23,6 @@ const de = lang === 'de';
 const year = new Date().getFullYear();
 const playStoreUrl = PLAY_STORE_URL;
 const numberLocale = de ? 'de-DE' : 'en-GB';
-
-// Bewertungen je Store getrennt – die Stores weisen sie nicht gemeinsam aus.
-const storeRatings = getBoatpassStoreRatingsForDisplay().map(({ store, rating }) => {
-  const n = rating.ratings;
-  const noun = de ? (n === 1 ? 'Bewertung' : 'Bewertungen') : (n === 1 ? 'review' : 'reviews');
-  const name = store === 'ios' ? 'App Store' : 'Google Play';
-  return {
-    store,
-    href: store === 'ios' ? appStoreUrl(lang) : playStoreUrl,
-    // Zwei feste Nachkommastellen, damit mehrere Blöcke gleich aussehen (4,96 · 5,00).
-    score: rating.score.toFixed(2).replace('.', de ? ',' : '.'),
-    count: `${n.toLocaleString(numberLocale)} ${noun} · ${name}`,
-  };
-});
 
 interface FooterLink {
   href: string;
@@ -91,26 +77,17 @@ const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
 <footer class="site-footer">
   <div class="h-container">
 
-    <!-- Store-Badges + Bewertung je Store -->
+    <!-- Store-Badges + Bewertung beider Stores in einer Zeile -->
     <div class="footer-store">
       <StoreBadges lang={lang} height={40} position="footer" id="footer-badge" />
-      {storeRatings.map((r) => (
-        <a href={r.href} data-store={r.store} target="_blank" rel="noopener noreferrer" class="footer-rating" aria-label={`${r.score} ${de ? 'von 5' : 'out of 5'} · ${r.count}`}>
-          <span class="footer-rating-top">
-            <span class="footer-rating-stars" aria-hidden="true">★★★★★</span>
-            <span class="footer-rating-score">{r.score}</span>
-            <span class="footer-rating-outof">{de ? 'von 5' : 'out of 5'}</span>
-          </span>
-          <span class="footer-rating-count">{r.count}</span>
-        </a>
-      ))}
+      <StoreRating lang={lang} />
     </div>
 
     <!-- Link-Spalten -->
     <div class="footer-cols">
       {columns.map((col) => (
         <div class:list={['footer-col', col.guides && 'footer-col--guides']}>
-          <h3 class="footer-col-title">{col.heading}</h3>
+          <h2 class="footer-col-title">{col.heading}</h2>
           <ul class="footer-links">
             {col.links.map((link) => (
               <li>
@@ -184,21 +161,6 @@ const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
     gap: 16px 28px;
     margin-bottom: 40px;
   }
-  .footer-rating {
-    display: flex;
-    flex-direction: column;
-    gap: 3px;
-    width: fit-content;
-    text-decoration: none;
-    border-radius: var(--h-r-sm);
-  }
-  .footer-rating-top { display: flex; align-items: baseline; gap: 6px; white-space: nowrap; }
-  .footer-rating-stars { font-size: 14px; line-height: 1; letter-spacing: 1px; color: var(--h-beacon); }
-  .footer-rating-score { font: 600 14px/1 var(--h-sans); color: var(--h-ink); }
-  .footer-rating-outof { font-size: 12px; color: var(--h-muted); }
-  .footer-rating-count { font-size: 13px; color: var(--h-muted); }
-  .footer-rating:hover .footer-rating-score { color: var(--h-blue-ink); }
-
   /* ── Spalten ── */
   .footer-cols {
     display: grid;

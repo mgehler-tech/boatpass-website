@@ -11,7 +11,7 @@
 import Icon from '../Icon.astro';
 import SectionHead from './SectionHead.astro';
 import { REVIEWS_DE, formatReviewDate, type Review, type ReviewStore } from '../../data/reviews';
-import { getBoatpassRating, getBoatpassIosRating, formatRating, type AppRating } from '../../data/apps';
+import { getBoatpassRating, getBoatpassIosRating, displayRating, type AppRating } from '../../data/apps';
 import { PLAY_STORE_URL, appStoreUrl } from '../../data/stores';
 import { useTranslations } from '../../i18n/index';
 
@@ -23,7 +23,7 @@ const scores = [
   { store: 'ios' as const, rating: getBoatpassIosRating(), label: h.ratingSourceIos },
   { store: 'play' as const, rating: getBoatpassRating(), label: h.ratingSourcePlay },
 ].filter((s): s is { store: ReviewStore; rating: AppRating; label: string } => s.rating !== null);
-const fmt = (n: number) => formatRating(n).replace('.', ',');
+const fmt = (n: number) => displayRating(n, 'de');
 
 const STORE_NAME: Record<ReviewStore, string> = { ios: 'App Store', play: 'Google Play' };
 
@@ -255,10 +255,9 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
   .hr-quote p { margin: 0; text-wrap: pretty; }
   .hr-quote p::before { content: '„'; }
   .hr-quote p::after { content: '“'; }
-  .hr-by { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: auto; }
+  .hr-by { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-top: auto; }
   .hr-name { font-size: 15px; font-weight: 700; color: var(--h-ink); }
   .hr-date, .hr-src { font-size: 13.5px; color: var(--h-muted); }
-  .hr-src::before { content: '·'; margin-right: 10px; }
 
   /* Große Karte: tiefes Blau, Zitat in der Display-Schrift. Sterne und
      „bestanden“ oben, Zitat und Name sitzen unten. */

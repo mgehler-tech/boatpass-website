@@ -10,9 +10,10 @@
 // Jede Etappe hat zwei bis drei Screens; ihre Chips sind Schalter (aria-pressed)
 // dafür. Etappe 2 enthält das Quiz. Etappen sind so hoch wie ihr Inhalt (am
 // Desktop mindestens 44vh, Spec Runde 2, 5.1).
-// Darunter: jede Etappe mit eigenem, kleinem Handy auf einer weichen Fläche,
-// die Chips als Liste daneben. So bleibt der Screen je Etappe sichtbar, ohne
-// dass vier große Geräte den Abschnitt bei 375 px auf rund 4.000 px strecken.
+// Darunter: die vier Etappen als Wischreihe, je Karte ein großes Handy mit dem
+// Screen, der die Etappe am besten zeigt (data-mobile). So sind die Screens
+// lesbar, und der Abschnitt bleibt kurz. Das Quiz der zweiten Etappe steht dort
+// zugeklappt unter der Reihe, weil das Hero-Quiz nur einen Bildschirm vorher kommt.
 // Die Aktivierung läuft über home-motion.ts (IntersectionObserver) und
 // funktioniert auch bei reduzierter Bewegung – dann ohne Übergänge.
 import { Image } from 'astro:assets';
@@ -32,6 +33,9 @@ const de = lang === 'de';
 // journey/<name>.<lang>.webp. Je Etappe mehrere Screens; die Chips schalten sie.
 const files = import.meta.glob<{ default: ImageMetadata }>('../../assets/images/journey/*.webp', { eager: true });
 const shot = (name: string) => files[`../../assets/images/journey/${name}.${lang}.webp`].default;
+
+// Welcher Screen je Etappe in der Wischreihe steht (unter 1024 px).
+const MOBILE_SCREEN = [0, 1, 0, 2];
 
 // Reihenfolge je Etappe = Reihenfolge der Chips in home.journeyChips.
 const screens: { name: string; alt: string }[][] = de
@@ -85,6 +89,8 @@ const steps = t.steps.items.map((item, i) => ({
   screens: screens[i].map((sc, k) => ({ ...sc, src: shot(sc.name), chip: h.journeyChips[i][k] })),
 }));
 const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
+const dotLabel = (n: number, title: string) => (de ? `Etappe ${n}: ${title}` : `Stage ${n}: ${title}`);
+const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
 ---
 
 
@@ -108,8 +114,7 @@ const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
                   <h3 class="hj-title">{step.title}</h3>
                 </div>
                 <p class="hj-desc">{step.desc}</p>
-                <!-- Unter 1024px: Chips und Handy der Etappe nebeneinander auf
-                     einer weichen Fläche; am Desktop nur die Chips. -->
+                <!-- Unter 1024px nur das Handy der Etappe, am Desktop nur die Chips. -->
                 <div class="hj-media">
                   <ul class="h-tags hj-chips" aria-label={chipsLabel}>
                     {step.screens.map((sc, k) => (
@@ -131,10 +136,10 @@ const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
                             src={sc.src}
                             alt={sc.alt}
                             widths={[240, 480]}
-                            sizes="(min-width: 640px) 188px, 136px"
+                            sizes="204px"
                             quality={78}
                             loading="lazy"
-                            class:list={['hj-inline', { 'is-active': k === 0 }]}
+                            class:list={['hj-inline', { 'is-active': k === 0, 'is-mobile': k === MOBILE_SCREEN[i] }]}
                             data-journey-inline={`${i}-${k}`}
                           />
                         ))}
@@ -142,11 +147,42 @@ const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
                     </div>
                   </figure>
                 </div>
-                {i === 1 && <QuizDemo lang={lang} />}
+                {i === 1 && <div data-quiz-home><QuizDemo lang={lang} /></div>}
               </div>
             </li>
           ))}
         </ol>
+        <div class="hj-dots h-js-only" role="group" aria-label={de ? 'Etappe wählen' : 'Choose a stage'}>
+          {steps.map((step, i) => <button type="button" data-hj-dot={i} aria-current={i === 0 ? 'true' : undefined} aria-label={dotLabel(i + 1, step.title)}></button>)}
+        </div>
+        <div class="hj-quizslot h-js-only" data-quiz-slot>
+          <button type="button" class="h-btn2 hj-quizopen" data-quiz-open aria-expanded="false" aria-controls="quiz">{quizOpen}</button>
+        </div>
+        <!-- Sofort nach dem Markup: Unter 1024 px wohnt das Quiz unter der Reihe. -->
+        <script is:inline>
+          (function () {
+            var home = document.querySelector('[data-quiz-home]');
+            var slot = document.querySelector('[data-quiz-slot]');
+            var open = slot && slot.querySelector('[data-quiz-open]');
+            var quiz = document.getElementById('quiz');
+            if (!home || !slot || !open || !quiz) return;
+            var mq = window.matchMedia('(min-width: 1024px)');
+            function place() { (mq.matches ? home : slot).appendChild(quiz); }
+            function show() { slot.classList.add('is-open'); open.setAttribute('aria-expanded', 'true'); }
+            place();
+            mq.addEventListener('change', place);
+            open.addEventListener('click', function () {
+              show();
+              var first = quiz.querySelector('.hq-question');
+              if (first) first.focus({ preventScroll: true });
+            });
+            // Der Link „Mehr Fragen" im Hero und #quiz in der Adresse öffnen es auch.
+            document.addEventListener('click', function (e) {
+              if (e.target.closest && e.target.closest('a[href="#quiz"]')) show();
+            }, true);
+            if (location.hash === '#quiz') show();
+          })();
+        </script>
       </div>
 
       <div class="hj-stage">
@@ -257,37 +293,58 @@ const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
   .hj-chip:focus-visible { outline: 2px solid var(--h-blue); outline-offset: 2px; }
   html:not(.h-js) .hj-chip { pointer-events: none; }
 
-  /* Handy je Etappe (nur unter 1024px), die Chips blenden seine Screens um.
-     Chips links als Liste, Handy rechts (wie am Desktop) auf einer weichen
-     Fläche. Das Gerät ist bewusst klein: Nebeneinander kostet eine Etappe
-     rund 300 px Höhe statt 460 px Handy plus Chipzeile darüber. */
-  @media (max-width: 1023.98px) {
-    .hj-media {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      align-items: center;
-      gap: 14px;
-      max-width: 560px;
-      padding: 14px;
-      border-radius: var(--h-r);
-      background: var(--h-paper-2);
-    }
-    .hj-media .hj-chips { flex-direction: column; flex-wrap: nowrap; gap: 8px; }
-    /* Mehrzeilige Beschriftungen bleiben lesbar: links bündig, sanft gerundet
-       statt Pille, 44 px Tippfläche. */
-    .hj-media .hj-chip {
-      width: 100%;
-      min-height: 44px;
-      padding: 8px 12px;
-      border-radius: var(--h-r-md);
-      background: var(--h-card);
-      text-align: left;
-    }
-  }
   .hj-shot { margin: 0; }
-  .hj-shot-phone { --pw: clamp(128px, 36vw, 188px); }
   .hj-inline { opacity: 0; transition: opacity 0.4s ease; }
   .hj-inline.is-active { opacity: 1; }
+  .h-js .hj-dots, .h-js .hj-quizslot { display: none; }
+
+  /* Unter 1024px: Wischreihe mit einem großen Handy je Etappe. */
+  @media (max-width: 1023.98px) {
+    .hj-steps {
+      display: flex;
+      gap: 16px;
+      margin-inline: calc(-1 * var(--h-gutter));
+      padding: 0 var(--h-gutter);
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: var(--h-gutter);
+      scrollbar-width: none;
+    }
+    .hj-steps::-webkit-scrollbar { display: none; }
+    .hj-steps:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -3px; }
+    .hj-step {
+      flex: none;
+      width: min(300px, 80vw);
+      padding: 24px;
+      border-radius: var(--h-r-lg);
+      background: var(--h-paper-2);
+      scroll-snap-align: start;
+    }
+    .hj-step + .hj-step { margin-top: 0; }
+    .hj-body { display: flex; flex-direction: column; }
+    .hj-media { order: -1; margin-bottom: 24px; }
+    .hj-media .hj-chips { display: none; }
+    .hj-shot-phone { --pw: 204px; margin-inline: auto; }
+    .hj-inline.is-active { opacity: 0; }
+    .hj-inline.is-mobile { opacity: 1; }
+    .hj .hj-title { font-size: 1.55rem; line-height: 1.1; }
+    .hj .hj-desc { margin: 10px 0 0; font-size: 16px; line-height: 1.5; }
+    .hj-marker { background: var(--h-blue-wash) !important; color: var(--h-blue-ink) !important; }
+    .h-js .hj-dots { display: flex; justify-content: center; margin-top: 12px; }
+    .hj-dots button { display: grid; place-items: center; min-width: 32px; height: 44px; padding: 0 4px; border: 0; background: none; cursor: pointer; }
+    .hj-dots button::before { content: ''; width: 8px; height: 8px; border-radius: var(--h-r-pill); background: var(--h-line-2); transition: width 0.25s var(--h-ease), background-color 0.25s ease; }
+    .hj-dots button[aria-current]::before { width: 22px; background: var(--h-blue); }
+    .hj-dots button:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -4px; border-radius: var(--h-r-sm); }
+    .h-js .hj-quizslot { display: block; margin-top: 16px; text-align: center; }
+    .hj-quizopen { font-family: inherit; cursor: pointer; }
+    .hj-quizslot.is-open .hj-quizopen { display: none; }
+    .hj-quizslot:not(.is-open) .hq { display: none !important; }
+    .hj-quizslot .hq { text-align: left; margin-top: 8px; }
+  }
+  @media (min-width: 640px) and (max-width: 1023.98px) {
+    .hj-steps { gap: 20px; }
+    .hj-step { width: 320px; }
+  }
 
   .hj-stage { display: none; }
 
@@ -304,6 +361,9 @@ const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
       padding: 28px 0 36px;
     }
     .hj-step + .hj-step { margin-top: 0; }
+    /* Letzte Etappe nur so hoch wie ihr Inhalt: Sonst klafft links unten ein
+       Loch, während das Handy rechts noch steht. */
+    .hj-step:last-child { min-height: 0; padding-bottom: 0; }
     .hj-shot { display: none; }
 
     /* Die Bühne klebt nur so hoch, wie das Gerät samt Luft ist (nicht fenster-
@@ -353,6 +413,6 @@ const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .hj-screen, .hj-marker, .hj-inline, .hj-chip { transition: none !important; }
+    .hj-screen, .hj-marker, .hj-inline, .hj-chip, .hj-dots button::before { transition: none !important; }
   }
 </style>

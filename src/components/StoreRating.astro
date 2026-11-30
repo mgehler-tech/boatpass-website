@@ -1,10 +1,10 @@
 ---
 // Bewertungszeile neben dem Store-Button: fünf kleine Sterne, Score und Anzahl.
 // Genutzt im Hero der Startseite (HomeHero) und im Seitenkopf der Lizenzseiten
-// (PageHead). Google Play und App Store zusammen, nach Anzahl gewichtet, wie im
+// (PageHead) sowie im Footer. Google Play und App Store zusammen, nach Anzahl gewichtet, wie im
 // Schema. Rendert nichts, solange es keine Bewertung gibt.
 import { useTranslations } from '../i18n/index';
-import { getBoatpassCombinedRating, formatRating } from '../data/apps';
+import { getBoatpassCombinedRating, displayRating } from '../data/apps';
 
 interface Props {
   lang: 'de' | 'en';
@@ -13,7 +13,7 @@ interface Props {
 const { lang } = Astro.props;
 const h = useTranslations(lang).home;
 const rating = getBoatpassCombinedRating();
-const score = rating ? formatRating(rating.score).replace('.', lang === 'de' ? ',' : '.') : null;
+const score = rating ? displayRating(rating.score, lang) : null;
 const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3-2.93 4.15-.6L8 1.5z';
 ---
 
@@ -26,7 +26,7 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
     </span>
     <span class="hh-rating-text">
       <span class="sr-only">{h.ratingOutOf},</span>
-      <span class="h-num">{score}</span>{` · ${rating.ratings} ${h.ratingCountLabel}`}
+      <span class="h-num">{score}</span><span>{`${rating.ratings} ${h.ratingCountLabel}`}</span>
     </span>
   </p>
 )}
@@ -35,6 +35,6 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
   .hh-rating { display: inline-flex; align-items: center; gap: 8px; margin: 0; }
   .hh-stars { display: inline-flex; gap: 2px; color: var(--h-beacon); }
   .hh-stars svg { display: block; }
-  .hh-rating-text { font: 600 14px/1.3 var(--h-sans); color: var(--h-muted); }
+  .hh-rating-text { display: inline-flex; flex-wrap: wrap; gap: 0 8px; font: 600 14px/1.3 var(--h-sans); color: var(--h-muted); }
   .hh-rating-text .h-num { color: var(--h-ink); }
 </style>

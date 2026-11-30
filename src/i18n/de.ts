@@ -121,7 +121,7 @@ export const de = {
     freeFeatures: ['15 Lernfragen/Tag (alle Lizenzen)', 'Alle Lizenzen antestbar'],
     compareFreeSub: 'Ohne Account und ohne Zahlungsdaten',
     comparePaidLabel: 'Vollzugang',
-    comparePaidSub: 'Einmal zahlen · kein Abo',
+    comparePaidSub: 'Einmal zahlen, kein Abo',
     comparePaidBadge: 'Empfohlen',
     comparePaidPrice: `ab ${minPrice(ALL_PRODUCTS, 'de')} pro Lizenz`,
     comparePaidFeatures: ['Unbegrenzt lernen statt 15 Fragen am Tag', 'Unbegrenzte Prüfungssimulationen'],
@@ -185,7 +185,7 @@ export const de = {
     bundleTagline: 'Beide Fragenkataloge inkl. aller Lernfunktionen',
     detailsLink: 'Details ansehen',
     bundleStrike: formatPrice((PRICES.sbfBinnen.android ?? 0) + (PRICES.sbfSee.android ?? 0), 'de'),
-    bundleChoose: 'Bundle wählen',
+    bundleChoose: 'Paket holen',
     catalogsLabel: 'Kataloge',
     bundleNote: 'Einmalkauf, kein Abo. Alle Lernfunktionen inklusive.',
     funkHeading: 'Funkscheine',
@@ -284,7 +284,7 @@ export const de = {
     ratingOutOf: 'von 5 Sternen',
     // Einzeilige Bewertung im Hero: „4,96 · 29 Bewertungen · iOS & Android".
     // Quelle immer nennen: Footer und Rezensionen zeigen beide Stores einzeln.
-    ratingCountLabel: 'Bewertungen · iOS & Android',
+    ratingCountLabel: 'Bewertungen, iOS und Android',
     heroQr: 'Aufs Handy per QR-Code',
     ratingSourcePlay: 'Bewertungen bei Google Play',
     ratingSourceIos: 'Bewertungen im App Store',

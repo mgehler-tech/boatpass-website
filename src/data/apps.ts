@@ -413,6 +413,9 @@ export function formatRating(score: number): string {
   return s.includes('.') ? s : `${s}.0`;
 }
 
+/** Anzeige: immer zwei Nachkommastellen, damit dieselbe Note überall gleich aussieht (5,00). */
+export const displayRating = (score: number, lang: 'de' | 'en') => score.toFixed(2).replace('.', lang === 'de' ? ',' : '.');
+
 export function getBoatpassRating(): AppRating | null {
   const app = appById('boatpass');
   if (!app.rating || !app.ratingCount) return null;
