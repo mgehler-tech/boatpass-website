@@ -111,11 +111,11 @@ const lede = isBasis
 const licencePage = { binnen: { de: '/sbf-binnen/', en: '/en/sbf-inland/' }, see: { de: '/sbf-see/', en: '/en/sbf-coastal/' } };
 const crumbs = isBasis
   ? [
-    { name: de ? 'Startseite' : 'Home', item: de ? '/' : '/en/' },
+    { name: de ? 'Start' : 'Home', item: de ? '/' : '/en/' },
     { name: de ? 'Basisfragen' : 'Basic questions', item: path(lang) },
   ]
   : [
-    { name: de ? 'Startseite' : 'Home', item: de ? '/' : '/en/' },
+    { name: de ? 'Start' : 'Home', item: de ? '/' : '/en/' },
     { name, item: licencePage[catalog as 'binnen' | 'see'][lang] },
     { name: de ? 'Prüfungsfragen' : 'Exam questions', item: meta.hub[lang] },
     { name: topic!.title[lang], item: path(lang) },

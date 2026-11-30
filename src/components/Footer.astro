@@ -176,7 +176,8 @@ const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
   }
   @media (max-width: 639px) {
     .footer-col--guides { grid-column: 1 / -1; order: 1; }
-    .footer-col--guides .footer-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 20px; }
+    /* 8rem: Bei 200 % Textgröße wird daraus eine Spalte statt Überlauf. */
+    .footer-col--guides .footer-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); gap: 0 20px; }
   }
   .footer-col-title { margin: 0 0 6px; font: 600 var(--h-t2)/1.4 var(--h-sans); color: var(--h-ink); }
   .footer-links { margin: 0; padding: 0; list-style: none; }

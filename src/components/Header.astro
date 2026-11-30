@@ -631,7 +631,10 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
   @media (max-width: 420px) {
     .site-header-bar { gap: 8px; }
     .site-actions { gap: 4px; }
-    .site-actions :global(.h-seg-opt) { min-width: 28px; padding: 0 5px; }
+    /* Schrift an die Breite gedeckelt: Bei 200 % Textgröße liefe die Leiste sonst
+       rechts aus dem Bild (Audit 2, Z4). */
+    .site-actions :global(.h-seg-opt) { min-width: 28px; padding: 0 5px; font-size: min(var(--h-t1), 4.2vw); }
+    .site-cta.h-btn--sm { font-size: min(var(--h-t2), 4.4vw); }
   }
   /* Unter 350 px fehlen 13 px für den Menü-Button: engere Abstände statt
      eines Elements weniger (DE|EN gehört auf jede Breite). */

@@ -28,7 +28,8 @@ for (const { path, more, chip, about } of [
       // Der neueste Artikel steht als Aufmacher über der Liste und dort nicht noch einmal (B1).
       const lead = page.locator('.blog-lead-title a');
       await expect(lead).toHaveAttribute('href', (await rows(page).first().locator('h3 a').getAttribute('href'))!);
-      await expect(page.locator('.blog-lead img').first()).toBeVisible();
+      // Foto nur, wenn es zum Thema passt (Audit 2, R20).
+      expect(await page.locator('.blog-lead img').count()).toBeLessThanOrEqual(1);
       await expect(rows(page).first()).toBeHidden();
 
       // Zeile statt Karte: Metazeile mit Datum, Titel als Link, kein Autoren-Avatar pro Zeile

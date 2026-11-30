@@ -67,12 +67,12 @@ test.describe('Lernweg kompakt', () => {
     await expect(page.locator('.hj-screen.is-active')).toHaveCount(1);
     await expect(page.locator('.hj-screen.is-active')).toHaveAttribute('data-journey-screen', '3-2');
   });
-  // Am Handy ein Karussell: ein Screen je Etappe, Punkte statt Chips (H4).
+  // Am Handy ein Karussell: ein Screen je Etappe, darunter die Chips als Wischzeile (H4; Audit 2, R5).
   test('Punkte wechseln die Etappe (Handy), auch auf Englisch', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/en/');
-    await expect(page.locator('.hj-chips:visible')).toHaveCount(0);
+    await expect(page.locator('.hj-chips:visible')).toHaveCount(4);
     const dots = page.locator('.hj-dots button');
     await expect(dots).toHaveCount(4);
     await expect(dots.first()).toHaveAttribute('aria-current', 'true');

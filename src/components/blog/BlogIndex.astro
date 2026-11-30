@@ -72,12 +72,12 @@ const site = 'https://boatpass.de';
 const collectionSchema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: 'BoatPass Blog',
+  name: de ? 'BoatPass Ratgeber' : 'BoatPass guides',
   description: de
     ? 'Ratgeber, Prüfungswissen und Praxistipps rund um den Sportbootführerschein.'
     : 'Guides, exam knowledge and practical tips on the German boating licence.',
   url: `${site}${base}`,
-  inLanguage: de ? 'de-DE' : 'en-US',
+  inLanguage: de ? 'de-DE' : 'en-GB',
   isPartOf: { '@type': 'WebSite', name: 'BoatPass', url: site },
   author: { '@type': 'Person', name: author, url: `${site}${about}` },
   mainEntity: {
@@ -292,6 +292,7 @@ const breadcrumbSchema = {
   .start-num { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--h-blue-wash); font: 700 var(--h-t2)/1 var(--h-sans); color: var(--h-blue-ink); }
   .start-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
   .start-label { font: 500 var(--h-t2)/1.4 var(--h-sans); color: var(--h-muted); }
+  .start-label, .start-link { overflow-wrap: anywhere; }
   .start-link { font: 650 var(--h-t3)/1.35 var(--h-sans); color: var(--h-ink); text-decoration: none; }
   .start-link::after { content: ''; position: absolute; inset: 0; border-radius: var(--h-r-sm); }
   .start-step:hover .start-link { text-decoration: underline; text-underline-offset: 3px; }

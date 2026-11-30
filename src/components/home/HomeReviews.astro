@@ -261,6 +261,8 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
   .hr-quote p { margin: 0; text-wrap: pretty; }
   .hr-quote p::before { content: '„'; }
   .hr-quote p::after { content: '“'; }
+  html:lang(en) .hr-quote p::before { content: '“'; }
+  html:lang(en) .hr-quote p::after { content: '”'; }
   .hr-by { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-top: auto; }
   .hr-name { font-size: var(--h-t3); font-weight: 700; color: var(--h-ink); }
   .hr-date, .hr-src { font-size: var(--h-t2); color: var(--h-muted); }

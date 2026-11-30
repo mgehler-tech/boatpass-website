@@ -485,7 +485,7 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-school-head { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 14px; }
 .pg-school-head .pg-row-icon { margin-top: 2px; }
 .pg-school-head .pg-card-title { margin-bottom: 2px; }
-.pg-school-name { color: inherit; text-decoration: none; }
+.pg-school-name { display: inline-block; margin-block: -4px; padding-block: 4px; color: inherit; text-decoration: none; }
 .pg-school-name:hover { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
 .pg-school-name:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; border-radius: var(--h-r-xs); }
 .pg-city-cta { margin-top: 24px; }

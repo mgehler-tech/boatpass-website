@@ -71,7 +71,15 @@ test.describe('Lernweg ohne harte Linien', () => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/');
     await expect(page.locator('.hj-shot')).toHaveCount(4);
-    await expect(page.locator('.hj-chips:visible')).toHaveCount(0);
+    // Chips als Wischzeile je Karte; weitere Screens laden erst beim Antippen (Audit 2, R5; Audit 3, E2).
+    await expect(page.locator('.hj-chips:visible')).toHaveCount(4);
+    await expect(page.locator('.hj-inline:visible')).toHaveCount(4);
+    const plan = page.locator('[data-journey-inline="0-1"]');
+    expect(await plan.evaluate((el: HTMLImageElement) => el.naturalWidth)).toBe(0);
+    await page.locator('[data-journey-chip="0-1"]').click();
+    await expect(plan).toBeVisible();
+    await expect(page.locator('.hj-inline:visible')).toHaveCount(4);
+    await expect(page.locator('[data-journey-step="3"] .hj-try a')).toHaveCount(2);
     const steps = page.locator('[data-journey-step]');
     const tops = await steps.evaluateAll(els => els.map(e => Math.round(e.getBoundingClientRect().top)));
     expect(new Set(tops).size).toBe(1); // nebeneinander, nicht untereinander

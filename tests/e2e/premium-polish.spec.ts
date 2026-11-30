@@ -94,8 +94,10 @@ test.describe('Header', () => {
   test('has four nav entries, a DE|EN pill, a theme pill and a CTA', async ({ page }) => {
     await page.goto('/');
     await expect(page.locator('nav.site-nav > *')).toHaveCount(4);
-    await expect(page.locator('nav.site-nav > a', { hasText: 'Blog' })).toHaveCount(0);
-    await expect(page.locator('#guides-menu a', { hasText: 'Blog' })).toHaveCount(1);
+    // „Ratgeber" statt „Blog" (Audit 2, W9); Fragebögen stehen im Menü (U12).
+    await expect(page.locator('nav.site-nav a', { hasText: 'Blog' })).toHaveCount(0);
+    await expect(page.locator('#guides-menu a', { hasText: 'Alle Artikel' })).toHaveCount(1);
+    await expect(page.locator('#guides-menu a[href$="/fragebogen/"]')).toHaveCount(2);
     await expect(page.locator('#guides-menu a', { hasText: 'FAQ' })).toHaveCount(1);
     const lang = page.locator('header nav.lang-switcher a.lang-option');
     await expect(lang).toHaveCount(2);
@@ -253,7 +255,7 @@ test.describe('Header', () => {
     await expect(page.locator('#licenses-menu')).toBeVisible();
   });
 
-  test('mobile menu has Preise, a Ratgeber accordion with Blog, and CTA plus theme toggle in its footer', async ({ page }) => {
+  test('mobile menu has Preise, a Ratgeber accordion with all articles, and CTA plus theme toggle in its footer', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto('/');
     await page.locator('#mobile-menu-btn').click();
@@ -261,7 +263,10 @@ test.describe('Header', () => {
     await expect(page.locator('#mobile-menu .mobile-nav-link', { hasText: 'Preise' })).toBeVisible();
     await expect(page.locator('#mobile-menu > nav > a.mobile-nav-link', { hasText: 'Blog' })).toHaveCount(0);
     await page.locator('#mobile-menu .mobile-accordion-trigger', { hasText: 'Ratgeber' }).click();
-    await expect(page.locator('#mobile-acc-guides-body a', { hasText: 'Blog' })).toBeVisible();
+    await expect(page.locator('#mobile-acc-guides-body a', { hasText: 'Alle Artikel' })).toBeVisible();
+    // Zugeklappte Untermenüs sind nicht per Tab erreichbar (Audit 2, Z2).
+    await expect(page.locator('#mobile-acc-body a').first()).toBeHidden();
+    await expect(page.locator('#mobile-menu > nav > a', { hasText: 'Kontakt' })).toBeVisible();
     const footer = page.locator('#mobile-menu .mobile-menu-footer');
     await expect(footer.locator('a.mobile-cta-btn[data-cta-position="header"]')).toBeVisible();
     await expect(footer.locator('.theme-toggle .theme-choice')).toHaveCount(2);

@@ -53,13 +53,13 @@ test.describe('Seitenkopf', () => {
     // Lighthouse-Delta ist simulierte Schriftübertragung und unabhängig von font-display;
     // der Inhaber hat sich am 2026-10-21 für swap entschieden: Archivo immer, mit Schriftwechsel.
     await page.goto('/sbf-binnen/');
-    const displays = await page.evaluate(() => [...document.fonts].filter(f => f.family.includes('Archivo')).map(f => f.display));
+    const displays = await page.evaluate(() => [...document.fonts].filter(f => f.family.includes('Archivo Variable')).map(f => f.display));
     expect(displays.length).toBeGreaterThan(0);
     expect(new Set(displays)).toEqual(new Set(['swap']));
-    // Bleibt Archivo aus (kalter Besuch), fällt die H1 auf Inter zurück, nicht auf Arial Narrow.
-    expect(await page.locator('h1.pg-title').evaluate(el => getComputedStyle(el).fontFamily)).toMatch(/Archivo Variable"?,\s*"?Inter/);
+    // Bleibt Archivo aus (kalter Besuch), greift die angepasste Ersatzschrift (brand.css, Audit 2, R3): gleiche Maße, kein Sprung.
+    expect(await page.locator('h1.pg-title').evaluate(el => getComputedStyle(el).fontFamily)).toMatch(/Archivo Variable"?,\s*"?Archivo Ersatz/);
     await page.goto('/');
-    const home = await page.evaluate(() => [...document.fonts].filter(f => f.family.includes('Archivo')).map(f => f.display));
+    const home = await page.evaluate(() => [...document.fonts].filter(f => f.family.includes('Archivo Variable')).map(f => f.display));
     expect(home).toContain('swap');
   });
   test('Startseite behält ihre Bewertungszeile', async ({ page }) => {
