@@ -63,27 +63,34 @@ test.describe('Rechtstexte', () => {
     expect(await page.locator('main .pg-bullet').count()).toBeGreaterThanOrEqual(8);
     await expect(page.locator('main a.pg-link[href*="plausible.io"][target="_blank"] svg')).toHaveCount(1);
   });
-  test('Lange Titel brechen bei 375 px am weichen Trennstrich, nicht mitten im Wort', async ({ page }) => {
-    await page.setViewportSize({ width: 375, height: 800 });
-    for (const path of ['/nutzungsbedingungen/', '/datenschutz/']) {
-      await page.goto(path);
-      // Zeilenkästen des Titeltexts: eine verwaiste Endsilbe („…unge | n") wäre eine schmale letzte Zeile.
-      // Rechtecke je Zeile zusammenfassen (der eingefügte Trennstrich liefert ein eigenes schmales Rechteck).
-      const widths = await page.locator('h1.pg-title').evaluate(el => {
-        const range = document.createRange();
-        range.selectNodeContents(el);
-        const lines = new Map<number, number>();
-        for (const r of Array.from(range.getClientRects())) {
-          if (r.width <= 0) continue;
-          const key = Math.round(r.top);
-          lines.set(key, (lines.get(key) ?? 0) + r.width);
-        }
-        return Array.from(lines.values()).map(w => Math.round(w));
-      });
-      expect(widths.length).toBeGreaterThanOrEqual(2);
-      expect(Math.min(...widths)).toBeGreaterThan(80);
+  test('Lange Titel brechen am weichen Trennstrich, nicht mitten im Wort', async ({ page }) => {
+    // Bei 375 px passt „Datenschutzerklärung“ auf den Pixel genau in eine Zeile (je nach
+    // Schrift-Rendering 343 oder 344 von 343 px), ein Umbruch ist dort also nicht sicher.
+    // Bei 340 px fehlen gut 35 px: Dort muss der Titel zweizeilig sein.
+    for (const { width, minLines } of [{ width: 340, minLines: 2 }, { width: 375, minLines: 1 }]) {
+      await page.setViewportSize({ width, height: 800 });
+      for (const path of ['/nutzungsbedingungen/', '/datenschutz/']) {
+        await page.goto(path);
+        // Zeilenkästen des Titeltexts: eine verwaiste Endsilbe („…unge | n") wäre eine schmale letzte Zeile.
+        // Rechtecke je Zeile zusammenfassen (der eingefügte Trennstrich liefert ein eigenes schmales Rechteck).
+        const { widths, box } = await page.locator('h1.pg-title').evaluate(el => {
+          const range = document.createRange();
+          range.selectNodeContents(el);
+          const lines = new Map<number, number>();
+          for (const r of Array.from(range.getClientRects())) {
+            if (r.width <= 0) continue;
+            const key = Math.round(r.top);
+            lines.set(key, (lines.get(key) ?? 0) + r.width);
+          }
+          return { widths: Array.from(lines.values()).map(w => Math.round(w)), box: el.clientWidth };
+        });
+        expect(widths.length, `${path} ${width}`).toBeGreaterThanOrEqual(minLines);
+        expect(Math.min(...widths), `${path} ${width}`).toBeGreaterThan(80);
+        expect(Math.max(...widths), `${path} ${width}`).toBeLessThanOrEqual(box + 1);
+      }
     }
   });
+
   test('Nutzungsbedingungen: Schlüssel-Wert-Zeilen', async ({ page }) => {
     await page.goto('/nutzungsbedingungen/');
     expect(await page.locator('main .pg-kvs .pg-kv .pg-kv-k').count()).toBeGreaterThanOrEqual(4);
