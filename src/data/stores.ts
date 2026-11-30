@@ -13,8 +13,11 @@
 export const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.boatpass.app';
 export const APP_STORE_ID = '6797036145';
 export const APP_STORE_URL = `https://apps.apple.com/de/app/boatpass/id${APP_STORE_ID}`;
-/** Ohne Länderkürzel leitet Apple auf die Storefront der Besucher:innen weiter. */
-export const APP_STORE_URL_INTL = `https://apps.apple.com/app/boatpass/id${APP_STORE_ID}`;
+/**
+ * Englische Seiten: deutscher Store mit englischen Texten (gleiche Euro-Preise wie auf der Website).
+ * Nicht ohne Länderkürzel verlinken: Apple nimmt dann den US-Store, dort gibt es die App nicht (404).
+ */
+export const APP_STORE_URL_INTL = `${APP_STORE_URL}?l=en-GB`;
 
 /** Anbieter-Token für App-Store-Kampagnenlinks (App Store Connect, Analytics, Quellen).
  *  Leer = Links bleiben ohne Kampagne, nur Google Play bekommt eine Quelle. */

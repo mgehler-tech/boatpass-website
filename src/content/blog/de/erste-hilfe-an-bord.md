@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "first-aid-on-board"
 faq:
   - question: "Wie setze ich an Bord richtig einen Notruf ab?"
-    answer: "Über Funk auf dem internationalen Not- und Anrufkanal UKW-Kanal 16 mit Schiffsname, Position, Art des Notfalls und Personenzahl, oder telefonisch über die europaweite Notrufnummer 112, sofern Mobilfunkempfang besteht. Gib deine Position so genau wie möglich an, etwa mit GPS-Koordinaten oder markanten Landmarken."
+    answer: "Auf See über Funk auf dem internationalen Not- und Anrufkanal UKW-Kanal 16 mit Schiffsname, Position, Art des Notfalls und Personenzahl, oder telefonisch über die europaweite Notrufnummer 112, sofern Mobilfunkempfang besteht. Gib deine Position so genau wie möglich an, etwa mit GPS-Koordinaten oder markanten Landmarken."
   - question: "Was mache ich, wenn eine Person an Bord nicht mehr normal atmet?"
     answer: "Notruf veranlassen, dann sofort mit Herzdruckmassage in der Mitte des Brustkorbs beginnen, mit 100 bis 120 Kompressionen pro Minute und etwa 5 bis 6 Zentimetern Drucktiefe bei Erwachsenen. Wenn geübt, im Wechsel 30 Kompressionen und 2 Beatmungen durchführen und einen vorhandenen Defibrillator so früh wie möglich einsetzen."
   - question: "Was hilft bei Unterkühlung an Bord?"
@@ -53,7 +53,7 @@ Diese kurze Einschätzung entscheidet darüber, welche der folgenden Maßnahmen 
 
 Sobald klar ist, dass professionelle Hilfe gebraucht wird, hat der Notruf Vorrang vor fast allem anderen:
 
-- **Über Funk:** Der internationale Not- und Anrufkanal ist **UKW-Kanal 16**. Ein Mayday-Ruf enthält Schiffsname, Position, Art des Notfalls und Anzahl der Personen an Bord.
+- **Über Funk:** Der internationale Not- und Anrufkanal ist **UKW-Kanal 16**. Ein Mayday-Ruf enthält Schiffsname, Position, Art des Notfalls und Anzahl der Personen an Bord. Das gilt auf See. Auf Binnenschifffahrtsstraßen läuft der Funk über Kanal 10 (Schiff zu Schiff) und die Kanäle der Revierzentralen und Schleusen, im Notfall ebenfalls mit MAYDAY.
 - **Über Telefon:** Auf See und Binnenrevieren erreichst du in Deutschland ebenfalls den Rettungsdienst über den europaweiten Notruf **112**, sofern Mobilfunkempfang besteht.
 - **Position so genau wie möglich angeben:** GPS-Koordinaten, Kartenausschnitt oder markante Landmarken helfen den Rettungskräften, dich schnell zu finden.
 
@@ -137,4 +137,4 @@ Erste Hilfe an Bord folgt denselben Grundprinzipien wie an Land, kommt aber mit 
 - [European Resuscitation Council – Leitlinien 2025 (englisch)](https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english) – Ertrinken: fünf Beatmungen, danach Basismaßnahmen
 - [DRK – Ersticken](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/ersticken/) – bis zu fünf Rückenschläge und fünf Oberbauchkompressionen im Wechsel
 - [DRK – Verbrennungen](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/) und [Unterkühlungen](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/erfrierungen-und-unterkuehlungen/) – Kühlen von Brandwunden, langsames Aufwärmen, warme gezuckerte Getränke, kein Alkohol
-- [DGzRS – Rettungsleitstelle See (MRCC Bremen)](https://www.dgzrs.de/crews-stationen/die-zentrale-der-seenotretter) – Erreichbarkeit im Seenotfall, unter anderem über UKW-Kanal 16
+- [DGzRS – Rettungsleitstelle See (MRCC Bremen)](https://www.seenotretter.de/crews-stationen/rettungsleitstelle-see) – Erreichbarkeit im Seenotfall, unter anderem über UKW-Kanal 16

@@ -74,7 +74,7 @@ Neben der grundsätzlichen Unterscheidung zwischen SBF Binnen, SBF See und dem B
 
 ## Reviere ganz ohne Führerschein
 
-Nicht jedes Revier erfordert zwingend einen Sportbootführerschein. Bis 15 PS darfst du in Deutschland unter bestimmten Voraussetzungen führerscheinfrei fahren, allerdings gibt es dabei wichtige Ausnahmen und regionale Besonderheiten. Wer sich für ein kleineres, leistungsschwächeres Boot interessiert oder erst einmal ohne Prüfung Erfahrung sammeln möchte, findet die Details dazu in unserem Artikel [Boot fahren ohne Führerschein – die 15-PS-Regel](/blog/boot-fahren-ohne-fuehrerschein-15-ps/).
+Nicht jedes Revier erfordert zwingend einen Sportbootführerschein. Bis 15 PS (11,03 kW) mit Verbrennungsmotor oder 7,5 kW Dauerleistung mit Elektromotor darfst du in Deutschland unter bestimmten Voraussetzungen führerscheinfrei fahren, allerdings gibt es dabei wichtige Ausnahmen und regionale Besonderheiten. Wer sich für ein kleineres, leistungsschwächeres Boot interessiert oder erst einmal ohne Prüfung Erfahrung sammeln möchte, findet die Details dazu in unserem Artikel [Boot fahren ohne Führerschein – die 15-PS-Regel](/blog/boot-fahren-ohne-fuehrerschein-15-ps/).
 
 ## Welches Revier passt zu dir?
 
@@ -100,6 +100,6 @@ Deutschland bietet vom ruhigen Seenrevier bis zur tidenbeeinflussten Küste ein 
 ## Quellen
 
 - [Sportbootführerscheinverordnung (SpFV), § 3](https://www.gesetze-im-internet.de/spfv/__3.html) und [§ 4](https://www.gesetze-im-internet.de/spfv/__4.html) – Fahrerlaubnis für Binnen- bzw. Seeschifffahrtsstraßen
-- [SpFV, § 5](https://www.gesetze-im-internet.de/spfv/__5.html) – führerscheinfreie Grenze von 11,03 kW (15 PS) auf allen Binnen- und Seeschifffahrtsstraßen
+- [SpFV, § 5](https://www.gesetze-im-internet.de/spfv/__5.html) – führerscheinfreie Grenze von 11,03 kW (15 PS), bei Elektromotoren 7,5 kW (Betriebsart S1), auf allen Binnen- und Seeschifffahrtsstraßen
 - [Seeschifffahrtsstraßen-Ordnung (SeeSchStrO), § 1](https://www.gesetze-im-internet.de/seeschstro_1971/__1.html) – Abgrenzung der Seeschifffahrtsstraßen, einschließlich Nord-Ostsee-Kanal
 - [Landratsamt Bodenseekreis: Informationen zum Schifffahrtsrecht am Bodensee](https://bodenseekreis.de/fileadmin/02_verkehr_wirtschaft/schifffahrt/downloads/bootszulassung/info-schifffahrtsrecht-bodensee.pdf) – Schifferpatent nach der Bodensee-Schifffahrts-Ordnung (PDF)

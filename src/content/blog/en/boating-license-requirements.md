@@ -3,7 +3,7 @@ title: "Boating Licence Requirements – What You Need to Register"
 seoTitle: "Boating Licence Requirements in Germany"
 description: "All the requirements for the German boating licence: minimum age, medical certificate, documents and exam registration – explained step by step."
 date: 2026-04-15
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 6
 lang: en
@@ -27,7 +27,7 @@ howTo:
     - name: "Gather the documents"
       text: "Get all the documents from the checklist: application for admission, medical certificate, passport photo, and a copy of your car driving licence or a certificate of good conduct."
     - name: "Submit your registration"
-      text: "Submit the documents by post or online, depending on the examination board – usually one to two weeks before the exam date."
+      text: "Submit the documents by post or online, complete and no later than one week before the exam date."
     - name: "Transfer the exam fee"
       text: "Pay the fee together with the registration or as instructed by the examination board."
     - name: "Wait for confirmation"
@@ -88,7 +88,7 @@ The exam is administered by the **examination boards of the DMYV and DSV** – n
 
 1. **Find an exam date:** On the website of your regional examination board (e.g. DMYV exam center NRW, Bavaria, Schleswig-Holstein, etc.) you'll find the next dates.
 2. **Gather the documents:** Get all the documents from the checklist above.
-3. **Submit your registration:** By post or online (depending on the examination board) – usually **one to two weeks before the exam date** (the exact deadline is set by the examination board).
+3. **Submit your registration:** By post or online (depending on the examination board) – complete and no later than **one week before the exam date** (section 7(1) SpFV). It is better to submit them earlier, as some dates fill up before that.
 4. **Transfer the exam fee:** Together with the registration or as instructed by the examination board.
 5. **Wait for confirmation:** You'll receive an admission to the exam – with that you're registered.
 
@@ -118,7 +118,7 @@ You need a "certificate of good conduct for submission to an authority" (documen
 Sounds trivial, but it happens regularly. The passport photo has to be biometric (35 × 45 mm) – like for an ID card.
 
 ### Missed deadline
-Documents usually have to arrive one to two weeks before the exam date, depending on the examination board. Anyone who submits too late has to wait for the next date.
+The complete application must reach the examination board no later than one week before the exam date. Anyone who submits too late has to wait for the next date.
 
 ## Conclusion
 

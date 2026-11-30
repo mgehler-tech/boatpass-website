@@ -34,7 +34,7 @@ Diese neuen Dokumente heißen **Verbandsscheine** und sind nicht mehr „amtlich
 
 ## Zeitplan und Übergangsfristen
 
-Das Bundesministerium für Verkehr (BMV) hatte ursprünglich angestrebt, die neue Verordnung zu Beginn der Sportbootsaison 2026 in Kraft treten zu lassen. Dieser Termin ist inzwischen verstrichen: Die Verordnung befindet sich weiterhin in der rechtlichen Prüfung – unter anderem zur Frage der sogenannten Beleihung, also ob eine hoheitliche Aufgabe wie die Führerscheinausstellung ohne förmliche Beleihung an private Verbände übertragen werden darf. Ein neuer, verbindlicher Inkrafttretenstermin steht (Stand August 2026) noch nicht fest; als Zielkorridor für die Übergangsfrist im Führerscheinwesen wird derzeit der 01.01.2028 genannt.
+Das Bundesministerium für Verkehr (BMV) hatte ursprünglich angestrebt, die neue Verordnung zu Beginn der Sportbootsaison 2026 in Kraft treten zu lassen. Dieser Termin ist inzwischen verstrichen: Die Verordnung befindet sich weiterhin in der rechtlichen Prüfung – unter anderem zur Frage der sogenannten Beleihung, also ob eine hoheitliche Aufgabe wie die Führerscheinausstellung ohne förmliche Beleihung an private Verbände übertragen werden darf. Ein neuer, verbindlicher Inkrafttretenstermin steht nach dem letzten öffentlichen Stand (August 2026) noch nicht fest; als Zielkorridor für die Übergangsfrist im Führerscheinwesen wird derzeit der 01.01.2028 genannt.
 
 Konkret bedeutet das aktuell:
 
@@ -103,4 +103,4 @@ Falls du gerade auf dem Weg zum Sportbootführerschein bist, bleib dran: Die [Bo
 - [ELWIS – Sportbootführerscheine](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node.html) – aktuell geltende Rechtslage
 - [Sportbootführerscheinverordnung (SpFV)](https://www.gesetze-im-internet.de/spfv/) – gültige Fassung
 
-Stand dieses Artikels: Oktober 2026. Eine neue Verordnung ist bis dahin nicht in Kraft getreten.
+Stand dieses Artikels: 30. November 2026. Eine neue Verordnung ist bis dahin nicht in Kraft getreten.

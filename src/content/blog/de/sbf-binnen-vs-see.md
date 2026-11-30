@@ -85,7 +85,7 @@ Empfehlung der meisten Bootsschulen: Beginne mit dem **SBF See** (schwieriger), 
 
 **Langfristig beides wollen?** Mach die Kombiprüfung, spar dir die 100 € und die Doppelvorbereitung
 
-**Noch unsicher, welche Gewässer?** Starte mit SBF Binnen (günstiger, einfacher) und ergänze später den SBF See
+**Noch unsicher, welche Gewässer?** Starte mit dem SBF Binnen, wenn du erst einmal nur Flüsse und Seen im Blick hast. Weißt du schon, dass du beide Scheine willst, beginne mit dem SBF See.
 
 Wer über das Küstenrevier hinaus will, kann auf dem SBF See aufbauen: Der [Sportküstenschifferschein (SKS)](/blog/sportkuestenschifferschein-sks/) ist der nächste Schritt für Törns weiter vor der Küste und bei vielen Vercharterern im Ausland Pflicht.
 

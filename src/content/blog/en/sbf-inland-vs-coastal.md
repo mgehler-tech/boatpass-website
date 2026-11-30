@@ -82,7 +82,7 @@ Most instructors recommend starting with **SBF Coastal** (harder), then the inla
 
 **Want flexibility for both?** The combined exam saves money and preparation time
 
-**Still unsure?** Start with SBF Inland (cheaper, easier) and add coastal later
+**Still unsure?** Start with SBF Inland if you only have rivers and lakes in mind for now. If you already know you want both licences, start with SBF Coastal.
 
 If you want to go beyond coastal waters, you can build on the SBF Coastal: the [SKS (Sportküstenschifferschein)](/en/blog/sks-coastal-skippers-license/) is the next step for trips further offshore and is required by many charter companies abroad.
 

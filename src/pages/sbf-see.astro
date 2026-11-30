@@ -31,7 +31,7 @@ const breadcrumbSchema = {
 const faqs = [
   {
     q: 'Wo gilt der SBF See?',
-    a: 'Der SBF See berechtigt zur Fahrt auf den Seeschifffahrtsstraßen – den Küstengewässern von Nord- und Ostsee bis drei Seemeilen seewärts der Basislinie, den Fahrwassern innerhalb der Zwölf-Seemeilen-Zone sowie den seewärtigen Mündungsbereichen von Ems, Weser, Elbe, Trave und Warnow und dem Nord-Ostsee-Kanal. Anders als beim SBF Binnen gibt es keine Begrenzung der Bootslänge.',
+    a: 'Der SBF See berechtigt zur Fahrt auf den Seeschifffahrtsstraßen – den Küstengewässern von Nord- und Ostsee bis drei Seemeilen seewärts der Basislinie, den Fahrwassern innerhalb der Zwölf-Seemeilen-Zone sowie dem Nord-Ostsee-Kanal und den Unterläufen der großen Flüsse: Weser bis Bremen, Elbe bis zum Hamburger Hafen, Trave bis Lübeck, Warnow bis Rostock, Unterems. Anders als beim SBF Binnen gibt es keine Begrenzung der Bootslänge.',
   },
   {
     q: 'Wie läuft die SBF-See-Theorieprüfung ab?',
@@ -111,7 +111,7 @@ const courseSchema = {
 const compare = [
   { label: 'Revier', binnen: 'Flüsse, Kanäle & Binnenseen', see: 'Küstengewässer Nord- & Ostsee' },
   { label: 'Pflicht', binnen: 'über 11,03 kW (15 PS)', see: 'über 11,03 kW (15 PS)' },
-  { label: 'Bootslänge', binnen: 'unter Motor max. 20 m', see: 'keine Begrenzung' },
+  { label: 'Bootslänge', binnen: 'unter Motor unter 20 m', see: 'keine Begrenzung' },
   { label: 'Theorieprüfung', binnen: '30 Fragen · 45 Min', see: '30 Fragen + Navigation · 60 Min' },
   { label: 'Navigationsaufgabe', binnen: '–', see: 'ja (Kartenaufgabe)' },
   { label: 'Prüfungsgebühr 2026', binnen: '130,78 €', see: '148,38 €' },
@@ -258,12 +258,12 @@ const compare = [
     <section class="pg-section">
       <h2 class="pg-h2">Wo darf ich mit dem SBF See fahren?</h2>
       <p class="pg-p">
-        Der SBF See gilt auf den <strong>Seeschifffahrtsstraßen</strong>: den Küstengewässern von Nord- und Ostsee bis drei Seemeilen seewärts der Basislinie, den Fahrwassern innerhalb der Zwölf-Seemeilen-Zone sowie den seewärtigen Mündungen von Ems, Weser, Elbe, Trave und Warnow und dem Nord-Ostsee-Kanal. Eine Begrenzung der Bootslänge gibt es – anders als beim SBF Binnen – nicht.
+        Der SBF See gilt auf den <strong>Seeschifffahrtsstraßen</strong>: den Küstengewässern von Nord- und Ostsee bis drei Seemeilen seewärts der Basislinie, den Fahrwassern innerhalb der Zwölf-Seemeilen-Zone sowie dem Nord-Ostsee-Kanal und den Unterläufen der großen Flüsse: Weser bis Bremen, Elbe bis zum Hamburger Hafen, Trave bis Lübeck, Warnow bis Rostock, Unterems. Eine Begrenzung der Bootslänge gibt es – anders als beim SBF Binnen – nicht.
       </p>
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
           <p class="pg-card-title">Wo er gilt</p>
-          <p class="pg-card-text">Küstengewässer von Nord- und Ostsee, Mündungsbereiche und Nord-Ostsee-Kanal.</p>
+          <p class="pg-card-text">Küstengewässer von Nord- und Ostsee, Unterläufe der großen Flüsse und Nord-Ostsee-Kanal.</p>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">Voraussetzungen</p>

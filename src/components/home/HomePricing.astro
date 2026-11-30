@@ -11,6 +11,7 @@ import SectionHead from './SectionHead.astro';
 import StoreCta from './StoreCta.astro';
 import PlatformPrice from '../PlatformPrice.astro';
 import { useTranslations } from '../../i18n/index';
+import { SHARED_BASIS_QUESTIONS } from '../../data/catalogs';
 import { PLAY_STORE_URL, PRICES, bundleSaving, formatPrice, priceNote, type ProductKey } from '../../data/stores';
 
 interface Props {
@@ -66,7 +67,7 @@ const groups: { key: 'sbf' | 'funk'; title: string; note?: string; rows: Row[]; 
       { name: p.catalog1Name, sub: p.catalog1Tagline, questions: p.catalog1Questions, product: 'sbfBinnen', href: de ? '/sbf-binnen/' : '/en/sbf-inland/' },
       { name: p.catalog2Name, sub: p.catalog2Desc, questions: p.catalog2Questions, extra: p.catalog2Extra, product: 'sbfSee', href: de ? '/sbf-see/' : '/en/sbf-coastal/' },
     ],
-    bundle: { name: h.bundleName, sub: p.bundleTagline, questions: sum(p.catalog1Questions, p.catalog2Questions), extra: p.catalog2Extra, product: 'bundleSbf', parts: ['sbfBinnen', 'sbfSee'], choose: p.bundleChoose },
+    bundle: { name: h.bundleName, sub: p.bundleTagline, questions: sum(p.catalog1Questions, p.catalog2Questions, String(-SHARED_BASIS_QUESTIONS)), extra: p.catalog2Extra, product: 'bundleSbf', parts: ['sbfBinnen', 'sbfSee'], choose: p.bundleChoose },
   },
   {
     key: 'funk',

@@ -86,7 +86,7 @@ The structure of the exam is manageable, but not trivial:
 - **English:** As with the SRC, there is an English part with dictation and translation, because international marine radio is conducted in English.
 - **Practice:** A practical part on GMDSS equipment, where correct operation and the right order of steps matter.
 
-You can apply from the age of **18**, and on the exam day you must be at least 17 years and 9 months old. A preparation course is not mandatory, although some radio schools offer one. The official exam fee is the same throughout Germany: **187.48 euros**. If you already hold the SRC, you pay **138.63 euros**. An optional course comes on top. Always check current fees directly with the responsible body, as they can change.
+You can be admitted to the exam three months before your 18th birthday at the earliest, i.e. at 17 years and 9 months. You receive the certificate from the age of **18**. A preparation course is not mandatory, although some radio schools offer one. The official exam fee is the same throughout Germany: **187.48 euros**. If you already hold the SRC, you pay **138.63 euros**. An optional course comes on top. Always check current fees directly with the responsible body, as they can change.
 
 ## LRC straight away or SRC first?
 

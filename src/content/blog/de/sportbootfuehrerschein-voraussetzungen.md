@@ -3,7 +3,7 @@ title: "Sportbootführerschein Voraussetzungen – Was du für die Anmeldung bra
 seoTitle: "Sportbootführerschein: Voraussetzungen"
 description: "Alle Voraussetzungen für den Sportbootführerschein: Mindestalter, ärztliches Zeugnis, Unterlagen und Prüfungsanmeldung – Schritt für Schritt erklärt."
 date: 2026-04-15
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 6
 lang: de
@@ -27,7 +27,7 @@ howTo:
     - name: "Unterlagen zusammenstellen"
       text: "Besorge alle Dokumente aus der Checkliste: Antrag auf Zulassung, ärztliches Zeugnis, Passfoto sowie Kopie des Kfz-Führerscheins oder polizeiliches Führungszeugnis."
     - name: "Anmeldung einreichen"
-      text: "Reiche die Unterlagen per Post oder online ein – je nach Prüfungsausschuss meist ein bis zwei Wochen vor dem Prüfungstermin."
+      text: "Reiche die Unterlagen per Post oder online ein, vollständig und spätestens eine Woche vor dem Prüfungstermin."
     - name: "Prüfungsgebühr überweisen"
       text: "Überweise die Gebühr zusammen mit der Anmeldung oder gemäß Anweisung des Prüfungsausschusses."
     - name: "Bestätigung abwarten"
@@ -88,7 +88,7 @@ Die Prüfung wird von den **Prüfungsausschüssen des DMYV und DSV** abgenommen 
 
 1. **Prüfungstermin suchen:** Auf der Website deines regionalen Prüfungsausschusses (z. B. DMYV-Prüfungszentrum NRW, Bayern, Schleswig-Holstein etc.) findest du die nächsten Termine.
 2. **Unterlagen zusammenstellen:** Alle Dokumente aus der Checkliste oben besorgen.
-3. **Anmeldung einreichen:** Per Post oder online (je nach Prüfungsausschuss) – meist **ein bis zwei Wochen vor dem Prüfungstermin** (die genaue Frist legt der Prüfungsausschuss fest).
+3. **Anmeldung einreichen:** Per Post oder online (je nach Prüfungsausschuss) – vollständig und spätestens **eine Woche vor dem Prüfungstermin** (§ 7 Abs. 1 SpFV). Reiche sie lieber früher ein, manche Termine sind vorher ausgebucht.
 4. **Prüfungsgebühr überweisen:** Zusammen mit der Anmeldung oder laut Anweisung des Prüfungsausschusses.
 5. **Bestätigung abwarten:** Du bekommst eine Zulassung zur Prüfung – damit bist du angemeldet.
 
@@ -118,7 +118,7 @@ Du brauchst ein „Führungszeugnis zur Vorlage bei einer Behörde" (Belegart O)
 Klingt banal, passiert aber regelmäßig. Das Passfoto muss biometrisch sein (35 × 45 mm) – wie für den Personalausweis.
 
 ### Frist verpasst
-Unterlagen müssen je nach Prüfungsausschuss meist ein bis zwei Wochen vor dem Prüfungstermin eingehen. Wer zu spät einreicht, muss auf den nächsten Termin warten.
+Der vollständige Antrag muss spätestens eine Woche vor dem Prüfungstermin beim Prüfungsausschuss sein. Wer zu spät einreicht, muss auf den nächsten Termin warten.
 
 ## Fazit
 
