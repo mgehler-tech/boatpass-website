@@ -1,7 +1,7 @@
 ---
 title: "Kursumrechnung beim SBF See: rwK, mwK & MgK einfach erklärt"
 seoTitle: "Kursumrechnung SBF See: rwK, mwK, MgK"
-description: "rwK, mwK und MgK sicher umrechnen: Formel, Vorzeichen-Regel Ost/West und drei Rechenbeispiele für die SBF-See-Navigationsaufgabe – plus Beschickung für die Praxis."
+description: "rwK, mwK und MgK sicher umrechnen: Formel, Vorzeichen-Regel Ost/West und drei Rechenbeispiele für die SBF-See-Navigationsaufgabe, dazu Beschickung."
 date: 2026-06-05
 updated: 2026-11-30
 tags: ["Navigation"]

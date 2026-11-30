@@ -13,7 +13,7 @@ faq:
   - question: "Unterscheidet der SBF Binnen zwischen Motor und Segel?"
     answer: "Ja. Der SBF Binnen hat zwei getrennte Geltungsbereiche: unter Motor und unter Segel. Für den Geltungsbereich Segeln kommen 47 zusätzliche Segelfragen und eine eigene praktische Prüfung hinzu. Das Mindestalter liegt unter Motor bei 16 Jahren, unter Segel bereits bei 14 Jahren."
   - question: "Gilt der SBF See auch fürs Segeln?"
-    answer: "Der SBF See ist eine Fahrerlaubnis für Boote mit Antriebsmaschine (§ 4 SpFV). Reines Segeln ist auf Seeschifffahrtsstraßen führerscheinfrei. Eine Segelyacht mit mehr als 11,03 kW Motorleistung brauchst du trotzdem mit SBF See. Der Fragenkatalog umfasst 285 Fragen ohne gesonderten Segelblock, das Mindestalter liegt einheitlich bei 16 Jahren. Praktische Segelerfahrung sollte man trotzdem gezielt sammeln."
+    answer: "Der SBF See ist eine Fahrerlaubnis für Boote mit Antriebsmaschine (§ 4 SpFV). Reines Segeln ist auf Seeschifffahrtsstraßen führerscheinfrei. Für eine Segelyacht mit mehr als 11,03 kW Motorleistung brauchst du trotzdem den SBF See. Der Fragenkatalog umfasst 285 Fragen ohne gesonderten Segelblock, das Mindestalter liegt einheitlich bei 16 Jahren. Praktische Segelerfahrung sollte man trotzdem gezielt sammeln."
   - question: "Lohnt es sich, Motor und Segel gemeinsam zu lernen?"
     answer: "Wer sich noch nicht festlegen will oder ohnehin beides fahren möchte, spart mit einer gemeinsamen Vorbereitung eine spätere Zusatzprüfung samt neuer Anmeldung und Gebühr, zumal die Basisfragen identisch sind. Wer sicher nur Motorboot fährt, kann sich die 47 Segelfragen und die Segelpraxis sparen."
 ---

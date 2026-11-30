@@ -14,7 +14,7 @@ howTo:
   description: "Ein festes Schema für Ausweichfragen in der SBF-Prüfung – vom Fahrzeugtyp bis zur richtigen Ausweichregel."
   steps:
     - name: "Fahrzeugtypen bestimmen"
-      text: "Kläre, was du selbst bist und was der andere ist (Motor, Segel, Fischer …), und prüfe die Rangordnung. Binnen weicht ein Kleinfahrzeug immer dem größeren Fahrzeug aus."
+      text: "Kläre, was du selbst bist und was der andere ist (Motor, Segel, Fischer …), und prüfe die Rangordnung. Binnen weicht ein Kleinfahrzeug immer Fahrzeugen aus, die keine Kleinfahrzeuge sind."
     - name: "Begegnungssituation bestimmen"
       text: "Bei gleichem Fahrzeugtyp bestimmst du, ob die Begegnung entgegengesetzt, kreuzend oder ein Überholvorgang ist."
     - name: "Regel anwenden"

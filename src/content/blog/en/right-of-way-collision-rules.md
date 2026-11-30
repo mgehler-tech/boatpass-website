@@ -14,7 +14,7 @@ howTo:
   description: "A fixed scheme for give-way questions in the SBF exam – from vessel type to the correct give-way rule."
   steps:
     - name: "Identify both vessel types"
-      text: "Work out what you are and what the other vessel is (power, sail, fishing …), then check the hierarchy. Inland, small craft always give way to larger vessels."
+      text: "Work out what you are and what the other vessel is (power, sail, fishing …), then check the hierarchy. Inland, small craft always give way to vessels that are not small craft."
     - name: "Determine the encounter"
       text: "For vessels of the same type, determine whether the encounter is head-on, crossing, or overtaking."
     - name: "Apply the rule"

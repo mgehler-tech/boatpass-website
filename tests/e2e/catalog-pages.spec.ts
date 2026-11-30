@@ -134,7 +134,7 @@ test.describe('Übersichtsseiten', () => {
     ['binnen', 'de', '#themen'], ['see', 'de', '#themen'], ['binnen', 'en', '#topics'], ['see', 'en', '#topics'],
   ];
   for (const [catalog, lang, id] of hubs) {
-    test(`${catalog} ${lang}: Themenblock statt App-Kategorien, Herausgeber BMDV`, async ({ page }) => {
+    test(`${catalog} ${lang}: Themenblock statt App-Kategorien, Herausgeber Bundesverkehrsministerium`, async ({ page }) => {
       await page.goto(CATALOGS[catalog].hub[lang]);
       const block = page.locator(id);
       await expect(block.locator('a.cq-hub-row')).toHaveCount(TOPICS[catalog].length + 1);
@@ -144,7 +144,7 @@ test.describe('Übersichtsseiten', () => {
       }
       const main = await page.locator('main').innerText();
       expect(main).not.toMatch(/DSV|DMYV/);
-      expect(main).toContain('BMDV');
+      expect(main).toMatch(/Bundesverkehrsministerium|Federal Ministry of Transport/);
       await expect(page.getByRole('heading', { name: /Lernen nach Kategorie|Learn by category/ })).toHaveCount(0);
     });
   }
