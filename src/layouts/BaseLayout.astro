@@ -102,8 +102,11 @@ const { title, description, lang, ogImage, ogImageWidth, ogImageHeight, type, sh
       document.addEventListener('click', function (e) {
         var link = e.target.closest('a');
         if (!link || !link.href) return;
-        var event = link.href.indexOf('play.google.com') !== -1 ? 'play_store_click'
-          : link.href.indexOf('apps.apple.com') !== -1 ? 'app_store_click'
+        // Nur die eigenen Store-Einträge sind Konversionen. Auf den App-Vergleichen stehen
+        // auch Store-Links anderer Anbieter; sie laufen als competitor_click.
+        var event = /play\.google\.com\/.*[?&]id=com\.boatpass\.app(&|$)/.test(link.href) ? 'play_store_click'
+          : /apps\.apple\.com\/.*id6797036145/.test(link.href) ? 'app_store_click'
+          : /\/\/(play\.google|apps\.apple)\.com\//.test(link.href) ? 'competitor_click'
           : link.pathname === chooserPath ? 'app_chooser_click'
           : null;
         if (!event) return;
