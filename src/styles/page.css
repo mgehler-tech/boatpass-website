@@ -89,6 +89,11 @@
 .pg-aside { grid-area: aside; min-width: 0; }
 .pg-layout--wide { display: block; }
 .pg-layout--wide .pg-main { max-width: none; }
+/* Fließtext im breiten Layout auf lesbare Zeilenlänge begrenzen: Raster und
+   Banner nutzen die volle Containerbreite, Absätze, FAQ-Karten und Antwortbox
+   liefen auf dem Desktop sonst über ~1160px (bis ~155 Zeichen pro Zeile).
+   60ch ergibt ~80 Zeichen pro Zeile; auf dem Handy greift die Grenze nicht. */
+.pg-layout--wide :is(.pg-p, .pg-faq, .pg-answer) { max-width: 60ch; }
 @media (min-width: 1024px) {
   .pg-layout--read {
     grid-template-columns: minmax(0, 1fr) 320px;
