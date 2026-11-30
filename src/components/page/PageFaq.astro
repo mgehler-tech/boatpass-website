@@ -48,7 +48,7 @@ const H = `h${level}` as 'h2' | 'h3';
     padding: 16px 22px;
     cursor: pointer;
     list-style: none;
-    font: 650 16px/1.4 var(--h-sans);
+    font: 650 var(--h-t4)/1.4 var(--h-sans);
     color: var(--h-ink);
   }
   .pg-faq-q::-webkit-details-marker { display: none; }
@@ -57,7 +57,7 @@ const H = `h${level}` as 'h2' | 'h3';
   .pg-faq-q:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -3px; border-radius: var(--h-r); }
   .pg-faq-q svg { flex: none; color: var(--h-blue-ink); transition: transform 0.25s var(--h-ease); }
   .pg-faq-item[open] > .pg-faq-q svg { transform: rotate(90deg); }
-  .pg-faq-a { max-width: calc(68ch + 44px); padding: 0 22px 20px; font-size: 16px; line-height: 1.65; color: var(--h-text); }
+  .pg-faq-a { max-width: calc(68ch + 44px); padding: 0 22px 20px; font-size: var(--h-t4); line-height: 1.65; color: var(--h-text); }
   .pg-faq-a p { margin: 0; }
   .pg-faq-a p + p, .pg-faq-a ul, .pg-faq-a ol { margin-top: 10px; }
   .pg-faq-a a { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }

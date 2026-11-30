@@ -174,14 +174,14 @@ const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
   @media (max-width: 639px) {
     .footer-col--guides { display: none; }
   }
-  .footer-col-title { margin: 0 0 6px; font: 600 14px/1.4 var(--h-sans); color: var(--h-ink); }
+  .footer-col-title { margin: 0 0 6px; font: 600 var(--h-t2)/1.4 var(--h-sans); color: var(--h-ink); }
   .footer-links { margin: 0; padding: 0; list-style: none; }
   .footer-links a {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
     padding-block: 10px;
-    font: 400 15px/1.4 var(--h-sans);
+    font: 400 var(--h-t3)/1.4 var(--h-sans);
     color: var(--h-text);
     text-decoration: none;
     transition: color 0.15s ease;
@@ -196,14 +196,14 @@ const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
     gap: 0 20px;
     margin-bottom: 16px;
   }
-  .footer-social-title { margin: 0; font: 600 14px/1.4 var(--h-sans); color: var(--h-ink); }
+  .footer-social-title { margin: 0; font: 600 var(--h-t2)/1.4 var(--h-sans); color: var(--h-ink); }
   .footer-social-links { display: flex; flex-wrap: wrap; gap: 0 20px; margin: 0; padding: 0; list-style: none; }
   .footer-social-links a {
     display: inline-flex;
     align-items: center;
     gap: 8px;
     min-height: 44px;
-    font: 400 15px/1.4 var(--h-sans);
+    font: 400 var(--h-t3)/1.4 var(--h-sans);
     color: var(--h-text);
     text-decoration: none;
     transition: color 0.15s ease;
@@ -221,17 +221,17 @@ const columns: { heading: string; links: FooterLink[]; guides?: boolean }[] = [
     padding-top: 12px;
     border-top: 1px solid var(--h-line);
   }
-  .footer-copyright { margin: 0; font-size: 13px; color: var(--h-muted); }
+  .footer-copyright { margin: 0; font-size: var(--h-t1); color: var(--h-muted); }
   .footer-legal-link {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
-    font-size: 13px;
+    font-size: var(--h-t1);
     color: var(--h-muted);
     text-decoration: none;
   }
   .footer-legal-link:hover { color: var(--h-ink); text-decoration: underline; text-underline-offset: 4px; }
-  .footer-made { margin: 4px 0 0; font-size: 13px; color: var(--h-muted); }
+  .footer-made { margin: 4px 0 0; font-size: var(--h-t1); color: var(--h-muted); }
 
   .site-footer a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
   @media (prefers-reduced-motion: reduce) {

@@ -196,7 +196,7 @@ const lastGroup = groups[groups.length - 1].key;
     .hp-plan + .hp-plan { border-top: 0; border-left: 1px solid var(--h-line); }
   }
   .hp-plan--cta { display: flex; align-items: center; }
-  .hp-plan-label { margin: 0; font-family: var(--h-sans); font-size: 13px; color: var(--h-muted); }
+  .hp-plan-label { margin: 0; font-family: var(--h-sans); font-size: var(--h-t1); color: var(--h-muted); }
   .hp-plan-price {
     margin: 8px 0 6px;
     font-family: var(--h-display);
@@ -210,16 +210,16 @@ const lastGroup = groups[groups.length - 1].key;
   .hp-plan-unit {
     font-family: var(--h-sans);
     font-stretch: 100%;
-    font-size: 13px;
+    font-size: var(--h-t1);
     font-weight: 400;
     color: var(--h-muted);
   }
-  .hp-plan-sub { margin: 0; font-size: 15px; color: var(--h-muted); }
+  .hp-plan-sub { margin: 0; font-size: var(--h-t3); color: var(--h-muted); }
   .hp-plan-list {
     margin: 14px 0 0;
     padding: 0;
     list-style: none;
-    font-size: 15px;
+    font-size: var(--h-t3);
     line-height: 1.5;
     color: var(--h-text);
   }
@@ -247,7 +247,7 @@ const lastGroup = groups[groups.length - 1].key;
     line-height: 1.1;
     color: var(--h-ink);
   }
-  .hp-group-note { margin: 0; font-family: var(--h-sans); font-size: 13px; color: var(--h-muted); }
+  .hp-group-note { margin: 0; font-family: var(--h-sans); font-size: var(--h-t1); color: var(--h-muted); }
 
   .hp-rows {
     margin: 0;
@@ -272,9 +272,9 @@ const lastGroup = groups[groups.length - 1].key;
   .hp-row:hover { background: var(--h-blue-wash); }
   .hp-row:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -3px; border-radius: var(--h-r); }
   .hp-name { display: flex; flex-direction: column; gap: 2px; grid-row: 1; grid-column: 1; min-width: 0; }
-  .hp-name-main { font: 650 18px/1.3 var(--h-sans); color: var(--h-ink); }
-  .hp-name-sub { font-size: 14px; line-height: 1.45; color: var(--h-muted); }
-  .hp-cell { grid-row: 2; grid-column: 1 / -1; font: 400 14px/1.5 var(--h-sans); color: var(--h-muted); }
+  .hp-name-main { font: 650 var(--h-t5)/1.3 var(--h-sans); color: var(--h-ink); }
+  .hp-name-sub { font-size: var(--h-t2); line-height: 1.45; color: var(--h-muted); }
+  .hp-cell { grid-row: 2; grid-column: 1 / -1; font: 400 var(--h-t2)/1.5 var(--h-sans); color: var(--h-muted); }
   .hp-price {
     grid-row: 1;
     grid-column: 2;
@@ -282,15 +282,15 @@ const lastGroup = groups[groups.length - 1].key;
     word-spacing: var(--h-ws);
     font-stretch: 82%;
     font-weight: 720;
-    font-size: 22px;
+    font-size: var(--h-t6);
     line-height: 1.2;
     text-align: right;
     white-space: nowrap;
     color: var(--h-ink);
   }
-  .hp-strike { display: block; font: 400 14px/1.3 var(--h-sans); word-spacing: normal; color: var(--h-muted); }
+  .hp-strike { display: block; font: 400 var(--h-t2)/1.3 var(--h-sans); word-spacing: normal; color: var(--h-muted); }
   .hp-save { margin-left: 14px; font-weight: 600; color: var(--h-stbd-ink); }
-  .hp-go { display: none; align-items: center; justify-self: end; gap: 6px; font: 650 15px/1.3 var(--h-sans); color: var(--h-blue-ink); }
+  .hp-go { display: none; align-items: center; justify-self: end; gap: 6px; font: 650 var(--h-t3)/1.3 var(--h-sans); color: var(--h-blue-ink); }
   .hp-chevron { transition: transform 0.3s var(--h-ease); }
   .hp-row:hover .hp-chevron { transform: translateX(4px); }
   /* Das Paket: hinterlegt, mit Kaufbutton als Teil der Zeile. */
@@ -300,15 +300,15 @@ const lastGroup = groups[groups.length - 1].key;
   .hp-row--bundle:hover .hp-buy { background: var(--h-btn-hover); }
   @media (min-width: 760px) {
     .hp-row { grid-template-columns: minmax(0, 1fr) 260px 130px 150px; gap: 24px; align-items: center; padding: 16px 28px; }
-    .hp-name-sub, .hp-cell { font-size: 15px; }
+    .hp-name-sub, .hp-cell { font-size: var(--h-t3); }
     .hp-cell { grid-row: 1; grid-column: 2; }
-    .hp-price { grid-column: 3; font-size: 24px; }
+    .hp-price { grid-column: 3; font-size: var(--h-t6); }
     .hp-go, .hp-row--bundle .hp-go { display: inline-flex; grid-column: 4; justify-self: end; margin: 0; }
   }
   /* Preishinweis: mindestens 13 px in --h-muted (6:1 auf Papier), weil
      Ehrlichkeit bei Preisen ein Grundsatz ist (PRODUCT.md) und kein
      Kleingedrucktes sein soll. */
-  .hp-price-note { max-width: 72ch; margin: 14px 0 0; font-size: 14px; line-height: 1.55; color: var(--h-muted); }
+  .hp-price-note { max-width: 72ch; margin: 14px 0 0; font-size: var(--h-t2); line-height: 1.55; color: var(--h-muted); }
 
   /* ── Schein-Finder ── */
   .hp-finder {
@@ -324,8 +324,8 @@ const lastGroup = groups[groups.length - 1].key;
     text-decoration: none;
   }
   .hp-finder-text { display: flex; flex-direction: column; gap: 2px; }
-  .hp-finder-text strong { font-size: 17px; color: var(--h-ink); }
-  .hp-finder-text span { font-size: 15px; color: var(--h-muted); }
+  .hp-finder-text strong { font-size: var(--h-t5); color: var(--h-ink); }
+  .hp-finder-text span { font-size: var(--h-t3); color: var(--h-muted); }
   .hp-finder-cta { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: var(--h-blue-ink); transition: gap 0.3s var(--h-ease); }
   .hp-finder:hover .hp-finder-cta { gap: 10px; }
   .hp-finder:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 4px; }

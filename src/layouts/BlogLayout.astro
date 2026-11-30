@@ -395,25 +395,25 @@ const breadcrumbSchema = {
   .ar { padding-top: calc(64px + clamp(40px, 6vw, 72px)); padding-bottom: clamp(64px, 8vw, 112px); }
   .ar-head { max-width: 880px; }
   .ar-title { font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.02; }
-  .ar-by { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin: 20px 0 0; font-size: 15px; line-height: 1.4; color: var(--h-muted); }
+  .ar-by { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin: 20px 0 0; font-size: var(--h-t3); line-height: 1.4; color: var(--h-muted); }
   .ar-author { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 650; color: var(--h-ink); text-decoration: none; }
   .ar-author:hover span { text-decoration: underline; text-underline-offset: 3px; }
   .ar-author img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
   .ar-image { display: block; width: 100%; max-width: 720px; height: auto; aspect-ratio: 16 / 9; margin-top: 28px; border-radius: var(--h-r); object-fit: cover; }
   .ar .toc-inline { margin-top: 28px; }
   .article-main { max-width: 720px; margin-top: 32px; }
-  .ar-foot { display: grid; gap: clamp(48px, 6vw, 64px); max-width: 720px; margin-top: clamp(48px, 6vw, 64px); }
+  .ar-foot { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(48px, 6vw, 64px); max-width: 720px; margin-top: clamp(48px, 6vw, 64px); }
   .ar-foot .pg-h2--sm { margin-bottom: 8px; }
   .ar-bio { display: flex; gap: 20px; align-items: flex-start; padding-block: 28px; border-block: 1px solid var(--h-line); }
   .ar-bio img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex: none; }
-  .ar-bio-name { margin: 0 0 6px; font-size: 15px; line-height: 1.4; color: var(--h-muted); }
-  .ar-bio-name a { display: block; font: 650 17px/1.4 var(--h-sans); color: var(--h-ink); text-decoration: none; }
+  .ar-bio-name { margin: 0 0 6px; font-size: var(--h-t3); line-height: 1.4; color: var(--h-muted); }
+  .ar-bio-name a { display: block; font: 650 var(--h-t5)/1.4 var(--h-sans); color: var(--h-ink); text-decoration: none; }
   .ar-bio-name a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .ar-bio-name span { display: block; }
   .ar-related a { align-items: baseline; padding: 12px 0; font-weight: 600; line-height: 1.4; }
-  .ar-min { display: inline-flex; align-items: center; gap: 6px; flex: none; font-weight: 450; color: var(--h-muted); }
+  .ar-min { display: inline-flex; align-items: center; gap: 6px; flex: none; max-width: 100%; font-weight: 450; color: var(--h-muted); }
 
-  .article-body { font-size: 17px; line-height: 1.7; color: var(--h-text); overflow-wrap: break-word; }
+  .article-body { font-size: var(--h-t5); line-height: 1.7; color: var(--h-text); overflow-wrap: break-word; }
 
   /* ── Inhaltsverzeichnis ── Farben über --h-*-Tokens, Dark Mode automatisch. */
   .toc-list { margin: 0; padding: 0; list-style: none; }
@@ -421,7 +421,7 @@ const breadcrumbSchema = {
     display: block;
     padding: 10px 12px;
     border-radius: var(--h-r-sm);
-    font-size: 15px;
+    font-size: var(--h-t3);
     line-height: 1.4;
     color: var(--h-text);
     text-decoration: none;
@@ -455,8 +455,8 @@ const breadcrumbSchema = {
   }
   .toc-inline[open] summary::after { transform: translateY(2px) rotate(-135deg); }
   .toc-inline summary:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
-  .toc-inline-label { font: 650 16px/1.4 var(--h-sans); color: var(--h-ink); }
-  .toc-inline-count { font-size: 14px; color: var(--h-muted); }
+  .toc-inline-label { font: 650 var(--h-t4)/1.4 var(--h-sans); color: var(--h-ink); }
+  .toc-inline-count { font-size: var(--h-t2); color: var(--h-muted); }
   .toc-inline .toc-list { padding: 0 6px 12px; }
 
   /* Ab 1200px sitzt das Verzeichnis rechts neben dem Artikeltext und läuft darin
@@ -468,8 +468,8 @@ const breadcrumbSchema = {
     .toc-inline { display: none; }
     .toc-rail { display: block; position: absolute; top: 0; bottom: 0; left: calc(100% + 72px); width: 300px; }
     .toc-rail-inner { position: sticky; top: 96px; max-height: calc(100vh - 128px); overflow-y: auto; overscroll-behavior: contain; }
-    .toc-rail-title { margin: 0 0 8px; padding: 0 12px; font: 650 15px/1.4 var(--h-sans); color: var(--h-ink); }
-    .toc-rail .toc-list a { padding: 7px 12px; font-size: 14px; color: var(--h-muted); }
+    .toc-rail-title { margin: 0 0 8px; padding: 0 12px; font: 650 var(--h-t3)/1.4 var(--h-sans); color: var(--h-ink); }
+    .toc-rail .toc-list a { padding: 7px 12px; font-size: var(--h-t2); color: var(--h-muted); }
     .toc-rail .toc-list a:hover { color: var(--h-ink); }
     .toc-rail .toc-list a[aria-current] { background: var(--h-blue-wash); color: var(--h-blue-ink); font-weight: 650; }
   }
@@ -514,7 +514,7 @@ const breadcrumbSchema = {
   .article-body img { max-width: 100%; height: auto; border-radius: var(--h-r-md); }
 
   /* Tabellen: Haarlinien statt Zebra. Schmal scrollt nur die Tabelle. */
-  .article-body table { width: 100%; margin-bottom: 1.6em; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+  .article-body table { width: 100%; margin-bottom: 1.6em; border-collapse: collapse; font-size: var(--h-t3); line-height: 1.5; }
   .article-body th { padding: 10px 14px 10px 0; border-bottom: 1px solid var(--h-line-2); text-align: left; font-weight: 650; color: var(--h-ink); }
   .article-body td { padding: 10px 14px 10px 0; border-bottom: 1px solid var(--h-line); vertical-align: top; }
   .article-body tr > :last-child { padding-right: 0; }

@@ -24,7 +24,7 @@ faq:
 
 "Do I even need a boating licence?" – that's the first question almost everyone asks. The good news: in Germany you can operate many motorboats without any licence at all. The catch: there are exceptions, special rules, and limits that are reached faster than you'd think. Here's exactly what's allowed – and when you need the German Sportbootführerschein (SBF).
 
-## The Basic Rule: License-Free Up to 15 HP
+## The Basic Rule: Licence-Free Up to 15 HP
 
 Germany has long applied the so-called **15-HP rule**: you may operate motorboats with a power output **up to and including 15 HP (11.03 kW)** without an official recreational boating licence – on both inland and coastal (sea) waterways.
 

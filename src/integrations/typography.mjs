@@ -44,7 +44,7 @@ const STEMS = [
   'Küsten|verkehrszone', 'Küsten|gewässer', 'Binnen|gewässer', 'Einzel|gefahrenstelle', 'Betonnungs|richtung', 'Bezugs|wasserstand', 'Hochwasser|marke', 'Niedrigwasser|zeit', 'Durchfahrts|höhe',
   'Pflicht|ausstattung', 'Ausstattungs|merkmal', 'Kennzeichnungs|art', 'Boots|kennzeichen', 'Boots|fahrschule', 'Wasser|fahrschule', 'Übergabe|protokoll', 'Winterlager|vertrag', 'Flaggen|zertifikat', 'Ersatz|ausfertigung', 'Ordnungs|widrigkeit', 'Fahr|untüchtigkeit',
   'Wetter|information', 'Wetter|entwicklung', 'See|wetterbericht', 'Starkwind|warnung', 'Gewitter|verhalten', 'Sonder|veranstaltung', 'Sonder|vorschrift', 'Sonder|regelung', 'Schnellfahr|korridor', 'Verhaltens|maßregel', 'Verwechslungs|gefahr', 'Verwechslungs|falle',
-  'manövrier|behindert', 'manövrier|unfähig', 'Manövrier|fähigkeit', 'Manövrier|unfähig', 'Entscheidungs|hilfe', 'Gesamt|fragenkatalog', 'Fragen|korrektur', 'Segel|zusatzfrage', 'Kosten|vergleich', 'Anmelde|voraussetzung', 'Voraus|setzung', 'Vergleichs|tabelle', 'Übersichts|tabelle', 'Auftriebs|klasse', 'Rettungs|weste', 'Bearbeitungs|dauer', 'Gelegenheits|lerner', 'Besondere|rheiten',
+  'manövrier|behindert', 'manövrier|unfähig', 'Manövrier|fähigkeit', 'Manövrier|unfähig', 'Entscheidungs|hilfe', 'Gesamt|fragenkatalog', 'Fragen|korrektur', 'Segel|zusatzfrage', 'Kosten|vergleich', 'Anmelde|voraussetzung', 'Voraus|setzung', 'Vergleichs|tabelle', 'Übersichts|tabelle', 'Auftriebs|klasse', 'Übernahme|check', 'BOOTS|AUSBILDUNG', 'Rettungs|weste', 'Bearbeitungs|dauer', 'Gelegenheits|lerner', 'Besondere|rheiten',
 ].sort((a, b) => b.length - a.length);
 
 const stemRe = new RegExp(`(?<![\\p{L}${SHY}])(?:${STEMS.map((s) => s.replaceAll('|', '')).join('|')})`, 'gu');

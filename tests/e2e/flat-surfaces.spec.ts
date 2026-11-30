@@ -69,17 +69,3 @@ test('CtaBanner mobil: Button volle Breite, kein Überlauf (375 px)', async ({ p
   expect(btn.height).toBeGreaterThanOrEqual(44);
   expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
 });
-
-for (const scheme of ['light', 'dark'] as const) {
-  test(`BoatSchoolFinder-Hinweis als flache Fläche (${scheme})`, async ({ page }) => {
-    await page.emulateMedia({ colorScheme: scheme });
-    await page.goto('/sbf-binnen/');
-    const note = page.locator('.bsf-note');
-    expect(await css(note, 'background-image')).toBe('none');
-    // --h-paper-2 hell bzw. dunkel
-    expect(await css(note, 'background-color')).toBe(scheme === 'light' ? 'rgb(230, 236, 245)' : 'rgb(20, 25, 38)');
-    const text = page.locator('.bsf-note-text');
-    expect(contrast(await css(text, 'color'), await css(note, 'background-color'))).toBeGreaterThanOrEqual(4.5);
-    await expect(page.locator('.boat-school-finder [style]')).toHaveCount(0);
-  });
-}

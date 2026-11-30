@@ -114,12 +114,12 @@ const platforms = (app: LearningApp) => [app.playUrl && 'Android', app.appStoreU
 
 <style is:global>
   .cmp { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); overflow: hidden; }
-  .cmp caption { caption-side: top; padding: 0 0 14px; text-align: left; font-size: 15px; line-height: 1.5; color: var(--h-muted); }
-  .cmp thead th { padding: 14px 24px 12px; text-align: left; font: 500 14px/1.3 var(--h-sans); color: var(--h-muted); }
-  .cmp-row > * { padding: 16px 24px; border-top: 1px solid var(--h-line); text-align: left; vertical-align: middle; font-size: 15px; line-height: 1.45; color: var(--h-text); }
+  .cmp caption { caption-side: top; padding: 0 0 14px; text-align: left; font-size: var(--h-t3); line-height: 1.5; color: var(--h-muted); }
+  .cmp thead th { padding: 14px 24px 12px; text-align: left; font: 500 var(--h-t2)/1.3 var(--h-sans); color: var(--h-muted); }
+  .cmp-row > * { padding: 16px 24px; border-top: 1px solid var(--h-line); text-align: left; vertical-align: middle; font-size: var(--h-t3); line-height: 1.45; color: var(--h-text); }
   .cmp-row th { font-weight: 400; width: 26%; }
-  .cmp-name { display: block; font: 650 16px/1.35 var(--h-sans); color: var(--h-ink); }
-  .cmp-vendor { display: block; font-size: 14px; color: var(--h-muted); }
+  .cmp-name { display: block; font: 650 var(--h-t4)/1.35 var(--h-sans); color: var(--h-ink); }
+  .cmp-vendor { display: block; font-size: var(--h-t2); color: var(--h-muted); }
   .cmp-store { display: grid; grid-template-columns: 34px 38px auto; gap: 6px; white-space: nowrap; color: var(--h-muted); }
   .cmp-store b { font-weight: 650; color: var(--h-ink); }
   .cmp-platform { white-space: nowrap; color: var(--h-muted); }
@@ -133,13 +133,13 @@ const platforms = (app: LearningApp) => [app.playUrl && 'Android', app.appStoreU
   .h-js .cmp-app:not(.is-open) .cmp-more { display: none; }
   .cmp-more td { padding: 0 24px 22px; }
   .cmp-facts { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 16px 32px; margin: 4px 0 14px; }
-  .cmp-facts dt { font-size: 14px; color: var(--h-muted); }
-  .cmp-facts dd { margin: 2px 0 0; font-size: 15px; line-height: 1.45; color: var(--h-ink); }
-  .cmp-summary { margin: 0; max-width: 72ch; font-size: 15px; line-height: 1.6; color: var(--h-text); }
+  .cmp-facts dt { font-size: var(--h-t2); color: var(--h-muted); }
+  .cmp-facts dd { margin: 2px 0 0; font-size: var(--h-t3); line-height: 1.45; color: var(--h-ink); }
+  .cmp-summary { margin: 0; max-width: 72ch; font-size: var(--h-t3); line-height: 1.6; color: var(--h-text); }
   .cmp-summary strong { font-weight: 650; color: var(--h-ink); }
-  .cmp-note { margin: 8px 0 0; font-size: 14px; color: var(--h-muted); }
+  .cmp-note { margin: 8px 0 0; font-size: var(--h-t2); color: var(--h-muted); }
   .cmp-links { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 8px 0 -8px; }
-  .cmp-links a { display: inline-flex; align-items: center; min-height: 44px; font: 600 15px/1.3 var(--h-sans); color: var(--h-blue-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+  .cmp-links a { display: inline-flex; align-items: center; min-height: 44px; font: 600 var(--h-t3)/1.3 var(--h-sans); color: var(--h-blue-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
   .cmp-app--own > tr > * { background: var(--h-blue-wash); }
   .cmp-app--own .cmp-vendor { font-weight: 600; color: var(--h-blue-ink); }
   @media (max-width: 759.98px) {
@@ -156,7 +156,7 @@ const platforms = (app: LearningApp) => [app.playUrl && 'Android', app.appStoreU
     .cmp-row th { width: auto; }
     .cmp-store { grid-template-columns: 30px auto; }
     .cmp-n, .cmp-platform { display: none; }
-    .cmp-price { grid-column: 1 / 3; font-size: 14px; color: var(--h-muted); }
+    .cmp-price { grid-column: 1 / 3; font-size: var(--h-t2); color: var(--h-muted); }
     .cmp-toggle-cell { grid-column: 3; grid-row: 1 / 3; width: auto; align-self: center; }
     .cmp-toggle { margin: -12px; }
     .cmp-more { display: block; padding: 0 16px 16px; }

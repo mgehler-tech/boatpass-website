@@ -33,7 +33,8 @@ test.describe('Impressum', () => {
 
 test.describe('Rechtstexte', () => {
   // Sichtbarer Text vor der Umstellung (tests/e2e/fixtures/legal-text, einmalig gesichert);
-  // Pfeilzeichen wurden zu Icons, Groß-/Kleinschreibung hängt an text-transform.
+  // Pfeilzeichen wurden zu Icons, Groß-/Kleinschreibung hängt an text-transform. Über dem
+  // Titel steht am Handy die Brotkrume zur Ebene darüber (Start/Home).
   // rootDir ist das testDir (tests/e2e).
   const fixture = (slug: string) => readFileSync(join(test.info().config.rootDir, 'fixtures/legal-text', `${slug}.txt`), 'utf8');
   // PageLink external ergänzt einen Screenreader-Hinweis; der ist kein Inhalt des Rechtstexts.
@@ -98,15 +99,16 @@ test.describe('Rechtstexte', () => {
 
 test.describe('Über uns', () => {
   test('DE: Kopf mit Store-Button, Porträt lädt eager, Versprechen-Liste', async ({ page }) => {
-    await expectMigrated(page, '/ueber-uns/', { h1: /BoatPass/, facts: 0, cta: true, variant: 'narrow' });
+    await expectMigrated(page, '/ueber-uns/', { h1: /BoatPass/, facts: 0, cta: true, variant: 'wide' });
     await expect(page.locator('main .pg-portrait img[loading="eager"][fetchpriority="high"]')).toHaveCount(1);
     await expect(page.locator('main .pg-portrait .pg-card-title')).toContainText('Marius Gehler');
-    await expect(page.locator('main .pg-checks .pg-check')).toHaveCount(5);
-    expect(await page.locator('main .pg-card--legal').count()).toBeGreaterThanOrEqual(5);
+    await expect(page.locator('main .pg-checks .pg-check svg')).toHaveCount(5);
+    // Fließtext steht frei, nicht in Karten (I4).
+    await expect(page.locator('main .pg-card--legal')).toHaveCount(0);
     await expect(page.locator('main [style*="color:#"], main [style*="background:"]')).toHaveCount(0);
   });
   test('EN parity', async ({ page }) => {
-    await expectMigrated(page, '/en/about/', { h1: /BoatPass/i, facts: 0, cta: true, variant: 'narrow' });
+    await expectMigrated(page, '/en/about/', { h1: /BoatPass/i, facts: 0, cta: true, variant: 'wide' });
     await expect(page.locator('main .pg-portrait img[loading="eager"][fetchpriority="high"]')).toHaveCount(1);
     await expect(page.locator('main .pg-checks .pg-check')).toHaveCount(5);
   });
@@ -114,8 +116,11 @@ test.describe('Über uns', () => {
 
 test.describe('Kontakt', () => {
   const FORM_ENDPOINT = 'https://formspree.io/f/xgoqqywe'; // aus kontakt.astro / contact.astro
-  test('DE: schmale Spalte, Formular unverändert, Erfolgsbox als Hinweis', async ({ page }) => {
-    await expectMigrated(page, '/kontakt/', { h1: /Schreib uns/, facts: 0, cta: false, variant: 'narrow' });
+  test('DE: Formular mit Person daneben, autocomplete, Erfolgsbox als Hinweis', async ({ page }) => {
+    await expectMigrated(page, '/kontakt/', { h1: /Schreib mir/, facts: 0, cta: false, variant: 'wide' });
+    await expect(page.locator('#kontakt-form input#name')).toHaveAttribute('autocomplete', 'name');
+    await expect(page.locator('#kontakt-form input#email')).toHaveAttribute('autocomplete', 'email');
+    await expect(page.locator('.pg-person img')).toBeVisible();
     await expect(page.locator('#kontakt-form input#name')).toBeVisible();
     await expect(page.locator('#kontakt-form input#email')).toBeVisible();
     await expect(page.locator('#kontakt-form textarea#message')).toBeVisible();
@@ -138,7 +143,7 @@ test.describe('Kontakt', () => {
     await expect(page.locator('#kontakt-form')).toBeHidden();
   });
   test('EN parity', async ({ page }) => {
-    await expectMigrated(page, '/en/contact/', { h1: /Get in touch|Contact|Write/i, facts: 0, cta: false, variant: 'narrow' });
+    await expectMigrated(page, '/en/contact/', { h1: /Write to me/, facts: 0, cta: false, variant: 'wide' });
     await expect(page.locator('#contact-form #submit-btn')).toBeVisible();
     await expect(page.locator('main .pg-faq .pg-faq-item')).toHaveCount(4);
     await expect(page.locator('#error-msg')).toHaveClass(/pg-notice--error/);
@@ -146,27 +151,38 @@ test.describe('Kontakt', () => {
 });
 
 test.describe('FAQ', () => {
-  test('DE: schmale Spalte, Kategorie-Chips, Akkordeon mit Chevron ohne Skript', async ({ page }) => {
-    await expectMigrated(page, '/faq/', { h1: /Häufige Fragen/, facts: 0, cta: false, variant: 'narrow' });
-    const sections = await page.locator('main section[id]').count();
+  test('DE: mitlaufende Themen links, eine Karte je Abschnitt, erste Antwort offen, Suche', async ({ page }) => {
+    await expectMigrated(page, '/faq/', { h1: /Häufige Fragen/, facts: 0, cta: false, variant: 'split' });
+    await page.setViewportSize({ width: 1440, height: 900 });
+    const sections = await page.locator('main section[data-faq-section]').count();
     expect(sections).toBeGreaterThanOrEqual(3);
-    await expect(page.locator('main nav.pg-chips a.pg-chip')).toHaveCount(sections);
-    const chip = (await page.locator('main nav.pg-chips a.pg-chip').first().boundingBox())!;
-    expect(chip.height).toBeGreaterThanOrEqual(44);
+    const nav = page.locator('.pg-sidenav .pg-side li a');
+    await expect(nav).toHaveCount(sections);
+    expect((await nav.first().boundingBox())!.height).toBeGreaterThanOrEqual(44);
+    expect((await page.locator('.pg-sidenav').boundingBox())!.x).toBeLessThan((await page.locator('.pg-main').boundingBox())!.x);
     const first = page.locator('main details.pg-faq-item').first();
-    await expect(first).not.toHaveAttribute('open', '');
-    expect(await first.locator('summary.pg-faq-q svg').evaluate(el => getComputedStyle(el).transform)).toBe('none');
-    await first.locator('summary.pg-faq-q').click();
     await expect(first).toHaveAttribute('open', '');
     await expect(first.locator('.pg-faq-a')).toBeVisible();
-    expect(await first.locator('summary.pg-faq-q svg').evaluate(el => getComputedStyle(el).transform)).not.toBe('none');
+    await expect(page.locator('main details.pg-faq-item[open]')).toHaveCount(1);
+    expect(await first.locator('summary svg').evaluate(el => getComputedStyle(el).transform)).not.toBe('none');
+    await first.locator('summary').click();
+    await expect(first).not.toHaveAttribute('open', '');
     await expect(page.locator('main [style*="color:#"]')).toHaveCount(0);
+    // Suche: filtert Fragen, ohne Treffer führt der Weg zum Kontakt.
+    const total = await page.locator('main details.pg-faq-item').count();
+    await page.locator('[data-faq-search]').fill('Mindestalter');
+    expect(await page.locator('main details.pg-faq-item:visible').count()).toBeGreaterThan(0);
+    expect(await page.locator('main details.pg-faq-item:visible').count()).toBeLessThan(total);
+    await page.locator('[data-faq-search]').fill('zzzz-nichts');
+    await expect(page.locator('[data-faq-none]')).toBeVisible();
+    await expect(page.locator('[data-faq-none] a')).toHaveAttribute('href', '/kontakt/');
   });
   test('EN parity', async ({ page }) => {
-    await expectMigrated(page, '/en/faq/', { h1: /Frequently Asked Questions/, facts: 0, cta: false, variant: 'narrow' });
-    const sections = await page.locator('main section[id]').count();
-    await expect(page.locator('main nav.pg-chips a.pg-chip')).toHaveCount(sections);
-    await page.locator('main details.pg-faq-item').first().locator('summary').click();
+    await expectMigrated(page, '/en/faq/', { h1: /Frequently Asked Questions/, facts: 0, cta: false, variant: 'split' });
+    const sections = await page.locator('main section[data-faq-section]').count();
+    await expect(page.locator('.pg-sidenav .pg-side li a')).toHaveCount(sections);
     await expect(page.locator('main details.pg-faq-item').first()).toHaveAttribute('open', '');
+    await page.locator('[data-faq-search]').fill('zzzz-nothing');
+    await expect(page.locator('[data-faq-none] a')).toHaveAttribute('href', '/en/contact/');
   });
 });

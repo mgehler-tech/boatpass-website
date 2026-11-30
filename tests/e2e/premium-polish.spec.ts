@@ -1,17 +1,15 @@
 import { test, expect } from '@playwright/test';
 import {
   MIN_STORE_RATINGS,
-  formatRating,
+  displayRating,
   getBoatPassCombinedRating,
-  getBoatPassRating,
   getBoatPassStoreRatingsForDisplay,
 } from '../../src/data/apps';
 
 // Bewertungen aus den Daten statt fest im Test: sonst bricht jeder Daten-Refresh die Suite.
 const combined = getBoatPassCombinedRating()!;
-const play = getBoatPassRating()!;
-const fmt = (score: number, lang: 'de' | 'en') => formatRating(score).replace('.', lang === 'de' ? ',' : '.');
-const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+// Alle sichtbaren Bewertungen zeigen zwei Nachkommastellen aus derselben Funktion (T1).
+const fmt = displayRating;
 
 /**
  * Startseite Premium-Politur (Spec docs/superpowers/specs/2026-10-17-premium-polish-design.md).
@@ -163,7 +161,7 @@ test.describe('Header', () => {
       return texts.join('\n');
     });
     expect(css).toMatch(/background:\s*var\(--h-paper\);\s*background:\s*color-mix\(/);
-    expect(css).toMatch(/background:\s*var\(--h-deep\);\s*background:\s*color-mix\(/);
+    expect(css).not.toMatch(/background:\s*var\(--h-deep\);\s*background:\s*color-mix\(/);
   });
 
   // Unter 1024 px: Logo · DE|EN · kompakter Store-CTA · Menü in einer Zeile.
@@ -302,12 +300,14 @@ test.describe('Header', () => {
 });
 
 test.describe('Footer', () => {
-  test('only stores with enough ratings are shown, no icons, no theme toggle', async ({ page }) => {
+  test('one rating line as in the hero, no icons, no theme toggle', async ({ page }) => {
     const shown = getBoatPassStoreRatingsForDisplay();
     expect(shown.every(r => r.rating.ratings >= MIN_STORE_RATINGS)).toBe(true);
     await page.goto('/');
-    await expect(page.locator('footer .footer-rating')).toHaveCount(shown.length);
-    await expect(page.locator('footer .footer-rating', { hasText: 'App Store' })).toHaveCount(shown.filter(r => r.store === 'ios').length);
+    await expect(page.locator('footer .hh-rating')).toHaveCount(1);
+    await expect(page.locator('footer .hh-rating')).toContainText(fmt(combined.score, 'de'));
+    await expect(page.locator('footer .hh-rating')).toContainText(`${combined.ratings} Bewertungen`);
+    await expect(page.locator('footer .footer-col h2')).toHaveCount(3);
     await expect(page.locator('footer .footer-links svg')).toHaveCount(0);
     await expect(page.locator('footer .footer-col')).toHaveCount(3);
     await expect(page.locator('footer .theme-toggle')).toHaveCount(0);
@@ -331,24 +331,25 @@ test.describe('Footer', () => {
 test.describe('Hero reduction', () => {
   test('rating is one line, facts are one sentence, catalogs are text links, rating appears three times (DE)', async ({ page }) => {
     await page.goto('/');
-    await expect(page.locator('.hh-rating')).toContainText(`${fmt(combined.score, 'de')} · ${combined.ratings} Bewertungen`);
+    await expect(page.locator('.hh-actions .hh-rating .h-num')).toHaveText(fmt(combined.score, 'de'));
+    await expect(page.locator('.hh-actions .hh-rating')).toContainText(`${combined.ratings} Bewertungen`);
     await expect(page.locator('.hh-rating-score, .hh-data')).toHaveCount(0);
     await expect(page.locator('.hh-note')).toContainText('Ohne Account starten');
     await expect(page.locator('.hh-catalogs a')).toHaveCount(5);
     await expect(page.locator('.hh-catalogs a').nth(1)).toHaveAttribute('href', '/sbf-see/');
     await expect(page.locator('.hx-rating')).toHaveCount(0);
-    // Google-Play-Wert: Rezensionsblock und Footer; der Hero zeigt beide Stores zusammen.
-    const playDe = fmt(play.score, 'de');
-    const expectedDe = 2 + (fmt(combined.score, 'de') === playDe ? 1 : 0);
-    expect(await page.evaluate((p) => (document.body.innerText.match(new RegExp(p, 'g')) ?? []).length, esc(playDe))).toBe(expectedDe);
+    // Derselbe Gesamtwert in Hero und Footer, der Play-Wert steht nur im Rezensionsblock.
+    const texts = await page.locator('.hh-rating .h-num').allInnerTexts();
+    expect(new Set(texts)).toEqual(new Set([fmt(combined.score, 'de')]));
+    expect(await page.evaluate(() => /\d,\d{3}/.test([...document.querySelectorAll('.hh-rating, .hr-scores, footer')].map(e => (e as HTMLElement).innerText).join(' ')))).toBe(false);
   });
   test('EN parity', async ({ page }) => {
     await page.goto('/en/');
-    await expect(page.locator('.hh-rating')).toContainText(`${fmt(combined.score, 'en')} · ${combined.ratings} ratings`);
+    await expect(page.locator('.hh-actions .hh-rating .h-num')).toHaveText(fmt(combined.score, 'en'));
+    await expect(page.locator('.hh-actions .hh-rating')).toContainText(`${combined.ratings} ratings`);
     await expect(page.locator('.hh-catalogs a')).toHaveCount(5);
-    const playEn = fmt(play.score, 'en');
-    const expectedEn = 1 + (fmt(combined.score, 'en') === playEn ? 1 : 0);
-    expect(await page.evaluate((p) => (document.body.innerText.match(new RegExp(p, 'g')) ?? []).length, esc(playEn))).toBe(expectedEn);
+    const texts = await page.locator('.hh-rating .h-num').allInnerTexts();
+    expect(new Set(texts)).toEqual(new Set([fmt(combined.score, 'en')]));
   });
 });
 
@@ -553,7 +554,7 @@ test.describe('Hero question', () => {
     await phoneSettled(page);
     await expect(item(page).locator('.hhq-source')).toContainText('SBF Binnen · Amtliche Frage 157');
     await expect(item(page).locator('.hhq-q')).toHaveText('Was bedeutet dieses Tafelzeichen?');
-    await expect(item(page).locator('.hhq-fig img')).toHaveAttribute('alt', 'Abbildung zu Frage 157');
+    await expect(item(page).locator('.hhq-fig img')).toHaveAttribute('alt', 'Rot umrandete Tafel mit rot durchgestrichener Schiffsschraube');
     expect(await item(page).locator('.hhq-fig img').evaluate(el => (el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
     const answers = item(page).locator('.hhq-answer');
     await expect(answers).toHaveCount(4);
@@ -580,7 +581,7 @@ test.describe('Hero question', () => {
     await expect(cta).toBeVisible();
     await expect(cta).toHaveAttribute('data-cta-position', 'hero-question');
     await expect(cta).toHaveAttribute('href', '/app/');
-    await expect(cta).toContainText('In der App weiterlernen');
+    await expect(cta).toContainText('Kostenlos starten');
     await expect(item(page).locator('.hhq-more')).toHaveAttribute('href', '#quiz');
     await expect(page.locator('#quiz')).toHaveCount(1);
     // Nichts verdeckt: Urteil sichtbar, Button und Link stehen im Screen.
@@ -681,7 +682,7 @@ test.describe('Hero question', () => {
     await expect(item(page).locator('.hhq-expl')).toContainText('The spoken distress call, by contrast, is on channel 16.');
     await expect(item(page).locator('.hhq-mnemo-label')).toHaveText('Mnemonic');
     await expect(item(page).locator('[data-mnemonic]')).toHaveText('DSC = channel 70; voice distress = channel 16.');
-    await expect(item(page).locator('.hhq-cta')).toContainText('Keep learning in the app');
+    await expect(item(page).locator('.hhq-cta')).toContainText('Start for free');
     await expect(item(page).locator('.hhq-more')).toHaveText('Try more questions here');
   });
 

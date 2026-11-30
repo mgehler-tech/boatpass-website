@@ -33,7 +33,7 @@ const { cols, hideFirst = false, rows } = Astro.props;
 
 <style is:global>
   .pg-table { overflow: hidden; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
-  .pg-table table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+  .pg-table table { width: 100%; border-collapse: collapse; font-size: var(--h-t3); line-height: 1.5; }
   .pg-table th, .pg-table td { padding: 13px 18px; text-align: left; vertical-align: top; }
   .pg-table thead th { background: var(--h-paper-2); font-weight: 650; color: var(--h-ink); }
   .pg-table tbody tr { border-top: 1px solid var(--h-line); }
@@ -46,7 +46,7 @@ const { cols, hideFirst = false, rows } = Astro.props;
     .pg-table tbody tr { padding: 14px 18px; }
     .pg-table tbody tr:first-child { border-top: 0; }
     .pg-table tbody :is(th, td) { padding: 0; }
-    .pg-table tbody th { margin-bottom: 4px; font-weight: 650; font-size: 16px; }
+    .pg-table tbody th { margin-bottom: 4px; font-weight: 650; font-size: var(--h-t4); }
     .pg-table td { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 12px; padding: 2px 0; }
     .pg-table-k { display: block; color: var(--h-muted); }
   }

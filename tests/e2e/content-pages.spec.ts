@@ -22,7 +22,11 @@ test.describe('SBF-Kosten', () => {
     const table = page.locator('.pg-table table').first();
     expect(await table.locator('tbody th[scope="row"]').count()).toBeGreaterThanOrEqual(3);
     await page.setViewportSize({ width: 360, height: 780 });
-    expect(await page.locator('.pg-table').first().evaluate(el => el.scrollWidth > el.clientWidth)).toBe(true);
+    // Am Handy stapeln die Zeilen: kein seitliches Wischen, Spaltenname vor dem Wert (M3).
+    expect(await page.locator('.pg-table').first().evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+    await expect(table.locator('tbody tr').first().locator('.pg-table-k').first()).toBeVisible();
+    // Kostenwege als maßstäbliche Balken (L4)
+    await expect(page.locator('.cb-bar')).toHaveCount(2);
   });
   test('EN parity', async ({ page }) => {
     await expectMigrated(page, '/en/sbf-costs/', { h1: /cost/i, facts: 5 });
@@ -174,17 +178,17 @@ test.describe('Fahrschulen', () => {
   const berlin = cities.find(c => c.slug === 'berlin')!;   // inland
   const hamburg = cities.find(c => c.slug === 'hamburg')!; // both
 
-  test('Übersicht DE: breite Spalte, Info-Kasten mit Icon, eine Karte je Stadt', async ({ page }) => {
+  test('Übersicht DE: breite Spalte, Info-Kasten mit Icon, Städte als zwei Listen nach Revier', async ({ page }) => {
     await expectMigrated(page, '/bootsfahrschulen/', { h1: /Bootsfahrschule/, facts: 0, cta: false });
-    await expect(page.locator('.city-grid .city-card')).toHaveCount(cities.length);
+    await expect(page.locator('.pg-lrows')).toHaveCount(2);
+    await expect(page.locator('.pg-lrows a')).toHaveCount(cities.length);
     await expect(page.locator('.pg-answer--icon .pg-row-icon svg')).toHaveCount(1);
-    await expect(page.locator('.city-card .city-link svg')).toHaveCount(cities.length);
   });
   test('Übersicht EN parity', async ({ page }) => {
     await expectMigrated(page, '/en/boat-schools/', { h1: /Boat Schools/, facts: 0, cta: false });
-    await expect(page.locator('.city-grid .city-card')).toHaveCount(cities.length);
+    await expect(page.locator('.pg-lrows')).toHaveCount(2);
+    await expect(page.locator('.pg-lrows a')).toHaveCount(cities.length);
     await expect(page.locator('.pg-answer--icon .pg-row-icon svg')).toHaveCount(1);
-    await expect(page.locator('.city-card .city-link svg')).toHaveCount(cities.length);
   });
   test('Berlin (Binnen): Kennzahlen aus den Stadtdaten, Schulkarten, Karten-Banner', async ({ page }) => {
     await expectMigrated(page, `/bootsfahrschulen/${berlin.slug}/`, { h1: /Berlin/, facts: 4 });

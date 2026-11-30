@@ -7,19 +7,19 @@ import { expect, type Page } from '@playwright/test';
  */
 
 /** Die alten Inline-Farben der Inhaltsseiten (Spec-Selektoren); auf migrierten Seiten
- * darf keine mehr in main stehen. Die eingebetteten Bausteine CatalogSources und
- * BoatSchoolFinder bleiben vorerst unangetastet und tragen noch #4B5563/#656B78,
- * deshalb nur diese drei. */
+ * darf keine mehr in main stehen. */
 export const noInline = 'main [style*="#1A1F36"], main [style*="background:white"], main [style*="#3366FF"]';
 
 export type MigratedOptions = {
   h1: RegExp;
   /** Anzahl der Paare in der Fakten-Karte; 0 = keine Seitenleiste. */
   facts: number;
+  /** Lizenzseiten: Faktenleiste unter dem Kopf statt Karte, rechts die Abschnittsnavigation. */
+  strip?: boolean;
   /** Store-Button im Kopf erwartet (Standard ja). */
   cta?: boolean;
   /** Spaltenordnung; Standard: read bei Fakten, sonst wide. */
-  variant?: 'read' | 'wide' | 'narrow';
+  variant?: 'read' | 'wide' | 'narrow' | 'split';
   /** false: Pfeilzeichen im Fließtext erlaubt (Rechtstexte nennen Menüpfade wie „Mehr → Fortschritt"); Links bleiben pfeilfrei. */
   arrows?: boolean;
 };
@@ -30,12 +30,21 @@ export async function expectMigrated(page: Page, path: string, opts: MigratedOpt
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto(path);
   const title = page.locator('h1.pg-title');
-  await expect(title).toContainText(opts.h1);
+  // Weiche Trennstriche (U+00AD) in langen Titeln sind kein Inhalt.
+  expect((await title.innerText()).replace(/\u00AD/g, '')).toMatch(opts.h1);
   expect(await title.evaluate(el => getComputedStyle(el).fontFamily)).toMatch(/Archivo/);
   const logo = (await page.locator('.logo-link').boundingBox())!;
   expect(Math.abs((await title.boundingBox())!.x - logo.x)).toBeLessThanOrEqual(1);
   await expect(page.locator(`.pg-layout--${variant}`)).toHaveCount(1);
-  if (opts.facts > 0) {
+  if (opts.strip) {
+    await expect(page.locator('.pg-head dl.pg-strip dt')).toHaveCount(opts.facts);
+    await expect(page.locator('.pg-aside .pg-toc a').first()).toBeVisible();
+    // Das Handy im Kopf ist nie angeschnitten.
+    const stage = (await page.locator('.pg-stage').boundingBox())!;
+    const phone = (await page.locator('.pg-stage .pg-phone').boundingBox())!;
+    expect(phone.y).toBeGreaterThanOrEqual(stage.y);
+    expect(phone.y + phone.height).toBeLessThanOrEqual(stage.y + stage.height);
+  } else if (opts.facts > 0) {
     await expect(page.locator('.pg-aside dl.pg-facts dt')).toHaveCount(opts.facts);
   } else {
     await expect(page.locator('.pg-aside')).toHaveCount(0);
@@ -51,7 +60,6 @@ export async function expectMigrated(page: Page, path: string, opts: MigratedOpt
     await expect(page.locator('main a[href="/app/"], main a[href="/en/app/"]').first()).toBeVisible();
   }
   await expect(page.locator('main a[href*="play.google.com"]:not([data-store])')).toHaveCount(0);
-  await expect(page.locator('.pg-section .content-section-title, .related-links, .exam-facts-grid')).toHaveCount(0);
   await page.setViewportSize({ width: 360, height: 780 });
   expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
 }

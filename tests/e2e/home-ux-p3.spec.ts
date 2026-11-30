@@ -66,27 +66,39 @@ test.describe('Lernweg ohne harte Linien', () => {
     }
   });
 
-  test('am Handy: kleines Handy neben den Chips, Etappen deutlich kürzer', async ({ page }) => {
+  test('am Handy: Karussell mit einem lesbaren Screen je Etappe, Quiz erst auf Wunsch', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
+    await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/');
     await expect(page.locator('.hj-shot')).toHaveCount(4);
-    for (const i of [0, 2, 3]) {
-      const step = page.locator(`[data-journey-step="${i}"]`);
-      await step.scrollIntoViewIfNeeded();
-      // Vorher rund 780 px je Etappe (Handy 220 px breit unter den Chips).
-      expect((await step.boundingBox())!.height).toBeLessThan(560);
-      const chips = (await step.locator('.hj-chips').boundingBox())!;
-      const shot = (await step.locator('.hj-shot').boundingBox())!;
-      expect(shot.width).toBeLessThanOrEqual(190);
-      // Nebeneinander: Handy rechts der Chips, beide auf derselben Fläche.
-      expect(shot.x).toBeGreaterThanOrEqual(chips.x + chips.width - 1);
-      expect(shot.y).toBeLessThan(chips.y + chips.height);
-      await expect(step.locator('.hj-media')).not.toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
-      // Chips bleiben bequem tippbar.
-      expect((await step.locator('.hj-chip').first().boundingBox())!.height).toBeGreaterThanOrEqual(44);
+    await expect(page.locator('.hj-chips:visible')).toHaveCount(0);
+    const steps = page.locator('[data-journey-step]');
+    const tops = await steps.evaluateAll(els => els.map(e => Math.round(e.getBoundingClientRect().top)));
+    expect(new Set(tops).size).toBe(1); // nebeneinander, nicht untereinander
+    // Vorher 112 px breit und unlesbar (H4).
+    for (const shot of await page.locator('.hj-shot').all()) {
+      expect((await shot.boundingBox())!.width).toBeGreaterThanOrEqual(190);
     }
+    expect((await page.locator('.hj').boundingBox())!.height).toBeLessThan(1400);
+    for (const dot of await page.locator('.hj-dots button').all()) {
+      const box = (await dot.boundingBox())!;
+      expect(box.width).toBeGreaterThanOrEqual(24);
+      expect(box.height).toBeGreaterThanOrEqual(44);
+    }
+    // Quiz zugeklappt hinter einem Button (H11).
+    const open = page.locator('[data-quiz-open]');
+    await expect(page.locator('#quiz')).toBeHidden();
+    await open.click();
+    await expect(page.locator('#quiz')).toBeVisible();
     expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
   });
+
+  test('Links auf #quiz öffnen das Quiz auch am Handy', async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.goto('/#quiz');
+    await expect(page.locator('#quiz')).toBeVisible();
+  });
+
 });
 
 test.describe('Lesbare Kleinschrift', () => {
@@ -114,27 +126,25 @@ test.describe('Lesbare Kleinschrift', () => {
       const color = await note.evaluate(el => getComputedStyle(el).color);
       const bg = await page.locator('#pricing').evaluate(el => getComputedStyle(el).backgroundColor);
       expect(contrast(color, bg)).toBeGreaterThanOrEqual(4.5);
-      // Im Block der letzten Gruppe, links unter den Zeilen (nicht unter der Karte).
+      // Im Block der letzten Gruppe, direkt unter der Tabelle.
       const group = page.locator('#pricing .hp-group').last();
       await expect(group.locator('.hp-price-note')).toHaveCount(1);
       const rows = (await group.locator('.hp-rows').boundingBox())!;
       const box = (await note.boundingBox())!;
-      const card = (await group.locator('.hp-bundle').boundingBox())!;
       expect(Math.abs(box.x - rows.x)).toBeLessThan(2);
       expect(box.y - (rows.y + rows.height)).toBeGreaterThanOrEqual(0);
       expect(box.y - (rows.y + rows.height)).toBeLessThan(32);
-      expect(box.x + box.width).toBeLessThanOrEqual(card.x);
     });
   }
 
-  test('Preishinweis am Handy direkt nach der letzten Paket-Karte, vor dem Schein-Finder', async ({ page }) => {
+  test('Preishinweis am Handy direkt nach der letzten Paket-Zeile, vor dem Schein-Finder', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.setViewportSize({ width: 375, height: 812 });
     await page.goto('/');
     const note = page.locator('#pricing .hp-price-note');
     await note.scrollIntoViewIfNeeded();
     const box = (await note.boundingBox())!;
-    const card = (await page.locator('#pricing .hp-bundle').last().boundingBox())!;
+    const card = (await page.locator('#pricing .hp-row--bundle').last().boundingBox())!;
     const finder = (await page.locator('#pricing .hp-finder').boundingBox())!;
     expect(box.y - (card.y + card.height)).toBeGreaterThanOrEqual(0);
     expect(box.y - (card.y + card.height)).toBeLessThan(40);

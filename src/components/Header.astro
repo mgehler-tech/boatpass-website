@@ -514,7 +514,7 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
     padding: 0;
     border: 0;
     background: none;
-    font: 500 15px/1 var(--h-sans);
+    font: 500 var(--h-t3)/1 var(--h-sans);
     color: var(--h-text);
     text-decoration: none;
     cursor: pointer;
@@ -593,7 +593,7 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
     .site-actions { gap: 2px; }
     .site-actions :global(.h-seg-opt) { min-width: 25px; padding: 0 3px; }
     .site-cta.h-btn--sm { padding: 0 9px; }
-    .logo-link { gap: 5px; font-size: 18px; }
+    .logo-link { gap: 5px; font-size: var(--h-t5); }
     .logo-link :global(img) { width: 24px; height: 24px; }
   }
   @media (min-width: 1024px) {
@@ -654,7 +654,7 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
   .nav-mega-col { display: flex; flex-direction: column; gap: 2px; width: 224px; }
   .nav-mega-title {
     padding: 8px 10px 6px;
-    font: 600 13px/1.3 var(--h-sans);
+    font: 600 var(--h-t1)/1.3 var(--h-sans);
     color: var(--h-muted);
   }
   .nav-mega-item {
@@ -667,8 +667,8 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
     transition: background-color 0.15s ease;
   }
   .nav-mega-item:hover { background: var(--h-blue-wash); }
-  .nav-mega-label { font: 600 15px/1.35 var(--h-sans); color: var(--h-ink); }
-  .nav-mega-desc { font: 400 13px/1.4 var(--h-sans); color: var(--h-muted); }
+  .nav-mega-label { font: 600 var(--h-t3)/1.35 var(--h-sans); color: var(--h-ink); }
+  .nav-mega-desc { font: 400 var(--h-t1)/1.4 var(--h-sans); color: var(--h-muted); }
 
   .nav-mega-promo {
     display: flex;
@@ -687,10 +687,10 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
   .nav-mega-promo--article .nav-mega-promo-cta { margin-top: auto; padding-top: 14px; }
   :global(html.dark) .nav-mega-promo { background: #18213F; }
   .nav-mega-promo:hover { transform: translateY(-2px); }
-  .nav-mega-promo-eyebrow { margin-bottom: 10px; font: 500 12px/1 var(--h-sans); color: var(--h-on-deep-muted); }
-  .nav-mega-promo-title { margin-bottom: 6px; font: 700 15px/1.35 var(--h-sans); color: var(--h-on-deep); }
-  .nav-mega-promo-desc { margin-bottom: auto; font: 400 13px/1.5 var(--h-sans); color: var(--h-on-deep-muted); }
-  .nav-mega-promo-cta { display: inline-flex; align-items: center; gap: 4px; margin-top: 16px; font: 700 13px/1 var(--h-sans); color: var(--h-on-deep); }
+  .nav-mega-promo-eyebrow { margin-bottom: 10px; font: 500 var(--h-t1)/1 var(--h-sans); color: var(--h-on-deep-muted); }
+  .nav-mega-promo-title { margin-bottom: 6px; font: 700 var(--h-t3)/1.35 var(--h-sans); color: var(--h-on-deep); }
+  .nav-mega-promo-desc { margin-bottom: auto; font: 400 var(--h-t1)/1.5 var(--h-sans); color: var(--h-on-deep-muted); }
+  .nav-mega-promo-cta { display: inline-flex; align-items: center; gap: 4px; margin-top: 16px; font: 700 var(--h-t1)/1 var(--h-sans); color: var(--h-on-deep); }
 
   .nav-mega-footer-link {
     flex-basis: 100%;
@@ -702,7 +702,7 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
     padding: 0 14px;
     border-top: 1px solid var(--h-line);
     border-radius: 0 0 var(--h-r) var(--h-r);
-    font: 600 13px/1 var(--h-sans);
+    font: 600 var(--h-t1)/1 var(--h-sans);
     color: var(--h-blue-ink);
     text-decoration: none;
     transition: background-color 0.15s ease;
@@ -758,7 +758,7 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
     border: 0;
     border-radius: var(--h-r-md);
     background: none;
-    font: 600 18px/1.2 var(--h-sans);
+    font: 600 var(--h-t5)/1.2 var(--h-sans);
     color: var(--h-ink);
     text-align: left;
     text-decoration: none;
@@ -794,14 +794,14 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
     min-height: 44px;
     padding: 0 12px 0 28px;
     border-radius: var(--h-r-sm);
-    font: 500 16px/1.3 var(--h-sans);
+    font: 500 var(--h-t4)/1.3 var(--h-sans);
     color: var(--h-text);
     text-decoration: none;
     transition: background-color 0.15s ease, color 0.15s ease;
   }
   .mobile-nav-sublink:hover { background: var(--h-blue-wash); color: var(--h-ink); }
   .mobile-nav-sublink--cta { font-weight: 600; color: var(--h-blue-ink); }
-  .mobile-subnav-heading { padding: 10px 12px 4px 28px; font: 600 13px/1.3 var(--h-sans); color: var(--h-muted); }
+  .mobile-subnav-heading { padding: 10px 12px 4px 28px; font: 600 var(--h-t1)/1.3 var(--h-sans); color: var(--h-muted); }
   .mobile-divider { height: 1px; margin: 4px 12px; background: var(--h-line); }
 
   /* Fuß: CTA, darunter die Zeile "Darstellung" mit der Hell|Dunkel-Pille. */
@@ -827,7 +827,7 @@ const latestImg = latest.data.image ?? (await getImage({ src: leadPhoto(latest).
     gap: 12px;
     min-height: 52px;
   }
-  .mobile-theme-label { font: 500 16px/1.3 var(--h-sans); color: var(--h-text); }
+  .mobile-theme-label { font: 500 var(--h-t4)/1.3 var(--h-sans); color: var(--h-text); }
   /* Ohne JavaScript kann die Pille nichts schalten und ist unsichtbar
      (ThemeToggle.astro); dann auch keine verwaiste Beschriftung. */
   :global(html:not(.h-js)) .mobile-theme-row { display: none; }

@@ -8,7 +8,7 @@
 .ar-knot figure { display: grid; gap: 12px; place-items: center; margin: 0; padding: 14px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: #fff; }
 .article-body .ar-knot img { max-width: 100%; max-height: 172px; width: auto; height: auto; border-radius: 0; object-fit: contain; }
 .article-body .ar-knot h3 { margin: 0 0 6px; }
-.article-body .ar-knot p { margin: 0 0 8px; font-size: 16px; line-height: 1.6; }
+.article-body .ar-knot p { margin: 0 0 8px; font-size: var(--h-t4); line-height: 1.6; }
 @media (min-width: 640px) {
   .ar-knot { grid-template-columns: 260px minmax(0, 1fr); gap: 28px; align-items: center; }
   .ar-knot figure { min-height: 180px; }
@@ -18,14 +18,14 @@
 .article-body .ar-bft { margin: 20px 0; padding: 8px 24px; list-style: none; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
 .article-body .ar-bft li { display: grid; grid-template-columns: 40px 150px minmax(0, 1fr); gap: 20px; align-items: center; margin: 0; padding: 13px 0; }
 .ar-bft li + li { border-top: 1px solid var(--h-line); }
-.ar-bft-n { font-family: var(--h-display); font-stretch: 84%; font-weight: 720; font-size: 28px; line-height: 1; color: var(--h-ink); font-variant-numeric: tabular-nums; }
+.ar-bft-n { font-family: var(--h-display); font-stretch: 84%; font-weight: 720; font-size: var(--h-t7); line-height: 1; color: var(--h-ink); font-variant-numeric: tabular-nums; }
 .ar-bft-bar { height: 12px; overflow: hidden; border-radius: var(--h-r-pill); background: var(--h-paper-2); }
 .ar-bft-bar i { display: block; height: 100%; border-radius: inherit; background: var(--h-blue); }
 .ar-bft .is-warn .ar-bft-bar i { background: var(--h-beacon); }
-.ar-bft-t { font-size: 15px; line-height: 1.45; color: var(--h-muted); }
+.ar-bft-t { font-size: var(--h-t3); line-height: 1.45; color: var(--h-muted); }
 .ar-bft-t > span { display: block; }
-.ar-bft-t strong { margin-right: 10px; font-size: 16px; }
-.ar-bft-t em { display: inline-block; padding: 2px 9px; border-radius: var(--h-r-pill); background: var(--h-beacon-wash); font: 600 13px/1.4 var(--h-sans); color: var(--h-beacon-ink); }
+.ar-bft-t strong { margin-right: 10px; font-size: var(--h-t4); }
+.ar-bft-t em { display: inline-block; padding: 2px 9px; border-radius: var(--h-r-pill); background: var(--h-beacon-wash); font: 600 var(--h-t1)/1.4 var(--h-sans); color: var(--h-beacon-ink); }
 @media (max-width: 700px) {
   .article-body .ar-bft { padding: 4px 18px; }
   .article-body .ar-bft li { grid-template-columns: 34px minmax(0, 1fr); gap: 6px 14px; }
@@ -56,14 +56,14 @@
 .ar-fig .l-stbd { stroke: var(--h-stbd); }
 .ar-fig .l-port { stroke: var(--h-port); }
 .ar-fig .l-boat { fill: var(--h-paper-2); stroke: var(--h-line-2); stroke-width: 1.5; }
-.ar-fig text { font: 600 14px/1 var(--h-sans); fill: var(--h-ink); }
-.ar-fig figcaption, .ar-limit figcaption { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--h-muted); text-align: center; }
+.ar-fig text { font: 600 var(--h-t2)/1 var(--h-sans); fill: var(--h-ink); }
+.ar-fig figcaption, .ar-limit figcaption { margin-top: 12px; font-size: var(--h-t2); line-height: 1.5; color: var(--h-muted); text-align: center; }
 
 /* Promillegrenzen: drei Schwellen auf einer Skala */
 .ar-limit { margin: 28px 0; padding: 20px 24px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
 .article-body .ar-limit ol { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; }
-.article-body .ar-limit li { display: grid; gap: 4px; margin: 0; font-size: 15px; line-height: 1.5; color: var(--h-muted); }
+.article-body .ar-limit li { display: grid; gap: 4px; margin: 0; font-size: var(--h-t3); line-height: 1.5; color: var(--h-muted); }
 .ar-limit li::before { content: ''; width: var(--at); height: 10px; border-radius: var(--h-r-pill); background: var(--h-beacon); }
 .ar-limit li.is-max::before { background: var(--h-port); }
-.ar-limit strong { font-size: 17px; }
+.ar-limit strong { font-size: var(--h-t5); }
 .ar-limit figcaption { text-align: left; }

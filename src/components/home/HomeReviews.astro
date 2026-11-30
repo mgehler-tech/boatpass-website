@@ -233,7 +233,7 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
   }
   .hr-score-side { display: grid; gap: 6px; }
   .hr-score-stars { display: flex; gap: 3px; color: var(--h-beacon); }
-  .hr-score-count { font-size: 14px; color: var(--h-muted); }
+  .hr-score-count { font-size: var(--h-t2); color: var(--h-muted); }
 
   /* ── Rezensionen ──────────────────────────────────────────────────── */
   .hr-wall { display: grid; gap: 16px; margin-top: clamp(36px, 4.5vw, 56px); }
@@ -248,7 +248,7 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
     border-radius: var(--h-r-pill);
     background: var(--h-stbd-wash);
     color: var(--h-stbd-ink);
-    font-size: 13px;
+    font-size: var(--h-t1);
     font-weight: 650;
   }
   .hr-quote { margin: 0; }
@@ -256,8 +256,8 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
   .hr-quote p::before { content: '„'; }
   .hr-quote p::after { content: '“'; }
   .hr-by { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-top: auto; }
-  .hr-name { font-size: 15px; font-weight: 700; color: var(--h-ink); }
-  .hr-date, .hr-src { font-size: 13.5px; color: var(--h-muted); }
+  .hr-name { font-size: var(--h-t3); font-weight: 700; color: var(--h-ink); }
+  .hr-date, .hr-src { font-size: var(--h-t2); color: var(--h-muted); }
 
   /* Große Karte: tiefes Blau, Zitat in der Display-Schrift. Sterne und
      „bestanden“ oben, Zitat und Name sitzen unten. */
@@ -288,7 +288,7 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
     color: var(--h-on-deep);
   }
   .hr-lead .hr-by { margin-top: 0; }
-  .hr-lead .hr-name { font-size: 16px; color: var(--h-on-deep); }
+  .hr-lead .hr-name { font-size: var(--h-t4); color: var(--h-on-deep); }
   .hr-lead .hr-date, .hr-lead .hr-src { color: var(--h-on-deep-muted); }
 
   /* Kleine Karten */
@@ -305,7 +305,7 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
     background: var(--h-card);
     box-shadow: 0 0 0 1px var(--h-line), 0 1px 2px rgba(11, 21, 48, 0.04);
   }
-  .hr-fig .hr-quote p { font-size: 16px; line-height: 1.58; color: var(--h-ink); }
+  .hr-fig .hr-quote p { font-size: var(--h-t4); line-height: 1.58; color: var(--h-ink); }
 
   /* Unter 1024px: Wischreihe statt langer Liste. Die angeschnittene
      nächste Karte zeigt, dass es weitergeht. */

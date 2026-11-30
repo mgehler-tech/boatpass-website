@@ -13,9 +13,9 @@ const { lang } = Astro.props;
 
 <style is:global>
   .pg-toc { display: none; }
-  .pg-toc-title { margin: 0 0 8px; padding: 0 12px; font: 650 15px/1.4 var(--h-sans); color: var(--h-ink); }
+  .pg-toc-title { margin: 0 0 8px; padding: 0 12px; font: 650 var(--h-t3)/1.4 var(--h-sans); color: var(--h-ink); }
   .pg-toc ol { margin: 0; padding: 0; list-style: none; }
-  .pg-toc a { display: block; padding: 7px 12px; border-radius: var(--h-r-sm); font-size: 14px; line-height: 1.4; color: var(--h-muted); text-decoration: none; }
+  .pg-toc a { display: block; padding: 7px 12px; border-radius: var(--h-r-sm); font-size: var(--h-t2); line-height: 1.4; color: var(--h-muted); text-decoration: none; }
   .pg-toc a:hover { background: var(--h-blue-wash); color: var(--h-ink); }
   .pg-toc a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -2px; }
   .pg-toc a[aria-current] { background: var(--h-blue-wash); font-weight: 650; color: var(--h-blue-ink); }

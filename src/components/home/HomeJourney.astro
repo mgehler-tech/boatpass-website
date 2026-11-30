@@ -147,6 +147,13 @@ const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
                     </div>
                   </figure>
                 </div>
+                {i === steps.length - 1 && (
+                  <p class="hj-try">
+                    {de ? 'Gleich hier ausprobieren: ' : 'Try it right here: '}
+                    <a class="h-link" href={de ? '/sbf-binnen-pruefungsfragen/fragebogen/' : '/en/sbf-inland-exam-questions/practice-test/'}>{de ? 'Fragebogen Binnen' : 'Inland exam paper'}</a>
+                    <a class="h-link" href={de ? '/sbf-see-pruefungsfragen/fragebogen/' : '/en/sbf-coastal-exam-questions/practice-test/'}>{de ? 'Fragebogen See' : 'Coastal exam paper'}</a>
+                  </p>
+                )}
                 {i === 1 && <div data-quiz-home><QuizDemo lang={lang} /></div>}
               </div>
             </li>
@@ -241,7 +248,7 @@ const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
     background: var(--h-blue-wash);
     color: var(--h-blue-ink);
     font-family: var(--h-sans);
-    font-size: 14px;
+    font-size: var(--h-t2);
     font-weight: 600;
     line-height: 1;
     transition: background-color 0.35s ease, color 0.35s ease;
@@ -268,7 +275,7 @@ const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
   .hj-desc {
     margin: 14px 0 20px;
     max-width: 46ch;
-    font-size: 17px;
+    font-size: var(--h-t5);
     line-height: 1.6;
     color: var(--h-muted);
   }
@@ -297,6 +304,9 @@ const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
   .hj-inline { opacity: 0; transition: opacity 0.4s ease; }
   .hj-inline.is-active { opacity: 1; }
   .h-js .hj-dots, .h-js .hj-quizslot { display: none; }
+  /* Nur am Desktop: füllt die Luft unter der letzten Etappe mit dem Fragebogen
+     der Website, während das Handy rechts noch steht. */
+  .hj-try { display: none; }
 
   /* Unter 1024px: Wischreihe mit einem großen Handy je Etappe. */
   @media (max-width: 1023.98px) {
@@ -327,8 +337,8 @@ const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
     .hj-shot-phone { --pw: 204px; margin-inline: auto; }
     .hj-inline.is-active { opacity: 0; }
     .hj-inline.is-mobile { opacity: 1; }
-    .hj .hj-title { font-size: 1.55rem; line-height: 1.1; }
-    .hj .hj-desc { margin: 10px 0 0; font-size: 16px; line-height: 1.5; }
+    .hj .hj-title { font-size: var(--h-t6); line-height: 1.1; }
+    .hj .hj-desc { margin: 10px 0 0; font-size: var(--h-t4); line-height: 1.5; }
     .hj-marker { background: var(--h-blue-wash) !important; color: var(--h-blue-ink) !important; }
     .h-js .hj-dots { display: flex; justify-content: center; margin-top: 12px; }
     .hj-dots button { display: grid; place-items: center; min-width: 32px; height: 44px; padding: 0 4px; border: 0; background: none; cursor: pointer; }
@@ -361,10 +371,8 @@ const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
       padding: 28px 0 36px;
     }
     .hj-step + .hj-step { margin-top: 0; }
-    /* Letzte Etappe nur so hoch wie ihr Inhalt: Sonst klafft links unten ein
-       Loch, während das Handy rechts noch steht. */
-    .hj-step:last-child { min-height: 0; padding-bottom: 0; }
     .hj-shot { display: none; }
+    .hj-try { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; margin: 24px 0 0; font-size: var(--h-t4); color: var(--h-muted); }
 
     /* Die Bühne klebt nur so hoch, wie das Gerät samt Luft ist (nicht fenster-
        hoch), und reicht unten in den Abschnittsabstand hinein. Sonst schiebt

@@ -175,7 +175,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     align-items: baseline;
     gap: 0 20px;
     margin: clamp(32px, 4vw, 48px) 0 0;
-    font-size: 14px;
+    font-size: var(--h-t2);
     color: var(--h-muted);
   }
   .hh-catalogs-label { margin-right: 6px; font-weight: 600; color: var(--h-ink); }
@@ -262,7 +262,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     width: fit-content;
     min-height: 44px;
     margin-top: 8px;
-    font-size: 14px;
+    font-size: var(--h-t2);
     font-weight: 600;
     color: var(--h-blue-ink);
     text-decoration: underline;
@@ -279,7 +279,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   .hh-note {
     margin: 20px 0 0;
     max-width: 46ch;
-    font-size: 15px;
+    font-size: var(--h-t3);
     line-height: 1.6;
     color: var(--h-muted);
     text-wrap: pretty;
@@ -345,7 +345,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     background: transparent;
     color: #0B1530;
     font: inherit;
-    font-size: 14px;
+    font-size: var(--h-t2);
     font-weight: 600;
     white-space: nowrap;
     cursor: pointer;
@@ -364,7 +364,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   /* Schmale Handys: "SBF" bleibt für Screenreader, sichtbar nur "Binnen" und
      "See", damit alle fünf Chips ohne Scrollen nebeneinander passen. */
   @media (max-width: 479px) {
-    .hh-chip { padding: 0 12px; font-size: 13px; }
+    .hh-chip { padding: 0 12px; font-size: var(--h-t1); }
     .hh-chip-pre {
       position: absolute;
       width: 1px;
@@ -405,7 +405,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     border-radius: var(--h-r-pill);
     background: rgba(255, 255, 255, 0.86);
     color: #33405F;
-    font-size: 13px;
+    font-size: var(--h-t1);
     font-weight: 500;
     line-height: 1.4;
     text-align: center;

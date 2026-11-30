@@ -121,7 +121,7 @@
   border: 1px solid var(--h-line-2);
   border-radius: var(--h-r-pill);
   font-family: var(--h-sans);
-  font-size: 13px;
+  font-size: var(--h-t1);
   line-height: 1.4;
   color: var(--h-text);
 }

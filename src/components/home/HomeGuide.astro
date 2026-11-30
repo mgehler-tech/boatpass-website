@@ -97,11 +97,11 @@ const postDate = (d: Date) => d.toISOString().slice(0, 10).split('-').reverse().
     flex-wrap: wrap;
     gap: 4px 14px;
     font-family: var(--h-sans);
-    font-size: 12.5px;
+    font-size: var(--h-t1);
     color: var(--h-muted);
   }
   .hg-post-title {
-    font-size: 18px;
+    font-size: var(--h-t5);
     font-weight: 700;
     line-height: 1.35;
     letter-spacing: -0.01em;
@@ -113,7 +113,7 @@ const postDate = (d: Date) => d.toISOString().slice(0, 10).split('-').reverse().
   }
   .hg-post:hover .hg-post-title { text-decoration-color: currentColor; }
   .hg-post-desc {
-    font-size: 15px;
+    font-size: var(--h-t3);
     line-height: 1.6;
     color: var(--h-muted);
     display: -webkit-box;

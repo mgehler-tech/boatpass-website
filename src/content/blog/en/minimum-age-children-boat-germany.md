@@ -54,7 +54,7 @@ Once a motor is involved, the rules get stricter. On Germany's **inland waterway
 
 That includes the popular **15-hp rule**: motorboats with a rated output up to and including 15 hp (11.03 kW) can be operated without an official recreational boating licence, but on inland waters only from age 16 onward. You can read more about this rule and its exceptions (Lake Constance, regional special zones) in our article [boating without a licence](/en/blog/boating-without-license-15-hp/). So on inland waters a twelve- or fourteen-year-old is not allowed to independently operate even a small, licence-free motorboat, no matter how weak the engine is.
 
-### At Sea: No Statutory Minimum Age for License-Free Boats
+### At Sea: No Statutory Minimum Age for Licence-Free Boats
 
 On Germany's **Seeschifffahrtsstraßen**, the federal shipping lanes in coastal waters, things are different: neither the recreational boating licence regulation (SpFV) nor the sea shipping lanes regulation (SeeSchStrO) sets a minimum age for licence-free boats up to 11.03 kW (15 hp). A special rule for engines up to 3.68 kW (roughly 5 hp) that is still often quoted comes from older law and is no longer part of the SpFV in force since 2017.
 

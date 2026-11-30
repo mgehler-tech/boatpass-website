@@ -61,14 +61,14 @@ const searchText = `${title} ${description} ${tags.join(' ')}`.toLowerCase();
     align-items: center;
     gap: 2px 14px;
     margin: 0 0 6px;
-    font: 500 13px/1.4 var(--h-sans);
+    font: 500 var(--h-t1)/1.4 var(--h-sans);
     color: var(--h-muted);
   }
   .blog-row-cat { color: var(--h-blue-ink); font-weight: 600; }
 
   .blog-row-title {
     margin: 0;
-    font: 750 17px/1.35 var(--h-sans);
+    font: 750 var(--h-t5)/1.35 var(--h-sans);
     letter-spacing: -0.01em;
     color: var(--h-ink);
     text-wrap: pretty;
@@ -97,7 +97,7 @@ const searchText = `${title} ${description} ${tags.join(' ')}`.toLowerCase();
 
   .blog-row-desc {
     margin: 4px 0 0;
-    font-size: 14.5px;
+    font-size: var(--h-t3);
     line-height: 1.55;
     color: var(--h-muted);
     display: -webkit-box;

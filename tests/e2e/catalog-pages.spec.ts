@@ -39,16 +39,19 @@ test.describe('Themenseiten', () => {
     await expect(card.locator('.cq-a.is-correct')).toHaveCount(1);
     await expect(card.locator('.cq-tag')).toHaveText('Richtig');
     await expect(card.locator('.cq-figs img')).toHaveCount(1);
-    await expect(card.locator('.cq-figs img')).toHaveAttribute('alt', 'SBF Binnen Prüfungsfrage 120 – Abbildung');
-    // Erklärung: nur ein Satz; der verschwommene Rest sind Platzhalter ohne Text.
+    await expect(card.locator('.cq-figs img')).toHaveAttribute('alt', 'Nachtbild: zwei weiße Lichter übereinander, darunter links ein grünes und rechts ein rotes Licht');
+    // Erklärung: nur ein Satz; der Rest steht in der App, darauf weist ein Textlink hin (F3).
     await expect(card.locator('.cq-x-label')).toHaveText('Erklärung von BoatPass');
     expect((await card.locator('.cq-x-text').innerText()).length).toBeLessThanOrEqual(202);
-    await expect(card.locator('.cq-blur')).toHaveText('');
-    await expect(card.locator('.cq-blur')).toHaveAttribute('aria-hidden', 'true');
+    await expect(page.locator('.cq-blur')).toHaveCount(0);
     await expect(card.locator('.cq-unlock')).toHaveAttribute('href', '/app/');
     await expect(card.locator('.cq-unlock')).toContainText('Merkhilfe in der App');
+    // Hauptweg ist der Selbsttest auf der Seite, der Store der zweite (F1).
+    await expect(page.locator('.pg-actions .h-btn')).toHaveText('Selbst testen');
+    await expect(page.locator('.pg-actions .h-btn')).toHaveAttribute('href', '#fragen');
+    await expect(page.locator('.pg-actions .h-btn2')).toHaveAttribute('href', '/app/');
     // Themennavigation: alle Themen, aktuelle Seite markiert, Basisfragen und Fragebogen verlinkt.
-    const nav = page.locator('.cq-topics').first();
+    const nav = page.locator('.pg-aside .cq-topics');
     await expect(nav.locator('a')).toHaveCount(TOPICS.binnen.length + 2);
     await expect(nav.locator('a[aria-current="page"]')).toContainText('Lichter & Sichtzeichen');
     await expect(nav.locator(`a[href="${CATALOGS.basis.hub.de}"]`)).toHaveCount(1);
@@ -85,8 +88,10 @@ test.describe('Themenseiten', () => {
     await page.goto(topicUrl('binnen', lichter, 'de'));
     const card = page.locator('#frage-120');
     await expect(card.locator('.cq-tag')).toBeVisible();
-    await page.locator('[data-cq-toggle]').click();
-    await expect(page.locator('[data-cq-toggle]')).toHaveAttribute('aria-pressed', 'true');
+    const test = page.locator('[data-cq-mode="test"]');
+    await test.click();
+    await expect(test).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.locator('[data-cq-mode="read"]')).toHaveAttribute('aria-pressed', 'false');
     await expect(card.locator('.cq-tag')).toBeHidden();
     await expect(card.locator('.cq-x')).toBeHidden();
     await card.locator('.cq-a:not([data-correct])').first().click();
@@ -95,7 +100,7 @@ test.describe('Themenseiten', () => {
     await expect(card.locator('.cq-tag')).toBeVisible();
     await expect(card.locator('.cq-x')).toBeVisible();
     // Zurück in die Leseansicht: Reihenfolge wieder amtlich, A richtig.
-    await page.locator('[data-cq-toggle]').click();
+    await page.locator('[data-cq-mode="read"]').click();
     await expect(card.locator('.cq-a').first().locator('.cq-key')).toHaveText('A');
     await expect(card.locator('.cq-a.is-chosen-wrong')).toHaveCount(0);
   });
@@ -174,8 +179,13 @@ test.describe('Fragebogen', () => {
     await page.locator('[data-pt-setup] button[type="submit"]').click();
     await expect(page.locator('fieldset.pt-q')).toHaveCount(37);
     await expect(page.locator('.pt-part')).toHaveText(['Basisfragen', 'Spezifische Fragen Binnen', 'Ergänzungsbogen Segeln']);
-    page.on('dialog', d => d.accept());
+    // Offene Fragen: eigener Bogen mit Fragenübersicht statt Browser-Dialog (F5).
+    page.on('dialog', () => { throw new Error('kein Browser-Dialog erwartet'); });
     await page.locator('.pt-submit').click();
+    const dialog = page.locator('[data-pt-dialog]');
+    await expect(dialog).toBeVisible();
+    await expect(dialog.locator('[data-pt-map] button, [data-pt-map] a')).toHaveCount(37);
+    await dialog.locator('[data-pt-dialog-submit]').click();
     await expect(page.locator('[data-pt-verdict]')).toHaveText('Noch nicht bestanden');
     await expect(page.locator('[data-pt-result]')).toContainText('Ergänzungsbogen Segeln: 0 von 7 richtig (nötig: 5)');
     await expect(page.locator('.cq-more a')).toHaveCount(37);
@@ -220,10 +230,12 @@ test.describe('Fragebogen', () => {
     expect((await target.boundingBox())!.y).toBeGreaterThanOrEqual(stuck.y + stuck.height);
 
     // Abgeben in der Leiste nimmt denselben Weg wie unten: Rückfrage bei offenen Fragen.
-    let message = '';
-    page.once('dialog', d => { message = d.message(); void d.dismiss(); });
+    const dialog = page.locator('[data-pt-dialog]');
     await handIn.click();
-    await expect.poll(() => message).toBe('Noch 28 Fragen offen. Trotzdem abgeben?');
+    await expect(dialog).toBeVisible();
+    await expect(dialog).toContainText('Noch 28 Fragen offen');
+    await dialog.locator('[data-pt-dialog-close]').first().click();
+    await expect(dialog).toBeHidden();
     await expect(page.locator('[data-pt-result]')).toBeHidden();
 
     // Alles beantwortet: Sprung-Knopf verschwindet, Abgeben bleibt und wertet aus.

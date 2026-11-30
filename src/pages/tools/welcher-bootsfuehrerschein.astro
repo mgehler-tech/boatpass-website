@@ -237,7 +237,7 @@ const howToSchema = {
 
     .cfg-head { margin-bottom:22px; }
     .cfg-progress {
-      font-size:12px; font-weight:800; color:var(--h-blue-ink); text-transform:uppercase;
+      font-size: var(--h-t1); font-weight:800; color:var(--h-blue-ink); text-transform:uppercase;
       letter-spacing:1.5px; margin-bottom:10px;
     }
     .cfg-progress-bar {
@@ -267,12 +267,12 @@ const howToSchema = {
     }
     .cfg-opt:active { transform:translateY(0) scale(0.995); }
     .cfg-opt-text { min-width:0; display:flex; flex-direction:column; }
-    .cfg-opt-label { font-weight:700; color:var(--h-ink); font-size:16.5px; line-height:1.3; }
-    .cfg-opt-sub { font-size:13.5px; color:var(--h-muted); margin-top:3px; line-height:1.4; }
+    .cfg-opt-label { font-weight:700; color:var(--h-ink); font-size: var(--h-t4); line-height:1.3; }
+    .cfg-opt-sub { font-size: var(--h-t2); color:var(--h-muted); margin-top:3px; line-height:1.4; }
     .cfg-opt-arrow {
       margin-left:auto; flex:0 0 auto; display:inline-flex; align-items:center;
       justify-content:center; width:34px; height:34px; border-radius: 50%;
-      background:rgba(51,102,255,0.10); color:var(--h-blue-ink); font-weight:800; font-size:17px;
+      background:rgba(51,102,255,0.10); color:var(--h-blue-ink); font-weight:800; font-size: var(--h-t5);
       transition:background .18s ease, color .18s ease, transform .18s ease;
     }
     .cfg-opt:hover .cfg-opt-arrow {
@@ -285,7 +285,7 @@ const howToSchema = {
     .cfg-back { margin-top:22px; display:none; }
     .cfg-back-btn {
       display:inline-flex; align-items:center; gap:7px; background:none; border:none;
-      color:var(--h-muted); font-size:14px; font-weight:600; cursor:pointer; padding:6px 2px;
+      color:var(--h-muted); font-size: var(--h-t2); font-weight:600; cursor:pointer; padding:6px 2px;
       transition:color .15s ease;
     }
     .cfg-back-btn:hover { color:var(--h-blue-ink); }
@@ -304,24 +304,24 @@ const howToSchema = {
     /* Ergebnis-Preis (Upselling): rechts neben dem Lizenznamen. */
     .res-price { text-align:right; }
     .res-price-num {
-      font-size:20px; font-weight:900; color:var(--h-ink); letter-spacing:-0.5px; line-height:1; white-space:nowrap;
+      font-size: var(--h-t6); font-weight:900; color:var(--h-ink); letter-spacing:-0.5px; line-height:1; white-space:nowrap;
     }
-    .res-price-note { font-size:11px; font-weight:600; color:var(--h-muted); margin-top:4px; white-space:nowrap; }
+    .res-price-note { font-size: var(--h-t1); font-weight:600; color:var(--h-muted); margin-top:4px; white-space:nowrap; }
     .res-tag {
-      display:inline-block; font-size:12px; font-weight:700; color:var(--h-muted);
+      display:inline-block; font-size: var(--h-t1); font-weight:700; color:var(--h-muted);
       background:var(--h-paper-2); border:1px solid var(--h-line); padding:5px 11px; border-radius: var(--h-r-pill); white-space:nowrap;
     }
-    .res-learn { display:inline-block; margin-top:12px; color:var(--h-blue-ink); font-weight:800; font-size:14px; }
+    .res-learn { display:inline-block; margin-top:12px; color:var(--h-blue-ink); font-weight:800; font-size: var(--h-t2); }
 
     /* Bundle-Spartipp unter den Ergebnis-Karten. */
     .res-bundle {
       display:flex; align-items:flex-start; gap:10px; margin-top:14px;
       background:var(--h-blue-wash);
-      border-radius: var(--h-r-md); padding:14px 16px; font-size:14px; color:var(--h-ink); line-height:1.55;
+      border-radius: var(--h-r-md); padding:14px 16px; font-size: var(--h-t2); color:var(--h-ink); line-height:1.55;
     }
     .res-bundle strong { font-weight:800; }
-    .res-bundle-icon { flex:0 0 auto; font-size:16px; line-height:1.4; }
-    .cfg-restart-btn { display:inline-flex; align-items:center; min-height:40px; padding:0 16px; background:var(--h-card); border:1.5px solid var(--h-line-2); color:var(--h-blue-ink); font-weight:700; font-size:14px; border-radius: var(--h-r-pill); cursor:pointer; }
+    .res-bundle-icon { flex:0 0 auto; font-size: var(--h-t4); line-height:1.4; }
+    .cfg-restart-btn { display:inline-flex; align-items:center; min-height:40px; padding:0 16px; background:var(--h-card); border:1.5px solid var(--h-line-2); color:var(--h-blue-ink); font-weight:700; font-size: var(--h-t2); border-radius: var(--h-r-pill); cursor:pointer; }
     .cfg-restart-btn:hover { border-color:var(--h-blue); }
 
     /* Ergebnis und Pfeile auf Tokens (Runde 3, 3.6); Logik unverändert. */
@@ -329,16 +329,16 @@ const howToSchema = {
     .res-list { display:flex; flex-direction:column; gap:14px; }
     .res-head { display:flex; align-items:flex-start; gap:12px; }
     .res-main { min-width:0; }
-    .res-cat { font-size:12px; font-weight:700; color:var(--h-muted); text-transform:uppercase; letter-spacing:.5px; }
-    .res-name { font-family:var(--h-display); word-spacing:var(--h-ws); font-stretch:84%; font-weight:720; font-size:22px; letter-spacing:-.01em; color:var(--h-ink); }
+    .res-cat { font-size: var(--h-t1); font-weight:700; color:var(--h-muted); text-transform:uppercase; letter-spacing:.5px; }
+    .res-name { font-family:var(--h-display); word-spacing:var(--h-ws); font-stretch:84%; font-weight:720; font-size: var(--h-t6); letter-spacing:-.01em; color:var(--h-ink); }
     .res-aside { margin-left:auto; flex:0 0 auto; }
-    .res-sub { font-size:14px; color:var(--h-muted); line-height:1.6; margin-top:8px; }
+    .res-sub { font-size: var(--h-t2); color:var(--h-muted); line-height:1.6; margin-top:8px; }
     .res-learn { display:inline-flex; align-items:center; gap:6px; }
     .res-learn svg, .cfg-opt-arrow svg, .cfg-back-arrow svg { display:block; }
     .cfg-back-arrow svg { transform:rotate(180deg); }
     .res-bundle-icon { display:flex; color:var(--h-blue-ink); }
     .res-actions { margin-top:22px; display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
-    .res-note { font-size:12.5px; color:var(--h-muted); line-height:1.6; margin-top:14px; }
+    .res-note { font-size: var(--h-t1); color:var(--h-muted); line-height:1.6; margin-top:14px; }
     /* ── Desktop-Komposition (Begleitspalte) ─────────────────────────────
        Die Seite nutzt die breite Spalte, damit der Finder ab 1024 px eine ruhige
        Begleitspalte bekommt statt einer leeren rechten Hälfte. Alles unter der
@@ -362,19 +362,19 @@ const howToSchema = {
     }
     .cfg-guide-title {
       margin:0 0 8px; font-family:var(--h-display); word-spacing:var(--h-ws); font-stretch:84%; font-weight:700;
-      font-size:1.25rem; line-height:1.2; color:var(--h-ink);
+      font-size: var(--h-t6); line-height:1.2; color:var(--h-ink);
     }
-    .cfg-guide-lede { margin:0 0 22px; font-size:14.5px; line-height:1.6; color:var(--h-muted); }
+    .cfg-guide-lede { margin:0 0 22px; font-size: var(--h-t3); line-height:1.6; color:var(--h-muted); }
     .cfg-guide-list { margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:18px; }
     .cfg-guide-list > li { display:flex; align-items:flex-start; gap:14px; }
     /* Echte Reihenfolge (Frage 1 bis 3 im Finder), daher Ziffern statt Icons. */
     .cfg-guide-num {
       flex:0 0 auto; display:grid; place-items:center; width:28px; height:28px; border-radius: 50%;
-      background:var(--h-card); color:var(--h-blue-ink); font:700 13px/1 var(--h-sans);
+      background:var(--h-card); color:var(--h-blue-ink); font:700 var(--h-t1)/1 var(--h-sans);
     }
-    .cfg-guide-k { margin:3px 0 4px; font:650 15px/1.35 var(--h-sans); color:var(--h-ink); }
-    .cfg-guide-v { margin:0; font-size:14px; line-height:1.55; color:var(--h-muted); }
-    .cfg-guide-link { margin-top:18px; font-size:14.5px; }
+    .cfg-guide-k { margin:3px 0 4px; font:650 var(--h-t3)/1.35 var(--h-sans); color:var(--h-ink); }
+    .cfg-guide-v { margin:0; font-size: var(--h-t2); line-height:1.55; color:var(--h-muted); }
+    .cfg-guide-link { margin-top:18px; font-size: var(--h-t3); }
     .cfg-guide-chev { transform:rotate(90deg); }
     /* Sticky-Header (ca. 65 px) darf die Ergebnis-Überschrift beim Hineinscrollen nicht verdecken. */
     #cfg-result { scroll-margin-top:96px; }
