@@ -56,11 +56,11 @@ Protecting your night vision deliberately lets you spot faint lights and dark ob
 
 By day you orient yourself using coastlines, buildings, and buoys. At night those reference points disappear, but others come to the fore. **Lighthouses and lit sea marks** now become your most important markers. Many lights have their own **characteristic**, a fixed pattern of flashes, blinks, or eclipses, recorded on the chart. Through this characteristic you can identify a light unambiguously and fix your position. To check how well you can already read characteristics, try the [SBF Coastal exam questions on lights and lighthouses](/en/sbf-coastal-exam-questions/lights-and-lighthouses/).
 
-The **buoyage** helps too: important buoys are lit and show colors you can assign to the lateral system. For how buoyage is structured in general, see our article on [sea marks and the lateral system](/en/blog/sea-marks-lateral-system-explained/). In addition, a **chartplotter with GPS** gives you a reliable position readout, but you always cross-check it against what you actually see outside. Never rely on a single device alone; combine sight, chart, compass, and plotter.
+The **buoyage** helps too: important buoys are lit and show colours you can assign to the lateral system. For how buoyage is structured in general, see our article on [sea marks and the lateral system](/en/blog/sea-marks-lateral-system-explained/). In addition, a **chartplotter with GPS** gives you a reliable position readout, but you always cross-check it against what you actually see outside. Never rely on a single device alone; combine sight, chart, compass, and plotter.
 
 ## Lights: Seeing and Being Seen
 
-At night, others recognize you only through your **navigation lights**. The prescribed lights must be shown from **sunset to sunrise**, and also in restricted visibility (COLREGs Rule 20). Without lights you are effectively invisible to other vessels, and you also cannot signal where you are heading.
+At night, others recognise you only through your **navigation lights**. The prescribed lights must be shown from **sunset to sunrise**, and also in restricted visibility (COLREGs Rule 20). Without lights you are effectively invisible to other vessels, and you also cannot signal where you are heading.
 
 Just as important is reading other vessels' lights **correctly**: if a vessel shows both sidelights and a masthead light, it is coming toward you. If you see only a white sternlight, it is moving away. Which lights each vessel carries, and how to tell power-driven from sailing vessels, is explained in detail in our article on [navigation lights](/en/blog/navigation-lights-explained/). At night this knowledge is no longer an exam topic but directly practical: from the light combination you work out who has right of way and who must give way.
 
@@ -72,7 +72,7 @@ Second, **safe speed** (COLREGs Rule 6): only ever travel fast enough that you c
 
 ## Your Duties and the Legal Framework
 
-There is no general night boating ban for recreational craft. So you may in principle boat after sunset, but you have to follow the applicable rules. These include above all the prescribed **navigation lights**, **safe speed**, a proper **lookout**, and the principle of **good seamanship**, meaning anticipatory, considerate behavior.
+There is no general night boating ban for recreational craft. So you may in principle boat after sunset, but you have to follow the applicable rules. These include above all the prescribed **navigation lights**, **safe speed**, a proper **lookout**, and the principle of **good seamanship**, meaning anticipatory, considerate behaviour.
 
 Important: individual waters may have **local restrictions**, for example on certain inland waterways, in nature reserves, or in harbour areas. So inform yourself about the rules of your specific area before a night passage. For the basics of where your licence actually lets you go, see our page on the [SBF Coastal](/en/sbf-coastal/) licence. Anyone who has the right-of-way rules down cold is clearly at an advantage at night too; read more in our article on [right of way and collision rules](/en/blog/right-of-way-collision-rules/).
 

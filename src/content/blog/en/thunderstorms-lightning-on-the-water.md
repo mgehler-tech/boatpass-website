@@ -13,7 +13,7 @@ faq:
   - question: "Why are thunderstorms particularly dangerous on the water?"
     answer: "On open water you're usually the tallest object for a long distance in any direction, and a mast or fishing rod makes you even more exposed. Storms over water can also build without any sheltering terrain nearby, and you don't have the option of quickly taking cover in a building."
   - question: "What is the 30-30 rule for thunderstorms?"
-    answer: "Count the seconds between the flash and the thunder and divide by three, which gives you the storm's approximate distance in kilometers. As a rule of thumb, if fewer than 30 seconds pass between flash and thunder, you should get off the water or otherwise get to safety without delay. The second 30 refers to waiting: the danger is only considered over 30 minutes after the last thunder."
+    answer: "Count the seconds between the flash and the thunder and divide by three, which gives you the storm's approximate distance in kilometres. As a rule of thumb, if fewer than 30 seconds pass between flash and thunder, you should get off the water or otherwise get to safety without delay. The second 30 refers to waiting: the danger is only considered over 30 minutes after the last thunder."
   - question: "What should I do if a thunderstorm catches me on the water?"
     answer: "Head for the nearest safe harbour or a sheltered bay, put on life jackets, secure loose gear, and avoid contact with metal fittings such as the rail, shrouds, or mast while the storm passes. Stay as low in the boat as you can and don't go into the water."
   - question: "Can lightning damage my boat even if no one on board is hurt?"
@@ -58,7 +58,7 @@ Alongside your own observations, keep an eye on official weather warnings before
 
 ## The 30-30 Rule: Estimating Distance to a Storm
 
-A simple rule of thumb helps you roughly gauge how far away a thunderstorm is: count the seconds between the flash of lightning and the thunder that follows, then divide by three. That gives you the approximate distance in kilometers, since sound takes roughly three seconds to travel one kilometer, while the light from the flash arrives essentially instantly.
+A simple rule of thumb helps you roughly gauge how far away a thunderstorm is: count the seconds between the flash of lightning and the thunder that follows, then divide by three. That gives you the approximate distance in kilometres, since sound takes roughly three seconds to travel one kilometre, while the light from the flash arrives essentially instantly.
 
 As a guideline: if **fewer than 30 seconds** pass between the flash and the thunder, the storm is close enough that you should act promptly, either getting off open water or at least making all the preparations you'd need if it arrives. The second 30 covers the end of the storm: only once no thunder has been heard for 30 minutes is the danger considered over. This rule doesn't replace an official weather warning, but it's a useful way to judge the situation yourself while underway.
 
@@ -73,16 +73,16 @@ Once you've spotted a storm in time, every minute counts. Sensible steps include
 - **Bring in fishing rods.** Rods are long, often at least partly conductive, and shouldn't be held upright as a storm approaches.
 - **Brief everyone on board** and give clear instructions, especially if children or inexperienced crew are aboard.
 
-## Behavior During a Thunderstorm on Board
+## Behaviour During a Thunderstorm on Board
 
 If a storm can no longer be avoided, staying calm and sensible on board matters most:
 
 - **Avoid contact with metal fittings** such as the rail, shrouds, mast, or other conductive parts. In a lightning strike, current tends to travel along components like these.
-- **Stay as low in the boat as you can**, rather than standing upright. If possible, sit near the center, away from the mast or antenna.
+- **Stay as low in the boat as you can**, rather than standing upright. If possible, sit near the centre, away from the mast or antenna.
 - **Don't go into the water.** Swimming during a thunderstorm is one of the most dangerous things you can do, since water conducts the current from a strike across a wide area.
 - **Avoid touching two conductive parts at once**, for example the rail with one hand and a metal fitting in the cockpit with the other.
 - **Keep portable electronics such as a phone or handheld radio ready** in case you need to call for help, but don't hold them exposed in your hand during nearby strikes.
-- **Stay calm and reduce speed** if heavy gusts and rain limit visibility. Our article on [behavior in restricted visibility](/en/blog/how-to-behave-in-restricted-visibility-fog/) explains how to handle poor visibility more generally.
+- **Stay calm and reduce speed** if heavy gusts and rain limit visibility. Our article on [behaviour in restricted visibility](/en/blog/how-to-behave-in-restricted-visibility-fog/) explains how to handle poor visibility more generally.
 
 ## When Thunderstorms Occur Most Often
 
@@ -110,12 +110,12 @@ If lightning strikes near or directly on your boat, it can have consequences eve
 
 - **Compass:** A nearby strike can affect the compass's deviation. Check the reading against known reference points before relying on it fully for navigation.
 - **Electronics and the electrical system:** GPS, radio, chartplotter, and other electronic equipment can be damaged by a nearby strike, even without visible external signs.
-- **Hull and fittings:** Visible scorch marks, discoloration, or damage on metal fittings can indicate a direct strike.
+- **Hull and fittings:** Visible scorch marks, discolouration, or damage on metal fittings can indicate a direct strike.
 - **Have it inspected professionally if you're unsure.** Especially after a direct strike, it's worth having a specialist boatyard check things over before you rely again on safety-relevant systems like navigation or radio.
 
-## Thunderstorm Behavior and the SBF Exam
+## Thunderstorm Behaviour and the SBF Exam
 
-Thunderstorms aren't a standalone exam topic with fixed memorization points the way the Beaufort scale or navigation lights are. But they fall under the broader area of **weather knowledge** and **good seamanship**, both of which play a role in the theory part of the [SBF Coastal](/en/sbf-coastal/) exam. If you can read weather signs like falling pressure or towering cloud formations, and you know how warning levels in marine weather reports work, you're well prepared both for the exam and for actual conditions on the water. You can practice the relevant weather questions from the [official ELWIS question catalogue](/en/sbf-coastal-exam-questions/) in the BoatPass app.
+Thunderstorms aren't a standalone exam topic with fixed memorisation points the way the Beaufort scale or navigation lights are. But they fall under the broader area of **weather knowledge** and **good seamanship**, both of which play a role in the theory part of the [SBF Coastal](/en/sbf-coastal/) exam. If you can read weather signs like falling pressure or towering cloud formations, and you know how warning levels in marine weather reports work, you're well prepared both for the exam and for actual conditions on the water. You can practice the relevant weather questions from the [official ELWIS question catalogue](/en/sbf-coastal-exam-questions/) in the BoatPass app.
 
 ## Conclusion
 
@@ -123,7 +123,7 @@ Thunderstorms are one of the weather situations where caution and acting early m
 
 ## Sources
 
-- [VDE – lightning protection for swimming, diving and water sports (German)](https://www.vde.com/de/blitzschutz/infos/beimwassersport) – risks on and in the water, behavior on board, lightning protection for sailboats
-- [VDE – recommendations for behavior during thunderstorms (German)](https://www.vde.com/de/blitzschutz/ueber-uns/interessantes-aus-dem-abb/empfehlungen-bestaetigt) – danger is only over once no thunder has been heard for 30 minutes
-- [Deutscher Wetterdienst – thunder (German)](https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=100578&lv3=100620) – about three seconds between flash and thunder correspond to roughly one kilometer
+- [VDE – lightning protection for swimming, diving and water sports (German)](https://www.vde.com/de/blitzschutz/infos/beimwassersport) – risks on and in the water, behaviour on board, lightning protection for sailboats
+- [VDE – recommendations for behaviour during thunderstorms (German)](https://www.vde.com/de/blitzschutz/ueber-uns/interessantes-aus-dem-abb/empfehlungen-bestaetigt) – danger is only over once no thunder has been heard for 30 minutes
+- [Deutscher Wetterdienst – thunder (German)](https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=100578&lv3=100620) – about three seconds between flash and thunder correspond to roughly one kilometre
 - [Deutscher Wetterdienst – thunderstorms (German)](https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=100932&lv3=101028) – formation, cumulonimbus clouds and side effects such as gusts and heavy rain

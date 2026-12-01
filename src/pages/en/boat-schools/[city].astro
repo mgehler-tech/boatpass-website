@@ -17,6 +17,7 @@ export function getStaticPaths() {
 interface Props { city: BoatSchoolCity }
 
 const { city } = Astro.props;
+const n = city.schools.length;
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -86,9 +87,12 @@ const faqSchema = city.faq.length > 0 ? {
     lang="en"
     eyebrow={city.state}
     lede={city.intro.en}
-    cta
   >
     Boat Schools<br />in {city.name}
+    <a slot="actions" class="h-btn h-btn--plain" href={n ? '#schools' : mapsSearchUrl(city.mapsQuery)} target={n ? undefined : '_blank'} rel={n ? undefined : 'noopener noreferrer'}>
+      {n === 0 ? 'Schools on the map' : n === 1 ? 'View school' : `View ${n} schools`}
+      <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
+    </a>
   </PageHead>
 
   <PageLayout>
@@ -101,31 +105,8 @@ const faqSchema = city.faq.length > 0 ? {
       items={cityFacts}
     />
 
-    <!-- Waterways -->
-    <section class="pg-section">
-      <h2 class="pg-h2">Waterways in {city.name}</h2>
-      <p class="pg-p">
-        {city.waterways.en}. {city.licenceNote?.en ?? licenceDescription(city.variant, city.name)}
-      </p>
-      <div class="pg-cards pg-cards--2">
-        <div class="pg-card">
-          <p class="pg-card-title">Waterways</p>
-          <p class="pg-card-text">{city.waterways.en}</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-title">Licence required</p>
-          <p class="pg-card-text">{licenceLabel}</p>
-        </div>
-      </div>
-      <ul class="pg-related">
-        {licenceTypes.map(l => (
-          <li><a href={l.href}>{l.name} in detail<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        ))}
-      </ul>
-    </section>
-
     <!-- Boat Schools -->
-    <section class="pg-section">
+    <section class="pg-section" id="schools">
       <h2 class="pg-h2">Boat Schools in {city.name}</h2>
       <p class="pg-p">
         {city.schools.length > 0
@@ -142,7 +123,7 @@ const faqSchema = city.faq.length > 0 ? {
                   <Icon name="mapPin" size={18} strokeWidth={1.75} />
                 </span>
                 <div class="pg-row-body">
-                  <h3 class="pg-card-title">{school.name}</h3>
+                  <h3 class="pg-card-title"><a class="pg-school-name" href={school.website} target="_blank" rel="noopener noreferrer">{school.name}</a></h3>
                   <p class="pg-row-text">{school.address}</p>
                 </div>
               </div>
@@ -176,6 +157,19 @@ const faqSchema = city.faq.length > 0 ? {
         </span>
         <span class="h-btn h-btn--sm pg-banner-cta">Open Map<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></span>
       </a>
+    </section>
+
+    <!-- Waterways -->
+    <section class="pg-section">
+      <h2 class="pg-h2">Waterways in {city.name}</h2>
+      <p class="pg-p">
+        {city.waterways.en}. {city.licenceNote?.en ?? licenceDescription(city.variant, city.name)}
+      </p>
+      <ul class="pg-related">
+        {licenceTypes.map(l => (
+          <li><a href={l.href}>{l.name} in detail<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        ))}
+      </ul>
     </section>
 
     <!-- Exams -->
@@ -225,7 +219,7 @@ const faqSchema = city.faq.length > 0 ? {
           </div>
         ))}
       </div>
-      <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" class="h-btn h-btn--sm">Start for free<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" class="h-btn h-btn--sm pg-city-cta" data-cta-position="city">Start for free<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
     </section>
 
     <!-- FAQ -->

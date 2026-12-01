@@ -93,6 +93,12 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
         </a>
 
         <p class="hh-note">{h.heroNote}</p>
+
+        <!-- Einstieg für alle, die den Schein noch nicht kennen (Audit 2, U6). -->
+        <p class="hh-finder">
+          {lang === 'de' ? 'Unsicher?' : 'Not sure?'}
+          <a class="h-link" href={lang === 'de' ? '/tools/welcher-bootsfuehrerschein/' : '/en/tools/which-boating-license/'}>{lang === 'de' ? 'Finde deinen Schein' : 'Find your licence'}</a>
+        </p>
       </div>
 
       <!-- Foto-Paneel mit Schein-Wähler: Die Chips wechseln die Prüfungsfrage,
@@ -283,6 +289,16 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     line-height: 1.6;
     color: var(--h-muted);
     text-wrap: pretty;
+  }
+
+  .hh-finder { margin: 4px 0 0; font-size: var(--h-t3); line-height: 1.6; color: var(--h-muted); }
+  .hh-finder a { display: inline-flex; align-items: center; min-height: 44px; }
+
+  /* Handy quer: Überschrift, Satz und Knopf passen zusammen ins Bild (Audit 3, J4). */
+  @media (max-height: 480px) {
+    .hh .hh-title { font-size: 52px; line-height: 1; }
+    .hh .hh-sub { margin-top: 12px; }
+    .hh .hh-actions { margin-top: 16px; }
   }
 
   /* ── Foto-Paneel mit Schein-Wähler ──

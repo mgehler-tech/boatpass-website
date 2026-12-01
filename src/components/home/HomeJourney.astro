@@ -105,16 +105,16 @@ const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
 
     <div class="hj-grid" data-journey>
       <div class="hj-track">
-        <ol class="hj-steps">
+        <ol class="hj-steps" data-row-label={de ? 'Etappen, seitlich scrollen' : 'Stages, scroll sideways'}>
           {steps.map((step, i) => (
-            <li class:list={['hj-step', { 'hj-step--quiz': i === 1 }]} data-journey-step={i} data-journey-title={step.title}>
+            <li class:list={['hj-step', { 'hj-step--quiz': i === 1 }]} data-journey-step={i} data-mobile-screen={MOBILE_SCREEN[i]} data-journey-title={step.title}>
               <div class="hj-body">
                 <div class="hj-head">
                   <span class="hj-marker h-num" aria-hidden="true">{step.num}</span>
                   <h3 class="hj-title">{step.title}</h3>
                 </div>
                 <p class="hj-desc">{step.desc}</p>
-                <!-- Unter 1024px nur das Handy der Etappe, am Desktop nur die Chips. -->
+                <!-- Unter 1024px Handy und Chips der Etappe, am Desktop nur die Chips. -->
                 <div class="hj-media">
                   <ul class="h-tags hj-chips" aria-label={chipsLabel}>
                     {step.screens.map((sc, k) => (
@@ -304,9 +304,8 @@ const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
   .hj-inline { opacity: 0; transition: opacity 0.4s ease; }
   .hj-inline.is-active { opacity: 1; }
   .h-js .hj-dots, .h-js .hj-quizslot { display: none; }
-  /* Nur am Desktop: füllt die Luft unter der letzten Etappe mit dem Fragebogen
-     der Website, während das Handy rechts noch steht. */
-  .hj-try { display: none; }
+  /* Fragebogen der Website: am Desktop füllt die Zeile die Luft unter der
+     letzten Etappe, unter 1024 px steht sie in der letzten Karte. */
 
   /* Unter 1024px: Wischreihe mit einem großen Handy je Etappe. */
   @media (max-width: 1023.98px) {
@@ -333,10 +332,21 @@ const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
     .hj-step + .hj-step { margin-top: 0; }
     .hj-body { display: flex; flex-direction: column; }
     .hj-media { order: -1; margin-bottom: 24px; }
-    .hj-media .hj-chips { display: none; }
+    /* Chips als eine wischbare Zeile unter dem Handy (Audit 2, R5). */
+    .hj-media { display: flex; flex-direction: column-reverse; gap: 16px; }
+    .hj-media .hj-chips { flex-wrap: nowrap; gap: 6px; margin: 0 -24px; padding: 3px 24px; overflow-x: auto; scrollbar-width: none; }
+    .hj-media .hj-chips::-webkit-scrollbar { display: none; }
+    .hj-media .hj-chips li { flex: none; }
+    .hj-media .hj-chip { min-height: 40px; white-space: nowrap; }
+    html:not(.h-js) .hj-media .hj-chips { display: none; }
     .hj-shot-phone { --pw: 204px; margin-inline: auto; }
-    .hj-inline.is-active { opacity: 0; }
-    .hj-inline.is-mobile { opacity: 1; }
+    /* Nur der gezeigte Screen steht im Layout: Die anderen laden erst beim
+       Antippen (Audit 3, E2) und stehen nicht im Zugänglichkeitsbaum (X11). */
+    .hj-shot .hj-inline { display: none; opacity: 1; }
+    .hj-step:not([data-picked]) .hj-inline.is-mobile,
+    .hj-step[data-picked] .hj-inline.is-active { display: block; }
+    .hj-try { display: grid; gap: 0; margin: 16px 0 0; font-size: var(--h-t4); color: var(--h-muted); }
+    .hj-try .h-link { display: flex; align-items: center; min-height: 44px; width: fit-content; }
     .hj .hj-title { font-size: var(--h-t6); line-height: 1.1; }
     .hj .hj-desc { margin: 10px 0 0; font-size: var(--h-t4); line-height: 1.5; }
     .hj-marker { background: var(--h-blue-wash) !important; color: var(--h-blue-ink) !important; }

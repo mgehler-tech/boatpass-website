@@ -83,6 +83,12 @@ Beim Überholen gilt eine eigene Regel: **Der Überholende muss immer ausweichen
 
 ## Zwei Segelfahrzeuge
 
+![Skizze von oben: Segelboote A und B auf Kollisionskurs, A führt einen schwarzen Kegel, Pfeil zeigt die Windrichtung](../../../assets/catalog/binnen/183.webp)
+*Zwei Segler, Wind von verschiedenen Seiten: A weicht aus. [Amtliche Frage 183](/sbf-binnen-pruefungsfragen/ausweichregeln-und-begegnen/#frage-183)*
+
+![Skizze von oben: Segelboote A und B auf Kollisionskurs, Pfeil zeigt die Windrichtung](../../../assets/catalog/binnen/186.webp)
+*Wind von derselben Seite: das luvseitige Boot B weicht aus. [Amtliche Frage 186](/sbf-binnen-pruefungsfragen/ausweichregeln-und-begegnen/#frage-186)*
+
 Treffen zwei Segelboote aufeinander, entscheidet der Wind:
 
 - **Unterschiedlicher Bug (Wind von verschiedenen Seiten):** Das Boot, das den Wind **von Backbord** hat, weicht aus.

@@ -61,6 +61,12 @@ Gerade auf großen Binnenwasserstraßen wie dem Rhein begegnen dir Schubverbänd
 
 ### Schleppverbände auf Binnenschifffahrtsstraßen: gelber Zylinder und gelber Ball
 
+![Schlepper mit einem schwarz-gelb-schwarz gestreiften Zylinder am Mast](../../../assets/catalog/binnen/121.webp)
+*Schleppfahrzeug an der Spitze eines Schleppverbandes. [Amtliche Frage 121](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/#frage-121)*
+
+![Fahrzeug ohne Aufbau mit einem gelben Ball am Mast](../../../assets/catalog/binnen/122.webp)
+*Fahrzeug eines Schleppverbandes. [Amtliche Frage 122](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/#frage-122)*
+
 Auf Binnenschifffahrtsstraßen gelten für Schleppverbände eigene Tagzeichen (§ 3.09 BinSchStrO), und genau die fragt der SBF Binnen ab (amtliche Fragen 121 und 122):
 
 - **Fahrzeug an der Spitze (Schlepper):** ein **gelber Zylinder**, oben und unten mit je einem schwarzen und einem weißen Streifen eingefasst, auf dem Vorschiff.
@@ -74,11 +80,20 @@ Kann ein geschlepptes Fahrzeug, etwa ein unbemannter Ponton, die vorgeschriebene
 
 ## Fischereifahrzeuge erkennen
 
+![Fahrzeug mit zwei schwarzen Kegeln, Spitze auf Spitze](../../../assets/catalog/see/112.webp)
+*Fischendes Fahrzeug, in Fahrt oder vor Anker. [Amtliche Frage 112](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/#frage-112)*
+
 Fischende Fahrzeuge zeigen tagsüber einen **Doppelkegel**: zwei Kegel, deren Spitzen zusammenzeigen, senkrecht übereinander gesetzt. Dieses Zeichen gilt sowohl für Fahrzeuge, die mit einem Schleppnetz (Trawler) fischen, als auch für andere Fischereifahrzeuge, etwa mit Stellnetzen oder Langleinen. Nachts unterscheiden sich beide durch die Farbe ihrer Rundumlichter, tagsüber ist das Zeichen dasselbe.
 
 Reicht bei einem Fischereifahrzeug, das **nicht mit dem Schleppnetz fischt** (etwa mit Stellnetzen oder Langleinen), das ausgebrachte Fanggerät mehr als 150 Meter waagerecht in eine Richtung, zeigt das Fahrzeug zusätzlich einen **Kegel mit der Spitze nach oben** in Richtung des Fanggeräts. So weißt du, auf welcher Seite du dem Fahrzeug besonders viel Platz lassen solltest, um nicht in die ausgebrachten Netze oder Leinen zu geraten. Bei Trawlern liegt das Schleppnetz dagegen direkt achteraus im Kielwasser, weshalb sie dieses zusätzliche Richtungszeichen nicht führen.
 
 ## Manövrierunfähig und manövrierbehindert
+
+![Fahrzeug mit zwei schwarzen Bällen übereinander](../../../assets/catalog/see/99.webp)
+*Manövrierunfähiges Fahrzeug. [Amtliche Frage 99](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/#frage-99)*
+
+![Fahrzeug mit drei schwarzen Signalkörpern übereinander: Ball, Rhombus, Ball](../../../assets/catalog/see/104.webp)
+*Manövrierbehindertes Fahrzeug. [Amtliche Frage 104](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/#frage-104)*
 
 Zwei Begriffe, die in der Prüfung gern verwechselt werden, lassen sich über ihre Signalkörper klar auseinanderhalten:
 
@@ -98,11 +113,17 @@ Wichtig für die Prüfung: Diese Signale sind keine [Notsignale](/blog/notsignal
 
 ## Tiefgangbehinderte Fahrzeuge
 
+![Großes Fahrzeug mit einem schwarzen Zylinder](../../../assets/catalog/see/109.webp)
+*Tiefgangbehindertes Fahrzeug in Fahrt. [Amtliche Frage 109](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/#frage-109)*
+
 Ein tiefgangbehindertes Fahrzeug, also ein großes Schiff, das durch seinen Tiefgang stark an das vorhandene Fahrwasser gebunden ist, darf zusätzlich zu seinen normalen Lichtern einen **Zylinder** dort führen, wo er am besten zu sehen ist. Andere Fahrzeuge sollten einem so gekennzeichneten Schiff möglichst nicht die sichere Durchfahrt versperren, da es kaum Ausweichmöglichkeiten hat.
 
 Für dich als Sportbootfahrer ist die Kategorie besonders in engen Fahrwassern und Zufahrten zu Häfen relevant, wo große Frachter oder Tanker trotz an sich ausreichender Fahrwasserbreite kaum seitlichen Spielraum haben. Der Zylinder ist hier ein deutliches Signal, frühzeitig auf Abstand zu gehen, statt auf ein knappes Passieren zu hoffen.
 
 ## Vor Anker und aufgelaufen
+
+![Fahrzeug mit drei schwarzen Bällen übereinander](../../../assets/catalog/see/106.webp)
+*Grundsitzer, also ein aufgelaufenes Fahrzeug. [Amtliche Frage 106](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/#frage-106)*
 
 Auch für ruhende Fahrzeuge gibt es klare Tagzeichen:
 

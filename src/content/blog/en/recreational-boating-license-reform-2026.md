@@ -13,7 +13,7 @@ faq:
   - question: "Does my existing Sportbootführerschein remain valid?"
     answer: "Yes. All previously issued official Sportbootführerscheine retain their unlimited validity. You do not need to exchange or renew your licence."
   - question: "What are Verbandsscheine (association certificates)?"
-    answer: "Verbandsscheine are competency certificates that will be issued independently by recognized water sports associations such as DMYV or DSV. They replace the previous official Sportbootführerschein and simultaneously serve as an International Certificate of Competence (ICC)."
+    answer: "Verbandsscheine are competency certificates that will be issued independently by recognised water sports associations such as DMYV or DSV. They replace the previous official Sportbootführerschein and simultaneously serve as an International Certificate of Competence (ICC)."
   - question: "Will the exam content change?"
     answer: "No. The training and examination requirements remain prescribed and will continue to be regularly reviewed. Theory, knot test and practical exam take place as before."
   - question: "Does the 15 HP threshold still apply?"
@@ -22,19 +22,19 @@ faq:
     answer: "The original timeline expected the regulation to come into force at the beginning of the 2026 boating season. That date has passed – the regulation remains under legal review and no new binding date has been set. The transition period for the licensing system is currently targeted for around 01.01.2028."
 ---
 
-The German federal government is planning the biggest change to the country's recreational boating licence system in decades. Under the new Sportschifffahrtsverordnung (recreational boating regulation), the official Sportbootführerschein will be replaced by certificates issued by recognized water sports associations. Here's what this means for you, whether your existing licence stays valid and what's changing for electric motors.
+The German federal government is planning the biggest change to the country's recreational boating licence system in decades. Under the new Sportschifffahrtsverordnung (recreational boating regulation), the official Sportbootführerschein will be replaced by certificates issued by recognised water sports associations. Here's what this means for you, whether your existing licence stays valid and what's changing for electric motors.
 
 ## What exactly is changing?
 
-The core of the reform: the official Sportbootführerschein Binnen (inland) and See (coastal) will be discontinued in their current form. Instead of government bodies, **recognized water sports associations** such as the Deutscher Motoryachtverband (DMYV) and the Deutscher Segler-Verband (DSV) will issue the new certificates.
+The core of the reform: the official Sportbootführerschein Binnen (inland) and See (coastal) will be discontinued in their current form. Instead of government bodies, **recognised water sports associations** such as the Deutscher Motoryachtverband (DMYV) and the Deutscher Segler-Verband (DSV) will issue the new certificates.
 
-These new documents are called **Verbandsscheine** (association certificates). They are no longer "official" in the traditional government-issued sense but are issued independently by authorized associations and printed by the Bundesdruckerei (Federal Printing Office). Each Verbandsschein simultaneously serves as an **International Certificate of Competence (ICC)** under UN/ECE Resolution No. 40.
+These new documents are called **Verbandsscheine** (association certificates). They are no longer "official" in the traditional government-issued sense but are issued independently by authorised associations and printed by the Bundesdruckerei (Federal Printing Office). Each Verbandsschein simultaneously serves as an **International Certificate of Competence (ICC)** under UN/ECE Resolution No. 40.
 
 **Important:** The training and examination content remains the same. Whether the certificate is called "amtlich" (official) or "Verbandsschein" makes no difference to what you need to learn and demonstrate for the [SBF exam](/en/sbf-exam/).
 
 ## Timeline and transition periods
 
-The Federal Ministry of Transport (BMV) originally intended for the new regulation to enter into force at the beginning of the 2026 boating season. That date has since passed: the regulation remains under legal review – among other things over the question of whether a sovereign task like issuing licences can be delegated to private associations without formal authorization (Beleihung). According to the latest public information (August 2026), no new binding date has been set; the transition period for the licensing system is currently targeted for around 01.01.2028.
+The Federal Ministry of Transport (BMV) originally intended for the new regulation to enter into force at the beginning of the 2026 boating season. That date has since passed: the regulation remains under legal review – among other things over the question of whether a sovereign task like issuing licences can be delegated to private associations without formal authorisation (Beleihung). According to the latest public information (August 2026), no new binding date has been set; the transition period for the licensing system is currently targeted for around 01.01.2028.
 
 In practical terms, right now:
 
@@ -89,7 +89,7 @@ Regardless of whether the reform is implemented as planned or delayed due to cri
 - Your earned certificate remains **valid indefinitely**.
 - The [costs for the Sportbootführerschein](/en/sbf-costs/) may shift slightly over time due to the transition, but are currently stable.
 
-If you are considering getting your Sportbootführerschein, there is no reason to wait. On the contrary: obtaining your licence now means you will hold an officially recognized certificate that remains fully valid even after the reform.
+If you are considering getting your Sportbootführerschein, there is no reason to wait. On the contrary: obtaining your licence now means you will hold an officially recognised certificate that remains fully valid even after the reform.
 
 ## Conclusion
 

@@ -12,7 +12,7 @@ import { getBoatPassCombinedRating } from '../data/apps';
 import '../styles/home.css';
 // Display-Schrift der Startseite vorladen (nur das lateinische Subset, das
 // DE/EN tatsächlich braucht) – die H1 im Hero ist das größte Element.
-import archivoLatin from '@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2?url';
+import archivoLatin from '../assets/fonts/archivo-84-latin.woff2?url';
 
 const appRating = getBoatPassCombinedRating();
 
@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: 'Was kostet der Sportbootführerschein?',
-    a: 'Die amtlichen Prüfungsgebühren liegen bei 130,78 € für den SBF Binnen und 148,38 € für den SBF See. Mit Vorbereitungskurs kommen 2026 meist 500–650 € pro Schein zusammen – wer die Theorie selbst mit einer App lernt, spart die Kursgebühr.',
+    a: 'Die amtlichen Prüfungsgebühren liegen bei 130,78 € für den SBF Binnen und 148,38 € für den SBF See. Mit Vorbereitungskurs kommen 2026 meist 500–650 € pro Schein zusammen, Prüfung inklusive – wer die Theorie selbst mit einer App lernt, spart die Kursgebühr.',
   },
 ];
 
@@ -73,7 +73,7 @@ const faqSchema = {
   <div class="home">
     <HomeHero lang="de" />
     <HomeJourney lang="de" />
-    <HomeReviews />
+    <HomeReviews lang="de" />
     <HomeFounder lang="de" />
     <HomePricing lang="de" />
     <HomeGuide lang="de" faqs={faqs} />

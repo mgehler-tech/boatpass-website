@@ -7,14 +7,15 @@
 // Bildformate.
 //
 // Der Schein-Wähler im Hero schaltet die Szene per Klasse .is-active um
-// (Überblendung über opacity). Die Startszene lädt eager, die übrigen lazy:
-// Sie liegen unsichtbar im Paneel und kommen kurz nach dem ersten Paint nach,
-// damit der Wechsel ohne Nachladen gelingt.
+// (Überblendung über opacity). Beim Laden kommt nur das Foto der Startszene im
+// aktiven Licht. Die übrigen Szenen sind bis zum ersten Zeigen display:none
+// (ohne .is-ready) und laden, sobald jemand einen Reiter ansteuert
+// (hero-stage.ts).
 //
-// Der Dark Mode ist klassenbasiert (html.dark): Das jeweils andere Set ist per
-// display:none verborgen und wird als lazy-Bild gar nicht erst geladen. Das
-// eager geladene Tagbild der Startszene kostet im Dark Mode einmalig einen
-// versteckten Download, dafür steht es im Hellmodus ab dem ersten Paint.
+// Hell und Dunkel: Die Quellen der Startszene tragen data-scheme. Zunächst
+// entscheidet die Systemeinstellung (auch für den Vorab-Scanner), danach die
+// gespeicherte Wahl (__themeMedia im BaseLayout). Das Bild selbst ist ein
+// leerer Platzhalter, damit das falsche Licht nie mitlädt.
 //
 // Video-Loops (Richtung „Horizont“): Liegt zu einer Szene ein Clip in
 // src/assets/videos/hero/ (Namensschema s. README dort), trägt das Bild die
@@ -94,6 +95,12 @@ const video = (scene: HeroScene, light: 'day' | 'dusk') => ({
   'data-video-tall': clips(scene, light, false),
   'data-video-wide': clips(scene, light, true),
 });
+// Leeres Bild als Rückfall: Passt keine Quelle (anderes Licht), lädt nichts.
+const BLANK = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
+const media = (scheme: 'light' | 'dark', mq: string) => {
+  const pref = scheme === 'dark' ? '(prefers-color-scheme: dark)' : '(not (prefers-color-scheme: dark))';
+  return { 'data-scheme': scheme, 'data-media': mq || undefined, media: mq ? `${mq} and ${pref}` : pref };
+};
 ---
 
 <div class="hh-media">
@@ -102,43 +109,30 @@ const video = (scene: HeroScene, light: 'day' | 'dusk') => ({
   const isActive = key === active;
   return (
     <>
-      <picture class:list={['hh-photo', 'hh-photo--day', { 'is-active': isActive }]} data-scene={key} {...video(key, 'day')}>
-        <source media="(min-width: 1024px)" type="image/avif" srcset={day.pAvif.srcSet.attribute} sizes={portraitSizes} />
-        <source media="(min-width: 1024px)" type="image/webp" srcset={day.pWebp.srcSet.attribute} sizes={portraitSizes} />
-        <source media="(min-width: 640px)" type="image/avif" srcset={day.wAvif.srcSet.attribute} sizes={wideSizes} />
-        <source media="(min-width: 640px)" type="image/webp" srcset={day.wWebp.srcSet.attribute} sizes={wideSizes} />
-        <source type="image/avif" srcset={day.pAvif.srcSet.attribute} sizes={portraitSizes} />
-        <source type="image/webp" srcset={day.pWebp.srcSet.attribute} sizes={portraitSizes} />
-        <img
-          src={day.pWebp.src}
-          width={day.pWebp.attributes.width}
-          height={day.pWebp.attributes.height}
-          alt=""
-          loading={isActive ? 'eager' : 'lazy'}
-          fetchpriority={isActive ? 'high' : undefined}
-          decoding="async"
-        />
+      <picture class:list={['hh-photo', 'hh-photo--day', { 'is-active': isActive, 'is-ready': isActive }]} data-scene={key} {...video(key, 'day')}>
+        <source {...media('light', '(min-width: 1024px)')} type="image/avif" srcset={day.pAvif.srcSet.attribute} sizes={portraitSizes} />
+        <source {...media('light', '(min-width: 1024px)')} type="image/webp" srcset={day.pWebp.srcSet.attribute} sizes={portraitSizes} />
+        <source {...media('light', '(min-width: 640px)')} type="image/avif" srcset={day.wAvif.srcSet.attribute} sizes={wideSizes} />
+        <source {...media('light', '(min-width: 640px)')} type="image/webp" srcset={day.wWebp.srcSet.attribute} sizes={wideSizes} />
+        <source {...media('light', '')} type="image/avif" srcset={day.pAvif.srcSet.attribute} sizes={portraitSizes} />
+        <source {...media('light', '')} type="image/webp" srcset={day.pWebp.srcSet.attribute} sizes={portraitSizes} />
+        <img src={BLANK} width={day.pWebp.attributes.width} height={day.pWebp.attributes.height} alt="" loading={isActive ? 'eager' : 'lazy'} fetchpriority={isActive ? 'high' : undefined} decoding="async" />
       </picture>
-      <picture class:list={['hh-photo', 'hh-photo--dusk', { 'is-active': isActive }]} data-scene={key} {...video(key, 'dusk')}>
-        <source media="(min-width: 1024px)" type="image/avif" srcset={dusk.pAvif.srcSet.attribute} sizes={portraitSizes} />
-        <source media="(min-width: 1024px)" type="image/webp" srcset={dusk.pWebp.srcSet.attribute} sizes={portraitSizes} />
-        <source media="(min-width: 640px)" type="image/avif" srcset={dusk.wAvif.srcSet.attribute} sizes={wideSizes} />
-        <source media="(min-width: 640px)" type="image/webp" srcset={dusk.wWebp.srcSet.attribute} sizes={wideSizes} />
-        <source type="image/avif" srcset={dusk.pAvif.srcSet.attribute} sizes={portraitSizes} />
-        <source type="image/webp" srcset={dusk.pWebp.srcSet.attribute} sizes={portraitSizes} />
-        <img
-          src={dusk.pWebp.src}
-          width={dusk.pWebp.attributes.width}
-          height={dusk.pWebp.attributes.height}
-          alt=""
-          loading="lazy"
-          decoding="async"
-        />
+      <picture class:list={['hh-photo', 'hh-photo--dusk', { 'is-active': isActive, 'is-ready': isActive }]} data-scene={key} {...video(key, 'dusk')}>
+        <source {...media('dark', '(min-width: 1024px)')} type="image/avif" srcset={dusk.pAvif.srcSet.attribute} sizes={portraitSizes} />
+        <source {...media('dark', '(min-width: 1024px)')} type="image/webp" srcset={dusk.pWebp.srcSet.attribute} sizes={portraitSizes} />
+        <source {...media('dark', '(min-width: 640px)')} type="image/avif" srcset={dusk.wAvif.srcSet.attribute} sizes={wideSizes} />
+        <source {...media('dark', '(min-width: 640px)')} type="image/webp" srcset={dusk.wWebp.srcSet.attribute} sizes={wideSizes} />
+        <source {...media('dark', '')} type="image/avif" srcset={dusk.pAvif.srcSet.attribute} sizes={portraitSizes} />
+        <source {...media('dark', '')} type="image/webp" srcset={dusk.pWebp.srcSet.attribute} sizes={portraitSizes} />
+        <img src={BLANK} width={dusk.pWebp.attributes.width} height={dusk.pWebp.attributes.height} alt="" loading={isActive ? 'eager' : 'lazy'} fetchpriority={isActive ? 'high' : undefined} decoding="async" />
       </picture>
     </>
   );
 })}
 </div>
+<script is:inline>window.__themeMedia && window.__themeMedia();</script>
+<noscript><style>@media (prefers-color-scheme: dark) { .hh-photo--day { display: none !important; } .hh-photo--dusk { display: block !important; } }</style></noscript>
 
 <style is:global>
   /* Eigene Stapelebene unter Overlay, Chips und Gerät: Darin liegt die
@@ -159,6 +153,7 @@ const video = (scene: HeroScene, light: 'day' | 'dusk') => ({
     opacity: 0;
     transition: opacity 0.5s var(--h-ease);
   }
+  .hh-photo:not(.is-ready) { display: none; }
   .hh-photo.is-active { opacity: 1; }
   .hh-video.is-active.is-playing { opacity: 1; }
   .hh-photo.is-entering,
@@ -188,7 +183,7 @@ const video = (scene: HeroScene, light: 'day' | 'dusk') => ({
     to { transform: scale(1.06) translate3d(-1.2%, 0.6%, 0); }
   }
 
-  /* Tag oder Dämmerung, nie beide: ein verborgenes lazy-Bild wird nicht geladen. */
+  /* Tag oder Dämmerung, nie beide. */
   html.dark .hh-photo--day { display: none; }
   html:not(.dark) .hh-photo--dusk { display: none; }
   @media (prefers-reduced-motion: reduce) {

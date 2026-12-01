@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
+import PageToc from '../components/page/PageToc.astro';
 import PageStage from '../components/page/PageStage.astro';
 import PageFacts from '../components/page/PageFacts.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
@@ -21,7 +22,7 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "SBF See", "item": "https://boatpass.de/sbf-see/" },
     { "@type": "ListItem", "position": 3, "name": "Navigationsaufgaben", "item": "https://boatpass.de/sbf-see-navigationsaufgaben/" },
   ],
@@ -237,6 +238,7 @@ const mistakes = [
         { k: 'Karte', v: 'Übungskarte D49' },
       ]}
     />
+    <PageToc slot="aside" lang="de" />
 
     <div class="pg-answer">
       <p class="pg-answer-label">Auf den Punkt</p>

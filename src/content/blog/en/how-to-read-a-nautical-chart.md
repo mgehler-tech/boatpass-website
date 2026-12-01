@@ -75,9 +75,9 @@ The downside of the Mercator projection only shows up at very large distances: a
 
 ## Reading depth figures: chart datum and sounding values
 
-The numbers shown in the water on the chart are **soundings** (depth figures), usually in meters. They don't refer to the current water level, but to a fixed reference plane called **chart datum (CD)**. In tidal waters such as the North Sea, this level is deliberately set low (at the lowest astronomical tide, LAT), so the actual depth only rarely falls short of the figure shown. In the nearly tideless Baltic Sea, chart datum corresponds roughly to mean sea level instead, so the actual depth there can also be less than charted. The actual water depth at a given spot is the charted depth plus the current tidal height. How to calculate that tidal height is explained in detail in the article on the [rule of twelfths](/en/blog/tides-rule-of-twelfths/).
+The numbers shown in the water on the chart are **soundings** (depth figures), usually in metres. They don't refer to the current water level, but to a fixed reference plane called **chart datum (CD)**. In tidal waters such as the North Sea, this level is deliberately set low (at the lowest astronomical tide, LAT), so the actual depth only rarely falls short of the figure shown. In the nearly tideless Baltic Sea, chart datum corresponds roughly to mean sea level instead, so the actual depth there can also be less than charted. The actual water depth at a given spot is the charted depth plus the current tidal height. How to calculate that tidal height is explained in detail in the article on the [rule of twelfths](/en/blog/tides-rule-of-twelfths/).
 
-**Drying areas** are especially important: areas that emerge from the water at low tide, such as tidal flats. On the chart they're shown with different coloring or shading than permanently submerged areas, and the associated height figures are usually underlined to distinguish them from ordinary depth figures.
+**Drying areas** are especially important: areas that emerge from the water at low tide, such as tidal flats. On the chart they're shown with different colouring or shading than permanently submerged areas, and the associated height figures are usually underlined to distinguish them from ordinary depth figures.
 
 **Depth contours** connect points of equal depth and give you an instant sense of how shallow or steep the water is at a given spot. Closely spaced contour lines mean a steep drop-off, while widely spaced lines mean a shallow, gently sloping bottom.
 
@@ -89,7 +89,7 @@ Beyond the plain depth figures, the chart marks individual hazards with their ow
 
 - **Individual shoals and rocks** are marked with specific symbols, sometimes noting whether they're always visible or only at low water.
 - **Wrecks** have their own symbol and are often additionally marked with an isolated danger mark as a sea mark.
-- **Restricted areas** (such as military exercise areas, nature reserves or cable routes) are set off with color or dashed boundary lines and explanatory text.
+- **Restricted areas** (such as military exercise areas, nature reserves or cable routes) are set off with colour or dashed boundary lines and explanatory text.
 
 If you're unsure how to read a symbol, the chart legend, included with every chart set, explains every symbol used.
 
@@ -124,7 +124,7 @@ Many boats today also carry a chartplotter or a navigation app that displays the
 
 ## How to prepare
 
-[Chartwork questions](/en/sbf-coastal-exam-questions/charts-navigation-tides/) in the theory part of the SBF Coastal exam test exactly this basic understanding: recognizing symbols, correctly interpreting depth figures, and measuring distances correctly on the latitude scale. In the [BoatPass app](/en/sbf-coastal-exam-questions/) you can train the relevant questions from the official ELWIS question catalogue, including the typical chart excerpts that also appear in the exam.
+[Chartwork questions](/en/sbf-coastal-exam-questions/charts-navigation-tides/) in the theory part of the SBF Coastal exam test exactly this basic understanding: recognising symbols, correctly interpreting depth figures, and measuring distances correctly on the latitude scale. In the [BoatPass app](/en/sbf-coastal-exam-questions/) you can train the relevant questions from the official ELWIS question catalogue, including the typical chart excerpts that also appear in the exam.
 
 ## Conclusion
 

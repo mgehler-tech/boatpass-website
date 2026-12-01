@@ -51,6 +51,9 @@ In engem Fahrwasser kommen zusätzlich Überholsignale dazu: **▬ ▬ ●** (�
 
 ### Signale bei verminderter Sicht
 
+![Symbol einer läutenden Glocke mit der Angabe 5 s](../../../assets/catalog/see/122.webp)
+*Fahrzeug vor Anker von weniger als 100 m Länge. [Amtliche Frage 122](/sbf-see-pruefungsfragen/schallsignale-verminderte-sicht/#frage-122)*
+
 [„Verminderte Sicht"](/blog/verhalten-bei-verminderter-sicht-nebel/) bedeutet Sichteinschränkung durch Nebel, Regen, Schnee oder „dickes Wetter". Diese Signale dienen der einzigen Aussage „**Ich bin hier**" und sind **Pflicht** – sie werden mindestens **alle zwei Minuten** gegeben:
 
 | Signal | Bedeutung |
@@ -63,6 +66,9 @@ In engem Fahrwasser kommen zusätzlich Überholsignale dazu: **▬ ▬ ●** (�
 Ein Fahrzeug **vor Anker** macht stattdessen auf sich aufmerksam, indem es die Glocke läutet (rund fünf Sekunden, mindestens jede Minute). Die zugehörigen Prüfungsfragen mit Antworten und Erklärungen findest du unter [Schallsignale und verminderte Sicht im SBF See](/sbf-see-pruefungsfragen/schallsignale-verminderte-sicht/).
 
 ## Schallsignale auf Binnen (Binnenschifffahrtsstraßen)
+
+![Rot umrandete Tafel mit schwarzem Punkt, darunter eine weiße Zusatztafel mit waagerechtem Strich](../../../assets/catalog/binnen/24.webp)
+*Tafel: Abgabe eines langen Tons. [Amtliche Frage 24](/sbf-basisfragen/#frage-24)*
 
 Auf den Binnenschifffahrtsstraßen, also im Geltungsbereich des [SBF Binnen](/sbf-binnen/), gilt **nicht** die KVR, sondern die Binnenschifffahrtsstraßen-Ordnung. Für Kleinfahrzeuge sind diese Signale wichtig:
 

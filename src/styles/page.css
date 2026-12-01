@@ -10,7 +10,10 @@
    Seite seitlich herauszuschieben. Tabellen bleiben außen vor. */
 @media (max-width: 767.98px) {
   main :is(p, li, dt, dd, .pg-link, .pg-card-text, .pg-bullet-text, .cq-tbox-v) { overflow-wrap: anywhere; }
-  main :is(dt, dd, .cq-tbox-v, .pg-row-text) { hyphens: auto; }
+  main :is(.cq-tbox-v, .pg-row-text) { hyphens: auto; }
+  /* Kurze Werte nicht automatisch trennen („gan-zen", Audit 3, D6); lange Komposita
+     tragen feste Trennstellen aus typography.mjs. */
+  main :is(dt, dd) { hyphens: manual; }
 }
 @media (max-width: 359.98px) {
   main :is(p, li) { hyphens: auto; }
@@ -242,6 +245,9 @@
   font: 650 var(--h-t3)/1.4 var(--h-sans);
   color: var(--h-blue-ink);
 }
+/* Im ersten Abschnitt der Scheinseiten: erster Absatz ohne eigene Karte. */
+.pg-answer--in { margin: 0 0 18px; padding: 0; border: 0; background: none; }
+.pg-answer--in .pg-answer-label { display: none; }
 /* Normales Gewicht; nur die Schlüsselzahlen stehen fett. */
 .pg-answer-text { margin: 0; font-size: var(--h-t5); line-height: 1.6; color: var(--h-text); }
 .pg-answer-text strong { color: var(--h-ink); font-weight: 650; }
@@ -274,7 +280,8 @@
 .pg-card-label {
   margin: 0 0 8px;
   font: 650 var(--h-t3)/1.4 var(--h-sans);
-  color: var(--h-blue-ink);
+  /* Tinte statt Blau: Blau ist Links vorbehalten (Audit 2, G3). */
+  color: var(--h-ink);
 }
 .pg-card-title { margin: 0 0 6px; font: 650 var(--h-t4)/1.4 var(--h-sans); color: var(--h-ink); }
 .pg-card-text { margin: 0; font-size: var(--h-t3); line-height: 1.6; color: var(--h-muted); }
@@ -455,6 +462,10 @@ html.dark .pg-banner-cta { background: var(--h-btn); color: #fff; }
    Begleitspalte und begrenzt seine Abschnitte selbst auf 760 px. */
 .pg-layout--narrow { display: block; }
 .pg-layout--narrow .pg-main { max-width: 760px; }
+@media (min-width: 1024px) {
+  .pg-layout--narrow:has(> .pg-aside) { display: grid; grid-template: 'main aside' auto / minmax(0, 760px) minmax(200px, 300px); justify-content: space-between; gap: 48px; align-items: start; }
+}
+.pg-aside > .pg-aside-card + .pg-toc { margin-top: 20px; }
 
 /* Antwort-Kasten mit Icon davor (Fahrschul-Übersicht) */
 .pg-answer--icon { display: flex; align-items: flex-start; gap: 16px; }
@@ -474,6 +485,14 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-school-head { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 14px; }
 .pg-school-head .pg-row-icon { margin-top: 2px; }
 .pg-school-head .pg-card-title { margin-bottom: 2px; }
+.pg-school-name { display: inline-block; margin-block: -4px; padding-block: 4px; color: inherit; text-decoration: none; }
+.pg-school-name:hover { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
+.pg-school-name:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; border-radius: var(--h-r-xs); }
+.pg-city-cta { margin-top: 24px; }
+/* Stadtseiten am Handy: erst die Fahrschulen, dann die Fakten (Audit 2, U10). */
+@media (max-width: 1023.98px) {
+  .pg-layout--read:has(> .pg-main > :is(#fahrschulen, #schools)) { grid-template-areas: 'main' 'aside'; }
+}
 .pg-school-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
 .pg-school-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 /* Website- und Telefon-Link bleiben mind. 44 px hohe Tap-Flächen (WCAG 2.5.5). */
@@ -590,7 +609,9 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-layout--split { grid-template-areas: none; }
 .pg-layout--split > .pg-main { grid-area: auto; max-width: none; }
 .pg-sidenav { min-width: 0; }
-.pg-side ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.pg-side ul { display: flex; gap: 8px; margin: 0 calc(-1 * var(--h-gutter)); padding: 0 var(--h-gutter); list-style: none; overflow-x: auto; scrollbar-width: none; }
+.pg-side ul::-webkit-scrollbar { display: none; }
+.pg-side li { flex: none; }
 .pg-side li a {
   display: flex;
   align-items: center;
@@ -615,7 +636,7 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 @media (min-width: 1024px) {
   .pg-layout--split { grid-template-columns: 260px minmax(0, 1fr); gap: 72px; align-items: start; }
   .pg-sidenav { position: sticky; top: 100px; }
-  .pg-side ul { flex-direction: column; gap: 2px; }
+  .pg-side ul { flex-direction: column; gap: 2px; margin: 0; padding: 0; overflow: visible; }
   .pg-side li a { justify-content: space-between; padding: 0 12px; border: 0; border-radius: var(--h-r-md); background: none; font-size: var(--h-t4); }
   .pg-side-ask { display: block; margin: 20px 12px 0; padding-top: 18px; border-top: 1px solid var(--h-line); font-size: var(--h-t3); line-height: 1.5; color: var(--h-muted); }
 }
@@ -626,7 +647,7 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
   width: 100%;
   min-height: 56px;
   padding: 0 22px 0 52px;
-  border: 1px solid var(--h-line-2);
+  border: 1px solid var(--h-line-field);
   border-radius: var(--h-r-pill);
   background: var(--h-card);
   font: 400 var(--h-t4)/1.3 var(--h-sans);
@@ -635,6 +656,9 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-search input::placeholder { color: var(--h-muted); opacity: 1; }
 .pg-search input:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 1px; }
 .pg-main > .pg-search-none { margin-top: 24px; }
+.pg-main > .pg-search-count { margin: 12px 0 0; font: 600 var(--h-t3)/1.4 var(--h-sans); color: var(--h-muted); }
+.pg-main > .pg-search-count:empty { margin: 0; }
+.pg-faq-item[id] { scroll-margin-top: 88px; }
 .pg-layout--split .pg-section[hidden] + .pg-section { margin-top: 32px; }
 
 /* ── „Welche passt zu dir?" (App-Vergleich) ─────────────────────────── */
@@ -664,7 +688,7 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
   width: 100%;
   min-height: 52px;
   padding: 13px 16px;
-  border: 1px solid var(--h-line-2);
+  border: 1px solid var(--h-line-field);
   border-radius: var(--h-r-md);
   background: var(--h-card);
   font: 400 var(--h-t4)/1.5 var(--h-sans);
@@ -674,7 +698,11 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-field :is(input, textarea):focus-visible { outline: 3px solid var(--h-blue); outline-offset: 1px; border-color: var(--h-blue); }
 .pg-form-foot { display: grid; justify-items: start; gap: 14px; }
 .pg-form-foot .h-btn { border: 0; cursor: pointer; font-family: inherit; }
-.pg-form-foot .h-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+.pg-form-foot .h-btn[aria-disabled='true'] { opacity: 0.6; cursor: progress; }
+.pg-form + .pg-notice, .pg-notice + .pg-notice { margin-top: 20px; }
+.pg-form[hidden] + .pg-notice { margin-top: 0; }
+.pg-contact .pg-notice { scroll-margin-top: 96px; font-size: var(--h-t4); }
+.pg-contact .pg-notice:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
 .pg-person { margin: 0; }
 .pg-person img { display: block; width: 100%; height: 300px; border-radius: var(--h-r-lg); object-fit: cover; object-position: 50% 20%; }
 .pg-person figcaption { margin-top: 16px; font-size: var(--h-t3); line-height: 1.5; color: var(--h-muted); }
@@ -688,11 +716,6 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
   .pg-person img { width: 96px; height: 96px; border-radius: 50%; object-position: 50% 12%; }
   .pg-person figcaption { margin: 0; }
 }
-
-/* ── Tag-/Dämmerungsfoto: je Modus nur eines ─────────────────────────── */
-.pg-dusk { display: none !important; }
-html.dark .pg-dusk { display: block !important; }
-html.dark .pg-day { display: none !important; }
 
 /* ── Seitenkopf mit Bild (PageStage) und Faktenleiste (PageStrip) ─────── */
 .pg-head--media > .h-container { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px 56px; }
@@ -708,4 +731,8 @@ html.dark .pg-day { display: none !important; }
 @media (min-width: 1024px) {
   .pg-head--media { padding-top: calc(64px + 40px); }
   .pg-head--media > .h-container { grid-template-columns: minmax(0, 1fr) minmax(0, 520px); align-items: center; row-gap: 0; }
+}
+
+@media (max-width: 1023.98px) {
+  .pg-head--stage-lg .pg-stage { display: none; }
 }

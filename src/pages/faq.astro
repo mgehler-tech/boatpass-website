@@ -128,7 +128,7 @@ const categories: { id: string; title: string; faqs: { q: string; a: string }[] 
       },
       {
         q: 'Wie aktuell ist der Fragenkatalog in der App?',
-        a: 'BoatPass enthält für jede Lizenz den jeweils aktuellen amtlichen Fragenkatalog. Für SBF Binnen und SBF See ist das der über ELWIS veröffentlichte Katalog des Bundesverkehrsministeriums; für die Funkmodule UBI, SRC und LRC sind es die amtlichen Funk-Fragenkataloge, die das ABVT der Wasserstraßen- und Schifffahrtsverwaltung veröffentlicht. Sobald ein Katalog aktualisiert wird, ziehen wir die App zeitnah nach – du lernst also immer mit den Fragen, die auch in der echten Prüfung gestellt werden.',
+        a: 'BoatPass enthält für jede Lizenz den jeweils aktuellen amtlichen Fragenkatalog. Für SBF Binnen und SBF See ist das der über ELWIS veröffentlichte Katalog des Bundesverkehrsministeriums; für die Funkmodule UBI, SRC und LRC sind es die amtlichen Funk-Fragenkataloge, die das ABVT der Wasserstraßen- und Schifffahrtsverwaltung veröffentlicht. Sobald ein Katalog aktualisiert wird, ziehe ich die App zeitnah nach – du lernst also immer mit den Fragen, die auch in der echten Prüfung gestellt werden.',
       },
     ],
   },
@@ -142,7 +142,7 @@ const categories: { id: string; title: string; faqs: { q: string; a: string }[] 
       },
       {
         q: 'Spare ich Geld mit der Kombiprüfung Binnen + See?',
-        a: 'Ja. Einzeln kosten die amtlichen Prüfungsgebühren 130,78 € (Binnen) und 148,38 € (See), zusammen also 279,16 €. Wer den SBF See schon hat, zahlt für Binnen nur noch 83,43 €, zusammen 231,81 €. Die kombinierte Prüfung kostet nur 178,61 € – du sparst je nach Reihenfolge rund 53 bis 100 €. Möglich ist das, weil die 72 Basisfragen bei beiden Scheinen identisch sind und nur einmal geprüft werden. In BoatPass lernst du beide Kataloge im Komplett-Paket für ' + pt('bundleSbf') + ' statt ' + sbfStrike + '.',
+        a: 'Ja. Einzeln kosten die amtlichen Prüfungsgebühren 130,78 € (Binnen) und 148,38 € (See), zusammen also 279,16 €. Wer den SBF See schon hat, zahlt für Binnen nur noch 83,43 €, zusammen 231,81 €. Die kombinierte Prüfung kostet nur 178,61 € – du sparst je nach Reihenfolge rund 53 bis 100 €. Möglich ist das, weil die 72 Basisfragen bei beiden Scheinen identisch sind und nur einmal geprüft werden. In BoatPass lernst du beide Kataloge mit dem Paket „Binnen + See“ für ' + pt('bundleSbf') + ' statt ' + sbfStrike + '.',
       },
       {
         q: 'Was kosten die Funkzeugnisse (UBI, SRC, LRC)?',
@@ -150,7 +150,7 @@ const categories: { id: string; title: string; faqs: { q: string; a: string }[] 
       },
       {
         q: 'Ist die BoatPass-App kostenlos?',
-        a: 'Ja – die App ist kostenlos. Im kostenlosen Modus kannst du täglich 15 Lernfragen bearbeiten und die App kennenlernen. Der Vollzugang für den SBF (unbegrenzte Fragen, Prüfungssimulation, Fehlertraining) ist ein einmaliger Kauf für ' + pt('sbfBinnen') + ' pro Katalog – oder beide SBF-Kataloge als Komplett-Paket für ' + pt('bundleSbf') + ' statt ' + sbfStrike + '. Die Funkmodule UBI, SRC und LRC schaltest du separat frei (ab ' + funkFrom + '). Kein Abo, keine versteckten Kosten.',
+        a: 'Ja – die App ist kostenlos. Im kostenlosen Modus kannst du täglich 15 Lernfragen bearbeiten und die App kennenlernen. Der Vollzugang für den SBF (unbegrenzte Fragen, Prüfungssimulation, Fehlertraining) ist ein einmaliger Kauf für ' + pt('sbfBinnen') + ' pro Katalog – oder beide SBF-Kataloge im Paket „Binnen + See“ für ' + pt('bundleSbf') + ' statt ' + sbfStrike + '. Die Funkmodule UBI, SRC und LRC schaltest du separat frei (ab ' + funkFrom + '). Kein Abo, keine versteckten Kosten.',
       },
     ],
   },
@@ -195,7 +195,7 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "Häufige Fragen", "item": "https://boatpass.de/faq/" },
   ],
 };
@@ -233,17 +233,20 @@ const breadcrumbSchema = {
       </div>
     </nav>
 
+
+
     <div class="pg-search h-js-only">
       <label class="sr-only" for="faq-q">Häufige Fragen durchsuchen</label>
       <Icon name="search" size={20} strokeWidth={2} />
-      <input type="search" id="faq-q" placeholder="Frage suchen, z. B. „Mindestalter“" autocomplete="off" data-faq-search />
+      <input type="search" id="faq-q" placeholder="Frage suchen" autocomplete="off" data-faq-search />
     </div>
+    <p class="pg-search-count" data-faq-count role="status"></p>
     <p class="pg-p pg-search-none" data-faq-none role="status" hidden>Dazu steht hier noch nichts. <a class="pg-inline-link" href="/kontakt/">Schreib mir deine Frage</a></p>
 
     {categories.map((cat, i) => (
       <section id={cat.id} class="pg-section" data-faq-section>
         <h2 class="pg-h2">{cat.title}</h2>
-        <PageFaq items={cat.faqs.map((f) => ({ q: f.q, html: f.a }))} open={i === 0} />
+        <PageFaq items={cat.faqs.map((f) => ({ q: f.q, html: f.a }))} open={i === 0} anchors />
       </section>
     ))}
   </PageLayout>
@@ -251,17 +254,18 @@ const breadcrumbSchema = {
 
 <script>
   // Suche über alle Fragen und Antworten. Ohne Treffer führt der Weg zum Kontakt.
+  import { matches } from '../scripts/search-text';
   const input = document.querySelector<HTMLInputElement>('[data-faq-search]');
   const none = document.querySelector<HTMLElement>('[data-faq-none]');
+  const count = document.querySelector<HTMLElement>('[data-faq-count]');
   const sections = [...document.querySelectorAll<HTMLElement>('[data-faq-section]')];
-  const norm = (t: string) => t.toLowerCase().replace(/\u00AD/g, '');
   input?.addEventListener('input', () => {
-    const q = norm(input.value.trim());
+    const q = input.value;
     let hits = 0;
     for (const s of sections) {
       let inSection = 0;
       for (const d of s.querySelectorAll<HTMLDetailsElement>('details')) {
-        const ok = !q || norm(d.textContent ?? '').includes(q);
+        const ok = matches(d.textContent ?? '', q);
         d.hidden = !ok;
         if (ok) inSection++;
       }
@@ -269,5 +273,13 @@ const breadcrumbSchema = {
       hits += inSection;
     }
     if (none) none.hidden = hits > 0;
+    if (count) count.textContent = q.trim() && hits ? `${hits} Treffer` : '';
   });
+  // Eine verlinkte Antwort (#frage-…) klappt beim Aufruf auf.
+  const openTarget = () => {
+    const el = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+    if (el instanceof HTMLDetailsElement) { el.open = true; el.scrollIntoView({ block: 'center' }); }
+  };
+  openTarget();
+  window.addEventListener('hashchange', openTarget);
 </script>

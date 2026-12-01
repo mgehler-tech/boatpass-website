@@ -13,7 +13,7 @@ image: "/images/blog/lichterfuehrung-erklaert.jpg"
 imageAlt: "A boat at dusk on calm water showing a red port sidelight, a green starboard sidelight, and a white masthead light"
 howTo:
   name: "How to Learn Navigation Lights for the SBF Exam"
-  description: "Four steps to systematically learn boat navigation lights and recognize them in exam questions."
+  description: "Four steps to systematically learn boat navigation lights and recognise them in exam questions."
   steps:
     - name: "Master the basic lights"
       text: "Master the basic lights first – masthead, sidelights, and sternlight – and their arcs."
@@ -22,11 +22,11 @@ howTo:
     - name: "Learn the special lights"
       text: "Learn the special lights last, using the common memory rhymes."
     - name: "Practice with images"
-      text: "Practice recognizing light combinations using exam images from the viewing angle."
+      text: "Practice recognising light combinations using exam images from the viewing angle."
 faq:
   - question: "What lights does a power-driven vessel show underway?"
-    answer: "A power-driven vessel underway shows a masthead light (white, forward), sidelights (green to starboard, red to port), and a sternlight (white, aft). Small vessels under 12 meters may combine the masthead and sternlight into a single white all-round light."
-  - question: "How do you recognize a sailing vessel at night?"
+    answer: "A power-driven vessel underway shows a masthead light (white, forward), sidelights (green to starboard, red to port), and a sternlight (white, aft). Small vessels under 12 metres may combine the masthead and sternlight into a single white all-round light."
+  - question: "How do you recognise a sailing vessel at night?"
     answer: "A sailing vessel under sail shows sidelights and a sternlight but no masthead light. That missing masthead light is the most important feature that distinguishes it from a power-driven vessel."
   - question: "What does \"red over red, the captain is dead\" mean?"
     answer: "Two red all-round lights, one above the other, indicate that a vessel is not under command, for example after an engine failure. The rhyme is a memory aid for this light combination."
@@ -36,7 +36,7 @@ faq:
     answer: "On vessels under 12 m in length, the masthead light must be visible for at least 2 nautical miles, sidelights for at least 1 nautical mile, and the sternlight and any all-round light for at least 2 nautical miles (COLREG Rule 22)."
 ---
 
-At night or in poor visibility you can only recognize other vessels by their lights – and you have to read from the light configuration what kind of vessel it is, where it's heading, and whether it might be restricted in manoeuvring. Navigation lights are a core topic of the [SBF See](/en/sbf-coastal/) theory, and picture questions on this topic regularly trip up candidates in the exam. Here's the overview, including the famous memory rhymes.
+At night or in poor visibility you can only recognise other vessels by their lights – and you have to read from the light configuration what kind of vessel it is, where it's heading, and whether it might be restricted in manoeuvring. Navigation lights are a core topic of the [SBF See](/en/sbf-coastal/) theory, and picture questions on this topic regularly trip up candidates in the exam. Here's the overview, including the famous memory rhymes.
 
 ## The Basic Lights and Their Arcs
 
@@ -45,7 +45,7 @@ Each navigation light shines only over a specific **arc of the horizon** – whi
 - **Masthead light:** white light, **225°**, shines **forward** (across both sides to abeam-aft).
 - **Sternlight:** white light, **135°**, shines **aft** (behind).
 - **Sidelights:** **112.5°** each – **green** to **starboard** (right), **red** to **port** (left).
-- **All-round light:** white (or colored) light, **360°**, visible all around.
+- **All-round light:** white (or coloured) light, **360°**, visible all around.
 
 <figure class="ar-fig">
 <svg viewBox="-30 0 480 330" role="img" aria-label="Sectors of the navigation lights seen from above, bow pointing up">
@@ -62,6 +62,12 @@ Each navigation light shines only over a specific **arc of the horizon** – whi
 Together, the masthead light (225°) and sternlight (135°) add up to exactly 360° – so the boat is visible from every direction.
 
 ## Power-Driven Vessel Underway
+
+![At night: vessel with one masthead light, sidelights and stern light](../../../assets/catalog/see/91.webp)
+*Power-driven vessel under way, less than 50 m long. [Official question 91](/en/sbf-coastal-exam-questions/lights-and-shapes/#question-91)*
+
+![At night: vessel with two masthead lights, sidelights and stern light](../../../assets/catalog/see/92.webp)
+*Power-driven vessel under way, 50 m or longer. [Official question 92](/en/sbf-coastal-exam-questions/lights-and-shapes/#question-92)*
 
 A power-driven vessel (motorboat) underway shows:
 
@@ -102,11 +108,14 @@ Certain vessels carry additional **all-round lights** that tell you their status
 
 ### At Anchor
 
-A vessel at anchor under 50 m in length shows a single **white all-round light** (anchor light) wherever it can best be seen. Larger vessels (50 m and over) carry two – one forward, one aft, the forward one higher. So at night you recognize an anchored ship by a single white all-round light without running lights (COLREG Rule 30).
+![At night: vessel with one white light forward and one aft, anchor chain and illuminated deck](../../../assets/catalog/see/115.webp)
+*Vessel of 100 m or more at anchor. [Official question 115](/en/sbf-coastal-exam-questions/lights-and-shapes/#question-115)*
+
+A vessel at anchor under 50 m in length shows a single **white all-round light** (anchor light) wherever it can best be seen. Larger vessels (50 m and over) carry two – one forward, one aft, the forward one higher. So at night you recognise an anchored ship by a single white all-round light without running lights (COLREG Rule 30).
 
 ## Visibility Range of the Lights
 
-Color and arc aren't the only things that matter – the **minimum visibility range** is exam material too (COLREG Rule 22). For recreational boats **under 12 m in length**:
+Colour and arc aren't the only things that matter – the **minimum visibility range** is exam material too (COLREG Rule 22). For recreational boats **under 12 m in length**:
 
 - **Masthead light:** at least 2 nautical miles
 - **Sidelights:** at least 1 nautical mile
@@ -120,11 +129,11 @@ From 12 m upward the requirements increase: the masthead light must then be visi
 1. **First the basic lights** (masthead, sidelights, sternlight) and their arcs.
 2. **Then the distinction** between motor and sail via the masthead light.
 3. **Finally the special lights** with the memory rhymes.
-4. **Practice with images:** exam questions show light combinations – train recognizing them from the viewing angle. You'll find matching picture questions with answers and explanations among the [SBF Coastal exam questions on lights and shapes](/en/sbf-coastal-exam-questions/lights-and-shapes/).
+4. **Practice with images:** exam questions show light combinations – train recognising them from the viewing angle. You'll find matching picture questions with answers and explanations among the [SBF Coastal exam questions on lights and shapes](/en/sbf-coastal-exam-questions/lights-and-shapes/).
 
 ## Conclusion
 
-Navigation lights can be derived from a few building blocks: masthead light (225°, forward), sidelights (green/red, 112.5° each) and sternlight (135°, aft). The masthead light distinguishes motor from sail, the minimum visibility ranges are fixed exam material, and the rhymes ("red over red – the captain is dead") help with the special lights. Once these building blocks are second nature, you'll also recognize unfamiliar light combinations reliably in the exam. To see how this knowledge applies on an actual [night passage](/en/blog/boating-at-night/), check out the companion article.
+Navigation lights can be derived from a few building blocks: masthead light (225°, forward), sidelights (green/red, 112.5° each) and sternlight (135°, aft). The masthead light distinguishes motor from sail, the minimum visibility ranges are fixed exam material, and the rhymes ("red over red – the captain is dead") help with the special lights. Once these building blocks are second nature, you'll also recognise unfamiliar light combinations reliably in the exam. To see how this knowledge applies on an actual [night passage](/en/blog/boating-at-night/), check out the companion article.
 
 The BoatPass app gives you the typical exam images straight from the official ELWIS question catalogue, lets you practice them in exam mode under realistic conditions, and shows you right away which light combinations still trip you up.
 

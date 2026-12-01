@@ -5,6 +5,7 @@ import PageLink from '../../components/page/PageLink.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
+import PageToc from '../../components/page/PageToc.astro';
 
 // Shared section styles (layout identical to the legal notice and terms pages).
 ---
@@ -27,6 +28,7 @@ import PageLayout from '../../components/page/PageLayout.astro';
   </PageHead>
 
   <PageLayout variant="narrow">
+    <PageToc slot="aside" lang="en" />
 
     <!-- 01 Controller -->
     <div class="pg-card pg-card--legal">

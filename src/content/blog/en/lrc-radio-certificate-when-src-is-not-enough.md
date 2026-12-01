@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "funkzeugnis-lrc-wann-src-nicht-ausreicht"
 faq:
   - question: "What is the difference between the SRC and the LRC?"
-    answer: "The SRC authorizes VHF marine radio in coastal waters (sea area A1). The LRC (Long Range Certificate, the German 'Allgemeines Funkbetriebszeugnis') additionally covers MF and HF radio as well as satellite communication and is valid for all sea areas A1 to A4."
+    answer: "The SRC authorises VHF marine radio in coastal waters (sea area A1). The LRC (Long Range Certificate, the German 'Allgemeines Funkbetriebszeugnis') additionally covers MF and HF radio as well as satellite communication and is valid for all sea areas A1 to A4."
   - question: "When is the SRC no longer enough?"
     answer: "As soon as you want to communicate beyond VHF range of coast stations, for example with MF/HF radio or satellite communication on long passages or an Atlantic crossing. For typical North Sea and Baltic Sea cruising, the SRC is usually sufficient."
   - question: "Do I need the SRC first before taking the LRC?"
@@ -19,7 +19,7 @@ faq:
   - question: "How does the LRC exam work?"
     answer: "The theory part is a questionnaire with 14 LRC questions in 20 minutes, passed with 11 correct answers. It is accompanied by an English part and a practical part on GMDSS equipment. The official LRC question catalogue contains 76 questions."
   - question: "How long is the LRC valid?"
-    answer: "The LRC is examined by the DSV and DMYV examination boards, is internationally recognized and has no expiry date."
+    answer: "The LRC is examined by the DSV and DMYV examination boards, is internationally recognised and has no expiry date."
 ---
 
 You have your SRC, the VHF radio sits by the chart table and everything works well along the coast. Then the question comes up: what if you eventually want to go further, to Scandinavia, across the Bay of Biscay or even over the Atlantic? At that point you have to ask whether the **SRC** (Short Range Certificate) is still enough or whether you need the **LRC** (Long Range Certificate). This article explains where the line is, what the LRC covers and who the extra effort is really worth it for. It refers to the German system, where the certificates are issued through the DSV and DMYV.
@@ -31,7 +31,7 @@ Both certificates belong to the **GMDSS** (Global Maritime Distress and Safety S
 - The [**SRC**](/en/src/) qualifies you for VHF marine radio including DSC in coastal waters, sea area A1.
 - The [**LRC**](/en/lrc/), in German the "Allgemeines Funkbetriebszeugnis", additionally covers MF and HF radio as well as satellite communication. It is valid for all sea areas A1 to A4.
 
-That makes the LRC the highest marine radio certificate in recreational boating. It fully includes the scope of the SRC. Both are examined by the examination boards of the German Sailing Association (DSV) and the German Motor Yacht Association (DMYV), are internationally recognized and have no expiry date.
+That makes the LRC the highest marine radio certificate in recreational boating. It fully includes the scope of the SRC. Both are examined by the examination boards of the German Sailing Association (DSV) and the German Motor Yacht Association (DMYV), are internationally recognised and have no expiry date.
 
 If you first need an overview of the basics, read [Marine Radio Basics for Beginners](/en/blog/marine-radio-basics-beginners/). For the comparison with the inland certificate, see [UBI vs. SRC](/en/blog/ubi-vs-src-radio-license/).
 
@@ -41,7 +41,7 @@ The line between SRC and LRC is easiest to understand through the four GMDSS sea
 
 - **A1:** The area within range of at least one VHF coast station with continuous DSC distress alerting. This is the near-coastal zone.
 - **A2:** The area outside A1 but within range of at least one MF coast station with DSC alerting.
-- **A3:** The area outside A1 and A2 but within the coverage of a recognized mobile satellite service for which the ship is equipped (SOLAS wording since 1 January 2024). With Inmarsat that means the seas between roughly 70° north and 70° south, with Iridium practically all seas.
+- **A3:** The area outside A1 and A2 but within the coverage of a recognised mobile satellite service for which the ship is equipped (SOLAS wording since 1 January 2024). With Inmarsat that means the seas between roughly 70° north and 70° south, with Iridium practically all seas.
 - **A4:** All areas outside A1, A2 and A3. With Inmarsat these are essentially the polar regions.
 
 The official LRC question catalogue (February 2024 version) still asks for A3 under the earlier definition based on the geostationary Inmarsat satellites. For the exam, that is the version you need to learn.

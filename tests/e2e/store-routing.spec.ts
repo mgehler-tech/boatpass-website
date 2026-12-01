@@ -39,8 +39,8 @@ test.describe('iPhone visitors are sent to the App Store', () => {
 
     // Explicit badges keep their own store, even on iPhone.
     await page.goto('/sbf-app/');
-    await expect(page.locator('#app-landing-cta-ios')).toHaveAttribute('href', APP_STORE_URL);
-    await expect(page.locator('#app-landing-cta-play')).toHaveAttribute('href', PLAY_STORE_URL);
+    await expect(page.locator(`table.cmp a[data-store="ios"][href="${APP_STORE_URL}"]`)).toHaveCount(1);
+    await expect(page.locator(`table.cmp a[data-store="play"][href="${PLAY_STORE_URL}"]`)).toHaveCount(1);
   });
 
   test('the store chooser redirects to the App Store', async ({ page }) => {
@@ -141,4 +141,29 @@ test.describe('Desktop visitors are sent to the store chooser', () => {
     await page.goto('/en/blog/');
     await expect(page.locator('main a[href="/en/app/"]').first()).toBeVisible();
   });
+});
+
+test.describe('Store click tracking', () => {
+  // Competitor store links on the comparison pages must never count as our own
+  // conversions; own links keep their event names.
+  for (const path of ['/sbf-app/', '/en/sbf-app/']) {
+    test(`${path}: only own store links fire conversion events`, async ({ page }) => {
+      await page.route(/plausible/, (route) => route.abort());
+      await page.goto(path);
+      const result = await page.evaluate(() => {
+        const calls: [string, boolean][] = [];
+        const own = (href: string) => /com\.boatpass\.app|id6797036145/.test(href);
+        document.addEventListener('click', (e) => e.preventDefault());
+        for (const a of document.querySelectorAll<HTMLAnchorElement>('a[href*="play.google.com"], a[href*="apps.apple.com"]')) {
+          let name = 'none';
+          (window as unknown as { plausible: (n: string) => void }).plausible = (n) => { name = n; };
+          a.click();
+          calls.push([name, own(a.href)]);
+        }
+        return calls;
+      });
+      expect(result.filter(([, own]) => !own).length).toBeGreaterThan(5);
+      expect(result.filter(([name, own]) => own !== /^(play|app)_store_click$/.test(name))).toEqual([]);
+    });
+  }
 });

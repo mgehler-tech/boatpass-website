@@ -44,8 +44,9 @@ test.describe('Themenseiten', () => {
     await expect(card.locator('.cq-x-label')).toHaveText('Erklärung von BoatPass');
     expect((await card.locator('.cq-x-text').innerText()).length).toBeLessThanOrEqual(202);
     await expect(page.locator('.cq-blur')).toHaveCount(0);
-    await expect(card.locator('.cq-unlock')).toHaveAttribute('href', '/app/');
-    await expect(card.locator('.cq-unlock')).toContainText('Merkhilfe in der App');
+    // Kein App-Link unter jeder Frage; die Karte alle paar Fragen reicht (Audit 2, U13).
+    await expect(page.locator('.cq-unlock')).toHaveCount(0);
+    expect(await page.locator('.cq-app').count()).toBeGreaterThanOrEqual(1);
     // Hauptweg ist der Selbsttest auf der Seite, der Store der zweite (F1).
     await expect(page.locator('.pg-actions .h-btn')).toHaveText('Selbst testen');
     await expect(page.locator('.pg-actions .h-btn')).toHaveAttribute('href', '#fragen');
@@ -94,10 +95,18 @@ test.describe('Themenseiten', () => {
     await expect(page.locator('[data-cq-mode="read"]')).toHaveAttribute('aria-pressed', 'false');
     await expect(card.locator('.cq-tag')).toBeHidden();
     await expect(card.locator('.cq-x')).toBeHidden();
-    await card.locator('.cq-a:not([data-correct])').first().click();
+    // Echte Knöpfe in einer echten Liste; der Fokus bleibt auf der Wahl (Audit 2, Z1; Audit 3, X1).
+    await expect(card.locator('.cq-answers > li > button.cq-pick')).toHaveCount(4);
+    const wrong = card.locator('.cq-a:not([data-correct]) .cq-pick').first();
+    await wrong.focus();
+    await page.keyboard.press('Enter');
+    await expect(wrong).toBeFocused();
+    await expect(wrong).toHaveAttribute('aria-disabled', 'true');
+    await expect(wrong).toContainText('Deine Antwort');
+    await expect(page.locator('[data-cq-progress-text]')).toContainText('0 richtig, 1 falsch');
     await expect(card.locator('.cq-a.is-chosen-wrong')).toHaveCount(1);
     await expect(card.locator('.cq-verdict')).toHaveText(/Leider falsch/);
-    await expect(card.locator('.cq-tag')).toBeVisible();
+    await expect(card.locator('.cq-tag', { hasText: 'Richtig' })).toBeVisible();
     await expect(card.locator('.cq-x')).toBeVisible();
     // Zurück in die Leseansicht: Reihenfolge wieder amtlich, A richtig.
     await page.locator('[data-cq-mode="read"]').click();
@@ -109,7 +118,6 @@ test.describe('Themenseiten', () => {
     await expectMigrated(page, topicUrl('see', seeLichter, 'en'), { h1: /Lights & shapes/, facts: 4 });
     const card = page.locator('#question-91');
     await expect(card.locator('.cq-tag')).toHaveText('Correct');
-    await expect(card.locator('.cq-unlock')).toHaveAttribute('href', '/en/app/');
     await expect(page.locator('#sources')).toContainText('unofficial translation');
     await expect(page.locator('link[rel="alternate"][hreflang="de"]')).toHaveAttribute('href', `https://boatpass.de${topicUrl('see', seeLichter, 'de')}`);
   });

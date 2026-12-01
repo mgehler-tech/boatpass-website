@@ -24,7 +24,7 @@ Since 1 October 2026 a new question catalogue has applied to the VHF radioteleph
 
 ## What Changed on 1 October 2026
 
-The UBI is the officially recognized permit to operate a VHF radio on German inland waterways. The exam is based on an official question catalogue that is regularly adapted to the current state of technology and regulations. Until the end of September 2026 the 2023 version applied. Since **1 October 2026** the **complete UBI question catalogue 2026** has been the valid one. The version in the official gazette (Verkehrsblatt) is binding; a reading version is published by the ABVT of the Federal Waterways and Shipping Administration.
+The UBI is the officially recognised permit to operate a VHF radio on German inland waterways. The exam is based on an official question catalogue that is regularly adapted to the current state of technology and regulations. Until the end of September 2026 the 2023 version applied. Since **1 October 2026** the **complete UBI question catalogue 2026** has been the valid one. The version in the official gazette (Verkehrsblatt) is binding; a reading version is published by the ABVT of the Federal Waterways and Shipping Administration.
 
 For you as a candidate this means: your study material must reflect the 2026 version.
 
@@ -73,7 +73,7 @@ If you are wondering whether the UBI or rather the SRC is the right certificate 
 
 ## How to Prepare Now
 
-Work consistently with the **complete catalogue 2026** and pay particular attention to the new questions and the new radio procedure table. You can recognize older study material by the fact that it still asks about "MIB" or the "ATIS killer".
+Work consistently with the **complete catalogue 2026** and pay particular attention to the new questions and the new radio procedure table. You can recognise older study material by the fact that it still asks about "MIB" or the "ATIS killer".
 
 It has proven useful to work through the sections one at a time, to repeat typical sources of error and not to neglect the practical part. If you are taking the [SBF Inland](/en/sbf-inland/) at the same time, you can combine your radio and licence preparation well, because topics such as distress signals and conduct in an emergency overlap. Our article on [distress signals at sea](/en/blog/distress-signals-at-sea/) fits in well here.
 

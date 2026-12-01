@@ -22,7 +22,7 @@ howTo:
     - name: "Get several quotes"
       text: "Get several quotes, since the range of coverage and terms in the boat insurance market is wider than most people expect."
     - name: "Get independent advice if unsure"
-      text: "Get advice from an insurance broker specializing in water sports if you're unsure, since they know the finer details of individual policies best."
+      text: "Get advice from an insurance broker specialising in water sports if you're unsure, since they know the finer details of individual policies best."
 faq:
   - question: "Is boat insurance legally required in Germany?"
     answer: "No, there's no general legal requirement for third-party liability insurance on boats in Germany, unlike the mandatory liability insurance for cars. In practice, though, many marinas, clubs, and charter companies require proof of liability cover."
@@ -116,7 +116,7 @@ Before committing to a policy, a structured comparison helps:
 2. **Assess the boat's value realistically**: this influences whether hull insurance makes sense.
 3. **Read the terms carefully**: exclusions, deductibles, and geographic scope often matter more than the premium alone.
 4. **Get several quotes**: the range of coverage and terms in the boat insurance market is wider than most people expect.
-5. **Get independent advice if unsure**: an insurance broker specializing in water sports knows the finer details of individual policies better than a generic comparison tool.
+5. **Get independent advice if unsure**: an insurance broker specialising in water sports knows the finer details of individual policies better than a generic comparison tool.
 
 ## Conclusion
 

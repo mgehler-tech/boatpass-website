@@ -108,7 +108,8 @@ test.describe('Store chooser /app/', () => {
     await expect(page).toHaveURL(/\/app\/$/);
     await expect(page.locator('#ac-badge-ios')).toHaveAttribute('href', APP_STORE_URL);
     await expect(page.locator('#ac-badge-play')).toHaveAttribute('href', PLAY_STORE_URL);
-    await expect(page.locator('.ac-qr svg')).toBeVisible();
+    // Drei Varianten stehen im Markup (allgemein, Binnen + See, Funk), genau eine ist sichtbar (Audit 3, K5).
+    await expect(page.locator('.ac-qr svg:visible')).toHaveCount(1);
   });
 });
 

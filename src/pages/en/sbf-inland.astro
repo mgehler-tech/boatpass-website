@@ -14,6 +14,7 @@ import BoatSchoolFinder from '../../components/BoatSchoolFinder.astro';
 import type { IconName } from '../../icons';
 import { PLAY_STORE_URL, schemaOffers } from '../../data/stores';
 import PageFaq from '../../components/page/PageFaq.astro';
+import LicenceTopics from '../../components/LicenceTopics.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -115,16 +116,6 @@ const compare = [
   { label: 'Exam fee 2026', binnen: '€130.78', see: '€148.38' },
   { label: 'Minimum age', binnen: '16 years (sail 14)', see: '16 years' },
 ];
-
-const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Maritime law', desc: 'Right-of-way rules, navigation lights & waterways regulations', count: 124, icon: 'scale' },
-  { name: 'Navigation', desc: 'Rules of the road, fairways, lights & buoyage', count: 52, icon: 'compass' },
-  { name: 'Safety', desc: 'Rescue equipment, distress signals & safety behavior', count: 39, icon: 'shield' },
-  { name: 'Signals & marks', desc: 'Sound signals, visual signals & flags', count: 28, icon: 'bell' },
-  { name: 'Meteorology', desc: 'Wind, weather & forecasting', count: 5, icon: 'cloud' },
-  { name: 'General & seamanship', desc: 'Fundamentals & conduct on board', count: 5, icon: 'document' },
-  { name: 'Sailing', desc: 'Sailing-specific questions for the sailing scope', count: 47, icon: 'sailboat' },
-];
 ---
 
 <BaseLayout
@@ -164,19 +155,15 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
   <PageLayout>
     <PageToc slot="aside" lang="en" />
 
-    <!-- Answer-Snippet: short, quotable direct answer for search engines & AI -->
+    <!-- What is SBF Inland -->
     <section class="pg-section">
-      <div class="pg-answer">
+      <h2 class="pg-h2">What is the SBF Inland?</h2>
+      <div class="pg-answer pg-answer--in">
         <p class="pg-answer-label">In short</p>
         <p class="pg-answer-text">
           The SBF Inland (German inland boating licence) is the official permit for motorboats with <strong>more than 11.03 kW (15 HP)</strong> on German inland waterways. The theory exam consists of <strong>30 multiple-choice questions (7 basic + 23 specific questions) in 45 minutes</strong> – passed with at least <strong>5 of 7 basic and 18 of 23 specific questions</strong> correct. The exam draws on the official ELWIS question catalogue (253 questions under engine, 300 including the 47 sailing questions); BoatPass trains all content with exam simulation and mistake training.
         </p>
       </div>
-    </section>
-
-    <!-- What is SBF Inland -->
-    <section class="pg-section">
-      <h2 class="pg-h2">What is the SBF Inland?</h2>
       <p class="pg-p">
         The <strong>inland boating licence (SBF Inland)</strong> is the official permit for motorboats on German inland waterways – rivers, canals and inland lakes. It is mandatory for boats with more than <strong>11.03 kW (15 HP) of engine power</strong>. For electric motors a limit of 7.5 kW applies so far – a planned reform aims to raise it technology-neutrally to a uniform 11.03 kW, but it has not yet come into force. The limits apply on all federal inland waterways, including the Rhine. See exactly where the line is drawn and when you can <a href="/en/blog/boating-without-license-15-hp/" class="pg-inline-link">boat without a licence at all</a>.
       </p>
@@ -211,11 +198,14 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- Source transparency: official question catalogue -->
     <CatalogSources lang="en" only="binnen" />
 
+    <!-- Themen mit Fragen (Audit 2, U11) -->
+    <LicenceTopics lang="en" catalog="binnen" />
+
     <!-- Process: practice & registration -->
     <section class="pg-section">
       <h2 class="pg-h2">Process: from registration to the practical part</h2>
       <p class="pg-p">
-        You register with a recognized examination board of the DMYV or DSV. First you take the theory exam, then comes the <strong>practical exam</strong> on the water.
+        You register with a recognised examination board of the DMYV or DSV. First you take the theory exam, then comes the <strong>practical exam</strong> on the water.
       </p>
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
@@ -250,7 +240,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
         <div class="pg-card">
           <p class="pg-kpi">≈ €500–650</p>
-          <p class="pg-card-text">Complete course (optional)</p>
+          <p class="pg-card-text">Total with a course, exam included (course optional)</p>
         </div>
         <div class="pg-card">
           <p class="pg-kpi pg-kpi--accent">from €9.99</p>
@@ -264,7 +254,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Where may I navigate with the SBF Inland?</h2>
       <p class="pg-p">
-        The SBF Inland is valid on Germany's <strong>inland waterways</strong> – i.e. rivers, canals and inland lakes. Under engine it applies to boats of <strong>less than 20 meters</strong> in length; for longer vessels you need a recreational skipper's certificate. It is not valid for the coastal waters of the North and Baltic Sea – there the SBF Coastal applies.
+        The SBF Inland is valid on Germany's <strong>inland waterways</strong> – i.e. rivers, canals and inland lakes. Under engine it applies to boats of <strong>less than 20 metres</strong> in length; for longer vessels you need a recreational skipper's certificate. It is not valid for the coastal waters of the North and Baltic Sea – there the SBF Coastal applies.
       </p>
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
@@ -297,31 +287,6 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Frequently asked questions about the SBF Inland</h2>
       <PageFaq items={faqs} />
-    </section>
-
-    <!-- Learn by category -->
-    <section class="pg-section">
-      <h2 class="pg-h2">Learn by category</h2>
-      <p class="pg-p">
-        The official question catalogue comprises {categories.reduce((s, c) => s + c.count, 0)} questions across {categories.length} topic areas – practice in a targeted way based on your weak spots.
-      </p>
-      <p class="pg-note pg-note--sm">
-        Source: official question catalogue of the Federal Ministry of Transport on <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
-      </p>
-      <div class="pg-rows">
-        {categories.map(c => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={c.icon} size={20} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{c.name}</p>
-              <p class="pg-row-text">{c.desc}</p>
-            </div>
-            <span class="pg-pill">{c.count} questions</span>
-          </div>
-        ))}
-      </div>
     </section>
 
     <!-- Internal links -->

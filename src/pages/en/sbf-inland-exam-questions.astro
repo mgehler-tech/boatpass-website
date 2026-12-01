@@ -5,6 +5,7 @@ import PageLayout from '../../components/page/PageLayout.astro';
 import PageStage from '../../components/page/PageStage.astro';
 import PageFacts from '../../components/page/PageFacts.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
+import { practiceUrl } from '../../data/catalog';
 import CatalogHubTopics from '../../components/catalog/CatalogHubTopics.astro';
 import Icon from '../../components/Icon.astro';
 import type { IconName } from '../../icons';
@@ -66,10 +67,14 @@ const faqSchema = {
     lang="en"
     eyebrow="SBF Inland Exam Questions"
     lede="All 300 official ELWIS questions, sorted by topic with the correct answer. Learn with a real exam simulation and targeted mistake training – and head into the SBF Inland theory exam with confidence."
-    cta
+    stageFrom="desktop"
   >
-    SBF Inland questions –<br />practice the official catalogue
-    <PageStage slot="media" lang="en" photo="binnen" screen="binnen" />
+    SBF Inland questions<br />with answers
+    <Fragment slot="actions">
+      <a class="h-btn h-btn--plain" href="#topics">Practise questions<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a class="h-btn2" href={practiceUrl('binnen', 'en')}>Start practice test</a>
+    </Fragment>
+    <PageStage slot="media" lang="en" photo="binnen" screen="binnen" eager={false} />
   </PageHead>
 
   <PageLayout>
@@ -85,6 +90,9 @@ const faqSchema = {
         { k: 'Specific questions', v: '23, at least 18 correct' },
       ]}
     />
+
+    <!-- Üben zuerst: alle Themen und der Fragebogen direkt unter dem Kopf -->
+    <CatalogHubTopics lang="en" catalog="binnen" />
 
     <!-- Answer snippet: short, quotable direct answer for search engines & AI -->
     <section class="pg-section">
@@ -110,8 +118,6 @@ const faqSchema = {
       </p>
     </section>
 
-    <!-- Alle Fragen nach Themen (Prüfungsfragen-Hubs) -->
-    <CatalogHubTopics lang="en" catalog="binnen" />
 
     <!-- Exam structure -->
     <section class="pg-section">

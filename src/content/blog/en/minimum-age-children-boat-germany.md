@@ -79,11 +79,11 @@ We've covered all the registration requirements in detail, from the medical cert
 
 Anyone eyeing the [SBF Inland](/en/sbf-inland/) or [SBF Coastal](/en/sbf-coastal/) ahead of time can put the waiting period before reaching the minimum age to good use by studying the theory, for example with the official question catalogue in the BoatPass app.
 
-## Club Youth Sailing Certificates: Practicing Under Supervision
+## Club Youth Sailing Certificates: Practising Under Supervision
 
 Many sailing clubs and sailing schools offer their own, **unofficial** training levels for younger children. The best-known example is the **DSV Jugendsegelschein** from the German Sailing Association, formerly known as the Jüngstensegelschein. Children are admitted from their 7th until their 14th birthday, and the certificate expires on the 17th birthday. Requirements are parental consent and the German youth swimming badge in bronze (or alternatively 15 minutes of continuous swimming). It is earned through DSV sailing schools or clubs.
 
-These club certificates are a sensible, protected way to gain early boating experience under qualified supervision. They **don't replace** the official recreational boating licence, though, and they don't authorize independent, unsupervised operation on public waters once a motor or a full-sized boat is involved.
+These club certificates are a sensible, protected way to gain early boating experience under qualified supervision. They **don't replace** the official recreational boating licence, though, and they don't authorise independent, unsupervised operation on public waters once a motor or a full-sized boat is involved.
 
 ## Parental Supervision and Liability
 
@@ -102,7 +102,7 @@ A common scenario in practice: the family is out on a chartered boat, one parent
 A few simple principles tend to make a child's first boating experiences positive ones:
 
 - **Start small:** calm water, light traffic, short distances. The move from riding along to actively steering should happen gradually.
-- **Life jacket on, always, even practicing in the marina basin.** Children should get used early to the idea that the jacket is simply part of boating.
+- **Life jacket on, always, even practising in the marina basin.** Children should get used early to the idea that the jacket is simply part of boating.
 - **Hand over responsibility step by step:** start with simple tasks like holding a course in open, clear conditions, and only later work up to more complex manoeuvres like docking under close guidance.
 - **Explain the rules early:** even before children are allowed to steer themselves, it helps to introduce basic rules, like navigation lights, right of way, or how to behave around other boats, in a playful way. That makes the later step into studying for their own theory exam much easier.
 - **Use club programs:** youth sailing courses with qualified instructors offer a structured, safe framework that parents alone often can't provide.

@@ -16,6 +16,7 @@ export function getStaticPaths() {
 
 interface Props { city: BoatSchoolCity }
 const { city } = Astro.props;
+const n = city.schools.length;
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -31,7 +32,7 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "Bootsfahrschulen", "item": "https://boatpass.de/bootsfahrschulen/" },
     { "@type": "ListItem", "position": 3, "name": city.name, "item": `https://boatpass.de/bootsfahrschulen/${city.slug}/` },
   ],
@@ -88,9 +89,12 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
     lang="de"
     eyebrow={city.state}
     lede={city.intro.de}
-    cta
   >
     Bootsfahrschulen<br />in {city.name}
+    <a slot="actions" class="h-btn h-btn--plain" href={n ? '#fahrschulen' : mapsSearchUrl(city.mapsQuery)} target={n ? undefined : '_blank'} rel={n ? undefined : 'noopener noreferrer'}>
+      {n === 0 ? 'Fahrschulen auf der Karte' : n === 1 ? 'Fahrschule ansehen' : `${n} Fahrschulen ansehen`}
+      <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
+    </a>
   </PageHead>
 
   <PageLayout>
@@ -103,31 +107,8 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
       items={cityFacts}
     />
 
-    <!-- Gewässer -->
-    <section class="pg-section">
-      <h2 class="pg-h2">Gewässer in {city.name}</h2>
-      <p class="pg-p">
-        {city.waterways.de}. {city.licenceNote?.de ?? licenceDescription(city.variant, city.name)}
-      </p>
-      <div class="pg-cards pg-cards--2">
-        <div class="pg-card">
-          <p class="pg-card-title">Gewässer</p>
-          <p class="pg-card-text">{city.waterways.de}</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-title">Benötigter Schein</p>
-          <p class="pg-card-text">{licenceLabel(city.variant)}</p>
-        </div>
-      </div>
-      <ul class="pg-related">
-        {licenceLinks(city.variant).map(link => (
-          <li><a href={link.href}>{link.label}<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        ))}
-      </ul>
-    </section>
-
     <!-- Bootsfahrschulen -->
-    <section class="pg-section">
+    <section class="pg-section" id="fahrschulen">
       <h2 class="pg-h2">Bootsfahrschulen in {city.name}</h2>
       <p class="pg-p">
         {city.schools.length > 0
@@ -144,7 +125,7 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
                   <Icon name="mapPin" size={18} strokeWidth={1.75} />
                 </span>
                 <div class="pg-row-body">
-                  <h3 class="pg-card-title">{school.name}</h3>
+                  <h3 class="pg-card-title"><a class="pg-school-name" href={school.website} target="_blank" rel="noopener noreferrer">{school.name}</a></h3>
                   <p class="pg-row-text">{school.address}</p>
                 </div>
               </div>
@@ -178,6 +159,19 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
         </span>
         <span class="h-btn h-btn--sm pg-banner-cta">Karte öffnen<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></span>
       </a>
+    </section>
+
+    <!-- Gewässer -->
+    <section class="pg-section">
+      <h2 class="pg-h2">Gewässer in {city.name}</h2>
+      <p class="pg-p">
+        {city.waterways.de}. {city.licenceNote?.de ?? licenceDescription(city.variant, city.name)}
+      </p>
+      <ul class="pg-related">
+        {licenceLinks(city.variant).map(link => (
+          <li><a href={link.href}>{link.label}<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        ))}
+      </ul>
     </section>
 
     <!-- Prüfung -->
@@ -227,7 +221,7 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
           </div>
         ))}
       </div>
-      <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" class="h-btn h-btn--sm">Kostenlos starten<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" class="h-btn h-btn--sm pg-city-cta" data-cta-position="city">Kostenlos starten<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
     </section>
 
     <!-- FAQ -->

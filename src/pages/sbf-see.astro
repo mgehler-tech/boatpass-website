@@ -15,6 +15,7 @@ import BoatSchoolFinder from '../components/BoatSchoolFinder.astro';
 import type { IconName } from '../icons';
 import { PLAY_STORE_URL, schemaOffers } from '../data/stores';
 import PageFaq from '../components/page/PageFaq.astro';
+import LicenceTopics from '../components/LicenceTopics.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -22,7 +23,7 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "SBF See", "item": "https://boatpass.de/sbf-see/" },
   ],
 };
@@ -116,16 +117,6 @@ const compare = [
   { label: 'Prüfungsgebühr 2026', binnen: '130,78 €', see: '148,38 €' },
   { label: 'Mindestalter', binnen: '16 Jahre', see: '16 Jahre' },
 ];
-
-const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Schifffahrtsrecht', desc: 'Vorschriften, Pflichten & Verhalten an Bord', count: 86, icon: 'scale' },
-  { name: 'Seemannschaft & Navigation', desc: 'Betonnung, Leuchtfeuer, Seekarte, Kompass & Gezeiten', count: 61, icon: 'compass' },
-  { name: 'Sicherheit', desc: 'Rettungsausrüstung, Notsignale & Sicherheitsverhalten', count: 43, icon: 'shield' },
-  { name: 'Signale & Zeichen', desc: 'Lichter, Signalkörper, Schallsignale & Ausweichregeln', count: 82, icon: 'bell' },
-  { name: 'Wetterkunde', desc: 'Wind, Wetter & Vorhersage', count: 10, icon: 'cloud' },
-  { name: 'Allgemein', desc: 'Allgemeine Grundlagen', count: 3, icon: 'document' },
-  { name: 'Navigationsaufgaben', desc: '15 Kartenaufgaben à 9 Fragen: Kurse, Peilung, Standort & Distanz', count: 135, icon: 'target' },
-];
 ---
 
 <BaseLayout
@@ -165,19 +156,15 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
   <PageLayout>
     <PageToc slot="aside" lang="de" />
 
-    <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
+    <!-- Was ist SBF See -->
     <section class="pg-section">
-      <div class="pg-answer">
+      <h2 class="pg-h2">Was ist der SBF See?</h2>
+      <div class="pg-answer pg-answer--in">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
           Der SBF See (Sportbootführerschein See) ist die amtliche Fahrerlaubnis für Sportboote auf den Seeschifffahrtsstraßen von Nord- und Ostsee. Die Theorieprüfung umfasst <strong>39 Fragen in 60 Minuten</strong>: einen Fragebogen mit 30 Fragen (mind. <strong>5 von 7 Basis- und 18 von 23 spezifischen Fragen</strong> richtig) sowie eine Navigationsaufgabe mit 9 Fragen (mind. 7 richtig). Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog See; BoatPass trainiert alle Inhalte inklusive Navigation mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
-    </section>
-
-    <!-- Was ist SBF See -->
-    <section class="pg-section">
-      <h2 class="pg-h2">Was ist der SBF See?</h2>
       <p class="pg-p">
         Der <strong>Sportbootführerschein See (SBF See)</strong> berechtigt zur Fahrt auf Seeschifffahrtsstraßen – Nord- und Ostsee innerhalb der 3-Seemeilen-Zone. Er ist die Voraussetzung für das Führen von Sportbooten im deutschen Küstenbereich und Grundlage für den <strong>ICC (International Certificate of Competence)</strong>.
       </p>
@@ -211,6 +198,9 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
     <CatalogSources lang="de" only="see" />
+
+    <!-- Themen mit Fragen (Audit 2, U11) -->
+    <LicenceTopics lang="de" catalog="see" />
 
     <!-- Praxis-Brücke: Kartenaufgaben digital meistern -->
     <PracticeBridge variant="navigation" />
@@ -257,7 +247,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
         <div class="pg-card">
           <p class="pg-kpi">≈ 500–650 €</p>
-          <p class="pg-card-text">Kompletter Kurs (optional)</p>
+          <p class="pg-card-text">Insgesamt mit Kurs, Prüfung inklusive (Kurs optional)</p>
         </div>
         <div class="pg-card">
           <p class="pg-kpi pg-kpi--accent">ab 9,99 €</p>
@@ -304,31 +294,6 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Häufige Fragen zum SBF See</h2>
       <PageFaq items={faqs} />
-    </section>
-
-    <!-- Lernen nach Kategorie -->
-    <section class="pg-section">
-      <h2 class="pg-h2">Lernen nach Kategorie</h2>
-      <p class="pg-p">
-        Der offizielle ELWIS-Fragenkatalog umfasst 285 Fragen und 15 Navigationsaufgaben. In der App übst du daraus {categories.reduce((s, c) => s + c.count, 0)} Fragen in {categories.length} Themengebieten, weil jede Navigationsaufgabe aus 9 Teilfragen besteht – übe gezielt nach Schwachstellen.
-      </p>
-      <p class="pg-note pg-note--sm">
-        Quelle: amtlicher Fragenkatalog des Bundesverkehrsministeriums auf <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
-      </p>
-      <div class="pg-rows">
-        {categories.map(c => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={c.icon} size={20} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{c.name}</p>
-              <p class="pg-row-text">{c.desc}</p>
-            </div>
-            <span class="pg-pill">{c.count} Fragen</span>
-          </div>
-        ))}
-      </div>
     </section>
 
     <!-- Interne Links -->

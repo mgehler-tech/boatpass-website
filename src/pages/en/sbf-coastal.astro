@@ -15,6 +15,7 @@ import BoatSchoolFinder from '../../components/BoatSchoolFinder.astro';
 import type { IconName } from '../../icons';
 import { PLAY_STORE_URL, schemaOffers } from '../../data/stores';
 import PageFaq from '../../components/page/PageFaq.astro';
+import LicenceTopics from '../../components/LicenceTopics.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -117,16 +118,6 @@ const compare = [
   { label: 'Minimum age', binnen: '16 years', see: '16 years' },
 ];
 
-const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Maritime law', desc: 'Regulations, duties & conduct on board', count: 86, icon: 'scale' },
-  { name: 'Seamanship & navigation', desc: 'Buoyage, lights, charts, compass & tides', count: 61, icon: 'compass' },
-  { name: 'Safety', desc: 'Rescue equipment, distress signals & safety behavior', count: 43, icon: 'shield' },
-  { name: 'Signals & marks', desc: 'Navigation lights, day shapes, sound signals & right of way', count: 82, icon: 'bell' },
-  { name: 'Meteorology', desc: 'Wind, weather & forecasting', count: 10, icon: 'cloud' },
-  { name: 'General', desc: 'General fundamentals', count: 3, icon: 'document' },
-  { name: 'Navigation tasks', desc: '15 chart tasks of 9 questions each: courses, bearings, position & distance', count: 135, icon: 'target' },
-];
-
 ---
 
 <BaseLayout
@@ -166,19 +157,15 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
   <PageLayout>
     <PageToc slot="aside" lang="en" />
 
-    <!-- Answer-Snippet: short, quotable direct answer for search engines & AI -->
+    <!-- What is SBF Coastal -->
     <section class="pg-section">
-      <div class="pg-answer">
+      <h2 class="pg-h2">What is the SBF Coastal?</h2>
+      <div class="pg-answer pg-answer--in">
         <p class="pg-answer-label">In short</p>
         <p class="pg-answer-text">
           The SBF Coastal (German coastal boating licence) is the official permit for recreational boats on the maritime waterways of the North and Baltic Sea. The theory exam covers <strong>39 questions in 60 minutes</strong>: a paper of 30 questions (at least <strong>5 of 7 basic and 18 of 23 specific questions</strong> correct) plus a navigation task with 9 questions (at least 7 correct). The exam draws on the official ELWIS coastal question catalogue; BoatPass trains all content including navigation with exam simulation and mistake training.
         </p>
       </div>
-    </section>
-
-    <!-- What is SBF Coastal -->
-    <section class="pg-section">
-      <h2 class="pg-h2">What is the SBF Coastal?</h2>
       <p class="pg-p">
         The <strong>coastal boating licence (SBF Coastal)</strong> permits navigation on maritime waterways – the North and Baltic Sea within the 3-nautical-mile zone. It is the prerequisite for operating recreational boats in the German coastal area and the basis for the <strong>ICC (International Certificate of Competence)</strong>.
       </p>
@@ -213,13 +200,16 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- Source transparency: official question catalogue -->
     <CatalogSources lang="en" only="see" />
 
+    <!-- Themen mit Fragen (Audit 2, U11) -->
+    <LicenceTopics lang="en" catalog="see" />
+
     <PracticeBridge variant="navigation" lang="en" />
 
     <!-- Process: practice & registration -->
     <section class="pg-section">
       <h2 class="pg-h2">Process: from registration to the practical part</h2>
       <p class="pg-p">
-        You register with a recognized examination board of the DMYV or DSV. First you take the theory exam incl. navigation task, then comes the <strong>practical exam</strong> on the water.
+        You register with a recognised examination board of the DMYV or DSV. First you take the theory exam incl. navigation task, then comes the <strong>practical exam</strong> on the water.
       </p>
       <p class="pg-p">
         The SBF Coastal includes a <strong>navigation task</strong> – this is the most demanding part of the exam. How to solve each task type is shown in the overview <a href="/en/sbf-coastal-navigation-tasks/" class="pg-inline-link">SBF Coastal navigation tasks step by step</a>.
@@ -257,7 +247,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
         <div class="pg-card">
           <p class="pg-kpi">≈ €500–650</p>
-          <p class="pg-card-text">Complete course (optional)</p>
+          <p class="pg-card-text">Total with a course, exam included (course optional)</p>
         </div>
         <div class="pg-card">
           <p class="pg-kpi pg-kpi--accent">from €9.99</p>
@@ -304,31 +294,6 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Frequently asked questions about the SBF Coastal</h2>
       <PageFaq items={faqs} />
-    </section>
-
-    <!-- Learn by category -->
-    <section class="pg-section">
-      <h2 class="pg-h2">Learn by category</h2>
-      <p class="pg-p">
-        The official ELWIS question catalogue comprises 285 questions and 15 navigation tasks. In the app you practise {categories.reduce((s, c) => s + c.count, 0)} questions across {categories.length} topic areas, because each navigation task consists of 9 sub-questions – practice in a targeted way based on your weak spots.
-      </p>
-      <p class="pg-note pg-note--sm">
-        Source: official question catalogue of the Federal Ministry of Transport on <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
-      </p>
-      <div class="pg-rows">
-        {categories.map(c => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={c.icon} size={20} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{c.name}</p>
-              <p class="pg-row-text">{c.desc}</p>
-            </div>
-            <span class="pg-pill">{c.count} questions</span>
-          </div>
-        ))}
-      </div>
     </section>
 
     <!-- Internal links -->

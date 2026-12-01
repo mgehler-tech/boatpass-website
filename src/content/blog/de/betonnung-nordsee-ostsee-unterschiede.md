@@ -24,6 +24,12 @@ Rot backbord, grün steuerbord, wenn du von See kommst: Diese Grundregel des Lat
 
 ## Die Grundregel: Betonnung „von See kommend"
 
+![Stange mit einem Besen, die Borsten zeigen nach oben, daneben ein Baum](../../../assets/catalog/see/192.webp)
+*Backbordseite des Fahrwassers. [Amtliche Frage 192](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-192)*
+
+![Stange mit einem Besen, die Borsten zeigen nach unten](../../../assets/catalog/see/191.webp)
+*Steuerbordseite des Fahrwassers. [Amtliche Frage 191](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-191)*
+
 Im [Lateralsystem der Seezeichen](/blog/seezeichen-lateralsystem/) gilt für Deutschland als Teil der IALA-Region A: Backbordtonnen sind rot, Steuerbordtonnen grün. Welche Seite als Backbord und welche als Steuerbord gilt, hängt von einer gedachten **Fahrtrichtung** ab, der sogenannten **Richtung der Betonnung**. Als Grundregel gilt dabei die Richtung „von See kommend" beziehungsweise flussaufwärts, also die Richtung, in der ein Schiff von See her in einen Hafen, eine Flussmündung oder ein Revier einläuft.
 
 Zur Orientierung tragen die Tonnen zusätzlich Nummern: Steuerbordtonnen haben ungerade Nummern, Backbordtonnen gerade Nummern, und die Nummerierung steigt in Richtung der Betonnung an. Wer die aktuelle Tonnennummer mit der vorherigen vergleicht, kann daraus ablesen, in welche Richtung die Betonnung verläuft, auch ohne die Fahrtrichtung aus der Karte abzulesen.
@@ -74,6 +80,9 @@ So groß der Unterschied bei der Richtung der Betonnung auch ist, in fast allen 
 Der Unterschied liegt also nicht im System selbst, sondern ausschließlich darin, wie leicht sich die Richtung, auf die sich das System bezieht, aus der Umgebung erschließen lässt.
 
 ## Typische Prüfungsfallen
+
+![Leuchttonne grün mit rotem Band, Toppzeichen grüner Kegel mit Spitze nach oben](../../../assets/catalog/see/195.webp)
+*Abzweigung: Steuerbordseite des durchgehenden, Backbordseite des abzweigenden Fahrwassers. [Amtliche Frage 195](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-195)*
 
 In der SBF-See-Theorieprüfung wird die Richtung der Betonnung gerne anhand von Kartenausschnitten abgefragt, bei denen du selbst erkennen musst, ob eine Tonne backbord oder steuerbord liegt. Häufige Stolperfallen sind dabei:
 

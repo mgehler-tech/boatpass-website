@@ -14,10 +14,8 @@
      pausiert außerhalb des Bildschirms und steht bei reduzierter Bewegung.
    Alle Klassen tragen das Präfix h- (bzw. hh-, hj-, … je Abschnitt).
    Tokens liegen seit 2026-10-17 in brand.css (seitenweit); hier bleiben
-   Layout, Bausteine und die Archivo-Einbindung der Startseite.
+   Layout und Bausteine der Startseite.
    ===================================================================== */
-
-@import '@fontsource-variable/archivo/wdth.css';
 
 .home {
   color: var(--h-text);

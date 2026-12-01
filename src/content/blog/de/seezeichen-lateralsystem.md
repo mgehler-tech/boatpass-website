@@ -32,12 +32,18 @@ Laterale Seezeichen markieren die **Seiten eines Fahrwassers**. Die Farbe sagt d
 
 ### Backbordseite: rot
 
+![Rote Tonnen und rote Stange, Toppzeichen Zylinder, dazu ein Besen und ein Baum](../../../assets/catalog/see/194.webp)
+*Backbordseite des Fahrwassers: rot, stumpf. [Amtliche Frage 194](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-194)*
+
 - **Farbe:** rot
 - **Form (bei Tonnen):** stumpf (Stumpftonne) oder Spierentonne
 - **Toppzeichen:** roter liegender Zylinder (Can)
 - **Bedeutung:** begrenzt das Fahrwasser auf der **Backbordseite** (links, wenn du von See einläufst)
 
 ### Steuerbordseite: grün
+
+![Grüne Tonnen und grüne Stange, Toppzeichen Kegel mit Spitze nach oben, dazu ein Besen](../../../assets/catalog/see/193.webp)
+*Steuerbordseite des Fahrwassers: grün, spitz. [Amtliche Frage 193](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-193)*
 
 - **Farbe:** grün
 - **Form (bei Tonnen):** spitz (Spitztonne)
@@ -52,11 +58,17 @@ Kardinalzeichen zeigen an, auf welcher Seite du eine Gefahrenstelle **gefahrlos 
 
 ### Nordzeichen
 
+![Vier Seezeichen, schwarz über gelb, Toppzeichen: zwei schwarze Kegel, beide Spitzen nach oben](../../../assets/catalog/see/200.webp)
+*Nordquadrant: beide Kegel zeigen nach oben. [Amtliche Frage 200](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-200)*
+
 - **Toppzeichen:** beide Kegel mit Spitzen **nach oben**
 - **Farbe:** oben schwarz, unten gelb
 - **Bedeutung:** Passiere das Zeichen auf der **Nordseite** (nördlich davon ist sicheres Wasser).
 
 ### Ostzeichen
+
+![Vier Seezeichen, schwarz mit gelbem Band, Toppzeichen: zwei schwarze Kegel, Grundflächen zueinander](../../../assets/catalog/see/201.webp)
+*Ostquadrant: die Kegel stehen Grundfläche an Grundfläche. [Amtliche Frage 201](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-201)*
 
 - **Toppzeichen:** Kegel mit den **Basen zueinander** (sieht aus wie ein Ei/Tonne)
 - **Farbe:** schwarz – gelb – schwarz
@@ -64,11 +76,17 @@ Kardinalzeichen zeigen an, auf welcher Seite du eine Gefahrenstelle **gefahrlos 
 
 ### Südzeichen
 
+![Vier Seezeichen, gelb über schwarz, Toppzeichen: zwei schwarze Kegel, beide Spitzen nach unten](../../../assets/catalog/see/202.webp)
+*Südquadrant: beide Kegel zeigen nach unten. [Amtliche Frage 202](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-202)*
+
 - **Toppzeichen:** beide Kegel mit Spitzen **nach unten**
 - **Farbe:** oben gelb, unten schwarz
 - **Bedeutung:** Passiere auf der **Südseite**.
 
 ### Westzeichen
+
+![Vier Seezeichen, gelb mit schwarzem Band, Toppzeichen: zwei schwarze Kegel, Spitzen zueinander](../../../assets/catalog/see/203.webp)
+*Westquadrant: die Kegel stehen Spitze an Spitze. [Amtliche Frage 203](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-203)*
 
 - **Toppzeichen:** Kegel mit den **Spitzen zueinander** (sieht aus wie ein Sektglas – „**W**est = **W**eingläschen")
 - **Farbe:** gelb – schwarz – gelb
@@ -80,17 +98,26 @@ Kardinalzeichen zeigen an, auf welcher Seite du eine Gefahrenstelle **gefahrlos 
 
 ### Sicheres Fahrwasser (Mittenzeichen)
 
+![Rot-weiß gestreifte Leuchttonne, Toppzeichen in Klammern: roter Ball](../../../assets/catalog/see/190.webp)
+*Mitte des Schifffahrtswegs: rot-weiß senkrecht gestreift. [Amtliche Frage 190](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-190)*
+
 - **Farbe:** rot-weiß senkrecht gestreift
 - **Toppzeichen:** ein roter Ball
 - **Bedeutung:** „freies, schiffbares Wasser ringsum" – z. B. Ansteuerungstonne. Hier ist überall sicheres Wasser.
 
 ### Einzelgefahrenstelle
 
+![Vier Seezeichen, schwarz mit rotem Band, Toppzeichen: zwei schwarze Bälle übereinander](../../../assets/catalog/see/208.webp)
+*Einzelgefahrenstelle. [Amtliche Frage 208](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-208)*
+
 - **Farbe:** schwarz mit einem oder mehreren roten waagerechten Bändern
 - **Toppzeichen:** zwei schwarze Bälle übereinander
 - **Bedeutung:** isolierte Gefahr (z. B. ein Wrack), die du ringsum umfahren kannst.
 
 ### Sonderzeichen
+
+![Zwei gelbe Tonnen, Toppzeichen in Klammern: gelbes liegendes Kreuz](../../../assets/catalog/see/182.webp)
+*Besondere Gebiete und Stellen: gelb. [Amtliche Frage 182](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-182)*
 
 - **Farbe:** gelb
 - **Toppzeichen:** gelbes liegendes Kreuz (X)

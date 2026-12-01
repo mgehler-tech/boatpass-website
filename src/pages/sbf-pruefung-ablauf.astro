@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
+import PageToc from '../components/page/PageToc.astro';
 import PageStage from '../components/page/PageStage.astro';
 import PageFacts from '../components/page/PageFacts.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
@@ -13,7 +14,7 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "SBF Prüfung Ablauf", "item": "https://boatpass.de/sbf-pruefung-ablauf/" },
   ],
 };
@@ -115,6 +116,7 @@ const howToSchema = {
         { k: 'Anmeldung', v: 'Prüfungsausschuss (DMYV/DSV)' },
       ]}
     />
+    <PageToc slot="aside" lang="de" />
 
     <!-- Geltungsbereich-Hinweis -->
     <div class="pg-card pg-card--soft pg-card--note">

@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import HomeBoot from '../../components/home/HomeBoot.astro';
 import HomeHero from '../../components/home/HomeHero.astro';
 import HomeJourney from '../../components/home/HomeJourney.astro';
+import HomeReviews from '../../components/home/HomeReviews.astro';
 import HomeFounder from '../../components/home/HomeFounder.astro';
 import HomePricing from '../../components/home/HomePricing.astro';
 import HomeGuide from '../../components/home/HomeGuide.astro';
@@ -11,7 +12,7 @@ import { getBoatPassCombinedRating } from '../../data/apps';
 import '../../styles/home.css';
 // Display-Schrift der Startseite vorladen (nur das lateinische Subset, das
 // DE/EN tatsächlich braucht) – die H1 im Hero ist das größte Element.
-import archivoLatin from '@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2?url';
+import archivoLatin from '../../assets/fonts/archivo-84-latin.woff2?url';
 
 const appRating = getBoatPassCombinedRating();
 
@@ -21,7 +22,7 @@ const websiteSchema = {
   "name": "BoatPass",
   "alternateName": "BoatPass – German Boating Licence App",
   "url": "https://boatpass.de/en/",
-  "inLanguage": "en-US",
+  "inLanguage": "en-GB",
   "publisher": { "@type": "Organization", "name": "BoatPass", "url": "https://boatpass.de" },
 };
 
@@ -36,7 +37,7 @@ const faqs = [
   },
   {
     q: 'How much does the German boating licence cost?',
-    a: 'Official exam fees are €130.78 for the SBF Inland and €148.38 for the SBF Coastal. With a preparation course, total costs in 2026 are usually €500–650 per licence – learning the theory yourself with an app saves the course fee.',
+    a: 'Official exam fees are €130.78 for the SBF Inland and €148.38 for the SBF Coastal. With a preparation course, total costs in 2026 are usually €500–650 per licence, exam included – learning the theory yourself with an app saves the course fee.',
   },
 ];
 
@@ -65,12 +66,11 @@ const faqSchema = {
   <script is:inline type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
   <script is:inline type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <HomeBoot />
-  <!-- Same route as the German home page, without the reviews section: every
-       review we have is in German, and a translated review is no longer a
-       review. -->
+  <!-- Same route as the German home page; the reviews are marked as translated. -->
   <div class="home">
     <HomeHero lang="en" />
     <HomeJourney lang="en" />
+    <HomeReviews lang="en" />
     <HomeFounder lang="en" />
     <HomePricing lang="en" />
     <HomeGuide lang="en" faqs={faqs} />

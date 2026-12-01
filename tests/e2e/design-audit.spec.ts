@@ -106,7 +106,7 @@ test.describe('Navigation', () => {
       await page.setViewportSize({ width: 1280, height: 800 });
       await page.goto(path);
       await expect(page.locator(trigger)).toHaveAttribute('aria-current', 'true');
-      await expect(page.locator('.site-nav > * > [aria-current], .site-nav > [aria-current]')).toHaveCount(1);
+      await expect(page.locator('.site-nav .nav-dropdown-trigger[aria-current], .site-nav > [aria-current]')).toHaveCount(1);
       await expect(page.locator(`.pg-crumbs a[href="${crumb}"]`)).toHaveCount(1);
       // Artikel: Der lange Titel steht direkt darunter, die Krume endet beim Ratgeber.
       await expect(page.locator('.pg-crumbs [aria-current="page"]')).toHaveCount(path.includes('/blog/') ? 0 : 1);
@@ -144,7 +144,7 @@ test.describe('Seitenkopf der Lizenzseiten', () => {
 });
 
 test.describe('App-Vergleich', () => {
-  for (const { path, own } of [{ path: '/sbf-app/', own: 'unsere App' }, { path: '/en/sbf-app/', own: 'our app' }]) {
+  for (const { path, own } of [{ path: '/sbf-app/', own: 'meine App' }, { path: '/en/sbf-app/', own: 'my app' }]) {
     test(`${path}: jede App einmal, eigene offen und markiert, Rest klappt auf`, async ({ page }) => {
       await page.setViewportSize({ width: 375, height: 812 });
       await page.goto(path);
@@ -204,6 +204,8 @@ test.describe('Text', () => {
       if (/\d €/.test(t)) bad.push(`${p}: normales Leerzeichen vor €`);
       if (/„[^“”"„]{1,60}"/.test(t)) bad.push(`${p}: gerades Schlusszeichen`);
       if (p.startsWith('/en/') && /\blicens(e|es)\b/i.test(t)) bad.push(`${p}: license`);
+      // Britisch statt amerikanisch (Audit 2, W4); die amtlichen Fragen sind ausgenommen.
+      if (p.startsWith('/en/') && !/(exam-questions|basic-questions)/.test(p) && /\b(colors?|colored|meters|maneuvers?|recognized|behavior)\b/i.test(t)) bad.push(`${p}: ${t.match(/.{0,20}\b(colors?|colored|meters|maneuvers?|recognized|behavior)\b.{0,20}/i)![0]}`);
     }
     expect(bad).toEqual([]);
   });

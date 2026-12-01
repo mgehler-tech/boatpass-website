@@ -14,6 +14,7 @@ import BoatSchoolFinder from '../components/BoatSchoolFinder.astro';
 import type { IconName } from '../icons';
 import { PLAY_STORE_URL, schemaOffers } from '../data/stores';
 import PageFaq from '../components/page/PageFaq.astro';
+import LicenceTopics from '../components/LicenceTopics.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -21,7 +22,7 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "SBF Binnen", "item": "https://boatpass.de/sbf-binnen/" },
   ],
 };
@@ -115,16 +116,6 @@ const compare = [
   { label: 'Prüfungsgebühr 2026', binnen: '130,78 €', see: '148,38 €' },
   { label: 'Mindestalter', binnen: '16 Jahre (Segel 14)', see: '16 Jahre' },
 ];
-
-const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Schifffahrtsrecht', desc: 'Vorfahrtregeln, Lichterführung & Wasserstraßenordnung', count: 124, icon: 'scale' },
-  { name: 'Navigation', desc: 'Fahrregeln, Fahrwasser, Lichter & Betonnung', count: 52, icon: 'compass' },
-  { name: 'Sicherheit', desc: 'Rettungsausrüstung, Notsignale & Sicherheitsverhalten', count: 39, icon: 'shield' },
-  { name: 'Signale & Zeichen', desc: 'Schallzeichen, Sichtzeichen & Flaggen', count: 28, icon: 'bell' },
-  { name: 'Wetterkunde', desc: 'Wind, Wetter & Vorhersage', count: 5, icon: 'cloud' },
-  { name: 'Allgemein & Seemannschaft', desc: 'Grundlagen & Verhalten an Bord', count: 5, icon: 'document' },
-  { name: 'Segeln', desc: 'Segelspezifische Fragen für den Geltungsbereich Segeln', count: 47, icon: 'sailboat' },
-];
 ---
 
 <BaseLayout
@@ -164,21 +155,17 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
   <PageLayout>
     <PageToc slot="aside" lang="de" />
 
-    <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
+    <!-- Was ist SBF Binnen -->
     <section class="pg-section">
-      <div class="pg-answer">
+      <h2 class="pg-h2">Was ist der SBF Binnen?</h2>
+      <div class="pg-answer pg-answer--in">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
           Der SBF Binnen (Sportbootführerschein Binnen) ist die amtliche Fahrerlaubnis für Motorboote mit <strong>mehr als 11,03 kW (15 PS)</strong> auf deutschen Binnenschifffahrtsstraßen. Die Theorieprüfung umfasst <strong>30 Multiple-Choice-Fragen (7 Basis- + 23 spezifische Fragen) in 45 Minuten</strong> – bestanden ab <strong>5 von 7 Basis- und 18 von 23 spezifischen Fragen</strong> richtig. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog (253 Fragen unter Motor, 300 mit den 47 Segelfragen); BoatPass trainiert alle Inhalte mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
-    </section>
-
-    <!-- Was ist SBF Binnen -->
-    <section class="pg-section">
-      <h2 class="pg-h2">Was ist der SBF Binnen?</h2>
       <p class="pg-p">
-        Der <strong>Sportbootführerschein Binnen (SBF Binnen)</strong> ist die amtliche Fahrerlaubnis für Motorboote auf deutschen Binnenschifffahrtsstraßen – Flüsse, Kanäle und Binnenseen. Er ist Pflicht für Boote mit mehr als <strong>11,03 kW (15 PS) Motorleistung</strong>. Für Elektromotoren gilt bisher eine Grenze von 7,5 kW – eine geplante Reform soll die Schwelle technologieneutral auf einheitlich 11,03 kW anheben, ist aber noch nicht in Kraft getreten. Die Grenzen gelten auf allen Binnenschifffahrtsstraßen, auch auf dem Rhein. Wo genau die Grenze verläuft und wann du <a href="/blog/boot-fahren-ohne-fuehrerschein-15-ps/" class="pg-inline-link">ganz ohne Führerschein fahren darfst</a>, erklären wir im Detail.
+        Der <strong>Sportbootführerschein Binnen (SBF Binnen)</strong> ist die amtliche Fahrerlaubnis für Motorboote auf deutschen Binnenschifffahrtsstraßen – Flüsse, Kanäle und Binnenseen. Er ist Pflicht für Boote mit mehr als <strong>11,03 kW (15 PS) Motorleistung</strong>. Für Elektromotoren gilt bisher eine Grenze von 7,5 kW – eine geplante Reform soll die Schwelle technologieneutral auf einheitlich 11,03 kW anheben, ist aber noch nicht in Kraft getreten. Die Grenzen gelten auf allen Binnenschifffahrtsstraßen, auch auf dem Rhein. Wo genau die Grenze verläuft und wann du <a href="/blog/boot-fahren-ohne-fuehrerschein-15-ps/" class="pg-inline-link">ganz ohne Führerschein fahren darfst</a>, erkläre ich im Detail.
       </p>
       <p class="pg-p">
         Das Mindestalter beträgt 16 Jahre, nur unter Segel 14 Jahre. Die Prüfung nehmen DMYV und DSV ab, der Schein ist unbegrenzt gültig.
@@ -210,6 +197,9 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
     <CatalogSources lang="de" only="binnen" />
+
+    <!-- Themen mit Fragen (Audit 2, U11) -->
+    <LicenceTopics lang="de" catalog="binnen" />
 
     <!-- Ablauf: Praxis & Anmeldung -->
     <section class="pg-section">
@@ -250,7 +240,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
         <div class="pg-card">
           <p class="pg-kpi">≈ 500–650 €</p>
-          <p class="pg-card-text">Kompletter Kurs (optional)</p>
+          <p class="pg-card-text">Insgesamt mit Kurs, Prüfung inklusive (Kurs optional)</p>
         </div>
         <div class="pg-card">
           <p class="pg-kpi pg-kpi--accent">ab 9,99 €</p>
@@ -297,31 +287,6 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Häufige Fragen zum SBF Binnen</h2>
       <PageFaq items={faqs} />
-    </section>
-
-    <!-- Lernen nach Kategorie -->
-    <section class="pg-section">
-      <h2 class="pg-h2">Lernen nach Kategorie</h2>
-      <p class="pg-p">
-        Der offizielle Fragenkatalog umfasst {categories.reduce((s, c) => s + c.count, 0)} Fragen in {categories.length} Themengebieten – übe gezielt nach Schwachstellen.
-      </p>
-      <p class="pg-note pg-note--sm">
-        Quelle: amtlicher Fragenkatalog des Bundesverkehrsministeriums auf <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
-      </p>
-      <div class="pg-rows">
-        {categories.map(c => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={c.icon} size={20} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{c.name}</p>
-              <p class="pg-row-text">{c.desc}</p>
-            </div>
-            <span class="pg-pill">{c.count} Fragen</span>
-          </div>
-        ))}
-      </div>
     </section>
 
     <!-- Interne Links -->

@@ -13,7 +13,7 @@ faq:
   - question: "What's the minimum age for the boating licence?"
     answer: "The SBF Inland under engine and the SBF Coastal are available from age 16, while the SBF Inland under sail is available from age 14. You can register for the exam as early as 15 years and 9 months (13 years and 9 months for sail), but you must have reached the minimum age by the time the licence is handed over."
   - question: "Do I need a medical certificate for the boating licence?"
-    answer: "Yes. You need a medical certificate for boating licence applicants confirming your eyesight, color vision and hearing. A visit to your GP is enough, the certificate is valid for 12 months, and it costs between about €30 and €65 depending on the doctor."
+    answer: "Yes. You need a medical certificate for boating licence applicants confirming your eyesight, colour vision and hearing. A visit to your GP is enough, the certificate is valid for 12 months, and it costs between about €30 and €65 depending on the doctor."
   - question: "What documents do I need to register for the SBF exam?"
     answer: "You need the application for admission to the exam (a form from the DMYV or DSV), the completed medical certificate, a biometric passport photo (35 × 45 mm), a copy of your car driving licence or a police certificate of good conduct, and the exam fee. Minors also need a declaration of consent from a legal guardian."
   - question: "Do I have to attend a course for the boating licence?"
@@ -23,7 +23,7 @@ howTo:
   description: "Five steps from finding an exam date to receiving your registration confirmation from the DMYV or DSV examination board."
   steps:
     - name: "Find an exam date"
-      text: "On the website of your regional examination board (e.g. DMYV exam center NRW, Bavaria, Schleswig-Holstein, etc.) you'll find the next dates."
+      text: "On the website of your regional examination board (e.g. DMYV exam centre NRW, Bavaria, Schleswig-Holstein, etc.) you'll find the next dates."
     - name: "Gather the documents"
       text: "Get all the documents from the checklist: application for admission, medical certificate, passport photo, and a copy of your car driving licence or a certificate of good conduct."
     - name: "Submit your registration"
@@ -53,7 +53,7 @@ You need a **medical certificate for boating licence applicants**. This is a spe
 ### What is checked?
 
 - **Eyesight:** Sufficient visual acuity – with a visual aid (glasses/contact lenses) if needed. The [eye test](/en/blog/eyesight-test-boating-license-requirements-process/) can also be done by an optician.
-- **Color vision:** You have to be able to distinguish colors – important for recognizing lights and buoys.
+- **Colour vision:** You have to be able to distinguish colours – important for recognising lights and buoys.
 - **Hearing:** Sufficient hearing – with a hearing aid if needed.
 
 The doctor fills out the form and confirms your fitness. A visit to your GP is enough. The certificate is **valid for 12 months** – so don't have it issued too early. Under the recreational boating licence regulation, the examining doctor sends the certificate in a sealed envelope directly to the examination board and you receive a copy (section 7(2) no. 4 SpFV). Some examination boards also accept it enclosed with the application in practice – ask yours which route it expects. If you obtained an SBF for the other area or propulsion type by exam within the last twelve months, it replaces the certificate.
@@ -86,7 +86,7 @@ The exam is administered by the **examination boards of the DMYV and DSV** – n
 
 ### How registration works:
 
-1. **Find an exam date:** On the website of your regional examination board (e.g. DMYV exam center NRW, Bavaria, Schleswig-Holstein, etc.) you'll find the next dates.
+1. **Find an exam date:** On the website of your regional examination board (e.g. DMYV exam centre NRW, Bavaria, Schleswig-Holstein, etc.) you'll find the next dates.
 2. **Gather the documents:** Get all the documents from the checklist above.
 3. **Submit your registration:** By post or online (depending on the examination board) – complete and no later than **one week before the exam date** (section 7(1) SpFV). It is better to submit them earlier, as some dates fill up before that.
 4. **Transfer the exam fee:** Together with the registration or as instructed by the examination board.

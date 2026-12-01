@@ -1,7 +1,7 @@
 ---
 // Die Seite wird für jede unbekannte Adresse ausgeliefert. Ein Hauptweg, ein
 // zweiter Weg, darunter die vier meistbesuchten Seiten als Textlinks.
-import { Image } from 'astro:assets';
+import ThemePicture from '../components/ThemePicture.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import waterDay from '../assets/images/hero/water-day-wide.webp';
@@ -41,8 +41,7 @@ const links = [
       </ul>
     </div>
     <div class="nf-photo">
-      <Image class="pg-day" src={waterDay} alt="" widths={[640, 1120]} sizes="(min-width: 1024px) 560px, 100vw" loading="eager" />
-      <Image class="pg-dusk" src={waterDusk} alt="" widths={[640, 1120]} sizes="(min-width: 1024px) 560px, 100vw" loading="lazy" />
+      <ThemePicture day={waterDay} dusk={waterDusk} widths={[640, 1120]} sizes="(min-width: 1024px) 560px, 100vw" eager />
     </div>
   </section>
 

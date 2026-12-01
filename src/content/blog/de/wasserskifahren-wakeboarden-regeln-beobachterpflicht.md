@@ -28,6 +28,9 @@ Wasserskifahren ist in Deutschland nicht auf jedem Gewässer und nicht überall 
 
 ### Binnenschifffahrtsstraßen: das Kennzeichen E.17
 
+![Blaue Tafel mit einer Person auf Wasserski](../../../assets/catalog/binnen/25.webp)
+*Hier darf mit Wasserski oder Wassermotorrädern gefahren werden. [Amtliche Frage 25](/sbf-basisfragen/#frage-25)*
+
 Auf Binnenschifffahrtsstraßen regelt die **Wasserskiverordnung (WasSkiV)** das Wasserskilaufen. Danach ist Wasserskilaufen nur auf den Strecken und Wasserflächen erlaubt, die mit dem Schifffahrtszeichen **E.17** gekennzeichnet sind. Zusatzschilder an diesem Kennzeichen können die erlaubten Zeiten weiter einschränken. Fährst du außerhalb einer solchen markierten Strecke, ist das Schleppen eines Wasserskiläufers schlicht nicht erlaubt, unabhängig davon, wie ruhig das Gewässer gerade wirkt.
 
 Die Verordnung spricht vom „Wasserskilaufen", fasst darunter aber ausdrücklich alle Betätigungen, bei denen Personen von einem Fahrzeug gezogen mit oder ohne Wasserski oder auf sonstigen Gegenständen über das Wasser gleiten (§ 2 WasSkiV). Für das Wakeboarden gelten damit unmittelbar dieselben Regeln (Beobachterpflicht, Kennzeichnung, erlaubte Zeiten).

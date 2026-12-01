@@ -21,7 +21,7 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "UBI Sprechfunk", "item": "https://boatpass.de/ubi/" },
   ],
 };
@@ -150,19 +150,15 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
   <PageLayout>
     <PageToc slot="aside" lang="de" />
 
-    <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
+    <!-- Was ist UBI -->
     <section class="pg-section">
-      <div class="pg-answer">
+      <h2 class="pg-h2">Was ist das UBI?</h2>
+      <div class="pg-answer pg-answer--in">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
           Das UBI (UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk) berechtigt zum Bedienen von UKW-Funkanlagen auf Binnenschifffahrtsstraßen. Die Prüfung besteht aus einem theoretischen Teil mit <strong>22 Multiple-Choice-Fragen in 60 Minuten</strong> – bestanden <strong>ab 17 richtigen Antworten</strong> – und einem praktischen Teil mit Pflichtaufgaben (Textaufnahme, Textabgabe und Gerätebedienung mit Fallbeispielen). Mindestalter: 15 Jahre. BoatPass trainiert den vollständigen amtlichen Fragenkatalog (130 Fragen) mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
-    </section>
-
-    <!-- Was ist UBI -->
-    <section class="pg-section">
-      <h2 class="pg-h2">Was ist das UBI?</h2>
       <p class="pg-p">
         Das <strong>UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk (UBI)</strong> ist die amtliche bzw. amtlich anerkannte Erlaubnis zum Bedienen und Beaufsichtigen einer Schiffsfunkstelle auf Binnenschifffahrtsstraßen. Die Prüfung nehmen die Prüfungsausschüsse des Deutschen Motoryachtverbands (DMYV) und des Deutschen Segler-Verbands (DSV) ab. Mindestalter: 15 Jahre.
       </p>

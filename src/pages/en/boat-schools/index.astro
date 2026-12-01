@@ -5,7 +5,6 @@ import PageLayout from '../../../components/page/PageLayout.astro';
 import DisplayFontPreload from '../../../components/page/DisplayFontPreload.astro';
 import Icon from '../../../components/Icon.astro';
 import CityLists from '../../../components/CityLists.astro';
-import PageStage from '../../../components/page/PageStage.astro';
 import { cities } from '../../../data/boat-schools';
 import PageFaq from '../../../components/page/PageFaq.astro';
 
@@ -65,10 +64,20 @@ const faqSchema = {
     lede="BoatPass covers the theory for your German boat licence. For practical training and exam registration, you need a boat school. Find one in your city below."
   >
     Boat Schools<br />Near You
-    <PageStage slot="media" lang="en" photo="see" />
   </PageHead>
 
   <PageLayout variant="wide">
+
+    <!-- City grid -->
+    <section class="pg-section">
+      <h2 class="pg-h2">
+        {cities.length} cities, sorted by waters
+      </h2>
+      <p class="pg-p">
+        Select your city to find boat schools, waterway information, exam locations and costs.
+      </p>
+      <CityLists lang="en" />
+    </section>
 
     <!-- Note box -->
     <div class="pg-answer pg-answer--icon">
@@ -82,17 +91,6 @@ const faqSchema = {
         </p>
       </div>
     </div>
-
-    <!-- City grid -->
-    <section class="pg-section">
-      <h2 class="pg-h2">
-        {cities.length} cities, sorted by waters
-      </h2>
-      <p class="pg-p">
-        Select your city to find boat schools, waterway information, exam locations and costs.
-      </p>
-      <CityLists lang="en" />
-    </section>
 
     <!-- FAQ -->
     <section class="pg-section">

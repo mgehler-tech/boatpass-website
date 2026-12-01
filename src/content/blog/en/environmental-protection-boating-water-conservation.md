@@ -15,7 +15,7 @@ faq:
   - question: "Where do I empty a chemical toilet?"
     answer: "Not in the water, but on land: like used oil, the contents of a chemical toilet belong at a collection or disposal station in the harbour. Many marinas and harbours offer dedicated disposal stations for holding tanks."
   - question: "Why is environmental protection part of the SBF exam?"
-    answer: "Because the duty of care to avoid polluting waterways is explicitly one of a skipper's obligations. The official ELWIS question catalogue tests basic knowledge on oil, waste, wastewater, and behavior in protected areas accordingly."
+    answer: "Because the duty of care to avoid polluting waterways is explicitly one of a skipper's obligations. The official ELWIS question catalogue tests basic knowledge on oil, waste, wastewater, and behaviour in protected areas accordingly."
   - question: "Do special rules apply in nature reserves?"
     answer: "Yes. Many protected areas have no-go zones, speed limits, or minimum distances from the shore, reeds, and shallow water zones. These navigation restrictions are usually signposted locally or listed on official recreational boating charts and should be checked before the trip."
 ---
@@ -67,7 +67,7 @@ Water conservation isn't just about substances entering the water, it also cover
 
 Alongside formal navigation restrictions, general consideration for wildlife is also part of water conservation. Water birds are sensitive to boats approaching closely, sudden changes in speed, or loud engine noise, especially during the breeding and rearing season in spring and early summer. Startled birds may abandon nests or young, which can put breeding success at risk even without any direct collision. As a rule, keep your distance from bird colonies, swimming chicks, and resting areas, slow down in good time, and avoid steering closer just to get a better look.
 
-Avoid feeding water birds from your boat or in the harbour too, since it gets wildlife used to humans and disrupts their natural behavior. Lost fishing line, net fragments, and packaging material also pose a serious hazard to birds and fish, which can get entangled in them. After fishing or working with lines and nets, check whether any scraps remain on board or in the water, and dispose of them as regular trash on land instead of leaving them behind.
+Avoid feeding water birds from your boat or in the harbour too, since it gets wildlife used to humans and disrupts their natural behaviour. Lost fishing line, net fragments, and packaging material also pose a serious hazard to birds and fish, which can get entangled in them. After fishing or working with lines and nets, check whether any scraps remain on board or in the water, and dispose of them as regular trash on land instead of leaving them behind.
 
 ## Antifouling and Underwater Cleaning
 
@@ -77,7 +77,7 @@ Many harbours and boat ramps provide dedicated cleaning areas with collection ba
 
 ## Consequences of Violations
 
-Violations of water conservation rules, such as discharging oil or blackwater or entering a protected area without authorization, can result in fines. The exact amount and any further consequences depend on the individual case and the responsible authority. For an overview of common violations on the water, see our article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/).
+Violations of water conservation rules, such as discharging oil or blackwater or entering a protected area without authorisation, can result in fines. The exact amount and any further consequences depend on the individual case and the responsible authority. For an overview of common violations on the water, see our article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/).
 
 ## Sustainable Habits for Everyday Boating
 
@@ -92,7 +92,7 @@ None of these steps is demanding on its own, but together they make a real diffe
 
 ## Environmental Protection in the SBF Exam
 
-The theory portion of both the [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exams tests basic knowledge of water conservation. This typically includes questions on handling oil and bilge water, disposing of waste and blackwater, and behavior in nature reserves. You will find these questions with answers and explanations under the [SBF Inland questions on weather, environment and safety](/en/sbf-inland-exam-questions/weather-environment-safety/) and the [SBF Coastal questions on nature conservation and the environment](/en/sbf-coastal-exam-questions/nature-conservation-and-environment/). Compared to navigation tasks or right-of-way rules, this area is usually manageable, but it's sometimes underestimated for exactly that reason and not prepared for thoroughly enough. With the **BoatPass app**, you can practice the relevant questions from the official ELWIS question catalogue in exam mode and immediately see where any gaps remain before it counts in the real [SBF exam](/en/sbf-exam/).
+The theory portion of both the [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exams tests basic knowledge of water conservation. This typically includes questions on handling oil and bilge water, disposing of waste and blackwater, and behaviour in nature reserves. You will find these questions with answers and explanations under the [SBF Inland questions on weather, environment and safety](/en/sbf-inland-exam-questions/weather-environment-safety/) and the [SBF Coastal questions on nature conservation and the environment](/en/sbf-coastal-exam-questions/nature-conservation-and-environment/). Compared to navigation tasks or right-of-way rules, this area is usually manageable, but it's sometimes underestimated for exactly that reason and not prepared for thoroughly enough. With the **BoatPass app**, you can practice the relevant questions from the official ELWIS question catalogue in exam mode and immediately see where any gaps remain before it counts in the real [SBF exam](/en/sbf-exam/).
 
 ## Conclusion
 

@@ -56,13 +56,30 @@ export function createHeroStage(hero: HTMLElement, panel: HTMLElement) {
     done?.();
   };
 
+  /** Fotos einer Szene laden; erst danach wird übergeblendet (höchstens 800 ms warten). */
+  function prepare(key: string): Promise<void> | null {
+    const pics = sceneEls(key).filter((el) => el.tagName === 'PICTURE');
+    if (pics.every((el) => el.classList.contains('is-ready') && el.dataset.loaded)) return null;
+    pics.forEach((el) => el.classList.add('is-ready'));
+    const img = pics.find((el) => el.offsetParent !== null || getComputedStyle(el).display !== 'none')?.querySelector('img');
+    if (!img) return null;
+    img.loading = 'eager';
+    const done = () => pics.forEach((el) => (el.dataset.loaded = '1'));
+    return Promise.race([img.decode().catch(() => {}), new Promise<void>((r) => setTimeout(r, 800))]).then(done);
+  }
+
   function showScene(next: string) {
     if (next === scene) return;
-    settle();
-    const prev = scene;
     scene = next;
+    const wait = prepare(next);
+    if (wait) void wait.then(() => { if (scene === next) enter(next); });
+    else enter(next);
+  }
+
+  function enter(next: string) {
+    settle();
     const incoming = sceneEls(next);
-    const outgoing = sceneEls(prev);
+    const outgoing = Array.from(panel.querySelectorAll<HTMLElement>('.hh-photo.is-active, .hh-video.is-active')).filter((el) => el.dataset.scene !== next);
 
     if (!moving()) {
       outgoing.forEach((el) => el.classList.remove('is-active'));
@@ -97,6 +114,13 @@ export function createHeroStage(hero: HTMLElement, panel: HTMLElement) {
     if (running[0]) running[0].onfinish = done;
     else done();
   }
+
+  // Wer einen Reiter ansteuert, bekommt dessen Foto schon vor dem Klick.
+  hero.querySelectorAll<HTMLElement>('[role="tab"][data-scene]').forEach((tab) => {
+    const warm = () => { if (tab.dataset.scene && tab.dataset.scene !== scene) void prepare(tab.dataset.scene); };
+    tab.addEventListener('pointerenter', warm);
+    tab.addEventListener('focus', warm);
+  });
 
   /* ── Prüfungsfragen ── */
   let shotAnims: Animation[] = [];

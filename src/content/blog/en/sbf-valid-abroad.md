@@ -190,7 +190,7 @@ Maritime regulations change. What is accurate today may be outdated after a new 
 
 The German SBF See in card format with its ICC Coastal endorsement gives you a solid foundation for sailing across Europe. Croatia and the Netherlands formally recognise the ICC, and Italy accepts it in practice – on charter yachts in all three countries, expect to also need the SRC wherever a VHF radio is on board. Prepare your documents well in advance, double-check requirements before you travel, and then enjoy the sailing.
 
-Still working towards your SBF? The **[BoatPass app](/)** trains you with the official ELWIS question catalogue in exam mode – so you can pass the licence exam and then put it to good use on the water.
+Still working towards your SBF? The **[BoatPass app](/en/)** trains you with the official ELWIS question catalogue in exam mode – so you can pass the licence exam and then put it to good use on the water.
 
 ## Sources
 

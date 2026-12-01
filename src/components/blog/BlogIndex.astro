@@ -1,8 +1,8 @@
 ---
 // Ratgeber-Übersicht (/blog/ und /en/blog/): Kopf wie alle Seiten, Aufmacher
 // mit Bild, darunter die Liste mit Suche und Filter; der Lernpfad für
-// Einsteiger:innen steht ab 1024 px in der rechten Spalte, am Handy unter den
-// Artikeln. Beide Sprachen teilen sich diese Datei, damit sie nie auseinander-
+// Einsteiger:innen steht ab 1024 px in der rechten Spalte, am Handy als flache
+// Wischreihe über dem neuesten Artikel (Audit 2, R10). Beide Sprachen teilen sich diese Datei, damit sie nie auseinander-
 // laufen; die Seiten liefern Artikel, Kategorien und Texte.
 import type { CollectionEntry } from 'astro:content';
 import type { ImageMetadata } from 'astro';
@@ -72,12 +72,12 @@ const site = 'https://boatpass.de';
 const collectionSchema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: 'BoatPass Blog',
+  name: de ? 'BoatPass Ratgeber' : 'BoatPass guides',
   description: de
     ? 'Ratgeber, Prüfungswissen und Praxistipps rund um den Sportbootführerschein.'
     : 'Guides, exam knowledge and practical tips on the German boating licence.',
   url: `${site}${base}`,
-  inLanguage: de ? 'de-DE' : 'en-US',
+  inLanguage: de ? 'de-DE' : 'en-GB',
   isPartOf: { '@type': 'WebSite', name: 'BoatPass', url: site },
   author: { '@type': 'Person', name: author, url: `${site}${about}` },
   mainEntity: {
@@ -90,8 +90,8 @@ const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: de ? 'Startseite' : 'Home', item: site + home },
-    { '@type': 'ListItem', position: 2, name: 'Blog', item: `${site}${base}` },
+    { '@type': 'ListItem', position: 1, name: de ? 'Start' : 'Home', item: site + home },
+    { '@type': 'ListItem', position: 2, name: de ? 'Ratgeber' : 'Guides', item: `${site}${base}` },
   ],
 };
 ---
@@ -104,8 +104,31 @@ const breadcrumbSchema = {
   <PageHead lang={lang} eyebrow={t.crumb} lede={t.lede}>{t.h1}</PageHead>
 
   <div class="h-container blog-page">
+    <aside class="blog-side">
+      {journey.length > 0 && (
+        <section class="pg-aside-card blog-start" aria-labelledby="start-title">
+          <h2 class="pg-aside-title" id="start-title">{t.way}</h2>
+          <ol class="start-list">
+            {journey.map((j, i) => (
+              <li class="start-step">
+                <span class="start-num" aria-hidden="true">{i + 1}</span>
+                <span class="start-body">
+                  <span class="start-label">{j.label}</span>
+                  <a href={url(j.post)} class="start-link">{j.post.data.title}</a>
+                </span>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+      <a href={about} rel="author" class="blog-byline">
+        <img src="/marius.webp" alt="" width="40" height="40" loading="lazy" decoding="async" />
+        <span>{t.byline[0]} <strong>{author}</strong>, {t.byline[1]}</span>
+      </a>
+    </aside>
+
     <div class="blog-main">
-      <article class="blog-lead">
+      <article class:list={['blog-lead', !leadSrc && 'blog-lead--plain']}>
         {leadSrc && <img src={leadSrc} alt="" width="840" height="472" loading="eager" decoding="async" fetchpriority="high" />}
         <div>
           <p class="blog-lead-meta"><strong>{t.newest}</strong><time datetime={lead.data.date.toISOString().slice(0, 10)}>{leadDate}</time><span>{lead.data.readingTime} {t.min}</span></p>
@@ -155,29 +178,6 @@ const breadcrumbSchema = {
       </section>
     </div>
 
-    <aside class="blog-side">
-      {journey.length > 0 && (
-        <section class="pg-aside-card" aria-labelledby="start-title">
-          <h2 class="pg-aside-title" id="start-title">{t.way}</h2>
-          <ol class="start-list">
-            {journey.map((j, i) => (
-              <li class="start-step">
-                <span class="start-num" aria-hidden="true">{i + 1}</span>
-                <span class="start-body">
-                  <span class="start-label">{j.label}</span>
-                  <a href={url(j.post)} class="start-link">{j.post.data.title}</a>
-                </span>
-              </li>
-            ))}
-          </ol>
-        </section>
-      )}
-      <a href={about} rel="author" class="blog-byline">
-        <img src="/marius.webp" alt="" width="40" height="40" loading="lazy" decoding="async" />
-        <span>{t.byline[0]} <strong>{author}</strong>, {t.byline[1]}</span>
-      </a>
-    </aside>
-
     <section class="pg-cta blog-cta">
       <div class="pg-cta-text">
         <h2 class="pg-h2">{t.ctaTitle}</h2>
@@ -193,7 +193,8 @@ const breadcrumbSchema = {
   .blog-main { min-width: 0; }
   @media (min-width: 1024px) {
     .blog-page { grid-template-columns: minmax(0, 1fr) 320px; align-items: start; }
-    .blog-side { position: sticky; top: 96px; }
+    .blog-side { grid-column: 2; grid-row: 1; position: sticky; top: 96px; }
+    .blog-main { grid-column: 1; grid-row: 1; }
     .blog-cta { grid-column: 1 / -1; }
   }
 
@@ -221,7 +222,7 @@ const breadcrumbSchema = {
   .blog-lead-title a:focus-visible::after { outline: 3px solid var(--h-blue); outline-offset: 4px; }
   .blog-lead-desc { margin: 0; font-size: var(--h-t4); line-height: 1.55; color: var(--h-text); }
   @media (min-width: 760px) {
-    .blog-lead { grid-template-columns: minmax(0, 360px) minmax(0, 1fr); }
+    .blog-lead:not(.blog-lead--plain) { grid-template-columns: minmax(0, 360px) minmax(0, 1fr); }
     .blog-lead img { height: 240px; }
   }
 
@@ -291,12 +292,25 @@ const breadcrumbSchema = {
   .start-num { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--h-blue-wash); font: 700 var(--h-t2)/1 var(--h-sans); color: var(--h-blue-ink); }
   .start-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
   .start-label { font: 500 var(--h-t2)/1.4 var(--h-sans); color: var(--h-muted); }
+  .start-label, .start-link { overflow-wrap: anywhere; }
   .start-link { font: 650 var(--h-t3)/1.35 var(--h-sans); color: var(--h-ink); text-decoration: none; }
   .start-link::after { content: ''; position: absolute; inset: 0; border-radius: var(--h-r-sm); }
   .start-step:hover .start-link { text-decoration: underline; text-underline-offset: 3px; }
   .start-link:focus-visible { outline: none; }
   .start-link:focus-visible::after { outline: 3px solid var(--h-blue); outline-offset: 2px; }
 
+  @media (max-width: 1023.98px) {
+    .blog-page { row-gap: 32px; }
+    .blog-side { display: contents; }
+    .blog-start { min-width: 0; padding: 0; border: 0; background: none; box-shadow: none; }
+    .blog-start .pg-aside-title { margin-bottom: 10px; }
+    .start-list { display: flex; gap: 10px; margin-inline: calc(-1 * var(--h-gutter)); padding: 4px var(--h-gutter); overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: var(--h-gutter); scrollbar-width: none; }
+    .start-list::-webkit-scrollbar { display: none; }
+    .start-step { flex: none; width: 272px; padding: 14px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); scroll-snap-align: start; }
+    .start-step:last-child { padding-bottom: 14px; }
+    .blog-byline { order: 1; margin-top: 0; }
+    .blog-cta { order: 2; }
+  }
   .blog-byline { display: flex; align-items: center; gap: 12px; min-height: 44px; margin-top: 20px; padding-inline: 4px; font-size: var(--h-t2); line-height: 1.45; color: var(--h-muted); text-decoration: none; }
   .blog-byline img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; flex: none; }
   .blog-byline strong { color: var(--h-ink); font-weight: 650; }
@@ -305,6 +319,7 @@ const breadcrumbSchema = {
 </style>
 
 <script>
+  import { matches as hit } from '../../scripts/search-text';
   /* Suche, Kategorie-Filter und „Mehr laden".
      - Gefiltert wird immer über ALLE Zeilen, nicht nur über die sichtbare Tranche.
      - Ohne Suche und Filter fehlt die erste Zeile: Sie steht als Aufmacher darüber.
@@ -336,8 +351,7 @@ const breadcrumbSchema = {
       const matches = rows.filter(row => {
         if (plain && row === lead) return false;
         const tags = (row.dataset.tags || '').split(',');
-        const text = row.dataset.search || '';
-        return (activeCat === 'all' || tags.includes(activeCat)) && (query === '' || text.includes(query));
+        return (activeCat === 'all' || tags.includes(activeCat)) && hit(row.dataset.search || '', query);
       });
       const limit = expanded || query !== '' ? Infinity : BATCH;
       const matchSet = new Set(matches);
@@ -389,7 +403,7 @@ const breadcrumbSchema = {
     });
 
     searchInput?.addEventListener('input', () => {
-      query = searchInput.value.trim().toLowerCase();
+      query = searchInput.value.trim();
       apply();
     });
 

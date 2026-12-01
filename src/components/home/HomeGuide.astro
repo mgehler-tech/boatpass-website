@@ -25,7 +25,9 @@ const postHref = (id: string) => {
   const slug = id.replace(`${lang}/`, '');
   return lang === 'de' ? `/blog/${slug}/` : `/en/blog/${slug}/`;
 };
-const postDate = (d: Date) => d.toISOString().slice(0, 10).split('-').reverse().join('.');
+const postDate = (d: Date) => lang === 'de'
+  ? d.toISOString().slice(0, 10).split('-').reverse().join('.')
+  : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 ---
 
 <section id="ratgeber" class="hg h-section" aria-labelledby="hg-title">

@@ -23,7 +23,7 @@ const breadcrumbSchema = {
 const faqs = [
   {
     q: 'What does the German boating licence cost in total?',
-    a: 'With a complete course (theory + practice) you should budget around €500–650 per licence in 2026, depending on provider and region. Online courses including practical training start at about €340–400. Anyone who learns the theory independently with an app and only books the practical lessons externally saves the expensive course fee and gets through much cheaper.',
+    a: 'With a complete course (theory + practice) you should budget around €500–650 per licence in total in 2026, exam included, depending on provider and region. Online courses including practical training start at about €340–400. Anyone who learns the theory independently with an app and only books the practical lessons externally saves the expensive course fee and gets through much cheaper.',
   },
   {
     q: 'How high are the pure exam fees?',
@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     q: 'Is the combined Inland + Coastal exam cheaper?',
-    a: 'Yes. Anyone who takes the SBF Inland and SBF Coastal together pays less for the combined exam than for both individual exams. You also save on study material with the complete package of both catalogues.',
+    a: 'Yes. Anyone who takes the SBF Inland and SBF Coastal together pays less for the combined exam than for both individual exams. You also save on study material with the “Inland + Coastal” bundle.',
   },
 ];
 
@@ -81,7 +81,7 @@ const faqSchema = {
         { k: 'Exam fee Inland', v: '€130.78' },
         { k: 'Exam fee Coastal', v: '€148.38' },
         { k: 'Combined exam', v: '€178.61' },
-        { k: 'Preparation course', v: 'approx. €340–400 upwards' },
+        { k: 'Total with a course', v: 'around €500–650, exam included' },
         { k: 'Theory with BoatPass', v: 'from €9.99' },
       ]}
     />
@@ -93,7 +93,7 @@ const faqSchema = {
         The total cost of the <strong>German boating licence</strong> depends above all on whether you attend a preparation course or learn the theory independently. Only the <strong>official exam fees</strong> are fixed (€130.78 Inland, €148.38 Coastal) – everything else you can influence.
       </p>
       <p class="pg-p">
-        With a complete course you'll be at around <strong>€500–650</strong> per licence in 2026. Anyone who learns the theory themselves and only practices the practical part externally gets through much cheaper with <strong>exam fee + app from approx. €141</strong> plus practice costs.
+        With a complete course you'll be at around <strong>€500–650 in total</strong> per licence in 2026, exam included. Anyone who learns the theory themselves and only practices the practical part externally gets through much cheaper with <strong>exam fee + app from approx. €141</strong> plus practice costs.
       </p>
       <CostBars lang="en" />
     </section>
@@ -107,7 +107,7 @@ const faqSchema = {
           { label: 'Exam fee Inland (theory + practice)', cells: ['€130.78', 'Yes'] },
           { label: 'Exam fee Coastal (theory + practice)', cells: ['€148.38', 'Yes'] },
           { label: 'Combined exam Inland + Coastal', cells: ['€178.61 (instead of €279.16)', 'Yes'] },
-          { label: 'Preparation course (online/driving school)', cells: ['approx. €340–400 upwards', 'Optional'] },
+          { label: 'Preparation course (online/driving school)', cells: ['from approx. €340–400, without the exam', 'Optional'] },
           { label: 'Learning app / question catalogue (BoatPass)', cells: [`€9.99 per catalogue · ${priceText('bundleSbf', 'en')} package`, 'Optional'] },
           { label: 'Practical lessons', cells: ['variable (depending on provider)', 'Recommended'] },
           { label: 'Incidentals (passport photo, registration)', cells: ['low', 'Yes'] },
@@ -136,7 +136,7 @@ const faqSchema = {
         </div>
       </div>
       <p class="pg-p">
-        If you want to navigate both areas anyway, the <strong>combined exam</strong> is clearly the most economical: you save both on the exam fee and on the study material (complete package instead of two separate purchases).
+        If you want to navigate both areas anyway, the <strong>combined exam</strong> is clearly the most economical: you save both on the exam fee and on the study material (“Inland + Coastal” bundle instead of two separate purchases).
       </p>
     </section>
 

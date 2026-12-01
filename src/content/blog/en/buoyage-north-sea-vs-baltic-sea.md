@@ -20,11 +20,17 @@ faq:
     answer: "The buoyage and buoy numbering follow a fixed direction from the North Sea side at Brunsbüttel to the Baltic side at Kiel. If you sail from Kiel toward Brunsbüttel, you're moving against that direction, so the red buoys are on your right and the green ones on your left."
 ---
 
-Red to port, green to starboard, coming in from seaward: most SBF See candidates pick up this basic rule of the lateral system quickly. But what does "from seaward" actually mean when a channel connects two different sea areas, or when there are no tides to orient yourself by at all? This is exactly where the North Sea and the Baltic Sea differ noticeably, and it's a favorite topic in the exam. This article explains how the direction of buoyage is actually determined and why you should check the chart more often in the Baltic than in the North Sea.
+Red to port, green to starboard, coming in from seaward: most SBF See candidates pick up this basic rule of the lateral system quickly. But what does "from seaward" actually mean when a channel connects two different sea areas, or when there are no tides to orient yourself by at all? This is exactly where the North Sea and the Baltic Sea differ noticeably, and it's a favourite topic in the exam. This article explains how the direction of buoyage is actually determined and why you should check the chart more often in the Baltic than in the North Sea.
 
 ## The Basic Rule: Buoyage "from Seaward"
 
-In the [lateral system of sea marks](/en/blog/sea-marks-lateral-system-explained/), Germany, as part of IALA Region A, follows a simple color code: port-hand marks are red, starboard-hand marks are green. Which side counts as port and which as starboard depends on an assumed direction of travel, the so-called **direction of buoyage**. The basic rule here is the direction "from seaward" or upstream, meaning the direction a vessel takes when entering a harbour, river mouth, or cruising area from the open sea.
+![Pole with a broom, bristles pointing up, next to it a tree](../../../assets/catalog/see/192.webp)
+*Port side of the fairway. [Official question 192](/en/sbf-coastal-exam-questions/fairways-and-navigation-marks/#question-192)*
+
+![Pole with a broom, bristles pointing down](../../../assets/catalog/see/191.webp)
+*Starboard side of the fairway. [Official question 191](/en/sbf-coastal-exam-questions/fairways-and-navigation-marks/#question-191)*
+
+In the [lateral system of sea marks](/en/blog/sea-marks-lateral-system-explained/), Germany, as part of IALA Region A, follows a simple colour code: port-hand marks are red, starboard-hand marks are green. Which side counts as port and which as starboard depends on an assumed direction of travel, the so-called **direction of buoyage**. The basic rule here is the direction "from seaward" or upstream, meaning the direction a vessel takes when entering a harbour, river mouth, or cruising area from the open sea.
 
 Buoys also carry numbers for orientation: starboard-hand marks get odd numbers, port-hand marks get even numbers, and the numbering increases in the direction of buoyage. Comparing the current buoy number with the previous one tells you which way the buoyage runs, even without reading your direction of travel off the chart.
 
@@ -66,7 +72,7 @@ Beyond canals, ambiguous situations on the Baltic also show up in larger bays, s
 
 As significant as the difference in buoyage direction is, almost everything else about the system is identical along both German coasts:
 
-- **Colors and shapes** of lateral marks are the same everywhere: red with a blunt shape on the port side, green with a pointed shape on the starboard side of the direction of buoyage.
+- **Colours and shapes** of lateral marks are the same everywhere: red with a blunt shape on the port side, green with a pointed shape on the starboard side of the direction of buoyage.
 - The **cardinal system**, with its black-and-yellow marks and characteristic cone topmarks, works identically in the North Sea and the Baltic, independent of the direction of buoyage, since cardinal marks always refer to compass direction.
 - **Special marks, safe water marks, and isolated danger marks** are likewise regulated consistently; more on this in the article on the [sea-mark system](/en/blog/sea-marks-lateral-system-explained/).
 - **Buoy numbering** increases in both sea areas in the direction of the respective defined buoyage, odd numbers to starboard, even numbers to port.
@@ -74,6 +80,9 @@ As significant as the difference in buoyage direction is, almost everything else
 The difference, then, isn't in the system itself, but purely in how easily you can work out the direction the system refers to from your surroundings.
 
 ## Common Exam Pitfalls
+
+![Light buoy green with a red band, topmark green cone point up](../../../assets/catalog/see/195.webp)
+*Junction: starboard side of the main fairway, port side of the branching fairway. [Official question 195](/en/sbf-coastal-exam-questions/fairways-and-navigation-marks/#question-195)*
 
 In the SBF See theory exam, the direction of buoyage is often tested using chart excerpts where you have to work out for yourself whether a buoy lies to port or starboard. Common pitfalls include:
 
@@ -86,7 +95,7 @@ Once you've internalized that the direction of buoyage doesn't always match your
 
 ## Conclusion
 
-The lateral system itself is identical in the North Sea and the Baltic; colors, shapes, and topmarks don't differ. The decisive difference lies in the direction of buoyage: in the tidal North Sea, the "from seaward" direction usually emerges naturally from the tidal flow, while in the nearly tideless Baltic, that natural orientation is missing in many places, which is why the authorities fix the direction there and mark it on the chart with a dedicated arrow symbol. Once you've internalized that, you'll read chart excerpts more confidently in the exam, and you'll be less surprised in real channels when port and starboard suddenly sit differently than expected. In the BoatPass app, you can train exactly these kinds of buoyage chart questions with the official ELWIS question catalogue, separated by [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/).
+The lateral system itself is identical in the North Sea and the Baltic; colours, shapes, and topmarks don't differ. The decisive difference lies in the direction of buoyage: in the tidal North Sea, the "from seaward" direction usually emerges naturally from the tidal flow, while in the nearly tideless Baltic, that natural orientation is missing in many places, which is why the authorities fix the direction there and mark it on the chart with a dedicated arrow symbol. Once you've internalized that, you'll read chart excerpts more confidently in the exam, and you'll be less surprised in real channels when port and starboard suddenly sit differently than expected. In the BoatPass app, you can train exactly these kinds of buoyage chart questions with the official ELWIS question catalogue, separated by [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/).
 
 ## Sources
 

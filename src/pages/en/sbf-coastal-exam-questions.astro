@@ -5,6 +5,7 @@ import PageLayout from '../../components/page/PageLayout.astro';
 import PageStage from '../../components/page/PageStage.astro';
 import PageFacts from '../../components/page/PageFacts.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
+import { practiceUrl } from '../../data/catalog';
 import CatalogHubTopics from '../../components/catalog/CatalogHubTopics.astro';
 import Icon from '../../components/Icon.astro';
 import type { IconName } from '../../icons';
@@ -28,7 +29,7 @@ const faqs = [
   },
   {
     q: 'How does the navigation task work?',
-    a: 'In the navigation task you work with a nautical chart: reading and converting courses, plotting bearings and determining positions. Of the 9 questions you have to answer at least 7 correctly. Exactly this part is practiced in the BoatPass app with a real navigation section.',
+    a: 'In the navigation task you work with a nautical chart: reading and converting courses, plotting bearings and determining positions. Of the 9 questions you have to answer at least 7 correctly. Exactly this part is practised in the BoatPass app with a real navigation section.',
   },
   {
     q: 'Where do I find the official SBF Coastal exam questions?',
@@ -66,10 +67,14 @@ const faqSchema = {
     lang="en"
     eyebrow="SBF Coastal Exam Questions"
     lede="The complete official ELWIS coastal catalogue – plus the navigation task with a real navigation section. Practice all 39 exam questions under real conditions."
-    cta
+    stageFrom="desktop"
   >
-    SBF Coastal questions –<br />practice including navigation
-    <PageStage slot="media" lang="en" photo="see" screen="see" />
+    SBF Coastal questions,<br />with navigation
+    <Fragment slot="actions">
+      <a class="h-btn h-btn--plain" href="#topics">Practise questions<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a class="h-btn2" href={practiceUrl('see', 'en')}>Start practice test</a>
+    </Fragment>
+    <PageStage slot="media" lang="en" photo="see" screen="see" eager={false} />
   </PageHead>
 
   <PageLayout>
@@ -86,6 +91,9 @@ const faqSchema = {
         { k: 'Navigation task', v: '9 questions, at least 7 correct' },
       ]}
     />
+
+    <!-- Üben zuerst: alle Themen und der Fragebogen direkt unter dem Kopf -->
+    <CatalogHubTopics lang="en" catalog="see" />
 
     <!-- Answer snippet: short, quotable direct answer for search engines & AI -->
     <section class="pg-section">
@@ -111,8 +119,6 @@ const faqSchema = {
       </p>
     </section>
 
-    <!-- Alle Fragen nach Themen (Prüfungsfragen-Hubs) -->
-    <CatalogHubTopics lang="en" catalog="see" />
 
     <!-- Exam structure -->
     <section class="pg-section">

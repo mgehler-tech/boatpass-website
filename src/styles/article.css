@@ -67,3 +67,17 @@
 .ar-limit li.is-max::before { background: var(--h-port); }
 .ar-limit strong { font-size: var(--h-t5); }
 .ar-limit figcaption { text-align: left; }
+
+/* ── Amtliche Zeichnungen im Text (Audit 3, D3) ─────────────────────── */
+.ar-sign { display: grid; gap: 10px; margin: 20px 0 24px; padding: 18px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: #fff; }
+.article-body .ar-sign img { display: block; width: auto; max-width: 100%; max-height: 190px; margin-inline: auto; border-radius: 0; object-fit: contain; }
+.ar-sign figcaption { font-size: var(--h-t3); line-height: 1.5; color: #0B1530; text-align: center; }
+.article-body .ar-sign figcaption a { display: inline-block; color: #2449D8; white-space: nowrap; }
+@media (min-width: 640px) {
+  .ar-sign { grid-template-columns: 260px minmax(0, 1fr); gap: 24px; align-items: center; }
+  .ar-sign figcaption { text-align: left; }
+}
+/* Dunkel: gedeckter Grund statt weißer Fläche (Audit 2, R18). Multiplizieren
+   färbt das Weiß der Zeichnungen mit. */
+html.dark :is(.ar-sign, .ar-knot figure) { background: #DDE4F0; }
+html.dark :is(.ar-sign, .ar-knot figure) img { mix-blend-mode: multiply; }

@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "wellen-sog-haftung"
 faq:
   - question: "Am I responsible for damage caused by my wake?"
-    answer: "Yes. As the party that caused it, you are generally liable for damage your wake or suction causes to other boats, docks, or installations. In addition, breaching the duty to avoid wake can be treated as a regulatory offense and fined."
+    answer: "Yes. As the party that caused it, you are generally liable for damage your wake or suction causes to other boats, docks, or installations. In addition, breaching the duty to avoid wake can be treated as a regulatory offence and fined."
   - question: "What do the German inland rules say about wake?"
     answer: "Under § 6.20 of the German inland waterways regulations (BinSchStrO), a vessel must set its speed so that wake or suction capable of causing damage is avoided. Speed must be reduced in good time, for example before harbour entrances or near moored vessels."
   - question: "What is the difference between wake and suction?"
@@ -26,7 +26,7 @@ Many boaters underestimate their own bow and stern wave. What looks harmless fro
 
 Every moving boat displaces water and produces two effects. The **wake** (or wash) is the visible bow and stern wave that spreads out to the sides. The **suction** is the less visible pulling effect that arises when the water alongside and behind the boat is set in motion. Both can cause considerable damage:
 
-- **Moored boats** slam against docks, pilings, or neighboring boats; fenders and lines are overloaded.
+- **Moored boats** slam against docks, pilings, or neighbouring boats; fenders and lines are overloaded.
 - **Docks, landing stages, and shore reinforcements** suffer from repeated wake; on natural banks it accelerates **erosion**.
 - **Small craft** such as canoes, rowing boats, SUP boards, or small sailing dinghies can capsize or swamp.
 - **Swimmers** are endangered, especially near the shore.
@@ -62,9 +62,9 @@ On coastal waterways there is often no fixed speed limit as on many inland water
 
 ## Who Is Liable for Wake Damage?
 
-In the event of damage, the party that caused it pays. Whoever causes damage through their wake or suction is generally liable for it under **civil law**, meaning they have to pay for the damage caused. This can apply to the neighboring boat slammed against the dock as much as to damaged installations or the consequences of a capsized small craft.
+In the event of damage, the party that caused it pays. Whoever causes damage through their wake or suction is generally liable for it under **civil law**, meaning they have to pay for the damage caused. This can apply to the neighbouring boat slammed against the dock as much as to damaged installations or the consequences of a capsized small craft.
 
-On top of that comes the **public-law side**: breaching the duty to avoid wake can be treated as a **regulatory offense** and fined. The two can coincide, the fine for the rule breach and civil liability for the damage. A suitable boat liability insurance policy usually covers such damage, which is why it makes sense for recreational boaters. For which other offenses on the water can get expensive, see the article on [fines and offenses on the water](/en/blog/fines-violations-on-the-water/).
+On top of that comes the **public-law side**: breaching the duty to avoid wake can be treated as a **regulatory offence** and fined. The two can coincide, the fine for the rule breach and civil liability for the damage. A suitable boat liability insurance policy usually covers such damage, which is why it makes sense for recreational boaters. For which other offences on the water can get expensive, see the article on [fines and offences on the water](/en/blog/fines-violations-on-the-water/).
 
 A practical point: in a dispute, what matters is whether the wake was **avoidable**. So it pays to boat in an anticipatory and demonstrably considerate way, especially in critical areas such as harbours and berths.
 
@@ -89,6 +89,6 @@ The **BoatPass app** helps you learn the traffic rules on the water reliably, fr
 ## Sources
 
 - [German Inland Waterways Regulations (BinSchStrO), § 6.20](https://www.gesetze-im-internet.de/binschstro_2012/__6_20.html) – duty to avoid wake and suction, including the listed situations
-- [Ordinance introducing the BinSchStrO, § 13](https://www.gesetze-im-internet.de/binschstrev_2012/__13.html) – breach of § 6.20 as a regulatory offense
+- [Ordinance introducing the BinSchStrO, § 13](https://www.gesetze-im-internet.de/binschstrev_2012/__13.html) – breach of § 6.20 as a regulatory offence
 - [Inland Navigation Act (BinSchG), § 92](https://www.gesetze-im-internet.de/binschprg/__92.html) and [German Civil Code (BGB), § 823](https://www.gesetze-im-internet.de/bgb/__823.html) – civil liability, including damage caused by a manoeuvre without a collision
 - [German Sea Waterways Regulations (SeeSchStrO), § 26](https://www.gesetze-im-internet.de/seeschstro_1971/__26.html) – safe speed under COLREGs Rule 6 and avoiding suction and wake at sea

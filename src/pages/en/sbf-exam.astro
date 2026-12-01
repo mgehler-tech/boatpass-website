@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
+import PageToc from '../../components/page/PageToc.astro';
 import PageStage from '../../components/page/PageStage.astro';
 import PageFacts from '../../components/page/PageFacts.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
@@ -25,7 +26,7 @@ const faqs = [
   },
   {
     q: 'Do I have to do theory and practice on the same day?',
-    a: 'That depends on the exam center. Theory and practice often take place on the same date, but they are separate exam parts. Both have to be passed in order to receive the licence.',
+    a: 'That depends on the exam centre. Theory and practice often take place on the same date, but they are separate exam parts. Both have to be passed in order to receive the licence.',
   },
   {
     q: 'What happens if I fail?',
@@ -115,6 +116,7 @@ const howToSchema = {
         { k: 'Registration', v: 'Exam board (DMYV/DSV)' },
       ]}
     />
+    <PageToc slot="aside" lang="en" />
 
     <!-- Scope note -->
     <div class="pg-card pg-card--soft pg-card--note">
@@ -131,7 +133,7 @@ const howToSchema = {
     <section class="pg-section">
       <h2 class="pg-h2">Theory and practice – two exam parts</h2>
       <p class="pg-p">
-        The <strong>boating licence exam</strong> consists of two separate parts: a <strong>theory exam</strong> (multiple-choice paper) and a <strong>practical exam</strong> on the water. You have to pass both to receive the licence. The exam is administered by a recognized examination board of the DMYV or DSV.
+        The <strong>boating licence exam</strong> consists of two separate parts: a <strong>theory exam</strong> (multiple-choice paper) and a <strong>practical exam</strong> on the water. You have to pass both to receive the licence. The exam is administered by a recognised examination board of the DMYV or DSV.
       </p>
       <p class="pg-p">
         A preparation course is <strong>not required</strong> – you can learn the theory independently with the official question catalogue.
@@ -166,7 +168,7 @@ const howToSchema = {
         {[
           { icon: 'lifebuoy', title: 'Manoeuvres', desc: 'Coming alongside and casting off, turning, stopping and the important man-overboard manoeuvre.', href: '/en/blog/docking-undocking-harbor-maneuvers/' },
           { icon: 'knot', title: 'Knots', desc: 'Applying the exam-relevant knots confidently and quickly (e.g. bowline, clove hitch, securing a cleat).', href: '/en/blog/most-important-knots-sbf/' },
-          { icon: 'compass', title: 'Boat handling & safety', desc: 'Correct behavior on board, give-way rules and safe steering in the area.', href: '/en/blog/right-of-way-collision-rules/' },
+          { icon: 'compass', title: 'Boat handling & safety', desc: 'Correct behaviour on board, give-way rules and safe steering in the area.', href: '/en/blog/right-of-way-collision-rules/' },
         ].map(f => (
           <div class="pg-row">
             <span class="pg-row-icon">
@@ -204,7 +206,7 @@ const howToSchema = {
         </div>
       </div>
       <p class="pg-note pg-note--after">
-        For a step-by-step walkthrough of registering with the DSV and DMYV, see our <a href="/en/blog/how-to-register-sbf-exam/" class="pg-inline-link">SBF exam registration guide</a>.
+        For a step-by-step walkthrough of registering with the DSV and DMYV, see the <a href="/en/blog/how-to-register-sbf-exam/" class="pg-inline-link">SBF exam registration guide</a>.
       </p>
       <p class="pg-note pg-note--sm">
         Sources: <a href="https://www.gesetze-im-internet.de/spfv/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Sportbootführerscheinverordnung (SpFV)</a>, <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – recreational boat licences</a>, exam portals of the <a href="https://www.sportbootfuehrerscheine.org/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">DSV</a> and <a href="https://www.dmyv.de/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">DMYV</a>. As of October 2026.
@@ -276,7 +278,7 @@ const howToSchema = {
         <li><a href="/en/sbf-inland-exam-questions/">Practice SBF Inland exam questions<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-coastal-exam-questions/">Practice SBF Coastal exam questions<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-costs/">What does the boating licence cost?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/man-overboard-maneuver/">Man-overboard maneuver: how to nail it in the practical exam<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/blog/man-overboard-maneuver/">Man-overboard manoeuvre: how to nail it in the practical exam<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/docking-undocking-harbor-maneuvers/">Docking and undocking: harbour manoeuvres for the practical exam<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/failed-sbf-inland-exam-what-to-do-next/">Failed the SBF Inland exam? What to do next<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>

@@ -16,8 +16,8 @@ faq:
     answer: "You should pay out significantly more chain or rode than the water depth alone suggests, so the angle of pull on the anchor stays flat enough for it to dig in securely. The right amount depends on water depth, seabed type, wind, and the length of your ground tackle, when in doubt, pay out more rather than less."
   - question: "What is the most common anchoring mistake?"
     answer: "The most common cause of a dragging anchor is not paying out enough chain or rode, which keeps the angle of pull too steep so the anchor never digs in properly. Ignoring the seabed type or underestimating the swinging circle also frequently causes problems."
-  - question: "How do you recognize a boat at anchor at night?"
-    answer: "A boat at anchor shows a white all-round light, the anchor light, instead of its usual running lights. Larger vessels of 50 meters or more carry two such lights, one forward and one aft."
+  - question: "How do you recognise a boat at anchor at night?"
+    answer: "A boat at anchor shows a white all-round light, the anchor light, instead of its usual running lights. Larger vessels of 50 metres or more carry two such lights, one forward and one aft."
 howTo:
   name: "The Anchoring Manoeuvre Step by Step"
   description: "How to anchor your boat safely: choosing the spot, approaching correctly, lowering the anchor, and checking the hold."
@@ -36,7 +36,7 @@ howTo:
       text: "Take bearings on two fixed landmarks or watch your position on GPS to confirm the boat is holding station rather than continuing to drift."
 ---
 
-Anchoring looks simple at first glance, but in practice it often goes wrong: the anchor doesn't hold, the boat suddenly swings across a neighboring boat overnight, or the chain rattles out far too short. Safe anchoring is really a matter of **preparation and paying out the right amount of chain or rode**. This article explains the common anchor types, how an anchoring manoeuvre works, and which mistakes to avoid, so your next night at anchor is relaxed instead of restless.
+Anchoring looks simple at first glance, but in practice it often goes wrong: the anchor doesn't hold, the boat suddenly swings across a neighbouring boat overnight, or the chain rattles out far too short. Safe anchoring is really a matter of **preparation and paying out the right amount of chain or rode**. This article explains the common anchor types, how an anchoring manoeuvre works, and which mistakes to avoid, so your next night at anchor is relaxed instead of restless.
 
 ## Why anchoring is one of the key basic skills
 
@@ -58,7 +58,7 @@ The anchor itself is only half the story, what it's attached to matters just as 
 
 - **Chain:** Thanks to its weight, chain lies flat on the seabed and keeps the pull on the anchor as horizontal as possible instead of steep, which is important for the anchor to dig in properly. Chain is also robust against abrasion on the bottom.
 - **Rode (rope):** Easier to handle and stow than chain, but it stretches under load and doesn't lie flat on the bottom on its own.
-- **Combination:** Many recreational boats run a short length of chain directly at the anchor (often a few meters), followed by an anchor rode. This combines the chain's weight near the seabed with the rode's lower weight and easier handling.
+- **Combination:** Many recreational boats run a short length of chain directly at the anchor (often a few metres), followed by an anchor rode. This combines the chain's weight near the seabed with the rode's lower weight and easier handling.
 
 Either way, the **right amount** of chain or rode paid out, known as scope, is essential for a secure hold.
 
@@ -87,36 +87,39 @@ Retrieving the anchor also follows a clear sequence:
 
 ## Anchor light: showing up at night
 
-A boat at anchor must be visible at night. For that it shows a **white all-round light**, the anchor light, instead of its usual running lights. Exactly how lights work at anchor and underway, and how to recognize other vessel types at night, is covered in detail in the article [Navigation Lights Explained](/en/blog/navigation-lights-explained/). You can practice the light patterns for vessels at anchor and other craft at sea with the [SBF Coastal exam questions on lights and shapes](/en/sbf-coastal-exam-questions/lights-and-shapes/).
+A boat at anchor must be visible at night. For that it shows a **white all-round light**, the anchor light, instead of its usual running lights. Exactly how lights work at anchor and underway, and how to recognise other vessel types at night, is covered in detail in the article [Navigation Lights Explained](/en/blog/navigation-lights-explained/). You can practice the light patterns for vessels at anchor and other craft at sea with the [SBF Coastal exam questions on lights and shapes](/en/sbf-coastal-exam-questions/lights-and-shapes/).
 
 ## Anchorage etiquette: consideration for others
+
+![Red-bordered board with an upside-down anchor, crossed out in red](../../../assets/catalog/binnen/22.webp)
+*No anchoring for any vessel. [Official question 22](/en/sbf-basic-questions/#question-22)*
 
 Popular bays often have several boats anchored at the same time, which calls for a few extra considerations:
 
 - **Keep enough distance from boats already at anchor:** anchoring too close to a boat that's already there risks both swinging circles overlapping, bringing the boats together as wind or current shifts.
-- **Watch how your neighbors are lying:** boats with different amounts of chain or rode paid out swing at different speeds and radii, worth assessing before you pick your own spot.
+- **Watch how your neighbours are lying:** boats with different amounts of chain or rode paid out swing at different speeds and radii, worth assessing before you pick your own spot.
 - **Be considerate when arriving later:** if you arrive in an already occupied bay, position yourself so you don't crowd the swinging circle of boats that got there first.
 
 ## Common anchoring mistakes
 
 - **Not enough chain or rode paid out:** the most common reason for a dragging anchor, because the angle of pull stays too steep and the anchor never digs in properly.
 - **Ignoring the seabed type:** choosing an anchorage without considering the bottom composition risks the chosen anchor type simply not holding in that particular ground.
-- **Underestimating the swinging circle:** the boat swings around the anchor as wind and current shift, and if the distance to neighboring boats or shoals isn't factored in, collisions or grounding can result.
+- **Underestimating the swinging circle:** the boat swings around the anchor as wind and current shift, and if the distance to neighbouring boats or shoals isn't factored in, collisions or grounding can result.
 - **Throwing the anchor instead of lowering it:** an anchor tossed overboard while still under way can foul in its own chain or land awkwardly on the bottom instead of laying out cleanly.
 - **Not checking the hold:** if you don't confirm the anchor is actually holding after anchoring, you often notice it's dragging only once it's too late.
 - **Not accounting for a change in weather:** freshening wind or a shift in wind direction overnight changes the forces at the anchorage, checking the weather forecast beforehand is part of careful preparation.
 
 ## Anchoring as part of your SBF preparation
 
-Anchoring isn't one of the classic mandatory manoeuvres in the practical part of the [boating licence](/en/licenses/) exam, as described in the overview [SBF Exam: How It Works](/en/sbf-exam/), but it's still solid baseline knowledge for [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) boaters alike and shows up in the theory portion through questions on sea marks, navigation lights, and behavior at anchor. Once you've internalized the relationships between seabed type, angle of pull, and swinging circle, you'll be noticeably more relaxed in everyday boating, whether it's a lunch stop in a bay or waiting in front of a lock. The question of how to tell whether your anchor is holding is one of the [SBF basic questions for Inland and Coastal](/en/sbf-basic-questions/), complete with answer and explanation.
+Anchoring isn't one of the classic mandatory manoeuvres in the practical part of the [boating licence](/en/licenses/) exam, as described in the overview [SBF Exam: How It Works](/en/sbf-exam/), but it's still solid baseline knowledge for [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) boaters alike and shows up in the theory portion through questions on sea marks, navigation lights, and behaviour at anchor. Once you've internalized the relationships between seabed type, angle of pull, and swinging circle, you'll be noticeably more relaxed in everyday boating, whether it's a lunch stop in a bay or waiting in front of a lock. The question of how to tell whether your anchor is holding is one of the [SBF basic questions for Inland and Coastal](/en/sbf-basic-questions/), complete with answer and explanation.
 
 For the exam-relevant task of docking and undocking, you'll find a step-by-step guide in the article [Docking and Undocking: Harbour Manoeuvres for Beginners](/en/blog/docking-undocking-harbor-maneuvers/), and which knots can help you secure your ground tackle is covered in [The Most Important Knots for the SBF](/en/blog/most-important-knots-sbf/).
 
-You can train the theory questions on anchoring manoeuvres, sea marks, and behavior at anchor with the official ELWIS question catalogue in the [BoatPass app](/en/sbf-coastal-exam-questions/) in exam mode, while the actual anchoring manoeuvre is best practiced directly on the water, ideally with an experienced instructor or skipper on board.
+You can train the theory questions on anchoring manoeuvres, sea marks, and behaviour at anchor with the official ELWIS question catalogue in the [BoatPass app](/en/sbf-coastal-exam-questions/) in exam mode, while the actual anchoring manoeuvre is best practised directly on the water, ideally with an experienced instructor or skipper on board.
 
 ## Conclusion
 
-Safe anchoring isn't a matter of luck, it follows clear principles: choose the right anchor type and anchorage based on the seabed, pay out enough chain or rode for a flat angle of pull, lower the anchor under control rather than throwing it, and actively check the hold after the manoeuvre. If you also factor in the swinging circle and any possible change in weather, you can lie at anchor with confidence, whether it's a quick stop between legs or a calm night in your favorite bay.
+Safe anchoring isn't a matter of luck, it follows clear principles: choose the right anchor type and anchorage based on the seabed, pay out enough chain or rode for a flat angle of pull, lower the anchor under control rather than throwing it, and actively check the hold after the manoeuvre. If you also factor in the swinging circle and any possible change in weather, you can lie at anchor with confidence, whether it's a quick stop between legs or a calm night in your favourite bay.
 
 ## Sources
 

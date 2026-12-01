@@ -10,10 +10,18 @@
 // 4. Schallsignale in Artikeln: ● und ▬ werden zu gezeichneten Zeichen
 //    (article.css), damit sie in jeder Schrift gleich aussehen und vorgelesen
 //    werden. Im Markdown bleiben die Zeichen stehen.
-// 3. Überschriften: weiche Trennstriche in langen Komposita. Ohne sie bricht
+// 3. Überschriften und Faktenwerte (dd): weiche Trennstriche in langen Komposita. Ohne sie bricht
 //    der Browser auf dem Handy mitten im Wort („Sportbootführerschei-n").
 //    Feste Liste statt hyphens:auto, weil die Trennmuster nicht in jedem
 //    Browser geladen sind.
+// 5. Gedankenstrich: geschütztes Leerzeichen davor, damit keine Zeile mit „–"
+//    beginnt.
+// 6. Englische Seiten: deutsche Fachwörter bekommen lang="de", damit
+//    Screenreader sie deutsch aussprechen (WCAG 3.1.2).
+// 7. Markdown-Reste: Tabellen kommen in einen benannten, per Tastatur
+//    verschiebbaren Rahmen (WCAG 2.1.1), leere Kopfzellen bekommen einen
+//    Vorlesetext, Checklisten ein gezeichnetes Kästchen statt eines
+//    deaktivierten Formularfelds ohne Namen.
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -50,12 +58,18 @@ const STEMS = [
 const stemRe = new RegExp(`(?<![\\p{L}${SHY}])(?:${STEMS.map((s) => s.replaceAll('|', '')).join('|')})`, 'gu');
 const stemMap = new Map(STEMS.map((s) => [s.replaceAll('|', ''), s.replaceAll('|', SHY)]));
 
+// Deutsche Fachwörter in englischem Text, am Wortanfang erkannt. Namen von
+// Städten und Gewässern gehören nicht dazu (Eigennamen sind ausgenommen).
+const GERMAN_WORD = /(?<![\p{L}-])(?:Sportboot|Sportküsten|Sportsee|Sporthochsee|Sportschiff|Sportpatent|Bootsführer|Bootsfahrschule|Bootsprüfung|Binnenschiff|Seeschiff|Schifffahrt|Schiffsführer|Bodensee-?[Ss]chiff|Verbandsschein|Jugendsegelschein|Jüngstensegelschein|Ferienpatent|Charterschein|Charterbescheinigung|Funkbetriebs|Sprechfunk|UKW-Sprechfunk|Kollisionsverhütungs|Ordnungswidrigkeit|Fahruntüchtigkeit|Wasserschutzpolizei|Wasserstraßen|Wasserskiverordnung|Landratsamt|Bergfahrt|Talfahrt|Lichterführung|Altölverordnung|Meldebescheinigung|Umweltbundesamt|Straßenverkehrsgesetz|Motoryachtverband|Segler-Verband|Fahrwasser|Funkelfeuer)[\p{L}-]*/gu;
+
 const INLINE = new Set(['a', 'b', 'strong', 'em', 'i', 'span', 'small', 'code', 'mark', 'abbr', 's', 'u', 'sup', 'sub', 'wbr']);
-const RAW = new Set(['script', 'style', 'textarea', 'pre', 'svg', 'title']);
+const RAW = new Set(['script', 'style', 'textarea', 'pre', 'svg', 'title', 'select', 'noscript']);
 
 /** @param {string} html */
 export function polish(html) {
   const german = /<html[^>]*\slang="de"/.test(html);
+  const english = /<html[^>]*\slang="en"/.test(html);
+  let inBody = false;
   let raw = '';
   let heading = 0;
   let quoteOpen = false;
@@ -65,13 +79,15 @@ export function polish(html) {
       const name = tag.toLowerCase();
       const closing = token[1] === '/';
       if (raw) { if (closing && name === raw) raw = ''; return token; }
+      if (name === 'body') inBody = !closing;
       if (RAW.has(name) && !closing && !token.endsWith('/>')) { raw = name; return token; }
-      if (/^h[1-3]$/.test(name)) heading += closing ? -1 : 1;
+      if (/^(h[1-3]|dd)$/.test(name)) heading += closing ? -1 : 1;
       if (!INLINE.has(name)) quoteOpen = false;
       return token;
     }
     if (raw) return token;
-    let text = token.replace(/(\d)(?: |&#160;)€/g, `$1${NBSP}€`);
+    let text = token.replace(/(\d)(?: |&#160;)€/g, `$1${NBSP}€`).replace(/ –(?=\s|$)/g, `${NBSP}–`);
+    if (english && inBody) text = text.replace(GERMAN_WORD, (m) => `<span lang="de">${m}</span>`);
     if (german && /[„"”]|&quot;/.test(text)) {
       text = text.replace(/„|“|”|"|&quot;/g, (q) => {
         if (q === '„') { quoteOpen = true; return q; }
@@ -91,6 +107,25 @@ export function polish(html) {
   });
 }
 
+/** Markdown-Tabellen, leere Kopfzellen und Checklisten in Artikeln. @param {string} html */
+export function markdownFixes(html) {
+  if (!html.includes('article-body')) return html;
+  const german = /<html[^>]*\slang="de"/.test(html);
+  return html
+    .replace(/<table>[\s\S]*?<\/table>/g, (table, at) => {
+      const before = html.slice(0, at);
+      const head = [...before.slice(-6000).matchAll(/<h[23][^>]*>([\s\S]*?)<\/h[23]>/g)].pop()?.[1] ?? '';
+      const name = head.replace(/<[^>]+>/g, '').replace(/"/g, '&quot;').trim();
+      const label = german ? `Tabelle${name ? `: ${name}` : ''}` : `Table${name ? `: ${name}` : ''}`;
+      const cells = table.replace(/<th([^>]*)><\/th>/g, `<th$1><span class="sr-only">${german ? 'Merkmal' : 'Feature'}</span></th>`);
+      return `<div class="ar-table" role="region" tabindex="0" aria-label="${label}">${cells}</div>`;
+    })
+    // Amtliche Zeichnung mit Bildtext: im Markdown ein Bild, in der Zeile darunter
+    // der Text kursiv. Daraus wird eine Abbildung (article.css, .ar-sign).
+    .replace(/<p>(<img [^>]*>)\s*<em>([\s\S]*?)<\/em><\/p>/g, '<figure class="ar-sign">$1<figcaption>$2</figcaption></figure>')
+    .replace(/<input type="checkbox" disabled(?:="")?\s*\/?>/g, '<span class="ar-box" aria-hidden="true"></span>');
+}
+
 /** @param {string} dir @returns {string[]} */
 function htmlFiles(dir) {
   return readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
@@ -105,7 +140,7 @@ export default function typography() {
       'astro:build:done': ({ dir }) => {
         for (const file of htmlFiles(fileURLToPath(dir))) {
           const html = readFileSync(file, 'utf8');
-          const out = polish(html);
+          const out = polish(markdownFixes(html));
           if (out !== html) writeFileSync(file, out);
         }
       },

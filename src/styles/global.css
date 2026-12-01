@@ -7,7 +7,7 @@
    home.css. Von Tailwind bleiben Preflight und wenige Hilfsklassen (sr-only). */
 
 @theme {
-  --font-family-sans: 'Inter Variable', 'Inter', system-ui, sans-serif;
+  --font-family-sans: 'Inter Variable', 'Inter Ersatz', 'Inter Ersatz R', system-ui, sans-serif;
 }
 
 html.dark { color-scheme: dark; }

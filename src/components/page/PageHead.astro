@@ -19,18 +19,20 @@ interface Props {
   lede: string;
   /** Store-Button mit Bewertungszeile unter der Lede. */
   cta?: boolean;
+  /** Bühne (Slot „media“) erst ab 1024 px, am Handy folgt gleich der Inhalt. */
+  stageFrom?: 'all' | 'desktop';
   /** data-cta-position für die Plausible-Store-Events. */
   position?: string;
 }
 
-const { lang, eyebrow, lede, cta = false, position = 'page-head' } = Astro.props;
+const { lang, eyebrow, lede, cta = false, position = 'page-head', stageFrom = 'all' } = Astro.props;
 // Überall dieselbe Beschriftung für den Weg in den Store.
 const label = lang === 'de' ? 'Kostenlos starten' : 'Start for free';
 const media = Astro.slots.has('media');
 const after = Astro.slots.has('after');
 ---
 
-<header class:list={['pg-head', media && 'pg-head--media', after && 'pg-head--after']}>
+<header class:list={['pg-head', media && 'pg-head--media', media && stageFrom === 'desktop' && 'pg-head--stage-lg', after && 'pg-head--after']}>
   <div class="h-container">
     <div class="pg-head-inner">
       <Breadcrumbs lang={lang} current={eyebrow} />

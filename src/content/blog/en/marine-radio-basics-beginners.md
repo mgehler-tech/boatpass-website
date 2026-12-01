@@ -49,14 +49,14 @@ Most modern marine radios support **DSC** (Digital Selective Calling). With it, 
 
 The **MMSI** (Maritime Mobile Service Identity) is a nine-digit number that uniquely identifies your radio station, comparable to a phone number for your boat. It has to be applied for in advance and entered into the radio.
 
-The sequence in an emergency: first you trigger the **DSC distress alert** (digital alert over channel 70), then you additionally make a **voice distress call** on channel 16. This way you combine the automatic, precise alerting with the direct voice link. This exact order is also practiced in the practical radio exam.
+The sequence in an emergency: first you trigger the **DSC distress alert** (digital alert over channel 70), then you additionally make a **voice distress call** on channel 16. This way you combine the automatic, precise alerting with the direct voice link. This exact order is also practised in the practical radio exam.
 
 ## The Three Levels of Urgency: MAYDAY, PAN PAN, SECURITE
 
 In voice radio there are three fixed signal words that clearly mark the **urgency** of a message. They are internationally standardized and each spoken three times:
 
 - **MAYDAY** – the **distress call**. Used when a vessel or person is in **immediate danger** and needs help at once, for example fire on board, collision, sinking, or a life-threatening medical emergency.
-- **PAN PAN** – the **urgency message**. It concerns the safety of a vessel or person without immediate danger to life, for example loss of maneuverability without acute danger.
+- **PAN PAN** – the **urgency message**. It concerns the safety of a vessel or person without immediate danger to life, for example loss of manoeuvrability without acute danger.
 - **SECURITE** (pronounced "say-cure-e-tay") – the **safety message**. It announces important navigation or weather warnings, such as gale warnings or notices of hazards.
 
 This ranking ensures that everyone listening immediately knows how serious a message is. A MAYDAY always has **absolute priority** over any other radio traffic. For how to attract attention beyond the radio in an emergency, see our article on [distress signals at sea](/en/blog/distress-signals-at-sea/). What a complete radio exchange sounds like is shown in our [example dialogues for marine radio calls and replies](/en/blog/marine-radio-in-practice-example-dialogues/).
@@ -74,7 +74,7 @@ Radio is a shared medium: only one station can transmit on a channel at a time. 
 - **Keep it short and clear.** Think first, then transmit. Long monologues block the channel for others.
 - **Keep a listening watch:** anyone underway with a radio should monitor **channel 16** where possible. Commercial shipping is required to.
 - **Keep channel 16 clear:** no small talk, no tests on the distress channel.
-- **No misuse:** a false distress call is a criminal offense and ties up rescue services needed elsewhere.
+- **No misuse:** a false distress call is a criminal offence and ties up rescue services needed elsewhere.
 - **A certificate is required:** for regular radio operation you need a valid radio certificate (SRC or UBI). The only exception is a genuine emergency: in an **acute distress**, **anyone** on board may use the radio to call for help.
 
 ## Conclusion
@@ -88,4 +88,4 @@ The **BoatPass app** helps you [prepare for the SRC and UBI](/en/radio-certifica
 - [SRC question catalogue (ELWIS, PDF, German)](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Fragenkatalog-SRC-2018.pdf?__blob=publicationFile&v=3) – channel 16 (156.8 MHz) as calling and distress channel, channel 70 for DSC, nine-digit MMSI, and MAYDAY, PAN PAN and SECURITE
 - [Federal Network Agency (Bundesnetzagentur) – maritime and inland waterway radio](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/SpezielleAnwendungen/Seefunk/start.html) – MMSI, call sign and ATIS number must be individually assigned before use
 - [ELWIS – radio certificates](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Sprechfunkzeugnisse-node.html) and [DSV licence portal: SRC](https://www.sportbootfuehrerscheine.org/fuehrerscheine-funk/src-short-range-certificate/) – SRC for marine radio, UBI for inland waterway radio; DSC distress alert, distress message and English component in the SRC exam
-- [Section 145 of the German Criminal Code (StGB)](https://www.gesetze-im-internet.de/stgb/__145.html) – misuse of distress calls and distress signals is a criminal offense
+- [Section 145 of the German Criminal Code (StGB)](https://www.gesetze-im-internet.de/stgb/__145.html) – misuse of distress calls and distress signals is a criminal offence

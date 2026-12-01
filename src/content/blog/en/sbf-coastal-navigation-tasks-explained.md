@@ -48,7 +48,7 @@ All navigation tasks are based on the **training chart D49** – a chart excerpt
 
 The D49 isn't a practice chart that's only for studying – it's the official basis for all 15 navigation tasks in the official question catalogue.
 
-## The official question catalog: 15 navigation tasks
+## The official question catalogue: 15 navigation tasks
 
 The question catalogue from ELWIS (Electronic Waterways Information Service) contains exactly **15 navigation tasks**, each with its own chart excerpt. In the exam you get one of these 15 tasks – you don't know in advance which one.
 
@@ -95,7 +95,7 @@ The **set and drift (BV)** is the vector from the dead-reckoning position to the
 
 ### 8. Describe a navigation mark
 
-You're given a symbol on the chart and have to describe the corresponding navigation mark: color, characteristic (flash rhythm), topmark, nominal range, light height and type of light.
+You're given a symbol on the chart and have to describe the corresponding navigation mark: colour, characteristic (flash rhythm), topmark, nominal range, light height and type of light.
 
 ### 9. Explain chart symbols
 
@@ -112,7 +112,7 @@ For the navigation task you need (and may bring):
 
 ## Time management in the exam
 
-The entire theory exam lasts 60 minutes for 30 questions plus 9 navigation questions. Experience shows that practiced candidates need **15 to 20 minutes** for the navigation task. To be safe, plan for 25 to 30 minutes and tackle the navigation task first – it requires the most concentration.
+The entire theory exam lasts 60 minutes for 30 questions plus 9 navigation questions. Experience shows that practised candidates need **15 to 20 minutes** for the navigation task. To be safe, plan for 25 to 30 minutes and tackle the navigation task first – it requires the most concentration.
 
 ## Tips for preparation
 
@@ -126,7 +126,7 @@ The formula rwK → mwK → MgK (and back) has to be solid. Practice the convers
 
 ### Practice with the real chart
 
-Practice with a to-scale printout of the D49 – not just on screen. In the exam you work on paper, and handling the course plotter and dividers on a real chart feels different from practicing digitally.
+Practice with a to-scale printout of the D49 – not just on screen. In the exam you work on paper, and handling the course plotter and dividers on a real chart feels different from practising digitally.
 
 ### Learn navigation marks systematically
 

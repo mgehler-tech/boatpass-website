@@ -32,7 +32,8 @@ const { cols, hideFirst = false, rows } = Astro.props;
 </div>
 
 <style is:global>
-  .pg-table { overflow: hidden; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
+  /* Scrollbar statt abgeschnitten: bei 200 % Textgröße wird die Tabelle breiter (Audit 2, Z4). */
+  .pg-table { overflow-x: auto; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
   .pg-table table { width: 100%; border-collapse: collapse; font-size: var(--h-t3); line-height: 1.5; }
   .pg-table th, .pg-table td { padding: 13px 18px; text-align: left; vertical-align: top; }
   .pg-table thead th { background: var(--h-paper-2); font-weight: 650; color: var(--h-ink); }
@@ -47,6 +48,7 @@ const { cols, hideFirst = false, rows } = Astro.props;
     .pg-table tbody tr:first-child { border-top: 0; }
     .pg-table tbody :is(th, td) { padding: 0; }
     .pg-table tbody th { margin-bottom: 4px; font-weight: 650; font-size: var(--h-t4); }
+    .pg-table :is(th, td) { overflow-wrap: anywhere; }
     .pg-table td { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 12px; padding: 2px 0; }
     .pg-table-k { display: block; color: var(--h-muted); }
   }

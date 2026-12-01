@@ -62,33 +62,33 @@ You learn the theory through an online platform with videos and exercises. You b
 
 **Cons:**
 - No personal contact (or only by email/chat)
-- The practical part has to be organized separately
+- The practical part has to be organised separately
 - The quality of online courses varies widely
 
 ### 3. Self-study with an app + separate practice lesson
 
 You learn the theory exclusively with an app (like BoatPass) – directly from the official ELWIS question catalogue. For the practical exam you book a single lesson at a boating school.
 
-**Cost:** Between €200 and €260 (app one-time €7–12, practice lesson from €50–100, exam fee from €148).
+**Cost:** Between €200 and €260 (app one-time €7.99–9.99, practice lesson from €50–100, exam fee from €148).
 
 **Pros:**
 - By far the cheapest option
 - Maximum flexibility – study in 5-minute sessions or longer blocks
 - Official question catalogue – you learn exactly the questions that come up in the exam
-- Mistake training – the app prioritizes questions you don't know yet
+- Mistake training – the app prioritises questions you don't know yet
 - Exam simulation under real conditions
 
 **Cons:**
 - Requires self-discipline
 - No instructor available for comprehension questions
-- The practical part has to be organized entirely yourself
+- The practical part has to be organised entirely yourself
 - You have to work out the background knowledge (the "why") yourself
 
 ## Cost comparison at a glance
 
 | Item | In-person course | Online course | App + self-study |
 |---|---|---|---|
-| Theory preparation | €250–400 | €40–100 | €7–12 |
+| Theory preparation | €250–400 | €40–100 | €7.99–9.99 |
 | Practical training | included in course | €50–150 | €50–100 |
 | Exam fee (Coastal) | €148 | €148 | €148 |
 | **Total (approx.)** | **€400–650** | **€240–400** | **€200–260** |
@@ -106,7 +106,7 @@ You learn the theory exclusively with an app (like BoatPass) – directly from t
 ### Online course recommended if:
 - You like learning with videos
 - You want a structured curriculum but need to be flexible time-wise
-- You're willing to organize the practical part separately
+- You're willing to organise the practical part separately
 
 ### App + self-study recommended if:
 - You can study independently with discipline

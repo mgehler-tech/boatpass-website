@@ -15,7 +15,7 @@ faq:
   - question: "Do I have to retake the whole SBF Inland exam or just the part I failed?"
     answer: "Generally just the part you failed. For the SBF Inland, the theory exam (30 multiple-choice questions) and the practical exam are graded independently. However, a part you've already passed only stays valid for a limited time – under the Sportbootführerscheinverordnung, all exam parts must be passed within one year of starting the first part, so you should complete the missing part promptly."
   - question: "How should I prepare after failing an attempt?"
-    answer: "First honestly analyze what went wrong, then work specifically on your weak spots instead of aimlessly working through the entire question catalogue again. For the theory exam, mistake-tracking and full practice exams under a time limit help; for the practical exam, extra practice of the manoeuvres and knots on the water helps."
+    answer: "First honestly analyse what went wrong, then work specifically on your weak spots instead of aimlessly working through the entire question catalogue again. For the theory exam, mistake-tracking and full practice exams under a time limit help; for the practical exam, extra practice of the manoeuvres and knots on the water helps."
 howTo:
   name: "What to do after failing the SBF exam"
   description: "Four steps to actively and effectively start preparing for your retake after a failed attempt."
@@ -45,7 +45,7 @@ There's no legal cap on the number of attempts for the Sportbootführerschein. Y
 - **Not on the same day.** A retake doesn't happen right after the failed attempt, it takes place at a later date.
 - **You need to register again.** For a retake you have to re-register with the responsible examination board, usually through the same process as your original registration.
 - **A separate fee applies.** Retaking a part usually comes with its own fee, typically lower than the full original exam fee since only the one part is being billed again. The exact amount is set by your examination board, so it's best to ask when you register for the retake.
-- **Your board and region decide the details.** Waiting periods, registration deadlines, and fees can differ between DMYV examination boards or other recognized boards. A quick call or message to your board will clarify exactly what applies to you.
+- **Your board and region decide the details.** Waiting periods, registration deadlines, and fees can differ between DMYV examination boards or other recognised boards. A quick call or message to your board will clarify exactly what applies to you.
 
 ## What to do right after the exam
 
@@ -60,13 +60,13 @@ It's also worth keeping in mind: failing an attempt is a completely normal part 
 
 ## Common reasons the theory exam doesn't go well
 
-Most candidates who fail the theory exam aren't missing basic understanding, they trip over a handful of recurring traps: learning navigation lights and sound signals too superficially, memorizing [right-of-way rules](/en/sbf-inland-exam-questions/right-of-way-and-meeting/) instead of actually understanding them, or never practicing under real time pressure. You'll find a detailed rundown with concrete fixes in the article [The Most Common SBF Mistakes](/en/blog/most-common-sbf-mistakes/). If you want to know which questions tend to be especially tricky, the article [The Hardest SBF Exam Questions](/en/blog/hardest-sbf-exam-questions/) can help you prepare specifically for those.
+Most candidates who fail the theory exam aren't missing basic understanding, they trip over a handful of recurring traps: learning navigation lights and sound signals too superficially, memorising [right-of-way rules](/en/sbf-inland-exam-questions/right-of-way-and-meeting/) instead of actually understanding them, or never practising under real time pressure. You'll find a detailed rundown with concrete fixes in the article [The Most Common SBF Mistakes](/en/blog/most-common-sbf-mistakes/). If you want to know which questions tend to be especially tricky, the article [The Hardest SBF Exam Questions](/en/blog/hardest-sbf-exam-questions/) can help you prepare specifically for those.
 
 ## Failed the practical exam?
 
 The practical part rarely comes down to missing knowledge either, it's usually nerves, a lack of routine while being watched, or not enough practice right before the exam. Common stumbling blocks are the required knots, which suddenly don't feel as reliable under exam pressure as they did at home, or harbour manoeuvres like docking and undocking, which are easier on your own familiar boat than on an unfamiliar exam boat. If your knot-tying still isn't solid, the article [The Most Important Knots for the SBF](/en/blog/most-important-knots-sbf/) gives you a compact overview. For the manoeuvres themselves, [Docking and Undocking: Harbour Manoeuvres for Beginners](/en/blog/docking-undocking-harbor-maneuvers/) walks through the steps again in detail.
 
-For the practical exam, one thing helps more than anything else: practicing repeatedly under realistic conditions, ideally with someone watching and giving you honest feedback, rather than just running through the manoeuvres alone.
+For the practical exam, one thing helps more than anything else: practising repeatedly under realistic conditions, ideally with someone watching and giving you honest feedback, rather than just running through the manoeuvres alone.
 
 ## How to prepare more effectively for your retake
 

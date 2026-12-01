@@ -15,12 +15,12 @@ faq:
   - question: "How do I cross a traffic separation scheme correctly?"
     answer: "If crossing cannot be avoided, you must cross a lane with your heading (keel line) as nearly as practicable at right angles to the general direction of traffic. This refers to the boat's orientation, regardless of current or set, so you leave the area as quickly and predictably as possible."
   - question: "Are small boats allowed in the lane?"
-    answer: "Vessels under 20 meters in length, sailing vessels, and fishing vessels may use the inshore traffic zone (COLREG rule 10 d), and for small boats it is usually the safer choice. In the lane, vessels under 20 meters and sailing vessels must not impede the safe passage of a power-driven vessel."
+    answer: "Vessels under 20 metres in length, sailing vessels, and fishing vessels may use the inshore traffic zone (COLREG rule 10 d), and for small boats it is usually the safer choice. In the lane, vessels under 20 metres and sailing vessels must not impede the safe passage of a power-driven vessel."
   - question: "What is the inshore traffic zone?"
     answer: "The inshore traffic zone is the area between the landward boundary of the traffic separation scheme and the coast. It is intended for small craft and local traffic, so they do not have to enter the lanes used by large shipping."
 ---
 
-Off busy coasts and in narrow passages, ship traffic is organized so that large vessels do not meet on opposing courses. The tool for this is the **traffic separation scheme**, in simple terms the highway at sea. For recreational boaters, it is important to know how such a scheme is laid out and which rules apply, because mistakes here are dangerous and can get expensive. This article explains the basics and the correct behavior under COLREGs Rule 10.
+Off busy coasts and in narrow passages, ship traffic is organised so that large vessels do not meet on opposing courses. The tool for this is the **traffic separation scheme**, in simple terms the highway at sea. For recreational boaters, it is important to know how such a scheme is laid out and which rules apply, because mistakes here are dangerous and can get expensive. This article explains the basics and the correct behaviour under COLREGs Rule 10.
 
 ## What Is a Traffic Separation Scheme?
 
@@ -34,17 +34,17 @@ Traffic separation schemes are marked on the **nautical chart** and, in busy are
 
 ## Why This Matters for Recreational Boaters
 
-Even though traffic separation schemes are primarily meant for commercial shipping, recreational boats regularly pass by or through them, for example on coastal trips on the North and Baltic Seas or when transiting narrow areas. The lanes carry large, fast ships with long distances needed to give way or stop. A recreational boat that behaves incorrectly there puts itself in serious danger. That is why the correct behavior is a fixed part of the [SBF Coastal](/en/sbf-coastal/) theory and of the collision regulations.
+Even though traffic separation schemes are primarily meant for commercial shipping, recreational boats regularly pass by or through them, for example on coastal trips on the North and Baltic Seas or when transiting narrow areas. The lanes carry large, fast ships with long distances needed to give way or stop. A recreational boat that behaves incorrectly there puts itself in serious danger. That is why the correct behaviour is a fixed part of the [SBF Coastal](/en/sbf-coastal/) theory and of the collision regulations.
 
 ## The Key Rules (COLREGs Rule 10)
 
-Behavior in and near traffic separation schemes is governed by **Rule 10 of the collision regulations (COLREGs)**. The most important points for recreational boaters:
+Behaviour in and near traffic separation schemes is governed by **Rule 10 of the collision regulations (COLREGs)**. The most important points for recreational boaters:
 
 - **Go with the flow:** if you use a lane, travel in the **general direction of traffic** for that lane.
 - **Keep the separation zone clear:** the separation zone or line must generally **not** be entered or crossed, except when crossing or when joining or leaving.
 - **Join and leave at the ends:** normally you enter or leave at the **ends** of a lane. If you have to join from the side, do so at **as small an angle as possible** to the direction of traffic.
-- **Use the inshore traffic zone:** vessels under **20 meters** in length, sailing vessels, and fishing vessels may use the **inshore traffic zone**. For recreational boats it is usually the safer choice compared with the lane.
-- **Do not impede:** a vessel under 20 meters in length or a sailing vessel must **not impede the safe passage of a power-driven vessel** in the lane.
+- **Use the inshore traffic zone:** vessels under **20 metres** in length, sailing vessels, and fishing vessels may use the **inshore traffic zone**. For recreational boats it is usually the safer choice compared with the lane.
+- **Do not impede:** a vessel under 20 metres in length or a sailing vessel must **not impede the safe passage of a power-driven vessel** in the lane.
 - **Extra caution at the ends:** proceed with particular care at the **ends** of the lanes, where traffic joins and leaves.
 - **Avoid anchoring:** as far as possible, **do not anchor** within a traffic separation scheme or near its ends.
 
@@ -65,7 +65,7 @@ Note: crossing at right angles does not release you from the other [right-of-way
 
 ## Conclusion
 
-Traffic separation schemes organize the traffic of large ships and are relevant to recreational boaters mainly when crossing. The core rules from **COLREGs Rule 10**: travel with the direction of traffic, keep the separation zone clear, use the inshore traffic zone, do not impede large ships in the lane, and when necessary cross promptly with your **heading as nearly as practicable at right angles**. Anyone who has these points down and watches the traffic ahead moves safely even in busy areas.
+Traffic separation schemes organise the traffic of large ships and are relevant to recreational boaters mainly when crossing. The core rules from **COLREGs Rule 10**: travel with the direction of traffic, keep the separation zone clear, use the inshore traffic zone, do not impede large ships in the lane, and when necessary cross promptly with your **heading as nearly as practicable at right angles**. Anyone who has these points down and watches the traffic ahead moves safely even in busy areas.
 
 The **BoatPass app** helps you learn COLREGs Rule 10 and the other traffic rules at sea reliably, with the official exam questions, a realistic exam mode, and targeted mistake training, so that you react correctly in the exam and on the water.
 

@@ -12,6 +12,7 @@ const t = lang === 'de'
       ok: 'Danke, deine Nachricht ist da. Ich antworte meist innerhalb weniger Stunden.',
       fail: 'Das Senden hat nicht geklappt. Bitte versuch es noch einmal.',
       network: 'Keine Verbindung. Bitte prüfe dein Netz und versuch es noch einmal.',
+      mail: 'Lieber per E-Mail:',
       role: 'Gründer und Entwickler von BoatPass',
     }
   : {
@@ -21,15 +22,15 @@ const t = lang === 'de'
       ok: 'Thanks, your message has arrived. I usually reply within a few hours.',
       fail: 'Your message could not be sent. Please try again.',
       network: 'No connection. Please check your network and try again.',
+      mail: 'Prefer email:',
       role: 'Founder and developer of BoatPass',
     };
 ---
 
 <div class="pg-contact">
   <div>
-    <div id="success-msg" role="status" aria-live="polite" aria-atomic="true" class="pg-notice pg-notice--ok" hidden>{t.ok}</div>
-    <div id="error-msg" role="alert" aria-live="assertive" aria-atomic="true" class="pg-notice pg-notice--error" hidden></div>
-    <form id={t.id} class="pg-form" data-contact data-send={t.send} data-sending={t.sending} data-fail={t.fail} data-network={t.network}>
+    <!-- Ohne JavaScript schickt der Browser das Formular direkt an Formspree. -->
+    <form id={t.id} class="pg-form" action="https://formspree.io/f/xgoqqywe" method="post" data-contact data-send={t.send} data-sending={t.sending} data-fail={t.fail} data-network={t.network} data-ok={t.ok}>
       <p class="pg-field">
         <label for="name">{t.name}</label>
         <input type="text" id="name" name="name" autocomplete="name" required />
@@ -45,11 +46,18 @@ const t = lang === 'de'
       <div class="pg-form-foot">
         <button type="submit" id="submit-btn" class="h-btn h-btn--plain">{t.send}</button>
         <p class="pg-note">{t.note}</p>
+        <p class="pg-note">{t.mail} <a class="pg-inline-link" href="mailto:support@boatpass.de">support@boatpass.de</a></p>
       </div>
     </form>
+    <!-- Meldungen stehen am Knopf, werden per Skript geschrieben und bekommen den Fokus. -->
+    <div id="success-msg" role="status" tabindex="-1" class="pg-notice pg-notice--ok" hidden></div>
+    <div id="error-msg" role="alert" tabindex="-1" class="pg-notice pg-notice--error" hidden></div>
   </div>
   <figure class="pg-person">
-    <img src="/ueber-uns-hero.webp" alt="" width="1000" height="1250" loading="eager" decoding="async" />
+    <picture>
+      <source media="(min-width: 1024px)" srcset="/kontakt-marius-760.webp" />
+      <img src="/kontakt-marius-240.webp" alt="" width="240" height="240" loading="eager" decoding="async" />
+    </picture>
     <figcaption><strong>Marius Gehler</strong>{t.role}</figcaption>
   </figure>
 </div>
@@ -59,34 +67,41 @@ const t = lang === 'de'
   const btn = document.getElementById('submit-btn') as HTMLButtonElement | null;
   const ok = document.getElementById('success-msg');
   const error = document.getElementById('error-msg');
+  // Meldung schreiben, zeigen, in den Blick holen und fokussieren: So sieht sie
+  // auch, wer am Handy weit unten gesendet hat, und Screenreader lesen sie vor.
+  const show = (el: HTMLElement, msg: string) => {
+    el.textContent = msg;
+    el.hidden = false;
+    el.focus({ preventScroll: true });
+    el.scrollIntoView({ block: 'center' });
+  };
   form?.addEventListener('submit', async (e) => {
     e.preventDefault();
-    if (!btn || !ok || !error) return;
+    if (!btn || !ok || !error || btn.getAttribute('aria-disabled') === 'true') return;
     const text = form.dataset;
-    const fail = (msg: string) => {
-      error.textContent = msg;
-      error.hidden = false;
-      btn.disabled = false;
-      btn.textContent = text.send ?? '';
+    const busy = (on: boolean) => {
+      btn.setAttribute('aria-disabled', String(on));
+      btn.textContent = (on ? text.sending : text.send) ?? '';
     };
-    btn.disabled = true;
-    btn.textContent = text.sending ?? '';
+    busy(true);
     error.hidden = true;
     try {
-      const res = await fetch('https://formspree.io/f/xgoqqywe', {
+      const res = await fetch(form.action, {
         method: 'POST',
         body: new FormData(form),
         headers: { Accept: 'application/json' },
       });
+      busy(false);
       if (res.ok) {
         form.hidden = true;
-        ok.hidden = false;
-        return;
+        window.plausible?.('contact_sent');
+        show(ok, text.ok ?? '');
+      } else {
+        show(error, text.fail ?? '');
       }
-      const data = await res.json().catch(() => null);
-      fail(data?.errors?.map((x: { message: string }) => x.message).join(', ') || text.fail || '');
     } catch {
-      fail(text.network ?? '');
+      busy(false);
+      show(error, text.network ?? '');
     }
   });
 </script>

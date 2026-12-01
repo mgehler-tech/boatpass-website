@@ -83,6 +83,12 @@ Overtaking has its own rule: **the overtaking vessel must always give way** – 
 
 ## Two Sailing Vessels
 
+![Sketch from above: sailing boats A and B on a collision course, A shows a black cone, an arrow shows the wind direction](../../../assets/catalog/binnen/183.webp)
+*Two sailing boats, wind on different sides: A gives way. [Official question 183](/en/sbf-inland-exam-questions/right-of-way-and-meeting/#question-183)*
+
+![Sketch from above: sailing boats A and B on a collision course, an arrow shows the wind direction](../../../assets/catalog/binnen/186.webp)
+*Wind on the same side: the windward boat B gives way. [Official question 186](/en/sbf-inland-exam-questions/right-of-way-and-meeting/#question-186)*
+
 When two sailing boats meet, the wind decides:
 
 - **Different tack (wind from different sides):** the boat with the wind **on its port side** gives way.

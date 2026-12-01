@@ -42,11 +42,20 @@ Auf **frei fließenden Flüssen** wie großen Strömen sieht das anders aus. Dor
 
 ## Höhentafeln und Anzeigen an Brücken lesen
 
+![Eine gelbe Raute](../../../assets/catalog/binnen/114.webp)
+*Empfohlene Durchfahrt mit Gegenverkehr. [Amtliche Frage 114](/sbf-binnen-pruefungsfragen/tafelzeichen-bruecken-schleusen/#frage-114)*
+
+![Zwei gelbe Rauten nebeneinander](../../../assets/catalog/binnen/115.webp)
+*Empfohlene Durchfahrt ohne Gegenverkehr. [Amtliche Frage 115](/sbf-binnen-pruefungsfragen/tafelzeichen-bruecken-schleusen/#frage-115)*
+
 An vielen Brücken auf Binnenwasserstraßen findest du direkt vor Ort eine **Höhentafel** oder eine elektronische Anzeige, die die aktuell verfügbare Durchfahrtshöhe in Metern anzeigt. Diese Anzeigen werden meist automatisch anhand des gemessenen Pegelstands aktualisiert oder von der Wasserstraßenverwaltung regelmäßig angepasst.
 
 Zusätzlich zur reinen Zahl kann an Brücken mit mehreren Öffnungen gekennzeichnet sein, welche Durchfahrt für die Schifffahrt vorgesehen ist, etwa durch Richtungstafeln oder zusätzliche Beschilderung an den einzelnen Brückenfeldern. Achte darauf, nicht automatisch die optisch breiteste oder am nächsten liegende Öffnung zu wählen, sondern die tatsächlich freigegebene Durchfahrt zu nutzen.
 
 ## Lichtzeichen an beweglichen Brücken
+
+![Zwei rote Lichter nebeneinander](../../../assets/catalog/binnen/28.webp)
+*Brücke geschlossen. [Amtliche Frage 28](/sbf-basisfragen/#frage-28)*
 
 Klappbrücken, Hubbrücken und andere bewegliche Bauwerke regeln die Durchfahrt häufig zusätzlich über Lichtsignale, ähnlich einer Ampel: Rote Lichter bedeuten in jeder Anordnung, dass du nicht durchfahren darfst, zwei grüne Lichter nebeneinander geben die Durchfahrt frei (§ 6.26 BinSchStrO). Eine Ausnahme gibt es: Zeigt die geschlossene Brücke zwei oder drei rote Lichter nebeneinander und darüber ein weißes Licht, darfst du durchfahren, wenn die Höhe und der Gegenverkehr es sicher zulassen. Bei manchen Anlagen läuft die Brücke nur zu bestimmten Zeiten oder auf Anfrage per Funk oder Telefon hoch, sodass du unter Umständen warten musst, bis die Brückenwärterin oder der Brückenwärter die Durchfahrt freigibt.
 

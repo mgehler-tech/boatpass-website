@@ -8,17 +8,20 @@ interface Props {
   items: { q: string; a?: string; html?: string }[];
   /** Erste Antwort offen (Standard). Auf /faq/ nur im ersten Abschnitt. */
   open?: boolean;
+  /** Anker je Frage (#frage-…), damit sich Antworten verlinken lassen. */
+  anchors?: boolean;
   /** Überschriftenebene der Fragen. */
   level?: 2 | 3;
 }
 
-const { items, open = true, level = 3 } = Astro.props;
+const { items, open = true, level = 3, anchors = false } = Astro.props;
+const slug = (q: string) => 'frage-' + q.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 const H = `h${level}` as 'h2' | 'h3';
 ---
 
 <div class="pg-faq">
   {items.map((f, i) => (
-    <details class="pg-faq-item" open={open && i === 0}>
+    <details class="pg-faq-item" id={anchors ? slug(f.q) : undefined} open={open && i === 0}>
       <summary class="pg-faq-q">
         <H>{f.q}</H>
         <Icon name="chevronRight" size={18} strokeWidth={2.25} class="pg-faq-chevron" />

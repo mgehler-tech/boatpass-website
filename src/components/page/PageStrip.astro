@@ -38,8 +38,10 @@ const { title, items } = Astro.props;
     .pg-strip .pg-fact:last-child:nth-child(odd) { grid-column: span 3; }
   }
   @media (min-width: 1024px) {
-    .pg-strip { display: flex; margin-top: 36px; }
-    .pg-strip .pg-fact { flex: 1 1 auto; padding: 12px 24px; }
+    /* Basis 0 plus Umbruch: Erst wenn die längsten Wörter nicht mehr nebeneinander
+       passen (200 % Textgröße), rutscht ein Wert in die nächste Zeile. */
+    .pg-strip { display: flex; flex-wrap: wrap; margin-top: 36px; }
+    .pg-strip .pg-fact { flex: 1 1 0; padding: 12px 24px; }
     .pg-strip .pg-fact + .pg-fact { border-left: 1px solid var(--h-line); }
   }
 </style>
