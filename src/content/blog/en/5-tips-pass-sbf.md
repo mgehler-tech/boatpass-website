@@ -1,9 +1,9 @@
 ---
-title: "5 Tips to Pass Your German Boating License Exam First Try"
+title: "5 Tips to Pass Your German Boating Licence Exam First Try"
 seoTitle: "5 Tips to Pass the SBF Exam First Try"
 description: "Five concrete strategies for the SBF exam – with real facts about the exam format, scoring, and the most effective preparation methods to pass."
 date: 2026-04-29
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Preparation"]
 readingTime: 7
 lang: en
@@ -17,7 +17,7 @@ faq:
   - question: "How much should I study each day for the SBF?"
     answer: "Average learners need about 30 minutes daily over 4 to 5 weeks, while fast learners can do it in 2 to 3 weeks with 45 to 60 minutes daily. Short, regular sessions consolidate knowledge better than one long session on the weekend."
   - question: "When should I book my SBF exam slot?"
-    answer: "Book once you're roughly 60 to 70 percent prepared, since slots with DMYV and recognized clubs fill up weeks in advance, especially in spring before the boating season. Waiting until you feel fully ready can mean no available slots for up to 8 weeks."
+    answer: "Book once you're roughly 60 to 70 percent prepared, since slots with the DMYV and DSV examination boards fill up weeks in advance, especially in spring before the boating season. Waiting until you feel fully ready can mean no available slots for up to 8 weeks."
 howTo:
   name: "How to pass the SBF exam on your first try"
   description: "Five concrete steps for optimal SBF exam preparation – from understanding the exam structure to booking your exam slot."
@@ -34,7 +34,7 @@ howTo:
       text: "Book with the DMYV examination board once you're roughly 60–70% prepared, since slots fill up in advance."
 ---
 
-The German boating license (Sportbootführerschein, SBF) is achievable for anyone – but the wrong preparation strategy can lead to failure even with enough study time. Here are five concrete tips that make the real difference.
+The German boating licence (Sportbootführerschein, SBF) is achievable for anyone – but the wrong preparation strategy can lead to failure even with enough study time. Here are five concrete tips that make the real difference.
 
 ## Tip 1: Understand the exam structure – it matters more than you think
 
@@ -53,7 +53,7 @@ Most candidates study individual questions – but never practice answering **30
 
 Without this practice, test anxiety and time pressure can cause errors on questions you actually know.
 
-**What works:** Complete at least **3–5 full mock exams** before your real test – timed, no help, no pausing. The exam mode in the Boatpass app simulates exactly this: 30 questions, 45 minutes, feedback only at the end. You can also [practice the official SBF Inland exam papers online](/en/sbf-inland-exam-questions/practice-test/).
+**What works:** Complete at least **3–5 full mock exams** before your real test – timed, no help, no pausing. The exam mode in the BoatPass app simulates exactly this: 30 questions, 45 minutes, feedback only at the end. You can also [practice the official SBF Inland exam papers online](/en/sbf-inland-exam-questions/practice-test/).
 
 ## Tip 3: Train your weak spots, not your strengths
 
@@ -63,9 +63,9 @@ The categories that cause the most trouble for SBF candidates:
 
 - **[Light signals](/en/blog/navigation-lights-explained/) (Lichterführung)** – Red = port side, green = starboard, white = stern. These rules seem simple but are frequently confused under pressure.
 - **Sound signals (Schallzeichen)** – One short blast = "I'm altering course to starboard." Two short blasts = "I'm altering course to port." These are tested with variants that look nearly identical.
-- **[Right-of-way rules](/en/blog/right-of-way-collision-rules/)** – Sailboats don't always have right of way. A sailboat with its engine on is treated as a motor vessel. Commercial shipping has priority on federal waterways.
+- **[Right-of-way rules](/en/blog/right-of-way-collision-rules/)** – Sailboats don't always have right of way. A sailboat with its engine on is treated as a motor vessel.
 
-**What works:** Use a system that tracks which questions you get wrong repeatedly and shows them more often. The Boatpass mistake training does this automatically.
+**What works:** Use a system that tracks which questions you get wrong repeatedly and shows them more often. The BoatPass mistake training does this automatically.
 
 ## Tip 4: Study daily, not in blocks
 
@@ -79,11 +79,11 @@ Realistic timelines for SBF Inland:
 | Average learner | 30 min | 4–5 weeks |
 | Casual learner | 20 min | 6–8 weeks |
 
-Use the Boatpass app's daily 15 free questions as a warm-up – even on days when you only have 10 minutes.
+Use the BoatPass app's daily 15 free questions as a warm-up – even on days when you only have 10 minutes.
 
 ## Tip 5: Book your exam slot early – before you feel ready
 
-Exam slots with DMYV (the official licensing authority) and recognized clubs fill up weeks in advance – especially in spring (March–May) before the boating season. If you wait until you feel "ready," you may find no slots available for 8 weeks.
+Exam slots with the DMYV and DSV examination boards fill up weeks in advance – especially in spring (March–May) before the boating season. If you wait until you feel "ready," you may find no slots available for 8 weeks.
 
 **How to approach it:**
 1. Find the DMYV exam committee website for your region
@@ -94,10 +94,10 @@ The official exam fee for SBF Inland (DMYV) is currently around **€131** (as o
 
 ## Summary
 
-With the right exam structure knowledge, daily practice, and targeted weak-spot training, the SBF is achievable for anyone – even without prior nautical knowledge. Start for free with the Boatpass app: 15 questions daily, official ELWIS catalog, mistake training included.
+With the right exam structure knowledge, daily practice, and targeted weak-spot training, the SBF is achievable for anyone – even without prior nautical knowledge. Start for free with the BoatPass app: 15 questions daily, official ELWIS catalogue, mistake training included.
 
 ## Sources
 
 - [ELWIS – assessment key for the theory exam](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Bewertungsschluessel/Bewertungsschluessel-node.html) – 30 questions (7 basic, at least 5 correct; 23 specific, at least 18 correct) and 45 minutes for the SBF Inland
-- [ELWIS – SBF Inland question catalog](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html) – official question catalog for the theory exam
+- [ELWIS – SBF Inland question catalogue](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html) – official question catalogue for the theory exam
 - [Fee table of the Munich examination board](https://www.pa-muenchen.de/gebuehren/) – SBF Inland exam fee €130.78 (as of October 2026)

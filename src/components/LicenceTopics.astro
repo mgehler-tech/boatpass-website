@@ -1,0 +1,57 @@
+---
+// „Lernen nach Kategorie" der beiden SBF-Seiten: jede Zeile führt auf die
+// Themenseite mit den Fragen, darunter alle Fragen und der Fragebogen (Audit 2,
+// U11). Vorher standen hier die Kategorien der App als Zeilen ohne Ziel.
+import '../styles/catalog.css';
+import Icon from './Icon.astro';
+import PageLink from './page/PageLink.astro';
+import { TOPICS, CATALOGS, topicUrl, practiceUrl, type Lang } from '../data/catalog';
+
+interface Props { lang: Lang; catalog: 'binnen' | 'see' }
+const { lang, catalog } = Astro.props;
+const de = lang === 'de';
+const topics = TOPICS[catalog];
+const count = (n: number) => (de ? `${n} Fragen` : `${n} questions`);
+const basis = TOPICS.basis.reduce((n, t) => n + t.numbers.length, 0);
+const total = basis + topics.reduce((n, t) => n + t.numbers.length, 0);
+const rows = [
+  { href: CATALOGS.basis.hub[lang], title: de ? 'Basisfragen' : 'Basic questions', pill: count(basis) },
+  ...topics.map((t) => ({ href: topicUrl(catalog, t, lang), title: t.title[lang], pill: count(t.numbers.length) })),
+  ...(catalog === 'see'
+    ? [{ href: de ? '/sbf-see-navigationsaufgaben/' : '/en/sbf-coastal-navigation-tasks/', title: de ? 'Navigationsaufgaben' : 'Navigation tasks', pill: de ? '15 Aufgaben' : '15 tasks' }]
+    : []),
+];
+const name = CATALOGS[catalog].name[lang];
+const source = `https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-${catalog === 'binnen' ? 'Binnen' : 'See'}/Fragenkatalog-${catalog === 'binnen' ? 'Binnen' : 'See'}-node.html`;
+---
+
+<section class="pg-section">
+  <h2 class="pg-h2">{de ? 'Lernen nach Kategorie' : 'Learn by category'}</h2>
+  <p class="pg-p">
+    {de
+      ? `Der amtliche Katalog ${name} umfasst ${total} Fragen${catalog === 'see' ? ' und 15 Navigationsaufgaben' : ''}. Jedes Thema kannst du hier lesen und dich selbst testen.`
+      : `The official ${name} catalogue comprises ${total} questions${catalog === 'see' ? ' and 15 navigation tasks' : ''}. You can read every topic here and test yourself.`}
+  </p>
+  <div class="pg-rows lt-rows">
+    {rows.map((r) => (
+      <a class="pg-row cq-hub-row" href={r.href}>
+        <div class="pg-row-body"><p class="pg-row-title">{r.title}</p></div>
+        <span class="pg-pill">{r.pill}</span>
+        <Icon name="chevronRight" size={16} strokeWidth={2.25} />
+      </a>
+    ))}
+  </div>
+  <div class="lt-links">
+    <PageLink lang={lang} href={`${CATALOGS[catalog].hub[lang]}#${de ? 'themen' : 'topics'}`}>{de ? `Alle ${total} Fragen üben` : `Practise all ${total} questions`}</PageLink>
+    <PageLink lang={lang} href={practiceUrl(catalog, lang)}>{de ? 'Fragebogen starten' : 'Start practice test'}</PageLink>
+  </div>
+  <p class="pg-note pg-note--sm">
+    {de ? 'Quelle: amtlicher Fragenkatalog des Bundesverkehrsministeriums auf ' : 'Source: official question catalogue of the Federal Ministry of Transport on '}
+    <a href={source} target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
+  </p>
+</section>
+
+<style>
+  .lt-links { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-top: 16px; }
+  .lt-rows :global(.pg-row) { align-items: center; padding-block: 12px; }
+</style>

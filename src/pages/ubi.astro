@@ -3,7 +3,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageLayout from '../components/page/PageLayout.astro';
-import PageFacts from '../components/page/PageFacts.astro';
+import PageStage from '../components/page/PageStage.astro';
+import PageStrip from '../components/page/PageStrip.astro';
+import PageToc from '../components/page/PageToc.astro';
 import PageLink from '../components/page/PageLink.astro';
 import Icon from '../components/Icon.astro';
 import PracticeBridge from '../components/PracticeBridge.astro';
@@ -11,6 +13,7 @@ import CatalogSources from '../components/CatalogSources.astro';
 import type { IconName } from '../icons';
 import PlatformPrice from '../components/PlatformPrice.astro';
 import { PLAY_STORE_URL, minPrice, priceText, schemaOffers } from '../data/stores';
+import PageFaq from '../components/page/PageFaq.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -18,7 +21,7 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "UBI Sprechfunk", "item": "https://boatpass.de/ubi/" },
   ],
 };
@@ -33,7 +36,7 @@ const courseSchema = {
   "inLanguage": "de",
   "provider": {
     "@type": "Organization",
-    "name": "Boatpass",
+    "name": "BoatPass",
     "url": "https://boatpass.de",
   },
   "educationalLevel": "Beginner",
@@ -58,23 +61,23 @@ const courseSchema = {
 const faqs = [
   {
     q: 'Wie viele Fragen hat die UBI-Prüfung und wie viele muss ich richtig haben?',
-    a: 'Die theoretische UBI-Prüfung besteht aus einem Bogen mit 22 Multiple-Choice-Fragen, den du in 60 Minuten beantwortest – bestanden ab 17 richtigen Antworten. Dazu kommt ein praktischer Teil mit Pflichtaufgaben wie ATIS-Einstellung, Gerätekunde sowie Not-, Dringlichkeits- und Sicherheitsmeldungen. Boatpass trainiert den vollständigen amtlichen Fragenkatalog mit 130 Fragen.',
+    a: 'Die theoretische UBI-Prüfung besteht aus einem Bogen mit 22 Multiple-Choice-Fragen, den du in 60 Minuten beantwortest – bestanden ab 17 richtigen Antworten. Dazu kommt ein praktischer Teil aus Textaufnahme, Textabgabe und Bedienung des Geräts mit Fallbeispielen. BoatPass trainiert den vollständigen amtlichen Fragenkatalog mit 130 Fragen.',
   },
   {
     q: 'Was kostet das UBI?',
-    a: 'Die amtliche Gesamtgebühr für das UBI beträgt 108,71 € und setzt sich aus Zulassung (15,89 €), Prüfung von Theorie & Praxis (70,03 €) und Erteilung des Zeugnisses (22,79 €) zusammen. Die Wiederholung von Theorie oder Praxis kostet 45,64 €. Diese amtlichen Gebühren sind unabhängig vom Boatpass UBI-Lernmodul (einmalig ' + priceText('ubi', 'de') + ').',
+    a: 'Die amtliche Gesamtgebühr für das UBI beträgt 108,71 € und setzt sich aus Zulassung (15,89 €), Prüfung von Theorie & Praxis (70,03 €) und Erteilung des Zeugnisses (22,79 €) zusammen. Die Wiederholung von Theorie oder Praxis kostet 45,64 €. Diese amtlichen Gebühren sind unabhängig vom BoatPass UBI-Lernmodul (einmalig ' + priceText('ubi', 'de') + ').',
   },
   {
     q: 'Brauche ich für das UBI einen Funkkurs?',
-    a: 'Nein. Ein Vorbereitungskurs ist nicht vorgeschrieben – der amtliche Fragenkatalog ist frei verfügbar, du kannst die Theorie also eigenständig lernen, zum Beispiel mit dem Boatpass UBI-Modul. Für den praktischen Sprechfunk-Teil empfiehlt sich vorab etwas Übung am Gerät.',
+    a: 'Nein. Ein Vorbereitungskurs ist nicht vorgeschrieben – der amtliche Fragenkatalog ist frei verfügbar, du kannst die Theorie also eigenständig lernen, zum Beispiel mit dem BoatPass UBI-Modul. Für den praktischen Sprechfunk-Teil empfiehlt sich vorab etwas Übung am Gerät.',
   },
   {
     q: 'Ab welchem Alter kann ich das UBI machen?',
-    a: 'Das Mindestalter für die UBI-Prüfung beträgt 15 Jahre. Das UBI ist unabhängig vom SBF Binnen und kann separat erworben werden.',
+    a: 'Das UBI bekommst du ab 15 Jahren. Zur Prüfung wirst du schon drei Monate vor deinem 15. Geburtstag zugelassen. Das UBI ist unabhängig vom SBF Binnen und kann separat erworben werden.',
   },
   {
     q: 'UBI oder SRC – welches Funkzeugnis brauche ich?',
-    a: 'Das UBI ist für den UKW-Sprechfunk auf Binnenschifffahrtsstraßen zuständig, das SRC für den UKW-Seefunk im Küstenbereich. Beide sind nicht gegenseitig anrechenbar. Wer bereits ein Seefunkzeugnis (SRC oder LRC) besitzt, dem werden die theoretische und praktische UBI-Prüfung jedoch verkürzt.',
+    a: 'Das UBI ist für den UKW-Sprechfunk auf Binnenschifffahrtsstraßen zuständig, das SRC für den UKW-Seefunk im Küstenbereich. Keines ersetzt das andere. Mit SRC oder LRC legst du fürs UBI aber nur eine Ergänzungsprüfung ab (10 Fragen in 30 Minuten, bestanden ab 8 Punkten). Umgekehrt solltest du die volle SRC-Prüfung einplanen: Die Schiffssicherheitsverordnung sieht zwar auch für UBI-Inhaber eine Ergänzungsprüfung vor, im Zulassungsantrag steht sie aber nur für Inhaber älterer UKW-Betriebszeugnisse zur Wahl.',
   },
 ];
 
@@ -101,17 +104,17 @@ const definedTermSchema = {
 };
 
 const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Verkehrskreise', desc: 'Kanal- und Revierfunk, Streckenfunk auf Binnenwasserstraßen', count: 30, icon: 'wifi' },
-  { name: 'Betriebsverfahren', desc: 'Gesprächsabwicklung, Prioritäten & Sprechprozeduren', count: 29, icon: 'microphone' },
-  { name: 'ATIS & Technik', desc: 'Automatische Senderidentifizierung und Gerätekunde', count: 25, icon: 'satellite' },
-  { name: 'Notruf & Sicherheit', desc: 'Notrufe, Dringlichkeits- und Sicherheitsverkehr', count: 24, icon: 'shield' },
-  { name: 'Funk & Regelwerk', desc: 'Frequenzen, Lizenzrecht & Funkvorschriften', count: 22, icon: 'scale' },
+  { name: 'Binnenschifffahrtsfunk', desc: 'Grundlagen, Zeugnisse, Zuständigkeiten & Vorschriften', count: 24, icon: 'scale' },
+  { name: 'Funkeinrichtungen & Schiffsfunkstellen', desc: 'Geräte, ATIS, Sendeleistung & Bedienung', count: 30, icon: 'satellite' },
+  { name: 'Verkehrskreise', desc: 'Schiff–Schiff, Nautische Information, Schiff–Hafenbehörde & Funkverkehr an Bord', count: 25, icon: 'wifi' },
+  { name: 'Sprechfunk', desc: 'Gesprächsabwicklung, Kanäle & Sprechprozeduren', count: 29, icon: 'microphone' },
+  { name: 'Betriebsverfahren & Rangfolgen', desc: 'Not-, Dringlichkeits- und Sicherheitsverkehr', count: 22, icon: 'shield' },
 ];
 ---
 
 <BaseLayout
   title="UBI Lernapp – UKW-Sprechfunkzeugnis Binnen lernen"
-  description={`UBI-Funkzeugnis (UKW-Sprechfunk Binnen) lernen: Prüfung, Inhalte, Tipps. Boatpass UBI-Modul einmalig ab ${minPrice(['ubi'], 'de')} mit Prüfungssimulation – jetzt starten.`}
+  description={`UBI-Funkzeugnis (UKW-Sprechfunk Binnen) lernen: Prüfung, Inhalte, Tipps. BoatPass UBI-Modul einmalig ab ${minPrice(['ubi'], 'de')} mit Prüfungssimulation – jetzt starten.`}
   lang="de"
   altUrl="https://boatpass.de/en/ubi/"
 >
@@ -125,53 +128,48 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
   <PageHead
     lang="de"
     eyebrow="UKW-Sprechfunkzeugnis Binnen"
-    lede="Das UKW-Sprechfunkzeugnis für Binnenschifffahrt (UBI) ist Pflicht für jeden, der Funk an Bord bedienen will. Hier erfährst du alles zur Prüfung – und wie dich das Boatpass UBI-Modul optimal vorbereitet."
-    ctaLabel="Jetzt UBI lernen in der App"
+    lede="Das UKW-Sprechfunkzeugnis für Binnenschifffahrt (UBI) ist Pflicht für jeden, der Funk an Bord bedienen will. Hier erfährst du alles zur Prüfung – und wie dich das BoatPass UBI-Modul optimal vorbereitet."
     cta
   >
     UBI lernen –<br />alles zum Sprechfunkzeugnis
-    <span slot="badge">Boatpass UBI-Modul – jetzt verfügbar · einmalig&nbsp;<PlatformPrice product="ubi" lang="de" /></span>
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="de"
+    <span slot="badge">BoatPass UBI-Modul – jetzt verfügbar · einmalig&nbsp;<PlatformPrice product="ubi" lang="de" /></span>
+    <PageStage slot="media" lang="de" photo="funk" screen="ubi" />
+    <PageStrip
+      slot="after"
       title="Auf einen Blick"
-      product="ubi"
       items={[
         { k: 'Fragenkatalog', v: '130 Fragen' },
         { k: 'Theorie', v: '60 Min, bestanden ab 17 richtig' },
-        { k: 'Prüfungsform', v: 'Schriftlich + praktisch (DSV)' },
+        { k: 'Prüfungsform', v: 'Schriftlich + praktisch (DMYV/DSV)' },
         { k: 'Prüfungsgebühr', v: '108,71 €' },
         { k: 'Mindestalter', v: '15 Jahre' },
       ]}
     />
+  </PageHead>
 
-    <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
-    <section class="pg-section">
-      <div class="pg-answer">
-        <p class="pg-answer-label">Auf den Punkt</p>
-        <p class="pg-answer-text">
-          Das UBI (UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk) berechtigt zum Bedienen von UKW-Funkanlagen auf Binnenschifffahrtsstraßen. Die Prüfung besteht aus einem theoretischen Teil mit 22 Multiple-Choice-Fragen in 60 Minuten – bestanden ab 17 richtigen Antworten – und einem praktischen Teil mit Pflichtaufgaben (ATIS-Einstellung, Gerätekunde sowie Not-, Dringlichkeits- und Sicherheitsmeldungen). Mindestalter: 15 Jahre. Boatpass trainiert den vollständigen amtlichen Fragenkatalog (130 Fragen) mit Prüfungssimulation und Fehlertraining.
-        </p>
-      </div>
-    </section>
+  <PageLayout>
+    <PageToc slot="aside" lang="de" />
 
     <!-- Was ist UBI -->
     <section class="pg-section">
       <h2 class="pg-h2">Was ist das UBI?</h2>
+      <div class="pg-answer pg-answer--in">
+        <p class="pg-answer-label">Auf den Punkt</p>
+        <p class="pg-answer-text">
+          Das UBI (UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk) berechtigt zum Bedienen von UKW-Funkanlagen auf Binnenschifffahrtsstraßen. Die Prüfung besteht aus einem theoretischen Teil mit <strong>22 Multiple-Choice-Fragen in 60 Minuten</strong> – bestanden <strong>ab 17 richtigen Antworten</strong> – und einem praktischen Teil mit Pflichtaufgaben (Textaufnahme, Textabgabe und Gerätebedienung mit Fallbeispielen). Mindestalter: 15 Jahre. BoatPass trainiert den vollständigen amtlichen Fragenkatalog (130 Fragen) mit Prüfungssimulation und Fehlertraining.
+        </p>
+      </div>
       <p class="pg-p">
-        Das <strong>UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk (UBI)</strong> ist die amtliche bzw. amtlich anerkannte Erlaubnis zum Bedienen und Beaufsichtigen einer Schiffsfunkstelle auf Binnenschifffahrtsstraßen. Die Prüfung wird von den Prüfungsausschüssen des Deutschen Segler-Verbands (DSV) abgenommen. Mindestalter: 15 Jahre.
+        Das <strong>UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk (UBI)</strong> ist die amtliche bzw. amtlich anerkannte Erlaubnis zum Bedienen und Beaufsichtigen einer Schiffsfunkstelle auf Binnenschifffahrtsstraßen. Die Prüfung nehmen die Prüfungsausschüsse des Deutschen Motoryachtverbands (DMYV) und des Deutschen Segler-Verbands (DSV) ab. Mindestalter: 15 Jahre.
       </p>
       <p class="pg-p">
         Das UBI ist <strong>unabhängig vom SBF Binnen</strong> – du kannst es separat erwerben. In der Praxis empfiehlt sich jedoch die gemeinsame Vorbereitung, da viele Binnenschiffer beide Zeugnisse benötigen.
       </p>
     </section>
 
-    <!-- So hilft Boatpass beim UBI: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
+    <!-- So hilft BoatPass beim UBI: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
     <section class="pg-section">
-      <h2 class="pg-h2">So hilft Boatpass beim UBI</h2>
+      <h2 class="pg-h2">So hilft BoatPass beim UBI</h2>
       <div class="pg-rows">
         {([
           { icon: 'book', title: 'Vollständiger UBI-Fragenkatalog', desc: 'Alle offiziellen UBI-Fragen zu Binnenfunk und ATIS – vollständig abgedeckt, immer aktuell.' },
@@ -193,9 +191,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
-    <section class="pg-section">
-      <CatalogSources lang="de" only="ubi" />
-    </section>
+    <CatalogSources lang="de" only="ubi" />
 
     <!-- Wer braucht es -->
     <section class="pg-section">
@@ -223,23 +219,9 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- Prüfungsaufbau -->
     <section class="pg-section">
       <h2 class="pg-h2">UBI-Prüfung: Aufbau & Inhalte</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Prüfungsform</p>
-          <p class="pg-card-text">Schriftlich + praktisch<br>DSV-Prüfungsausschuss</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Theorie</p>
-          <p class="pg-card-text">Multiple Choice<br>Revier- & Betriebskunde</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Praxis</p>
-          <p class="pg-card-text">Sprechübungen<br>Notrufe & Verfahren</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Prüfungsgebühr</p>
-          <p class="pg-card-text">ca. 109 €<br>Gesamtprüfung (DSV)</p>
-        </div>
+      <div class="pg-kvs">
+        <div class="pg-kv"><p class="pg-kv-k">Theorie</p><p class="pg-kv-v">Multiple Choice, Revier- & Betriebskunde</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Praxis</p><p class="pg-kv-v">Textaufnahme, Textabgabe & Gerätebedienung</p></div>
       </div>
       <div class="pg-card pg-card--soft">
         <p class="pg-note">
@@ -249,7 +231,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <div class="pg-card pg-card--note pg-card--hint">
         <span class="pg-row-icon pg-row-icon--hint"><Icon name="lightbulb" size={20} strokeWidth={1.75} /></span>
         <p class="pg-note">
-          <strong>Schon ein Seefunkzeugnis?</strong> Für Inhaber des <a href="/src/" class="pg-inline-link">SRC</a> oder <a href="/lrc/" class="pg-inline-link">LRC</a> sind die theoretische und die praktische UBI-Prüfung verkürzt – beide Prüfungen sind ggf. sogar an einem Tag möglich.
+          <strong>Schon ein Seefunkzeugnis?</strong> Für Inhaber des <a href="/src/" class="pg-inline-link">SRC</a> oder <a href="/lrc/" class="pg-inline-link">LRC</a> sind die theoretische und die praktische UBI-Prüfung verkürzt (Theorie: 10 Fragen in 30 Minuten) – beide Prüfungen sind ggf. sogar an einem Tag möglich.
         </p>
       </div>
     </section>
@@ -283,7 +265,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
       </div>
       <p class="pg-note pg-note--sm pg-note--after">
-        Stand der Gebühren laut DSV. Wiederholung von Theorie <u>oder</u> Praxis: 45,64 €. Bei Auslandsprüfungen können zusätzliche Reisekosten anfallen. Diese amtlichen Gebühren sind unabhängig vom Boatpass UBI-Lernmodul (einmalig {priceText('ubi', 'de')}).
+        Stand der Gebühren laut DSV. Wiederholung von Theorie <u>oder</u> Praxis: 45,64 €. Bei Auslandsprüfungen können zusätzliche Reisekosten anfallen. Diese amtlichen Gebühren sind unabhängig vom BoatPass UBI-Lernmodul (einmalig {priceText('ubi', 'de')}).
       </p>
     </section>
 
@@ -312,18 +294,18 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </div>
     </section>
 
-    <!-- Boatpass UBI-Modul verfügbar -->
+    <!-- BoatPass UBI-Modul verfügbar -->
     <section class="pg-section">
       <div class="pg-cta">
         <div class="pg-cta-text">
           <p class="pg-eyebrow">Jetzt verfügbar</p>
-          <h2 class="pg-h2">Boatpass UBI-Modul</h2>
-          <p class="pg-p">Das UBI-Modul für Boatpass ist da – mit dem gleichen Lernkonzept wie SBF Binnen & See: offizieller Fragenkatalog, Prüfungssimulation und Fehlertraining. Einmalig <strong><PlatformPrice product="ubi" lang="de" /></strong>, kein Abo.</p>
+          <h2 class="pg-h2">BoatPass UBI-Modul</h2>
+          <p class="pg-p">Das UBI-Modul für BoatPass ist da – mit dem gleichen Lernkonzept wie SBF Binnen & See: offizieller Fragenkatalog, Prüfungssimulation und Fehlertraining. Einmalig <strong><PlatformPrice product="ubi" lang="de" /></strong>, kein Abo.</p>
         </div>
         <div class="pg-cta-buy">
           <p class="pg-cta-price"><span class="h-num"><PlatformPrice product="ubi" lang="de" alt /></span> <span class="pg-cta-unit">Einmalkauf</span></p>
           <a class="h-btn h-btn--sm" href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="page-module">
-            UBI-Modul in der App freischalten
+            Kostenlos starten
             <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
             <span class="sr-only h-off-desktop">(öffnet in neuem Tab)</span>
           </a>
@@ -334,14 +316,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Häufige Fragen zum UBI</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Interne Links -->
@@ -350,11 +325,11 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <!-- Höchstens sechs Links zum Schein, Rest über den Ratgeber, wie auf den SBF-Seiten (Design-Audit 28.11.2026). -->
       <ul class="pg-related">
         <li><a href="/funkschein-app/">Funkschein-Apps im Vergleich<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/ubi-fragenkatalog-2026/">UBI-Fragenkatalog 2026: Das ändert sich zum 1. Oktober<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/blog/ubi-fragenkatalog-2026/">UBI-Fragenkatalog 2026: Das gilt seit dem 1. Oktober<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/ubi-vs-src-funkschein/">UBI oder SRC – welches Funkzeugnis brauchst du?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/notsignale-auf-see/">Notsignale auf See: diese Seenotsignale musst du kennen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/gps-kartenplotter-funkgeraet-moderne-navigation/">GPS, Kartenplotter und Funkgerät – moderne Navigation an Bord<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/sbf-binnen/">SBF Binnen lernen mit Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/sbf-binnen/">SBF Binnen lernen mit BoatPass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
       <PageLink lang="de" href="/blog/" class="pg-link--spaced">Alle Artikel im Ratgeber</PageLink>
     </section>

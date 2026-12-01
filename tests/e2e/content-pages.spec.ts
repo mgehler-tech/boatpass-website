@@ -17,12 +17,16 @@ test.describe('SBF-Kosten', () => {
   test('DE: Kopf, Leiste mit Gebühren, Tabelle mit Zeilenköpfen', async ({ page }) => {
     await expectMigrated(page, '/sbf-kosten/', { h1: /kostet/i, facts: 5 });
     await expect(page.locator('.pg-aside dl.pg-facts')).toContainText('178,61 €');
-    await expect(page.locator('.pg-aside dl.pg-facts')).toContainText('340–400');
+    await expect(page.locator('.pg-aside dl.pg-facts')).toContainText('500–650');
     await expect(page.locator('.pg-aside .pg-aside-price')).toContainText(/ab/);
     const table = page.locator('.pg-table table').first();
     expect(await table.locator('tbody th[scope="row"]').count()).toBeGreaterThanOrEqual(3);
     await page.setViewportSize({ width: 360, height: 780 });
-    expect(await page.locator('.pg-table').first().evaluate(el => el.scrollWidth > el.clientWidth)).toBe(true);
+    // Am Handy stapeln die Zeilen: kein seitliches Wischen, Spaltenname vor dem Wert (M3).
+    expect(await page.locator('.pg-table').first().evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+    await expect(table.locator('tbody tr').first().locator('.pg-table-k').first()).toBeVisible();
+    // Kostenwege als maßstäbliche Balken (L4)
+    await expect(page.locator('.cb-bar')).toHaveCount(2);
   });
   test('EN parity', async ({ page }) => {
     await expectMigrated(page, '/en/sbf-costs/', { h1: /cost/i, facts: 5 });
@@ -174,17 +178,17 @@ test.describe('Fahrschulen', () => {
   const berlin = cities.find(c => c.slug === 'berlin')!;   // inland
   const hamburg = cities.find(c => c.slug === 'hamburg')!; // both
 
-  test('Übersicht DE: breite Spalte, Info-Kasten mit Icon, eine Karte je Stadt', async ({ page }) => {
+  test('Übersicht DE: breite Spalte, Info-Kasten mit Icon, Städte als zwei Listen nach Revier', async ({ page }) => {
     await expectMigrated(page, '/bootsfahrschulen/', { h1: /Bootsfahrschule/, facts: 0, cta: false });
-    await expect(page.locator('.city-grid .city-card')).toHaveCount(cities.length);
+    await expect(page.locator('.pg-lrows')).toHaveCount(2);
+    await expect(page.locator('.pg-lrows a')).toHaveCount(cities.length);
     await expect(page.locator('.pg-answer--icon .pg-row-icon svg')).toHaveCount(1);
-    await expect(page.locator('.city-card .city-link svg')).toHaveCount(cities.length);
   });
   test('Übersicht EN parity', async ({ page }) => {
     await expectMigrated(page, '/en/boat-schools/', { h1: /Boat Schools/, facts: 0, cta: false });
-    await expect(page.locator('.city-grid .city-card')).toHaveCount(cities.length);
+    await expect(page.locator('.pg-lrows')).toHaveCount(2);
+    await expect(page.locator('.pg-lrows a')).toHaveCount(cities.length);
     await expect(page.locator('.pg-answer--icon .pg-row-icon svg')).toHaveCount(1);
-    await expect(page.locator('.city-card .city-link svg')).toHaveCount(cities.length);
   });
   test('Berlin (Binnen): Kennzahlen aus den Stadtdaten, Schulkarten, Karten-Banner', async ({ page }) => {
     await expectMigrated(page, `/bootsfahrschulen/${berlin.slug}/`, { h1: /Berlin/, facts: 4 });
@@ -197,10 +201,12 @@ test.describe('Fahrschulen', () => {
     await expect(page.locator('.pg-school')).toHaveCount(berlin.schools.length);
     await expect(page.locator('.pg-school .pg-pill')).toHaveCount(berlin.schools.reduce((n, s) => n + s.licenses.length, 0));
     await expect(page.locator('a.pg-banner[href*="google"]')).toHaveCount(1);
-    // Abschnittsstruktur: zwei Info-Karten plus Schein-Link unter „Gewässer“, zwei Kennzahlen
-    // zur Prüfung (amtliche Gebühr, „ab 9,99 €“), drei Lernzeilen unter „Theorie“.
-    const waterways = page.locator('.pg-section').first();
-    await expect(waterways.locator('.pg-card')).toHaveCount(2);
+    // Fahrschulen zuerst, der Kopf führt hin (Audit 2, U10). Danach „Gewässer“ mit Schein-Link
+    // (ohne die doppelten Info-Karten), zwei Kennzahlen zur Prüfung, drei Lernzeilen.
+    await expect(page.locator('.pg-section').first()).toHaveAttribute('id', 'fahrschulen');
+    await expect(page.locator('.pg-actions a[href="#fahrschulen"]')).toBeVisible();
+    const waterways = page.locator('.pg-section').nth(1);
+    await expect(waterways.locator('.pg-card')).toHaveCount(0);
     await expect(waterways.locator('ul.pg-related li')).toHaveCount(1);
     await expect(page.locator('.pg-kpi')).toHaveCount(2);
     await expect(page.locator('.pg-kpi').first()).toContainText('130,78');
@@ -208,7 +214,7 @@ test.describe('Fahrschulen', () => {
     await expect(page.locator('.pg-rows .pg-row')).toHaveCount(3);
     await expect(page.locator('.pg-rows .pg-row .pg-row-icon svg')).toHaveCount(3);
     // Schulkarten-Links bleiben 44 px hohe Tap-Flächen (WCAG 2.5.5, frühere Korrektur).
-    const link = (await page.locator('.pg-school a').first().boundingBox())!;
+    const link = (await page.locator('.pg-school-link').first().boundingBox())!;
     expect(link.height).toBeGreaterThanOrEqual(44);
   });
   test('Hamburg (beides): Schein-Paar nennt beide Scheine', async ({ page }) => {
@@ -224,10 +230,11 @@ test.describe('Fahrschulen', () => {
     await expect(page.locator('.pg-aside .pg-aside-price')).toContainText(/from/);
     await expect(page.locator('.pg-school')).toHaveCount(hamburg.schools.length);
     await expect(page.locator('a.pg-banner[href*="google"]')).toHaveCount(1);
-    // Abschnittsstruktur wie DE: zwei Info-Karten plus Schein-Links (Hamburg: beide Scheine),
+    // Abschnittsstruktur wie DE: Fahrschulen zuerst, dann Gewässer mit Schein-Links (Hamburg: beide Scheine),
     // zwei Kennzahlen (Kombi-Gebühr, „from €9.99“), drei Lernzeilen mit Icons.
-    const waterways = page.locator('.pg-section').first();
-    await expect(waterways.locator('.pg-card')).toHaveCount(2);
+    await expect(page.locator('.pg-section').first()).toHaveAttribute('id', 'schools');
+    const waterways = page.locator('.pg-section').nth(1);
+    await expect(waterways.locator('.pg-card')).toHaveCount(0);
     await expect(waterways.locator('ul.pg-related li')).toHaveCount(2);
     await expect(page.locator('.pg-kpi')).toHaveCount(2);
     await expect(page.locator('.pg-kpi').first()).toContainText('178.61');

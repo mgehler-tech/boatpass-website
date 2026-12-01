@@ -5,6 +5,7 @@ import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
 import Icon from '../../components/Icon.astro';
 import { formatPrice, minPrice, priceText, storePrice, PRICES, type ProductKey } from '../../data/stores';
+import PageFaq from '../../components/page/PageFaq.astro';
 
 // Preise aus src/data/stores.ts; abweichende Store-Preise nennt priceText() beide.
 const pt = (k: ProductKey) => priceText(k, 'en');
@@ -17,35 +18,35 @@ const funkFrom = minPrice(['ubi', 'src', 'lrc'], 'en');
 const categories: { id: string; title: string; faqs: { q: string; a: string }[] }[] = [
   {
     id: 'basics',
-    title: 'Basics & Licenses',
+    title: 'Basics & Licences',
     faqs: [
       {
         q: 'What is the Sportbootführerschein (SBF)?',
-        a: 'The Sportbootführerschein (SBF) is the official German boating license for recreational motorized vessels. It is required for motorboats with more than 15 HP (11 kW) on federal waterways. There are two variants: SBF Inland (Binnen) for inland waterways and SBF Coastal (See) for coastal waters. Both can be taken together in a combined exam.',
+        a: 'The Sportbootführerschein (SBF) is the official German boating licence for recreational motorized vessels. It is required for motorboats with more than 15 HP (11.03 kW) on Germany\'s federal inland and coastal waterways. There are two variants: SBF Inland (Binnen) for inland waterways and SBF Coastal (See) for coastal waters. Both can be taken together in a combined exam.',
       },
       {
         q: 'What is the difference between SBF Inland and SBF Coastal?',
-        a: 'The SBF Inland (Binnen) authorizes you to navigate inland shipping waterways – rivers, canals, and inland lakes. The SBF Coastal (See) is valid on coastal shipping waterways along Germany\'s North Sea and Baltic Sea coast. These are two separate licenses, each requiring its own exam. If you want to navigate both areas, you need both – or take the combined exam.',
+        a: 'The SBF Inland (Binnen) authorises you to navigate inland shipping waterways – rivers, canals, and inland lakes. The SBF Coastal (See) is valid on coastal shipping waterways along Germany\'s North Sea and Baltic Sea coast. These are two separate licences, each requiring its own exam. If you want to navigate both areas, you need both – or take the combined exam.',
       },
       {
         q: 'Which radio certificates exist – and do I need one?',
-        a: 'As soon as you operate a radio on board, you need the matching radio operator certificate. For inland radio (rivers, canals) that is the UBI (VHF radiotelephone certificate for inland waterways). For coastal sea radio it is the SRC (Short Range Certificate), and for worldwide sea radio including MF/HF and satellite it is the LRC (Long Range Certificate). These radio certificates are independent of the SBF and are offered as separate learning modules in Boatpass.',
+        a: 'As soon as you operate a radio on board, you need the matching radio operator certificate. For inland radio (rivers, canals) that is the UBI (VHF radiotelephone certificate for inland waterways). For coastal sea radio it is the SRC (Short Range Certificate), and for worldwide sea radio including MF/HF and satellite it is the LRC (Long Range Certificate). These radio certificates are independent of the SBF and are offered as separate learning modules in BoatPass.',
       },
       {
-        q: 'Which license do I need for my waters?',
-        a: 'Rule of thumb: for a motorboat over 15 HP you need the SBF Inland on inland waters and the SBF Coastal at the coast. If a radio is on board, add the matching radio certificate – UBI for inland, SRC for coastal, LRC for worldwide voyages. You\'ll find an overview of all licenses on the "Licenses" page.',
+        q: 'Which licence do I need for my waters?',
+        a: 'Rule of thumb: for a motorboat over 15 HP you need the SBF Inland on inland waters and the SBF Coastal at the coast. If a radio is on board, add the matching radio certificate – UBI for inland, SRC for coastal, LRC for worldwide voyages. You\'ll find an overview of all licences on the "Licences" page.',
       },
       {
         q: 'Do I need the SBF Coastal or SBF Inland for the Baltic Sea?',
-        a: 'For the North Sea and Baltic Sea you need the SBF Coastal (See), because coastal waters are sea shipping waterways – the SBF Inland is not sufficient there. Important: the border between coastal and inland does not run along the coastline but at the river mouths. On the Elbe, for example, you need the SBF Coastal up to Hamburg and the SBF Inland above it. Lake Constance has its own rule (Bodensee-Schifferpatent). If you want to navigate both coastal and inland waters, take both licenses – cheapest as a combined exam. See our <a href="/en/blog/sbf-validity-which-license-where/" class="pg-inline-link">full guide on SBF validity</a> for a complete overview of which license applies where.',
+        a: 'For the North Sea and Baltic Sea you need the SBF Coastal (See), because coastal waters are sea shipping waterways – the SBF Inland is not sufficient there. Important: the border between coastal and inland does not run along the coastline but often far upriver. On the Elbe, for example, you need the SBF Coastal up to Hamburg and the SBF Inland above it. Lake Constance has its own rule (Bodensee-Schifferpatent). If you want to navigate both coastal and inland waters, take both licences – cheapest as a combined exam. See the <a href="/en/blog/sbf-validity-which-license-where/" class="pg-inline-link">full guide on SBF validity</a> for a complete overview of which licence applies where.',
       },
       {
         q: 'SRC or UBI – which radio certificate do I need?',
-        a: 'It depends on your waters. For coastal sea radio – a VHF marine radio with DSC – you need the SRC (Short Range Certificate). For inland radio on rivers and canals, the UBI (VHF radiotelephone certificate for inland waterways) applies. The SRC is not valid for inland radio, and the UBI is not valid for sea radio – if you navigate both, you need both certificates. In Boatpass you learn UBI and SRC as separate modules for a one-time ' + pt('ubi') + ' each.',
+        a: 'It depends on your waters. For coastal sea radio – a VHF marine radio with DSC – you need the SRC (Short Range Certificate). For inland radio on rivers and canals, the UBI (VHF radiotelephone certificate for inland waterways) applies. The SRC is not valid for inland radio. The UBI does not entitle you to take part in the GMDSS, but on federal waterways of zones 1 and 2 it also covers the maritime mobile service. If you use radio both at the coast and inland, you need both certificates. It is best to take the SRC first, because a shortened supplementary exam is then enough for the UBI. In BoatPass you learn UBI and SRC as separate modules for a one-time ' + pt('ubi') + ' each.',
       },
       {
         q: 'What is the difference between SRC and LRC?',
-        a: 'Both are sea radio certificates and differ mainly in range. The SRC (Short Range Certificate) covers VHF sea radio with DSC in the coastal area (sea area A1, about 35 nautical miles). The LRC (Long Range Certificate) additionally covers worldwide sea radio via MF/HF (medium and short wave) and satellite (sea areas A1–A4) – required for offshore and blue-water sailing. For coastal waters the SRC is enough; the LRC builds on it and is the choice for the open sea. In Boatpass both are available as separate modules (SRC ' + pt('src') + ', LRC ' + pt('lrc') + ').',
+        a: 'Both are sea radio certificates and differ mainly in range. The SRC (Short Range Certificate) covers VHF sea radio with DSC in the coastal area (sea area A1, about 35 nautical miles). The LRC (Long Range Certificate) additionally covers worldwide sea radio via MF/HF (medium and short wave) and satellite (sea areas A1–A4) – required for offshore and blue-water sailing. For coastal waters the SRC is enough; the LRC builds on it and is the choice for the open sea. In BoatPass both are available as separate modules (SRC ' + pt('src') + ', LRC ' + pt('lrc') + ').',
       },
     ],
   },
@@ -55,27 +56,27 @@ const categories: { id: string; title: string; faqs: { q: string; a: string }[] 
     faqs: [
       {
         q: 'What is the minimum age for the SBF?',
-        a: 'The minimum age for the SBF Inland and SBF Coastal under motor is 16 years each. For the SBF Inland under sail, 14 years is enough. You may register for the exam a little earlier (from about 15 years and 9 months) – you only need to reach the minimum age by the time the license is handed over. Even operating a license-free motorboat up to 15 HP requires you to be at least 16 on inland waterways (section 1.09 BinSchStrO). On federal coastal waterways (Seeschifffahrtsstraßen) there is no statutory minimum age for license-free boats; parents remain responsible there. More on the age rules for children and teenagers on the water – including rowing boats, SUPs and the DSV youth sailing certificate – in the <a href="/en/blog/minimum-age-children-boat-germany/" class="pg-inline-link">article "What minimum age applies to driving a boat?"</a>.',
+        a: 'The minimum age for the SBF Inland and SBF Coastal under motor is 16 years each. For the SBF Inland under sail, 14 years is enough. You may register for the exam a little earlier (from about 15 years and 9 months) – you only need to reach the minimum age by the time the licence is handed over. Even operating a licence-free motorboat up to 15 HP requires you to be at least 16 on inland waterways (section 1.09 BinSchStrO). Exception: on certain stretches listed in section 1.09 no. 5, age 12 is enough if the boat is no longer than 5 m, the engine has at most 3.68 kW (5 HP) and the membership card of a recognised water sports club is carried on board. On federal coastal waterways (Seeschifffahrtsstraßen) there is no statutory minimum age for licence-free boats; parents remain responsible there. More on the age rules for children and teenagers on the water – including rowing boats, SUPs and the DSV youth sailing certificate – in the <a href="/en/blog/minimum-age-children-boat-germany/" class="pg-inline-link">article "What minimum age applies to driving a boat?"</a>.',
       },
       {
         q: 'Which documents do I need to register for the exam?',
-        a: 'To register with the examination board (DMYV or DSV) you need: the application for admission, a medical certificate for SBF applicants (vision, hearing and color test, valid for 12 months; under section 7 SpFV the doctor sends it directly to the examination board), a biometric passport photo (35 × 45 mm), proof of reliability (a copy of your car driving license or a police clearance certificate of type O), and the exam fee. No course attendance is required – you may register even after preparing solely with the Boatpass app.',
+        a: 'To register with the examination board (DMYV or DSV) you need: the application for admission, a medical certificate for SBF applicants (vision, hearing and colour test, valid for 12 months; under section 7 SpFV the doctor sends it directly to the examination board), a biometric passport photo (35 × 45 mm), proof of reliability (a copy of your car driving licence or a police clearance certificate of type O), and the exam fee. No course attendance is required – you may register even after preparing solely with the BoatPass app.',
       },
       {
-        q: 'Do I even need a boating license? (The 15 HP rule)',
-        a: 'In Germany you may operate motorboats up to and including 15 HP (11.03 kW) without a boating license – on both inland and sea shipping waterways, on inland waters from age 16. Only above 15 HP does the SBF become mandatory. Exceptions: <a href="/en/blog/lake-constance-boat-license/" class="pg-inline-link">Lake Constance (Bodensee-Schifferpatent)</a> has a lower limit, and individual zones (e.g. a section of the Spree in Berlin) require a license regardless of engine power. For the open sea or a <a href="/en/blog/charter-certificate-rent-boat-without-license/" class="pg-inline-link">charter abroad</a> you almost always need the SBF Coastal.',
+        q: 'Do I even need a boating licence? (The 15 HP rule)',
+        a: 'In Germany you may operate motorboats up to and including 15 HP (11.03 kW) without a boating licence – on both inland and sea shipping waterways, on inland waters from age 16. Only above 15 HP does the SBF become mandatory. Exceptions: <a href="/en/blog/lake-constance-boat-license/" class="pg-inline-link">Lake Constance (Bodensee-Schifferpatent)</a> has a lower limit, and on one section of the Spree in Berlin (Kanzleramtssteg to Oberbaumbrücke) boats with less than 11.04 kW may only pass if the engine has at least 3.69 kW and the skipper holds a licence; boats without an engine are not allowed there at all. For the open sea or a <a href="/en/blog/charter-certificate-rent-boat-without-license/" class="pg-inline-link">charter abroad</a> you almost always need the SBF Coastal.',
       },
       {
         q: 'Does the 0.5 blood alcohol limit apply on a boat like in a car?',
-        a: 'No, not in that form. Recreational boats are not governed by road traffic law (StVG) but by the inland waterway rules (BinSchStrO) or the sea waterway rules (SeeSchStrO): the skipper must be fit to navigate at all times. Intoxication becomes a criminal offense under § 315a StGB – relative unfitness can already apply at low levels combined with signs of impairment, and absolute unfitness from 1.1 per mille. The safe rule: as a skipper you do not drink alcohol. More in the <a href="/en/blog/blood-alcohol-limit-boat/" class="pg-inline-link">article on the blood alcohol limit on a boat</a>.',
+        a: 'Yes. From 0.5 per mille in your blood or 0.25 mg/l in your breath you must not operate a recreational boat. The rule is not found in road traffic law (StVG) but in the inland waterway rules (section 1.02 no. 7 BinSchStrO) and the sea waterway rules (section 3 para. 4 SeeSchStrO). The limit for THC is 3.5 ng/ml in blood serum. Intoxication becomes a criminal offence under § 315a StGB – relative unfitness can already apply at low levels combined with signs of impairment, and absolute unfitness from 1.1 per mille. The safe rule: as a skipper you do not drink alcohol. More in the <a href="/en/blog/blood-alcohol-limit-boat/" class="pg-inline-link">article on the blood alcohol limit on a boat</a>.',
       },
       {
-        q: 'How long is the boating license valid?',
-        a: 'The German boating license has no expiry – it is valid for life, with no renewal needed. Since 2018 it has been issued in credit-card format with the ICC (International Certificate of Competence) on the back, According to UNECE, 22 states formally recognise the ICC; in many other charter areas such as Greece, Italy or Spain it is usually accepted in practice. Before a charter, check the rules of the destination country. Old paper licenses without an ICC can be converted to the new format via the DMYV or DSV.',
+        q: 'How long is the boating licence valid?',
+        a: 'The German boating licence has no expiry – it is valid for life, with no renewal needed. Since 2018 it has been issued in credit-card format with the ICC (International Certificate of Competence) on the back. According to UNECE, 22 states formally recognise the ICC; in many other charter areas such as Greece, Italy or Spain it is usually accepted in practice. Before a charter, check the rules of the destination country. Old paper licences without an ICC can be converted to the new format via the DMYV or DSV.',
       },
       {
         q: 'What is the charter certificate – and does it replace the SBF?',
-        a: 'The charter certificate (officially Charterbescheinigung) allows you to operate a rented boat without a boating license on certain designated inland waters – above all the Mecklenburg Lake District. Conditions: the boat is at most 15 m long and 12 km/h fast, the minimum age is usually 16, plus a 2–3 hour briefing by the rental company. Rules such as a night-travel ban and a no-go from wind force 4 apply. The charter certificate does not replace the SBF: it is valid only for the rented boat, only in the designated area, and not abroad. Details in the <a href="/en/blog/charter-certificate-rent-boat-without-license/" class="pg-inline-link">article on the charter certificate</a>.',
+        a: 'The charter certificate (officially Charterbescheinigung) allows you to operate a rented boat without a boating licence on certain designated inland waters – above all the Mecklenburg Lake District. Conditions: the boat has fixed sleeping berths, is shorter than 15 m and at most 12 km/h fast, and is approved for no more than 12 people. In addition, the rental company must give you a briefing of at least three hours. Rules such as a night-travel ban and a no-go from wind force 4 apply. The charter certificate does not replace the SBF: it is valid only for the rented boat, only in the designated area, and not abroad. Details in the <a href="/en/blog/charter-certificate-rent-boat-without-license/" class="pg-inline-link">article on the charter certificate</a>.',
       },
     ],
   },
@@ -85,49 +86,49 @@ const categories: { id: string; title: string; faqs: { q: string; a: string }[] 
     faqs: [
       {
         q: 'How does the SBF theory exam work?',
-        a: 'Both licenses have a written theory exam. For the SBF Inland, the paper consists of 30 questions (7 base questions + 23 specific inland questions) to be answered in 45 minutes. You pass by answering at least 5 of 7 base questions and at least 18 of 23 specific questions correctly. The SBF Coastal additionally includes a navigation task with 9 questions (at least 7 correct), for a total of 39 questions in 60 minutes. The theory exam is followed by a practical exam on the water.',
+        a: 'Both licences have a written theory exam. For the SBF Inland, the paper consists of 30 questions (7 base questions + 23 specific inland questions) to be answered in 45 minutes. You pass by answering at least 5 of 7 base questions and at least 18 of 23 specific questions correctly. The SBF Coastal additionally includes a navigation task with 9 questions (at least 7 correct), for a total of 39 questions in 60 minutes. The theory exam is followed by a practical exam on the water.',
       },
       {
         q: 'Do I need to attend a course, or can I self-study?',
-        a: 'A course is not required – you can prepare entirely on your own. The official question catalogs are publicly available, and apps like Boatpass enable structured study without a sailing school. Many candidates pass the theory exam without a course. For the practical exam, at least one day of practice on the water is recommended.',
+        a: 'A course is not required – you can prepare entirely on your own. The official question catalogues are publicly available, and apps like BoatPass enable structured study without a sailing school. Many candidates pass the theory exam without a course. For the practical exam, at least one day of practice on the water is recommended.',
       },
       {
         q: 'How long does preparation take?',
-        a: 'With consistent studying (20–30 minutes daily), 4–6 weeks for the theory part is realistic. Working systematically through the official question catalog and reviewing mistakes helps you get exam-ready faster. The Boatpass app tracks your progress and specifically trains your weak areas.',
+        a: 'With consistent studying (30–45 minutes daily), 3–6 weeks for the theory part is realistic. Working systematically through the official question catalogue and reviewing mistakes helps you get exam-ready faster. The BoatPass app tracks your progress and specifically trains your weak areas.',
       },
       {
         q: 'Is the German SBF valid abroad?',
-        a: 'The SBF Inland is recognized on German inland waterways. Abroad, national regulations apply – in many European countries the SBF is sufficient, while others additionally require the ICC (International Certificate of Competence), which you can obtain based on your German license. For details on specific charter destinations, see our <a href="/en/blog/sbf-valid-abroad/" class="pg-inline-link">article on the SBF abroad</a> covering Croatia, the Netherlands and Italy.',
+        a: 'The SBF Inland is recognised on German inland waterways. Abroad, national regulations apply – in many European countries the SBF is sufficient, while others additionally require the ICC (International Certificate of Competence), which you can obtain based on your German licence. For details on specific charter destinations, see the <a href="/en/blog/sbf-valid-abroad/" class="pg-inline-link">article on the SBF abroad</a> covering Croatia, the Netherlands and Italy.',
       },
       {
         q: 'How many mistakes are allowed in the SBF exam?',
-        a: 'For the SBF Inland you may answer at most 2 of 7 base questions and 5 of 23 specific questions incorrectly – you pass with at least 5 base and 18 specific questions correct. For the SBF Coastal the same applies to base and specific questions; additionally you must solve at least 7 of the 9 navigation tasks correctly (at most 2 mistakes). In the Boatpass exam simulation you instantly see whether you would have passed by these official criteria.',
+        a: 'For the SBF Inland you may answer at most 2 of 7 base questions and 5 of 23 specific questions incorrectly – you pass with at least 5 base and 18 specific questions correct. For the SBF Coastal the same applies to base and specific questions; additionally you must solve at least 7 of the 9 navigation tasks correctly (at most 2 mistakes). In the BoatPass exam simulation you instantly see whether you would have passed by these official criteria.',
       },
       {
         q: 'What happens if I fail the SBF exam?',
-        a: 'You can retake the exam – failed parts are repeated individually. If you only failed the theory or only the practical, you repeat just that part; a part you have already passed usually does not have to be retaken. For a retake the fee for that part is charged again, according to the fee tables of the examination boards roughly €37–48 for the theory and €40–48 for the practical. Important: all parts must be passed within one year of the first part. With the targeted mistake training in Boatpass you revise exactly the topics that tripped you up. For what to do right after a failed attempt, see the <a href="/en/blog/failed-sbf-inland-exam-what-to-do-next/" class="pg-inline-link">article on failing the SBF Inland exam</a>.',
+        a: 'You can retake the exam – failed parts are repeated individually. If you only failed the theory or only the practical, you repeat just that part; a part you have already passed usually does not have to be retaken. For a retake the fee for that part is charged again, according to the fee tables of the examination boards roughly €37–48 for the theory and €40–48 for the practical. Important: all parts must be passed within one year of the first part. With the targeted mistake training in BoatPass you revise exactly the topics that tripped you up. For what to do right after a failed attempt, see the <a href="/en/blog/failed-sbf-inland-exam-what-to-do-next/" class="pg-inline-link">article on failing the SBF Inland exam</a>.',
       },
       {
         q: 'How hard is the navigation task in the SBF Coastal exam?',
-        a: 'The navigation task is considered the most demanding part of the SBF Coastal by many, but it is very learnable. You work with an official training chart and solve 9 tasks covering courses (<a href="/en/blog/compass-variation-deviation-explained/" class="pg-inline-link">compass course, magnetic variation and deviation</a>), position and distance fixing, and tides. At least 7 of the 9 tasks must be correct. With some practice using the chart, plotting dividers and the course triangle, the task becomes routine – Boatpass trains the related questions from the official catalog.',
+        a: 'The navigation task is considered the most demanding part of the SBF Coastal by many, but it is very learnable. You work with an official training chart and solve 9 tasks covering courses (<a href="/en/blog/compass-variation-deviation-explained/" class="pg-inline-link">compass course, magnetic variation and deviation</a>), and position and distance fixing. Tides do not appear in any of the 15 official navigation tasks. At least 7 of the 9 tasks must be correct. With some practice using the chart, plotting dividers and the course triangle, the task becomes routine – BoatPass trains the related questions from the official catalogue.',
       },
     ],
   },
   {
-    id: 'catalog',
-    title: 'Question Catalogs',
+    id: 'catalogue',
+    title: 'Question Catalogues',
     faqs: [
       {
-        q: 'How many questions are in the official SBF catalog?',
-        a: 'The official SBF question catalog is set by the DSV and DMYV and published freely via ELWIS. Under motor, the inland catalog contains 72 base questions and 181 specific questions (253 in total), plus 47 sailing questions for the sailing scope. The coastal catalog contains 72 base questions and 213 specific coastal questions (285 in total). Boatpass contains the complete current catalog for both licenses.',
+        q: 'How many questions are in the official SBF catalogue?',
+        a: 'The official SBF question catalogue is issued by the Federal Ministry of Transport in its official gazette (Verkehrsblatt) and published freely via ELWIS. The DSV and DMYV hold the exams. Under motor, the inland catalogue contains 72 base questions and 181 specific questions (253 in total), plus 47 sailing questions for the sailing scope. The coastal catalogue contains 72 base questions and 213 specific coastal questions (285 in total). BoatPass contains the complete current catalogue for both licences.',
       },
       {
-        q: 'Which catalog do the radio modules (UBI, SRC, LRC) use?',
-        a: 'The radio certificates have their own official question catalog – not the ELWIS/SBF catalog. The exam questions for the sea radio certificates SRC and LRC and for the inland radio certificate UBI are issued by the Bundesnetzagentur (Germany\'s Federal Network Agency; its Hamburg branch office is responsible for sea radio), while the exams themselves are administered by the DSV and DMYV committees. The currently valid catalog has applied since the radio-certificate reform of 1 October 2018. Boatpass contains the complete official catalog for each radio module – UBI, SRC, and LRC.',
+        q: 'Which catalogue do the radio modules (UBI, SRC, LRC) use?',
+        a: 'The radio certificates have their own official question catalogues – not the SBF catalogue. They are published by the ABVT, an office of the Federal Waterways and Shipping Administration; the version in the official gazette (Verkehrsblatt) is binding. The exams are administered by the DSV and DMYV committees. Currently valid: UBI since 1 October 2026, SRC since 1 October 2018, LRC in the February 2024 version. BoatPass contains the complete official catalogue for each radio module – UBI, SRC, and LRC.',
       },
       {
-        q: 'How up to date is the question catalog in the app?',
-        a: 'Boatpass contains the current official question catalog for each license. For SBF Inland and SBF Coastal that is the catalog published via ELWIS by the DSV/DMYV; for the radio modules UBI, SRC, and LRC it is the official radio question catalog of the Bundesnetzagentur. Whenever one of these bodies updates its catalog, we update the app promptly – so you always study with the exact questions used in the real exam.',
+        q: 'How up to date is the question catalogue in the app?',
+        a: 'BoatPass contains the current official question catalogue for each licence. For SBF Inland and SBF Coastal that is the Federal Ministry of Transport\'s catalogue published via ELWIS; for the radio modules UBI, SRC, and LRC it is the official radio question catalogues published by the ABVT of the Federal Waterways and Shipping Administration. Whenever a catalogue is updated, I update the app promptly – so you always study with the exact questions used in the real exam.',
       },
     ],
   },
@@ -137,41 +138,41 @@ const categories: { id: string; title: string; faqs: { q: string; a: string }[] 
     faqs: [
       {
         q: 'How much does the SBF cost?',
-        a: 'The official exam fees (theory + practical) in 2026 are €130.78 for the SBF Inland and €148.38 for the SBF Coastal license. Taking both together as a combined exam costs just €178.61 instead of €279.16. Optional preparatory courses cost extra (online courses from around €340). With the Boatpass app, you can learn the theory without an expensive course.',
+        a: 'The official exam fees (theory + practical) in 2026 are €130.78 for the SBF Inland and €148.38 for the SBF Coastal licence. Taking both together as a combined exam costs just €178.61 instead of €279.16 (Inland first, Coastal later) or €231.81 (Coastal first, Inland later for €83.43). Optional preparatory courses cost extra (online courses from around €340). With the BoatPass app, you can learn the theory without an expensive course.',
       },
       {
         q: 'Do I save money with the combined Inland + Coastal exam?',
-        a: 'Yes. Taken separately, the official exam fees are €130.78 (Inland) and €148.38 (Coastal), €279.16 in total. The combined Inland + Coastal exam costs only €178.61 – you save around €100. This is possible because the 72 base questions are identical for both licenses and are examined only once. In Boatpass you learn both catalogs in the complete bundle for ' + pt('bundleSbf') + ' instead of ' + sbfStrike + '.',
+        a: 'Yes. Taken separately, the official exam fees are €130.78 (Inland) and €148.38 (Coastal), €279.16 in total. If you already hold the SBF Coastal, you pay only €83.43 for Inland, €231.81 in total. The combined exam costs only €178.61 – you save around €53 to €100, depending on the order. This is possible because the 72 base questions are identical for both licences and are examined only once. In BoatPass you learn both catalogues with the “Inland + Coastal” bundle for ' + pt('bundleSbf') + ' instead of ' + sbfStrike + '.',
       },
       {
         q: 'How much do the radio certificates (UBI, SRC, LRC) cost?',
-        a: 'The official exam fees (admission, examination, and issuing of the certificate) are around €109 for the UBI, around €128 for the SRC, and roughly €188–207 for the LRC. A preparatory course is optional. In Boatpass you learn the theory as a module: UBI and SRC for a one-time ' + pt('ubi') + ' each, LRC for a one-time ' + pt('lrc') + ' – no subscription.',
+        a: 'The official exam fees (admission, examination, and issuing of the certificate) are around €109 for the UBI, around €128 for the SRC, and €187.48 for the LRC (€138.63 if you already hold the SRC). A preparatory course is optional. In BoatPass you learn the theory as a module: UBI and SRC for a one-time ' + pt('ubi') + ' each, LRC for a one-time ' + pt('lrc') + ' – no subscription.',
       },
       {
-        q: 'Is the Boatpass app free?',
-        a: 'Yes – the app is free. In the free mode, you can work through 15 study questions per day and explore the app. Full SBF access (unlimited questions, exam simulation, mistake training) is a one-time purchase of ' + pt('sbfBinnen') + ' per catalog – or both SBF catalogs as a complete bundle for ' + pt('bundleSbf') + ' instead of ' + sbfStrike + '. The radio modules UBI, SRC, and LRC are unlocked separately (from ' + funkFrom + '). No subscription, no hidden fees.',
+        q: 'Is the BoatPass app free?',
+        a: 'Yes – the app is free. In the free mode, you can work through 15 study questions per day and explore the app. Full SBF access (unlimited questions, exam simulation, mistake training) is a one-time purchase of ' + pt('sbfBinnen') + ' per catalogue – or both SBF catalogues in the “Inland + Coastal” bundle for ' + pt('bundleSbf') + ' instead of ' + sbfStrike + '. The radio modules UBI, SRC, and LRC are unlocked separately (from ' + funkFrom + '). No subscription, no hidden fees.',
       },
     ],
   },
   {
     id: 'app',
-    title: 'Boatpass App',
+    title: 'BoatPass App',
     faqs: [
       {
         q: 'Which devices does the app support?',
-        a: 'Boatpass is available for Android 8.0 or later (Google Play) and for iPhone and iPad with iOS or iPadOS 16 or later (App Store). Both versions have the same features and the same question catalogs.',
+        a: 'BoatPass is available for Android 8.0 or later (Google Play) and for iPhone and iPad with iOS or iPadOS 16 or later (App Store). Both versions have the same features and the same question catalogues.',
       },
       {
         q: 'Can I use my Android purchase on iPhone?',
-        a: 'No. Google Play and the App Store process purchases separately, and Boatpass has no user account of its own through which purchases could be transferred. A purchase therefore only applies to the platform you bought it on. On other devices of the same platform you recover it with the same Google account or Apple ID via "Restore purchases".',
+        a: 'No. Google Play and the App Store process purchases separately, and BoatPass has no user account of its own through which purchases could be transferred. A purchase therefore only applies to the platform you bought it on. On other devices of the same platform you recover it with the same Google account or Apple ID via "Restore purchases".',
       },
       {
-        q: 'Why do some catalogs cost a different amount on the App Store than on Google Play?',
-        a: 'Apple only allows fixed price tiers, so some prices differ: UBI and SRC cost ' + storePrice('ubi', 'ios', 'en') + ' on the App Store instead of ' + storePrice('ubi', 'android', 'en') + ', while LRC costs ' + storePrice('lrc', 'ios', 'en') + ' instead of ' + storePrice('lrc', 'android', 'en') + '. SBF Binnen and SBF See cost the same in both stores. The radio bundle for UBI, SRC and LRC costs ' + storePrice('bundleFunk', 'android', 'en') + ' on Google Play and ' + storePrice('bundleFunk', 'ios', 'en') + ' on the App Store.',
+        q: 'Why do some catalogues cost a different amount on the App Store than on Google Play?',
+        a: 'The App Store and Google Play have different price tiers, so some prices differ: UBI and SRC cost ' + storePrice('ubi', 'ios', 'en') + ' on the App Store instead of ' + storePrice('ubi', 'android', 'en') + ', while LRC costs ' + storePrice('lrc', 'ios', 'en') + ' instead of ' + storePrice('lrc', 'android', 'en') + '. SBF Binnen and SBF See cost the same in both stores. The radio bundle for UBI, SRC and LRC costs ' + storePrice('bundleFunk', 'android', 'en') + ' on Google Play and ' + storePrice('bundleFunk', 'ios', 'en') + ' on the App Store.',
       },
       {
         q: 'Can I use the app offline?',
-        a: 'Yes – all questions and explanations are available offline after the initial download. An internet connection is only needed for the first download and any catalog updates.',
+        a: 'Yes – all questions and explanations are available offline after the initial download. An internet connection is only needed for the first download and any catalogue updates.',
       },
     ],
   },
@@ -201,8 +202,8 @@ const breadcrumbSchema = {
 ---
 
 <BaseLayout
-  title="SBF, Radio Certificate & Boating License FAQ"
-  description="Common questions on the German boating license (SBF Inland & Coastal) and radio certificates UBI, SRC & LRC: process, costs, catalogs, Boatpass app."
+  title="SBF, Radio Certificate & Boating Licence FAQ"
+  description="Common questions on the German boating licence (SBF Inland & Coastal) and radio certificates UBI, SRC & LRC: process, costs, catalogues, BoatPass app."
   lang="en"
 >
   <DisplayFontPreload slot="head" />
@@ -213,40 +214,72 @@ const breadcrumbSchema = {
   <PageHead
     lang="en"
     eyebrow="FAQ"
-    lede="Everything about the boating license, the radio certificates, and the Boatpass app"
+    lede="Everything about the boating licence, the radio certificates, and the BoatPass app"
   >
     Frequently Asked Questions
   </PageHead>
 
-  <PageLayout variant="narrow">
-    <!-- Category navigation: jump links to the topic blocks -->
-    <nav aria-label="FAQ categories" class="pg-chips">
-    {categories.map((cat) => (
-      <a
-        href={`#${cat.id}`}
-        class="pg-chip"
-      >
-        {cat.title}
-      </a>
-    ))}
-  </nav>
+  <PageLayout variant="split">
+    <!-- Kategorien: mitlaufende Liste links, unter 1024 px Chips über den Fragen -->
+    <nav slot="nav" aria-label="FAQ categories" class="pg-side">
+      <ul>
+        {categories.map((cat) => (
+          <li><a href={`#${cat.id}`}>{cat.title}<span class="h-num" aria-hidden="true">{cat.faqs.length}</span></a></li>
+        ))}
+      </ul>
+      <div class="pg-side-ask">
+        <p><strong>Not listed?</strong> I answer personally.</p>
+        <a class="pg-inline-link" href="/en/contact/">Ask Marius</a>
+      </div>
+    </nav>
 
-    {categories.map((cat) => (
-      <section id={cat.id} class="pg-section">
+
+
+    <div class="pg-search h-js-only">
+      <label class="sr-only" for="faq-q">Search the FAQ</label>
+      <Icon name="search" size={20} strokeWidth={2} />
+      <input type="search" id="faq-q" placeholder="Search questions" autocomplete="off" data-faq-search />
+    </div>
+    <p class="pg-search-count" data-faq-count role="status"></p>
+    <p class="pg-p pg-search-none" data-faq-none role="status" hidden>Nothing on that here yet. <a class="pg-inline-link" href="/en/contact/">Send me your question</a></p>
+
+    {categories.map((cat, i) => (
+      <section id={cat.id} class="pg-section" data-faq-section>
         <h2 class="pg-h2">{cat.title}</h2>
-        <div class="pg-faq">
-          {cat.faqs.map((faq) => (
-            <details class="pg-faq-item">
-              <summary class="pg-faq-q">
-                <h3>{faq.q}</h3>
-                <Icon name="chevronRight" size={18} strokeWidth={2} />
-              </summary>
-              <div class="pg-faq-a pg-card-text" set:html={faq.a} />
-            </details>
-          ))}
-        </div>
+        <PageFaq items={cat.faqs.map((f) => ({ q: f.q, html: f.a }))} open={i === 0} anchors />
       </section>
-  ))}
+    ))}
   </PageLayout>
 </BaseLayout>
 
+<script>
+  // Suche über alle Fragen und Antworten. Ohne Treffer führt der Weg zum Kontakt.
+  import { matches } from '../../scripts/search-text';
+  const input = document.querySelector<HTMLInputElement>('[data-faq-search]');
+  const none = document.querySelector<HTMLElement>('[data-faq-none]');
+  const count = document.querySelector<HTMLElement>('[data-faq-count]');
+  const sections = [...document.querySelectorAll<HTMLElement>('[data-faq-section]')];
+  input?.addEventListener('input', () => {
+    const q = input.value;
+    let hits = 0;
+    for (const s of sections) {
+      let inSection = 0;
+      for (const d of s.querySelectorAll<HTMLDetailsElement>('details')) {
+        const ok = matches(d.textContent ?? '', q);
+        d.hidden = !ok;
+        if (ok) inSection++;
+      }
+      s.hidden = inSection === 0;
+      hits += inSection;
+    }
+    if (none) none.hidden = hits > 0;
+    if (count) count.textContent = q.trim() && hits ? `${hits} ${hits === 1 ? 'match' : 'matches'}` : '';
+  });
+  // Eine verlinkte Antwort (#frage-…) klappt beim Aufruf auf.
+  const openTarget = () => {
+    const el = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+    if (el instanceof HTMLDetailsElement) { el.open = true; el.scrollIntoView({ block: 'center' }); }
+  };
+  openTarget();
+  window.addEventListener('hashchange', openTarget);
+</script>

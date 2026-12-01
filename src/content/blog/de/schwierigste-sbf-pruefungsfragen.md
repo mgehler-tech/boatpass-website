@@ -99,7 +99,7 @@ Manche Fragen betreffen Spezialwissen, das im Alltag selten vorkommt – etwa De
 
 ### Fehlertraining nutzen
 
-Statt alle Fragen gleichmäßig zu wiederholen, konzentriere dich gezielt auf die Fragen, die du falsch beantwortet hast. Die Boatpass-App markiert automatisch deine Fehler und trainiert genau diese Fragen häufiger.
+Statt alle Fragen gleichmäßig zu wiederholen, konzentriere dich gezielt auf die Fragen, die du falsch beantwortet hast. Die BoatPass-App markiert automatisch deine Fehler und trainiert genau diese Fragen häufiger.
 
 ### Themenbereiche getrennt lernen
 
@@ -111,7 +111,7 @@ Wenn du beide Scheine gleichzeitig machst, trenne die Lernphasen. Eine Woche See
 
 ## Fazit
 
-Die schwierigsten SBF-Fragen betreffen bei den [SBF-See-Prüfungsfragen](/sbf-see-pruefungsfragen/) vor allem Wetterkunde, Lichterführung und Schallsignale – bei den [SBF-Binnen-Prüfungsfragen](/sbf-binnen-pruefungsfragen/) sind es die Segelfragen. Die Fehlerquoten (bis 48 %) zeigen, dass selbst engagierte Prüflinge an bestimmten Fragen scheitern. Der Schlüssel: Gezieltes Fehlertraining statt stumpfes Wiederholen aller Fragen. In der Boatpass-App werden genau die Fragen priorisiert, die du noch nicht sicher beherrschst.
+Die schwierigsten SBF-Fragen betreffen bei den [SBF-See-Prüfungsfragen](/sbf-see-pruefungsfragen/) vor allem Wetterkunde, Lichterführung und Schallsignale – bei den [SBF-Binnen-Prüfungsfragen](/sbf-binnen-pruefungsfragen/) sind es die Segelfragen. Die Fehlerquoten (bis 48 %) zeigen, dass selbst engagierte Prüflinge an bestimmten Fragen scheitern. Der Schlüssel: Gezieltes Fehlertraining statt stumpfes Wiederholen aller Fragen. In der BoatPass-App werden genau die Fragen priorisiert, die du noch nicht sicher beherrschst.
 
 ## Quellen
 

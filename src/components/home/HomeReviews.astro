@@ -1,7 +1,7 @@
 ---
-// Echte Rezensionen aus Google Play und dem App Store (nur deutsche
-// Startseite – alle vorliegenden Texte sind deutschsprachig, eine übersetzte
-// Rezension wäre keine mehr).
+// Echte Rezensionen aus Google Play und dem App Store. Alle Texte sind deutsch;
+// die englische Startseite zeigt Übersetzungen und sagt das in der Einleitung
+// (Audit 2, W3: beide Sprachen haben denselben Inhalt).
 //
 // Regeln aus data/reviews.ts gelten weiter: wortgleich, keine Profilbilder.
 // Aufbau: beide Store-Bewertungen neben dem Titel, eine Rezension mit
@@ -11,19 +11,25 @@
 import Icon from '../Icon.astro';
 import SectionHead from './SectionHead.astro';
 import { REVIEWS_DE, formatReviewDate, type Review, type ReviewStore } from '../../data/reviews';
-import { getBoatpassRating, getBoatpassIosRating, formatRating, type AppRating } from '../../data/apps';
+import { getBoatPassRating, getBoatPassIosRating, displayRating, type AppRating } from '../../data/apps';
 import { PLAY_STORE_URL, appStoreUrl } from '../../data/stores';
 import { useTranslations } from '../../i18n/index';
 
-const t = useTranslations('de');
+interface Props { lang?: 'de' | 'en' }
+const { lang = 'de' } = Astro.props;
+const de = lang === 'de';
+const t = useTranslations(lang);
 const h = t.home;
 
 // App Store zuerst, wie im Footer.
 const scores = [
-  { store: 'ios' as const, rating: getBoatpassIosRating(), label: h.ratingSourceIos },
-  { store: 'play' as const, rating: getBoatpassRating(), label: h.ratingSourcePlay },
+  { store: 'ios' as const, rating: getBoatPassIosRating(), label: h.ratingSourceIos },
+  { store: 'play' as const, rating: getBoatPassRating(), label: h.ratingSourcePlay },
 ].filter((s): s is { store: ReviewStore; rating: AppRating; label: string } => s.rating !== null);
-const fmt = (n: number) => formatRating(n).replace('.', ',');
+const quote = (r: Review) => (de ? r.excerpt ?? r.text : r.en);
+const passed = (r: Review) => (de ? r.passed : r.passedEn);
+const stars = (n: number) => (de ? `${n} von 5 Sternen` : `${n} out of 5 stars`);
+const fmt = (n: number) => displayRating(n, lang);
 
 const STORE_NAME: Record<ReviewStore, string> = { ios: 'App Store', play: 'Google Play' };
 
@@ -100,19 +106,19 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
     <div class:list={['hr-wall', bento && 'hr-wall--bento']} style={bento ? `--hr-rows:${rows}` : undefined}>
       <figure class="hr-lead" data-reveal>
         <div class="hr-top">
-          <span class="hr-stars" role="img" aria-label={`${lead.stars} von 5 Sternen`}>
+          <span class="hr-stars" role="img" aria-label={stars(lead.stars)}>
             {Array.from({ length: lead.stars }).map(() => (
               <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d={STAR} fill="currentColor" /></svg>
             ))}
           </span>
-          {lead.passed && (
-            <span class="hr-passed"><Icon name="check" size={14} strokeWidth={2.75} />{lead.passed}</span>
+          {passed(lead) && (
+            <span class="hr-passed"><Icon name="check" size={14} strokeWidth={2.75} />{passed(lead)}</span>
           )}
         </div>
-        <blockquote class="hr-quote"><p>{lead.excerpt ?? lead.text}</p></blockquote>
+        <blockquote class="hr-quote"><p>{quote(lead)}</p></blockquote>
         <figcaption class="hr-by">
           <span class="hr-name">{lead.name}</span>
-          <time class="hr-date" datetime={lead.date}>{formatReviewDate(lead.date)}</time>
+          <time class="hr-date" datetime={lead.date}>{formatReviewDate(lead.date, lang)}</time>
           <span class="hr-src">{STORE_NAME[lead.store]}</span>
         </figcaption>
       </figure>
@@ -127,19 +133,19 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
           <li class="hr-card" style={`--hr-row:${row};--hr-col:${col}`}>
             <figure class="hr-fig">
               <div class="hr-top">
-                <span class="hr-stars" role="img" aria-label={`${r.stars} von 5 Sternen`}>
+                <span class="hr-stars" role="img" aria-label={stars(r.stars)}>
                   {Array.from({ length: r.stars }).map(() => (
                     <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d={STAR} fill="currentColor" /></svg>
                   ))}
                 </span>
-                {r.passed && (
-                  <span class="hr-passed"><Icon name="check" size={12} strokeWidth={3} />{r.passed}</span>
+                {passed(r) && (
+                  <span class="hr-passed"><Icon name="check" size={12} strokeWidth={3} />{passed(r)}</span>
                 )}
               </div>
-              <blockquote class="hr-quote"><p>{r.excerpt ?? r.text}</p></blockquote>
+              <blockquote class="hr-quote"><p>{quote(r)}</p></blockquote>
               <figcaption class="hr-by">
                 <span class="hr-name">{r.name}</span>
-                <time class="hr-date" datetime={r.date}>{formatReviewDate(r.date)}</time>
+                <time class="hr-date" datetime={r.date}>{formatReviewDate(r.date, lang)}</time>
                 <span class="hr-src">{STORE_NAME[r.store]}</span>
               </figcaption>
             </figure>
@@ -150,7 +156,7 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
 
     <p class="hr-more" data-reveal>
       <!-- data-store: Die Links führen gezielt zur Bewertungsseite des jeweiligen Stores und dürfen nicht umgeleitet werden. -->
-      <a class="h-link" href={appStoreUrl('de')} data-store="ios" target="_blank" rel="noopener noreferrer" data-cta-position="reviews">
+      <a class="h-link" href={appStoreUrl(lang)} data-store="ios" target="_blank" rel="noopener noreferrer" data-cta-position="reviews">
         {h.reviewsAllIos}
         <Icon name="chevronRight" size={16} strokeWidth={2.25} />
         <span class="sr-only">{h.newTab}</span>
@@ -223,16 +229,17 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
   .hr-score-num {
     margin: 0;
     font-family: var(--h-display);
+    word-spacing: var(--h-ws);
     font-stretch: 80%;
     font-weight: 740;
-    font-size: clamp(2.75rem, 4.2vw, 3.75rem);
+    font-size: clamp(2.8rem, 4.2vw, 3.75rem);
     line-height: 0.85;
     letter-spacing: -0.03em;
     color: var(--h-ink);
   }
   .hr-score-side { display: grid; gap: 6px; }
   .hr-score-stars { display: flex; gap: 3px; color: var(--h-beacon); }
-  .hr-score-count { font-size: 14px; color: var(--h-muted); }
+  .hr-score-count { font-size: var(--h-t2); color: var(--h-muted); }
 
   /* ── Rezensionen ──────────────────────────────────────────────────── */
   .hr-wall { display: grid; gap: 16px; margin-top: clamp(36px, 4.5vw, 56px); }
@@ -247,17 +254,18 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
     border-radius: var(--h-r-pill);
     background: var(--h-stbd-wash);
     color: var(--h-stbd-ink);
-    font-size: 13px;
+    font-size: var(--h-t1);
     font-weight: 650;
   }
   .hr-quote { margin: 0; }
   .hr-quote p { margin: 0; text-wrap: pretty; }
   .hr-quote p::before { content: '„'; }
   .hr-quote p::after { content: '“'; }
-  .hr-by { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: auto; }
-  .hr-name { font-size: 15px; font-weight: 700; color: var(--h-ink); }
-  .hr-date, .hr-src { font-size: 13.5px; color: var(--h-muted); }
-  .hr-src::before { content: '·'; margin-right: 10px; }
+  html:lang(en) .hr-quote p::before { content: '“'; }
+  html:lang(en) .hr-quote p::after { content: '”'; }
+  .hr-by { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-top: auto; }
+  .hr-name { font-size: var(--h-t3); font-weight: 700; color: var(--h-ink); }
+  .hr-date, .hr-src { font-size: var(--h-t2); color: var(--h-muted); }
 
   /* Große Karte: tiefes Blau, Zitat in der Display-Schrift. Sterne und
      „bestanden“ oben, Zitat und Name sitzen unten. */
@@ -279,15 +287,16 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
   .hr-lead .hr-quote p {
     max-width: 34ch;
     font-family: var(--h-display);
+    word-spacing: var(--h-ws);
     font-stretch: 92%;
     font-weight: 560;
-    font-size: clamp(1.4rem, 2.5vw, 2.15rem);
+    font-size: clamp(var(--h-t6), 2.5vw, 2.15rem);
     line-height: 1.26;
     letter-spacing: -0.012em;
     color: var(--h-on-deep);
   }
   .hr-lead .hr-by { margin-top: 0; }
-  .hr-lead .hr-name { font-size: 16px; color: var(--h-on-deep); }
+  .hr-lead .hr-name { font-size: var(--h-t4); color: var(--h-on-deep); }
   .hr-lead .hr-date, .hr-lead .hr-src { color: var(--h-on-deep-muted); }
 
   /* Kleine Karten */
@@ -304,7 +313,7 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
     background: var(--h-card);
     box-shadow: 0 0 0 1px var(--h-line), 0 1px 2px rgba(11, 21, 48, 0.04);
   }
-  .hr-fig .hr-quote p { font-size: 16px; line-height: 1.58; color: var(--h-ink); }
+  .hr-fig .hr-quote p { font-size: var(--h-t4); line-height: 1.58; color: var(--h-ink); }
 
   /* Unter 1024px: Wischreihe statt langer Liste. Die angeschnittene
      nächste Karte zeigt, dass es weitergeht. */

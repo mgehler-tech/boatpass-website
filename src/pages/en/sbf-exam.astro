@@ -2,10 +2,13 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
+import PageToc from '../../components/page/PageToc.astro';
+import PageStage from '../../components/page/PageStage.astro';
 import PageFacts from '../../components/page/PageFacts.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import Icon from '../../components/Icon.astro';
 import type { IconName } from '../../icons';
+import PageFaq from '../../components/page/PageFaq.astro';
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -19,11 +22,11 @@ const breadcrumbSchema = {
 const faqs = [
   {
     q: 'How does the SBF exam work?',
-    a: 'The SBF exam consists of a theory part and a practical part. In the theory you answer a multiple-choice paper (SBF Inland: 30 questions in 45 minutes; SBF Coastal: 39 questions incl. navigation task in 60 minutes). In the practical part you demonstrate maneuvers on the water such as coming alongside and casting off, turning and man-overboard, as well as the most important knots.',
+    a: 'The SBF exam consists of a theory part and a practical part. In the theory you answer a multiple-choice paper (SBF Inland: 30 questions in 45 minutes; SBF Coastal: 39 questions incl. navigation task in 60 minutes). In the practical part you demonstrate manoeuvres on the water such as coming alongside and casting off, turning and man-overboard, as well as the most important knots.',
   },
   {
     q: 'Do I have to do theory and practice on the same day?',
-    a: 'That depends on the exam center. Theory and practice often take place on the same date, but they are separate exam parts. Both have to be passed in order to receive the license.',
+    a: 'That depends on the exam centre. Theory and practice often take place on the same date, but they are separate exam parts. Both have to be passed in order to receive the licence.',
   },
   {
     q: 'What happens if I fail?',
@@ -31,11 +34,11 @@ const faqs = [
   },
   {
     q: 'How long does the SBF exam take?',
-    a: 'The theory exam takes 45 minutes for the SBF Inland and 60 minutes for the SBF Coastal (including the navigation task). The practical exam usually takes a few minutes to around half an hour per person, depending on how many maneuvers are tested. With waiting times at group sessions, plan half a day for exam day.',
+    a: 'The theory exam takes 45 minutes for the SBF Inland and 60 minutes for the SBF Coastal (including the navigation task). The practical exam usually takes a few minutes to around half an hour per person, depending on how many manoeuvres are tested. With waiting times at group sessions, plan half a day for exam day.',
   },
   {
     q: 'What requirements do I need for the SBF exam?',
-    a: 'For the SBF Inland the minimum age is 16. You register with the responsible examination board (e.g. DMYV). A preparation course is not required – you can prepare entirely on your own.',
+    a: 'For the SBF Inland the minimum age is 16, or 14 for sail only. You register with the responsible examination board of the DMYV or DSV. A preparation course is not required – you can prepare entirely on your own.',
   },
 ];
 
@@ -54,23 +57,23 @@ const faqSchema = {
 const howToSchema = {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How the German boating license (SBF) exam works",
-  "description": "Step by step to the German boating license: registration with the examination board, the theory exam and the practical exam for SBF Inland and SBF Coastal.",
+  "name": "How the German boating licence (SBF) exam works",
+  "description": "Step by step to the German boating licence: registration with the examination board, the theory exam and the practical exam for SBF Inland and SBF Coastal.",
   "step": [
     {
       "@type": "HowToStep",
       "name": "Register with the examination board",
-      "text": "Register with the responsible examination board (e.g. DMYV). For the SBF Inland the minimum age is 16. A preparation course is not required – you can prepare entirely on your own.",
+      "text": "Register with the responsible examination board of the DMYV or DSV. For the SBF Inland the minimum age is 16, or 14 for sail only. A preparation course is not required – you can prepare entirely on your own.",
     },
     {
       "@type": "HowToStep",
       "name": "Pass the theory exam",
-      "text": "Answer the multiple-choice paper from the official ELWIS catalog: SBF Inland 30 questions in 45 minutes (at least 5 of 7 basic and 18 of 23 specific questions correct), SBF Coastal 39 questions incl. navigation task in 60 minutes.",
+      "text": "Answer the multiple-choice paper from the official ELWIS catalogue: SBF Inland 30 questions in 45 minutes (at least 5 of 7 basic and 18 of 23 specific questions correct), SBF Coastal 39 questions incl. navigation task in 60 minutes.",
     },
     {
       "@type": "HowToStep",
       "name": "Pass the practical exam",
-      "text": "Show on the water that you can handle a boat safely: coming alongside and casting off, turning, stopping and the man-overboard maneuver, as well as the exam-relevant knots.",
+      "text": "Show on the water that you can handle a boat safely: coming alongside and casting off, turning, stopping and the man-overboard manoeuvre, as well as the exam-relevant knots.",
     },
   ],
 };
@@ -78,7 +81,7 @@ const howToSchema = {
 
 <BaseLayout
   title="SBF Exam Process – Theory & Practice"
-  description="How does the German boating license exam work? Theory and practice, pass marks, documents, deadlines and duration – for SBF Inland and SBF Coastal."
+  description="How does the German boating licence exam work? Theory and practice, pass marks, documents, deadlines and duration – for SBF Inland and SBF Coastal."
   lang="en"
   altUrl="https://boatpass.de/sbf-pruefung-ablauf/"
 >
@@ -90,12 +93,12 @@ const howToSchema = {
   <!-- Seitenkopf und Lesespalte (Spec Runde 2, 5.3) -->
   <PageHead
     lang="en"
-    eyebrow="Boating License · Inland & Coastal"
-    lede="Theory and practice explained step by step: structure, questions, maneuvers and passing thresholds for SBF Inland and SBF Coastal. So you know exactly what to expect on exam day."
-    ctaLabel="Prepare for the theory"
+    eyebrow="Boating Licence · Inland & Coastal"
+    lede="Theory and practice explained step by step: structure, questions, manoeuvres and passing thresholds for SBF Inland and SBF Coastal. So you know exactly what to expect on exam day."
     cta
   >
     The SBF exam –<br />how it works
+    <PageStage slot="media" lang="en" photo="binnen" />
   </PageHead>
 
   <PageLayout>
@@ -109,10 +112,11 @@ const howToSchema = {
         { k: 'Theory Inland', v: '30 questions · 45 min' },
         { k: 'Theory Coastal', v: '39 questions · 60 min (incl. navigation)' },
         { k: 'Pass mark', v: '5 of 7 basic, 18 of 23 specific (coastal: 7 of 9 navigation)' },
-        { k: 'Minimum age', v: '16 years' },
-        { k: 'Registration', v: 'Exam board (DMYV)' },
+        { k: 'Minimum age', v: '16 years (sail 14)' },
+        { k: 'Registration', v: 'Exam board (DMYV/DSV)' },
       ]}
     />
+    <PageToc slot="aside" lang="en" />
 
     <!-- Scope note -->
     <div class="pg-card pg-card--soft pg-card--note">
@@ -120,7 +124,7 @@ const howToSchema = {
         <Icon name="document" size={18} strokeWidth={1.75} />
       </span>
       <div class="pg-card-text">
-        <strong>This page describes the process of the boating license exam – for <a href="/en/sbf-inland/" class="pg-inline-link">SBF Inland</a> and <a href="/en/sbf-coastal/" class="pg-inline-link">SBF Coastal</a>.</strong>
+        <strong>This page describes the process of the boating licence exam – for <a href="/en/sbf-inland/" class="pg-inline-link">SBF Inland</a> and <a href="/en/sbf-coastal/" class="pg-inline-link">SBF Coastal</a>.</strong>
         The radio certificates have their own exam process – you'll find the structure and contents on the pages for <a href="/en/ubi/" class="pg-inline-link">UBI</a>, <a href="/en/src/" class="pg-inline-link">SRC</a> and <a href="/en/lrc/" class="pg-inline-link">LRC</a>.
       </div>
     </div>
@@ -129,10 +133,10 @@ const howToSchema = {
     <section class="pg-section">
       <h2 class="pg-h2">Theory and practice – two exam parts</h2>
       <p class="pg-p">
-        The <strong>boating license exam</strong> consists of two separate parts: a <strong>theory exam</strong> (multiple-choice paper) and a <strong>practical exam</strong> on the water. You have to pass both to receive the license. The exam is administered by a recognized examination board (e.g. DMYV).
+        The <strong>boating licence exam</strong> consists of two separate parts: a <strong>theory exam</strong> (multiple-choice paper) and a <strong>practical exam</strong> on the water. You have to pass both to receive the licence. The exam is administered by a recognised examination board of the DMYV or DSV.
       </p>
       <p class="pg-p">
-        A preparation course is <strong>not required</strong> – you can learn the theory independently with the official question catalog.
+        A preparation course is <strong>not required</strong> – you can learn the theory independently with the official question catalogue.
       </p>
     </section>
 
@@ -140,7 +144,7 @@ const howToSchema = {
     <section class="pg-section">
       <h2 class="pg-h2">1. The theory exam</h2>
       <p class="pg-p">
-        In the theory you answer a question paper from the official ELWIS catalog. The structure differs depending on the license:
+        In the theory you answer a question paper from the official ELWIS catalogue. The structure differs depending on the licence:
       </p>
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
@@ -149,7 +153,7 @@ const howToSchema = {
         </div>
         <div class="pg-card">
           <p class="pg-card-label">SBF Coastal</p>
-          <div class="pg-card-text">39 questions · 60 minutes<br>30 standard questions like Inland<br>+ 9 navigation task questions (at least 7 correct)</div>
+          <div class="pg-card-text">39 questions · 60 minutes<br>7 basic + 23 coastal questions<br>+ 9 navigation task questions (at least 7 correct)</div>
         </div>
       </div>
     </section>
@@ -162,9 +166,9 @@ const howToSchema = {
       </p>
       <div class="pg-rows">
         {[
-          { icon: 'lifebuoy', title: 'Maneuvers', desc: 'Coming alongside and casting off, turning, stopping and the important man-overboard maneuver.', href: '/en/blog/docking-undocking-harbor-maneuvers/' },
+          { icon: 'lifebuoy', title: 'Manoeuvres', desc: 'Coming alongside and casting off, turning, stopping and the important man-overboard manoeuvre.', href: '/en/blog/docking-undocking-harbor-maneuvers/' },
           { icon: 'knot', title: 'Knots', desc: 'Applying the exam-relevant knots confidently and quickly (e.g. bowline, clove hitch, securing a cleat).', href: '/en/blog/most-important-knots-sbf/' },
-          { icon: 'compass', title: 'Boat handling & safety', desc: 'Correct behavior on board, give-way rules and safe steering in the area.', href: '/en/blog/right-of-way-collision-rules/' },
+          { icon: 'compass', title: 'Boat handling & safety', desc: 'Correct behaviour on board, give-way rules and safe steering in the area.', href: '/en/blog/right-of-way-collision-rules/' },
         ].map(f => (
           <div class="pg-row">
             <span class="pg-row-icon">
@@ -190,11 +194,11 @@ const howToSchema = {
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
           <p class="pg-card-label">Minimum age</p>
-          <p class="pg-card-text">16 years (SBF Inland)</p>
+          <p class="pg-card-text">16 years (SBF Inland, 14 for sail only)</p>
         </div>
         <div class="pg-card">
           <p class="pg-card-label">Registration</p>
-          <p class="pg-card-text">with the examination board (DMYV)</p>
+          <p class="pg-card-text">with the examination board (DMYV or DSV)</p>
         </div>
         <div class="pg-card">
           <p class="pg-card-label">Course requirement</p>
@@ -202,7 +206,7 @@ const howToSchema = {
         </div>
       </div>
       <p class="pg-note pg-note--after">
-        For a step-by-step walkthrough of registering with the DSV and DMYV, see our <a href="/en/blog/how-to-register-sbf-exam/" class="pg-inline-link">SBF exam registration guide</a>.
+        For a step-by-step walkthrough of registering with the DSV and DMYV, see the <a href="/en/blog/how-to-register-sbf-exam/" class="pg-inline-link">SBF exam registration guide</a>.
       </p>
       <p class="pg-note pg-note--sm">
         Sources: <a href="https://www.gesetze-im-internet.de/spfv/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Sportbootführerscheinverordnung (SpFV)</a>, <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – recreational boat licences</a>, exam portals of the <a href="https://www.sportbootfuehrerscheine.org/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">DSV</a> and <a href="https://www.dmyv.de/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">DMYV</a>. As of October 2026.
@@ -216,7 +220,7 @@ const howToSchema = {
       <p class="pg-p">
         To be admitted to the exam, the examination board needs these documents along with the application:
       </p>
-      <div class="pg-cards pg-cards--3">
+      <div class="pg-cards pg-cards--4">
         <div class="pg-card">
           <p class="pg-card-label">ID</p>
           <p class="pg-card-text">Valid ID card or passport</p>
@@ -228,6 +232,10 @@ const howToSchema = {
         <div class="pg-card">
           <p class="pg-card-label">Medical certificate</p>
           <p class="pg-card-text">Official form with eyesight and hearing test, valid for 12 months; under the regulation the doctor sends it directly to the board</p>
+        </div>
+        <div class="pg-card">
+          <p class="pg-card-label">Car driving licence</p>
+          <p class="pg-card-text">Copy of your valid licence; without one, a police clearance certificate if the board asks for it</p>
         </div>
       </div>
       <p class="pg-p pg-p--after">
@@ -260,14 +268,7 @@ const howToSchema = {
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Frequently asked questions about the exam process</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Internal links -->
@@ -276,15 +277,10 @@ const howToSchema = {
       <ul class="pg-related">
         <li><a href="/en/sbf-inland-exam-questions/">Practice SBF Inland exam questions<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-coastal-exam-questions/">Practice SBF Coastal exam questions<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/sbf-costs/">What does the boating license cost?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/man-overboard-maneuver/">Man-overboard maneuver: how to nail it in the practical exam<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/docking-undocking-harbor-maneuvers/">Docking and undocking: harbor maneuvers for the practical exam<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/sound-signals-sbf-explained/">Sound signals for the SBF: coastal & inland overview<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/first-aid-on-board/">First aid on board: the essential measures on the water<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/sbf-costs/">What does the boating licence cost?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/blog/man-overboard-maneuver/">Man-overboard manoeuvre: how to nail it in the practical exam<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/blog/docking-undocking-harbor-maneuvers/">Docking and undocking: harbour manoeuvres for the practical exam<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/failed-sbf-inland-exam-what-to-do-next/">Failed the SBF Inland exam? What to do next<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/blood-alcohol-limit-boat/">Blood alcohol limit on a boat – what skippers need to know<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/environmental-protection-boating-water-conservation/">Environmental protection and water conservation for boaters<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/faq/">Frequently asked questions about the boating license<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
     </section>
 

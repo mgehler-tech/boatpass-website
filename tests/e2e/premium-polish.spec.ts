@@ -1,17 +1,15 @@
 import { test, expect } from '@playwright/test';
 import {
   MIN_STORE_RATINGS,
-  formatRating,
-  getBoatpassCombinedRating,
-  getBoatpassRating,
-  getBoatpassStoreRatingsForDisplay,
+  displayRating,
+  getBoatPassCombinedRating,
+  getBoatPassStoreRatingsForDisplay,
 } from '../../src/data/apps';
 
 // Bewertungen aus den Daten statt fest im Test: sonst bricht jeder Daten-Refresh die Suite.
-const combined = getBoatpassCombinedRating()!;
-const play = getBoatpassRating()!;
-const fmt = (score: number, lang: 'de' | 'en') => formatRating(score).replace('.', lang === 'de' ? ',' : '.');
-const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const combined = getBoatPassCombinedRating()!;
+// Alle sichtbaren Bewertungen zeigen zwei Nachkommastellen aus derselben Funktion (T1).
+const fmt = displayRating;
 
 /**
  * Startseite Premium-Politur (Spec docs/superpowers/specs/2026-10-17-premium-polish-design.md).
@@ -96,8 +94,10 @@ test.describe('Header', () => {
   test('has four nav entries, a DE|EN pill, a theme pill and a CTA', async ({ page }) => {
     await page.goto('/');
     await expect(page.locator('nav.site-nav > *')).toHaveCount(4);
-    await expect(page.locator('nav.site-nav > a', { hasText: 'Blog' })).toHaveCount(0);
-    await expect(page.locator('#guides-menu a', { hasText: 'Blog' })).toHaveCount(1);
+    // „Ratgeber" statt „Blog" (Audit 2, W9); Fragebögen stehen im Menü (U12).
+    await expect(page.locator('nav.site-nav a', { hasText: 'Blog' })).toHaveCount(0);
+    await expect(page.locator('#guides-menu a', { hasText: 'Alle Artikel' })).toHaveCount(1);
+    await expect(page.locator('#guides-menu a[href$="/fragebogen/"]')).toHaveCount(2);
     await expect(page.locator('#guides-menu a', { hasText: 'FAQ' })).toHaveCount(1);
     const lang = page.locator('header nav.lang-switcher a.lang-option');
     await expect(lang).toHaveCount(2);
@@ -163,7 +163,7 @@ test.describe('Header', () => {
       return texts.join('\n');
     });
     expect(css).toMatch(/background:\s*var\(--h-paper\);\s*background:\s*color-mix\(/);
-    expect(css).toMatch(/background:\s*var\(--h-deep\);\s*background:\s*color-mix\(/);
+    expect(css).not.toMatch(/background:\s*var\(--h-deep\);\s*background:\s*color-mix\(/);
   });
 
   // Unter 1024 px: Logo · DE|EN · kompakter Store-CTA · Menü in einer Zeile.
@@ -255,7 +255,7 @@ test.describe('Header', () => {
     await expect(page.locator('#licenses-menu')).toBeVisible();
   });
 
-  test('mobile menu has Preise, a Ratgeber accordion with Blog, and CTA plus theme toggle in its footer', async ({ page }) => {
+  test('mobile menu has Preise, a Ratgeber accordion with all articles, and CTA plus theme toggle in its footer', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto('/');
     await page.locator('#mobile-menu-btn').click();
@@ -263,7 +263,10 @@ test.describe('Header', () => {
     await expect(page.locator('#mobile-menu .mobile-nav-link', { hasText: 'Preise' })).toBeVisible();
     await expect(page.locator('#mobile-menu > nav > a.mobile-nav-link', { hasText: 'Blog' })).toHaveCount(0);
     await page.locator('#mobile-menu .mobile-accordion-trigger', { hasText: 'Ratgeber' }).click();
-    await expect(page.locator('#mobile-acc-guides-body a', { hasText: 'Blog' })).toBeVisible();
+    await expect(page.locator('#mobile-acc-guides-body a', { hasText: 'Alle Artikel' })).toBeVisible();
+    // Zugeklappte Untermenüs sind nicht per Tab erreichbar (Audit 2, Z2).
+    await expect(page.locator('#mobile-acc-body a').first()).toBeHidden();
+    await expect(page.locator('#mobile-menu > nav > a', { hasText: 'Kontakt' })).toBeVisible();
     const footer = page.locator('#mobile-menu .mobile-menu-footer');
     await expect(footer.locator('a.mobile-cta-btn[data-cta-position="header"]')).toBeVisible();
     await expect(footer.locator('.theme-toggle .theme-choice')).toHaveCount(2);
@@ -302,12 +305,14 @@ test.describe('Header', () => {
 });
 
 test.describe('Footer', () => {
-  test('only stores with enough ratings are shown, no icons, no theme toggle', async ({ page }) => {
-    const shown = getBoatpassStoreRatingsForDisplay();
+  test('one rating line as in the hero, no icons, no theme toggle', async ({ page }) => {
+    const shown = getBoatPassStoreRatingsForDisplay();
     expect(shown.every(r => r.rating.ratings >= MIN_STORE_RATINGS)).toBe(true);
     await page.goto('/');
-    await expect(page.locator('footer .footer-rating')).toHaveCount(shown.length);
-    await expect(page.locator('footer .footer-rating', { hasText: 'App Store' })).toHaveCount(shown.filter(r => r.store === 'ios').length);
+    await expect(page.locator('footer .hh-rating')).toHaveCount(1);
+    await expect(page.locator('footer .hh-rating')).toContainText(fmt(combined.score, 'de'));
+    await expect(page.locator('footer .hh-rating')).toContainText(`${combined.ratings} Bewertungen`);
+    await expect(page.locator('footer .footer-col h2')).toHaveCount(3);
     await expect(page.locator('footer .footer-links svg')).toHaveCount(0);
     await expect(page.locator('footer .footer-col')).toHaveCount(3);
     await expect(page.locator('footer .theme-toggle')).toHaveCount(0);
@@ -331,24 +336,25 @@ test.describe('Footer', () => {
 test.describe('Hero reduction', () => {
   test('rating is one line, facts are one sentence, catalogs are text links, rating appears three times (DE)', async ({ page }) => {
     await page.goto('/');
-    await expect(page.locator('.hh-rating')).toContainText(`${fmt(combined.score, 'de')} · ${combined.ratings} Bewertungen`);
+    await expect(page.locator('.hh-actions .hh-rating .h-num')).toHaveText(fmt(combined.score, 'de'));
+    await expect(page.locator('.hh-actions .hh-rating')).toContainText(`${combined.ratings} Bewertungen`);
     await expect(page.locator('.hh-rating-score, .hh-data')).toHaveCount(0);
     await expect(page.locator('.hh-note')).toContainText('Ohne Account starten');
     await expect(page.locator('.hh-catalogs a')).toHaveCount(5);
     await expect(page.locator('.hh-catalogs a').nth(1)).toHaveAttribute('href', '/sbf-see/');
     await expect(page.locator('.hx-rating')).toHaveCount(0);
-    // Google-Play-Wert: Rezensionsblock und Footer; der Hero zeigt beide Stores zusammen.
-    const playDe = fmt(play.score, 'de');
-    const expectedDe = 2 + (fmt(combined.score, 'de') === playDe ? 1 : 0);
-    expect(await page.evaluate((p) => (document.body.innerText.match(new RegExp(p, 'g')) ?? []).length, esc(playDe))).toBe(expectedDe);
+    // Derselbe Gesamtwert in Hero und Footer, der Play-Wert steht nur im Rezensionsblock.
+    const texts = await page.locator('.hh-rating .h-num').allInnerTexts();
+    expect(new Set(texts)).toEqual(new Set([fmt(combined.score, 'de')]));
+    expect(await page.evaluate(() => /\d,\d{3}/.test([...document.querySelectorAll('.hh-rating, .hr-scores, footer')].map(e => (e as HTMLElement).innerText).join(' ')))).toBe(false);
   });
   test('EN parity', async ({ page }) => {
     await page.goto('/en/');
-    await expect(page.locator('.hh-rating')).toContainText(`${fmt(combined.score, 'en')} · ${combined.ratings} ratings`);
+    await expect(page.locator('.hh-actions .hh-rating .h-num')).toHaveText(fmt(combined.score, 'en'));
+    await expect(page.locator('.hh-actions .hh-rating')).toContainText(`${combined.ratings} ratings`);
     await expect(page.locator('.hh-catalogs a')).toHaveCount(5);
-    const playEn = fmt(play.score, 'en');
-    const expectedEn = 1 + (fmt(combined.score, 'en') === playEn ? 1 : 0);
-    expect(await page.evaluate((p) => (document.body.innerText.match(new RegExp(p, 'g')) ?? []).length, esc(playEn))).toBe(expectedEn);
+    const texts = await page.locator('.hh-rating .h-num').allInnerTexts();
+    expect(new Set(texts)).toEqual(new Set([fmt(combined.score, 'en')]));
   });
 });
 
@@ -358,8 +364,9 @@ test.describe('Hero photo pipeline', () => {
     await expect(page.locator('.hh-panel picture.hh-photo--day')).toHaveCount(3);
     const pic = page.locator('.hh-panel picture.hh-photo--day[data-scene="binnen"]');
     await expect(pic).toHaveClass(/is-active/);
-    await expect(pic.locator('source[media="(min-width: 1024px)"][type="image/avif"]')).toHaveCount(1);
-    await expect(pic.locator('source:not([media])[type="image/webp"]')).toHaveCount(1);
+    // Quellen je Ausschnitt; __themeMedia schaltet sie je nach Darstellung (Audit 3, E1).
+    await expect(pic.locator('source[data-scheme="light"][data-media="(min-width: 1024px)"][type="image/avif"]')).toHaveCount(1);
+    await expect(pic.locator('source[data-scheme="light"]:not([data-media])[type="image/webp"]')).toHaveCount(1);
     const img = pic.locator('img');
     await expect(img).toHaveAttribute('fetchpriority', 'high');
     await expect(img).toHaveAttribute('alt', '');
@@ -371,14 +378,14 @@ test.describe('Hero photo pipeline', () => {
     await page.goto('/');
     const dusk = page.locator('.hh-panel picture.hh-photo--dusk[data-scene="binnen"]');
     await expect(dusk).toHaveCount(1);
-    await expect(dusk.locator('img')).toHaveAttribute('loading', 'lazy');
     // Hell: Dämmerung unsichtbar und nicht geladen, Tag sichtbar.
     await expect(dusk).toBeHidden();
-    expect(await dusk.locator('img').evaluate(el => (el as HTMLImageElement).currentSrc)).toBe('');
+    expect(await dusk.locator('img').evaluate(el => (el as HTMLImageElement).currentSrc)).not.toMatch(/dusk/);
     await expect(page.locator('.hh-photo--day.is-active')).toBeVisible();
     // Dunkel (per Umschalter): Dämmerung sichtbar, Tag unsichtbar.
     await page.locator('header .site-actions .theme-choice[data-theme-set="dark"]').click();
     await expect(dusk).toBeVisible();
+    await expect.poll(() => dusk.locator('img').evaluate(el => (el as HTMLImageElement).currentSrc)).toMatch(/dusk/);
     await expect(page.locator('.hh-photo--day.is-active')).toBeHidden();
   });
 
@@ -387,7 +394,7 @@ test.describe('Hero photo pipeline', () => {
     await page.goto('/');
     // Unter 640 px füllt das 2:3-Bild das hochkante Band, rund 100vw breit.
     for (const variant of ['day', 'dusk']) {
-      await expect(page.locator(`.hh-photo--${variant}[data-scene="binnen"] source:not([media])[type="image/webp"]`)).toHaveAttribute('sizes', '(min-width: 1024px) 42vw, 100vw');
+      await expect(page.locator(`.hh-photo--${variant}[data-scene="binnen"] source[data-scheme]:not([data-media])[type="image/webp"]`)).toHaveAttribute('sizes', '(min-width: 1024px) 42vw, 100vw');
     }
     const day = page.locator('.hh-photo--day.is-active');
     expect(await day.evaluate(el => getComputedStyle(el).bottom)).toBe('0px');
@@ -485,7 +492,7 @@ test.describe('Hero licence picker', () => {
     await expect(page.locator('.hh-fact:not([hidden])')).toContainText('300 Fragen');
     await tabs.nth(1).click();
     await expect(tabs.nth(1)).toHaveAttribute('aria-selected', 'true');
-    await expect(page.locator('.hh-fact:not([hidden])')).toContainText('420 Fragen');
+    await expect(page.locator('.hh-fact:not([hidden])')).toContainText('285 Fragen');
     await expect(page.locator('.hh-shot:not([hidden])')).toHaveAttribute('data-license', 'see');
     await expect(page.locator('.hh-shot:not([hidden])')).toHaveCount(1);
     // Während der Horizont-Blende sind kurz beide Szenen aktiv; danach nur See.
@@ -504,7 +511,7 @@ test.describe('Hero licence picker', () => {
     await page.goto('/en/');
     await expect(page.getByRole('tablist')).toHaveAttribute('aria-label', 'Choose a licence');
     await page.getByRole('tab', { name: 'SBF Coastal' }).click();
-    await expect(page.locator('.hh-fact:not([hidden])')).toContainText('420 questions');
+    await expect(page.locator('.hh-fact:not([hidden])')).toContainText('285 questions');
   });
 });
 
@@ -553,7 +560,7 @@ test.describe('Hero question', () => {
     await phoneSettled(page);
     await expect(item(page).locator('.hhq-source')).toContainText('SBF Binnen · Amtliche Frage 157');
     await expect(item(page).locator('.hhq-q')).toHaveText('Was bedeutet dieses Tafelzeichen?');
-    await expect(item(page).locator('.hhq-fig img')).toHaveAttribute('alt', 'Abbildung zu Frage 157');
+    await expect(item(page).locator('.hhq-fig img')).toHaveAttribute('alt', 'Rot umrandete Tafel mit rot durchgestrichener Schiffsschraube');
     expect(await item(page).locator('.hhq-fig img').evaluate(el => (el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
     const answers = item(page).locator('.hhq-answer');
     await expect(answers).toHaveCount(4);
@@ -580,7 +587,7 @@ test.describe('Hero question', () => {
     await expect(cta).toBeVisible();
     await expect(cta).toHaveAttribute('data-cta-position', 'hero-question');
     await expect(cta).toHaveAttribute('href', '/app/');
-    await expect(cta).toContainText('In der App weiterlernen');
+    await expect(cta).toContainText('Kostenlos starten');
     await expect(item(page).locator('.hhq-more')).toHaveAttribute('href', '#quiz');
     await expect(page.locator('#quiz')).toHaveCount(1);
     // Nichts verdeckt: Urteil sichtbar, Button und Link stehen im Screen.
@@ -681,7 +688,7 @@ test.describe('Hero question', () => {
     await expect(item(page).locator('.hhq-expl')).toContainText('The spoken distress call, by contrast, is on channel 16.');
     await expect(item(page).locator('.hhq-mnemo-label')).toHaveText('Mnemonic');
     await expect(item(page).locator('[data-mnemonic]')).toHaveText('DSC = channel 70; voice distress = channel 16.');
-    await expect(item(page).locator('.hhq-cta')).toContainText('Keep learning in the app');
+    await expect(item(page).locator('.hhq-cta')).toContainText('Start for free');
     await expect(item(page).locator('.hhq-more')).toHaveText('Try more questions here');
   });
 

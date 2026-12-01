@@ -8,6 +8,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
+import typography from './src/integrations/typography.mjs';
 
 const SITE = 'https://boatpass.de';
 const OUT_DIR = fileURLToPath(new URL('./dist/', import.meta.url));
@@ -61,6 +62,7 @@ export default defineConfig({
   },
   integrations: [
     mdx(),
+    typography(),
     sitemap({
       i18n: {
         defaultLocale: 'de',

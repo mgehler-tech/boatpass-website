@@ -3,15 +3,15 @@ title: "Water Skiing and Wakeboarding Behind the Boat: Rules, Observer Duty, and
 seoTitle: "Water Skiing & Wakeboarding Behind the Boat"
 description: "Water skiing and wakeboarding behind the boat in Germany: where it's allowed, why an observer on board is mandatory, and what the rules require."
 date: 2026-08-15
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 9
 lang: en
 author: "Marius Gehler"
 altSlug: "wasserskifahren-wakeboarden-regeln-beobachterpflicht"
 faq:
-  - question: "Do I need a special license to tow someone water skiing?"
-    answer: "No, there's no separate license just for towing. You need the regular boating license for the boat and waterway you're on, either SBF Binnen (inland) or SBF See (coastal). On federal inland waterways, the Water Skiing Regulation also requires a second person on board as an observer."
+  - question: "Do I need a special licence to tow someone water skiing?"
+    answer: "No, there's no separate licence just for towing. You need the regular boating licence for the boat and waterway you're on, either SBF Binnen (inland) or SBF See (coastal). On federal inland waterways, the Water Skiing Regulation also requires a second person on board as an observer."
   - question: "Is an observer legally required for water skiing in Germany?"
     answer: "On federal inland waterways, yes. Under Section 3 of the Water Skiing Regulation (Wasserskiverordnung, WasSkiV), the skipper may only tow a water skier if a second suitable person is aboard as an observer who keeps the skier and the route in view at all times."
   - question: "Where in Germany am I allowed to water ski or wakeboard?"
@@ -27,6 +27,9 @@ A summer afternoon, flat water, and someone carving their first turns on a wakeb
 Water skiing isn't permitted everywhere in Germany. It's only allowed on areas that have been specifically released for it, and which rules apply depends on what kind of waterway you're on.
 
 ### Federal Inland Waterways: the E.17 Sign
+
+![Blue board with a person on water skis](../../../assets/catalog/binnen/25.webp)
+*Water skiing or personal watercraft are allowed here. [Official question 25](/en/sbf-basic-questions/#question-25)*
 
 On federal inland waterways, the **Water Skiing Regulation (Wasserskiverordnung, WasSkiV)** governs water skiing. Under this regulation, water skiing is only allowed on stretches and areas of water marked with shipping sign **E.17**. Supplementary signs at the marker can further restrict the permitted times. Outside a marked stretch, towing a water skier simply isn't allowed, no matter how calm the water looks.
 
@@ -48,9 +51,9 @@ For the observer to actually do this job, the boat has to offer enough space for
 
 ## Permitted Times: Daylight and Good Visibility Only
 
-Water skiing on federal inland waterways is generally only allowed between **sunrise and sunset**, unless supplementary signs at the E.17 marker set different times. On coastal waterways, Section 31(3) of the SeeSchStrO is explicit: at night, in reduced visibility, and during specially announced closed periods, neither water skiing nor towing a water sports attachment is allowed. Both rules follow the same logic: the observer, the skipper, and other traffic all need to be able to see and recognize each other in good time.
+Water skiing on federal inland waterways is generally only allowed between **sunrise and sunset**, unless supplementary signs at the E.17 marker set different times, and only with **visibility of more than 1,000 m** (Section 1 WasSkiV). On coastal waterways, Section 31(3) of the SeeSchStrO is explicit: at night, in reduced visibility, and during specially announced closed periods, neither water skiing nor towing a water sports attachment is allowed. Both rules follow the same logic: the observer, the skipper, and other traffic all need to be able to see and recognise each other in good time.
 
-## Behavior on the Water: Giving Way and Staying in the Wake
+## Behaviour on the Water: Giving Way and Staying in the Wake
 
 On coastal waterways, a clear order of priority applies as well. Skippers of boats towing water skiers or water sports attachments must give way to all other vessels. When multiple towing boats meet each other, the general collision regulations apply, the same ones used elsewhere in boat traffic (our article on [right-of-way and collision rules](/en/blog/right-of-way-collision-rules/) covers these in detail). Just as important for the water skier: when meeting other vessels, they must stay in the **wake** of their towing boat, in other words, right in its track rather than swinging out wide. The same duty applies to towed attachments like inflatable rings, which the skipper must keep in the boat's wake during encounters with other traffic.
 
@@ -64,19 +67,19 @@ Alongside classic water skiing and wakeboarding, inflatable towed attachments su
 
 ## Special Events: Jumps, Slalom, and Shows
 
-Anyone wanting to jump a ramp, use a slalom course, or put on a water ski show is operating outside normal in-the-wake towing. Under the WasSkiV, these activities aren't automatically permitted; they require a separate permit from the responsible authority. If you're planning an event or training session involving special maneuvers, sort out that permit early rather than improvising jumps on a regular water ski route.
+Anyone wanting to jump a ramp, use a slalom course, or put on a water ski show is operating outside normal in-the-wake towing. The WasSkiV itself requires a permit from the federal waterways directorate (GDWS) in two cases: when several people ski on bars or devices fixed to the side of the boat, and for kite or parachute flying (Section 4 WasSkiV). Events need approval under shipping law in any case. If you're planning an event or training session involving special manoeuvres, sort out that permit early rather than improvising jumps on a regular water ski route.
 
 ## Who's Allowed to Drive the Towing Boat
 
-There's no separate license for towing a water skier. The same boating license you already need for the boat and waterway applies, either [SBF Binnen](/en/sbf-inland/) or [SBF See](/en/sbf-coastal/), depending on where you're boating and how powerful the engine is. What matters is that the boat has enough engine power to pull a skier out of the water safely and get them up onto plane promptly, and that the full crew, including the observer, is aboard before you start.
+There's no separate licence for towing a water skier. The same boating licence you already need for the boat and waterway applies, either [SBF Binnen](/en/sbf-inland/) or [SBF See](/en/sbf-coastal/), depending on where you're boating and how powerful the engine is. What matters is that the boat has enough engine power to pull a skier out of the water safely and get them up onto plane promptly, and that the full crew, including the observer, is aboard before you start.
 
 ## Violations and Fines
 
-Towing without an observer, operating outside approved areas, or ignoring the permitted times counts as an administrative offense (Ordnungswidrigkeit) in Germany. Violations like these are penalized under the fine schedule for inland and coastal shipping and can add up to a noticeable amount depending on severity. Our article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/) gives an overview of common violations and their consequences.
+Towing without an observer, operating outside approved areas, or ignoring the permitted times counts as an administrative offence (Ordnungswidrigkeit) in Germany. Violations like these are penalized under the fine schedule for inland and coastal shipping and can add up to a noticeable amount depending on severity. Our article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/) gives an overview of common violations and their consequences.
 
 ## How This Topic Shows Up in the SBF Exam
 
-Water skiing and how to behave toward water sports participants are practical topics that can come up in the theory portion of both the SBF Binnen and SBF See exams, for example in questions about give-way duties, signs like E.17, or the correct behavior when meeting a towing boat. The [official ELWIS question catalog](/en/sbf-coastal-exam-questions/) tests less about the exact wording of the WasSkiV and more about the underlying logic: who has to give way to whom, and where extra caution is needed. You will find these questions with answers and explanations under the [SBF Inland questions on law and water sports](/en/sbf-inland-exam-questions/law-licence-water-sports/) and the [SBF Coastal questions on fairways and navigation marks](/en/sbf-coastal-exam-questions/fairways-and-navigation-marks/). You can practice exactly these questions in exam mode with the **Boatpass app** and see right away where any gaps remain before it counts in the real [SBF exam](/en/sbf-exam/).
+Water skiing and how to behave toward water sports participants are practical topics that can come up in the theory portion of both the SBF Binnen and SBF See exams, for example in questions about give-way duties, signs like E.17, or the correct behaviour when meeting a towing boat. The [official ELWIS question catalogue](/en/sbf-coastal-exam-questions/) tests less about the exact wording of the WasSkiV and more about the underlying logic: who has to give way to whom, and where extra caution is needed. You will find these questions with answers and explanations under the [SBF Inland questions on law and water sports](/en/sbf-inland-exam-questions/law-licence-water-sports/) and the [SBF Coastal questions on fairways and navigation marks](/en/sbf-coastal-exam-questions/fairways-and-navigation-marks/). You can practice exactly these questions in exam mode with the **BoatPass app** and see right away where any gaps remain before it counts in the real [SBF exam](/en/sbf-exam/).
 
 ## Conclusion
 
@@ -84,6 +87,6 @@ Water skiing and wakeboarding behind the boat aren't a legal free-for-all; they'
 
 ## Sources
 
-- [Water Skiing Regulation (WasSkiV)](https://www.gesetze-im-internet.de/wasskiv_1990/BJNR001070990.html) – definition of water skiing, E.17 stretches, times, equipment, observer, towing boat and regulatory offenses
+- [Water Skiing Regulation (WasSkiV)](https://www.gesetze-im-internet.de/wasskiv_1990/BJNR001070990.html) – definition of water skiing, E.17 stretches, times, equipment, observer, towing boat and regulatory offences
 - [German Sea Waterways Regulations (SeeSchStrO), § 31](https://www.gesetze-im-internet.de/seeschstro_1971/__31.html) – water skiing and towed water sports attachments on coastal waterways
 - [ELWIS – water skiing](https://www.elwis.de/DE/Sportschifffahrt/Binnenbereich/Wasserskilaufen/Wasserskilaufen-node.html) – overview by the federal waterways administration on stretches, visibility, distance and towing boat

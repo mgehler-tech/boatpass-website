@@ -1,44 +1,56 @@
 ---
-// Seitenkopf der Lizenz- und Inhaltsseiten (Spec Runde 2, 5.3): kleine Zeile,
+// Seitenkopf der Lizenz- und Inhaltsseiten (Spec Runde 2, 5.3): Brotkrumen,
 // H1 in Archivo, Lede, optional ein Verfügbar-Hinweis (Slot „badge") und der
 // Store-Button mit Bewertungszeile. Linksbündig auf der 1240-px-Kante, damit
 // Logo, Titel und Inhalt auf einer Linie stehen. Importiert page.css, damit
 // Archivo und die pg-Klassen nur auf diesen Seiten laden.
+// Slots: „actions" ersetzt den Store-Button (z. B. Selbsttest als erste
+// Handlung), „media" steht ab 1024 px rechts neben dem Text (PageStage),
+// „after" unter dem Text über die volle Breite (PageStrip).
 import '../../styles/page.css';
 import StoreCta from '../home/StoreCta.astro';
 import StoreRating from '../StoreRating.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
 
 interface Props {
   lang: 'de' | 'en';
+  /** Kurzname der Seite, letzte Brotkrume. */
   eyebrow: string;
   lede: string;
   /** Store-Button mit Bewertungszeile unter der Lede. */
   cta?: boolean;
-  /** Feste Beschriftung des Buttons; Standard „Kostenlos laden" / „Download for free". */
-  ctaLabel?: string;
+  /** Bühne (Slot „media“) erst ab 1024 px, am Handy folgt gleich der Inhalt. */
+  stageFrom?: 'all' | 'desktop';
   /** data-cta-position für die Plausible-Store-Events. */
   position?: string;
 }
 
-const { lang, eyebrow, lede, cta = false, ctaLabel, position = 'page-head' } = Astro.props;
-const label = ctaLabel ?? (lang === 'de' ? 'Kostenlos laden' : 'Download for free');
+const { lang, eyebrow, lede, cta = false, position = 'page-head', stageFrom = 'all' } = Astro.props;
+// Überall dieselbe Beschriftung für den Weg in den Store.
+const label = lang === 'de' ? 'Kostenlos starten' : 'Start for free';
+const media = Astro.slots.has('media');
+const after = Astro.slots.has('after');
 ---
 
-<header class="pg-head">
+<header class:list={['pg-head', media && 'pg-head--media', media && stageFrom === 'desktop' && 'pg-head--stage-lg', after && 'pg-head--after']}>
   <div class="h-container">
     <div class="pg-head-inner">
-      <p class="pg-eyebrow">{eyebrow}</p>
+      <Breadcrumbs lang={lang} current={eyebrow} />
       <h1 class="pg-title"><slot /></h1>
       <p class="pg-lede">{lede}</p>
       {Astro.slots.has('badge') && (
         <p class="pg-badge"><slot name="badge" /></p>
       )}
-      {cta && (
-        <div class="pg-actions">
-          <StoreCta lang={lang} position={position} label={label} />
-          <StoreRating lang={lang} />
-        </div>
-      )}
+      {Astro.slots.has('actions')
+        ? <div class="pg-actions"><slot name="actions" /></div>
+        : cta && (
+          <div class="pg-actions">
+            <StoreCta lang={lang} position={position} label={label} />
+            <StoreRating lang={lang} />
+          </div>
+        )}
     </div>
+    {media && <slot name="media" />}
+    {after && <slot name="after" />}
   </div>
 </header>

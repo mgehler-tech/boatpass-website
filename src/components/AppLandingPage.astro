@@ -1,9 +1,16 @@
 ---
+// Vergleichsseiten für Lern-Apps (Hub, See, Binnen, Funk, kostenlos; DE und EN).
+// Aufbau: Kopf wie alle Inhaltsseiten, Kurzantwort, „Welche passt zu dir?",
+// eine Vergleichstabelle (Kurzprofile stecken in ihren aufklappbaren Zeilen),
+// dann Methodik, Plattformen, Stärken und Grenzen, FAQ.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Icon from '../components/Icon.astro';
 import AppComparisonTable from './AppComparisonTable.astro';
-import StoreBadges from './StoreBadges.astro';
-import { softwareApplicationSchema, type LearningApp } from '../data/apps';
+import DisplayFontPreload from './page/DisplayFontPreload.astro';
+import PageHead from './page/PageHead.astro';
+import PageLayout from './page/PageLayout.astro';
+import PageFaq from './page/PageFaq.astro';
+import { APP_PICKS, softwareApplicationSchema, type LearningApp } from '../data/apps';
 
 interface Faq { q: string; a: string }
 interface Link { href: string; label: string }
@@ -28,7 +35,7 @@ interface Props {
   androidParagraphs: string[];
   iosHeading: string;
   iosParagraphs: string[];
-  /** Was Boatpass kann – und was nicht */
+  /** Was BoatPass kann – und was nicht */
   strengths: string[];
   limitations: string[];
   faqs: Faq[];
@@ -47,43 +54,39 @@ const pageUrl = `https://boatpass.de${lang === 'de' ? '' : '/en'}${path}`;
 
 const t = lang === 'de'
   ? {
-      home: 'Startseite',
+      home: 'Start',
       answerLabel: 'Auf den Punkt',
       comparison: 'Die Apps im Vergleich',
-      profiles: 'Die Apps im Einzelnen',
-      bestFor: 'Am besten geeignet für',
-      toStore: 'Bei Google Play ansehen',
-      toAppStore: 'Im App Store ansehen',
-      toWebsite: 'Zur Website',
-      strengthsTitle: 'Was Boatpass kann – und was nicht',
-      canTitle: 'Das kann Boatpass',
-      cantTitle: 'Das kann Boatpass nicht',
+      picks: 'Welche passt zu dir?',
+      strengthsTitle: 'Was BoatPass kann – und was nicht',
+      canTitle: 'Das kann BoatPass',
+      cantTitle: 'Das kann BoatPass nicht',
       transparency: 'Transparenzhinweis',
-      transparencyText: 'Boatpass ist unsere eigene App. Genau deshalb nennen wir hier Preise, Funktionen und Bewertungen der Alternativen vollständig – auch dort, wo sie besser abschneiden. Die Angaben stammen aus den öffentlichen Listings bei Google Play und im App Store sowie den Websites der Anbieter.',
+      transparencyText: 'BoatPass ist meine eigene App. Genau deshalb nenne ich hier Preise, Funktionen und Bewertungen der Alternativen vollständig – auch dort, wo sie besser abschneiden. Die Angaben stammen aus den öffentlichen Listings bei Google Play und im App Store sowie den Websites der Anbieter.',
       faqTitle: 'Häufige Fragen',
       relatedTitle: 'Passend dazu',
-      ctaTitle: 'Boatpass ausprobieren',
+      ctaTitle: 'BoatPass ausprobieren',
       ctaText: 'Kostenlos starten, alle Kataloge antesten, danach je Schein einmalig freischalten – kein Abo.',
     }
   : {
       home: 'Home',
       answerLabel: 'In short',
       comparison: 'The apps compared',
-      profiles: 'The apps in detail',
-      bestFor: 'Best suited for',
-      toStore: 'View on Google Play',
-      toAppStore: 'View on the App Store',
-      toWebsite: 'Visit website',
-      strengthsTitle: 'What Boatpass does – and what it does not',
-      canTitle: 'What Boatpass does',
-      cantTitle: 'What Boatpass does not do',
+      picks: 'Which one fits you?',
+      strengthsTitle: 'What BoatPass does – and what it does not',
+      canTitle: 'What BoatPass does',
+      cantTitle: 'What BoatPass does not do',
       transparency: 'Transparency note',
-      transparencyText: 'Boatpass is our own app. That is precisely why we list the prices, features and ratings of the alternatives in full – including where they beat us. The figures come from the public listings on Google Play and the App Store and the vendors’ own websites.',
+      transparencyText: 'BoatPass is my own app. That is precisely why I list the prices, features and ratings of the alternatives in full – including where they beat BoatPass. The figures come from the public listings on Google Play and the App Store and the vendors’ own websites.',
       faqTitle: 'Frequently asked questions',
       relatedTitle: 'Related pages',
-      ctaTitle: 'Try Boatpass',
+      ctaTitle: 'Try BoatPass',
       ctaText: 'Start for free, sample every catalogue, then unlock each licence with a single payment – no subscription.',
     };
+
+// „Bedarf → App" nur mit Apps, die auf dieser Seite verglichen werden.
+const ids = new Set(apps.map((a) => a.id));
+const picks = APP_PICKS.filter((p) => p.ids.some((id) => ids.has(id)));
 
 const breadcrumbSchema = {
   '@context': 'https://schema.org',
@@ -119,205 +122,77 @@ const itemListSchema = {
 ---
 
 <BaseLayout title={title} description={description} lang={lang} altUrl={altUrl}>
+  <DisplayFontPreload slot="head" />
   <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   <script is:inline type="application/ld+json" set:html={JSON.stringify(itemListSchema)} />
   <script is:inline type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 
-  <!-- Hero -->
-  <div style="background:#F0F4FA; padding:100px 24px 60px; text-align:center;">
-    <div style="max-width:720px; margin:0 auto;">
-      <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(51,102,255,0.08); border:1px solid rgba(51,102,255,0.2); color:#2952CC; font-size:12px; font-weight:700; padding:6px 14px; border-radius:100px; margin-bottom:24px;">
-        {badge}
-      </div>
-      <h1 style="font-size:clamp(32px,5vw,52px); font-weight:900; letter-spacing:-0.045em; color:#1A1F36; line-height:1.1; margin-bottom:20px;">
-        {h1}
-      </h1>
-      <p style="font-size:18px; color:#656B78; line-height:1.65; max-width:580px; margin:0 auto;">
-        {heroIntro}
-      </p>
-    </div>
-  </div>
+  <PageHead lang={lang} eyebrow={badge} lede={heroIntro}>{h1}</PageHead>
 
-  <div style="max-width:800px; margin:0 auto; padding:60px 24px 100px;">
-
-    <!-- Direktantwort: zitierfähig für Suchmaschinen & KI-Übersichten -->
-    <section style="margin-bottom:48px;">
-      <div style="background:white; border:1px solid rgba(51,102,255,0.18); border-left:4px solid #3366FF; border-radius:16px; padding:24px 26px;">
-        <div style="font-size:12px; font-weight:700; color:#3366FF; text-transform:uppercase; letter-spacing:1px; margin-bottom:10px;">{t.answerLabel}</div>
-        <p style="font-size:17px; color:#1A1F36; line-height:1.7; margin:0; font-weight:600;">
-          {answer}
-        </p>
-      </div>
+  <PageLayout variant="wide">
+    <!-- Der Vergleich kommt zuerst: Dafür ist die Seite da. -->
+    <section class="pg-section">
+      <h2 class="pg-h2">{t.comparison}</h2>
+      <AppComparisonTable apps={apps} lang={lang} caption={tableCaption} />
     </section>
 
-    <!-- Vergleichstabelle: bricht aus der 800px-Textspalte aus, weil sechs Spalten
-         dort nicht hineinpassen und sonst horizontal scrollen müssten. -->
-    <section style="margin-bottom:48px;">
-      <h2 class="content-section-title" style="margin-bottom:20px;">{t.comparison}</h2>
-      <div class="table-breakout">
-        <AppComparisonTable apps={apps} lang={lang} caption={tableCaption} />
-      </div>
+    <section class="pg-section pg-picks">
+      <h2 class="pg-h2">{t.picks}</h2>
+      <dl class="pg-picks-list">
+        {picks.map((p) => (
+          <div><dt>{p.need[lang]}</dt><dd>{p.label[lang]}</dd></div>
+        ))}
+      </dl>
+    </section>
+
+    <!-- Direktantwort: zitierfähig für Suchmaschinen und KI-Übersichten -->
+    <section class="pg-answer">
+      <p class="pg-answer-label">{t.answerLabel}</p>
+      <p class="pg-answer-text">{answer}</p>
     </section>
 
     <slot name="after-table" />
 
-    <!-- Kurzprofile -->
-    <section style="margin-bottom:48px;">
-      <h2 class="content-section-title" style="margin-bottom:20px;">{t.profiles}</h2>
-      <div style="display:flex; flex-direction:column; gap:16px;">
-        {apps.map(app => (
-          <div style="background:white; border:1px solid rgba(51,102,255,0.08); border-radius:16px; padding:22px;">
-            <h3 style="font-size:17px; font-weight:700; color:#1A1F36; margin-bottom:4px;">{app.name}</h3>
-            <div style="font-size:13px; color:#656B78; margin-bottom:12px;">{app.vendor}</div>
-            <p style="font-size:15px; color:#656B78; line-height:1.7; margin:0 0 12px;">{app.summary[lang]}</p>
-            <p style="font-size:14px; color:#4B5563; line-height:1.6; margin:0 0 14px;">
-              <strong style="color:#1A1F36;">{t.bestFor}:</strong> {app.bestFor[lang]}
-            </p>
-            <div class="app-profile-actions">
-              {app.playUrl && (
-                <a href={app.playUrl} data-store="play" target="_blank" rel="noopener noreferrer" class="app-profile-link">→ {t.toStore}</a>
-              )}
-              {app.appStoreUrl && (
-                <a href={app.appStoreUrl} data-store="ios" target="_blank" rel="noopener noreferrer" class="app-profile-link">→ {t.toAppStore}</a>
-              )}
-              {app.website && (
-                <a href={app.website} target="_blank" rel="noopener noreferrer" class="app-profile-link">→ {t.toWebsite}</a>
-              )}
-            </div>
-          </div>
-        ))}
-      </div>
+    <section class="pg-section">
+      <h2 class="pg-h2">{androidHeading}</h2>
+      {androidParagraphs.map((p) => <p class="pg-p" set:html={p} />)}
     </section>
 
-    <!-- Android -->
-    <section style="margin-bottom:48px;">
-      <h2 class="content-section-title" style="margin-bottom:16px;">{androidHeading}</h2>
-      {androidParagraphs.map(p => (
-        <p style="font-size:16px; color:#4B5563; line-height:1.75; margin-bottom:12px;" set:html={p} />
-      ))}
-    </section>
-
-    <!-- iOS -->
-    <section style="margin-bottom:48px;">
-      <h2 class="content-section-title" style="margin-bottom:16px;">{iosHeading}</h2>
-      {iosParagraphs.map(p => (
-        <p style="font-size:16px; color:#4B5563; line-height:1.75; margin-bottom:12px;" set:html={p} />
-      ))}
+    <section class="pg-section">
+      <h2 class="pg-h2">{iosHeading}</h2>
+      {iosParagraphs.map((p) => <p class="pg-p" set:html={p} />)}
     </section>
 
     <slot name="before-honesty" />
 
-    <!-- Was Boatpass kann – und was nicht -->
-    <section style="margin-bottom:48px;">
-      <h2 class="content-section-title" style="margin-bottom:20px;">{t.strengthsTitle}</h2>
-      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px;">
-        <div style="background:white; border:1px solid rgba(51,102,255,0.12); border-radius:16px; padding:22px;">
-          <div style="font-size:13px; font-weight:700; color:#047857; text-transform:uppercase; letter-spacing:1px; margin-bottom:14px;">{t.canTitle}</div>
-          <div style="display:flex; flex-direction:column; gap:10px;">
-            {strengths.map(s => (
-              <div style="display:flex; align-items:flex-start; gap:10px;">
-                <span style="flex-shrink:0; margin-top:3px;"><Icon name="check" size={15} stroke="#047857" strokeWidth={2.5} /></span>
-                <span style="font-size:14px; color:#4B5563; line-height:1.6;">{s}</span>
-              </div>
-            ))}
-          </div>
+    <!-- Was BoatPass kann und was nicht -->
+    <section class="pg-section">
+      <h2 class="pg-h2">{t.strengthsTitle}</h2>
+      <div class="pg-procon">
+        <div>
+          <h3 class="pg-h3">{t.canTitle}</h3>
+          <ul>{strengths.map((s) => <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />{s}</li>)}</ul>
         </div>
-        <div style="background:white; border:1px solid rgba(51,102,255,0.12); border-radius:16px; padding:22px;">
-          <div style="font-size:13px; font-weight:700; color:#656B78; text-transform:uppercase; letter-spacing:1px; margin-bottom:14px;">{t.cantTitle}</div>
-          <div style="display:flex; flex-direction:column; gap:10px;">
-            {limitations.map(s => (
-              <div style="display:flex; align-items:flex-start; gap:10px;">
-                <span style="flex-shrink:0; margin-top:3px;"><Icon name="xmark" size={15} stroke="#9CA3AF" strokeWidth={2.5} /></span>
-                <span style="font-size:14px; color:#4B5563; line-height:1.6;">{s}</span>
-              </div>
-            ))}
-          </div>
+        <div>
+          <h3 class="pg-h3">{t.cantTitle}</h3>
+          <ul>{limitations.map((s) => <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />{s}</li>)}</ul>
         </div>
       </div>
+      <p class="pg-note pg-note--after"><strong>{t.transparency}:</strong> {t.transparencyText}</p>
     </section>
 
-    <!-- Transparenzhinweis -->
-    <section style="margin-bottom:48px;">
-      <div style="display:flex; align-items:flex-start; gap:12px; background:rgba(51,102,255,0.05); border:1px solid rgba(51,102,255,0.15); border-radius:14px; padding:20px;">
-        <span style="flex-shrink:0; margin-top:1px;"><Icon name="question" size={20} stroke="#3366FF" strokeWidth={1.75} /></span>
-        <p style="font-size:15px; color:#4B5563; line-height:1.7; margin:0;">
-          <strong style="color:#1A1F36;">{t.transparency}:</strong> {t.transparencyText}
-        </p>
-      </div>
+    <section class="pg-section">
+      <h2 class="pg-h2">{t.faqTitle}</h2>
+      <PageFaq items={faqs} />
     </section>
 
-    <!-- CTA -->
-    <section style="margin-bottom:48px; background:linear-gradient(135deg,#3366FF,#1A44D4); border:1px solid rgba(255,255,255,0.15); border-radius:24px; padding:40px; box-shadow:0 20px 60px rgba(51,102,255,0.3);">
-      <h2 style="font-size:24px; font-weight:800; color:white; margin-bottom:12px;">{t.ctaTitle}</h2>
-      <p style="font-size:15px; color:rgba(255,255,255,0.8); line-height:1.7; margin-bottom:24px;">{t.ctaText}</p>
-      <StoreBadges lang={lang} id="app-landing-cta" position="app-landing-cta" />
-    </section>
-
-    <!-- FAQ -->
-    <section style="margin-bottom:48px;">
-      <h2 class="content-section-title" style="margin-bottom:20px;">{t.faqTitle}</h2>
-      <div style="display:flex; flex-direction:column; gap:14px;">
-        {faqs.map(f => (
-          <div style="background:white; border:1px solid rgba(51,102,255,0.08); border-radius:16px; padding:22px;">
-            <h3 style="font-size:16px; font-weight:700; color:#1A1F36; margin-bottom:8px;">{f.q}</h3>
-            <div style="font-size:15px; color:#656B78; line-height:1.7;">{f.a}</div>
-          </div>
+    <section class="pg-section pg-section--related">
+      <h2 class="pg-h2 pg-h2--sm">{t.relatedTitle}</h2>
+      <ul class="pg-related">
+        {relatedLinks.map((l) => (
+          <li><a href={l.href}>{l.label}<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         ))}
-      </div>
+      </ul>
     </section>
-
-    <!-- Interne Links -->
-    <section style="padding-top:32px; border-top:1px solid rgba(51,102,255,0.1);">
-      <h3 style="font-size:16px; font-weight:700; color:#1A1F36; margin-bottom:16px;">{t.relatedTitle}</h3>
-      <div class="related-links">
-        {relatedLinks.map(l => (
-          <a href={l.href} style="color:#3366FF; text-decoration:none; font-size:15px;">→ {l.label}</a>
-        ))}
-      </div>
-    </section>
-
-  </div>
+  </PageLayout>
 </BaseLayout>
-
-<style>
-  /* Ausbruch aus der 800px-Textspalte. Die Spalte bleibt für Fließtext richtig –
-     die Vergleichstabelle braucht aber rund 860px und würde sonst scrollen,
-     obwohl links und rechts Platz frei ist. Zentriert relativ zum Viewport,
-     weil die Elternspalte selbst zentriert ist. */
-  .table-breakout {
-    width: min(1120px, calc(100vw - 48px));
-    margin-left: 50%;
-    transform: translateX(-50%);
-  }
-
-  /* Aktions-Links der App-Kurzprofile ("→ Im Play Store ansehen" / "→ Zur
-     Website"). Als einzige interaktiven Elemente der Profil-Karte brauchen sie
-     eine ausreichend große Touch-Fläche (WCAG 2.5.5 – mind. 44px). Als reine
-     14px-Textzeile waren sie nur ~20px hoch und auf dem Handy schwer präzise zu
-     treffen – dieselbe 44px-Behandlung, die Footer-, Blog-Teaser-, Katalog- und
-     Finder-Links im Projekt bereits erhalten haben. inline-flex begrenzt die
-     Fläche auf die tatsächliche Linkbreite (keine ganze Kartenbreite tappbar);
-     die symmetrischen negativen Ränder gleichen die zusätzliche Box-Höhe
-     optisch aus, damit der vertikale Rhythmus der Karte erhalten bleibt. Reiner
-     Layout-Feinschliff: das Marken-Blau (#3366FF) bleibt unverändert. */
-  .app-profile-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 20px;
-    margin: -8px 0;
-  }
-  .app-profile-link {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    color: #3366FF;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 600;
-    transition: color 0.15s ease;
-  }
-  .app-profile-link:hover { text-decoration: underline; }
-  /* Als Klasse (statt inline-style) greift der globale Dark-Mode-Akzent-Override
-     nicht mehr – daher hier explizit auf den helleren Akzent anheben. */
-  html.dark .app-profile-link { color: var(--color-accent-fg) !important; }
-</style>

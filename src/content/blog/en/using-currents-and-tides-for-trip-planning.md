@@ -3,7 +3,7 @@ title: "Using Currents and Tides Practically – Trip Planning Basics"
 seoTitle: "Currents & Tides in Boat Trip Planning"
 description: "How to factor currents and tides into your trip planning: timing your departure well, using local knowledge, and avoiding common beginner mistakes."
 date: 2026-07-24
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 9
 lang: en
@@ -23,18 +23,18 @@ howTo:
   description: "Five steps to factor current and tide correctly into trip preparation on tidal waters."
   steps:
     - name: "Define the cruising area and route"
-      text: "Define the cruising area and route, including possible narrow passages, harbors, and alternative stops."
+      text: "Define the cruising area and route, including possible narrow passages, harbours, and alternative stops."
     - name: "Look up the tide table and current atlas"
       text: "Look up the tide table and, if available, a current atlas for the period of your trip."
-    - name: "Identify a favorable current window"
-      text: "Identify a favorable current window that fits the planned route, and set your departure time around it."
+    - name: "Identify a favourable current window"
+      text: "Identify a favourable current window that fits the planned route, and set your departure time around it."
     - name: "Build in alternatives and buffer time"
       text: "Build in alternatives and buffer time in case departure is delayed or the weather changes."
     - name: "Check the latest forecast before departure"
       text: "Check the latest forecast shortly before you set off, since wind and air pressure can shift the actual water level and current conditions away from the tabulated values."
 ---
 
-On tidal waters such as the North Sea, and on some rivers with tidal influence, choosing the right departure time can be the difference between a relaxed trip and a stressful one. Recreational skippers who factor current and tide into their planning not only save fuel and time, they also cut the risk of running aground or ending up in dangerous conditions at the wrong spot. This article walks through the basics of trip planning with current and tide in mind, for anyone holding a German boating license (Sportbootführerschein, SBF) or planning to sail tidal waters.
+On tidal waters such as the North Sea, and on some rivers with tidal influence, choosing the right departure time can be the difference between a relaxed trip and a stressful one. Recreational skippers who factor current and tide into their planning not only save fuel and time, they also cut the risk of running aground or ending up in dangerous conditions at the wrong spot. This article walks through the basics of trip planning with current and tide in mind, for anyone holding a German boating licence (Sportbootführerschein, SBF) or planning to sail tidal waters.
 
 ## Why current and tide shape your planning
 
@@ -50,13 +50,13 @@ Our article on the [rule of twelfths](/en/blog/tides-rule-of-twelfths/) explains
 
 ## Timing your passage with the current
 
-The classic rule of thumb is: **run with the current wherever you can**. In practice, that means timing the start of your trip so you cover the first part of the route while the flooding or ebbing current runs in your direction, rather than fighting the current for the entire passage. On longer routes, such as along a coastline or through an estuary, it can even be worth splitting the trip into several legs, each timed to a favorable current window, instead of stubbornly sticking to a planned arrival time.
+The classic rule of thumb is: **run with the current wherever you can**. In practice, that means timing the start of your trip so you cover the first part of the route while the flooding or ebbing current runs in your direction, rather than fighting the current for the entire passage. On longer routes, such as along a coastline or through an estuary, it can even be worth splitting the trip into several legs, each timed to a favourable current window, instead of stubbornly sticking to a planned arrival time.
 
-A simple example: if your course runs largely parallel to the main current direction, check when the current turns in your favor and plan your departure around it. Leaving an hour or two before the current turn that suits you will usually get you there faster and more comfortably than departing at your originally planned time straight into a building opposing current.
+A simple example: if your course runs largely parallel to the main current direction, check when the current turns in your favour and plan your departure around it. Leaving an hour or two before the current turn that suits you will usually get you there faster and more comfortably than departing at your originally planned time straight into a building opposing current.
 
 ## Current at narrow passages and channels
 
-Extra caution is needed at **narrow passages**: harbor entrances, river mouths, channels between sandbanks, or under bridges. Current can intensify considerably where the cross-section narrows, which makes maneuvering harder and changes how predictably your boat behaves. Before [docking or undocking](/en/blog/docking-undocking-harbor-maneuvers/) in a harbor with noticeable current, think through the maneuver in advance and consider how current and wind interact before you approach the narrow spot.
+Extra caution is needed at **narrow passages**: harbour entrances, river mouths, channels between sandbanks, or under bridges. Current can intensify considerably where the cross-section narrows, which makes manoeuvring harder and changes how predictably your boat behaves. Before [docking or undocking](/en/blog/docking-undocking-harbor-maneuvers/) in a harbour with noticeable current, think through the manoeuvre in advance and consider how current and wind interact before you approach the narrow spot.
 
 Current also matters when [anchoring](/en/blog/anchoring-basics-anchor-types-mistakes/): your boat will generally swing in the direction of whichever force, wind or current, is stronger, and that orientation can change significantly if the current reverses while you are anchored. If you don't account for this when choosing your anchoring spot and scope of chain, you risk the anchor breaking out as the boat swings.
 
@@ -78,21 +78,21 @@ A difference of several hours over the same distance shows why it pays to check 
 A few mistakes come up repeatedly when skippers factor in current and tide:
 
 - **Only considering conditions at the starting point:** tide and current conditions can differ considerably along a longer route. Knowing the values for your home port is not enough if the trip passes through several distinct areas.
-- **Forgetting a time buffer:** weather, sea state, or technical issues can delay a passage. If you plan your arrival for the very last favorable moment before the current turns, you have no margin left if things run late.
+- **Forgetting a time buffer:** weather, sea state, or technical issues can delay a passage. If you plan your arrival for the very last favourable moment before the current turns, you have no margin left if things run late.
 - **Looking at current and wave height in isolation:** when wind opposes current, short, steep waves can build up that are considerably more uncomfortable and potentially more dangerous than the wave height alone would suggest. Always factor this combination into your choice of route and departure time.
 - **Looking at draft and water level in isolation:** especially in shallow waters or the Wadden Sea, you need to assess charted depth, tidal range, and your own draft together, not just one of the three figures on its own.
 
 ## Factoring in weather and other influences
 
-Tide tables and current atlases describe the expected normal case, but the actual behavior of water level and current on a given day also depends on the weather. Sustained strong wind from a particular direction can effectively push water into an area or out of it, so high or low water arrives higher, lower, or at a different time than the table predicts. Air pressure matters too: pronounced low or high-pressure weather can shift the water level noticeably away from the tabulated value. For trip planning, that means not treating the [marine weather forecast](/en/blog/weather-beaufort-scale/) separately from your tide and current planning, but assessing both together, especially when wind strength and direction stay constant over several days and can therefore be expected to have a lasting effect on the water level.
+Tide tables and current atlases describe the expected normal case, but the actual behaviour of water level and current on a given day also depends on the weather. Sustained strong wind from a particular direction can effectively push water into an area or out of it, so high or low water arrives higher, lower, or at a different time than the table predicts. Air pressure matters too: pronounced low or high-pressure weather can shift the water level noticeably away from the tabulated value. For trip planning, that means not treating the [marine weather forecast](/en/blog/weather-beaufort-scale/) separately from your tide and current planning, but assessing both together, especially when wind strength and direction stay constant over several days and can therefore be expected to have a lasting effect on the water level.
 
 ## Practical steps for trip preparation
 
 The following approach works well for planning a specific trip on tidal waters:
 
-1. **Define the cruising area and route**, including possible narrow passages, harbors, and alternative stops.
+1. **Define the cruising area and route**, including possible narrow passages, harbours, and alternative stops.
 2. **Look up the tide table and, if available, a current atlas** for the period of your trip.
-3. **Identify a favorable current window** that fits the planned route, and set your departure time around it.
+3. **Identify a favourable current window** that fits the planned route, and set your departure time around it.
 4. **Build in alternatives and buffer time** in case departure is delayed or the weather changes.
 5. **Check the latest forecast shortly before you set off**, since wind and air pressure can shift the actual water level and current conditions away from the tabulated values.
 
@@ -100,7 +100,7 @@ Making these steps a habit noticeably increases your safety and peace of mind, e
 
 ## How this comes up in the exam
 
-The theory part of the [SBF See](/en/sbf-coastal/) (the coastal license) covers the basic concepts around [tides, current, and their effect on navigation](/en/sbf-coastal-exam-questions/charts-navigation-tides/), often in connection with the [navigation task](/en/blog/sbf-coastal-navigation-tasks-explained/). While practical trip planning goes beyond the pure exam syllabus, a solid grasp of how these factors interact helps you answer the related questions in the official ELWIS question catalog with confidence. In the Boatpass app you can practice the questions on tides and current specifically and immediately see where any gaps in your knowledge remain.
+The theory part of the [SBF See](/en/sbf-coastal/) (the coastal licence) covers the basic concepts around [tides, current, and their effect on navigation](/en/sbf-coastal-exam-questions/charts-navigation-tides/). Tides and current do not appear in the [navigation task](/en/blog/sbf-coastal-navigation-tasks-explained/), however. While practical trip planning goes beyond the pure exam syllabus, a solid grasp of how these factors interact helps you answer the related questions in the official ELWIS question catalogue with confidence. In the BoatPass app you can practice the questions on tides and current specifically and immediately see where any gaps in your knowledge remain.
 
 ## Conclusion
 
@@ -110,5 +110,5 @@ On many waters, current and tide are not a minor detail, they are a central fact
 
 - [BSH – The tides](https://www.bsh.de/DE/THEMEN/Wasserstand_und_Gezeiten/Gezeiten/gezeiten_node.html) – tide tables and tidal calendar, tidal streams and weather-related deviations from the predicted water level (German Federal Maritime and Hydrographic Agency)
 - [DWD – Tides on the North Sea and Baltic](https://www.dwd.de/DE/wetter/thema_des_tages/2026/3/15.html) – wind set-up and wind effects on the water level, only weak tides on the Baltic (German Weather Service)
-- [ELWIS – SBF See question catalog, specific questions](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – wind against tidal stream (question 233) and basic tidal terms (questions 249 to 255)
+- [ELWIS – SBF See question catalogue, specific questions](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – wind against tidal stream (question 233) and basic tidal terms (questions 249 to 255)
 - [German Recreational Boat Licence Regulation (SpFV), Annex 3](https://www.gesetze-im-internet.de/spfv/anlage_3.html) – tides as well as current and wind drift in the SBF Coastal syllabus (no. 2.3.1)

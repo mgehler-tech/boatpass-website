@@ -3,7 +3,7 @@ title: "GPS, Kartenplotter und Funkgerät – moderne Navigation an Bord versteh
 seoTitle: "GPS, Kartenplotter & Funk: Navigation an Bord"
 description: "GPS, Kartenplotter, AIS und Funkgerät: So funktioniert moderne Bordelektronik – und warum die SBF-Prüfung trotzdem die Papierkarte verlangt."
 date: 2026-07-19
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 9
 lang: de
@@ -62,7 +62,7 @@ Es gibt reine **AIS-Empfänger**, die nur Signale anderer Schiffe darstellen, un
 
 Trotz aller Vorteile ersetzt AIS nicht den Ausguck. Nicht jedes Boot sendet ein AIS-Signal, insbesondere kleinere Sportboote ohne Transponder bleiben für dich unsichtbar. AIS ist deshalb eine wertvolle Zusatzinformation, aber kein vollständiges Bild des Verkehrsgeschehens.
 
-## Das Funkgerät: Pflichtausstattung mit eigenem Zeugnis
+## Das Funkgerät: Standardausstattung mit eigenem Zeugnis
 
 Ein UKW-Funkgerät gehört auf vielen Booten zur Standardausrüstung, sei es zur Kommunikation mit anderen Schiffen, mit Schleusen und Revierzentralen oder im Notfall mit dem Seenotrettungsdienst. Anders als bei GPS oder Kartenplotter reicht für den Betrieb eines Funkgeräts der Sportbootführerschein allein nicht aus: Du brauchst dafür ein eigenes, unabhängiges Sprechfunkzeugnis, je nach Fahrtgebiet das [**UBI**](/ubi/) für Binnengewässer oder das [**SRC**](/src/) für Küstengewässer. Wie beide Zeugnisse aufgebaut sind, was sie kosten und welches du für dein Revier brauchst, erklärt der Artikel [UBI oder SRC – welcher Funkschein passt zu deinem Boot?](/blog/ubi-vs-src-funkschein/) im Detail.
 
@@ -88,7 +88,7 @@ Wer diese Gewohnheiten früh verinnerlicht, profitiert vom Komfort der modernen 
 
 GPS, Kartenplotter, AIS und Funkgerät haben die Navigation auf dem Wasser spürbar komfortabler und in vielen Situationen sicherer gemacht. Sie ersetzen aber nicht das Grundwissen, das du für den SBF See lernst: Wer Kurs, Distanz und Position mit Karte und Kompass sicher bestimmen kann, nutzt moderne Elektronik als sinnvolle Ergänzung und ist gleichzeitig für den Fall gewappnet, dass die Technik einmal ausfällt. Für den Betrieb eines Funkgeräts kommt zusätzlich das passende Sprechfunkzeugnis ins Spiel, das unabhängig vom Sportbootführerschein erworben werden muss.
 
-Die **Boatpass-App** hilft dir, die navigatorischen Grundlagen für den SBF See sicher zu verinnerlichen, mit dem vollständigen amtlichen ELWIS-Fragenkatalog und realistischer Prüfungssimulation, damit du auch ohne Kartenplotter jederzeit weißt, wo du stehst.
+Die **BoatPass-App** hilft dir, die navigatorischen Grundlagen für den SBF See sicher zu verinnerlichen, mit dem vollständigen amtlichen ELWIS-Fragenkatalog und realistischer Prüfungssimulation, damit du auch ohne Kartenplotter jederzeit weißt, wo du stehst.
 
 ## Quellen
 

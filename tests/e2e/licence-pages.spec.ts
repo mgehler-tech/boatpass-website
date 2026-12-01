@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test';
 import { expectMigrated, noInline } from './helpers/migrated';
-import { formatRating, getBoatpassCombinedRating } from '../../src/data/apps';
+import { displayRating, getBoatPassCombinedRating } from '../../src/data/apps';
 
-const combined = getBoatpassCombinedRating()!;
-const combinedDe = formatRating(combined.score).replace('.', ',');
+const combined = getBoatPassCombinedRating()!;
+const combinedDe = displayRating(combined.score, 'de');
 
 /**
  * Premium-Politur, Runde 2b (Spec docs/superpowers/specs/2026-10-18-premium-round-2-design.md,
@@ -26,7 +26,11 @@ test.describe('Seitenkopf', () => {
     expect(await title.evaluate(el => getComputedStyle(el).fontFamily)).toMatch(/Archivo/);
     const logo = (await page.locator('.logo-link').boundingBox())!;
     expect(Math.abs((await title.boundingBox())!.x - logo.x)).toBeLessThanOrEqual(1);
-    await expect(page.locator('.pg-head p.pg-eyebrow')).toHaveText('Sportbootführerschein Binnen');
+    // Brotkrumen statt Oberzeile (N1): Weg nach oben verlinkt, aktuelle Seite zuletzt.
+    const crumbs = page.locator('.pg-crumbs li');
+    await expect(crumbs).toHaveText(['Start', 'Führerscheine', 'Sportbootführerschein Binnen']);
+    await expect(crumbs.nth(1).locator('a')).toHaveAttribute('href', '/fuehrerscheine/');
+    await expect(crumbs.last().locator('[aria-current="page"]')).toHaveCount(1);
     const cta = page.locator('.pg-actions a[data-cta-position="page-head"]');
     await expect(cta).toHaveAttribute('href', '/app/');
     await expect(cta.locator('.h-off-android')).toBeVisible();
@@ -34,36 +38,39 @@ test.describe('Seitenkopf', () => {
     await expect(page.locator('.pg-actions .hh-rating')).toContainText(combinedDe);
     await expect(page.locator('main a[href*="play.google.com"]:not([data-store])')).toHaveCount(0);
   });
-  test('Archivo wird auf Lizenzseiten vorgeladen, auf anderen Seiten nicht', async ({ page }) => {
+  test('Archivo wird auf allen Seiten des Systems vorgeladen', async ({ page }) => {
     // Ohne Preload startet die 90-KB-Schrift erst nach dem CSS und schiebt den LCP (Lighthouse +750 ms).
     await page.goto('/sbf-binnen/');
     await expect(page.locator('head link[rel="preload"][as="font"][href*="archivo"]')).toHaveCount(1);
     await page.goto('/en/licenses/');
     await expect(page.locator('head link[rel="preload"][as="font"][href*="archivo"]')).toHaveCount(1);
-    await page.goto('/app/'); // außerhalb des Rahmens (Runde 3b stellt /datenschutz/ um)
-    await expect(page.locator('head link[rel="preload"][as="font"][href*="archivo"]')).toHaveCount(0);
+    await page.goto('/blog/');
+    await expect(page.locator('head link[rel="preload"][as="font"][href*="archivo"]')).toHaveCount(1);
+    await page.goto('/app/'); // seit dem Design-Audit 2026-11-30 auf demselben System
+    await expect(page.locator('head link[rel="preload"][as="font"][href*="archivo"]')).toHaveCount(1);
   });
   test('Archivo lädt auf Lizenzseiten mit swap (Entscheidung des Inhabers, wie die Startseite)', async ({ page }) => {
     // Lighthouse-Delta ist simulierte Schriftübertragung und unabhängig von font-display;
     // der Inhaber hat sich am 2026-10-21 für swap entschieden: Archivo immer, mit Schriftwechsel.
     await page.goto('/sbf-binnen/');
-    const displays = await page.evaluate(() => [...document.fonts].filter(f => f.family.includes('Archivo')).map(f => f.display));
+    const displays = await page.evaluate(() => [...document.fonts].filter(f => f.family.includes('Archivo Variable')).map(f => f.display));
     expect(displays.length).toBeGreaterThan(0);
     expect(new Set(displays)).toEqual(new Set(['swap']));
-    // Bleibt Archivo aus (kalter Besuch), fällt die H1 auf Inter zurück, nicht auf Arial Narrow.
-    expect(await page.locator('h1.pg-title').evaluate(el => getComputedStyle(el).fontFamily)).toMatch(/Archivo Variable"?,\s*"?Inter/);
+    // Bleibt Archivo aus (kalter Besuch), greift die angepasste Ersatzschrift (brand.css, Audit 2, R3): gleiche Maße, kein Sprung.
+    expect(await page.locator('h1.pg-title').evaluate(el => getComputedStyle(el).fontFamily)).toMatch(/Archivo Variable"?,\s*"?Archivo Ersatz/);
     await page.goto('/');
-    const home = await page.evaluate(() => [...document.fonts].filter(f => f.family.includes('Archivo')).map(f => f.display));
+    const home = await page.evaluate(() => [...document.fonts].filter(f => f.family.includes('Archivo Variable')).map(f => f.display));
     expect(home).toContain('swap');
   });
   test('Startseite behält ihre Bewertungszeile', async ({ page }) => {
     await page.goto('/');
-    await expect(page.locator('.hh-actions .hh-rating')).toContainText(`${combinedDe} · ${combined.ratings} Bewertungen`);
+    await expect(page.locator('.hh-actions .hh-rating')).toContainText(`${combined.ratings} Bewertungen`);
+    await expect(page.locator('.hh-actions .hh-rating')).toContainText(combinedDe);
   });
 });
 
 test.describe('Spaltenordnung', () => {
-  test('Aside klebt rechts (1280x620) und steht am Handy vor dem Inhalt', async ({ page }) => {
+  test('Abschnittsnavigation klebt rechts (1280x620), Fakten stehen als Leiste unter dem Kopf', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 620 });
     await page.goto('/sbf-binnen/');
     const aside = page.locator('.pg-aside');
@@ -78,14 +85,28 @@ test.describe('Spaltenordnung', () => {
     expect(a.y).toBeGreaterThanOrEqual(80);
     expect(a.y + a.height).toBeLessThanOrEqual(620);
     await page.evaluate(() => window.scrollTo(0, 0));
-    await expect(aside.locator('dl.pg-facts dt')).toHaveCount(5);
-    await expect(aside.locator('dl.pg-facts')).toContainText('130,78 €');
-    await expect(aside.locator('.pg-aside-buy a[data-cta-position="page-aside"]')).toBeVisible();
+    expect(await aside.locator('.pg-toc a').count()).toBeGreaterThanOrEqual(6);
+    const strip = page.locator('dl.pg-strip');
+    await expect(strip.locator('dt')).toHaveCount(5);
+    await expect(strip).toContainText('130,78');
+    // Ein Store-Button im Kopf, keiner in der Seitenleiste (N4).
+    await expect(page.locator('a[data-cta-position="page-aside"]')).toHaveCount(0);
     await page.setViewportSize({ width: 375, height: 812 });
-    const a2 = (await aside.boundingBox())!;
+    await expect(aside).toBeHidden();
+    const s2 = (await strip.boundingBox())!;
     const m2 = (await main.boundingBox())!;
-    expect(a2.y + a2.height).toBeLessThanOrEqual(m2.y);
-    await expect(aside.locator('.pg-aside-buy')).toBeHidden();
+    expect(s2.y + s2.height).toBeLessThanOrEqual(m2.y);
+  });
+
+  test('Abschnittsnavigation: Sprung markiert den Abschnitt, am Seitenende den letzten', async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/sbf-binnen/');
+    const links = page.locator('.pg-toc a');
+    await expect(page.locator('.pg-toc a[aria-current]')).toHaveCount(0);
+    await links.nth(2).click();
+    await expect(links.nth(2)).toHaveAttribute('aria-current', 'true');
+    await expect(page.locator('.pg-toc a[aria-current]')).toHaveCount(1);
   });
 });
 
@@ -96,20 +117,23 @@ test.describe('SBF Binnen vollständig', () => {
     expect(await page.locator('main').innerText()).not.toMatch(/[→▶]/);
     await expect(page.locator('.pg-main .pg-answer')).toHaveCount(1);
     await expect(page.locator('.pg-main > .pg-section').first().locator('.pg-answer')).toHaveCount(1);
-    await expect(page.locator('.pg-cards--4 .pg-card')).toHaveCount(4);
+    // Die Prüfungszahlen stehen nur noch in der Faktenleiste (L2).
+    await expect(page.locator('.pg-cards--4')).toHaveCount(0);
     await expect(page.locator('.pg-table table')).toHaveCount(1);
+    await expect(page.locator('.pg-table thead th').first()).toHaveText('Merkmal');
     await expect(page.locator('.pg-faq .pg-faq-item')).toHaveCount(5);
-    // Erste Zeilenliste ist seit dem Design-Audit 28.11.2026 „So hilft Boatpass" (4), die Kategorien (7) folgen später.
+    // Erste Zeilenliste ist seit dem Design-Audit 28.11.2026 „So hilft BoatPass" (4), die Themen (Basisfragen + 8, verlinkt: Audit 2, U11) folgen später.
     await expect(page.locator('.pg-rows').first().locator('.pg-row')).toHaveCount(4);
-    await expect(page.locator('.pg-section', { has: page.locator('h2', { hasText: 'Lernen nach Kategorie' }) }).locator('.pg-row')).toHaveCount(7);
+    await expect(page.locator('.pg-section', { has: page.locator('h2', { hasText: 'Lernen nach Kategorie' }) }).locator('a.pg-row')).toHaveCount(9);
     // 6 statt 30: die lange Linkliste hat erschlagen, der Rest steht im Ratgeber (Design-Audit 28.11.2026).
-    await expect(page.locator('ul.pg-related a')).toHaveCount(6);
-    await expect(page.locator('ul.pg-related a').first()).toHaveAttribute('href', '/sbf-binnen-pruefungsfragen/');
-    await expect(page.locator('h2.pg-h2')).toHaveCount(10);
-    // Alte Klassen nur noch im unangetasteten BoatSchoolFinder (eigene section), nicht in den Seitenabschnitten.
-    await expect(page.locator('.pg-section .content-section-title, .related-links, .exam-facts-grid')).toHaveCount(0);
-    // 4: Ablauf, Kosten, SBF See und „Alle Artikel im Ratgeber" unter der Linkliste.
-    await expect(page.locator('a.pg-link')).toHaveCount(4);
+    await expect(page.locator('.pg-section--related ul.pg-related a')).toHaveCount(6);
+    await expect(page.locator('.pg-section--related ul.pg-related a').first()).toHaveAttribute('href', '/sbf-binnen-pruefungsfragen/');
+    // Fahrschulen: eigene Stadtseiten als Liste, Google-Maps-Links gekennzeichnet daneben (L5).
+    for (const a of await page.locator('.bsf-list a').all()) expect(await a.getAttribute('href')).toMatch(/^\/bootsfahrschulen\//);
+    for (const a of await page.locator('.bsf-maps a').all()) {
+      await expect(a.locator('svg')).toHaveCount(1);
+      await expect(a.locator('.sr-only')).toContainText('Google Maps');
+    }
   });
   test('Dark Mode über Tokens', async ({ page }) => {
     await page.emulateMedia({ colorScheme: 'dark' });
@@ -129,23 +153,24 @@ test.describe('Lizenzseiten: Produktabschnitt oben, kurze Linkliste', () => {
   // und was sie kostet. Der Produktabschnitt folgt deshalb direkt auf „Auf den Punkt" und
   // „Was ist …"; die Linkliste am Ende bleibt bei höchstens sechs Einträgen plus Ratgeber-Link.
   for (const [path, blog, product] of [
-    ['/sbf-binnen/', '/blog/', 'So hilft Boatpass beim SBF Binnen'],
-    ['/sbf-see/', '/blog/', 'So hilft Boatpass beim SBF See'],
-    ['/ubi/', '/blog/', 'So hilft Boatpass beim UBI'],
-    ['/src/', '/blog/', 'So hilft Boatpass beim SRC'],
-    ['/lrc/', '/blog/', 'So hilft Boatpass beim LRC'],
-    ['/en/sbf-inland/', '/en/blog/', 'How Boatpass helps with the SBF Inland'],
-    ['/en/sbf-coastal/', '/en/blog/', 'How Boatpass helps with the SBF Coastal'],
-    ['/en/ubi/', '/en/blog/', 'How Boatpass helps with the UBI'],
-    ['/en/src/', '/en/blog/', 'How Boatpass helps with the SRC'],
-    ['/en/lrc/', '/en/blog/', 'How Boatpass helps with the LRC'],
+    ['/sbf-binnen/', '/blog/', 'So hilft BoatPass beim SBF Binnen'],
+    ['/sbf-see/', '/blog/', 'So hilft BoatPass beim SBF See'],
+    ['/ubi/', '/blog/', 'So hilft BoatPass beim UBI'],
+    ['/src/', '/blog/', 'So hilft BoatPass beim SRC'],
+    ['/lrc/', '/blog/', 'So hilft BoatPass beim LRC'],
+    ['/en/sbf-inland/', '/en/blog/', 'How BoatPass helps with the SBF Inland'],
+    ['/en/sbf-coastal/', '/en/blog/', 'How BoatPass helps with the SBF Coastal'],
+    ['/en/ubi/', '/en/blog/', 'How BoatPass helps with the UBI'],
+    ['/en/src/', '/en/blog/', 'How BoatPass helps with the SRC'],
+    ['/en/lrc/', '/en/blog/', 'How BoatPass helps with the LRC'],
   ] as const) {
     test(path, async ({ page }) => {
       await page.goto(path);
       const sections = page.locator('.pg-main > .pg-section');
+      // „Auf den Punkt" steht im ersten Abschnitt statt in einem eigenen (Audit 2, R6).
       await expect(sections.nth(0).locator('.pg-answer')).toHaveCount(1);
-      await expect(sections.nth(1).locator('h2.pg-h2')).toHaveText(/^(Was ist|What is)/);
-      await expect(sections.nth(2).locator('h2.pg-h2')).toHaveText(product);
+      await expect(sections.nth(0).locator('h2.pg-h2')).toHaveText(/^(Was ist|What is)/);
+      await expect(sections.nth(1).locator('h2.pg-h2')).toHaveText(product);
       const related = page.locator('.pg-section--related');
       await expect(related.locator('ul.pg-related a')).toHaveCount(6);
       await expect(related.locator(`a.pg-link[href="${blog}"]`)).toHaveCount(1);
@@ -155,8 +180,8 @@ test.describe('Lizenzseiten: Produktabschnitt oben, kurze Linkliste', () => {
 
 test.describe('Lizenzseiten migriert', () => {
   test('SBF See (DE)', async ({ page }) => {
-    await expectMigrated(page, '/sbf-see/', { h1: /SBF See lernen/, facts: 5 });
-    await expect(page.locator('.pg-aside dl.pg-facts')).toContainText('148,38 €');
+    await expectMigrated(page, '/sbf-see/', { h1: /SBF See lernen/, facts: 5, strip: true });
+    await expect(page.locator('dl.pg-strip')).toContainText('148,38');
     // FAQ-Markup wie auf allen anderen Seiten (Review-Befund: See/Coastal hatten pg-card).
     await expect(page.locator('.pg-faq .pg-card')).toHaveCount(0);
     expect(await page.locator('.pg-faq .pg-faq-item').count()).toBeGreaterThanOrEqual(3);
@@ -165,32 +190,32 @@ test.describe('Lizenzseiten migriert', () => {
     expect(await page.locator('.pg-faq .pg-faq-item').count()).toBeGreaterThanOrEqual(3);
   });
   test('SBF Inland (EN)', async ({ page }) => {
-    await expectMigrated(page, '/en/sbf-inland/', { h1: /Learn SBF Inland/, facts: 5 });
-    await expect(page.locator('.pg-head p.pg-eyebrow')).toHaveText('Inland Boating License');
+    await expectMigrated(page, '/en/sbf-inland/', { h1: /Learn SBF Inland/, facts: 5, strip: true });
+    await expect(page.locator('.pg-crumbs li').last()).toHaveText('Inland Boating Licence');
   });
   test('SBF Coastal (EN)', async ({ page }) => {
-    await expectMigrated(page, '/en/sbf-coastal/', { h1: /Learn SBF Coastal/, facts: 5 });
+    await expectMigrated(page, '/en/sbf-coastal/', { h1: /Learn SBF Coastal/, facts: 5, strip: true });
   });
   test('UBI (DE)', async ({ page }) => {
-    await expectMigrated(page, '/ubi/', { h1: /UBI lernen/, facts: 5 });
-    await expect(page.locator('.pg-aside dl.pg-facts')).toContainText('108,71 €');
+    await expectMigrated(page, '/ubi/', { h1: /UBI lernen/, facts: 5, strip: true });
+    await expect(page.locator('dl.pg-strip')).toContainText('108,71');
   });
   test('SRC (DE)', async ({ page }) => {
-    await expectMigrated(page, '/src/', { h1: /SRC lernen/, facts: 5 });
+    await expectMigrated(page, '/src/', { h1: /SRC lernen/, facts: 5, strip: true });
   });
   test('LRC (DE)', async ({ page }) => {
-    await expectMigrated(page, '/lrc/', { h1: /LRC lernen/, facts: 5 });
+    await expectMigrated(page, '/lrc/', { h1: /LRC lernen/, facts: 5, strip: true });
   });
   test('UBI (EN)', async ({ page }) => {
-    await expectMigrated(page, '/en/ubi/', { h1: /UBI/, facts: 5 });
+    await expectMigrated(page, '/en/ubi/', { h1: /UBI/, facts: 5, strip: true });
     await expect(page.locator('.pg-practice h2.pg-h2')).toContainText('Afraid of radio');
   });
   test('SRC (EN)', async ({ page }) => {
-    await expectMigrated(page, '/en/src/', { h1: /SRC/, facts: 5 });
+    await expectMigrated(page, '/en/src/', { h1: /SRC/, facts: 5, strip: true });
     await expect(page.locator('.pg-practice')).toHaveCount(1);
   });
   test('LRC (EN)', async ({ page }) => {
-    await expectMigrated(page, '/en/lrc/', { h1: /LRC/, facts: 5 });
+    await expectMigrated(page, '/en/lrc/', { h1: /LRC/, facts: 5, strip: true });
     await expect(page.locator('.pg-practice')).toHaveCount(1);
   });
 });
@@ -206,13 +231,20 @@ test.describe('Führerschein-Übersicht', () => {
       await expect(bannerEl).toHaveCount(1);
       await expect(bannerEl).toContainText(new RegExp(banner, 'i'));
       expect(await bannerEl.evaluate(el => getComputedStyle(el).backgroundImage)).toBe('none');
-      await expect(page.locator('.license-grid .license-card')).toHaveCount(await page.locator('.license-card').count());
-      expect(await page.locator('.license-card').count()).toBeGreaterThanOrEqual(5);
+      // Zwei große Scheine mit Foto, drei Funkzeugnisse als Liste, kein Icon-Raster (S7).
+      const cards = page.locator('a.lo-card');
+      await expect(cards).toHaveCount(2);
+      // Je Karte ein Bild, das nur die passende Fassung lädt (Audit 3, E1).
+      await expect(cards.locator('picture.theme-picture img')).toHaveCount(2);
+      await expect(page.locator('.pg-lrows a')).toHaveCount(3);
+      await expect(page.locator('.pg-section--related ul.pg-related a')).toHaveCount(6);
       // Kartenfarben kommen aus den Tokens: im Dunkelmodus ist die Karte dunkel.
       await page.emulateMedia({ colorScheme: 'dark' });
       await page.reload();
-      expect(await page.locator('.license-card').first().evaluate(el => getComputedStyle(el).backgroundColor)).toBe('rgb(23, 29, 43)');
-      await expect(page.locator('.license-link svg')).toHaveCount(await page.locator('.license-link').count());
+      expect(await cards.first().evaluate(el => getComputedStyle(el).backgroundColor)).toBe('rgb(23, 29, 43)');
+      const photo = cards.first().locator('picture.theme-picture img');
+      await photo.scrollIntoViewIfNeeded();
+      await expect.poll(() => photo.evaluate((el: HTMLImageElement) => el.currentSrc)).toMatch(/dusk/);
     });
   }
 });
@@ -238,10 +270,10 @@ test.describe('Funkseiten: Badge und Modul-Karte', () => {
     const cta = page.locator('.pg-cta');
     await expect(cta).toHaveCount(1);
     expect(await cta.evaluate(el => getComputedStyle(el).backgroundImage)).toBe('none');
-    await expect(cta.locator('h2')).toContainText('Boatpass UBI-Modul');
+    await expect(cta.locator('h2')).toContainText('BoatPass UBI-Modul');
     await expect(cta.locator('a[data-cta-position="page-module"]')).toBeVisible();
     // Geräteweiche entscheidet nach User-Agent, nicht nach Breite: Playwright-Chromium ist „desktop",
-    // die drei generischen Play-Links (Kopf, Aside, Modul) stehen deshalb auf /app/.
+    // die drei generischen Play-Links (Kopf, Modul, Abschluss) stehen deshalb auf /app/.
     await expect(page.locator('main a[href="/app/"]')).toHaveCount(3);
     await expect(page.locator('main a[href*="play.google.com"]:not([data-store])')).toHaveCount(0);
   });
@@ -254,7 +286,7 @@ test.describe('Funkseiten: Badge und Modul-Karte', () => {
     await page.goto('/ubi/');
     await expect(page.locator('.pg-fees .pg-fee')).toHaveCount(4);
     await expect(page.locator('.pg-fees .pg-fee--total')).toContainText('108,71 €');
-    await expect(page.locator('.pg-cards--4 .pg-card')).toHaveCount(4);
+    await expect(page.locator('.pg-kvs .pg-kv')).toHaveCount(2);
   });
 });
 

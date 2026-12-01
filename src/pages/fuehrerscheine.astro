@@ -3,73 +3,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageLayout from '../components/page/PageLayout.astro';
+import LicenceOverview from '../components/LicenceOverview.astro';
 import Icon from '../components/Icon.astro';
-import type { IconName } from '../icons';
-import { priceText } from '../data/stores';
-
-// Verfügbare Führerscheine/Themenseiten – verlinken auf die bestehenden Detailseiten
-const available = [
-  {
-    icon: 'waves' as IconName,
-    title: 'SBF Binnen',
-    tag: 'Flüsse, Kanäle & Seen',
-    desc: 'Der Sportbootführerschein für Binnengewässer – Flüsse, Kanäle und Seen. Pflicht ab 15 PS.',
-    href: '/sbf-binnen/',
-  },
-  {
-    icon: 'sailboat' as IconName,
-    title: 'SBF See',
-    tag: 'Nord- & Ostsee',
-    desc: 'Der Schein für Küstengewässer von Nord- und Ostsee. Eigene Prüfung mit Navigationsaufgabe.',
-    href: '/sbf-see/',
-  },
-  {
-    icon: 'banknotes' as IconName,
-    title: 'SBF Kosten',
-    tag: 'Gebühren & Spartipps',
-    desc: 'Prüfungsgebühren, Kurs und Praxis im Überblick – und wie du beim Lernen clever sparst.',
-    href: '/sbf-kosten/',
-  },
-  {
-    icon: 'document' as IconName,
-    title: 'Prüfung & Ablauf',
-    tag: 'Theorie & Praxis',
-    desc: 'Wie Theorie- und Praxisprüfung ablaufen, wie du dich anmeldest und was am Prüfungstag zählt.',
-    href: '/sbf-pruefung-ablauf/',
-  },
-  {
-    icon: 'phone' as IconName,
-    title: 'UBI',
-    tag: 'UKW-Sprechfunk Binnen',
-    desc: 'Das UKW-Sprechfunkzeugnis für die Binnenschifffahrt – jetzt als Modul in der App, einmalig ' + priceText('ubi', 'de') + '.',
-    href: '/ubi/',
-  },
-  {
-    icon: 'satellite' as IconName,
-    title: 'SRC',
-    tag: 'Seefunk Küste',
-    desc: 'Das Short Range Certificate – UKW-Seefunkzeugnis (Kurzstrecke) für Küstengewässer – jetzt als Modul in der App, einmalig ' + priceText('src', 'de') + '.',
-    href: '/src/',
-  },
-  {
-    icon: 'globe' as IconName,
-    title: 'LRC',
-    tag: 'Seefunk weltweit',
-    desc: 'Das Allgemeine Funkbetriebszeugnis für weltweiten Seefunk (UKW, Grenz-/Kurzwelle, Satellit) – jetzt als Modul in der App, einmalig ' + priceText('lrc', 'de') + '.',
-    href: '/lrc/',
-  },
-];
-
-// "Bald"-Themen – Bodensee noch ohne eigene Seite (nicht klickbar)
-const soon = [
-  { icon: 'anchor' as IconName, title: 'Bodenseeschifferpatent', desc: 'Pflichtschein für den Bodensee.', href: null },
-];
+import PageFaq from '../components/page/PageFaq.astro';
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "Führerscheine", "item": "https://boatpass.de/fuehrerscheine/" },
   ],
 };
@@ -77,15 +19,15 @@ const breadcrumbSchema = {
 const faqs = [
   {
     q: 'Welchen Bootsführerschein brauche ich?',
-    a: 'Das hängt vom Revier und der Motorleistung ab: Auf Flüssen, Kanälen und Seen brauchst du ab 11,03 kW (15 PS) den SBF Binnen, auf Nord- und Ostsee den SBF See. Ist ein Funkgerät an Bord, kommt je nach Revier zusätzlich UBI, SRC oder LRC hinzu. Der kostenlose Finder oben zeigt dir in 3 Fragen die passende Kombination.',
+    a: 'Das hängt vom Revier und der Motorleistung ab: Auf Binnenschifffahrtsstraßen brauchst du über 11,03 kW (15 PS) den SBF Binnen, auf den Seeschifffahrtsstraßen von Nord- und Ostsee den SBF See. Ist ein Funkgerät an Bord, kommt je nach Revier zusätzlich UBI, SRC oder LRC hinzu. Der kostenlose Finder oben zeigt dir in 3 Fragen die passende Kombination.',
   },
   {
     q: 'Was kostet ein Bootsführerschein?',
-    a: 'Die amtlichen Prüfungsgebühren liegen 2026 bei 130,78 € für den SBF Binnen und 148,38 € für den SBF See. Mit komplettem Vorbereitungskurs kommen meist 500–650 € pro Schein dazu; wer die Theorie selbst lernt – etwa mit Boatpass für 9,99 € pro Katalog – spart den Großteil davon.',
+    a: 'Die amtlichen Prüfungsgebühren liegen 2026 bei 130,78 € für den SBF Binnen und 148,38 € für den SBF See. Mit komplettem Vorbereitungskurs liegst du meist bei insgesamt 500–650 € pro Schein; wer die Theorie selbst lernt – etwa mit BoatPass für 9,99 € pro Katalog – spart den Großteil davon.',
   },
   {
     q: 'Muss ich für den Bootsführerschein einen Kurs besuchen?',
-    a: 'Nein, ein Kurs ist für die Theorie nicht vorgeschrieben. Der amtliche ELWIS-Fragenkatalog ist frei zugänglich, sodass du eigenständig lernen kannst – etwa mit einer App wie Boatpass. Für die praktische Prüfung ist meist trotzdem etwas Übung auf dem Wasser sinnvoll.',
+    a: 'Nein, ein Kurs ist für die Theorie nicht vorgeschrieben. Der amtliche ELWIS-Fragenkatalog ist frei zugänglich, sodass du eigenständig lernen kannst – etwa mit einer App wie BoatPass. Für die praktische Prüfung ist meist trotzdem etwas Übung auf dem Wasser sinnvoll.',
   },
   {
     q: 'Brauche ich zusätzlich zum Bootsführerschein ein Funkzeugnis?',
@@ -144,33 +86,13 @@ const definedTermSchema = {
     <!-- Konfigurator-Banner -->
     <a href="/tools/welcher-bootsfuehrerschein/" class="pg-banner">
       <span class="pg-banner-text">
-        <span class="pg-eyebrow">Kostenloser Finder</span>
         <span class="pg-banner-title">Unsicher, welchen Schein du brauchst?</span>
         <span class="pg-banner-sub">3 Fragen beantworten – sofort die richtige Lizenz & das passende Funkzeugnis erfahren.</span>
       </span>
       <span class="h-btn h-btn--sm pg-banner-cta">Finder starten<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></span>
     </a>
 
-    <!-- Verfügbar -->
-    <section class="pg-section">
-      <h2 class="pg-h2">
-        Sportbootführerschein
-      </h2>
-      <p class="pg-p">
-        Mit Boatpass lernst du die komplette Theorie – die Detailseiten erklären jeden Schein im Detail.
-      </p>
-      <div class="license-grid">
-        {available.map(c => (
-          <a href={c.href} class="license-card">
-            <div class="license-icon"><Icon name={c.icon} size={26} strokeWidth={1.75} /></div>
-            <div class="license-title">{c.title}</div>
-            <span class="license-tag">{c.tag}</span>
-            <div class="license-desc">{c.desc}</div>
-            <div class="license-link">Mehr erfahren<Icon name="chevronRight" size={16} strokeWidth={2.25} /></div>
-          </a>
-        ))}
-      </div>
-    </section>
+    <LicenceOverview lang="de" />
 
     <!-- Was ist ein Funkzeugnis -->
     <section class="pg-section">
@@ -180,47 +102,10 @@ const definedTermSchema = {
       </p>
     </section>
 
-    <!-- Bald -->
-    <section>
-      <h2 class="pg-h2">
-        Bald verfügbar
-      </h2>
-      <p class="pg-p">
-        Wir arbeiten an weiteren Lizenzen – Spezialscheine wie das Bodenseeschifferpatent folgen.
-      </p>
-      <div class:list={["license-grid", { "license-grid--single": soon.length === 1 }]}>
-        {soon.map(c => (
-          c.href ? (
-            <a href={c.href} class="license-card license-card-soon">
-              <span class="license-soon-badge">bald</span>
-              <div class="license-icon"><Icon name={c.icon} size={26} strokeWidth={1.75} /></div>
-              <div class="license-title">{c.title}</div>
-              <div class="license-desc">{c.desc}</div>
-              <div class="license-link">Vorschau<Icon name="chevronRight" size={16} strokeWidth={2.25} /></div>
-            </a>
-          ) : (
-            <div class="license-card license-card-soon license-card-disabled">
-              <span class="license-soon-badge">bald</span>
-              <div class="license-icon"><Icon name={c.icon} size={26} strokeWidth={1.75} /></div>
-              <div class="license-title">{c.title}</div>
-              <div class="license-desc">{c.desc}</div>
-            </div>
-          )
-        ))}
-      </div>
-    </section>
-
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Häufige Fragen zum Bootsführerschein</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Weiterführende Artikel -->
@@ -229,14 +114,9 @@ const definedTermSchema = {
       <ul class="pg-related">
         <li><a href="/blog/sportbootfuehrerschein-voraussetzungen/">Voraussetzungen für den Sportbootführerschein<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/sehtest-sportbootfuehrerschein-anforderungen-ablauf/">Sehtest für den Sportbootführerschein – Anforderungen und Ablauf<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/kinder-jugendliche-boot-fahren-mindestalter/">Ab wann dürfen Kinder und Jugendliche ein Boot führen?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/sportbootfuehrerschein-reform-2026/">Sportbootführerschein-Reform 2026: Was sich ändert und was bleibt<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/sportbootfuehrerschein-verloren-beschaedigt-ersatz/">Sportbootführerschein verloren oder beschädigt – so bekommst du Ersatz<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/sbf-binnen-vs-see/">SBF Binnen vs. SBF See – was ist der Unterschied?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/motorboot-oder-segelboot-welcher-sbf/">Motorboot oder Segelboot – welcher SBF passt zu dir?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/ubi-vs-src-funkschein/">UBI vs. SRC – welches Funkzeugnis brauche ich?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/charterschein-boot-mieten-ohne-fuehrerschein/">Boot mieten ohne Führerschein: der Charterschein<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/sportkuestenschifferschein-sks/">Sportküstenschifferschein (SKS): die nächste Stufe nach dem SBF See<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/sbf-im-ausland-gueltig/">SBF im Ausland gültig? Kroatien, Niederlande & Italien<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
     </section>

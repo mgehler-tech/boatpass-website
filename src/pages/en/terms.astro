@@ -3,13 +3,14 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
+import PageToc from '../../components/page/PageToc.astro';
 
 // Shared section styles (layout identical to the privacy policy).
 ---
 
 <BaseLayout
-  title="Terms of Use – Boatpass SBF App & Website"
-  description="Terms of use for the Boatpass apps and website: one-off purchase instead of subscription, usage rights, liability and your right of withdrawal."
+  title="Terms of Use – BoatPass SBF App & Website"
+  description="Terms of use for the BoatPass apps and website: one-off purchase instead of subscription, usage rights, liability and your right of withdrawal."
   lang="en"
   altUrl="https://boatpass.de/nutzungsbedingungen/"
   showCta={false}
@@ -25,6 +26,7 @@ import PageLayout from '../../components/page/PageLayout.astro';
   </PageHead>
 
   <PageLayout variant="narrow">
+    <PageToc slot="aside" lang="en" />
 
     <!-- 01 Provider -->
     <div class="pg-card pg-card--legal">
@@ -81,11 +83,11 @@ import PageLayout from '../../components/page/PageLayout.astro';
       <div class="pg-kvs">
         {[
           ['SBF Binnen (inland)', 'Free with a daily limit (15 questions/day). Full access (300 questions) via one-off purchase.'],
-          ['SBF See (coastal)', 'Full access (285 questions, all modes) via one-off purchase.'],
+          ['SBF See (coastal)', 'Full access (420 questions incl. 15 navigation tasks, all modes) via one-off purchase.'],
           ['VHF radio (UBI)', 'Full access (130 questions) via one-off purchase.'],
           ['Short Range Certificate (SRC)', 'Full access (180 questions) via one-off purchase.'],
           ['Long Range Certificate (LRC)', 'Full access (76 questions) via one-off purchase.'],
-          ['Bundles', 'SBF Binnen + See as a combo bundle and the radio bundle (UBI + SRC + LRC).'],
+          ['Bundles', '“Inland + Coastal” (SBF Binnen and SBF See) and the radio bundle (UBI + SRC + LRC).'],
           ['More catalogues', 'E.g. Lake Constance licence – in preparation.'],
         ].map(([name, desc]) => (
           <div class="pg-kv">
@@ -152,7 +154,7 @@ import PageLayout from '../../components/page/PageLayout.astro';
       <p class="pg-card-label pg-card-label--muted">10</p>
       <h2 class="pg-h2 pg-h2--sm">Additional terms for the iOS app</h2>
       <p class="pg-p pg-p--sm">
-        For the iOS/iPadOS version, Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Licensed Application End User License Agreement (Standard EULA)</a> and the following terms additionally apply:
+        For the iOS/iPadOS version, Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Licensed Application End User Licence Agreement (Standard EULA)</a> and the following terms additionally apply:
       </p>
       <div class="pg-kvs">
         {[

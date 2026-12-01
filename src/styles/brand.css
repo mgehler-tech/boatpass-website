@@ -11,6 +11,38 @@
    Präfix h-; Dunkelwerte unter html.dark (klassenbasiert, s. BaseLayout).
    ===================================================================== */
 
+/* Schriften. Archivo ist eine eigene Teilmenge (src/assets/fonts): Breite fest
+   84 %, Gewicht 600 bis 800, lateinische Zeichen, 21 statt 90 KB. Neu bauen mit
+   scripts/build-archivo.py. Die Ersatzschriften haben dieselbe Laufweite, damit
+   beim Schriftwechsel nichts springt. */
+@font-face {
+  font-family: 'Archivo Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600 800;
+  src: url('../assets/fonts/archivo-84-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Archivo Ersatz';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold');
+  size-adjust: 87.5%;
+  ascent-override: 100.3%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Inter Ersatz';
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('LiberationSans');
+  size-adjust: 106.1%;
+  ascent-override: 91.3%;
+  descent-override: 22.7%;
+  line-gap-override: 0%;
+}
+
+/* Android hat kein Arial; Werte für Roboto aus den Laufweiten gerechnet. */
+@font-face { font-family: 'Archivo Ersatz R'; src: local('Roboto Bold'), local('Roboto-Bold'); size-adjust: 92%; ascent-override: 95.4%; descent-override: 22.8%; line-gap-override: 0%; }
+@font-face { font-family: 'Inter Ersatz R'; src: local('Roboto'), local('Roboto-Regular'); size-adjust: 105.3%; ascent-override: 92%; descent-override: 22.9%; line-gap-override: 0%; }
+
 :root {
   --h-paper: #F0F4FA;
   --h-paper-2: #E6ECF5;
@@ -22,6 +54,8 @@
   --h-rule: #0B1530;
   --h-line: rgba(11, 21, 48, 0.13);
   --h-line-2: rgba(11, 21, 48, 0.26);
+  /* Ränder von Feldern und Antworten: mindestens 3:1 (WCAG 1.4.11). */
+  --h-line-field: #717C93;
   --h-blue: #3366FF;
   /* Blau als Schrift: #3366FF erreicht auf dem Papierton nur 4,2:1. */
   --h-blue-ink: #2449D8;
@@ -45,13 +79,29 @@
      (16:1) allein, deshalb keine Linie; im Dunkelmodus siehe unten. */
   --h-deep-edge: transparent;
 
-  --h-display: 'Archivo Variable', 'Inter Variable', 'Inter', system-ui, sans-serif;
-  --h-sans: 'Inter Variable', 'Inter', system-ui, sans-serif;
+  --h-display: 'Archivo Variable', 'Archivo Ersatz', 'Archivo Ersatz R', 'Inter Variable', system-ui, sans-serif;
+  --h-sans: 'Inter Variable', 'Inter Ersatz', 'Inter Ersatz R', system-ui, sans-serif;
+  /* Archivo in 84 % Breite hat ein sehr schmales Leerzeichen (0,14 em, Inter
+     0,26 em): „Der schnellste" klebte zusammen. Jede Regel, die --h-display
+     setzt, setzt auch word-spacing auf diesen Wert. */
+  --h-ws: 0.08em;
+  /* Schriftskala: 13 / 14 / 15 / 16 / 18 / 22 / 28 px, in rem, damit die
+     Schriftgröße des Browsers mitwirkt. Darüber nur fließende Titelgrößen. */
+  --h-t1: 0.8125rem;
+  --h-t2: 0.875rem;
+  --h-t3: 0.9375rem;
+  --h-t4: 1rem;
+  --h-t5: 1.125rem;
+  --h-t6: 1.375rem;
+  --h-t7: 1.75rem;
+  --h-t8: 2.375rem; /* 38 – kleinste Titelgröße */
   --h-ease: cubic-bezier(0.22, 1, 0.36, 1);
   /* Radien: Karten weich, Bedienelemente als Pille, kleine Marken dazwischen. */
+  --h-r-lg: 24px;
   --h-r: 16px;
   --h-r-md: 12px;
   --h-r-sm: 8px;
+  --h-r-xs: 4px;
   --h-r-pill: 999px;
   --h-gutter: clamp(16px, 4vw, 40px);
   --h-max: 1240px;
@@ -71,6 +121,7 @@ html.dark {
   --h-rule: #D5DCEA;
   --h-line: rgba(213, 220, 234, 0.13);
   --h-line-2: rgba(213, 220, 234, 0.26);
+  --h-line-field: #6F7C99;
   --h-blue: #5B8CFF;
   --h-blue-ink: #86A8FF;
   --h-blue-wash: rgba(91, 140, 255, 0.12);
@@ -114,11 +165,16 @@ html.dark {
   border-radius: var(--h-r-pill);
   background: var(--h-btn);
   color: #fff;
-  font-size: 16px;
+  font-size: var(--h-t4);
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
   transition: background-color 0.2s ease, transform 0.35s var(--h-ease);
+}
+/* Schmale Bildschirme und große Schrift: Der Text darf umbrechen, sonst ragt
+   der Button aus dem Bild und die ganze Seite scrollt seitwärts. */
+@media (max-width: 479.98px) {
+  .h-btn { max-width: 100%; padding-block: 8px; line-height: 1.2; white-space: normal; }
 }
 .h-btn:hover { background: var(--h-btn-hover); }
 .h-btn:active { transform: translateY(1px); }
@@ -140,9 +196,30 @@ html.dark {
   min-height: 40px;
   padding: 0 14px 0 16px;
   gap: 6px;
-  font-size: 14px;
+  font-size: var(--h-t2);
 }
 
+/* Zweitbutton neben dem Store-Button: gleiche Höhe, nur Kontur. */
+.h-btn2 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 56px;
+  padding: 8px 24px;
+  border: 1px solid var(--h-line-2);
+  border-radius: var(--h-r-pill);
+  background: none;
+  font: 650 var(--h-t4)/1.2 var(--h-sans);
+  color: var(--h-ink);
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+.h-btn2:hover { border-color: var(--h-blue); }
+.h-btn2:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; }
+/* Pillen-Button ohne Icon-Kreis: gleiche Innenabstände links und rechts. */
+.h-btn--plain { justify-content: center; padding: 8px 26px; border: 0; cursor: pointer; }
 /* ── Segment-Pille (Header: DE|EN und Hell|Dunkel) ───────────────────
    Zwei gleich große Optionen in einer flachen Pille; die aktive Option
    steht als Karte darauf. Die Trefferfläche jeder Option reicht unsichtbar
@@ -167,7 +244,7 @@ html.dark {
   border: 0;
   border-radius: var(--h-r-pill);
   background: none;
-  font: 600 13px/1 var(--h-sans);
+  font: 600 var(--h-t1)/1 var(--h-sans);
   color: var(--h-muted);
   text-decoration: none;
   cursor: pointer;
@@ -213,3 +290,11 @@ html[data-platform='ios'] .h-on-other { display: none; }
 html[data-platform='ios'] .h-on-ios { display: inline; }
 html[data-platform='desktop'] .h-off-desktop { display: none; }
 .h-btn-mark svg { color: var(--h-btn); }
+
+/* ── Windows-Kontrastmodus (Audit 3, X3): Hier ersetzt das System alle Farben,
+   Flächen verschwinden. Knöpfe, Menüknopf und Auswahl brauchen dann Rahmen. */
+@media (forced-colors: active) {
+  .h-btn, .h-btn2 { border: 2px solid ButtonText; }
+  .hamburger-line { background: ButtonText !important; forced-color-adjust: none; }
+  .h-seg-opt[aria-current], .h-seg-opt[aria-pressed='true'] { background: Highlight; color: HighlightText; forced-color-adjust: none; }
+}

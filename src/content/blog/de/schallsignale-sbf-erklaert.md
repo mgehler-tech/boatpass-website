@@ -51,6 +51,9 @@ In engem Fahrwasser kommen zusätzlich Überholsignale dazu: **▬ ▬ ●** (�
 
 ### Signale bei verminderter Sicht
 
+![Symbol einer läutenden Glocke mit der Angabe 5 s](../../../assets/catalog/see/122.webp)
+*Fahrzeug vor Anker von weniger als 100 m Länge. [Amtliche Frage 122](/sbf-see-pruefungsfragen/schallsignale-verminderte-sicht/#frage-122)*
+
 [„Verminderte Sicht"](/blog/verhalten-bei-verminderter-sicht-nebel/) bedeutet Sichteinschränkung durch Nebel, Regen, Schnee oder „dickes Wetter". Diese Signale dienen der einzigen Aussage „**Ich bin hier**" und sind **Pflicht** – sie werden mindestens **alle zwei Minuten** gegeben:
 
 | Signal | Bedeutung |
@@ -63,6 +66,9 @@ In engem Fahrwasser kommen zusätzlich Überholsignale dazu: **▬ ▬ ●** (�
 Ein Fahrzeug **vor Anker** macht stattdessen auf sich aufmerksam, indem es die Glocke läutet (rund fünf Sekunden, mindestens jede Minute). Die zugehörigen Prüfungsfragen mit Antworten und Erklärungen findest du unter [Schallsignale und verminderte Sicht im SBF See](/sbf-see-pruefungsfragen/schallsignale-verminderte-sicht/).
 
 ## Schallsignale auf Binnen (Binnenschifffahrtsstraßen)
+
+![Rot umrandete Tafel mit schwarzem Punkt, darunter eine weiße Zusatztafel mit waagerechtem Strich](../../../assets/catalog/binnen/24.webp)
+*Tafel: Abgabe eines langen Tons. [Amtliche Frage 24](/sbf-basisfragen/#frage-24)*
 
 Auf den Binnenschifffahrtsstraßen, also im Geltungsbereich des [SBF Binnen](/sbf-binnen/), gilt **nicht** die KVR, sondern die Binnenschifffahrtsstraßen-Ordnung. Für Kleinfahrzeuge sind diese Signale wichtig:
 
@@ -91,7 +97,7 @@ Merke dir also immer zuerst: **Bin ich auf See oder auf Binnen?** Erst danach or
 
 ## So lernst du Schallsignale richtig
 
-Schallsignale sind reines Auswendiglernen mit Verständnis. Am besten prägst du dir die Logik ein (ein kurzer Ton = eine Kursänderung nach Steuerbord, zwei kurze = nach Backbord) und übst dann gezielt die Abweichungen zwischen See und Binnen. In der Boatpass-App kannst du genau diese Fragen wiederholt trainieren und dein [Fehlertraining](/sbf-see-pruefungsfragen/) auf die Signale ausrichten, die noch nicht sitzen.
+Schallsignale sind reines Auswendiglernen mit Verständnis. Am besten prägst du dir die Logik ein (ein kurzer Ton = eine Kursänderung nach Steuerbord, zwei kurze = nach Backbord) und übst dann gezielt die Abweichungen zwischen See und Binnen. In der BoatPass-App kannst du genau diese Fragen wiederholt trainieren und dein [Fehlertraining](/sbf-see-pruefungsfragen/) auf die Signale ausrichten, die noch nicht sitzen.
 
 Eng verwandt sind die optischen Pendants – die Lichter und Signale anderer Fahrzeuge. Wie du die nachts auseinanderhältst, liest du im Artikel [Lichterführung erklärt](/blog/lichterfuehrung-erklaert/). Und welche Töne im Notfall gelten, steht in unserem Beitrag zu den [Notsignalen auf See](/blog/notsignale-auf-see/).
 

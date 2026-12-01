@@ -13,33 +13,33 @@ faq:
   - question: "Can I just pump bilge water overboard?"
     answer: "Only if it's genuinely free of oil. As soon as an oil sheen or fuel residue shows up in the bilge water, it must not reach the water. Oil- or fuel-contaminated bilge water needs to be disposed of at a proper collection station, not pumped out."
   - question: "Where do I empty a chemical toilet?"
-    answer: "Not in the water, but on land: like used oil, the contents of a chemical toilet belong at a collection or disposal station in the harbor. Many marinas and harbors offer dedicated disposal stations for holding tanks."
+    answer: "Not in the water, but on land: like used oil, the contents of a chemical toilet belong at a collection or disposal station in the harbour. Many marinas and harbours offer dedicated disposal stations for holding tanks."
   - question: "Why is environmental protection part of the SBF exam?"
-    answer: "Because the duty of care to avoid polluting waterways is explicitly one of a skipper's obligations. The official ELWIS question catalog tests basic knowledge on oil, waste, wastewater, and behavior in protected areas accordingly."
+    answer: "Because the duty of care to avoid polluting waterways is explicitly one of a skipper's obligations. The official ELWIS question catalogue tests basic knowledge on oil, waste, wastewater, and behaviour in protected areas accordingly."
   - question: "Do special rules apply in nature reserves?"
     answer: "Yes. Many protected areas have no-go zones, speed limits, or minimum distances from the shore, reeds, and shallow water zones. These navigation restrictions are usually signposted locally or listed on official recreational boating charts and should be checked before the trip."
 ---
 
-Skippering a boat also means taking responsibility for the waterway you're moving through. Oil, wastewater, and trash don't belong in the water, and many boating regions have additional rules to protect plants and wildlife. This article covers the duties of care that apply to recreational boaters, how to handle them in everyday boating, and why environmental protection also shows up in the SBF exam (Sportbootführerschein, the German recreational boating license).
+Skippering a boat also means taking responsibility for the waterway you're moving through. Oil, wastewater, and trash don't belong in the water, and many boating regions have additional rules to protect plants and wildlife. This article covers the duties of care that apply to recreational boaters, how to handle them in everyday boating, and why environmental protection also shows up in the SBF exam (Sportbootführerschein, the German recreational boating licence).
 
 ## Why Water Conservation Is Part of a Skipper's Duties
 
 Skippering a recreational boat means taking responsibility not just for the crew and other water users, but also for the environment you're moving through. Avoiding water pollution is one of the general duties of care expected of every skipper, whether on an inland waterway, a coastal stretch, or in a nature reserve. That's exactly why environmental protection is a fixed part of the exam material for the [Sportbootführerschein](/en/sbf-exam/): if you don't know the basic rules, you can't follow them when it counts.
 
-Unlike technical maneuvers or navigation tasks, water conservation rarely involves complicated formulas or calculations. It's mostly about basic knowledge and the right attitude: what belongs in the water, what doesn't, and where special rules apply.
+Unlike technical manoeuvres or navigation tasks, water conservation rarely involves complicated formulas or calculations. It's mostly about basic knowledge and the right attitude: what belongs in the water, what doesn't, and where special rules apply.
 
 ## Oil, Fuel, and Bilge Water
 
 Oil and fuel are among the biggest risks to waterways, since even small amounts create a visible film on the surface and are harmful to aquatic life. In practice, that means:
 
 - **Oil changes and engine maintenance** should be done on land or in designated areas with proper containment whenever possible, not on the water. For more on regular upkeep, see our article on [basic outboard motor maintenance](/en/blog/outboard-motor-basic-maintenance/).
-- **Used oil and oil-soaked filters** belong in hazardous waste or at a used-oil collection point in the harbor, never in regular trash and definitely never in the water.
-- **Bilge water** may only be pumped overboard if it's genuinely free of oil and fuel residue. If an oil sheen shows up in the bilge, the water needs to be disposed of properly, for example via a bilge water disposal station in the harbor. Keeping oil-absorbent material on board helps soak up small spills in the bilge before they spread.
+- **Used oil and oil-soaked filters** belong in hazardous waste or at a used-oil collection point in the harbour, never in regular trash and definitely never in the water.
+- **Bilge water** may only be pumped overboard if it's genuinely free of oil and fuel residue. If an oil sheen shows up in the bilge, the water needs to be disposed of properly, for example via a bilge water disposal station in the harbour. Keeping oil-absorbent material on board helps soak up small spills in the bilge before they spread.
 - **Refueling** should be done carefully so fuel doesn't overflow. A rag or absorbent pad under the fill spout catches drips before they reach the water.
 
 ## Wastewater and Chemical Toilets
 
-Discharging blackwater from onboard toilets is prohibited in many inland waters, tight harbors, and designated protected areas. Boats with a chemical toilet or holding tank should empty their contents at one of the many disposal stations now offered at marinas and larger harbors. Before a longer trip, check where disposal facilities are located along your route so you don't end up with a full tank and no station within reach.
+Discharging blackwater from onboard toilets is prohibited in many inland waters, tight harbours, and designated protected areas. Boats with a chemical toilet or holding tank should empty their contents at one of the many disposal stations now offered at marinas and larger harbours. Before a longer trip, check where disposal facilities are located along your route so you don't end up with a full tank and no station within reach.
 
 The same goes for dishwashing and cleaning on board: biodegradable, phosphate-free products put far less strain on waterways than conventional cleaners. Try to avoid dumping wash water heavy in grease or chemical residue directly overboard.
 
@@ -47,8 +47,8 @@ The same goes for dishwashing and cleaning on board: biodegradable, phosphate-fr
 
 The principle is simple: nothing goes overboard, whether it's packaging, a cigarette butt, or food scraps. What sounds obvious on land is sometimes underestimated on the water, yet many materials break down far more slowly in water than on land and become a hazard to fish, birds, and other wildlife. In practice, that means:
 
-- Keep a sealable trash bag or bin on board to collect waste until you reach the next disposal point in a harbor.
-- Sort waste on board where possible; many harbors offer separate disposal for general waste, recyclables, and glass.
+- Keep a sealable trash bag or bin on board to collect waste until you reach the next disposal point in a harbour.
+- Sort waste on board where possible; many harbours offer separate disposal for general waste, recyclables, and glass.
 - Even seemingly biodegradable waste like fruit peels doesn't belong in the water, since it breaks down very slowly in many waterways and can locally affect water quality.
 
 ## Nature Reserves and Navigation Restrictions
@@ -67,17 +67,17 @@ Water conservation isn't just about substances entering the water, it also cover
 
 Alongside formal navigation restrictions, general consideration for wildlife is also part of water conservation. Water birds are sensitive to boats approaching closely, sudden changes in speed, or loud engine noise, especially during the breeding and rearing season in spring and early summer. Startled birds may abandon nests or young, which can put breeding success at risk even without any direct collision. As a rule, keep your distance from bird colonies, swimming chicks, and resting areas, slow down in good time, and avoid steering closer just to get a better look.
 
-Avoid feeding water birds from your boat or in the harbor too, since it gets wildlife used to humans and disrupts their natural behavior. Lost fishing line, net fragments, and packaging material also pose a serious hazard to birds and fish, which can get entangled in them. After fishing or working with lines and nets, check whether any scraps remain on board or in the water, and dispose of them as regular trash on land instead of leaving them behind.
+Avoid feeding water birds from your boat or in the harbour too, since it gets wildlife used to humans and disrupts their natural behaviour. Lost fishing line, net fragments, and packaging material also pose a serious hazard to birds and fish, which can get entangled in them. After fishing or working with lines and nets, check whether any scraps remain on board or in the water, and dispose of them as regular trash on land instead of leaving them behind.
 
 ## Antifouling and Underwater Cleaning
 
 Antifouling coatings prevent algae and barnacle growth on the hull below the waterline, but many contain active ingredients that are toxic to aquatic organisms. Choose approved, environmentally friendly products where possible and follow the manufacturer's application instructions. When cleaning the hull below the waterline, for example before launching or during winter storage, removed antifouling material shouldn't be allowed to enter the water unfiltered; it needs to be caught and disposed of properly.
 
-Many harbors and boat ramps provide dedicated cleaning areas with collection basins or trays, so that material washed off the hull doesn't go straight into the water or the drainage system but is collected and disposed of properly instead. Use these facilities where available rather than improvising a cleaning job on the dock or directly in the water, and check with the harbor master if you're unsure which spots are designated for underwater cleaning. For more on winter storage and boat care, see our article on [winterizing a boat](/en/blog/winterizing-a-boat-checklist-for-winter-storage/).
+Many harbours and boat ramps provide dedicated cleaning areas with collection basins or trays, so that material washed off the hull doesn't go straight into the water or the drainage system but is collected and disposed of properly instead. Use these facilities where available rather than improvising a cleaning job on the dock or directly in the water, and check with the harbour master if you're unsure which spots are designated for underwater cleaning. For more on winter storage and boat care, see our article on [winterizing a boat](/en/blog/winterizing-a-boat-checklist-for-winter-storage/).
 
 ## Consequences of Violations
 
-Violations of water conservation rules, such as discharging oil or blackwater or entering a protected area without authorization, can result in fines. The exact amount and any further consequences depend on the individual case and the responsible authority. For an overview of common violations on the water, see our article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/).
+Violations of water conservation rules, such as discharging oil or blackwater or entering a protected area without authorisation, can result in fines. The exact amount and any further consequences depend on the individual case and the responsible authority. For an overview of common violations on the water, see our article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/).
 
 ## Sustainable Habits for Everyday Boating
 
@@ -92,7 +92,7 @@ None of these steps is demanding on its own, but together they make a real diffe
 
 ## Environmental Protection in the SBF Exam
 
-The theory portion of both the [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exams tests basic knowledge of water conservation. This typically includes questions on handling oil and bilge water, disposing of waste and blackwater, and behavior in nature reserves. You will find these questions with answers and explanations under the [SBF Inland questions on weather, environment and safety](/en/sbf-inland-exam-questions/weather-environment-safety/) and the [SBF Coastal questions on nature conservation and the environment](/en/sbf-coastal-exam-questions/nature-conservation-and-environment/). Compared to navigation tasks or right-of-way rules, this area is usually manageable, but it's sometimes underestimated for exactly that reason and not prepared for thoroughly enough. With the **Boatpass app**, you can practice the relevant questions from the official ELWIS question catalog in exam mode and immediately see where any gaps remain before it counts in the real [SBF exam](/en/sbf-exam/).
+The theory portion of both the [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exams tests basic knowledge of water conservation. This typically includes questions on handling oil and bilge water, disposing of waste and blackwater, and behaviour in nature reserves. You will find these questions with answers and explanations under the [SBF Inland questions on weather, environment and safety](/en/sbf-inland-exam-questions/weather-environment-safety/) and the [SBF Coastal questions on nature conservation and the environment](/en/sbf-coastal-exam-questions/nature-conservation-and-environment/). Compared to navigation tasks or right-of-way rules, this area is usually manageable, but it's sometimes underestimated for exactly that reason and not prepared for thoroughly enough. With the **BoatPass app**, you can practice the relevant questions from the official ELWIS question catalogue in exam mode and immediately see where any gaps remain before it counts in the real [SBF exam](/en/sbf-exam/).
 
 ## Conclusion
 

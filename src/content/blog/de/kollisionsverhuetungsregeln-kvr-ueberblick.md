@@ -110,7 +110,7 @@ Die KVR wirken auf den ersten Blick trocken, lassen sich aber gut strukturieren:
 
 Die Kollisionsverhütungsregeln sind das internationale Grundgesetz des Seeverkehrs. Sie gelten auf der Hohen See und den seeschiffbaren Gewässern, auf den deutschen Seeschifffahrtsstraßen ergänzt durch die SeeSchStrO. Ihr Aufbau ist logisch: **Teil A** klärt Grundsätze und Verantwortung, **Teil B** das Ausweichen bei jeder Sicht, bei gegenseitiger Sicht und bei verminderter Sicht, **Teil C** die Lichter und Signalkörper und **Teil D** die Schall- und Lichtsignale. Wer diese Struktur kennt, ordnet jede Prüfungsfrage schnell richtig ein.
 
-Die **Boatpass-App** trainiert dich mit den offiziellen Prüfungsfragen des SBF See, inklusive aller KVR-Themen von den Ausweichregeln bis zu Lichtern und Schallsignalen, im realistischen Prüfungsmodus und mit gezieltem Fehlertraining.
+Die **BoatPass-App** trainiert dich mit den offiziellen Prüfungsfragen des SBF See, inklusive aller KVR-Themen von den Ausweichregeln bis zu Lichtern und Schallsignalen, im realistischen Prüfungsmodus und mit gezieltem Fehlertraining.
 
 ## Quellen
 

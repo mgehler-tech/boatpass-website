@@ -1,0 +1,95 @@
+---
+// Hauptteil von /fuehrerscheine/ und /en/licenses/: die zwei Scheine fürs Steuer
+// als große Karten mit Foto, die drei Funkzeugnisse als Liste, Kosten und
+// Prüfung als Textlinks.
+import ThemePicture from './ThemePicture.astro';
+import Icon from './Icon.astro';
+import PlatformPrice from './PlatformPrice.astro';
+import PageLinkRows from './page/PageLinkRows.astro';
+import { useTranslations } from '../i18n/index';
+import type { ImageMetadata } from 'astro';
+import type { ProductKey } from '../data/stores';
+import binnenDay from '../assets/images/hero/binnen-day.webp';
+import binnenDusk from '../assets/images/hero/binnen-dusk.webp';
+import seeDay from '../assets/images/hero/see-day.webp';
+import seeDusk from '../assets/images/hero/see-dusk.webp';
+
+interface Props { lang: 'de' | 'en' }
+const { lang } = Astro.props;
+const de = lang === 'de';
+const p = useTranslations(lang).pricing;
+const q = de ? 'Fragen' : 'questions';
+const licences: { name: string; text: string; href: string; questions: string; extra?: string; product: ProductKey; day: ImageMetadata; dusk: ImageMetadata }[] = [
+  {
+    name: de ? 'SBF Binnen' : 'SBF Inland',
+    text: de ? 'Flüsse, Kanäle und Seen. Pflicht über 15 PS.' : 'Rivers, canals and lakes. Required above 15 HP.',
+    href: de ? '/sbf-binnen/' : '/en/sbf-inland/',
+    questions: p.catalog1Questions, product: 'sbfBinnen', day: binnenDay, dusk: binnenDusk,
+  },
+  {
+    name: de ? 'SBF See' : 'SBF Coastal',
+    text: de ? 'Nord- und Ostsee. Mit Navigationsaufgabe.' : 'North Sea and Baltic. Includes a navigation task.',
+    href: de ? '/sbf-see/' : '/en/sbf-coastal/',
+    questions: p.catalog2Questions, extra: ` ${p.catalog2Extra}`, product: 'sbfSee', day: seeDay, dusk: seeDusk,
+  },
+];
+const radio = [
+  { href: de ? '/ubi/' : '/en/ubi/', name: 'UBI', text: de ? 'Binnenfunk auf Flüssen, Kanälen und Seen' : 'Inland radio on rivers, canals and lakes', long: de ? 'UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk' : 'VHF radio certificate for inland waterways', extra: `${p.catalog3Questions} ${q}`, product: 'ubi' as ProductKey },
+  { href: de ? '/src/' : '/en/src/', name: 'SRC', text: de ? 'Seefunk an der Küste, mit DSC' : 'Marine radio on the coast, with DSC', long: de ? 'Beschränkt gültiges Funkbetriebszeugnis' : 'Short Range Certificate', extra: `${p.srcQuestions} ${q}`, product: 'src' as ProductKey },
+  { href: de ? '/lrc/' : '/en/lrc/', name: 'LRC', text: de ? 'Seefunk weltweit, Kurzwelle und Satellit' : 'Marine radio worldwide, HF and satellite', long: de ? 'Allgemeines Funkbetriebszeugnis' : 'Long Range Certificate', extra: `${p.lrcQuestions} ${q}`, product: 'lrc' as ProductKey },
+];
+---
+
+<section class="pg-section">
+  <h2 class="pg-h2">{de ? 'Ans Steuer: Sportbootführerschein' : 'At the helm: boating licence'}</h2>
+  <div class="lo-two">
+    {licences.map((l) => (
+      <a class="lo-card" href={l.href}>
+        <span class="lo-photo">
+          <ThemePicture day={l.day} dusk={l.dusk} widths={[640, 1024]} sizes="(min-width: 760px) 580px, 100vw" />
+        </span>
+        <span class="lo-body">
+          <span class="lo-name">{l.name}<Icon name="chevronRight" size={20} strokeWidth={2.25} class="lo-go" /></span>
+          <span class="lo-text">{l.text}</span>
+          <span class="lo-meta h-num">{l.questions} {q}{l.extra}, {de ? 'in der App' : 'in the app'} <PlatformPrice product={l.product} lang={lang} /></span>
+        </span>
+      </a>
+    ))}
+  </div>
+</section>
+
+<section class="pg-section">
+  <h2 class="pg-h2">{de ? 'Ans Funkgerät: Funkzeugnis' : 'On the radio: radio certificate'}</h2>
+  <PageLinkRows lang={lang} rows={radio} />
+</section>
+
+<section class="pg-section lo-links">
+  <a class="pg-link" href={de ? '/sbf-kosten/' : '/en/sbf-costs/'}>{de ? 'Was kostet ein Bootsführerschein?' : 'What does a boating licence cost?'}<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a>
+  <a class="pg-link" href={de ? '/sbf-pruefung-ablauf/' : '/en/sbf-exam/'}>{de ? 'Wie läuft die Prüfung ab?' : 'How does the exam work?'}<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a>
+  <p class="pg-note">{de ? 'Spezialscheine wie das Bodenseeschifferpatent gibt es in BoatPass noch nicht.' : 'Special licences such as the Lake Constance licence are not in BoatPass yet.'}</p>
+</section>
+
+<style>
+  .lo-two { display: grid; gap: 16px; }
+  .lo-card { display: block; overflow: hidden; border: 1px solid var(--h-line); border-radius: var(--h-r-lg); background: var(--h-card); color: inherit; text-decoration: none; transition: border-color 0.2s var(--h-ease); }
+  .lo-card:hover { border-color: var(--h-line-2); }
+  .lo-card:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; }
+  .lo-photo { display: block; height: 170px; overflow: hidden; }
+  .lo-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 38%; transition: transform 0.6s var(--h-ease); }
+  .lo-card:hover .lo-photo img { transform: scale(1.02); }
+  .lo-body { display: block; padding: 18px 20px 20px; }
+  .lo-name { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-family: var(--h-display); word-spacing: var(--h-ws); font-stretch: 84%; font-weight: 720; font-size: var(--h-t7); line-height: 1.1; color: var(--h-ink); }
+  .lo-go { flex: none; color: var(--h-blue-ink); transition: transform 0.35s var(--h-ease); }
+  .lo-card:hover .lo-go { transform: translateX(4px); }
+  .lo-text { display: block; margin-top: 8px; font-size: var(--h-t4); line-height: 1.5; color: var(--h-text); }
+  .lo-meta { display: block; margin-top: 12px; font-size: var(--h-t3); color: var(--h-muted); }
+  .lo-links { display: flex; flex-wrap: wrap; gap: 4px 32px; }
+  .lo-links .pg-note { flex-basis: 100%; margin-top: 8px; }
+  @media (min-width: 760px) {
+    .lo-two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+    .lo-photo { height: 240px; }
+    .lo-body { padding: 22px 26px 26px; }
+    .lo-text { font-size: var(--h-t5); }
+  }
+  @media (prefers-reduced-motion: reduce) { .lo-photo img, .lo-go { transition: none; } }
+</style>

@@ -1,6 +1,6 @@
 ---
-title: "Lost or Damaged Boating License – How to Get a Replacement"
-seoTitle: "Lost Boating License? Get a Replacement"
+title: "Lost or Damaged Boating Licence – How to Get a Replacement"
+seoTitle: "Lost Boating Licence? Get a Replacement"
 description: "Lost or damaged your Sportbootführerschein? Here's how to request a replacement (Ersatzausfertigung) from DMYV or DSV: documents, process, and costs."
 date: 2026-08-13
 updated: 2026-10-23
@@ -13,11 +13,11 @@ faq:
   - question: "Where do I apply for a replacement Sportbootführerschein?"
     answer: "The replacement is issued by the same licensed association that issues the official certificate: the Deutscher Motoryachtverband (DMYV) or the Deutscher Segler-Verband (DSV). You can apply in writing using their form or online through the federal administration portal (Bundesportal)."
   - question: "What are my legal rights if I lose my Sportbootführerschein?"
-    answer: "Under Section 11 of the Sportbootführerscheinverordnung (SpFV), the licensed association issues a replacement on request once the certificate has become unusable or its loss has been credibly shown. A sworn declaration is not strictly required, but if the license was stolen, a copy of the police report is normally requested."
+    answer: "Under Section 11 of the Sportbootführerscheinverordnung (SpFV), the licensed association issues a replacement on request once the certificate has become unusable or its loss has been credibly shown. A sworn declaration is not strictly required, but if the licence was stolen, a copy of the police report is normally requested."
   - question: "How long does it take to get a replacement certificate?"
     answer: "Once the complete application has been received, the DMYV estimates a processing time of about three to four weeks, and about six weeks during the season. It is best to apply before the season starts."
   - question: "Can I keep boating while I wait for the replacement to arrive?"
-    answer: "If you can show that you hold the license but currently cannot present a valid certificate, DMYV or DSV can additionally issue a provisional Sportbootführerschein under Section 11 SpFV, which serves as a bridging document until the final replacement arrives."
+    answer: "If you can show that you hold the licence but currently cannot present a valid certificate, DMYV or DSV can additionally issue a provisional Sportbootführerschein under Section 11 SpFV, which serves as a bridging document until the final replacement arrives."
 howTo:
   name: "How to request a replacement Sportbootführerschein"
   description: "How to request a replacement certificate for a lost or damaged Sportbootführerschein from DMYV or DSV."
@@ -34,11 +34,11 @@ howTo:
       text: "Wait for the replacement certificate in credit-card format. According to the DMYV, processing takes about three to four weeks, and about six weeks during the season."
 ---
 
-Your Sportbootführerschein, the official German recreational boating license, has gone missing from your wallet or come out of a downpour barely legible? No need to panic. There is a clearly defined procedure for exactly this situation, known as the **Ersatzausfertigung**, or replacement certificate. This article explains when you are entitled to one, which documents you need, how the process works with DMYV and DSV, and what to do if you need proof of your license on short notice.
+Your Sportbootführerschein, the official German recreational boating licence, has gone missing from your wallet or come out of a downpour barely legible? No need to panic. There is a clearly defined procedure for exactly this situation, known as the **Ersatzausfertigung**, or replacement certificate. This article explains when you are entitled to one, which documents you need, how the process works with DMYV and DSV, and what to do if you need proof of your licence on short notice.
 
 ## The legal basis: Section 11 SpFV
 
-A replacement certificate is not a courtesy service. It is set out in the **Sportbootführerscheinverordnung (SpFV)**, the regulation governing recreational boating licenses. Section 11 SpFV provides that if a certificate entered in an official register has **become unusable** or its holder can **credibly demonstrate that it has been lost**, the licensed association issues a replacement on request. "Licensed association" refers to the Deutscher Motoryachtverband (DMYV) or the Deutscher Segler-Verband (DSV), which conduct the exams and issue the official certificates on behalf of the federal government.
+A replacement certificate is not a courtesy service. It is set out in the **Sportbootführerscheinverordnung (SpFV)**, the regulation governing recreational boating licences. Section 11 SpFV provides that if a certificate entered in an official register has **become unusable** or its holder can **credibly demonstrate that it has been lost**, the licensed association issues a replacement on request. "Licensed association" refers to the Deutscher Motoryachtverband (DMYV) or the Deutscher Segler-Verband (DSV), which conduct the exams and issue the official certificates on behalf of the federal government.
 
 For you as the holder, this means you have a clear entitlement to a replacement once your certificate is lost or damaged. There is no discretionary decision standing in your way as long as you meet the requirements. One duty that is often overlooked also applies here: if a certificate that became unusable, or was later recovered after being reported lost, is replaced, you must return the original to the association.
 
@@ -68,7 +68,7 @@ To have your application processed smoothly, gather the following:
 - **If stolen:** a copy of the police report.
 - **If damaged:** the damaged certificate itself where possible, since it needs to be returned.
 
-If you are unsure about the exact exam date, old paperwork like your original registration confirmation can often help. For a detailed look at how the original registration works and what documents it requires, see our article on [boating license requirements](/en/blog/boating-license-requirements/).
+If you are unsure about the exact exam date, old paperwork like your original registration confirmation can often help. For a detailed look at how the original registration works and what documents it requires, see our article on [boating licence requirements](/en/blog/boating-license-requirements/).
 
 ## The application process, step by step
 
@@ -76,11 +76,11 @@ If you are unsure about the exact exam date, old paperwork like your original re
 2. **Gather your documents**, as listed above.
 3. **Submit the application**, by post or online via the Bundesportal.
 4. **Pay the processing fee**, usually upon request from the association or together with the application.
-5. **Wait for your new card.** The replacement is produced, like every Sportbootführerschein issued today, in **credit-card format**. That applies regardless of whether your original certificate was still in the old paper format, since licenses have only been issued in card format since 2018.
+5. **Wait for your new card.** The replacement is produced, like every Sportbootführerschein issued today, in **credit-card format**. That applies regardless of whether your original certificate was still in the old paper format, since licences have only been issued in card format since 2018.
 
 ## Does this apply the same way to SBF Inland and SBF Coastal?
 
-Yes. Section 11 SpFV applies to every official Sportbootführerschein issued under the Sportbootführerscheinverordnung, so it covers both the SBF Inland and the SBF Coastal license alike. The process, the responsible associations, and the documents you generally need to submit do not depend on which certificate you lost. If you hold both licenses and lost both, for example because your whole wallet is gone, you can typically request both replacements with one combined application if the form allows for it, or file two separate applications.
+Yes. Section 11 SpFV applies to every official Sportbootführerschein issued under the Sportbootführerscheinverordnung, so it covers both the SBF Inland and the SBF Coastal licence alike. The process, the responsible associations, and the documents you generally need to submit do not depend on which certificate you lost. If you hold both licences and lost both, for example because your whole wallet is gone, you can typically request both replacements with one combined application if the form allows for it, or file two separate applications.
 
 ## Costs and processing time at a glance
 
@@ -90,13 +90,13 @@ According to the DMYV, plan for **about three to four weeks** of processing time
 
 If a boating trip or charter is coming up before your final replacement arrives, you may find yourself under time pressure. Section 11 SpFV addresses exactly this situation by allowing you to additionally request a **provisional Sportbootführerschein**. It serves as a bridging document until the regular replacement is issued. According to the DSV and DMYV application forms, it costs 24.90 euros and is valid for three months. You simply tick the option on the replacement application.
 
-## Why the requirement to carry your license matters
+## Why the requirement to carry your licence matters
 
-You are generally required to carry your Sportbootführerschein on board so you can present it during a check by the water police (Wasserschutzpolizei). If you cannot produce it during a check, that can lead to a complaint even though you legally hold the license. This matters especially when chartering: charter companies usually ask to see proof before handing over the boat. While your replacement is on its way, the provisional certificate from the previous section is worth requesting as a safeguard. For more on the consequences of missing or unpresented documents, see our article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/).
+You are generally required to carry your Sportbootführerschein on board so you can present it during a check by the water police (Wasserschutzpolizei). If you cannot produce it during a check, that can lead to a complaint even though you legally hold the licence. This matters especially when chartering: charter companies usually ask to see proof before handing over the boat. While your replacement is on its way, the provisional certificate from the previous section is worth requesting as a safeguard. For more on the consequences of missing or unpresented documents, see our article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/).
 
 ## Will the planned reform change this process?
 
-A fundamental reform of the German boating license system is planned for the coming years under a new Sportschifffahrtsverordnung, under which official Sportbootführerscheine are eventually meant to be replaced by association-issued certificates known as Verbandsscheine. No binding date for this to take effect has been set so far. Until then, the procedure under Section 11 SpFV described here remains unchanged. For the current status and timeline of the reform, see our article on the [German boating license reform 2026](/en/blog/recreational-boating-license-reform-2026/).
+A fundamental reform of the German boating licence system is planned for the coming years under a new Sportschifffahrtsverordnung, under which official Sportbootführerscheine are eventually meant to be replaced by association-issued certificates known as Verbandsscheine. No binding date for this to take effect has been set so far. Until then, the procedure under Section 11 SpFV described here remains unchanged. For the current status and timeline of the reform, see our article on the [German boating licence reform 2026](/en/blog/recreational-boating-license-reform-2026/).
 
 ## Preparing in advance: how to make a future loss less stressful
 
@@ -109,12 +109,12 @@ A few simple habits make dealing with a future loss much less stressful:
 
 ## Conclusion
 
-A lost or damaged Sportbootführerschein is annoying, but it is straightforward to resolve through the replacement procedure under Section 11 SpFV. What matters is a complete application to DMYV or DSV, as accurate as possible details about the date and location of your original exam, and, in the case of theft, the police report. Plan for around three to four weeks of processing time (closer to six weeks during the season) and a fee of 42.66 euros, and use the provisional certificate option if you are short on time. If you want to brush up on the exam material in the meantime, perhaps because your original exam was a while ago, the **Boatpass app** lets you refresh your knowledge in exam mode using the official ELWIS question catalog, no matter how long you have already held your license.
+A lost or damaged Sportbootführerschein is annoying, but it is straightforward to resolve through the replacement procedure under Section 11 SpFV. What matters is a complete application to DMYV or DSV, as accurate as possible details about the date and location of your original exam, and, in the case of theft, the police report. Plan for around three to four weeks of processing time (closer to six weeks during the season) and a fee of 42.66 euros, and use the provisional certificate option if you are short on time. If you want to brush up on the exam material in the meantime, perhaps because your original exam was a while ago, the **BoatPass app** lets you refresh your knowledge in exam mode using the official ELWIS question catalogue, no matter how long you have already held your licence.
 
 ## Sources
 
-- [Section 11 Sportbootführerscheinverordnung (SpFV)](https://www.gesetze-im-internet.de/spfv/__11.html) (German) – replacement copy, provisional license and duty to return the original
-- [Section 12 SpFV](https://www.gesetze-im-internet.de/spfv/__12.html) (German) – duty to carry the license on board
+- [Section 11 Sportbootführerscheinverordnung (SpFV)](https://www.gesetze-im-internet.de/spfv/__11.html) (German) – replacement copy, provisional licence and duty to return the original
+- [Section 12 SpFV](https://www.gesetze-im-internet.de/spfv/__12.html) (German) – duty to carry the licence on board
 - [DSV portal: SBF replacement](https://www.sportbootfuehrerscheine.org/ersatz-umschreibung/sbf-sportbootfuhrerschein/) (German) – application form with issuing fee (€42.66, as of October 2026)
 - [DMYV: replacement copy](https://www.dmyv.de/fuehrerschein/-funk/service/ersatzausfertigung) (German) – processing time of about three to four weeks, about six weeks during the season
 - [DMYV: replacement application form (PDF)](https://www.dmyv.de/fileadmin/user_upload/SBF_Ersatz_2026_1.pdf) (German) – required documents (including an ID copy), fee of €42.66, provisional SBF €24.90, shipping abroad

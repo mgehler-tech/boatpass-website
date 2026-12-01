@@ -75,7 +75,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
       <div class="hh-copy">
         <h1 id="hh-title" class="hh-title">
           {t.hero.headline1}<br />
-          {t.hero.headline2}<br />
+          {t.hero.headline2 && <Fragment>{t.hero.headline2}<br /></Fragment>}
           <span class="hh-accent">{t.hero.headlineAccent}</span>
         </h1>
 
@@ -93,6 +93,12 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
         </a>
 
         <p class="hh-note">{h.heroNote}</p>
+
+        <!-- Einstieg für alle, die den Schein noch nicht kennen (Audit 2, U6). -->
+        <p class="hh-finder">
+          {lang === 'de' ? 'Unsicher?' : 'Not sure?'}
+          <a class="h-link" href={lang === 'de' ? '/tools/welcher-bootsfuehrerschein/' : '/en/tools/which-boating-license/'}>{lang === 'de' ? 'Finde deinen Schein' : 'Find your licence'}</a>
+        </p>
       </div>
 
       <!-- Foto-Paneel mit Schein-Wähler: Die Chips wechseln die Prüfungsfrage,
@@ -126,8 +132,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
             {licenses.map((l, i) => (
               <span class="hh-fact" data-license={l.key} hidden={i !== 0}>
                 <strong>{l.questions}</strong> {h.heroQuestions}
-                <span class="hh-fact-sep" aria-hidden="true">·</span>
-                {l.note}
+                <span class="hh-fact-note">{l.note}</span>
               </span>
             ))}
           </p>
@@ -151,12 +156,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     <!-- Amtliche Kataloge: eine ruhige Zeile, je ein Textlink zur Lizenzseite. -->
     <p class="hh-catalogs">
       <span class="hh-catalogs-label">{h.heroData}</span>
-      {catalogs.map((c, i) => (
-        <>
-          {i > 0 && <span class="hh-catalog-sep" aria-hidden="true">·</span>}
-          <a class="hh-catalog" href={c.href}>{c.name}</a>
-        </>
-      ))}
+      {catalogs.map((c) => <a class="hh-catalog" href={c.href}>{c.name}</a>)}
     </p>
   </div>
 </section>
@@ -179,13 +179,12 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
-    gap: 0 10px;
+    gap: 0 20px;
     margin: clamp(32px, 4vw, 48px) 0 0;
-    font-size: 14px;
+    font-size: var(--h-t2);
     color: var(--h-muted);
   }
   .hh-catalogs-label { margin-right: 6px; font-weight: 600; color: var(--h-ink); }
-  .hh-catalog-sep { color: var(--h-line-2); }
   .hh-catalog {
     display: inline-flex;
     align-items: center;
@@ -219,6 +218,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   .hh-title {
     margin: 0;
     font-family: var(--h-display);
+    word-spacing: var(--h-ws);
     font-stretch: 80%;
     font-weight: 760;
     /* Größe folgt der Spaltenbreite (cqi): „führerschein." bricht nie mitten
@@ -242,7 +242,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   .hh-sub {
     margin: 28px 0 0;
     max-width: 46ch;
-    font-size: clamp(1.05rem, 1.3vw, 1.2rem);
+    font-size: clamp(var(--h-t4), 1.3vw, var(--h-t5));
     line-height: 1.6;
     color: var(--h-muted);
     text-wrap: pretty;
@@ -268,7 +268,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     width: fit-content;
     min-height: 44px;
     margin-top: 8px;
-    font-size: 14px;
+    font-size: var(--h-t2);
     font-weight: 600;
     color: var(--h-blue-ink);
     text-decoration: underline;
@@ -285,10 +285,20 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   .hh-note {
     margin: 20px 0 0;
     max-width: 46ch;
-    font-size: 15px;
+    font-size: var(--h-t3);
     line-height: 1.6;
     color: var(--h-muted);
     text-wrap: pretty;
+  }
+
+  .hh-finder { margin: 4px 0 0; font-size: var(--h-t3); line-height: 1.6; color: var(--h-muted); }
+  .hh-finder a { display: inline-flex; align-items: center; min-height: 44px; }
+
+  /* Handy quer: Überschrift, Satz und Knopf passen zusammen ins Bild (Audit 3, J4). */
+  @media (max-height: 480px) {
+    .hh .hh-title { font-size: 52px; line-height: 1; }
+    .hh .hh-sub { margin-top: 12px; }
+    .hh .hh-actions { margin-top: 16px; }
   }
 
   /* ── Foto-Paneel mit Schein-Wähler ──
@@ -335,7 +345,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     gap: 2px;
     max-width: 100%;
     padding: 4px;
-    border-radius: 999px;
+    border-radius: var(--h-r-pill);
     background: rgba(255, 255, 255, 0.92);
     box-shadow: 0 10px 30px -14px rgba(11, 21, 48, 0.45), inset 0 0 0 1px rgba(11, 21, 48, 0.06);
     overflow-x: auto;
@@ -347,11 +357,11 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     min-height: 40px;
     padding: 0 14px;
     border: 0;
-    border-radius: 999px;
+    border-radius: var(--h-r-pill);
     background: transparent;
     color: #0B1530;
     font: inherit;
-    font-size: 14px;
+    font-size: var(--h-t2);
     font-weight: 600;
     white-space: nowrap;
     cursor: pointer;
@@ -370,7 +380,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   /* Schmale Handys: "SBF" bleibt für Screenreader, sichtbar nur "Binnen" und
      "See", damit alle fünf Chips ohne Scrollen nebeneinander passen. */
   @media (max-width: 479px) {
-    .hh-chip { padding: 0 12px; font-size: 13px; }
+    .hh-chip { padding: 0 12px; font-size: var(--h-t1); }
     .hh-chip-pre {
       position: absolute;
       width: 1px;
@@ -378,6 +388,26 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
       overflow: hidden;
       clip-path: inset(50%);
       white-space: nowrap;
+    }
+  }
+
+  /* Englische Namen sind länger; bei 320 px ragt "LRC" sonst aus der Pille. */
+  @media (max-width: 339.98px) {
+    .hh-chip { padding: 0 9px; }
+  }
+
+  /* Schmales Desktop-Paneel (1024 bis rund 1100 px): Die fünf vollen Namen
+     brauchen 432 px (englisch 448), sonst ragt "LRC" über die Pille hinaus. */
+  @media (min-width: 1024px) {
+    @container (max-width: 452px) {
+      .hh-chip-pre {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
     }
   }
 
@@ -393,20 +423,19 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   }
   .hh-fact {
     padding: 7px 14px;
-    border-radius: 999px;
+    border-radius: var(--h-r-pill);
     background: rgba(255, 255, 255, 0.86);
     color: #33405F;
-    font-size: 13px;
+    font-size: var(--h-t1);
     font-weight: 500;
     line-height: 1.4;
     text-align: center;
     text-wrap: balance;
   }
   .hh-fact strong { color: #0B1530; font-weight: 700; }
-  .hh-fact-sep { margin: 0 6px; color: #8A93AB; }
+  .hh-fact-note { display: inline-block; margin-left: 10px; }
   html.dark .hh-fact { background: rgba(11, 16, 36, 0.78); color: #C3CCE0; }
   html.dark .hh-fact strong { color: #fff; }
-  html.dark .hh-fact-sep { color: #6F7A96; }
   .hh-fact[hidden] { display: none; }
 
   /* ── Gerät ──
@@ -418,7 +447,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     --px: 1.16px;
     width: min(440px, 100%);
     margin-inline: auto;
-    border-radius: 22px;
+    border-radius: var(--h-r-lg);
     background: var(--h-card);
     box-shadow: 0 1px 2px rgba(11, 21, 48, 0.06), 0 28px 56px -30px rgba(11, 21, 48, 0.6);
   }
@@ -432,7 +461,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
       margin-inline: 0 calc(-1 * ((100cqw - min(100cqw, var(--h-max))) / 2 + var(--h-gutter)));
       height: clamp(600px, 86vh, 820px);
       padding: 0;
-      border-radius: 28px 0 0 28px;
+      border-radius: var(--h-r-lg) 0 0 var(--h-r-lg);
       container-type: size;
     }
     .hh-picker { top: 28px; left: 28px; right: 28px; }

@@ -54,7 +54,7 @@ Vorgehen:
    Wähle die Maßnahme mit dem größten erwarteten Effekt, nicht die bequemste.
 
 4. Umsetzen – Regeln:
-   - Seiten-Title inkl. Suffix „ | Boatpass“ höchstens 60 Zeichen; bei Blogposts über
+   - Seiten-Title inkl. Suffix „ | BoatPass“ höchstens 60 Zeichen; bei Blogposts über
      `seoTitle` (max. 47 Zeichen, siehe Schema), sonst im `title`-Prop der `.astro`-Seite.
    - Description 140–160 Zeichen, mit der Suchanfrage und einem konkreten Nutzen.
    - Die Top-Query natürlich aufnehmen, kein Keyword-Stuffing, keine Superlative ohne Beleg.

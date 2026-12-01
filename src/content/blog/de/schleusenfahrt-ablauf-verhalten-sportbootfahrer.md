@@ -3,7 +3,7 @@ title: "Schleusenfahrt – Ablauf und Verhalten für Sportbootfahrer"
 seoTitle: "Schleusenfahrt: Ablauf & Verhalten"
 description: "Schleuse fahren mit dem Sportboot: Signale lesen, Verhalten in der Kammer, Selbstbedienungsschleusen und was du für die SBF-Binnen-Prüfung wissen musst."
 date: 2026-08-16
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 9
 lang: de
@@ -43,6 +43,12 @@ Eine Schleuse gleicht Höhenunterschiede zwischen zwei Wasserstufen aus, etwa we
 Für dich als Bootsführer ist dieser technische Ablauf im Hintergrund weniger wichtig als das richtige Verhalten davor, während und nach der Schleusung, denn genau darauf kommt es für einen sicheren und reibungslosen Durchgang an.
 
 ## Die Schleusensignale richtig lesen
+
+![Zwei rote Lichter nebeneinander](../../../assets/catalog/binnen/28.webp)
+*Brücke, Sperrwerk oder Schleuse geschlossen. [Amtliche Frage 28](/sbf-basisfragen/#frage-28)*
+
+![Zwei grüne Lichter nebeneinander](../../../assets/catalog/binnen/30.webp)
+*Einfahrt frei, Gegenverkehr gesperrt. [Amtliche Frage 30](/sbf-basisfragen/#frage-30)*
 
 An jeder Schleuse regeln Lichtsignale, wann Einfahrt und Ausfahrt erlaubt sind. Das System ist bundesweit einheitlich und folgt der Binnenschifffahrtsstraßen-Ordnung (ähnlich geregelte Sichtzeichen kennst du vielleicht schon von beweglichen Brücken, mehr dazu in unserem Artikel zu [Brücken- und Durchfahrtshöhen](/blog/bruecken-durchfahrtshoehen-binnengewaesser/)):
 
@@ -95,7 +101,7 @@ Ein häufiger Fehler ist zu hohe Fahrt bei der Einfahrt, insbesondere wenn die K
 
 ## So kommt Schleusenfahrt in der SBF-Prüfung vor
 
-Schleusen gehören zur Streckenkenntnis, die im theoretischen Teil der Prüfung zum [SBF Binnen](/sbf-binnen/) abgefragt wird. Typische Fragen betreffen die Bedeutung der Lichtsignale, das Vorrangverhältnis zwischen Berufs- und Sportschifffahrt sowie das grundsätzliche Verhalten beim Festmachen in der Kammer. Gesammelt mit Antworten und Erklärungen findest du sie bei den [SBF-Binnen-Prüfungsfragen zu Tafelzeichen, Brücken und Schleusen](/sbf-binnen-pruefungsfragen/tafelzeichen-bruecken-schleusen/). Der [ELWIS-Fragenkatalog](/sbf-binnen-pruefungsfragen/) verlangt hier weniger technisches Detailwissen zur Funktionsweise einer Schleuse als das sichere Erkennen der Signale und ein Verständnis dafür, warum bestimmte Verhaltensregeln gelten. Mit der **Boatpass-App** kannst du genau diese Fragen im Prüfungsmodus üben und siehst sofort, wo noch Unsicherheiten bestehen, bevor es in der echten [SBF-Prüfung](/sbf-pruefung-ablauf/) darauf ankommt.
+Das Verhalten an Schleusen wird im theoretischen Teil der Prüfung zum [SBF Binnen](/sbf-binnen/) abgefragt. Typische Fragen betreffen die Bedeutung der Lichtsignale, das Vorrangverhältnis zwischen Berufs- und Sportschifffahrt sowie das grundsätzliche Verhalten beim Festmachen in der Kammer. Gesammelt mit Antworten und Erklärungen findest du sie bei den [SBF-Binnen-Prüfungsfragen zu Tafelzeichen, Brücken und Schleusen](/sbf-binnen-pruefungsfragen/tafelzeichen-bruecken-schleusen/). Der [ELWIS-Fragenkatalog](/sbf-binnen-pruefungsfragen/) verlangt hier weniger technisches Detailwissen zur Funktionsweise einer Schleuse als das sichere Erkennen der Signale und ein Verständnis dafür, warum bestimmte Verhaltensregeln gelten. Mit der **BoatPass-App** kannst du genau diese Fragen im Prüfungsmodus üben und siehst sofort, wo noch Unsicherheiten bestehen, bevor es in der echten [SBF-Prüfung](/sbf-pruefung-ablauf/) darauf ankommt.
 
 ## Fazit
 

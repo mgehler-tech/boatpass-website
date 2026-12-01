@@ -3,7 +3,7 @@ title: "Kompass, Missweisung und Deviation einfach erklärt"
 seoTitle: "Kompass: Missweisung & Deviation erklärt"
 description: "Warum zeigt der Bordkompass nicht nach Norden? Missweisung und Deviation verständlich erklärt: Ursachen, Kompassrose und Deviationstabelle für den SBF See."
 date: 2026-07-04
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 8
 lang: de
@@ -38,7 +38,7 @@ Für das Verständnis von Missweisung und Deviation lohnt es sich, drei untersch
 - **Missweisend Nord (mwN):** die Richtung, in die der magnetische Nordpol tatsächlich liegt.
 - **Kompass Nord (KN):** die Richtung, die dein Bordkompass anzeigt, nachdem auch die Störungen durch das eigene Boot eingerechnet sind.
 
-Der Unterschied zwischen rechtweisend Nord und missweisend Nord heißt **Missweisung**, der Unterschied zwischen missweisend Nord und Kompass Nord heißt **Deviation** (Ablenkung). Beide Winkel werden in Grad angegeben, mit dem Zusatz **Ost (E)** oder **West (W)**, je nachdem, auf welche Seite des rechtweisenden Nordens die jeweilige Richtung fällt.
+Der Unterschied zwischen rechtweisend Nord und missweisend Nord heißt **Missweisung**, der Unterschied zwischen missweisend Nord und Kompass Nord heißt **Deviation** (Ablenkung). Beide Winkel werden in Grad angegeben, mit dem Zusatz **Ost (E)** oder **West (W)**. Bei der Missweisung zählt, auf welcher Seite von rechtweisend Nord die Richtung missweisend Nord liegt, bei der Deviation, auf welcher Seite von missweisend Nord die Richtung Kompass Nord liegt.
 
 ## Missweisung: der geografische und der magnetische Nordpol fallen nicht zusammen
 
@@ -62,7 +62,7 @@ Neben der Missweisung gibt es einen zweiten, bootseigenen Störfaktor: die **Dev
 
 - **Ferromagnetische Bauteile** wie der Motor, Werkzeug, Anker oder Ankerkette in der Nähe des Kompasses.
 - **Elektrische und elektronische Geräte**, etwa Funkgeräte, Lautsprecher oder Kabel, die stromdurchflossen sind und dadurch ein Magnetfeld erzeugen.
-- Die **eigene Magnetisierung des Rumpfes**, besonders bei Stahl- oder Aluminiumbooten.
+- Die **eigene Magnetisierung des Rumpfes**, besonders bei Stahlbooten. Aluminium und GFK sind nicht magnetisierbar, dort stören nur Eisenteile und Elektrik.
 
 Anders als die Missweisung ist die Deviation **nicht ortsabhängig, sondern boots- und kursabhängig**: Sie ist für jedes Schiff individuell verschieden und ändert sich zusätzlich mit dem gesteuerten Kurs, weil sich die störenden Bauteile bei einer Drehung des Bootes relativ zum Kompass anders zum Erdmagnetfeld ausrichten.
 
@@ -107,7 +107,7 @@ Die beiden Störgrößen werden in der Prüfungsvorbereitung gern verwechselt, w
 
 ## Typische Prüfungsfragen zu Missweisung und Deviation
 
-Im theoretischen Teil der SBF-See-Prüfung wird häufig abgefragt, ob du den Unterschied zwischen Missweisung und Deviation verstanden hast: Welche der beiden ist ortsabhängig, welche schiffsabhängig? Woher stammen beide Werte (Kompassrose der Seekarte beziehungsweise Deviationstabelle des Bootes)? Wie wirkt sich ein Kurswechsel auf die Deviation aus, und warum bleibt die Missweisung dabei unverändert? Und wie werden beide Werte bei der Umrechnung zwischen den drei Kursarten korrekt verrechnet? In der [Boatpass-App](/sbf-see-pruefungsfragen/) kannst du genau diese Fragen aus dem offiziellen ELWIS-Fragenkatalog gezielt und im Prüfungsmodus trainieren. Weitere Fragen rund um Kompass, Kurse und Karte findest du bei den [Prüfungsfragen zu Seekarte, Navigation und Gezeiten (SBF See)](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/).
+Im theoretischen Teil der SBF-See-Prüfung wird häufig abgefragt, ob du den Unterschied zwischen Missweisung und Deviation verstanden hast: Welche der beiden ist ortsabhängig, welche schiffsabhängig? Woher stammen beide Werte (Kompassrose der Seekarte beziehungsweise Deviationstabelle des Bootes)? Wie wirkt sich ein Kurswechsel auf die Deviation aus, und warum bleibt die Missweisung dabei unverändert? Und wie werden beide Werte bei der Umrechnung zwischen den drei Kursarten korrekt verrechnet? In der [BoatPass-App](/sbf-see-pruefungsfragen/) kannst du genau diese Fragen aus dem offiziellen ELWIS-Fragenkatalog gezielt und im Prüfungsmodus trainieren. Weitere Fragen rund um Kompass, Kurse und Karte findest du bei den [Prüfungsfragen zu Seekarte, Navigation und Gezeiten (SBF See)](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/).
 
 ## Fazit
 

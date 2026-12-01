@@ -3,13 +3,18 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageLayout from '../components/page/PageLayout.astro';
-import PageFacts from '../components/page/PageFacts.astro';
+import PageTable from '../components/page/PageTable.astro';
+import PageStage from '../components/page/PageStage.astro';
+import PageStrip from '../components/page/PageStrip.astro';
+import PageToc from '../components/page/PageToc.astro';
 import PageLink from '../components/page/PageLink.astro';
 import Icon from '../components/Icon.astro';
 import CatalogSources from '../components/CatalogSources.astro';
 import BoatSchoolFinder from '../components/BoatSchoolFinder.astro';
 import type { IconName } from '../icons';
 import { PLAY_STORE_URL, schemaOffers } from '../data/stores';
+import PageFaq from '../components/page/PageFaq.astro';
+import LicenceTopics from '../components/LicenceTopics.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -17,7 +22,7 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "SBF Binnen", "item": "https://boatpass.de/sbf-binnen/" },
   ],
 };
@@ -25,7 +30,7 @@ const breadcrumbSchema = {
 const faqs = [
   {
     q: 'Ab wann brauche ich den SBF Binnen?',
-    a: 'Der SBF Binnen ist Pflicht für Sportboote mit mehr als 11,03 kW (15 PS) Antriebsleistung auf Binnenschifffahrtsstraßen. Bei Elektroantrieben greift die Führerscheinpflicht bereits ab 7,5 kW. Eine geplante Reform soll die Grenze technologieneutral auf 11,03 kW vereinheitlichen, ist aber noch nicht in Kraft getreten. Auf einzelnen Revieren wie dem Rhein können strengere regionale Regeln gelten.',
+    a: 'Der SBF Binnen ist Pflicht für Sportboote mit mehr als 11,03 kW (15 PS) Antriebsleistung auf Binnenschifffahrtsstraßen. Bei Elektroantrieben greift die Führerscheinpflicht bereits über 7,5 kW. Eine geplante Reform soll die Grenze technologieneutral auf 11,03 kW vereinheitlichen, ist aber noch nicht in Kraft getreten. Die Grenzen gelten auf allen Binnenschifffahrtsstraßen, auch auf dem Rhein (§ 5 SpFV).',
   },
   {
     q: 'Wie läuft die SBF-Binnen-Theorieprüfung ab?',
@@ -33,11 +38,11 @@ const faqs = [
   },
   {
     q: 'Brauche ich für den SBF Binnen einen Kurs?',
-    a: 'Nein. Der offizielle ELWIS-Fragenkatalog ist frei verfügbar, du kannst die Theorie also eigenständig lernen – z. B. mit Boatpass. Eine Fahrschule ist nicht vorgeschrieben; für die Praxis reicht oft ein Übungstag auf dem Wasser.',
+    a: 'Nein. Der offizielle ELWIS-Fragenkatalog ist frei verfügbar, du kannst die Theorie also eigenständig lernen – z. B. mit BoatPass. Eine Fahrschule ist nicht vorgeschrieben; für die Praxis reicht oft ein Übungstag auf dem Wasser.',
   },
   {
     q: 'Wie lange muss ich für den SBF Binnen lernen?',
-    a: 'Bei 20–30 Minuten täglich ist die Theorie meist in 3–5 Wochen sicher beherrschbar. Wer den kompletten Fragenkatalog systematisch durcharbeitet und Fehler gezielt nachübt, ist deutlich schneller prüfungsreif.',
+    a: 'Bei 30–45 Minuten täglich ist die Theorie meist in 3–6 Wochen sicher beherrschbar. Wer den kompletten Fragenkatalog systematisch durcharbeitet und Fehler gezielt nachübt, ist deutlich schneller prüfungsreif.',
   },
   {
     q: 'Gilt der SBF Binnen auch auf Nord- und Ostsee?',
@@ -78,7 +83,7 @@ const courseSchema = {
   "inLanguage": "de",
   "provider": {
     "@type": "Organization",
-    "name": "Boatpass",
+    "name": "BoatPass",
     "url": "https://boatpass.de",
   },
   "educationalLevel": "Beginner",
@@ -104,28 +109,18 @@ const courseSchema = {
 // Direktvergleich Binnen vs. See als Entscheidungshilfe
 const compare = [
   { label: 'Revier', binnen: 'Flüsse, Kanäle & Binnenseen', see: 'Küstengewässer Nord- & Ostsee' },
-  { label: 'Pflicht ab', binnen: '11,03 kW (15 PS)', see: '11,03 kW (15 PS)' },
-  { label: 'Bootslänge', binnen: 'unter Motor max. 20 m', see: 'keine Begrenzung' },
+  { label: 'Pflicht', binnen: 'über 11,03 kW (15 PS)', see: 'über 11,03 kW (15 PS)' },
+  { label: 'Bootslänge', binnen: 'unter Motor unter 20 m', see: 'keine Begrenzung' },
   { label: 'Theorieprüfung', binnen: '30 Fragen · 45 Min', see: '30 Fragen + Navigation · 60 Min' },
   { label: 'Navigationsaufgabe', binnen: '–', see: 'ja (Kartenaufgabe)' },
   { label: 'Prüfungsgebühr 2026', binnen: '130,78 €', see: '148,38 €' },
-  { label: 'Mindestalter', binnen: '16 Jahre', see: '16 Jahre' },
-];
-
-const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Schifffahrtsrecht', desc: 'Vorfahrtregeln, Lichterführung & Wasserstraßenordnung', count: 124, icon: 'scale' },
-  { name: 'Navigation', desc: 'Karten, Kurse, Positionen & Peilungen', count: 52, icon: 'compass' },
-  { name: 'Sicherheit', desc: 'Rettungsausrüstung, Notsignale & Sicherheitsverhalten', count: 39, icon: 'shield' },
-  { name: 'Signale & Zeichen', desc: 'Schallzeichen, Sichtzeichen & Flaggen', count: 28, icon: 'bell' },
-  { name: 'Wetterkunde', desc: 'Wind, Wetter & Vorhersage', count: 6, icon: 'cloud' },
-  { name: 'Allgemein', desc: 'Allgemeine Grundlagen & Seemannschaft', count: 4, icon: 'document' },
-  { name: 'Segeln', desc: 'Segelspezifische Fragen für den Geltungsbereich Segeln', count: 47, icon: 'sailboat' },
+  { label: 'Mindestalter', binnen: '16 Jahre (Segel 14)', see: '16 Jahre' },
 ];
 ---
 
 <BaseLayout
   title="SBF Binnen lernen – App zur Theorieprüfung"
-  description="Lerne für den SBF Binnen mit der Boatpass-App: offizieller ELWIS-Fragenkatalog, Prüfungssimulation & gezieltes Fehlertraining. Kostenlos starten."
+  description="Lerne für den SBF Binnen mit der BoatPass-App: offizieller ELWIS-Fragenkatalog, Prüfungssimulation & gezieltes Fehlertraining. Kostenlos starten."
   lang="de"
   altUrl="https://boatpass.de/en/sbf-inland/"
 >
@@ -143,52 +138,48 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     cta
   >
     SBF Binnen lernen –<br />die smarte Lernapp
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="de"
+    <PageStage slot="media" lang="de" photo="binnen" screen="binnen" />
+    <PageStrip
+      slot="after"
       title="Auf einen Blick"
-      product="sbfBinnen"
       items={[
         { k: 'Fragenkatalog', v: '300 Fragen (253 Motor + 47 Segel)' },
         { k: 'Theorieprüfung', v: '30 Fragen · 45 Min' },
         { k: 'Bestehensgrenze', v: '5 von 7 Basis, 18 von 23 spezifisch' },
         { k: 'Prüfungsgebühr 2026', v: '130,78 €' },
-        { k: 'Mindestalter', v: '16 Jahre' },
+        { k: 'Mindestalter', v: '16 Jahre (Segel 14)' },
       ]}
     />
+  </PageHead>
 
-    <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
-    <section class="pg-section">
-      <div class="pg-answer">
-        <p class="pg-answer-label">Auf den Punkt</p>
-        <p class="pg-answer-text">
-          Der SBF Binnen (Sportbootführerschein Binnen) ist die amtliche Fahrerlaubnis für Motorboote mit mehr als 11,03 kW (15 PS) auf deutschen Binnenschifffahrtsstraßen. Die Theorieprüfung umfasst 30 Multiple-Choice-Fragen (7 Basis- + 23 spezifische Fragen) in 45 Minuten – bestanden ab 5 von 7 Basis- und 18 von 23 spezifischen Fragen richtig. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog (253 Fragen unter Motor, 300 mit den 47 Segelfragen); Boatpass trainiert alle Inhalte mit Prüfungssimulation und Fehlertraining.
-        </p>
-      </div>
-    </section>
+  <PageLayout>
+    <PageToc slot="aside" lang="de" />
 
     <!-- Was ist SBF Binnen -->
     <section class="pg-section">
       <h2 class="pg-h2">Was ist der SBF Binnen?</h2>
+      <div class="pg-answer pg-answer--in">
+        <p class="pg-answer-label">Auf den Punkt</p>
+        <p class="pg-answer-text">
+          Der SBF Binnen (Sportbootführerschein Binnen) ist die amtliche Fahrerlaubnis für Motorboote mit <strong>mehr als 11,03 kW (15 PS)</strong> auf deutschen Binnenschifffahrtsstraßen. Die Theorieprüfung umfasst <strong>30 Multiple-Choice-Fragen (7 Basis- + 23 spezifische Fragen) in 45 Minuten</strong> – bestanden ab <strong>5 von 7 Basis- und 18 von 23 spezifischen Fragen</strong> richtig. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog (253 Fragen unter Motor, 300 mit den 47 Segelfragen); BoatPass trainiert alle Inhalte mit Prüfungssimulation und Fehlertraining.
+        </p>
+      </div>
       <p class="pg-p">
-        Der <strong>Sportbootführerschein Binnen (SBF Binnen)</strong> ist die amtliche Fahrerlaubnis für Motorboote auf deutschen Binnenschifffahrtsstraßen – Flüsse, Kanäle und Binnenseen. Er ist Pflicht für Boote mit mehr als <strong>11,03 kW (15 PS) Motorleistung</strong>. Für Elektromotoren gilt bisher eine Grenze von 7,5 kW – eine geplante Reform soll die Schwelle technologieneutral auf einheitlich 11,03 kW anheben, ist aber noch nicht in Kraft getreten. Auf einigen Revieren (z. B. dem Rhein) gelten strengere regionale Grenzen. Wo genau die Grenze verläuft und wann du <a href="/blog/boot-fahren-ohne-fuehrerschein-15-ps/" class="pg-inline-link">ganz ohne Führerschein fahren darfst</a>, erklären wir im Detail.
+        Der <strong>Sportbootführerschein Binnen (SBF Binnen)</strong> ist die amtliche Fahrerlaubnis für Motorboote auf deutschen Binnenschifffahrtsstraßen – Flüsse, Kanäle und Binnenseen. Er ist Pflicht für Boote mit mehr als <strong>11,03 kW (15 PS) Motorleistung</strong>. Für Elektromotoren gilt bisher eine Grenze von 7,5 kW – eine geplante Reform soll die Schwelle technologieneutral auf einheitlich 11,03 kW anheben, ist aber noch nicht in Kraft getreten. Die Grenzen gelten auf allen Binnenschifffahrtsstraßen, auch auf dem Rhein. Wo genau die Grenze verläuft und wann du <a href="/blog/boot-fahren-ohne-fuehrerschein-15-ps/" class="pg-inline-link">ganz ohne Führerschein fahren darfst</a>, erkläre ich im Detail.
       </p>
       <p class="pg-p">
-        Das Mindestalter beträgt 16 Jahre. Der Schein wird vom DMYV abgenommen und ist unbegrenzt gültig.
+        Das Mindestalter beträgt 16 Jahre, nur unter Segel 14 Jahre. Die Prüfung nehmen DMYV und DSV ab, der Schein ist unbegrenzt gültig.
       </p>
     </section>
 
     <!-- Wie die App hilft: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
     <section class="pg-section">
-      <h2 class="pg-h2">So hilft Boatpass beim SBF Binnen</h2>
+      <h2 class="pg-h2">So hilft BoatPass beim SBF Binnen</h2>
       <div class="pg-rows">
         {([
           { icon: 'book', title: 'Vollständiger ELWIS-Katalog', desc: 'Alle 300 offiziellen Fragen für SBF Binnen, Motor und Segel – immer aktuell, direkt in der App.' },
           { icon: 'target', title: 'Prüfungssimulation', desc: 'Echte Prüfungsbedingungen: 30 Fragen, 45 Minuten, Bestehensgrenze – genau wie am Prüfungstag.' },
-          { icon: 'refresh', title: 'Fehlertraining', desc: 'Trainiere gezielt die Fragen, die du noch nicht kannst. Kein Zeitverschwendung mit bereits gelernten Inhalten.' },
+          { icon: 'refresh', title: 'Fehlertraining', desc: 'Trainiere gezielt die Fragen, die du noch nicht kannst. Keine Zeitverschwendung mit bereits gelernten Inhalten.' },
           { icon: 'chart', title: 'Fortschrittsanzeige', desc: 'Sieh jederzeit, wie weit du bist – nach Kategorie aufgeschlüsselt.' },
         ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
           <div class="pg-row">
@@ -205,46 +196,21 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
-    <section class="pg-section">
-      <CatalogSources lang="de" only="binnen" />
-    </section>
+    <CatalogSources lang="de" only="binnen" />
 
-    <!-- Prüfungsaufbau -->
-    <section class="pg-section">
-      <h2 class="pg-h2">SBF-Binnen-Prüfung: Aufbau & Bestehensgrenze</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Theorieprüfung</p>
-          <p class="pg-card-text">30 Fragen · 45 Minuten<br>Multiple Choice</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Basisfragen</p>
-          <p class="pg-card-text">7 Fragen<br>mind. 5 richtig</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Spezifische Fragen</p>
-          <p class="pg-card-text">23 Fragen<br>mind. 18 richtig</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Fragenkatalog</p>
-          <p class="pg-card-text">300 Fragen<br>253 Motor + 47 Segel</p>
-        </div>
-      </div>
-      <p class="pg-note">
-        Nach der Theorie folgt eine <strong>praktische Prüfung</strong> auf dem Wasser. Die amtliche Prüfungsgebühr für den SBF Binnen beträgt 2026 <strong>130,78 €</strong> (Theorie + Praxis).
-      </p>
-    </section>
+    <!-- Themen mit Fragen (Audit 2, U11) -->
+    <LicenceTopics lang="de" catalog="binnen" />
 
     <!-- Ablauf: Praxis & Anmeldung -->
     <section class="pg-section">
       <h2 class="pg-h2">Ablauf: von der Anmeldung bis zur Praxis</h2>
       <p class="pg-p">
-        Du meldest dich bei einem anerkannten Prüfungsausschuss (z. B. DMYV) an. Zuerst legst du die Theorieprüfung ab, danach folgt die <strong>praktische Prüfung</strong> auf dem Wasser.
+        Du meldest dich bei einem anerkannten Prüfungsausschuss von DMYV oder DSV an. Zuerst legst du die Theorieprüfung ab, danach folgt die <strong>praktische Prüfung</strong> auf dem Wasser.
       </p>
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
           <p class="pg-card-title">Anmeldung</p>
-          <p class="pg-card-text">Antrag beim Prüfungsausschuss, Passbild und Ausweis – Mindestalter 16 Jahre.</p>
+          <p class="pg-card-text">Antrag beim Prüfungsausschuss, Passbild und Ausweis – Mindestalter 16 Jahre, nur unter Segel 14 Jahre.</p>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">Praktische Manöver</p>
@@ -274,11 +240,11 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
         <div class="pg-card">
           <p class="pg-kpi">≈ 500–650 €</p>
-          <p class="pg-card-text">Kompletter Kurs (optional)</p>
+          <p class="pg-card-text">Insgesamt mit Kurs, Prüfung inklusive (Kurs optional)</p>
         </div>
         <div class="pg-card">
           <p class="pg-kpi pg-kpi--accent">ab 9,99 €</p>
-          <p class="pg-card-text">Theorie lernen mit Boatpass</p>
+          <p class="pg-card-text">Theorie lernen mit BoatPass</p>
         </div>
       </div>
       <PageLink lang="de" href="/sbf-kosten/">Alle SBF-Kosten im Detail</PageLink>
@@ -288,7 +254,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Wo darf ich mit dem SBF Binnen fahren?</h2>
       <p class="pg-p">
-        Der SBF Binnen gilt auf den <strong>Binnenschifffahrtsstraßen</strong> Deutschlands – also Flüssen, Kanälen und Binnenseen. Unter Motor ist die Bootslänge auf <strong>20 Meter</strong> begrenzt; für längere Fahrzeuge brauchst du ein Sportschifferzeugnis. Für die Küstengewässer von Nord- und Ostsee ist er nicht gültig – dort gilt der SBF See.
+        Der SBF Binnen gilt auf den <strong>Binnenschifffahrtsstraßen</strong> Deutschlands – also Flüssen, Kanälen und Binnenseen. Unter Motor gilt er für Boote von <strong>weniger als 20 Metern</strong> Länge; für längere Fahrzeuge brauchst du ein Sportschifferzeugnis. Für die Küstengewässer von Nord- und Ostsee ist er nicht gültig – dort gilt der SBF See.
       </p>
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
@@ -297,11 +263,11 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
         <div class="pg-card">
           <p class="pg-card-title">Voraussetzungen</p>
-          <p class="pg-card-text">Mindestalter 16 Jahre. Der Schein wird vom DMYV abgenommen und gilt unbegrenzt.</p>
+          <p class="pg-card-text">Mindestalter 16 Jahre, nur unter Segel 14 Jahre. Die Prüfung nehmen DMYV und DSV ab, der Schein gilt unbegrenzt.</p>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">Regionale Grenzen</p>
-          <p class="pg-card-text">Auf dem Bodensee gilt eigenes Recht mit niedrigerer Grenze, und einzelne Zonen wie ein Abschnitt der Spree in Berlin verlangen immer einen Schein – vorher prüfen.</p>
+          <p class="pg-card-text">Auf dem Bodensee gilt eigenes Recht mit niedrigerer Grenze, und auf der Spree in Berlin-Mitte brauchst du auch unter 11,04 kW einen Schein und mindestens 3,69 kW – vorher prüfen.</p>
         </div>
       </div>
     </section>
@@ -313,66 +279,14 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         Binnen und See sind zwei eigenständige Scheine. Wer beide Reviere befahren will, kann sie in einer
         <strong>kombinierten Prüfung</strong> günstiger zusammen ablegen (rund 178,61 € statt zweimal einzeln).
       </p>
-      <!-- min-width aktiviert das horizontale Scrollen des overflow-x-Wrappers auf schmalen Screens (wie AppComparisonTable/CatalogSources). Ohne min-width wurde die Tabelle stattdessen auf Handybreite gequetscht: die drei Spalten brachen mehrzeilig um und wurden unleserlich. -->
-      <div class="pg-table">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col"></th>
-              <th scope="col">SBF Binnen</th>
-              <th scope="col">SBF See</th>
-            </tr>
-          </thead>
-          <tbody>
-            {compare.map((row, i) => (
-              <tr>
-                <th scope="row">{row.label}</th>
-                <td>{row.binnen}</td>
-                <td>{row.see}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <PageTable hideFirst cols={['Merkmal', 'SBF Binnen', 'SBF See']} rows={compare.map((r) => ({ label: r.label, cells: [r.binnen, r.see] }))} />
       <PageLink lang="de" href="/sbf-see/" class="pg-link--spaced">SBF See im Detail ansehen</PageLink>
     </section>
 
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Häufige Fragen zum SBF Binnen</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
-    </section>
-
-    <!-- Lernen nach Kategorie -->
-    <section class="pg-section">
-      <h2 class="pg-h2">Lernen nach Kategorie</h2>
-      <p class="pg-p">
-        Der offizielle Fragenkatalog umfasst {categories.reduce((s, c) => s + c.count, 0)} Fragen in {categories.length} Themengebieten – übe gezielt nach Schwachstellen.
-      </p>
-      <p class="pg-note pg-note--sm">
-        Quelle: amtlicher Fragenkatalog (DSV/DMYV) auf <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
-      </p>
-      <div class="pg-rows">
-        {categories.map(c => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={c.icon} size={20} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{c.name}</p>
-              <p class="pg-row-text">{c.desc}</p>
-            </div>
-            <span class="pg-pill">{c.count} Fragen</span>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Interne Links -->

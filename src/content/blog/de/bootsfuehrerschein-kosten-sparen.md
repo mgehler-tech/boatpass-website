@@ -3,7 +3,7 @@ title: "Bootsführerschein Kosten sparen – die 5 besten Spartipps"
 seoTitle: "Bootsführerschein Kosten sparen: 5 Spartipps"
 description: "Der Sportbootführerschein muss nicht teuer sein. Mit diesen 5 Spartipps zahlst du für SBF See und Binnen deutlich weniger – ohne Qualitätsverlust."
 date: 2026-06-01
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Vorbereitung"]
 readingTime: 6
 lang: de
@@ -11,9 +11,9 @@ author: "Marius Gehler"
 altSlug: "save-money-boating-license"
 faq:
   - question: "Wie viel kostet der Sportbootführerschein insgesamt?"
-    answer: "Je nach Weg zwischen 200 und 1.000 Euro, für den SBF Binnen liegt die Spanne bei 200 bis 650 Euro und für den SBF See bei 220 bis 700 Euro. Der größte variable Kostenpunkt ist die Theorievorbereitung."
+    answer: "Je nach Weg zwischen 200 und 1.000 Euro, für den SBF Binnen liegt die Spanne bei rund 215 bis 760 Euro und für den SBF See bei rund 235 bis 830 Euro. Der größte variable Kostenpunkt ist die Theorievorbereitung."
   - question: "Wie viel spare ich mit der Kombiprüfung Binnen und See?"
-    answer: "Die Kombiprüfung kostet 178,61 Euro statt 279,16 Euro für beide Prüfungen einzeln, das spart rund 100 Euro allein an Prüfungsgebühren. Zusätzlich lernst du die 72 identischen Basisfragen nur einmal statt zweimal."
+    answer: "Die Kombiprüfung kostet 178,61 Euro. Einzeln zahlst du 279,16 Euro, wenn du mit Binnen anfängst, und 231,81 Euro, wenn du mit See anfängst. Das spart rund 53 bis 100 Euro allein an Prüfungsgebühren. Zusätzlich lernst du die 72 identischen Basisfragen nur einmal statt zweimal."
   - question: "Lohnt sich eine Lern-App statt eines Theoriekurses bei der Bootsschule?"
     answer: "Ja, ein Präsenzkurs kostet 250 bis 400 Euro, während eine Lern-App mit dem vollständigen offiziellen ELWIS-Fragenkatalog nur 7 bis 12 Euro kostet. Die Prüfung ist dabei immer dieselbe, unabhängig davon, wie du dich vorbereitet hast."
   - question: "Was kostet der günstigste Weg zum SBF See?"
@@ -23,9 +23,9 @@ howTo:
   description: "Fünf konkrete Schritte, mit denen du beim Sportbootführerschein deutlich weniger für Theorie, Praxis und Prüfung bezahlst."
   steps:
     - name: "Kombiprüfung statt zwei einzelne Prüfungen"
-      text: "Lege Binnen- und See-Prüfung an einem Tag ab: Die Kombiprüfung kostet 178,61 € statt 279,16 € für beide Scheine einzeln und du lernst die 72 identischen Basisfragen nur einmal."
+      text: "Lege Binnen- und See-Prüfung an einem Tag ab: Die Kombiprüfung kostet 178,61 € statt 279,16 € (erst Binnen) bzw. 231,81 € (erst See) und du lernst die 72 identischen Basisfragen nur einmal."
     - name: "Theorie mit App statt Bootsschule lernen"
-      text: "Eine Lern-App mit dem vollständigen ELWIS-Fragenkatalog kostet 7–12 € statt 250–400 € für einen Präsenzkurs – die Prüfung selbst ist in jedem Fall dieselbe."
+      text: "Eine Lern-App mit dem vollständigen ELWIS-Fragenkatalog kostet 7,99 bis 9,99 € statt 250–400 € für einen Präsenzkurs – die Prüfung selbst ist in jedem Fall dieselbe."
     - name: "Praxisstunde separat buchen"
       text: "Statt eines Komplettpakets bei der Bootsschule buchst du nur die praktische Ausbildung separat für 50–150 € statt für ein teureres Theorie-Praxis-Paket."
     - name: "Beim ersten Versuch bestehen"
@@ -47,9 +47,9 @@ Bevor wir zu den Spartipps kommen, hier die aktuelle Kostenaufstellung für 2026
 | Praxisausbildung | 50–150 € | 50–200 € | 80–250 € |
 | Ärztliches Zeugnis | 30–65 € | 30–65 € | 30–65 € |
 | Passfoto | 5–15 € | 5–15 € | 5–15 € |
-| **Gesamt** | **200–650 €** | **220–700 €** | **280–770 €** |
+| **Gesamt** | **216–761 €** | **233–828 €** | **294–959 €** |
 
-Das ärztliche Zeugnis stellst du auf dem amtlichen Muster der Sportbootführerscheinverordnung aus. Es ist in der Regel keine Kassenleistung: Die Praxis rechnet privat nach der Gebührenordnung für Ärzte (GOÄ) ab, der Preis hängt also von Praxis und Untersuchungsumfang ab. Die Spanne in der Tabelle ist eine grobe Schätzung, frag am besten vorher nach. Was der Arzt dabei prüft und wie es mit Brille, Hörgerät oder Vorerkrankungen aussieht, liest du unter [Sportbootführerschein trotz gesundheitlicher Einschränkung](/blog/sportbootfuehrerschein-gesundheitliche-einschraenkung-aerztliches-zeugnis/).
+Das ärztliche Zeugnis stellt die Arztpraxis auf dem amtlichen Muster der Sportbootführerscheinverordnung aus. Es ist in der Regel keine Kassenleistung: Die Praxis rechnet privat nach der Gebührenordnung für Ärzte (GOÄ) ab, der Preis hängt also von Praxis und Untersuchungsumfang ab. Die Spanne in der Tabelle ist eine grobe Schätzung, frag am besten vorher nach. Was der Arzt dabei prüft und wie es mit Brille, Hörgerät oder Vorerkrankungen aussieht, liest du unter [Sportbootführerschein trotz gesundheitlicher Einschränkung](/blog/sportbootfuehrerschein-gesundheitliche-einschraenkung-aerztliches-zeugnis/).
 
 Der größte variable Kostenpunkt ist die Theorievorbereitung – genau hier liegt das Sparpotenzial.
 
@@ -58,9 +58,10 @@ Der größte variable Kostenpunkt ist die Theorievorbereitung – genau hier lie
 Wenn du langfristig beide Scheine brauchst (oder es für möglich hältst), mach die **Kombiprüfung Binnen + See an einem Tag**.
 
 **Rechnung:**
-- Einzeln: 130,78 € (Binnen) + 148,38 € (See) = **279,16 €**
+- Einzeln, erst Binnen: 130,78 € (Binnen) + 148,38 € (See) = **279,16 €**
+- Einzeln, erst See: 148,38 € (See) + 83,43 € (Binnen, weil die Praxis entfällt und die Theorie verkürzt ist) = **231,81 €**
 - Kombi: **178,61 €**
-- **Ersparnis: rund 100 €** allein bei den Prüfungsgebühren
+- **Ersparnis: rund 53 bis 100 €** allein bei den Prüfungsgebühren
 
 Dazu kommt: Die [72 Basisfragen](/sbf-basisfragen/) sind bei beiden Scheinen identisch. Du lernst sie nur einmal statt zweimal – das spart auch Zeit.
 
@@ -72,7 +73,7 @@ Der mit Abstand größte Hebel. Ein Theoriekurs bei einer Bootsschule kostet zwi
 |---|---|
 | Präsenzkurs (Wochenende) | 250–400 € |
 | Online-Videokurs | 40–100 € |
-| Lern-App (z. B. Boatpass) | 7–12 € |
+| Lern-App (z. B. BoatPass) | 7,99–9,99 € |
 
 **Ersparnis mit App vs. Präsenzkurs: 240–390 €**
 
@@ -86,7 +87,7 @@ Die meisten Bootsschulen bieten Pakete aus Theorie + Praxis an. Wenn du die Theo
 
 Einzelne Praxisstunden kosten zwischen 50 und 150 € – deutlich weniger als ein Komplettpaket. Für die praktische Prüfung brauchst du:
 - An- und Ablegen
-- Wenden auf engem Raum
+- weitere Manöver, zum Beispiel Wenden auf engem Raum
 - Mann-über-Bord-Manöver
 - [Knoten](/blog/wichtigste-knoten-sbf/) vorführen (von sieben verlangten Knoten müssen sechs sitzen)
 
@@ -120,7 +121,7 @@ Vergleiche mindestens 2–3 Anbieter in deiner Region, bevor du buchst.
 
 | Posten | Kosten |
 |---|---|
-| Boatpass-App (Vollzugang SBF See) | 9,99 € |
+| BoatPass-App (Vollzugang SBF See) | 9,99 € |
 | Ärztliches Zeugnis + Sehtest | ca. 30–65 € (je nach Praxis) |
 | Passfoto | ca. 10 € |
 | 1 Praxisstunde bei lokaler Bootsschule | ca. 80 € |

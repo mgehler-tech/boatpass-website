@@ -1,9 +1,9 @@
 ---
 title: "Kursumrechnung beim SBF See: rwK, mwK & MgK einfach erklärt"
 seoTitle: "Kursumrechnung SBF See: rwK, mwK, MgK"
-description: "rwK, mwK und MgK sicher umrechnen: Formel, Vorzeichen-Regel Ost/West und drei Rechenbeispiele für die SBF-See-Navigationsaufgabe – inklusive Beschickung."
+description: "rwK, mwK und MgK sicher umrechnen: Formel, Vorzeichen-Regel Ost/West und drei Rechenbeispiele für die SBF-See-Navigationsaufgabe, dazu Beschickung."
 date: 2026-06-05
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 9
 lang: de
@@ -19,7 +19,7 @@ faq:
   - question: "Was ist der Unterschied zwischen rwK, mwK und MgK?"
     answer: "rwK ist der rechtweisende Kurs bezogen auf den geografischen Nordpol, mwK der missweisende Kurs bezogen auf den magnetischen Nordpol, und MgK die Anzeige deines Bordkompasses. Zwischen ihnen liegen die Korrekturen für Missweisung und Ablenkung."
   - question: "Was ist die Beschickung für Wind und Strom?"
-    answer: "Die Beschickung korrigiert den Versatz durch Wind (Abdrift) oder Strom, damit der tatsächlich gefahrene Kurs über Grund (KüG) erreicht wird. Sie wird wie Missweisung und Ablenkung mit Vorzeichen verrechnet: Versetzung nach Steuerbord zählt plus, nach Backbord minus."
+    answer: "Die Beschickung korrigiert den Versatz durch Wind (Abdrift) oder Strom, damit der tatsächlich gefahrene Kurs über Grund (KüG) erreicht wird. Sie wird wie Missweisung und Ablenkung mit Vorzeichen verrechnet: Versetzung nach Steuerbord zählt plus, nach Backbord minus. In den 15 amtlichen SBF-See-Navigationsaufgaben kommt sie nicht vor, im SKS schon."
   - question: "Wie viele der Navigationsfragen muss ich beim SBF See richtig lösen?"
     answer: "Die Navigationsaufgabe umfasst 9 Teilfragen, von denen du mindestens 7 richtig beantworten musst. Sie wird getrennt vom übrigen Fragenkatalog gewertet, die Kursumrechnung ist einer von mehreren möglichen Aufgabentypen darin."
 howTo:
@@ -99,7 +99,7 @@ Du steuerst also **077°** am Kompass, um über Grund den Kartenkurs zu halten �
 
 ## Beschickung für Wind und Strom
 
-Der rwK bringt dich nur dann ans Ziel, wenn weder Wind noch Strom das Boot versetzen. In der Praxis – und in einigen Navigationsaufgaben – kommt deshalb die **Beschickung** dazu:
+Der rwK bringt dich nur dann ans Ziel, wenn weder Wind noch Strom das Boot versetzen. In der Praxis kommt deshalb die **Beschickung** dazu. In den 15 amtlichen Navigationsaufgaben des SBF See wird sie nicht verlangt, in den SKS-Aufgaben schon:
 
 - **Beschickung für Strom (BS):** korrigiert den Stromversatz.
 - **Beschickung für Wind (BW):** korrigiert die Windabdrift (Abdrift).
@@ -129,7 +129,7 @@ Dein tatsächlicher Kurs über Grund beträgt also **086°**, obwohl du 090° ge
 
 ## So übst du es richtig
 
-Die Kursumrechnung ist reine Routine – sie muss sitzen, bis du sie ohne Nachdenken kannst. Am besten rechnest du Dutzende Varianten mit wechselnden Vorzeichen durch, bis die Formel automatisch abläuft. Genau dafür kannst du in der [Boatpass-App den Navigationsteil](/sbf-see-pruefungsfragen/) getrennt vom restlichen Fragenkatalog trainieren: mit echten Aufgaben wie in der Prüfung, sofortiger Auswertung und der Möglichkeit, gezielt die Aufgabentypen zu wiederholen, bei denen du noch unsicher bist. Die Grundlagen dazu – Kompass, Kurse und Seekarte – übst du außerdem mit den [Prüfungsfragen zu Seekarte, Navigation und Gezeiten im SBF See](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/).
+Die Kursumrechnung ist reine Routine – sie muss sitzen, bis du sie ohne Nachdenken kannst. Am besten rechnest du Dutzende Varianten mit wechselnden Vorzeichen durch, bis die Formel automatisch abläuft. Genau dafür kannst du in der [BoatPass-App den Navigationsteil](/sbf-see-pruefungsfragen/) getrennt vom restlichen Fragenkatalog trainieren: mit echten Aufgaben wie in der Prüfung, sofortiger Auswertung und der Möglichkeit, gezielt die Aufgabentypen zu wiederholen, bei denen du noch unsicher bist. Die Grundlagen dazu – Kompass, Kurse und Seekarte – übst du außerdem mit den [Prüfungsfragen zu Seekarte, Navigation und Gezeiten im SBF See](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/).
 
 Wie die Kursumrechnung in die komplette Navigationsaufgabe eingebettet ist, liest du im Überblicksartikel [SBF See Navigationsaufgaben erklärt](/blog/sbf-see-navigationsaufgaben-erklaert/). Den Lösungsweg für alle Aufgabentypen der Navigationsaufgabe zeigt die Seite [SBF See Navigationsaufgaben Schritt für Schritt](/sbf-see-navigationsaufgaben/). Und wenn du noch unsicher bist, ob der SBF See überhaupt der richtige Schein für dich ist, hilft dir der Vergleich [SBF Binnen vs. SBF See](/blog/sbf-binnen-vs-see/).
 

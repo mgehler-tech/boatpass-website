@@ -35,7 +35,7 @@ howTo:
     - name: "Check and replace spark plugs"
       text: "Check their condition regularly, follow the manufacturer's electrode gap and replacement interval, and always use the correct plug type."
     - name: "Keep the fuel system clean"
-      text: "Keep an eye on the fuel filter, check the lines and connections, check E10 approval, and consider a fuel stabilizer for longer periods of storage."
+      text: "Keep an eye on the fuel filter, check the lines and connections, check E10 approval, and consider a fuel stabiliser for longer periods of storage."
     - name: "Check the propeller and sacrificial anode"
       text: "Remove and inspect the propeller regularly, replace the sacrificial anode in time, and change the gear oil in the lower unit."
     - name: "Follow the maintenance schedule and book inspections"
@@ -89,7 +89,7 @@ Two-stroke engines with premix lubrication don't need a conventional oil change,
 
 ## Checking and replacing spark plugs
 
-Spark plugs are wear parts that have a direct effect on starting behavior and smooth running:
+Spark plugs are wear parts that have a direct effect on starting behaviour and smooth running:
 
 - **Inspect condition regularly.** Sooty, oily, or heavily worn electrodes can cause misfires, poor starting, or rough running.
 - **Follow the correct gap and replacement interval.** The right electrode gap and replacement interval are set exclusively by the engine manufacturer, since they vary by model and production year.
@@ -103,7 +103,7 @@ A clean fuel system is essential for reliable engine operation:
 - **Inspect fuel lines and connections.** Have porous or cracked lines and leaking fittings replaced early, since leaking fuel is both a safety and an environmental risk.
 - **Check E10 approval.** Whether your outboard can run on E10 is up to the manufacturer. You'll find this in the owner's manual or the manufacturer's approval list. Ethanol is **hygroscopic**, meaning it absorbs moisture from the air. In a damp marine environment and over long idle periods, water can build up in the fuel this way. If E10 isn't explicitly approved, stick to the fuel the manufacturer specifies.
 - **Don't store fuel for months.** Fill the tank and jerry cans with amounts you'll use in the foreseeable future. Stale fuel is a common cause of starting trouble at the beginning of the season.
-- **Consider a fuel stabilizer for longer idle periods.** As described in our article on [winterizing your boat](/en/blog/winterizing-a-boat-checklist-for-winter-storage/), a fuel stabilizer can be worthwhile during extended layups. Whether and how much makes sense for your engine is something to check with the manufacturer or a qualified workshop.
+- **Consider a fuel stabiliser for longer idle periods.** As described in our article on [winterizing your boat](/en/blog/winterizing-a-boat-checklist-for-winter-storage/), a fuel stabiliser can be worthwhile during extended layups. Whether and how much makes sense for your engine is something to check with the manufacturer or a qualified workshop.
 
 ## Propeller and sacrificial anode
 
@@ -111,7 +111,7 @@ Two components on the lower unit deserve special attention, since they're in dir
 
 - **Remove and inspect the propeller regularly.** Fishing line, weeds, or plastic film can wrap around the propeller shaft and damage seals if it goes unnoticed. Small dings or deformation on the propeller blade also hurt efficiency and should be assessed by a qualified workshop.
 - **Check the sacrificial anode and replace it in time.** The anode protects important metal parts of the engine from galvanic corrosion by wearing away preferentially itself. Once a large portion of it has been consumed, it needs to be replaced so the corrosion protection stays intact. How worn an anode already is is best judged by comparing it directly to a new one or having a qualified workshop assess it.
-- **Change the gear case oil.** The gear case oil is also subject to a change interval set by the manufacturer. A milky discoloration here can likewise point to water intrusion and a failing seal.
+- **Change the gear case oil.** The gear case oil is also subject to a change interval set by the manufacturer. A milky discolouration here can likewise point to water intrusion and a failing seal.
 
 ## Grease points, trim, and electrical connections
 
@@ -143,7 +143,7 @@ A few oversights show up again and again in practice:
 
 Caring for an outboard motor isn't part of the theoretical Sportbootführerschein (SBF) exam, but for most owners it's just as much a part of everyday boating as [winterizing in autumn](/en/blog/winterizing-a-boat-checklist-for-winter-storage/) or deciding between [owning your own boat and chartering](/en/blog/own-boat-or-charter-boat-sbf/). If you're considering your own boat with an outboard, it pays to plan realistically for ongoing maintenance costs from the start, our [full cost overview for the Sportbootführerschein](/en/sbf-costs/) gives you a starting point.
 
-For the theoretical exam itself, targeted practice with the official question catalog remains the most important building block. With the [Boatpass app](/en/sbf-inland-exam-questions/) you can study the original [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exam questions and test yourself in exam mode to see how ready you are. That way the theory is handled quickly and you have more time for the practical side of caring for your boat. Download the app and start with a few questions a day, even during the winter break.
+For the theoretical exam itself, targeted practice with the official question catalogue remains the most important building block. With the [BoatPass app](/en/sbf-inland-exam-questions/) you can study the original [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exam questions and test yourself in exam mode to see how ready you are. That way the theory is handled quickly and you have more time for the practical side of caring for your boat. Download the app and start with a few questions a day, even during the winter break.
 
 ## Conclusion
 

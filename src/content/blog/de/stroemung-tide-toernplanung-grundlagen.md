@@ -3,7 +3,7 @@ title: "Strömung und Tide praktisch nutzen – Grundlagen der Törnplanung"
 seoTitle: "Strömung & Tide bei der Törnplanung nutzen"
 description: "Wie du Strömung und Tide clever in deine Törnplanung einbeziehst: Fahrtzeiten optimal legen, Revierwissen nutzen und typische Anfängerfehler vermeiden."
 date: 2026-07-24
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 9
 lang: de
@@ -100,7 +100,7 @@ Wer diese Schritte zur Routine macht, gewinnt spürbar an Sicherheit und Gelasse
 
 ## So kommt das Thema in der Prüfung vor
 
-Im theoretischen Teil des [SBF See](/sbf-see/) werden Grundbegriffe rund um [Gezeiten, Strömung und deren Auswirkung auf die Navigation](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/) abgefragt, häufig im Zusammenhang mit der [Navigationsaufgabe](/blog/sbf-see-navigationsaufgaben-erklaert/). Auch wenn die praktische Törnplanung über den reinen Prüfungsstoff hinausgeht, hilft ein solides Verständnis der Zusammenhänge, die entsprechenden Fragen im ELWIS-Fragenkatalog sicher zu beantworten. In der Boatpass-App kannst du die Fragen zu Gezeiten und Strömung gezielt üben und siehst direkt, wo noch Wissenslücken bestehen.
+Im theoretischen Teil des [SBF See](/sbf-see/) werden Grundbegriffe rund um [Gezeiten, Strömung und deren Auswirkung auf die Navigation](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/) abgefragt. In der [Navigationsaufgabe](/blog/sbf-see-navigationsaufgaben-erklaert/) kommen Gezeiten und Strom dagegen nicht vor. Auch wenn die praktische Törnplanung über den reinen Prüfungsstoff hinausgeht, hilft ein solides Verständnis der Zusammenhänge, die entsprechenden Fragen im ELWIS-Fragenkatalog sicher zu beantworten. In der BoatPass-App kannst du die Fragen zu Gezeiten und Strömung gezielt üben und siehst direkt, wo noch Wissenslücken bestehen.
 
 ## Fazit
 

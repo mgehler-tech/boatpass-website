@@ -137,7 +137,7 @@ Einige Fehler tauchen beim Frühjahrscheck immer wieder auf:
 
 Der technische Check des eigenen Boots ist kein Prüfungsstoff der theoretischen Sportbootführerschein-Prüfung, gehört für die meisten Eigner aber ebenso zum Bootsalltag wie das [Einwintern im Herbst](/blog/boot-einwintern-checkliste-winterlager/) oder das [Trailern und Slippen](/blog/boot-trailern-slippen/). Wer sich für ein eigenes Boot entscheidet, sollte die laufenden Kosten für Wartung, Liegeplatz und Ausrüstung von Anfang an realistisch einplanen, einen Überblick dazu findest du auf unserer Seite zu den [Kosten des Sportbootführerscheins](/sbf-kosten/).
 
-Für die theoretische Prüfung bleibt das gezielte Lernen der amtlichen Fragen weiterhin der wichtigste Baustein. Mit der [Boatpass-App](/sbf-binnen-pruefungsfragen/) kannst du die Original-Prüfungsfragen zum [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/) üben und im Prüfungsmodus testen, wie sicher du schon bist, bevor du dich in Ruhe um die technische Vorbereitung deines Boots kümmerst.
+Für die theoretische Prüfung bleibt das gezielte Lernen der amtlichen Fragen weiterhin der wichtigste Baustein. Mit der [BoatPass-App](/sbf-binnen-pruefungsfragen/) kannst du die Original-Prüfungsfragen zum [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/) üben und im Prüfungsmodus testen, wie sicher du schon bist, bevor du dich in Ruhe um die technische Vorbereitung deines Boots kümmerst.
 
 ## Fazit
 

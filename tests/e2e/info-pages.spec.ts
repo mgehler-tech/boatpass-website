@@ -33,7 +33,8 @@ test.describe('Impressum', () => {
 
 test.describe('Rechtstexte', () => {
   // Sichtbarer Text vor der Umstellung (tests/e2e/fixtures/legal-text, einmalig gesichert);
-  // Pfeilzeichen wurden zu Icons, Groß-/Kleinschreibung hängt an text-transform.
+  // Pfeilzeichen wurden zu Icons, Groß-/Kleinschreibung hängt an text-transform. Über dem
+  // Titel steht am Handy die Brotkrume zur Ebene darüber (Start/Home).
   // rootDir ist das testDir (tests/e2e).
   const fixture = (slug: string) => readFileSync(join(test.info().config.rootDir, 'fixtures/legal-text', `${slug}.txt`), 'utf8');
   // PageLink external ergänzt einen Screenreader-Hinweis; der ist kein Inhalt des Rechtstexts.
@@ -52,6 +53,7 @@ test.describe('Rechtstexte', () => {
       await expectMigrated(page, path, { h1, facts: 0, cta: false, variant: 'narrow', arrows: false });
       expect(await page.locator('main .pg-card--legal').count()).toBeGreaterThanOrEqual(10);
       await expect(page.locator('main [style*="color:#"], main [style*="background:"]')).toHaveCount(0);
+      await page.addStyleTag({ content: '.pg-toc { display: none !important; }' });
       expect(norm(await page.locator('main').innerText())).toBe(norm(fixture(slug)));
     });
   }
@@ -62,27 +64,34 @@ test.describe('Rechtstexte', () => {
     expect(await page.locator('main .pg-bullet').count()).toBeGreaterThanOrEqual(8);
     await expect(page.locator('main a.pg-link[href*="plausible.io"][target="_blank"] svg')).toHaveCount(1);
   });
-  test('Lange Titel brechen bei 375 px am weichen Trennstrich, nicht mitten im Wort', async ({ page }) => {
-    await page.setViewportSize({ width: 375, height: 800 });
-    for (const path of ['/nutzungsbedingungen/', '/datenschutz/']) {
-      await page.goto(path);
-      // Zeilenkästen des Titeltexts: eine verwaiste Endsilbe („…unge | n") wäre eine schmale letzte Zeile.
-      // Rechtecke je Zeile zusammenfassen (der eingefügte Trennstrich liefert ein eigenes schmales Rechteck).
-      const widths = await page.locator('h1.pg-title').evaluate(el => {
-        const range = document.createRange();
-        range.selectNodeContents(el);
-        const lines = new Map<number, number>();
-        for (const r of Array.from(range.getClientRects())) {
-          if (r.width <= 0) continue;
-          const key = Math.round(r.top);
-          lines.set(key, (lines.get(key) ?? 0) + r.width);
-        }
-        return Array.from(lines.values()).map(w => Math.round(w));
-      });
-      expect(widths.length).toBeGreaterThanOrEqual(2);
-      expect(Math.min(...widths)).toBeGreaterThan(80);
+  test('Lange Titel brechen am weichen Trennstrich, nicht mitten im Wort', async ({ page }) => {
+    // Bei 375 px passt „Datenschutzerklärung“ auf den Pixel genau in eine Zeile (je nach
+    // Schrift-Rendering 343 oder 344 von 343 px), ein Umbruch ist dort also nicht sicher.
+    // Bei 340 px fehlen gut 35 px: Dort muss der Titel zweizeilig sein.
+    for (const { width, minLines } of [{ width: 340, minLines: 2 }, { width: 375, minLines: 1 }]) {
+      await page.setViewportSize({ width, height: 800 });
+      for (const path of ['/nutzungsbedingungen/', '/datenschutz/']) {
+        await page.goto(path);
+        // Zeilenkästen des Titeltexts: eine verwaiste Endsilbe („…unge | n") wäre eine schmale letzte Zeile.
+        // Rechtecke je Zeile zusammenfassen (der eingefügte Trennstrich liefert ein eigenes schmales Rechteck).
+        const { widths, box } = await page.locator('h1.pg-title').evaluate(el => {
+          const range = document.createRange();
+          range.selectNodeContents(el);
+          const lines = new Map<number, number>();
+          for (const r of Array.from(range.getClientRects())) {
+            if (r.width <= 0) continue;
+            const key = Math.round(r.top);
+            lines.set(key, (lines.get(key) ?? 0) + r.width);
+          }
+          return { widths: Array.from(lines.values()).map(w => Math.round(w)), box: el.clientWidth };
+        });
+        expect(widths.length, `${path} ${width}`).toBeGreaterThanOrEqual(minLines);
+        expect(Math.min(...widths), `${path} ${width}`).toBeGreaterThan(80);
+        expect(Math.max(...widths), `${path} ${width}`).toBeLessThanOrEqual(box + 1);
+      }
     }
   });
+
   test('Nutzungsbedingungen: Schlüssel-Wert-Zeilen', async ({ page }) => {
     await page.goto('/nutzungsbedingungen/');
     expect(await page.locator('main .pg-kvs .pg-kv .pg-kv-k').count()).toBeGreaterThanOrEqual(4);
@@ -98,15 +107,16 @@ test.describe('Rechtstexte', () => {
 
 test.describe('Über uns', () => {
   test('DE: Kopf mit Store-Button, Porträt lädt eager, Versprechen-Liste', async ({ page }) => {
-    await expectMigrated(page, '/ueber-uns/', { h1: /Boatpass/, facts: 0, cta: true, variant: 'narrow' });
+    await expectMigrated(page, '/ueber-uns/', { h1: /BoatPass/, facts: 0, cta: true, variant: 'wide' });
     await expect(page.locator('main .pg-portrait img[loading="eager"][fetchpriority="high"]')).toHaveCount(1);
     await expect(page.locator('main .pg-portrait .pg-card-title')).toContainText('Marius Gehler');
-    await expect(page.locator('main .pg-checks .pg-check')).toHaveCount(5);
-    expect(await page.locator('main .pg-card--legal').count()).toBeGreaterThanOrEqual(5);
+    await expect(page.locator('main .pg-checks .pg-check svg')).toHaveCount(5);
+    // Fließtext steht frei, nicht in Karten (I4).
+    await expect(page.locator('main .pg-card--legal')).toHaveCount(0);
     await expect(page.locator('main [style*="color:#"], main [style*="background:"]')).toHaveCount(0);
   });
   test('EN parity', async ({ page }) => {
-    await expectMigrated(page, '/en/about/', { h1: /Boatpass/i, facts: 0, cta: true, variant: 'narrow' });
+    await expectMigrated(page, '/en/about/', { h1: /BoatPass/i, facts: 0, cta: true, variant: 'wide' });
     await expect(page.locator('main .pg-portrait img[loading="eager"][fetchpriority="high"]')).toHaveCount(1);
     await expect(page.locator('main .pg-checks .pg-check')).toHaveCount(5);
   });
@@ -114,8 +124,11 @@ test.describe('Über uns', () => {
 
 test.describe('Kontakt', () => {
   const FORM_ENDPOINT = 'https://formspree.io/f/xgoqqywe'; // aus kontakt.astro / contact.astro
-  test('DE: schmale Spalte, Formular unverändert, Erfolgsbox als Hinweis', async ({ page }) => {
-    await expectMigrated(page, '/kontakt/', { h1: /Schreib uns/, facts: 0, cta: false, variant: 'narrow' });
+  test('DE: Formular mit Person daneben, autocomplete, Erfolgsbox als Hinweis', async ({ page }) => {
+    await expectMigrated(page, '/kontakt/', { h1: /Schreib mir/, facts: 0, cta: false, variant: 'wide' });
+    await expect(page.locator('#kontakt-form input#name')).toHaveAttribute('autocomplete', 'name');
+    await expect(page.locator('#kontakt-form input#email')).toHaveAttribute('autocomplete', 'email');
+    await expect(page.locator('.pg-person img')).toBeVisible();
     await expect(page.locator('#kontakt-form input#name')).toBeVisible();
     await expect(page.locator('#kontakt-form input#email')).toBeVisible();
     await expect(page.locator('#kontakt-form textarea#message')).toBeVisible();
@@ -138,7 +151,7 @@ test.describe('Kontakt', () => {
     await expect(page.locator('#kontakt-form')).toBeHidden();
   });
   test('EN parity', async ({ page }) => {
-    await expectMigrated(page, '/en/contact/', { h1: /Get in touch|Contact|Write/i, facts: 0, cta: false, variant: 'narrow' });
+    await expectMigrated(page, '/en/contact/', { h1: /Write to me/, facts: 0, cta: false, variant: 'wide' });
     await expect(page.locator('#contact-form #submit-btn')).toBeVisible();
     await expect(page.locator('main .pg-faq .pg-faq-item')).toHaveCount(4);
     await expect(page.locator('#error-msg')).toHaveClass(/pg-notice--error/);
@@ -146,27 +159,38 @@ test.describe('Kontakt', () => {
 });
 
 test.describe('FAQ', () => {
-  test('DE: schmale Spalte, Kategorie-Chips, Akkordeon mit Chevron ohne Skript', async ({ page }) => {
-    await expectMigrated(page, '/faq/', { h1: /Häufige Fragen/, facts: 0, cta: false, variant: 'narrow' });
-    const sections = await page.locator('main section[id]').count();
+  test('DE: mitlaufende Themen links, eine Karte je Abschnitt, erste Antwort offen, Suche', async ({ page }) => {
+    await expectMigrated(page, '/faq/', { h1: /Häufige Fragen/, facts: 0, cta: false, variant: 'split' });
+    await page.setViewportSize({ width: 1440, height: 900 });
+    const sections = await page.locator('main section[data-faq-section]').count();
     expect(sections).toBeGreaterThanOrEqual(3);
-    await expect(page.locator('main nav.pg-chips a.pg-chip')).toHaveCount(sections);
-    const chip = (await page.locator('main nav.pg-chips a.pg-chip').first().boundingBox())!;
-    expect(chip.height).toBeGreaterThanOrEqual(44);
+    const nav = page.locator('.pg-sidenav .pg-side li a');
+    await expect(nav).toHaveCount(sections);
+    expect((await nav.first().boundingBox())!.height).toBeGreaterThanOrEqual(44);
+    expect((await page.locator('.pg-sidenav').boundingBox())!.x).toBeLessThan((await page.locator('.pg-main').boundingBox())!.x);
     const first = page.locator('main details.pg-faq-item').first();
-    await expect(first).not.toHaveAttribute('open', '');
-    expect(await first.locator('summary.pg-faq-q svg').evaluate(el => getComputedStyle(el).transform)).toBe('none');
-    await first.locator('summary.pg-faq-q').click();
     await expect(first).toHaveAttribute('open', '');
     await expect(first.locator('.pg-faq-a')).toBeVisible();
-    expect(await first.locator('summary.pg-faq-q svg').evaluate(el => getComputedStyle(el).transform)).not.toBe('none');
+    await expect(page.locator('main details.pg-faq-item[open]')).toHaveCount(1);
+    expect(await first.locator('summary svg').evaluate(el => getComputedStyle(el).transform)).not.toBe('none');
+    await first.locator('summary').click();
+    await expect(first).not.toHaveAttribute('open', '');
     await expect(page.locator('main [style*="color:#"]')).toHaveCount(0);
+    // Suche: filtert Fragen, ohne Treffer führt der Weg zum Kontakt.
+    const total = await page.locator('main details.pg-faq-item').count();
+    await page.locator('[data-faq-search]').fill('Mindestalter');
+    expect(await page.locator('main details.pg-faq-item:visible').count()).toBeGreaterThan(0);
+    expect(await page.locator('main details.pg-faq-item:visible').count()).toBeLessThan(total);
+    await page.locator('[data-faq-search]').fill('zzzz-nichts');
+    await expect(page.locator('[data-faq-none]')).toBeVisible();
+    await expect(page.locator('[data-faq-none] a')).toHaveAttribute('href', '/kontakt/');
   });
   test('EN parity', async ({ page }) => {
-    await expectMigrated(page, '/en/faq/', { h1: /Frequently Asked Questions/, facts: 0, cta: false, variant: 'narrow' });
-    const sections = await page.locator('main section[id]').count();
-    await expect(page.locator('main nav.pg-chips a.pg-chip')).toHaveCount(sections);
-    await page.locator('main details.pg-faq-item').first().locator('summary').click();
+    await expectMigrated(page, '/en/faq/', { h1: /Frequently Asked Questions/, facts: 0, cta: false, variant: 'split' });
+    const sections = await page.locator('main section[data-faq-section]').count();
+    await expect(page.locator('.pg-sidenav .pg-side li a')).toHaveCount(sections);
     await expect(page.locator('main details.pg-faq-item').first()).toHaveAttribute('open', '');
+    await page.locator('[data-faq-search]').fill('zzzz-nothing');
+    await expect(page.locator('[data-faq-none] a')).toHaveAttribute('href', '/en/contact/');
   });
 });

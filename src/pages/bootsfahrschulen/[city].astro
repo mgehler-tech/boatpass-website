@@ -8,6 +8,7 @@ import Icon from '../../components/Icon.astro';
 import { cities, mapsSearchUrl } from '../../data/boat-schools';
 import type { BoatSchoolCity } from '../../data/boat-schools';
 import { PLAY_STORE_URL } from '../../data/stores';
+import PageFaq from '../../components/page/PageFaq.astro';
 
 export function getStaticPaths() {
   return cities.map(city => ({ params: { city: city.slug }, props: { city } }));
@@ -15,6 +16,7 @@ export function getStaticPaths() {
 
 interface Props { city: BoatSchoolCity }
 const { city } = Astro.props;
+const n = city.schools.length;
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -30,7 +32,7 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "Bootsfahrschulen", "item": "https://boatpass.de/bootsfahrschulen/" },
     { "@type": "ListItem", "position": 3, "name": city.name, "item": `https://boatpass.de/bootsfahrschulen/${city.slug}/` },
   ],
@@ -57,9 +59,9 @@ function licenceDescription(variant: 'coastal' | 'inland' | 'both', name: string
     return `Für die Küstengewässer rund um ${name} brauchst du den Sportbootführerschein See (SBF See). Er berechtigt zur Fahrt auf den Seeschifffahrtsstraßen von Nord- und Ostsee.`;
   }
   if (variant === 'inland') {
-    return `Für die Binnengewässer rund um ${name} brauchst du den Sportbootführerschein Binnen (SBF Binnen) ab 15 PS. Er gilt auf Flüssen, Kanälen und Seen in ganz Deutschland.`;
+    return `Für die Binnengewässer rund um ${name} brauchst du den Sportbootführerschein Binnen (SBF Binnen) bei mehr als 15 PS. Er gilt auf den Binnenschifffahrtsstraßen des Bundes; auf Landesgewässern und vielen Seen gilt Landesrecht.`;
   }
-  return `In ${name} sind sowohl Binnengewässer als auch Küstengewässer erreichbar. Für Flüsse und Seen brauchst du den SBF Binnen, für die Küste den SBF See. Viele Fahrschulen bieten die Kombination beider Scheine an.`;
+  return `In ${name} sind sowohl Binnengewässer als auch Küstengewässer erreichbar. Für Binnenschifffahrtsstraßen brauchst du den SBF Binnen, für Seeschifffahrtsstraßen den SBF See. Viele Fahrschulen bieten die Kombination beider Scheine an.`;
 }
 
 function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; label: string }[] {
@@ -87,10 +89,12 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
     lang="de"
     eyebrow={city.state}
     lede={city.intro.de}
-    ctaLabel="Kostenlos laden"
-    cta
   >
     Bootsfahrschulen<br />in {city.name}
+    <a slot="actions" class="h-btn h-btn--plain" href={n ? '#fahrschulen' : mapsSearchUrl(city.mapsQuery)} target={n ? undefined : '_blank'} rel={n ? undefined : 'noopener noreferrer'}>
+      {n === 0 ? 'Fahrschulen auf der Karte' : n === 1 ? 'Fahrschule ansehen' : `${n} Fahrschulen ansehen`}
+      <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
+    </a>
   </PageHead>
 
   <PageLayout>
@@ -103,35 +107,12 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
       items={cityFacts}
     />
 
-    <!-- Gewässer -->
-    <section class="pg-section">
-      <h2 class="pg-h2">Gewässer in {city.name}</h2>
-      <p class="pg-p">
-        {city.waterways.de} – {licenceDescription(city.variant, city.name)}
-      </p>
-      <div class="pg-cards pg-cards--2">
-        <div class="pg-card">
-          <p class="pg-card-title">Gewässer</p>
-          <p class="pg-card-text">{city.waterways.de}</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-title">Benötigter Schein</p>
-          <p class="pg-card-text">{licenceLabel(city.variant)}</p>
-        </div>
-      </div>
-      <ul class="pg-related">
-        {licenceLinks(city.variant).map(link => (
-          <li><a href={link.href}>{link.label}<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        ))}
-      </ul>
-    </section>
-
     <!-- Bootsfahrschulen -->
-    <section class="pg-section">
+    <section class="pg-section" id="fahrschulen">
       <h2 class="pg-h2">Bootsfahrschulen in {city.name}</h2>
       <p class="pg-p">
         {city.schools.length > 0
-          ? `Hier findest du ${city.schools.length} Bootsfahrschulen in ${city.name}, die auf den Sportbootführerschein vorbereiten.`
+          ? `Hier findest du ${city.schools.length === 1 ? 'eine Bootsfahrschule' : `${city.schools.length} Bootsfahrschulen`} in ${city.name}, die auf den Sportbootführerschein ${city.schools.length === 1 ? 'vorbereitet' : 'vorbereiten'}.`
           : `In ${city.name} gibt es mehrere Bootsfahrschulen, die auf den Sportbootführerschein vorbereiten.`}
       </p>
 
@@ -144,7 +125,7 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
                   <Icon name="mapPin" size={18} strokeWidth={1.75} />
                 </span>
                 <div class="pg-row-body">
-                  <h3 class="pg-card-title">{school.name}</h3>
+                  <h3 class="pg-card-title"><a class="pg-school-name" href={school.website} target="_blank" rel="noopener noreferrer">{school.name}</a></h3>
                   <p class="pg-row-text">{school.address}</p>
                 </div>
               </div>
@@ -178,6 +159,19 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
         </span>
         <span class="h-btn h-btn--sm pg-banner-cta">Karte öffnen<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></span>
       </a>
+    </section>
+
+    <!-- Gewässer -->
+    <section class="pg-section">
+      <h2 class="pg-h2">Gewässer in {city.name}</h2>
+      <p class="pg-p">
+        {city.waterways.de}. {city.licenceNote?.de ?? licenceDescription(city.variant, city.name)}
+      </p>
+      <ul class="pg-related">
+        {licenceLinks(city.variant).map(link => (
+          <li><a href={link.href}>{link.label}<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        ))}
+      </ul>
     </section>
 
     <!-- Prüfung -->
@@ -227,21 +221,14 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
           </div>
         ))}
       </div>
-      <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" class="h-btn h-btn--sm">Kostenlos laden<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" class="h-btn h-btn--sm pg-city-cta" data-cta-position="city">Kostenlos starten<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
     </section>
 
     <!-- FAQ -->
     {city.faq.length > 0 && (
       <section class="pg-section">
         <h2 class="pg-h2">Häufige Fragen zu Bootsfahrschulen in {city.name}</h2>
-        <div class="pg-faq">
-          {city.faq.map(f => (
-            <div class="pg-faq-item">
-              <h3 class="pg-h3">{f.q.de}</h3>
-              <p class="pg-card-text">{f.a.de}</p>
-            </div>
-          ))}
-        </div>
+        <PageFaq items={city.faq.map(f => ({ q: f.q.de, a: f.a.de }))} />
       </section>
     )}
 
@@ -259,7 +246,6 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
         )}
         <li><a href="/sbf-kosten/">Was kostet der Sportbootführerschein?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-pruefung-ablauf/">SBF Prüfung: Ablauf von Theorie & Praxis<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/fuehrerscheine/">Alle Bootsführerscheine im Überblick<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
     </section>
 

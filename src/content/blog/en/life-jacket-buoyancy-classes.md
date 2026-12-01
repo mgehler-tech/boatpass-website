@@ -3,7 +3,7 @@ title: "Choosing the Right Life Jacket – Buoyancy Classes Explained"
 seoTitle: "Life Jackets: Buoyancy Classes Explained"
 description: "50N, 100N, 150N or 275N? The four EN ISO 12402 buoyancy classes explained – with real-world examples, life jackets for children, and how to choose."
 date: 2026-06-26
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 11
 lang: en
@@ -68,9 +68,9 @@ The 150N class is the **most common category in recreational boating** and the s
 
 ### 275N – Performance Lifejacket for Extreme Conditions
 
-The 275N class is built for professional mariners and offshore voyagers. It guarantees self-righting even when the wearer is dressed in a full survival suit, safety harness, and complete heavy-weather gear – conditions under which a 150N jacket may struggle.
+The 275N class is built for professional mariners and offshore voyagers. It is designed to turn an unconscious wearer even when dressed in a full survival suit, safety harness, and complete heavy-weather gear – conditions under which a 150N jacket may struggle. Even this class offers no guarantee: fit, crotch strap, and maintenance matter, too.
 
-**What it does:** Maximum buoyancy, reliable rotation even with heavy equipment, a larger bladder volume that keeps the face clear even when waves break directly over the casualty, typically combined with an integrated safety harness, signalling whistle, and MOB light.
+**What it does:** Maximum buoyancy, rotation even with heavy equipment, a larger bladder volume that helps keep the face clear even when waves break directly over the casualty, typically combined with an integrated safety harness, signalling whistle, and MOB light.
 
 **Suitable for:** Offshore passages, ocean crossings, offshore racing, professional crewing. For typical coastal or inland leisure boating it is technically oversized, but there is no safety argument against wearing it.
 
@@ -79,10 +79,10 @@ The 275N class is built for professional mariners and offshore voyagers. It guar
 The theory is clear, but many boaters still hesitate when it comes to actually choosing. Three common scenarios show how the decision plays out in practice:
 
 - **Family outing on an inland lake:** Calm water, a slow-moving motorboat, shore always in sight. A **100N jacket** is enough for adults; children need a child-sized, weight-matched jacket in the same class.
-- **Coastal sailing on the Baltic or North Sea:** Open water, changeable weather, real wave action. Here the self-righting **150N jacket** is mandatory kit, and the standard for SBF See practice.
-- **Ocean crossing or offshore racing:** Heavy oilskins, safety harness, potentially hours alone on deck before anyone notices you're missing. Only the **275N class** reliably self-rights under these conditions.
+- **Coastal sailing on the Baltic or North Sea:** Open water, changeable weather, real wave action. Here the self-righting **150N jacket** is the usual standard. It is not required by law on privately used recreational boats.
+- **Ocean crossing or offshore racing:** Heavy oilskins, safety harness, potentially hours alone on deck before anyone notices you're missing. Here the **275N class** is the right choice.
 
-One point gets underestimated in practice: even the best jacket doesn't help much if nobody on board knows how to get a person back aboard after they've gone over the side. Practise the [man-overboard maneuver](/en/blog/man-overboard-maneuver/) regularly, ideally in calm conditions, long before you actually need it.
+One point gets underestimated in practice: even the best jacket doesn't help much if nobody on board knows how to get a person back aboard after they've gone over the side. Practise the [man-overboard manoeuvre](/en/blog/man-overboard-maneuver/) regularly, ideally in calm conditions, long before you actually need it.
 
 ## Foam or Inflatable?
 
@@ -92,29 +92,26 @@ The buoyancy class (50N to 275N) describes the performance level, not the constr
 
 **Inflatable life jackets** lie nearly flat against the body, are far less intrusive during sail handling and anchoring, and are therefore preferred by most recreational skippers. The critical downside: they depend on an intact trigger system. A worn hydrostatic pill or an expired CO₂ cartridge discovered mid-capsize is not a useful discovery.
 
-**Practical advice:** If you use an inflatable jacket, service it at least once a year. Check the cartridge for correct weight and expiry date, test the trigger mechanism, and inspect the bladder for leaks. Most manufacturers sell affordable service kits.
+**Practical advice:** If you use an inflatable jacket, have it serviced as specified by the manufacturer, at the latest every 2 years (also the official answer to basic question 67), and check it yourself once a year. Check the cartridge for correct weight and expiry date, test the trigger mechanism, and inspect the bladder for leaks. Most manufacturers sell affordable service kits.
 
 ## Who Is Required to Wear a Life Jacket?
 
-In Germany, wearing requirements are set by the waterway regulations. Key principles:
+Germany has no general legal requirement to wear a life jacket on private recreational boats. Key principles:
 
 **Children:** The **Inland Waterways Traffic Regulations (BinSchStrO)** contain no specific legal requirement for children on recreational boats to wear a life jacket; their rules on children's life jackets apply to passenger vessels (Section 1.08). Even so, every child on deck or in an open boat belongs in a CE-marked life jacket compliant with EN ISO 12402. The jacket must match the child's body weight; an oversized adult jacket does not stay securely in place. For babies up to 15 kg, specially certified 100N models exist that turn the head into a safe position automatically. Any skipper taking children on board is responsible for making sure every child wears a jacket that actually fits.
 
 **Adults** on recreational boats are not universally required by law to wear a life jacket at all times – but that legal gap does not reduce the risk. Most experienced skippers, charter operators, and sailing schools require life jackets at night, in deteriorating weather, when sailing single-handed, or during any man-overboard drill. A jacket in the locker saves nobody.
 
-On German **coastal shipping lanes** (SeeSchStrO) and on international waters (Collision Regulations, COLREGs), the skipper has overarching duties to conduct the passage safely, which includes maintaining a proper watch and having appropriate safety equipment ready to use.
+On German **coastal shipping lanes**, good seamanship requires the skipper to instruct the crew in the use of the rescue equipment before departure and to point out the benefit of wearing life jackets (official question See 78). Neither the SeeSchStrO nor the COLREGs contain an obligation to wear one.
 
 ## Life Jackets in the German Boat Licence Exam (SBF)
 
-Safety equipment is an explicit part of the ELWIS exam catalogue for the [SBF See](/en/sbf-coastal/) (coastal licence) and the [SBF Binnen](/en/sbf-inland/) (inland licence). Typical exam questions cover:
+Rescue equipment only plays a minor role in the official catalogue for the [SBF See](/en/sbf-coastal/) (coastal licence) and the [SBF Binnen](/en/sbf-inland/) (inland licence). **None** of the 513 questions asks about buoyancy classes, CE marks or children's life jackets. What is examined above all:
 
-- Which buoyancy class is required or recommended for sea passages?
-- What is the functional difference between a 50N buoyancy aid and a 150N life jacket?
-- Under what circumstances must children on board wear a life jacket?
-- What must be regularly inspected on an inflatable life jacket?
-- What does the CE mark on a life jacket certify?
+- **Servicing:** Inflatable rescue equipment must be serviced as specified by the manufacturer, at least every 2 years (basic question 67).
+- **Instruction:** Before departure, the skipper instructs crew and guests in the use of the rescue equipment and points out that life jackets worn at all times increase the chances of survival (See 78).
 
-The key answer for the exam: For sea passages, the **150N class** according to EN ISO 12402 is the established standard. It must carry a CE mark and must be capable of turning an unconscious person face-up. A 50N buoyancy aid does not meet this standard and is not an adequate substitute on open water. You can practise matching questions with answers and explanations using the [SBF Coastal exam questions on seamanship and safety](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/) and the [safety questions for the SBF Inland](/en/sbf-inland-exam-questions/weather-environment-safety/).
+For practice on board, the rule of thumb remains: at sea, the **150N class** according to EN ISO 12402 is the established standard, and a 50N buoyancy aid is no substitute there. You can practise matching questions with answers and explanations using the [SBF Coastal exam questions on seamanship and safety](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/) and the [safety questions for the SBF Inland](/en/sbf-inland-exam-questions/weather-environment-safety/).
 
 If you are preparing for the SBF exam and want to avoid the most common mistakes candidates make, take a look at our article on the [most common SBF exam errors](/en/blog/most-common-sbf-mistakes/).
 
@@ -136,7 +133,7 @@ Regardless of type or class:
 
 - **Foam jackets:** Inspect regularly for tears, damaged foam inserts, and deteriorating buckles or stitching.
 - **Straps and buckles:** Check webbing and buckles for function and wear, especially the harness connection points if the jacket has an integrated harness.
-- **Inflatable jackets:** Service at least annually – verify cartridge weight and expiry date, test the firing mechanism, inflate the bladder manually and leave it overnight to check for leaks.
+- **Inflatable jackets:** Have them serviced as specified by the manufacturer, at the latest every 2 years, and check them yourself annually – verify cartridge weight and expiry date, test the firing mechanism, inflate the bladder manually and leave it overnight to check for leaks.
 - **After saltwater exposure:** Rinse with fresh water and allow to dry fully before storing. Salt crystals inside a hydrostatic trigger can prevent it from firing.
 - **Damaged or expired jacket:** Do not use. Replace the cartridge or the jacket itself before the next trip. A life jacket is not the place to cut corners.
 
@@ -146,7 +143,7 @@ The four classes of EN ISO 12402 – 50N, 100N, 150N, and 275N – are clearly g
 
 Equally important: wear the jacket, and if it is inflatable, service it regularly.
 
-If you are working towards the German [Sportbootführerschein](/en/sbf-exam/) (SBF), the **Boatpass app** covers all questions from the official ELWIS exam catalogue – including safety equipment, skipper responsibilities, and emergency procedures – in a full exam simulator.
+If you are working towards the German [Sportbootführerschein](/en/sbf-exam/) (SBF), the **BoatPass app** covers all questions from the official ELWIS exam catalogue – including safety equipment, skipper responsibilities, and emergency procedures – in a full exam simulator.
 
 ## Sources
 

@@ -2,17 +2,20 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
+import PageStage from '../components/page/PageStage.astro';
 import PageFacts from '../components/page/PageFacts.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
+import { practiceUrl } from '../data/catalog';
 import CatalogHubTopics from '../components/catalog/CatalogHubTopics.astro';
 import Icon from '../components/Icon.astro';
 import type { IconName } from '../icons';
+import PageFaq from '../components/page/PageFaq.astro';
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "SBF Binnen", "item": "https://boatpass.de/sbf-binnen/" },
     { "@type": "ListItem", "position": 3, "name": "Prüfungsfragen", "item": "https://boatpass.de/sbf-binnen-pruefungsfragen/" },
   ],
@@ -26,7 +29,7 @@ const faqs = [
   },
   {
     q: 'Wo finde ich die offiziellen SBF-Binnen-Prüfungsfragen?',
-    a: 'Der vollständige Fragenkatalog wird von ELWIS (Elektronisches Wasserstraßen-Informations-System) kostenlos herausgegeben. In der Boatpass-App lernst du genau diese Fragen strukturiert nach Kategorien – inklusive Prüfungssimulation und Fehlertraining.',
+    a: 'Der vollständige Fragenkatalog wird vom Bundesverkehrsministerium bekannt gemacht und über ELWIS (Elektronisches Wasserstraßen-Informations-System) kostenlos veröffentlicht. In der BoatPass-App lernst du genau diese Fragen strukturiert nach Kategorien – inklusive Prüfungssimulation und Fehlertraining.',
   },
   {
     q: 'Sind die Fragen in der App identisch mit der echten Prüfung?',
@@ -64,10 +67,14 @@ const faqSchema = {
     lang="de"
     eyebrow="SBF Binnen Prüfungsfragen"
     lede="Alle 300 amtlichen ELWIS-Fragen, nach Themen sortiert und mit richtiger Antwort. Lern mit echter Prüfungssimulation und gezieltem Fehlertraining – und geh sicher in die SBF-Binnen-Theorieprüfung."
-    ctaLabel="Kostenlos Fragen üben"
-    cta
+    stageFrom="desktop"
   >
-    SBF Binnen Fragen –<br />offiziellen Katalog üben
+    SBF Binnen Fragen<br />mit Lösung üben
+    <Fragment slot="actions">
+      <a class="h-btn h-btn--plain" href="#themen">Fragen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a class="h-btn2" href={practiceUrl('binnen', 'de')}>Fragebogen starten</a>
+    </Fragment>
+    <PageStage slot="media" lang="de" photo="binnen" screen="binnen" eager={false} />
   </PageHead>
 
   <PageLayout>
@@ -84,12 +91,15 @@ const faqSchema = {
       ]}
     />
 
+    <!-- Üben zuerst: alle Themen und der Fragebogen direkt unter dem Kopf -->
+    <CatalogHubTopics lang="de" catalog="binnen" />
+
     <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
     <section class="pg-section">
       <div class="pg-answer">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
-          Der amtliche SBF-Binnen-Fragenkatalog umfasst 253 Fragen (72 Basis- + 181 spezifische Binnenfragen), unter Segel kommen 47 Segelfragen hinzu. In der Theorieprüfung werden daraus 30 Fragen gezogen (7 Basis + 23 spezifische), die in 45 Minuten zu lösen sind. Bestanden hat, wer mindestens 5 von 7 Basisfragen und 18 von 23 spezifischen Fragen richtig beantwortet. Boatpass trainiert exakt diesen ELWIS-Katalog mit Prüfungssimulation und Fehlertraining.
+          Der amtliche SBF-Binnen-Fragenkatalog umfasst 253 Fragen (72 Basis- + 181 spezifische Binnenfragen), unter Segel kommen 47 Segelfragen hinzu. In der Theorieprüfung werden daraus <strong>30 Fragen</strong> gezogen (7 Basis + 23 spezifische), die <strong>in 45 Minuten</strong> zu lösen sind. Bestanden hat, wer mindestens <strong>5 von 7 Basisfragen</strong> und <strong>18 von 23 spezifischen Fragen</strong> richtig beantwortet. BoatPass trainiert exakt diesen ELWIS-Katalog mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
     </section>
@@ -98,18 +108,16 @@ const faqSchema = {
     <section class="pg-section">
       <h2 class="pg-h2">Der offizielle SBF-Binnen-Fragenkatalog</h2>
       <p class="pg-p">
-        Die <strong>Prüfungsfragen für den SBF Binnen</strong> stammen aus dem amtlichen Fragen- und Antwortenkatalog, den das <strong>Bundesministerium für Digitales und Verkehr (BMDV)</strong> im Verkehrsblatt bekannt gemacht hat und der über <strong>ELWIS</strong> kostenlos veröffentlicht wird. Für den Geltungsbereich <strong>unter Motor</strong> umfasst er <strong>72 Basisfragen und 181 spezifische Binnenfragen</strong> (zusammen 253 Fragen). Wer zusätzlich <strong>unter Segel</strong> fahren möchte, lernt 47 weitere Segelfragen.
+        Die <strong>Prüfungsfragen für den SBF Binnen</strong> stammen aus dem amtlichen Fragen- und Antwortenkatalog, den das <strong>Bundesverkehrsministerium</strong> im Verkehrsblatt bekannt gemacht hat und der über <strong>ELWIS</strong> kostenlos veröffentlicht wird. Für den Geltungsbereich <strong>unter Motor</strong> umfasst er <strong>72 Basisfragen und 181 spezifische Binnenfragen</strong> (zusammen 253 Fragen). Wer zusätzlich <strong>unter Segel</strong> fahren möchte, lernt 47 weitere Segelfragen.
       </p>
       <p class="pg-p">
         In der echten Theorieprüfung wird daraus ein Bogen mit <strong>30 Fragen</strong> zusammengestellt – 7 Basisfragen und 23 spezifische Fragen. Wer den Katalog systematisch durcharbeitet, kennt am Prüfungstag jede mögliche Frage.
       </p>
       <p class="pg-note pg-note--sm pg-note--after">
-        Quelle: amtlicher Fragenkatalog des BMDV, gültig seit 01.08.2023, kostenlos veröffentlicht über <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
+        Quelle: amtlicher Fragenkatalog des Bundesverkehrsministeriums, gültig seit 01.08.2023, kostenlos veröffentlicht über <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
       </p>
     </section>
 
-    <!-- Alle Fragen nach Themen (Prüfungsfragen-Hubs) -->
-    <CatalogHubTopics lang="de" catalog="binnen" />
 
     <!-- Aufbau der Prüfung -->
     <section class="pg-section">
@@ -160,14 +168,7 @@ const faqSchema = {
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Häufige Fragen zum Fragenkatalog</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
 

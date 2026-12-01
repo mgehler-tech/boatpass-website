@@ -3,7 +3,7 @@ title: "Promillegrenze auf dem Boot – was Sportbootführer wissen müssen"
 seoTitle: "Promillegrenze auf dem Boot: Grenzwerte"
 description: "Gilt auf dem Boot die 0,5-Promille-Grenze wie beim Auto? Was BinSchStrO und StGB sagen – Fahruntüchtigkeit, Konsequenzen und Regeln für den SBF."
 date: 2026-06-25
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -31,6 +31,15 @@ Im Straßenverkehr ist die Sache klar geregelt: Das **Straßenverkehrsgesetz (St
 Das StVG selbst gilt für Sportboote nicht. Trotzdem gibt es auch auf dem Wasser eine feste Zahl: Die **Binnenschifffahrtsstraßen-Ordnung (BinSchStrO)** verbietet in § 1.02 dem Schiffsführer das Führen eines Fahrzeugs, wenn er **0,5 Promille oder mehr Alkohol im Blut** (beziehungsweise 0,25 mg/l oder mehr in der Atemluft) hat. Für Fahrzeuge auf den Seeschifffahrtsstraßen der Küste gilt nach § 3 der **Seeschifffahrtsstraßen-Ordnung (SeeSchStrO)** dieselbe Zahl. Auf internationalen Gewässern (offene Ostsee, Nordsee außerhalb der Seeschifffahrtsstraßen) gilt das **Kollisionsverhütungsreglement (KVR)**, das zwar keinen eigenen Zahlenwert nennt, aber das Gebot enthält, das Schiff jederzeit sicher zu führen.
 
 Wer die 0,5-Promille-Grenze auf Bundeswasserstraßen oder Seeschifffahrtsstraßen überschreitet, begeht zunächst eine **Ordnungswidrigkeit**, ähnlich wie beim Auto – nur eben nach einem eigenen Regelwerk mit eigenem Bußgeldrahmen statt nach dem StVG. Ab **1,1 Promille** wird daraus unabhängig von der Ordnungswidrigkeit eine Straftat (siehe unten).
+
+<figure class="ar-limit">
+<ol>
+<li style="--at:27%"><strong>ab 0,3 ‰</strong><span>strafbar, wenn Ausfallerscheinungen oder eine unsichere Fahrweise dazukommen</span></li>
+<li style="--at:45%"><strong>ab 0,5 ‰</strong><span>Ordnungswidrigkeit mit Bußgeld, auch ohne Auffälligkeiten</span></li>
+<li class="is-max" style="--at:100%"><strong>ab 1,1 ‰</strong><span>absolute Fahruntüchtigkeit, immer eine Straftat</span></li>
+</ol>
+<figcaption>Die drei Schwellen für Schiffsführer auf deutschen Gewässern</figcaption>
+</figure>
 
 ## Was das Bußgeld kostet
 
@@ -95,7 +104,7 @@ Die sichere Lösung auf Gruppenausflügen: wie beim Auto einen "Designated Drive
 
 ## Drogen und Medikamente – auch auf dem Wasser ein Thema
 
-Alkohol ist nicht das einzige Mittel, das Schiffsführer einschränkt. **Illegale Drogen** werden im Rahmen von § 316 und § 315a StGB genauso behandelt wie Alkohol – und für bestimmte Substanzen kann schon der bloße Nachweis im Blut zu Problemen führen, ohne dass ein Grenzwert-Schwellenwert nachgewiesen werden muss.
+Alkohol ist nicht das einzige Mittel, das Schiffsführer einschränkt. **Illegale Drogen** werden im Rahmen von § 316 und § 315a StGB genauso behandelt wie Alkohol. Für **Cannabis** gilt auch auf dem Wasser ein fester Grenzwert: Ab **3,5 ng/ml THC im Blutserum** darfst du kein Boot führen (§ 1.02 Nr. 7 BinSchStrO, § 3 Abs. 4 SeeSchStrO). Wer diesen Wert erreicht, darf auch keinen Alkohol dazu trinken. Bei den übrigen in den Anlagen beider Verordnungen genannten Mitteln reicht der Nachweis im Blutserum.
 
 Auch **Medikamente** können die Fahrtüchtigkeit mindern. Wer starke Schmerzmittel, bestimmte Antihistaminika, Beruhigungs- oder Schlafmittel einnimmt, sollte den Beipackzettel genau lesen. Steht dort "Kein Fahren und Bedienen von Maschinen", gilt das auch für Sportboote. Im Zweifel hilft ein kurzes Gespräch mit dem Arzt oder Apotheker, der das Medikament kennt.
 
@@ -117,7 +126,7 @@ Auf dem Boot gilt ab 0,5 Promille (bzw. 0,25 mg/l Atemalkohol) eine Ordnungswidr
 
 Die einfachste und sicherste Regel bleibt: **Als Schiffsführer trinkst du keinen Alkohol.** Wer entspannen und trinken möchte, gibt das Steuer rechtzeitig an eine nüchterne Person ab.
 
-Wenn du dich auf die [SBF-Prüfung](/sbf-pruefung-ablauf/) vorbereitest, hilft dir die **Boatpass-App** mit allen Prüfungsfragen aus dem offiziellen ELWIS-Fragenkatalog – auch zu Schiffsführerpflichten, Fahrtüchtigkeit und Verhaltensregeln auf dem Wasser, im Prüfungsmodus trainierbar.
+Wenn du dich auf die [SBF-Prüfung](/sbf-pruefung-ablauf/) vorbereitest, hilft dir die **BoatPass-App** mit allen Prüfungsfragen aus dem offiziellen ELWIS-Fragenkatalog – auch zu Schiffsführerpflichten, Fahrtüchtigkeit und Verhaltensregeln auf dem Wasser, im Prüfungsmodus trainierbar.
 
 ## Quellen
 

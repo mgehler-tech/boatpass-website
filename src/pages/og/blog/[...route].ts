@@ -12,34 +12,20 @@ export const { getStaticPaths, GET } = await OGImageRoute({
     title: page.title,
     description:
       page.lang === 'de'
-        ? 'Sportbootführerschein einfach lernen – Boatpass'
-        : 'Learn your boating licence the easy way – Boatpass',
-    bgGradient: [
-      [26, 31, 54], // #1A1F36 dunkles Navy
-      [51, 102, 255], // #3366FF Brand-Blau
-    ],
-    border: {
-      color: [51, 102, 255],
-      width: 18,
-      side: 'inline-start',
-    },
-    padding: 70,
+        ? 'Sportbootführerschein einfach lernen – BoatPass'
+        : 'Learn your boating licence the easy way – BoatPass',
+    // Papierton, Tinte, Logo: dieselbe Sprache wie die Website. Verläufe schließt
+    // PRODUCT.md aus (Audit 3, Q2). Schrift: Archivo, schmal und fett, als feste
+    // Schnittdatei (CanvasKit kann keine variablen Breiten).
+    bgGradient: [[240, 244, 250]],
+    border: { color: [36, 73, 216], width: 14, side: 'block-end' },
+    padding: 72,
+    logo: { path: './src/assets/images/og-logo.png', size: [300] },
     font: {
-      title: {
-        color: [255, 255, 255],
-        size: 62,
-        weight: 'Bold',
-        lineHeight: 1.15,
-        families: ['Inter'],
-      },
-      description: {
-        color: [200, 214, 245],
-        size: 28,
-        weight: 'Medium',
-        families: ['Inter'],
-      },
+      title: { color: [11, 21, 48], size: 68, weight: 'Bold', lineHeight: 1.08, families: ['Archivo OG'] },
+      description: { color: [76, 86, 107], size: 30, weight: 'Medium', lineHeight: 1.4, families: ['Inter'] },
     },
-    fonts: ['./src/assets/fonts/Inter.ttf'],
+    fonts: ['./src/assets/fonts/archivo-og.ttf', './src/assets/fonts/Inter.ttf'],
     format: 'PNG',
   }),
 });

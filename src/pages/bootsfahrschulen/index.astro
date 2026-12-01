@@ -4,13 +4,15 @@ import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import Icon from '../../components/Icon.astro';
+import CityLists from '../../components/CityLists.astro';
 import { cities } from '../../data/boat-schools';
+import PageFaq from '../../components/page/PageFaq.astro';
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "Bootsfahrschulen", "item": "https://boatpass.de/bootsfahrschulen/" },
   ],
 };
@@ -22,7 +24,7 @@ const faqs = [
   },
   {
     q: 'Was kostet eine Bootsfahrschule?',
-    a: 'Ein Komplettkurs (Theorie + Praxis) kostet je nach Stadt und Umfang zwischen 400 und 800 Euro pro Schein. Die amtlichen Prüfungsgebühren kommen mit ca. 130 Euro (Binnen) bzw. 148 Euro (See) hinzu. Wer die Theorie selbst lernt, spart den größten Posten.',
+    a: 'Mit Komplettkurs (Theorie + Praxis) und Prüfungsgebühr rechne je nach Stadt und Umfang mit rund 500 bis 650 Euro pro Schein. Davon entfallen ca. 130 Euro (Binnen) bzw. 148 Euro (See) auf die amtlichen Gebühren. Wer die Theorie selbst lernt, spart den größten Posten.',
   },
   {
     q: 'Was ist der Unterschied zwischen Bootsfahrschule und BoatPass?',
@@ -30,7 +32,7 @@ const faqs = [
   },
   {
     q: 'Wie finde ich eine gute Bootsfahrschule in meiner Stadt?',
-    a: 'Achte auf Bewertungen, Erfahrung und ob die Schule vom DMYV oder DSV anerkannt ist. Vergleiche Preise und frage nach, ob Praxisstunden auf dem Gewässer stattfinden, das du später befahren möchtest. Unsere Stadtseiten verlinken direkt auf Google Maps, um Fahrschulen in deiner Nähe zu finden.',
+    a: 'Achte auf Bewertungen, Erfahrung und ob die Schule vom DMYV oder DSV anerkannt ist. Vergleiche Preise und frage nach, ob Praxisstunden auf dem Gewässer stattfinden, das du später befahren möchtest. Die Stadtseiten verlinken direkt auf Google Maps, um Fahrschulen in deiner Nähe zu finden.',
   },
 ];
 
@@ -67,6 +69,17 @@ const faqSchema = {
 
   <PageLayout variant="wide">
 
+    <!-- Städte-Grid -->
+    <section class="pg-section">
+      <h2 class="pg-h2">
+        {cities.length} Städte, nach Revier sortiert
+      </h2>
+      <p class="pg-p">
+        Wähle deine Stadt und erfahre alles über Gewässer, Prüfungsorte und Bootsfahrschulen vor Ort.
+      </p>
+      <CityLists lang="de" />
+    </section>
+
     <!-- Info-Box -->
     <div class="pg-answer pg-answer--icon">
       <span class="pg-row-icon"><Icon name="lightbulb" size={20} strokeWidth={1.75} /></span>
@@ -75,45 +88,15 @@ const faqSchema = {
         <p class="pg-card-text">
           <strong>BoatPass</strong> = Theorie lernen (offizieller ELWIS-Fragenkatalog, Prüfungssimulation, Fehlertraining).
           <strong>Bootsfahrschule</strong> = Praxisausbildung auf dem Wasser + Prüfungsanmeldung.
-          Beides zusammen ist der schnellste Weg zum Sportbootführerschein.
+          Beides zusammen bringt dich zum Sportbootführerschein.
         </p>
       </div>
     </div>
 
-    <!-- Städte-Grid -->
-    <section class="pg-section">
-      <h2 class="pg-h2">
-        Bootsfahrschulen nach Stadt
-      </h2>
-      <p class="pg-p">
-        Wähle deine Stadt und erfahre alles über Gewässer, Prüfungsorte und Bootsfahrschulen vor Ort.
-      </p>
-      <div class="city-grid">
-        {cities.map(city => (
-          <a href={`/bootsfahrschulen/${city.slug}/`} class="city-card">
-            <div class="city-icon">
-              <Icon name="mapPin" size={26} strokeWidth={1.75} />
-            </div>
-            <div class="city-name">{city.name}</div>
-            <span class="pg-pill">{city.state}</span>
-            <div class="city-waterways">{city.waterways.de}</div>
-            <div class="city-link">Mehr erfahren<Icon name="chevronRight" size={16} strokeWidth={2.25} /></div>
-          </a>
-        ))}
-      </div>
-    </section>
-
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Häufige Fragen zur Bootsfahrschule</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Weiterführende Artikel -->

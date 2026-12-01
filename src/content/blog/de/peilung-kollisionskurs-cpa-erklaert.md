@@ -3,7 +3,7 @@ title: "Peilung und Kollisionskurs erkennen – CPA einfach erklärt"
 seoTitle: "Peilung, Kollisionskurs und CPA erklärt"
 description: "Wie erkennst du auf dem Wasser rechtzeitig eine Kollisionsgefahr? Peilung, gleichbleibende Peilung und CPA einfach erklärt – mit Praxistipps ohne Radar."
 date: 2026-08-08
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 9
 lang: de
@@ -38,7 +38,7 @@ Auf dem Wasser gibt es keine Ampeln, keine Fahrspuren und oft auch keinen Funkko
 
 Eine **Peilung** ist die Richtung zu einem Objekt, angegeben als Winkel. Auf dem Wasser peilst du zum Beispiel ein Leuchtfeuer, eine Landmarke oder ein anderes Fahrzeug. Dabei unterscheidet man zwei Arten:
 
-- **Rechtweisende Peilung:** der Winkel zum Objekt, gemessen vom geografischen Norden aus (0° bis 360°). Sie ist unabhängig vom eigenen Kurs. Mit dem Handpeilkompass misst du zunächst eine Kompasspeilung (bezogen auf den magnetischen Norden); um daraus die rechtweisende Peilung zu erhalten, korrigierst du sie um die Missweisung, wie in [Kompass, Missweisung und Deviation erklärt](/blog/kompass-missweisung-deviation-erklaert/) beschrieben.
+- **Rechtweisende Peilung:** der Winkel zum Objekt, gemessen vom geografischen Norden aus (0° bis 360°). Sie ist unabhängig vom eigenen Kurs. Mit dem Handpeilkompass misst du zunächst eine Kompasspeilung (bezogen auf Kompassnord); um daraus die rechtweisende Peilung zu erhalten, korrigierst du sie um Ablenkung und Missweisung, wie in [Kompass, Missweisung und Deviation erklärt](/blog/kompass-missweisung-deviation-erklaert/) beschrieben.
 - **Seitenpeilung (relative Peilung):** der Winkel zum Objekt, gemessen von der eigenen Bugrichtung aus. Sie ändert sich, sobald du deinen eigenen Kurs änderst, auch wenn sich am tatsächlichen Kollisionsrisiko nichts geändert hat.
 
 Für die Frage „droht eine Kollision?" reicht in der Praxis oft schon die einfache Beobachtung, wie sich die Position des anderen Fahrzeugs relativ zu deinem eigenen Boot verschiebt.
@@ -61,7 +61,7 @@ Wähle einen festen Punkt an deinem eigenen Boot, etwa eine Reling, einen Want o
 
 ### Peilung mit dem Handpeilkompass
 
-Mit dem Handpeilkompass nimmst du den Winkel zum anderen Fahrzeug als Kompasspeilung. Für die reine Beurteilung der Kollisionsgefahr musst du diesen Wert nicht extra um die Missweisung korrigieren, denn es zählt nur, ob sich der abgelesene Winkel über die Zeit ändert. Wiederhole die Peilung nach ein bis zwei Minuten. Bleibt der abgelesene Wert nahezu gleich, während sich der Abstand verringert, besteht Kollisionsgefahr.
+Mit dem Handpeilkompass nimmst du den Winkel zum anderen Fahrzeug als Kompasspeilung. Für die reine Beurteilung der Kollisionsgefahr musst du diesen Wert nicht extra um Ablenkung und Missweisung korrigieren, denn es zählt nur, ob sich der abgelesene Winkel über die Zeit ändert. Wiederhole die Peilung nach ein bis zwei Minuten. Bleibt der abgelesene Wert nahezu gleich, während sich der Abstand verringert, besteht Kollisionsgefahr.
 
 ### Mehrfach peilen, nicht nur einmal
 
@@ -108,7 +108,7 @@ Sobald du eine gleichbleibende Peilung feststellst, ist Handeln gefragt, nicht A
 
 ## Fazit
 
-Eine gleichbleibende Peilung bei abnehmendem Abstand ist eines der zuverlässigsten Warnzeichen für Kollisionsgefahr auf dem Wasser, ganz ohne Elektronik. Wer regelmäßig peilt, sei es mit einem festen Bezugspunkt am eigenen Boot oder mit dem Handpeilkompass, erkennt kritische Situationen frühzeitig und kann rechtzeitig und eindeutig reagieren. CPA und TCPA sind dabei nur die technische, radargestützte Variante desselben Grundprinzips. In der Boatpass-App kannst du die Fragen rund um Kollisionsverhütung und Ausweichregeln gezielt mit dem offiziellen ELWIS-Fragenkatalog üben.
+Eine gleichbleibende Peilung bei abnehmendem Abstand ist eines der zuverlässigsten Warnzeichen für Kollisionsgefahr auf dem Wasser, ganz ohne Elektronik. Wer regelmäßig peilt, sei es mit einem festen Bezugspunkt am eigenen Boot oder mit dem Handpeilkompass, erkennt kritische Situationen frühzeitig und kann rechtzeitig und eindeutig reagieren. CPA und TCPA sind dabei nur die technische, radargestützte Variante desselben Grundprinzips. In der BoatPass-App kannst du die Fragen rund um Kollisionsverhütung und Ausweichregeln gezielt mit dem offiziellen ELWIS-Fragenkatalog üben.
 
 ## Quellen
 

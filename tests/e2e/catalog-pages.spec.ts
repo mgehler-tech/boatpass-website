@@ -39,16 +39,20 @@ test.describe('Themenseiten', () => {
     await expect(card.locator('.cq-a.is-correct')).toHaveCount(1);
     await expect(card.locator('.cq-tag')).toHaveText('Richtig');
     await expect(card.locator('.cq-figs img')).toHaveCount(1);
-    await expect(card.locator('.cq-figs img')).toHaveAttribute('alt', 'SBF Binnen Prüfungsfrage 120 – Abbildung');
-    // Erklärung: nur ein Satz; der verschwommene Rest sind Platzhalter ohne Text.
-    await expect(card.locator('.cq-x-label')).toHaveText('Erklärung von Boatpass');
+    await expect(card.locator('.cq-figs img')).toHaveAttribute('alt', 'Nachtbild: zwei weiße Lichter übereinander, darunter links ein grünes und rechts ein rotes Licht');
+    // Erklärung: nur ein Satz; der Rest steht in der App, darauf weist ein Textlink hin (F3).
+    await expect(card.locator('.cq-x-label')).toHaveText('Erklärung von BoatPass');
     expect((await card.locator('.cq-x-text').innerText()).length).toBeLessThanOrEqual(202);
-    await expect(card.locator('.cq-blur')).toHaveText('');
-    await expect(card.locator('.cq-blur')).toHaveAttribute('aria-hidden', 'true');
-    await expect(card.locator('.cq-unlock')).toHaveAttribute('href', '/app/');
-    await expect(card.locator('.cq-unlock')).toContainText('Merkhilfe in der App');
+    await expect(page.locator('.cq-blur')).toHaveCount(0);
+    // Kein App-Link unter jeder Frage; die Karte alle paar Fragen reicht (Audit 2, U13).
+    await expect(page.locator('.cq-unlock')).toHaveCount(0);
+    expect(await page.locator('.cq-app').count()).toBeGreaterThanOrEqual(1);
+    // Hauptweg ist der Selbsttest auf der Seite, der Store der zweite (F1).
+    await expect(page.locator('.pg-actions .h-btn')).toHaveText('Selbst testen');
+    await expect(page.locator('.pg-actions .h-btn')).toHaveAttribute('href', '#fragen');
+    await expect(page.locator('.pg-actions .h-btn2')).toHaveAttribute('href', '/app/');
     // Themennavigation: alle Themen, aktuelle Seite markiert, Basisfragen und Fragebogen verlinkt.
-    const nav = page.locator('.cq-topics').first();
+    const nav = page.locator('.pg-aside .cq-topics');
     await expect(nav.locator('a')).toHaveCount(TOPICS.binnen.length + 2);
     await expect(nav.locator('a[aria-current="page"]')).toContainText('Lichter & Sichtzeichen');
     await expect(nav.locator(`a[href="${CATALOGS.basis.hub.de}"]`)).toHaveCount(1);
@@ -62,8 +66,8 @@ test.describe('Themenseiten', () => {
     await expect(sources.locator('a[href*="elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html"]')).toHaveCount(1);
     await expect(sources).toContainText('gültig seit 01.08.2023');
     await expect(sources).toContainText('Antwort a immer die richtige');
-    await expect(sources).toContainText('teilweise von Boatpass nachgezeichnet');
-    await expect(sources).toContainText('© Boatpass');
+    await expect(sources).toContainText('teilweise von BoatPass nachgezeichnet');
+    await expect(sources).toContainText('© BoatPass');
     const schemas = await page.locator('script[type="application/ld+json"]').allTextContents();
     expect(schemas.some(s => s.includes('"BreadcrumbList"'))).toBe(true);
     expect(schemas.some(s => /"FAQPage"|"Quiz"/.test(s))).toBe(false);
@@ -85,17 +89,27 @@ test.describe('Themenseiten', () => {
     await page.goto(topicUrl('binnen', lichter, 'de'));
     const card = page.locator('#frage-120');
     await expect(card.locator('.cq-tag')).toBeVisible();
-    await page.locator('[data-cq-toggle]').click();
-    await expect(page.locator('[data-cq-toggle]')).toHaveAttribute('aria-pressed', 'true');
+    const test = page.locator('[data-cq-mode="test"]');
+    await test.click();
+    await expect(test).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.locator('[data-cq-mode="read"]')).toHaveAttribute('aria-pressed', 'false');
     await expect(card.locator('.cq-tag')).toBeHidden();
     await expect(card.locator('.cq-x')).toBeHidden();
-    await card.locator('.cq-a:not([data-correct])').first().click();
+    // Echte Knöpfe in einer echten Liste; der Fokus bleibt auf der Wahl (Audit 2, Z1; Audit 3, X1).
+    await expect(card.locator('.cq-answers > li > button.cq-pick')).toHaveCount(4);
+    const wrong = card.locator('.cq-a:not([data-correct]) .cq-pick').first();
+    await wrong.focus();
+    await page.keyboard.press('Enter');
+    await expect(wrong).toBeFocused();
+    await expect(wrong).toHaveAttribute('aria-disabled', 'true');
+    await expect(wrong).toContainText('Deine Antwort');
+    await expect(page.locator('[data-cq-progress-text]')).toContainText('0 richtig, 1 falsch');
     await expect(card.locator('.cq-a.is-chosen-wrong')).toHaveCount(1);
     await expect(card.locator('.cq-verdict')).toHaveText(/Leider falsch/);
-    await expect(card.locator('.cq-tag')).toBeVisible();
+    await expect(card.locator('.cq-tag', { hasText: 'Richtig' })).toBeVisible();
     await expect(card.locator('.cq-x')).toBeVisible();
     // Zurück in die Leseansicht: Reihenfolge wieder amtlich, A richtig.
-    await page.locator('[data-cq-toggle]').click();
+    await page.locator('[data-cq-mode="read"]').click();
     await expect(card.locator('.cq-a').first().locator('.cq-key')).toHaveText('A');
     await expect(card.locator('.cq-a.is-chosen-wrong')).toHaveCount(0);
   });
@@ -104,7 +118,6 @@ test.describe('Themenseiten', () => {
     await expectMigrated(page, topicUrl('see', seeLichter, 'en'), { h1: /Lights & shapes/, facts: 4 });
     const card = page.locator('#question-91');
     await expect(card.locator('.cq-tag')).toHaveText('Correct');
-    await expect(card.locator('.cq-unlock')).toHaveAttribute('href', '/en/app/');
     await expect(page.locator('#sources')).toContainText('unofficial translation');
     await expect(page.locator('link[rel="alternate"][hreflang="de"]')).toHaveAttribute('href', `https://boatpass.de${topicUrl('see', seeLichter, 'de')}`);
   });
@@ -129,7 +142,7 @@ test.describe('Übersichtsseiten', () => {
     ['binnen', 'de', '#themen'], ['see', 'de', '#themen'], ['binnen', 'en', '#topics'], ['see', 'en', '#topics'],
   ];
   for (const [catalog, lang, id] of hubs) {
-    test(`${catalog} ${lang}: Themenblock statt App-Kategorien, Herausgeber BMDV`, async ({ page }) => {
+    test(`${catalog} ${lang}: Themenblock statt App-Kategorien, Herausgeber Bundesverkehrsministerium`, async ({ page }) => {
       await page.goto(CATALOGS[catalog].hub[lang]);
       const block = page.locator(id);
       await expect(block.locator('a.cq-hub-row')).toHaveCount(TOPICS[catalog].length + 1);
@@ -139,7 +152,7 @@ test.describe('Übersichtsseiten', () => {
       }
       const main = await page.locator('main').innerText();
       expect(main).not.toMatch(/DSV|DMYV/);
-      expect(main).toContain('BMDV');
+      expect(main).toMatch(/Bundesverkehrsministerium|Federal Ministry of Transport/);
       await expect(page.getByRole('heading', { name: /Lernen nach Kategorie|Learn by category/ })).toHaveCount(0);
     });
   }
@@ -174,8 +187,13 @@ test.describe('Fragebogen', () => {
     await page.locator('[data-pt-setup] button[type="submit"]').click();
     await expect(page.locator('fieldset.pt-q')).toHaveCount(37);
     await expect(page.locator('.pt-part')).toHaveText(['Basisfragen', 'Spezifische Fragen Binnen', 'Ergänzungsbogen Segeln']);
-    page.on('dialog', d => d.accept());
+    // Offene Fragen: eigener Bogen mit Fragenübersicht statt Browser-Dialog (F5).
+    page.on('dialog', () => { throw new Error('kein Browser-Dialog erwartet'); });
     await page.locator('.pt-submit').click();
+    const dialog = page.locator('[data-pt-dialog]');
+    await expect(dialog).toBeVisible();
+    await expect(dialog.locator('[data-pt-map] button, [data-pt-map] a')).toHaveCount(37);
+    await dialog.locator('[data-pt-dialog-submit]').click();
     await expect(page.locator('[data-pt-verdict]')).toHaveText('Noch nicht bestanden');
     await expect(page.locator('[data-pt-result]')).toContainText('Ergänzungsbogen Segeln: 0 von 7 richtig (nötig: 5)');
     await expect(page.locator('.cq-more a')).toHaveCount(37);
@@ -220,10 +238,12 @@ test.describe('Fragebogen', () => {
     expect((await target.boundingBox())!.y).toBeGreaterThanOrEqual(stuck.y + stuck.height);
 
     // Abgeben in der Leiste nimmt denselben Weg wie unten: Rückfrage bei offenen Fragen.
-    let message = '';
-    page.once('dialog', d => { message = d.message(); void d.dismiss(); });
+    const dialog = page.locator('[data-pt-dialog]');
     await handIn.click();
-    await expect.poll(() => message).toBe('Noch 28 Fragen offen. Trotzdem abgeben?');
+    await expect(dialog).toBeVisible();
+    await expect(dialog).toContainText('Noch 28 Fragen offen');
+    await dialog.locator('[data-pt-dialog-close]').first().click();
+    await expect(dialog).toBeHidden();
     await expect(page.locator('[data-pt-result]')).toBeHidden();
 
     // Alles beantwortet: Sprung-Knopf verschwindet, Abgeben bleibt und wertet aus.

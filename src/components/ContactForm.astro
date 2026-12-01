@@ -1,0 +1,107 @@
+---
+// Kontaktformular für /kontakt/ und /en/contact/: Felder links, rechts die
+// Person, bei der die Nachricht ankommt. Versand über Formspree, ohne
+// Neuladen der Seite.
+interface Props { lang: 'de' | 'en' }
+const { lang } = Astro.props;
+const t = lang === 'de'
+  ? {
+      id: 'kontakt-form', name: 'Dein Name', email: 'E-Mail-Adresse', message: 'Deine Nachricht',
+      send: 'Nachricht senden', sending: 'Wird gesendet…',
+      note: 'Antwort meist innerhalb weniger Stunden. Deine Daten nutze ich nur für die Antwort.',
+      ok: 'Danke, deine Nachricht ist da. Ich antworte meist innerhalb weniger Stunden.',
+      fail: 'Das Senden hat nicht geklappt. Bitte versuch es noch einmal.',
+      network: 'Keine Verbindung. Bitte prüfe dein Netz und versuch es noch einmal.',
+      mail: 'Lieber per E-Mail:',
+      role: 'Gründer und Entwickler von BoatPass',
+    }
+  : {
+      id: 'contact-form', name: 'Your name', email: 'Email address', message: 'Your message',
+      send: 'Send message', sending: 'Sending…',
+      note: 'I usually reply within a few hours. I use your details only to answer you.',
+      ok: 'Thanks, your message has arrived. I usually reply within a few hours.',
+      fail: 'Your message could not be sent. Please try again.',
+      network: 'No connection. Please check your network and try again.',
+      mail: 'Prefer email:',
+      role: 'Founder and developer of BoatPass',
+    };
+---
+
+<div class="pg-contact">
+  <div>
+    <!-- Ohne JavaScript schickt der Browser das Formular direkt an Formspree. -->
+    <form id={t.id} class="pg-form" action="https://formspree.io/f/xgoqqywe" method="post" data-contact data-send={t.send} data-sending={t.sending} data-fail={t.fail} data-network={t.network} data-ok={t.ok}>
+      <p class="pg-field">
+        <label for="name">{t.name}</label>
+        <input type="text" id="name" name="name" autocomplete="name" required />
+      </p>
+      <p class="pg-field">
+        <label for="email">{t.email}</label>
+        <input type="email" id="email" name="email" autocomplete="email" required />
+      </p>
+      <p class="pg-field">
+        <label for="message">{t.message}</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+      </p>
+      <div class="pg-form-foot">
+        <button type="submit" id="submit-btn" class="h-btn h-btn--plain">{t.send}</button>
+        <p class="pg-note">{t.note}</p>
+        <p class="pg-note">{t.mail} <a class="pg-inline-link" href="mailto:support@boatpass.de">support@boatpass.de</a></p>
+      </div>
+    </form>
+    <!-- Meldungen stehen am Knopf, werden per Skript geschrieben und bekommen den Fokus. -->
+    <div id="success-msg" role="status" tabindex="-1" class="pg-notice pg-notice--ok" hidden></div>
+    <div id="error-msg" role="alert" tabindex="-1" class="pg-notice pg-notice--error" hidden></div>
+  </div>
+  <figure class="pg-person">
+    <picture>
+      <source media="(min-width: 1024px)" srcset="/kontakt-marius-760.webp" />
+      <img src="/kontakt-marius-240.webp" alt="" width="240" height="240" loading="eager" decoding="async" />
+    </picture>
+    <figcaption><strong>Marius Gehler</strong>{t.role}</figcaption>
+  </figure>
+</div>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-contact]');
+  const btn = document.getElementById('submit-btn') as HTMLButtonElement | null;
+  const ok = document.getElementById('success-msg');
+  const error = document.getElementById('error-msg');
+  // Meldung schreiben, zeigen, in den Blick holen und fokussieren: So sieht sie
+  // auch, wer am Handy weit unten gesendet hat, und Screenreader lesen sie vor.
+  const show = (el: HTMLElement, msg: string) => {
+    el.textContent = msg;
+    el.hidden = false;
+    el.focus({ preventScroll: true });
+    el.scrollIntoView({ block: 'center' });
+  };
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!btn || !ok || !error || btn.getAttribute('aria-disabled') === 'true') return;
+    const text = form.dataset;
+    const busy = (on: boolean) => {
+      btn.setAttribute('aria-disabled', String(on));
+      btn.textContent = (on ? text.sending : text.send) ?? '';
+    };
+    busy(true);
+    error.hidden = true;
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { Accept: 'application/json' },
+      });
+      busy(false);
+      if (res.ok) {
+        form.hidden = true;
+        window.plausible?.('contact_sent');
+        show(ok, text.ok ?? '');
+      } else {
+        show(error, text.fail ?? '');
+      }
+    } catch {
+      busy(false);
+      show(error, text.network ?? '');
+    }
+  });
+</script>

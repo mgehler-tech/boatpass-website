@@ -4,13 +4,13 @@ import { storePrice, minPrice, formatPrice, bundleSaving, PRICES, ALL_PRODUCTS }
 // abweicht, zeigen PlatformPrice.astro bzw. die Preis-Hinweise den passenden Wert).
 export const de = {
   nav: {
-    blog: 'Blog',
+    blog: 'Alle Artikel',
     faq: 'FAQ',
     about: 'Über uns',
     contact: 'Kontakt',
     getApp: 'App laden',
     // Dritte Gruppe im Ratgeber-Menü (Blog, FAQ)
-    readGroup: 'Lesen & Fragen',
+    readGroup: 'Üben & Lesen',
     // aria-label des Sprachlinks im Header; beginnt mit dem sichtbaren Text
     // „EN", damit der zugängliche Name das Label enthält (WCAG 2.5.3).
     language: 'Sprache',
@@ -20,8 +20,8 @@ export const de = {
     // ein Intervall alle 2,5 s das letzte Wort ("SBF Binnen." / "SBF See." …),
     // wodurch weder "Sportbootführerschein" darin vorkam noch die Überschrift
     // für Screenreader stabil war. Die Rotation sitzt jetzt in `licenses`.
-    headline1: 'Der schnellste',
-    headline2: 'Weg zum',
+    headline1: 'Dein Weg zum',
+    headline2: '',
     // Enthält nach "Sportboot" ein weiches Trennzeichen (U+00AD, unsichtbar).
     // Das Wort ist rund 11 px breit je Schriftgrößen-Pixel und passt ab 1024 px
     // Viewport nicht mehr in die Textspalte. Ohne vorgegebene Trennstelle greift
@@ -31,7 +31,7 @@ export const de = {
     headlineAccent: 'Sportboot­führerschein.',
     licenses: ['SBF Binnen', 'SBF See', 'UBI', 'SRC', 'LRC'],
     subline: 'Lern mit dem offiziellen Fragenkatalog – 3 Lernmodi, sofortiges Feedback, Prüfungssimulation. Kostenlos starten, kein Account nötig.',
-    cta: 'Kostenlos laden',
+    cta: 'Kostenlos starten',
     ctaIos: 'Kostenlos im App Store',
     stat1Num: 'Offiziell',
     stat1Label: 'Lizenzen',
@@ -103,7 +103,7 @@ export const de = {
     chip1: 'Amtliche Fragen',
     chip2: 'Persönlicher Support',
     cta: 'Warum ich BoatPass gebaut habe',
-    imageAlt: 'Marius Gehler, Entwickler von Boatpass, am Ruder eines Segelboots',
+    imageAlt: 'Marius Gehler, Entwickler von BoatPass, am Ruder eines Segelboots',
   },
   pricing: {
     chip: 'Preise',
@@ -121,7 +121,7 @@ export const de = {
     freeFeatures: ['15 Lernfragen/Tag (alle Lizenzen)', 'Alle Lizenzen antestbar'],
     compareFreeSub: 'Ohne Account und ohne Zahlungsdaten',
     comparePaidLabel: 'Vollzugang',
-    comparePaidSub: 'Einmal zahlen · kein Abo',
+    comparePaidSub: 'Einmal zahlen, kein Abo',
     comparePaidBadge: 'Empfohlen',
     comparePaidPrice: `ab ${minPrice(ALL_PRODUCTS, 'de')} pro Lizenz`,
     comparePaidFeatures: ['Unbegrenzt lernen statt 15 Fragen am Tag', 'Unbegrenzte Prüfungssimulationen'],
@@ -135,7 +135,9 @@ export const de = {
     catalog1Note: 'Mit Vorkenntnissen lernst du weniger – die App passt sich an',
     catalog2Name: 'SBF See',
     catalog2Desc: 'Die Lizenz für Küsten- und Seegewässer',
-    catalog2Questions: '420',
+    // Amtlicher Katalog. Die 15 Navigationsaufgaben (135 Teilfragen) zählen extra.
+    catalog2Questions: '285',
+    catalog2Extra: '+ 15 Navigationsaufgaben',
     catalog2Themes: '7',
     catalog2Highlight: 'inkl. 15 Navigationsaufgaben à 9 Fragen',
     catalog2Note: 'Mit Vorkenntnissen (z.B. SBF Binnen) lernst du weniger',
@@ -159,7 +161,7 @@ export const de = {
     srcPrice: storePrice('src', 'android', 'de'),
     freeTrialNote: 'Im Tageslimit testbar',
     bundleLabel: 'Spar-Tipp',
-    bundleName: 'SBF-Bundle',
+    bundleName: 'Binnen + See',
     bundleDesc: 'SBF Binnen + SBF See – beide Lizenzen in einem Kauf',
     bundlePrice: storePrice('bundleSbf', 'android', 'de'),
     bundleSave: `Spare ${formatPrice(bundleSaving('bundleSbf', ['sbfBinnen', 'sbfSee'], 'android'), 'de')}`,
@@ -178,14 +180,14 @@ export const de = {
     cardFeatures: ['Amtlicher Fragenkatalog', 'Erklärung & Merkhilfe zu jeder Frage', 'Prüfungssimulation', 'Offline lernen'],
     bundleFeatures: ['Alles aus Binnen', 'Alles aus See', 'inkl. 15 Navigationsaufgaben', 'Offline lernen'],
     popular: 'Beliebt',
-    bundleInclusive: '720 Fragen aus beiden Katalogen',
+    bundleInclusive: '513 verschiedene Fragen aus beiden Katalogen + 15 Navigationsaufgaben',
     // Mobile-Redesign SBF: Tab-Switch (Binnen/See) + kompakte Einzelkarte + eigenes Bundle
     currentCatalog: 'Aktueller Katalog',
     priceNote: 'einmalig · kein Abo',
-    bundleTagline: 'Beide Fragenkataloge inkl. aller Lernfunktionen',
+    bundleTagline: 'Beide Fragenkataloge, gemeinsame Basisfragen zählen einmal',
     detailsLink: 'Details ansehen',
     bundleStrike: formatPrice((PRICES.sbfBinnen.android ?? 0) + (PRICES.sbfSee.android ?? 0), 'de'),
-    bundleChoose: 'Bundle wählen',
+    bundleChoose: 'Paket holen',
     catalogsLabel: 'Kataloge',
     bundleNote: 'Einmalkauf, kein Abo. Alle Lernfunktionen inklusive.',
     funkHeading: 'Funkscheine',
@@ -194,7 +196,7 @@ export const de = {
     noteTitle: 'Hinweis zu den Katalogdaten',
     sourceTitle: 'Offizielle Quelle',
     // Was in jedem Kauf steckt – einmal zentral statt in jeder Karte wiederholt
-    proofText: 'Amtlicher ELWIS-Katalog, Stand 2026 – bei jeder Katalog-Änderung aktualisieren wir automatisch.',
+    proofText: 'Amtlicher ELWIS-Katalog, Stand 2026 – bei jeder Katalog-Änderung kommt die neue Fassung automatisch.',
     proofCta: 'Alle Kataloge & Quellen ansehen',
     trustPay: 'Sicher bezahlen',
     trustPaySub: 'über Google Play',
@@ -205,12 +207,12 @@ export const de = {
   catalogSources: {
     chip: 'Amtliche Quellen',
     title: 'Womit du lernst, kannst du nachprüfen.',
-    intro: 'Für jede Lizenz steht hier der amtliche Fragenkatalog, seine gültige Fassung und der direkte Link zur Quelle bei ELWIS. Prüf es selbst nach.',
+    intro: 'Für jede Lizenz steht hier der amtliche Fragenkatalog, seine gültige Fassung und der direkte Link zur amtlichen Quelle. Prüf es selbst nach.',
     colLicense: 'Lizenz',
     colCatalog: 'Amtlicher Fragenkatalog',
     colStand: 'Amtliche Fassung',
     colSource: 'Offizielle Quelle',
-    sourceCta: 'Bei ELWIS ansehen',
+    sourceCta: 'Amtliche Quelle ansehen',
     singleTitle: 'Womit du hier lernst – die amtliche Quelle',
     binnenCat: 'Fragen- und Antwortenkatalog · Binnenschifffahrtsstraßen',
     binnenStand: 'gültig seit 01.08.2023',
@@ -222,8 +224,8 @@ export const de = {
     lrcStand: 'gültig seit 01.02.2024',
     ubiCat: 'Fragenkatalog UBI · UKW-Sprechfunk Binnen',
     ubiStand: 'gültig seit 01.10.2026',
-    validityNote: 'Das Datum zeigt, seit wann die jeweilige amtliche Fassung gilt – nicht das Alter der Fragen. Alle hier gelisteten Kataloge sind aktuell maßgeblich. Kommt eine neue Fassung heraus, bauen wir sie automatisch ein.',
-    issuerNote: 'Alle Kataloge werden im Auftrag des Bundesministeriums für Digitales und Verkehr (BMDV) bzw. der Wasserstraßen- und Schifffahrtsverwaltung des Bundes veröffentlicht: SBF-, SRC- und LRC-Kataloge über ELWIS, der UBI-Katalog über die Fachstelle ABVT der WSV. Rechtsverbindlich ist allein die Bekanntmachung im Verkehrsblatt.',
+    validityNote: 'Das Datum zeigt, seit wann die jeweilige amtliche Fassung gilt – nicht das Alter der Fragen. Alle hier gelisteten Kataloge sind aktuell maßgeblich. Kommt eine neue Fassung heraus, baue ich sie ohne Zusatzkosten ein.',
+    issuerNote: 'Alle Kataloge werden im Auftrag des Bundesverkehrsministeriums bzw. der Wasserstraßen- und Schifffahrtsverwaltung des Bundes veröffentlicht: SBF-, SRC- und LRC-Kataloge über ELWIS, der UBI-Katalog über die Fachstelle ABVT der WSV. Rechtsverbindlich ist allein die Bekanntmachung im Verkehrsblatt.',
     pageStandLabel: 'Stand dieser Übersicht',
     disclaimer: 'Maßgeblich ist immer die amtliche Veröffentlichung – die verlinkten amtlichen Seiten zeigen stets die aktuell gültige Fassung.',
   },
@@ -265,12 +267,12 @@ export const de = {
   ctaBanner: {
     title: 'Bereit für deine Prüfung?',
     subtitle: '15 Fragen am Tag über alle Lizenzen, ohne Account und ohne Zahlungsdaten.',
-    cta: 'Kostenlos laden',
+    cta: 'Kostenlos starten',
   },
   blogInlineCta: {
     title: 'Lieber am Handy lernen?',
     subtitle: 'Der amtliche Fragenkatalog mit Erklärung zu jeder Antwort, kostenlos zum Testen.',
-    cta: 'App ansehen',
+    cta: 'Kostenlos starten',
   },
   // Startseite (Art Direction „Logbuch & Instrumente"). Nur Texte, die es in
   // den übrigen Namespaces noch nicht gibt – Überschriften, Preise,
@@ -278,31 +280,30 @@ export const de = {
   // catalogSources, damit keine Zahl doppelt gepflegt wird.
   home: {
     newTab: '(öffnet in neuem Tab)',
-    heroData: 'Amtliche Fragenkataloge 2026',
+    heroData: 'Amtliche Fragenkataloge',
     // Faktenzeile unter dem Button, ein Satz statt vier Häkchen.
     heroNote: 'Ohne Account starten, 15 Fragen täglich gratis. Danach Einmalkauf statt Abo, für iPhone, iPad und Android.',
     ratingOutOf: 'von 5 Sternen',
     // Einzeilige Bewertung im Hero: „4,96 · 29 Bewertungen · iOS & Android".
     // Quelle immer nennen: Footer und Rezensionen zeigen beide Stores einzeln.
-    ratingCountLabel: 'Bewertungen · iOS & Android',
+    ratingCountLabel: 'Bewertungen, iOS und Android',
     heroQr: 'Aufs Handy per QR-Code',
     ratingSourcePlay: 'Bewertungen bei Google Play',
     ratingSourceIos: 'Bewertungen im App Store',
     // Haupt-CTA je Gerät (StoreCta): Android, iPhone/iPad, sonst hero.cta.
     ctaPlay: 'Kostenlos bei Google Play',
-    phoneAlt: 'Boatpass App – Startbildschirm mit Lizenz, Fortschritt, Streak und Lernmodi',
+    phoneAlt: 'BoatPass App – Startbildschirm mit Lizenz, Fortschritt, Streak und Lernmodi',
     // Schein-Wähler im Hero: Chips wechseln Prüfungsfrage, Foto und Faktenzeile.
     heroPickerLabel: 'Lizenz wählen',
     // Prüfungsfrage im Hero (HeroQuestion): je Schein eine echte Frage zum Antippen.
     heroQuestionSource: 'Amtliche Frage {n}',
-    heroFigureAlt: 'Abbildung zu Frage {n}',
     heroQuestionHint: 'Echte Prüfungsfrage. Tippe auf eine Antwort.',
-    heroQuestionCta: 'In der App weiterlernen',
+    heroQuestionCta: 'Kostenlos starten',
     heroQuestionMore: 'Weitere Fragen hier probieren',
     heroQuestionScroll: 'Frage mit Erklärung und Merkhilfe',
     heroQuestions: 'Fragen',
     // Kurz, damit die Faktenzeile einzeilig bleibt (Reihenfolge wie hero.licenses).
-    heroNotes: ['Motor und Segel', 'inkl. 15 Navigationsaufgaben', 'Binnenfunk mit ATIS', 'Seefunk mit DSC-Notruf', 'Satelliten- und Seenotfunk'],
+    heroNotes: ['Motor und Segel', '+ 15 Navigationsaufgaben', 'Binnenfunk mit ATIS', 'Seefunk mit DSC-Notruf', 'Satelliten- und Seenotfunk'],
     // Konkrete Funktionen je Etappe – alle auf den jeweiligen Screenshots sichtbar.
     journeyChips: [
       ['Plan für heute', 'Lernplan & Prüfungsreife', 'Nach Themen lernen'],
@@ -335,7 +336,7 @@ export const de = {
     reviewsAll: 'Alle Bewertungen bei Google Play',
     reviewsAllIos: 'Alle Bewertungen im App Store',
     reviewsListLabel: 'Bewertungen von Lernenden',
-    founderPortraitAlt: 'Marius Gehler, Gründer von Boatpass, am Steuerstand eines Motorboots im Hafen',
+    founderPortraitAlt: 'Marius Gehler, Gründer von BoatPass, am Steuerstand eines Motorboots im Hafen',
     founderInsetAlt: 'Marius Gehler am Ruder eines Segelboots auf dem Wasser',
     founderContact: 'Schreib mir',
     freePrice: '0 €',
@@ -360,7 +361,7 @@ export const de = {
     minRead: 'Min.',
     qrTitle: 'Mit dem Handy scannen',
     qrText: 'Führt dich auf iPhone und Android direkt in den passenden Store.',
-    qrAlt: 'QR-Code zur Boatpass-App für iPhone und Android',
+    qrAlt: 'QR-Code zur BoatPass-App für iPhone und Android',
   },
 } as const;
 

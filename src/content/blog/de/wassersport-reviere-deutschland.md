@@ -3,7 +3,7 @@ title: "Wassersport-Reviere in Deutschland – wo darfst du mit dem SBF fahren?"
 seoTitle: "Wassersport-Reviere in Deutschland"
 description: "Bodensee, Mecklenburgische Seenplatte, Ostsee oder Rhein: die beliebtesten Wassersport-Reviere Deutschlands und welchen SBF du dort brauchst."
 date: 2026-07-22
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Vorbereitung"]
 readingTime: 9
 lang: de
@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "boating-regions-in-germany"
 faq:
   - question: "Welchen Führerschein brauche ich für die Mecklenburgische Seenplatte?"
-    answer: "Für die Mecklenburgische Seenplatte reicht der SBF Binnen, da es sich ausschließlich um Binnenschifffahrtsstraßen handelt."
+    answer: "Für die Mecklenburgische Seenplatte reicht auf den Bundeswasserstraßen (Müritz-Elde-Wasserstraße, Obere Havel-Wasserstraße und die großen Seen dazwischen) der SBF Binnen. Auf kleineren Landesgewässern gilt Landesrecht."
   - question: "Welcher Schein gilt auf dem Bodensee?"
     answer: "Auf dem Bodensee gilt statt des SBF das Bodensee-Schifferpatent (BSP), das nach einer eigenen internationalen Vereinbarung zwischen Deutschland, Österreich und der Schweiz geregelt ist."
   - question: "Brauche ich für die Ostsee den SBF See oder den SBF Binnen?"
@@ -24,13 +24,13 @@ Deutschland bietet eine überraschend große Bandbreite an Wassersport-Revieren,
 
 ## SBF Binnen oder SBF See – die Grundunterscheidung
 
-Bevor es um einzelne Reviere geht, kurz zur Grundregel: Der **[SBF Binnen](/sbf-binnen/)** gilt auf Binnenschifffahrtsstraßen, also auf Flüssen, Kanälen und Seen im Landesinneren. Der **[SBF See](/sbf-see/)** gilt auf Seeschifffahrtsstraßen, also an der Küste von Nord- und Ostsee sowie auf den Unterläufen einzelner Flüsse, die noch zu den Seeschifffahrtsstraßen zählen. Wo genau die Grenze zwischen beiden verläuft, zum Beispiel auf der Elbe oder der Trave, erklärt unser Artikel [SBF-Gültigkeit: Welcher Schein gilt wo?](/blog/sbf-gueltigkeit-welcher-schein-wo/) im Detail. Wenn du dir bei deinem konkreten Vorhaben unsicher bist, hilft dir unser [Bootsführerschein-Finder](/tools/welcher-bootsfuehrerschein/) mit wenigen Fragen weiter.
+Bevor es um einzelne Reviere geht, kurz zur Grundregel: Der **[SBF Binnen](/sbf-binnen/)** gilt auf Binnenschifffahrtsstraßen, also auf den Flüssen, Kanälen und Seen, die Bundeswasserstraßen sind. Der **[SBF See](/sbf-see/)** gilt auf Seeschifffahrtsstraßen, also an der Küste von Nord- und Ostsee sowie auf den Unterläufen einzelner Flüsse, die noch zu den Seeschifffahrtsstraßen zählen. Wo genau die Grenze zwischen beiden verläuft, zum Beispiel auf der Elbe oder der Trave, erklärt unser Artikel [SBF-Gültigkeit: Welcher Schein gilt wo?](/blog/sbf-gueltigkeit-welcher-schein-wo/) im Detail. Wenn du dir bei deinem konkreten Vorhaben unsicher bist, hilft dir unser [Bootsführerschein-Finder](/tools/welcher-bootsfuehrerschein/) mit wenigen Fragen weiter.
 
 ## Beliebte Binnenreviere
 
 ### Mecklenburgische Seenplatte
 
-Die Mecklenburgische Seenplatte rund um die Müritz ist eines der beliebtesten Binnenreviere Deutschlands. Zahlreiche Seen sind über Kanäle miteinander verbunden, sodass sich hier mehrtägige Törns planen lassen, ohne dass man den engeren Radius eines einzelnen Sees verlässt. Für das Revier reicht der **SBF Binnen**, da es sich ausschließlich um Binnenschifffahrtsstraßen handelt. Wegen der vielen kleinen Buchten und der oft dichten Freizeitschifffahrt im Sommer eignet sich die Region auch gut, um erste eigene Erfahrung nach der Prüfung zu sammeln, etwa mit einem gecharterten Boot.
+Die Mecklenburgische Seenplatte rund um die Müritz ist eines der beliebtesten Binnenreviere Deutschlands. Zahlreiche Seen sind über Kanäle miteinander verbunden, sodass sich hier mehrtägige Törns planen lassen, ohne dass man den engeren Radius eines einzelnen Sees verlässt. Für das Revier reicht auf den Bundeswasserstraßen der **SBF Binnen**. Auf kleineren Seen, die Landesgewässer sind, gilt Landesrecht; dort sind Motorboote teils gar nicht erlaubt. Wegen der vielen kleinen Buchten und der oft dichten Freizeitschifffahrt im Sommer eignet sich die Region auch gut, um erste eigene Erfahrung nach der Prüfung zu sammeln, etwa mit einem gecharterten Boot.
 
 ### Berlin und Brandenburg
 
@@ -74,7 +74,7 @@ Neben der grundsätzlichen Unterscheidung zwischen SBF Binnen, SBF See und dem B
 
 ## Reviere ganz ohne Führerschein
 
-Nicht jedes Revier erfordert zwingend einen Sportbootführerschein. Bis 15 PS darfst du in Deutschland unter bestimmten Voraussetzungen führerscheinfrei fahren, allerdings gibt es dabei wichtige Ausnahmen und regionale Besonderheiten. Wer sich für ein kleineres, leistungsschwächeres Boot interessiert oder erst einmal ohne Prüfung Erfahrung sammeln möchte, findet die Details dazu in unserem Artikel [Boot fahren ohne Führerschein – die 15-PS-Regel](/blog/boot-fahren-ohne-fuehrerschein-15-ps/).
+Nicht jedes Revier erfordert zwingend einen Sportbootführerschein. Bis 15 PS (11,03 kW) mit Verbrennungsmotor oder 7,5 kW Dauerleistung mit Elektromotor darfst du in Deutschland unter bestimmten Voraussetzungen führerscheinfrei fahren, allerdings gibt es dabei wichtige Ausnahmen und regionale Besonderheiten. Wer sich für ein kleineres, leistungsschwächeres Boot interessiert oder erst einmal ohne Prüfung Erfahrung sammeln möchte, findet die Details dazu in unserem Artikel [Boot fahren ohne Führerschein – die 15-PS-Regel](/blog/boot-fahren-ohne-fuehrerschein-15-ps/).
 
 ## Welches Revier passt zu dir?
 
@@ -95,11 +95,11 @@ Die Saison für Wassersport ist in Deutschland grundsätzlich auf die wärmeren 
 
 ## Fazit
 
-Deutschland bietet vom ruhigen Seenrevier bis zur tidenbeeinflussten Küste ein breites Spektrum an Wassersportmöglichkeiten, für die je nach Lage der SBF Binnen, der SBF See oder, am Bodensee, das BSP erforderlich ist. Wer sich vorab mit den Besonderheiten des gewünschten Reviers vertraut macht, plant nicht nur rechtlich sicherer, sondern findet auch leichter das passende Revier für den eigenen Erfahrungsstand. Für die Prüfungsvorbereitung, egal ob SBF Binnen oder SBF See, hilft dir die Boatpass-App mit dem offiziellen ELWIS-Fragenkatalog und einem realistischen Prüfungsmodus, damit du für dein Wunschrevier bestens gerüstet bist.
+Deutschland bietet vom ruhigen Seenrevier bis zur tidenbeeinflussten Küste ein breites Spektrum an Wassersportmöglichkeiten, für die je nach Lage der SBF Binnen, der SBF See oder, am Bodensee, das BSP erforderlich ist. Wer sich vorab mit den Besonderheiten des gewünschten Reviers vertraut macht, plant nicht nur rechtlich sicherer, sondern findet auch leichter das passende Revier für den eigenen Erfahrungsstand. Für die Prüfungsvorbereitung, egal ob SBF Binnen oder SBF See, hilft dir die BoatPass-App mit dem offiziellen ELWIS-Fragenkatalog und einem realistischen Prüfungsmodus, damit du für dein Wunschrevier bestens gerüstet bist.
 
 ## Quellen
 
 - [Sportbootführerscheinverordnung (SpFV), § 3](https://www.gesetze-im-internet.de/spfv/__3.html) und [§ 4](https://www.gesetze-im-internet.de/spfv/__4.html) – Fahrerlaubnis für Binnen- bzw. Seeschifffahrtsstraßen
-- [SpFV, § 5](https://www.gesetze-im-internet.de/spfv/__5.html) – führerscheinfreie Grenze von 11,03 kW (15 PS) auf allen Binnen- und Seeschifffahrtsstraßen
+- [SpFV, § 5](https://www.gesetze-im-internet.de/spfv/__5.html) – führerscheinfreie Grenze von 11,03 kW (15 PS), bei Elektromotoren 7,5 kW (Betriebsart S1), auf allen Binnen- und Seeschifffahrtsstraßen
 - [Seeschifffahrtsstraßen-Ordnung (SeeSchStrO), § 1](https://www.gesetze-im-internet.de/seeschstro_1971/__1.html) – Abgrenzung der Seeschifffahrtsstraßen, einschließlich Nord-Ostsee-Kanal
 - [Landratsamt Bodenseekreis: Informationen zum Schifffahrtsrecht am Bodensee](https://bodenseekreis.de/fileadmin/02_verkehr_wirtschaft/schifffahrt/downloads/bootszulassung/info-schifffahrtsrecht-bodensee.pdf) – Schifferpatent nach der Bodensee-Schifffahrts-Ordnung (PDF)

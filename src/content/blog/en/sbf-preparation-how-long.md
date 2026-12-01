@@ -17,7 +17,7 @@ faq:
   - question: "Is it better to study a little every day or for long sessions on weekends?"
     answer: "Studying a little every day is more effective. The brain consolidates new knowledge primarily during sleep – 30 minutes daily over 30 days produces better retention than the same total study time packed into a few long weekend sessions."
   - question: "How do I know I'm ready for the SBF exam?"
-    answer: "You have worked through the entire question catalog at least once and you pass several mock exams in a row with a margin. For SBF Inland that means 30 questions in 45 minutes, with at least 5 of 7 basic questions and at least 18 of 23 specific questions correct. The two blocks are scored separately."
+    answer: "You have worked through the entire question catalogue at least once and you pass several mock exams in a row with a margin. For SBF Inland that means 30 questions in 45 minutes, with at least 5 of 7 basic questions and at least 18 of 23 specific questions correct. The two blocks are scored separately."
   - question: "When should I book my SBF exam slot?"
     answer: "It's best to book your exam date once you've covered roughly 60–70% of the material. A concrete deadline keeps you motivated and stops you from endlessly postponing. Slots with the DMYV and DSV examination boards can fill up early in spring and summer, so check dates a few weeks ahead."
 howTo:
@@ -40,13 +40,13 @@ One of the most common questions before starting SBF prep: how long do I actuall
 
 ## Short answer: 3–6 weeks at 30 minutes daily
 
-This applies to **SBF Inland (Binnen) for motor vessels** – the most common license. Studying 30–45 minutes daily, most candidates are exam-ready in 3–6 weeks. Fast learners with technical background can be ready in 2–3 weeks; casual learners may need 6–8 weeks.
+This applies to **SBF Inland (Binnen) for motor vessels** – the most common licence. Studying 30–45 minutes daily, most candidates are exam-ready in 3–6 weeks. Fast learners with technical background can be ready in 2–3 weeks; casual learners may need 6–8 weeks.
 
 > Note: This is for **theory only**. The practical exam (driving a boat on the water) requires separate on-water practice sessions – no app can substitute for that.
 
 ## How much material is it, really?
 
-The time estimate makes more sense once you know the scope. The official question catalog for SBF Inland for motor vessels contains **253 questions**: 72 basic questions (Basisfragen) and 181 inland-specific questions. In the exam you get a sheet with **30 questions** (7 basic and 23 specific), and you have **45 minutes** to complete it.
+The time estimate makes more sense once you know the scope. The official question catalogue for SBF Inland for motor vessels contains **253 questions**: 72 basic questions (Basisfragen) and 181 inland-specific questions. In the exam you get a sheet with **30 questions** (7 basic and 23 specific), and you have **45 minutes** to complete it.
 
 You pass with at least **5 of 7** basic questions and at least **18 of 23** specific questions correct. The two blocks are scored separately, so you cannot make up for gaps in one part with the other. The full exam-day procedure is described on our [SBF exam](/en/sbf-exam/) page.
 
@@ -92,7 +92,7 @@ From experience, these are the three most time-consuming areas. The percentages 
 
 Which vessel shows which light, in which situation? The combinations are numerous: motorboats underway, anchored vessels, sailboats, tugboats, fishing vessels – each has different requirements. Add night and reduced-visibility scenarios.
 
-**Tip:** Study [light signals](/en/blog/navigation-lights-explained/) with visual diagrams, not text descriptions. The illustrations in the official question catalog are unambiguous – visualize each scenario. You can work through the matching questions for the inland license under [SBF Inland lights and day signals](/en/sbf-inland-exam-questions/lights-and-day-signals/).
+**Tip:** Study [light signals](/en/blog/navigation-lights-explained/) with visual diagrams, not text descriptions. The illustrations in the official question catalogue are unambiguous – visualize each scenario. You can work through the matching questions for the inland licence under [SBF Inland lights and day signals](/en/sbf-inland-exam-questions/lights-and-day-signals/).
 
 ### 2. Right-of-way rules (~20–30% of study time)
 
@@ -100,7 +100,7 @@ Who gives way to whom? When do you have right of way? The rules seem logical but
 
 ### 3. Seamanship and knots (practical)
 
-[Knots](/en/blog/most-important-knots-sbf/) cannot be learned by reading – only by physical practice. Buy a 1-meter piece of rope and put it on your desk. **Five minutes daily** is enough to reliably master the bowline, clove hitch, and figure-eight knot. In the practical exam, seven knots are requested from a list of nine, and you must tie and explain at least six of them correctly.
+[Knots](/en/blog/most-important-knots-sbf/) cannot be learned by reading – only by physical practice. Buy a 1-metre piece of rope and put it on your desk. **Five minutes daily** is enough to reliably master the bowline, clove hitch, and figure-eight knot. In the practical exam, seven knots are requested from a list of nine, and you must tie and explain at least six of them correctly.
 
 ## Why daily practice beats long sessions
 
@@ -108,22 +108,22 @@ The brain consolidates new information primarily **during sleep**. Someone who s
 
 **Concretely:** 30 minutes daily × 30 days = 15 hours of study. Spread across 5 weekends at 3 hours each = also 15 hours – but with significantly lower retention.
 
-## SBF Coastal or both licenses: how the timeline shifts
+## SBF Coastal or both licences: how the timeline shifts
 
 The weekly plans above apply to SBF Inland. For [SBF Coastal (See)](/en/sbf-coastal/) you should plan a bit more time, for two reasons:
 
-- **More questions:** The official catalog contains 285 questions (the same 72 basic questions plus 213 coastal-specific ones).
-- **Chart work:** On top of the question sheet you solve a navigation task with 9 questions, at least 7 of which must be correct. The catalog contains 15 chart tasks for this. Converting courses, plotting bearings and measuring distances can only be learned by practicing with chart, course plotter and dividers, not by reading.
+- **More questions:** The official catalogue contains 285 questions (the same 72 basic questions plus 213 coastal-specific ones).
+- **Chart work:** On top of the question sheet you solve a navigation task with 9 questions, at least 7 of which must be correct. The catalogue contains 15 chart tasks for this. Converting courses, plotting bearings and measuring distances can only be learned by practising with chart, course plotter and dividers, not by reading.
 
 As a rule of thumb, plan **one to two extra weeks** for the navigation tasks and solve every chart task completely at least once. How the tasks are structured is covered in [SBF Coastal navigation tasks explained](/en/blog/sbf-coastal-navigation-tasks-explained/).
 
-If you take **both licenses**, you save study time: the 72 basic questions are identical, so you only learn them once. If you already hold one of the two licenses, you do not have to answer the basic questions again in the second exam. Which order makes sense for you is explained in our comparison [SBF Inland vs. Coastal](/en/blog/sbf-inland-vs-coastal/).
+If you take **both licences**, you save study time: the 72 basic questions are identical, so you only learn them once. If you already hold one of the two licences, you do not have to answer the basic questions again in the second exam. Which order makes sense for you is explained in our comparison [SBF Inland vs. Coastal](/en/blog/sbf-inland-vs-coastal/).
 
 ## How to tell you are exam-ready
 
 The number of weeks is only a guideline. These three criteria are more reliable:
 
-1. **You have seen every question in the catalog at least once.** Otherwise gaps in individual topics only show up in the exam.
+1. **You have seen every question in the catalogue at least once.** Otherwise gaps in individual topics only show up in the exam.
 2. **You pass several mock exams in a row with a margin.** Work with the real limits: you can afford at most 2 mistakes in the basic part and at most 5 in the specific part. If you regularly only just pass the simulation, a bit of exam-day nerves can push you below the line. The [official SBF Inland question sheets](/en/sbf-inland-exam-questions/practice-test/) are a good way to practice this.
 3. **You finish the sheet well under 45 minutes.** That leaves time in the real exam to double-check answers you are unsure about.
 
@@ -135,13 +135,13 @@ Book your exam date **before** you finish your study plan. A concrete deadline m
 
 **Recommendation:** Register when you've covered roughly 60–70% of the material. The exam date will motivate you to complete the remaining 30–40%.
 
-**Good to know:** Theory and practice are separate exam parts and can be taken on different dates. Under the German recreational boating license regulation (Sportbootführerscheinverordnung), however, all parts must be passed **within one year**, counted from the first exam part you sit. So do not put off the second part for too long. What applies if one part does not work out is explained in [failed the SBF Inland exam: what to do next](/en/blog/failed-sbf-inland-exam-what-to-do-next/).
+**Good to know:** Theory and practice are separate exam parts and can be taken on different dates. Under the German recreational boating licence regulation (Sportbootführerscheinverordnung), however, all parts must be passed **within one year**, counted from the first exam part you sit. So do not put off the second part for too long. What applies if one part does not work out is explained in [failed the SBF Inland exam: what to do next](/en/blog/failed-sbf-inland-exam-what-to-do-next/).
 
 ## Summary
 
 For [SBF Inland](/en/sbf-inland/), **4–5 weeks** at 30 minutes daily is realistic for most candidates without prior knowledge. For SBF Coastal, add one to two weeks for chart work. The key is consistency, not intensity, and you are exam-ready once you repeatedly pass mock exams with a margin.
 
-Start today with 15 questions in the [Boatpass app](/en/app/): official ELWIS question catalog, error tracking and an exam mode with the real pass marks, so you always see how far along you are.
+Start today with 15 questions in the [BoatPass app](/en/app/): official ELWIS question catalogue, error tracking and an exam mode with the real pass marks, so you always see how far along you are.
 
 ## Sources
 

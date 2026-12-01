@@ -8,9 +8,11 @@
  * Stand der Erhebung: siehe DATA_AS_OF. Quellen: Google Play (hl=de, gl=de),
  * App Store Deutschland (iTunes-Lookup, country=de) und Anbieter-Websites.
  *
- * Auswahl (SELECTION_NOTE): alle Lern-Apps mit mindestens 500 Bewertungen in
- * einem Store, dazu Sailbyte (einziges Abo-Modell) und Bootsprüfung von
- * PriorApps (vorn bei der Suche nach „Bootsführerschein App").
+ * Auswahl (SELECTION_NOTE): Lern-Apps für SBF See oder SBF Binnen mit mindestens
+ * 500 Bewertungen in einem Store (Varianten derselben App zählen einmal, Stand
+ * DATA_AS_OF), dazu Sailbyte (einziges Abo-Modell) und Bootsprüfung von PriorApps
+ * (vorn bei der Suche nach „Bootsführerschein App"). Reine Funk-, SKS- und
+ * Bodensee-Apps gehören nicht zur Auswahl.
  */
 
 import { ALL_PRODUCTS, APP_STORE_URL, PLAY_STORE_URL, maxPrice, minPrice } from './stores';
@@ -82,16 +84,27 @@ export const DATA_AS_OF_LABEL = { de: '23. Oktober 2026', en: '23 October 2026' 
 
 /** Nach welchem Kriterium die Apps ausgewählt sind – wird unter jeder Tabelle ausgegeben. */
 export const SELECTION_NOTE = {
-  de: 'Auswahl: alle Lern-Apps mit mindestens 500 Bewertungen in einem Store, dazu Sailbyte als einziges Abo-Modell und Bootsprüfung (PriorApps), das bei der Suche nach „Bootsführerschein App" vorn steht.',
-  en: 'Selection: every learning app with at least 500 ratings in one store, plus Sailbyte as the only subscription model and Bootsprüfung (PriorApps), which ranks at the top for "Bootsführerschein App".',
+  de: 'Auswahl: Lern-Apps für SBF See oder SBF Binnen mit mindestens 500 Bewertungen in einem Store (Varianten derselben App zählen einmal), ohne reine Funk-, SKS- und Bodensee-Apps. Dazu kommen Sailbyte als einziges Abo-Modell im Vergleich und Bootsprüfung (PriorApps), das bei der Suche nach „Bootsführerschein App" vorn steht.',
+  en: 'Selection: learning apps for SBF See or SBF Binnen with at least 500 ratings in one store (variants of the same app count once), without apps that only cover radio, SKS or Lake Constance. On top of that come Sailbyte as the only subscription model in this comparison and Bootsprüfung (PriorApps), which ranks at the top for "Bootsführerschein App".',
 };
+
+/** „Welche passt zu dir?" auf den Vergleichsseiten: Bedarf → App. Eine Zeile
+ * erscheint nur, wenn mindestens eine ihrer Apps auf der Seite verglichen wird. */
+export const APP_PICKS: { ids: string[]; need: { de: string; en: string }; label: { de: string; en: string } }[] = [
+  { ids: ['boatpass'], need: { de: 'Mehrere Scheine in einer App, ohne Abo', en: 'Several licences in one app, no subscription' }, label: { de: 'BoatPass', en: 'BoatPass' } },
+  { ids: ['wimmer-binnen', 'wimmer-see'], need: { de: 'Komplett kostenlos, nur für Android', en: 'Completely free, Android only' }, label: { de: 'Apps von Matthias Wimmer', en: 'Apps by Matthias Wimmer' } },
+  { ids: ['bootspruefung'], need: { de: 'Viele Scheine und begleitender Onlinekurs', en: 'Many licences plus an online course' }, label: { de: 'Bootspruefung.de', en: 'Bootspruefung.de' } },
+  { ids: ['goritz-binnen', 'goritz-see'], need: { de: 'Einen Schein mit Karteikasten lernen', en: 'One licence with flashcard boxes' }, label: { de: 'Apps von Ralf Goritz', en: 'Apps by Ralf Goritz' } },
+  { ids: ['bootsschule1'], need: { de: 'Theorie und Praxis als Paket buchen', en: 'Book theory and practice as a package' }, label: { de: 'Bootsschule1', en: 'Bootsschule1' } },
+  { ids: ['sbf-fragen'], need: { de: 'Nur Differenzfragen zu einem weiteren Schein', en: 'Only the extra questions for a further licence' }, label: { de: 'SBF-Fragen', en: 'SBF-Fragen' } },
+];
 
 /** Alphabetisch nach Name sortiert – BoatPass steht bewusst nicht an erster Stelle. */
 export const LEARNING_APPS: LearningApp[] = [
   {
     id: 'boatpass',
-    name: 'Boatpass',
-    vendor: 'Boatpass',
+    name: 'BoatPass',
+    vendor: 'BoatPass',
     playUrl: PLAY_STORE_URL,
     appStoreUrl: APP_STORE_URL,
     website: 'https://boatpass.de/',
@@ -144,8 +157,8 @@ export const LEARNING_APPS: LearningApp[] = [
       en: 'The market leader: on sale since 2013, over 800,000 customers by its own account and, with around 27,000 store ratings, the most-rated app in this comparison. All official exam questions are free to use; theory texts, full offline use and PDF downloads sit behind Pro. Progress syncs with the website course.',
     },
     bestFor: {
-      de: 'Wer die größte Auswahl an Scheinen und einen begleitenden Onlinekurs will.',
-      en: 'Anyone wanting the widest licence coverage plus a companion online course.',
+      de: 'Wer viele Scheine und einen begleitenden Onlinekurs will.',
+      en: 'Anyone wanting broad licence coverage plus a companion online course.',
     },
   },
   {
@@ -160,7 +173,7 @@ export const LEARNING_APPS: LearningApp[] = [
     iosRating: 4.69,
     iosRatingCount: 36,
     downloads: '1.000+',
-    licenses: ['sbf-see', 'sbf-binnen', 'bsp', 'ubi', 'src', 'lrc'],
+    licenses: ['sbf-see', 'sbf-binnen', 'bsp', 'ubi', 'src', 'lrc', 'fkn'],
     pricingModel: 'freemium-onetime',
     price: { de: 'ab 15,99 € einmalig', en: 'from €15.99 one-off' },
     singleApp: true,
@@ -168,8 +181,8 @@ export const LEARNING_APPS: LearningApp[] = [
     examSimulation: true,
     isOwn: false,
     summary: {
-      de: 'Die jüngste App im Vergleich (seit April 2026) von PriorApps, die auch Lern-Apps für andere Prüfungen anbietet. Deckt SBF See, SBF Binnen, Bodenseeschifferpatent, UBI, SRC und LRC in einer App ab, mit Prüfungssimulation, Navigationsaufgaben, Knoten, Offline-Modus und einem KI-Tutor. In den Stores bisher wenig bewertet.',
-      en: 'The newest app in this comparison (since April 2026), from PriorApps, which also makes study apps for other exams. Covers SBF See, SBF Binnen, the Lake Constance licence, UBI, SRC and LRC in one app, with exam simulation, navigation tasks, knots, an offline mode and an AI tutor. Few store ratings so far.',
+      de: 'Seit April 2026 im App Store, von PriorApps, die auch Lern-Apps für andere Prüfungen anbieten. Deckt SBF See, SBF Binnen, Bodenseeschifferpatent, UBI, SRC, LRC und FKN in einer App ab, mit Prüfungssimulation, Navigationsaufgaben, Knoten, Offline-Modus und einem KI-Tutor. In den Stores bisher wenig bewertet.',
+      en: 'On the App Store since April 2026, from PriorApps, which also makes study apps for other exams. Covers SBF See, SBF Binnen, the Lake Constance licence, UBI, SRC, LRC and FKN in one app, with exam simulation, navigation tasks, knots, an offline mode and an AI tutor. Few store ratings so far.',
     },
     bestFor: {
       de: 'Wer mehrere Scheine inklusive Bodensee in einer App lernen und einen KI-Tutor ausprobieren will.',
@@ -388,7 +401,7 @@ export function appById(id: string): LearningApp {
 }
 
 /**
- * Boatpass-Rating für die MobileApplication-Schema der Startseite.
+ * BoatPass-Rating für die MobileApplication-Schema der Startseite.
  * Manuell gepflegt statt per Live-Scraping (Google liefert Play-Store-Ratings
  * an Datacenter-/CI-IPs wie GitHub Actions nicht zuverlässig aus – Stand DATA_AS_OF).
  */
@@ -402,13 +415,16 @@ export function formatRating(score: number): string {
   return s.includes('.') ? s : `${s}.0`;
 }
 
-export function getBoatpassRating(): AppRating | null {
+/** Anzeige: immer zwei Nachkommastellen, damit dieselbe Note überall gleich aussieht (5,00). */
+export const displayRating = (score: number, lang: 'de' | 'en') => score.toFixed(2).replace('.', lang === 'de' ? ',' : '.');
+
+export function getBoatPassRating(): AppRating | null {
   const app = appById('boatpass');
   if (!app.rating || !app.ratingCount) return null;
   return { score: app.rating, ratings: app.ratingCount };
 }
 
-export function getBoatpassIosRating(): AppRating | null {
+export function getBoatPassIosRating(): AppRating | null {
   const app = appById('boatpass');
   if (!app.iosRating || !app.iosRatingCount) return null;
   return { score: app.iosRating, ratings: app.iosRatingCount };
@@ -420,10 +436,10 @@ export const MIN_STORE_RATINGS = 10;
 export type StoreKey = 'ios' | 'play';
 
 /** Store-Bewertungen für die Anzeige (Footer): nur Stores mit genug Bewertungen, Reihenfolge ios, play. */
-export function getBoatpassStoreRatingsForDisplay(): { store: StoreKey; rating: AppRating }[] {
+export function getBoatPassStoreRatingsForDisplay(): { store: StoreKey; rating: AppRating }[] {
   const all: { store: StoreKey; rating: AppRating | null }[] = [
-    { store: 'ios', rating: getBoatpassIosRating() },
-    { store: 'play', rating: getBoatpassRating() },
+    { store: 'ios', rating: getBoatPassIosRating() },
+    { store: 'play', rating: getBoatPassRating() },
   ];
   return all.filter(
     (r): r is { store: StoreKey; rating: AppRating } => r.rating !== null && r.rating.ratings >= MIN_STORE_RATINGS,
@@ -446,7 +462,7 @@ function storeRatings(app: LearningApp): AppRating | null {
 }
 
 /** Google Play + App Store zusammen – für Hero und strukturierte Daten. */
-export function getBoatpassCombinedRating(): AppRating | null {
+export function getBoatPassCombinedRating(): AppRating | null {
   return storeRatings(appById('boatpass'));
 }
 

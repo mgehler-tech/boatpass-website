@@ -3,7 +3,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageLayout from '../components/page/PageLayout.astro';
-import PageFacts from '../components/page/PageFacts.astro';
+import PageStage from '../components/page/PageStage.astro';
+import PageStrip from '../components/page/PageStrip.astro';
+import PageToc from '../components/page/PageToc.astro';
 import PageLink from '../components/page/PageLink.astro';
 import Icon from '../components/Icon.astro';
 import PracticeBridge from '../components/PracticeBridge.astro';
@@ -11,6 +13,7 @@ import CatalogSources from '../components/CatalogSources.astro';
 import type { IconName } from '../icons';
 import PlatformPrice from '../components/PlatformPrice.astro';
 import { PLAY_STORE_URL, minPrice, priceText, schemaOffers } from '../data/stores';
+import PageFaq from '../components/page/PageFaq.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -18,7 +21,7 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "LRC Seefunk", "item": "https://boatpass.de/lrc/" },
   ],
 };
@@ -33,7 +36,7 @@ const courseSchema = {
   "inLanguage": "de",
   "provider": {
     "@type": "Organization",
-    "name": "Boatpass",
+    "name": "BoatPass",
     "url": "https://boatpass.de",
   },
   "educationalLevel": "Advanced",
@@ -59,7 +62,7 @@ const courseSchema = {
 const faqs = [
   {
     q: 'Wie läuft die LRC-Prüfung ab?',
-    a: 'In der Theorie beantwortest du einen Fragebogen mit 14 LRC-Fragen in 20 Minuten – bestanden ab 11 richtigen Antworten. Wer noch kein SRC besitzt, bearbeitet zusätzlich den SRC-Fragebogen mit 24 Fragen. Dazu kommen ein Englisch-Diktat mit Übersetzung und ein praktischer Teil an den GMDSS-Geräten. Boatpass trainiert den amtlichen LRC-Fragenkatalog mit 76 Fragen.',
+    a: 'In der Theorie beantwortest du einen Fragebogen mit 14 LRC-Fragen in 20 Minuten – bestanden ab 11 richtigen Antworten. Wer noch kein SRC besitzt, bearbeitet zusätzlich den SRC-Fragebogen mit 24 Fragen. Dazu kommen ein Englisch-Diktat mit Übersetzung und ein praktischer Teil an den GMDSS-Geräten. BoatPass trainiert den amtlichen LRC-Fragenkatalog mit 76 Fragen.',
   },
   {
     q: 'Was ist der Unterschied zwischen LRC und SRC?',
@@ -67,11 +70,11 @@ const faqs = [
   },
   {
     q: 'Was kostet das LRC?',
-    a: 'Die amtliche Prüfungsgebühr für das LRC variiert je nach Verband und Bundesland und liegt bei rund 188–207 €. Ein optionaler Vorbereitungskurs kostet zusätzlich etwa 300–500 €, ist aber nicht vorgeschrieben. Diese Gebühren sind unabhängig vom Boatpass LRC-Lernmodul (einmalig ' + priceText('lrc', 'de') + ').',
+    a: 'Die amtliche Prüfungsgebühr für das LRC beträgt 187,48 €. Wer das SRC schon hat, zahlt 138,63 €. Die Gebühren sind bundesweit gleich. Ein optionaler Vorbereitungskurs kostet zusätzlich etwa 300–500 €, ist aber nicht vorgeschrieben. Diese Gebühren sind unabhängig vom BoatPass LRC-Lernmodul (einmalig ' + priceText('lrc', 'de') + ').',
   },
   {
     q: 'Ab welchem Alter kann ich das LRC machen?',
-    a: 'Den Antrag auf das LRC kannst du ab 18 Jahren stellen; am Prüfungstag musst du mindestens 17 Jahre und 9 Monate alt sein. Das LRC wird von den Prüfungsausschüssen des DSV und DMYV abgenommen und ist international anerkannt sowie zeitlich unbegrenzt gültig.',
+    a: 'Zur LRC-Prüfung wirst du frühestens drei Monate vor deinem 18. Geburtstag zugelassen, also mit 17 Jahren und 9 Monaten. Das Zeugnis bekommst du ab 18. Das LRC wird von den Prüfungsausschüssen des DSV und DMYV abgenommen und ist international anerkannt sowie zeitlich unbegrenzt gültig.',
   },
   {
     q: 'Brauche ich erst das SRC, bevor ich das LRC mache?',
@@ -102,18 +105,18 @@ const definedTermSchema = {
 };
 
 const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'UKW & Betriebsverfahren', desc: 'Seefunk, DSC, Sprechprozeduren & GMDSS-Überblick', count: 19, icon: 'microphone' },
-  { name: 'Grenz- & Kurzwelle', desc: 'MF/HF-Funk, NAVTEX & Übertragungsverfahren', count: 15, icon: 'wifi' },
-  { name: 'Satellitenfunk', desc: 'GMDSS-Satellit, Inmarsat, EPIRB & SART', count: 13, icon: 'satellite' },
-  { name: 'Not- & Sicherheitsverkehr', desc: 'Mayday, Distress-DSC & SAR-Koordination', count: 11, icon: 'shield' },
-  { name: 'Funkvorschriften', desc: 'ITU VO Funk, Seegebiete A1–A4 & Zertifizierung', count: 10, icon: 'scale' },
-  { name: 'Englisch & Phonetik', desc: 'Seenot-Englisch, Buchstabiertafel & Notrufe', count: 8, icon: 'document' },
+  { name: 'Seefunkdienst, Satelliten & GMDSS', desc: 'Grundlagen, Seegebiete & Satellitendienste', count: 14, icon: 'scale' },
+  { name: 'Funkeinrichtungen & Seefunkstellen', desc: 'Funkzeugnisse & Berechtigungen', count: 4, icon: 'search' },
+  { name: 'Digitaler Selektivruf (DSC)', desc: 'DSC auf Grenz- und Kurzwelle', count: 6, icon: 'bell' },
+  { name: 'Grenz- & Kurzwellen-Sprechfunk', desc: 'GW/KW-Sprechfunk & Funkwellenausbreitung', count: 16, icon: 'wifi' },
+  { name: 'Betriebsverfahren', desc: 'Not-, Dringlichkeits- und Sicherheitsverkehr', count: 10, icon: 'microphone' },
+  { name: 'Inmarsat', desc: 'Satellitensysteme, Notalarm & Verkehrsabwicklung', count: 26, icon: 'satellite' },
 ];
 ---
 
 <BaseLayout
   title="LRC Funkzeugnis Lernapp – Long Range Certificate"
-  description={`LRC-Funkzeugnis lernen: Prüfungsaufbau, Inhalte und Kosten im Überblick. Boatpass LRC-Modul einmalig ab ${minPrice(['lrc'], 'de')} mit Prüfungssimulation – jetzt starten.`}
+  description={`LRC-Funkzeugnis lernen: Prüfungsaufbau, Inhalte und Kosten im Überblick. BoatPass LRC-Modul einmalig ab ${minPrice(['lrc'], 'de')} mit Prüfungssimulation – jetzt starten.`}
   lang="de"
   altUrl="https://boatpass.de/en/lrc/"
 >
@@ -128,41 +131,36 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     lang="de"
     eyebrow="Long Range Certificate · Seefunk weltweit"
     lede="Das Long Range Certificate (LRC) ist das höchste Seefunkzeugnis der Sportschifffahrt – gültig für UKW, Grenz- und Kurzwelle sowie Satellitenfunk in allen Seegebieten weltweit."
-    ctaLabel="Jetzt LRC lernen in der App"
     cta
   >
     LRC lernen –<br />Allgemeines Funkbetriebszeugnis
-    <span slot="badge">Boatpass LRC-Modul – jetzt verfügbar · einmalig&nbsp;<PlatformPrice product="lrc" lang="de" /></span>
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="de"
+    <span slot="badge">BoatPass LRC-Modul – jetzt verfügbar · einmalig&nbsp;<PlatformPrice product="lrc" lang="de" /></span>
+    <PageStage slot="media" lang="de" photo="funk" screen="lrc" />
+    <PageStrip
+      slot="after"
       title="Auf einen Blick"
-      product="lrc"
       items={[
         { k: 'Fragenkatalog', v: '76 Fragen' },
         { k: 'Theorie', v: '20 Min, bestanden ab 11 richtig' },
         { k: 'Praxis', v: 'Bedienung GMDSS-Geräte' },
-        { k: 'Prüfungsgebühr', v: 'ca. 188–207 €' },
-        { k: 'Mindestalter', v: '18 Jahre (Antrag)' },
+        { k: 'Prüfungsgebühr', v: '187,48 €' },
+        { k: 'Mindestalter', v: '18 Jahre (Prüfung ab 17 J. 9 Mon.)' },
       ]}
     />
+  </PageHead>
 
-    <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
-    <section class="pg-section">
-      <div class="pg-answer">
-        <p class="pg-answer-label">Auf den Punkt</p>
-        <p class="pg-answer-text">
-          Das LRC (Long Range Certificate) ist das höchste Seefunkzeugnis der Sportschifffahrt und gilt weltweit für UKW, Grenz- und Kurzwelle sowie Satellitenfunk (alle Seegebiete A1–A4). Es baut auf dem SRC auf: In der Theorie wird ein Fragebogen mit 14 LRC-Fragen in 20 Minuten beantwortet – bestanden ab 11 richtigen Antworten. Wer kein SRC besitzt, bearbeitet zusätzlich den SRC-Fragebogen (24 Fragen). Dazu kommen Englisch-Diktat mit Übersetzung und ein praktischer Teil. Boatpass trainiert den amtlichen LRC-Fragenkatalog (76 Fragen) mit Prüfungssimulation und Fehlertraining.
-        </p>
-      </div>
-    </section>
+  <PageLayout>
+    <PageToc slot="aside" lang="de" />
 
     <!-- Was ist LRC -->
     <section class="pg-section">
       <h2 class="pg-h2">Was ist das LRC?</h2>
+      <div class="pg-answer pg-answer--in">
+        <p class="pg-answer-label">Auf den Punkt</p>
+        <p class="pg-answer-text">
+          Das LRC (Long Range Certificate) ist das höchste Seefunkzeugnis der Sportschifffahrt und gilt weltweit für UKW, Grenz- und Kurzwelle sowie Satellitenfunk (alle Seegebiete A1–A4). Es baut auf dem SRC auf: In der Theorie wird ein Fragebogen mit <strong>14 LRC-Fragen in 20 Minuten</strong> beantwortet – bestanden <strong>ab 11 richtigen Antworten</strong>. Wer kein SRC besitzt, bearbeitet zusätzlich den SRC-Fragebogen (24 Fragen). Dazu kommen Englisch-Diktat mit Übersetzung und ein praktischer Teil. BoatPass trainiert den amtlichen LRC-Fragenkatalog (76 Fragen) mit Prüfungssimulation und Fehlertraining.
+        </p>
+      </div>
       <p class="pg-p">
         Das <strong>Long Range Certificate (LRC)</strong> – auf Deutsch <em>Allgemeines Funkbetriebszeugnis</em> – ist die amtliche Erlaubnis zur uneingeschränkten Teilnahme am weltweiten Seefunkdienst im GMDSS (Global Maritime Distress and Safety System). Es berechtigt zum Funk über <strong>UKW, Grenzwelle und Kurzwelle</strong> sowie über <strong>Satellit</strong> – also auch fernab der Küste auf hoher See.
       </p>
@@ -171,12 +169,12 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </p>
     </section>
 
-    <!-- So hilft Boatpass beim LRC: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
+    <!-- So hilft BoatPass beim LRC: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
     <section class="pg-section">
-      <h2 class="pg-h2">So hilft Boatpass beim LRC</h2>
+      <h2 class="pg-h2">So hilft BoatPass beim LRC</h2>
       <div class="pg-rows">
         {([
-          { icon: 'book', title: 'Vollständiger LRC-Fragenkatalog', desc: 'Alle offiziellen LRC-Fragen – inklusive SRC-Teil und LRC-Erweiterung – immer aktuell.' },
+          { icon: 'book', title: 'Vollständiger LRC-Fragenkatalog', desc: 'Alle 76 amtlichen LRC-Fragen, immer aktuell. Den SRC-Katalog übst du im SRC-Modul.' },
           { icon: 'target', title: 'Prüfungssimulation', desc: 'Übe unter echten Bedingungen: schriftliche Theorieprüfung mit Bestehensgrenze und Zeitdruck.' },
           { icon: 'refresh', title: 'Fehlertraining', desc: 'Nur deine Schwachstellen üben – kein Zeitverlust mit bereits Gelerntem.' },
           { icon: 'chart', title: 'Fortschritt nach Kategorie', desc: 'Sieh, welche LRC-Themen du sicher beherrschst und wo noch Lücken sind.' },
@@ -195,9 +193,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
-    <section class="pg-section">
-      <CatalogSources lang="de" only="lrc" />
-    </section>
+    <CatalogSources lang="de" only="lrc" />
 
     <!-- Wer braucht es -->
     <section class="pg-section">
@@ -230,20 +226,20 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
           <p class="pg-card-title">LRC</p>
           <p class="pg-card-sub">Long Range Certificate</p>
           <ul class="pg-checklist">
-            <li>✓ Weltweit (Seegebiete A1–A4)</li>
-            <li>✓ UKW + Grenz-/Kurzwelle</li>
-            <li>✓ Satellitenfunk (GMDSS)</li>
-            <li>✓ Uneingeschränkt gültig</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Weltweit (Seegebiete A1–A4)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />UKW + Grenz-/Kurzwelle</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Satellitenfunk (GMDSS)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Uneingeschränkt gültig</li>
           </ul>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">SRC</p>
           <p class="pg-card-sub">Short Range Certificate</p>
           <ul class="pg-checklist">
-            <li>✓ Küstenbereich (Seegebiet A1)</li>
-            <li>✓ Nur UKW-Seefunk</li>
-            <li>✗ Keine Grenz-/Kurzwelle</li>
-            <li>✗ Kein Satellitenfunk</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Küstenbereich (Seegebiet A1)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Nur UKW-Seefunk</li>
+            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />Keine Grenz-/Kurzwelle</li>
+            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />Kein Satellitenfunk</li>
           </ul>
         </div>
       </div>
@@ -255,23 +251,11 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- Prüfungsaufbau -->
     <section class="pg-section">
       <h2 class="pg-h2">LRC-Prüfung: Aufbau & Inhalte</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Theorie</p>
-          <p class="pg-card-text">Schriftlich<br>Multiple Choice (SRC- + LRC-Bogen)</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Englisch</p>
-          <p class="pg-card-text">Notrufe empfangen & übersetzen<br>Texte senden (Phonetik)</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Praxis</p>
-          <p class="pg-card-text">Bedienung GMDSS-Geräte<br>DSC, Grenz-/Kurzwelle, Satellit</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Mindestalter</p>
-          <p class="pg-card-text">18 Jahre (Antrag)<br>am Prüfungstag ≥ 17 J. 9 Mon.</p>
-        </div>
+      <div class="pg-kvs">
+        <div class="pg-kv"><p class="pg-kv-k">Theorie</p><p class="pg-kv-v">Schriftlich, Multiple Choice (SRC- + LRC-Bogen)</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Englisch</p><p class="pg-kv-v">Notrufe empfangen & übersetzen, Texte senden (Phonetik)</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Praxis</p><p class="pg-kv-v">Bedienung GMDSS-Geräte, DSC, Grenz-/Kurzwelle, Satellit</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Mindestalter</p><p class="pg-kv-v">18 Jahre für das Zeugnis, Prüfung ab 17 J. 9 Mon.</p></div>
       </div>
       <div class="pg-card pg-card--soft">
         <p class="pg-note">
@@ -295,7 +279,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
             <p class="pg-fee-label">Zulassung, Prüfung & Erteilung</p>
             <p class="pg-fee-desc">Amtliche Gebühr über DSV / DMYV (Theorie + Praxis + Zeugnis)</p>
           </div>
-          <p class="pg-fee-price h-num">ca. 188 €</p>
+          <p class="pg-fee-price h-num">187,48 €</p>
         </div>
         <div class="pg-fee">
           <div>
@@ -306,7 +290,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
       </div>
       <p class="pg-note pg-note--sm pg-note--after">
-        Die genaue Prüfungsgebühr variiert je nach Verband und Bundesland (ca. 188–207 €). Ein Vorbereitungskurs ist nicht vorgeschrieben – die Theorie kannst du auch eigenständig mit dem offiziellen Fragenkatalog lernen. Diese amtlichen Gebühren sind unabhängig vom Boatpass LRC-Lernmodul (einmalig {priceText('lrc', 'de')}).
+        Wer das SRC schon hat, zahlt 138,63 €. Die Gebühren sind bundesweit gleich. Ein Vorbereitungskurs ist nicht vorgeschrieben – die Theorie kannst du auch eigenständig mit dem offiziellen Fragenkatalog lernen. Diese amtlichen Gebühren sind unabhängig vom BoatPass LRC-Lernmodul (einmalig {priceText('lrc', 'de')}).
       </p>
     </section>
 
@@ -335,18 +319,18 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </div>
     </section>
 
-    <!-- Boatpass LRC-Modul verfügbar -->
+    <!-- BoatPass LRC-Modul verfügbar -->
     <section class="pg-section">
       <div class="pg-cta">
         <div class="pg-cta-text">
           <p class="pg-eyebrow">Jetzt verfügbar</p>
-          <h2 class="pg-h2">Boatpass LRC-Modul</h2>
-          <p class="pg-p">Das LRC-Modul für Boatpass ist da – mit dem gleichen Lernkonzept wie SBF Binnen & See: offizieller Fragenkatalog, Prüfungssimulation und gezieltes Fehlertraining. Einmalig <strong><PlatformPrice product="lrc" lang="de" /></strong>, kein Abo.</p>
+          <h2 class="pg-h2">BoatPass LRC-Modul</h2>
+          <p class="pg-p">Das LRC-Modul für BoatPass ist da – mit dem gleichen Lernkonzept wie SBF Binnen & See: offizieller Fragenkatalog, Prüfungssimulation und gezieltes Fehlertraining. Einmalig <strong><PlatformPrice product="lrc" lang="de" /></strong>, kein Abo.</p>
         </div>
         <div class="pg-cta-buy">
           <p class="pg-cta-price"><span class="h-num"><PlatformPrice product="lrc" lang="de" alt /></span> <span class="pg-cta-unit">Einmalkauf</span></p>
           <a class="h-btn h-btn--sm" href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="page-module">
-            LRC-Modul in der App freischalten
+            Kostenlos starten
             <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
             <span class="sr-only h-off-desktop">(öffnet in neuem Tab)</span>
           </a>
@@ -357,14 +341,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Häufige Fragen zum LRC</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Interne Links -->
@@ -377,7 +354,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         <li><a href="/blog/ubi-vs-src-funkschein/">UBI, SRC oder LRC – welches Funkzeugnis brauchst du?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/ubi/">UBI – UKW-Sprechfunkzeugnis Binnen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/notsignale-auf-see/">Notsignale auf See: diese Seenotsignale musst du kennen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/sbf-see/">SBF See lernen mit Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/sbf-see/">SBF See lernen mit BoatPass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
       <PageLink lang="de" href="/blog/" class="pg-link--spaced">Alle Artikel im Ratgeber</PageLink>
     </section>

@@ -81,7 +81,7 @@ When backing the trailer down, the rule is: slow and controlled, even with other
 5. **Tie up immediately** once the boat is floating free, at a dock, a mooring buoy, or with the person waiting in the boat.
 6. **Clear the ramp promptly** with the trailer so the next person in line can launch. Only park the empty rig in a suitable spot once you're clear of the ramp.
 
-Hauling the boat back out follows the same sequence in reverse: back the trailer into the water, guide the boat onto the keel rollers or winch it up centered, secure the bow eye, and only then leave the ramp and finish strapping the trailer down properly.
+Hauling the boat back out follows the same sequence in reverse: back the trailer into the water, guide the boat onto the keel rollers or winch it up centred, secure the bow eye, and only then leave the ramp and finish strapping the trailer down properly.
 
 ## Common mistakes when trailering and launching
 
@@ -105,9 +105,9 @@ It's also worth checking local signage before parking your rig away from the ram
 
 ## Trailering and your SBF preparation
 
-The actual trailering and launching process isn't part of the theoretical Sportbootführerschein exam, but it's part of everyday boating life for many owners, particularly if you decide to go for [owning your own boat instead of chartering](/en/blog/own-boat-or-charter-boat-sbf/). Skippers who trailer their own boat also benefit from a solid grasp of basic maneuvers, such as [docking and undocking](/en/blog/docking-undocking-harbor-maneuvers/), since those skills come into play directly when launching and hauling out.
+The actual trailering and launching process isn't part of the theoretical Sportbootführerschein exam, but it's part of everyday boating life for many owners, particularly if you decide to go for [owning your own boat instead of chartering](/en/blog/own-boat-or-charter-boat-sbf/). Skippers who trailer their own boat also benefit from a solid grasp of basic manoeuvres, such as [docking and undocking](/en/blog/docking-undocking-harbor-maneuvers/), since those skills come into play directly when launching and hauling out.
 
-For the theoretical exam itself, it's still worth training with the questions from the official catalog. With the [Boatpass app](/en/sbf-inland-exam-questions/) you can study the original [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exam questions and prepare realistically in exam mode, so you can focus fully on the practical side of boating, trailering and launching included, once the exam is behind you.
+For the theoretical exam itself, it's still worth training with the questions from the official catalogue. With the [BoatPass app](/en/sbf-inland-exam-questions/) you can study the original [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exam questions and prepare realistically in exam mode, so you can focus fully on the practical side of boating, trailering and launching included, once the exam is behind you.
 
 ## Conclusion
 

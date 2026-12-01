@@ -3,7 +3,7 @@ title: "Richtig ankern – Grundlagen, Ankerarten und häufige Fehler"
 seoTitle: "Richtig ankern: Ankerarten & Fehler"
 description: "Ankern lernen: welche Ankerarten es gibt, wie viel Kette oder Leine du steckst und welche Fehler beim Ankermanöver zu Dragen und Kollisionen führen."
 date: 2026-07-06
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Praxis"]
 readingTime: 8
 lang: de
@@ -47,7 +47,7 @@ Ein sicher liegender Anker ist die Grundlage für jede Pause auf dem Wasser, ob 
 Für Sportboote sind vor allem folgende Ankertypen verbreitet, jeder mit eigenen Stärken je nach Grundbeschaffenheit:
 
 - **Patentanker (z. B. Bügelanker, Pflugscharanker):** Diese modernen Ankerformen graben sich durch ihre Form gut in Sand und Schlick ein und richten sich meist selbstständig in Grabposition auf. Sie gehören zu den am weitesten verbreiteten Ankern auf Sportbooten.
-- **Draggen (Vierarmanker):** Ein klassischer Anker mit mehreren Armen, der gut in felsigem oder verkrautetem Grund greift, weil immer eine Spitze nach oben zeigt und sich verhaken kann. Auf glattem Sand- oder Schlickgrund hält er dagegen oft schlechter als ein moderner Patentanker.
+- **Draggen (Vierarmanker):** Ein klassischer Anker mit mehreren Armen, der gut in felsigem oder verkrautetem Grund greift, weil immer mindestens ein Arm nach unten zeigt und sich verhaken kann. Auf glattem Sand- oder Schlickgrund hält er dagegen oft schlechter als ein moderner Patentanker.
 - **Stockanker:** Der klassische Anker mit einem Quersteg (Stock) am Schaft. Er hält gut in vielen Böden, benötigt aber mehr Platz zum Stauen und Handling als klappbare Modelle.
 
 Welcher Anker am besten geeignet ist, hängt stark vom **Grund** des jeweiligen Ankerplatzes ab. Ein Blick in die Seekarte auf die Bodenbeschaffenheit (Sand, Schlick, Fels, Kraut) hilft bei der Wahl des Ankerplatzes und gibt einen Hinweis, mit welchem Ankertyp du am ehesten sicheren Halt findest.
@@ -91,6 +91,9 @@ Ein vor Anker liegendes Boot muss nachts erkennbar sein. Dafür führt es ein **
 
 ## Ankerplatz-Etikette: Rücksicht auf andere
 
+![Rot umrandete Tafel mit kopfstehendem Anker, rot durchgestrichen](../../../assets/catalog/binnen/22.webp)
+*Ankern verboten für alle Fahrzeuge. [Amtliche Frage 22](/sbf-basisfragen/#frage-22)*
+
 In beliebten Buchten liegen oft mehrere Boote gleichzeitig vor Anker, was ein paar zusätzliche Überlegungen erfordert:
 
 - **Genug Abstand zu bereits ankernden Booten halten:** Wer sich zu dicht neben ein bereits liegendes Boot setzt, riskiert, dass sich beide Schwoikreise überschneiden und die Boote bei Wind- oder Stromwechsel aneinander geraten.
@@ -112,7 +115,7 @@ Ankern zählt zwar nicht zu den klassischen Pflichtmanövern der praktischen Pr�
 
 Für das prüfungsrelevante An- und Ablegen am Steg findest du eine Schritt-für-Schritt-Anleitung im Artikel [Anlegen und Ablegen: Hafenmanöver für Einsteiger](/blog/anlegen-ablegen-hafenmanoever/), und welche Knoten dir helfen, das Ankergeschirr sicher zu belegen, steht im Beitrag zu den [wichtigsten Knoten für den SBF](/blog/wichtigste-knoten-sbf/).
 
-Die Theoriefragen rund um Ankermanöver, Seezeichen und Verhalten am Ankerplatz kannst du gezielt mit dem offiziellen ELWIS-Fragenkatalog in der [Boatpass-App](/sbf-see-pruefungsfragen/) im Prüfungsmodus üben, das eigentliche Ankermanöver übst du am besten praktisch auf dem Wasser, idealerweise mit einem erfahrenen Fahrlehrer oder Skipper an Bord.
+Die Theoriefragen rund um Ankermanöver, Seezeichen und Verhalten am Ankerplatz kannst du gezielt mit dem offiziellen ELWIS-Fragenkatalog in der [BoatPass-App](/sbf-see-pruefungsfragen/) im Prüfungsmodus üben, das eigentliche Ankermanöver übst du am besten praktisch auf dem Wasser, idealerweise mit einem erfahrenen Fahrlehrer oder Skipper an Bord.
 
 ## Fazit
 

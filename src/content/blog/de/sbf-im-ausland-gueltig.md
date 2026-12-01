@@ -192,7 +192,7 @@ Bootfahrvorschriften im Ausland können sich ändern: neue Gesetze, veränderte 
 
 Mit dem deutschen SBF See im Scheckkartenformat und dem ICC Coastal auf der Rückseite bist du für die beliebtesten Segelreviere in Europa gut gerüstet. Kroatien und die Niederlande erkennen den ICC formell an, Italien akzeptiert ihn in der Praxis – in allen drei Ländern brauchst du auf Charteryachten in der Regel zusätzlich das SRC. Bereite deine Dokumente rechtzeitig vor, hole aktuelle Infos ein – und genieße dann unbeschwert deinen Törn auf den schönsten Gewässern Europas.
 
-Du lernst noch für deinen SBF? Die **[Boatpass-App](/)** enthält den offiziellen ELWIS-Fragenkatalog mit Prüfungsmodus – ideal zum Vorbereiten, wo immer du gerade bist. So kommst du gut vorbereitet in die Prüfung und bald darauf auf das Wasser.
+Du lernst noch für deinen SBF? Die **[BoatPass-App](/)** enthält den offiziellen ELWIS-Fragenkatalog mit Prüfungsmodus – ideal zum Vorbereiten, wo immer du gerade bist. So kommst du gut vorbereitet in die Prüfung und bald darauf auf das Wasser.
 
 ## Quellen
 

@@ -4,13 +4,18 @@ import PracticeBridge from '../../components/PracticeBridge.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
-import PageFacts from '../../components/page/PageFacts.astro';
+import PageTable from '../../components/page/PageTable.astro';
+import PageStage from '../../components/page/PageStage.astro';
+import PageStrip from '../../components/page/PageStrip.astro';
+import PageToc from '../../components/page/PageToc.astro';
 import PageLink from '../../components/page/PageLink.astro';
 import Icon from '../../components/Icon.astro';
 import CatalogSources from '../../components/CatalogSources.astro';
 import BoatSchoolFinder from '../../components/BoatSchoolFinder.astro';
 import type { IconName } from '../../icons';
 import { PLAY_STORE_URL, schemaOffers } from '../../data/stores';
+import PageFaq from '../../components/page/PageFaq.astro';
+import LicenceTopics from '../../components/LicenceTopics.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -26,7 +31,7 @@ const breadcrumbSchema = {
 const faqs = [
   {
     q: 'Where is the SBF Coastal valid?',
-    a: 'The SBF Coastal is valid on Germany\'s maritime waterways: the North and Baltic Sea coastal waters up to three nautical miles off the mainland coast, and the fairways within the twelve-nautical-mile zone. It also covers the seaward estuaries of the Ems, Weser, Elbe, Trave and Warnow and the Kiel Canal; unlike the SBF Inland, there is no limit on boat length.',
+    a: 'The SBF Coastal is valid on Germany\'s maritime waterways: the North and Baltic Sea coastal waters up to three nautical miles seaward of the baseline, and the fairways within the twelve-nautical-mile zone. It also covers the Kiel Canal and the lower reaches of the major rivers (the Weser up to Bremen, the Elbe up to the Port of Hamburg, the Trave up to Lübeck, the Warnow up to Rostock and the lower Ems); unlike the SBF Inland, there is no limit on boat length.',
   },
   {
     q: 'How does the SBF Coastal theory exam work?',
@@ -34,15 +39,15 @@ const faqs = [
   },
   {
     q: 'What is the navigation task?',
-    a: 'In the navigation task you work with an official training chart: reading and converting courses, plotting bearings, determining your own position and working out distance, time and speed. Tides do not come up in it. It is considered the most demanding part of the exam – which is why you practice it specifically and separately from the question paper with Boatpass.',
+    a: 'In the navigation task you work with an official training chart: reading and converting courses, plotting bearings, determining your own position and working out distance, time and speed. Tides do not come up in it. It is considered the most demanding part of the exam – which is why you practice it specifically and separately from the question paper with BoatPass.',
   },
   {
     q: 'What requirements do I have to meet?',
-    a: 'The minimum age for the SBF Coastal under engine is 16. A driving school is not required – the official ELWIS question catalog is freely available, so you can learn the theory independently. For the practical part, at least one day of practice on the water is recommended.',
+    a: 'The minimum age for the SBF Coastal under engine is 16. A driving school is not required – the official ELWIS question catalogue is freely available, so you can learn the theory independently. For the practical part, at least one day of practice on the water is recommended.',
   },
   {
     q: 'Is it worth combining with the SBF Inland?',
-    a: 'Yes. Anyone who takes Inland and Coastal together in a combined exam pays around €178.61 – significantly less than for two individual exams (€130.78 + €148.38). Many basic questions are identical, so the study effort for both licenses overlaps strongly.',
+    a: 'Yes. Anyone who takes Inland and Coastal together in a combined exam pays around €178.61 – significantly less than for two individual exams (€130.78 + €148.38). All 72 basic questions are identical, so the study effort for both licences overlaps strongly.',
   },
 ];
 
@@ -62,8 +67,8 @@ const definedTermSchema = {
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "SBF Coastal",
-  "alternateName": "German coastal boating license",
-  "description": "The coastal boating license (SBF Coastal) permits navigation on maritime waterways – the North and Baltic Sea within the 3-nautical-mile zone. It is the prerequisite for operating recreational boats in the German coastal area.",
+  "alternateName": "German coastal boating licence",
+  "description": "The coastal boating licence (SBF Coastal) permits navigation on maritime waterways – the North and Baltic Sea within the 3-nautical-mile zone. It is the prerequisite for operating recreational boats in the German coastal area.",
   "url": "https://boatpass.de/en/sbf-coastal/",
   "inLanguage": "en",
 };
@@ -74,12 +79,12 @@ const courseSchema = {
   "@context": "https://schema.org",
   "@type": "Course",
   "name": "SBF Coastal Exam Preparation",
-  "description": "Complete preparation for the theory exam of the German coastal boating license (SBF Coastal) with the full official ELWIS question catalog, exam simulation and targeted training of the navigation task (chartwork).",
+  "description": "Complete preparation for the theory exam of the German coastal boating licence (SBF Coastal) with the full official ELWIS question catalogue, exam simulation and targeted training of the navigation task (chartwork).",
   "url": "https://boatpass.de/en/sbf-coastal/",
   "inLanguage": "en",
   "provider": {
     "@type": "Organization",
-    "name": "Boatpass",
+    "name": "BoatPass",
     "url": "https://boatpass.de",
   },
   "educationalLevel": "Beginner",
@@ -88,7 +93,7 @@ const courseSchema = {
     "Navigation marks and lights",
     "Navigation and chartwork",
     "Tides and current set",
-    "Official SBF Coastal question catalog incl. navigation task",
+    "Official SBF Coastal question catalogue incl. navigation task",
   ],
   "hasCourseInstance": {
     "@type": "CourseInstance",
@@ -105,29 +110,19 @@ const courseSchema = {
 // Direct comparison Inland vs. Coastal as a decision aid
 const compare = [
   { label: 'Area', binnen: 'Rivers, canals & inland lakes', see: 'Coastal waters of North & Baltic Sea' },
-  { label: 'Mandatory from', binnen: '11.03 kW (15 HP)', see: '11.03 kW (15 HP)' },
-  { label: 'Boat length', binnen: 'under engine max. 20 m', see: 'no limit' },
+  { label: 'Mandatory', binnen: 'above 11.03 kW (15 HP)', see: 'above 11.03 kW (15 HP)' },
+  { label: 'Boat length', binnen: 'under engine less than 20 m', see: 'no limit' },
   { label: 'Theory exam', binnen: '30 questions · 45 min', see: '30 questions + navigation · 60 min' },
   { label: 'Navigation task', binnen: '–', see: 'yes (chart task)' },
   { label: 'Exam fee 2026', binnen: '€130.78', see: '€148.38' },
   { label: 'Minimum age', binnen: '16 years', see: '16 years' },
 ];
 
-const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Maritime law', desc: 'Right-of-way rules, navigation lights & collision regulations', count: 130, icon: 'scale' },
-  { name: 'Navigation & charts', desc: 'Chartwork, courses, tides & current', count: 72, icon: 'compass' },
-  { name: 'Safety', desc: 'Rescue equipment, distress signals & safety behavior', count: 40, icon: 'shield' },
-  { name: 'Signals & marks', desc: 'Sound, visual and sea marks', count: 28, icon: 'bell' },
-  { name: 'Meteorology', desc: 'Wind, weather, tide tables & forecasting', count: 10, icon: 'cloud' },
-  { name: 'General', desc: 'General fundamentals & seamanship', count: 5, icon: 'document' },
-  { name: 'Navigation tasks', desc: '15 chart tasks of 9 questions each: courses, bearings, position & dead-reckoning error', count: 135, icon: 'target' },
-];
-
 ---
 
 <BaseLayout
-  title="Learn SBF Coastal – Boating License App"
-  description="Study for the SBF Coastal (SBF See) with the Boatpass app: official ELWIS question catalog, realistic exam simulation & navigation tasks. Start for free."
+  title="Learn SBF Coastal – Boating Licence App"
+  description="Study for the SBF Coastal (SBF See) with the BoatPass app: official ELWIS question catalogue, realistic exam simulation & navigation tasks. Start for free."
   lang="en"
   altUrl="https://boatpass.de/sbf-see/"
 >
@@ -140,19 +135,15 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
   <!-- Seitenkopf und Lesespalte (Spec Runde 2, 5.3) -->
   <PageHead
     lang="en"
-    eyebrow="Coastal Boating License"
-    lede="Prepare for the SBF Coastal exam with the official ELWIS question catalog. Including the navigation exam – with exam simulation and targeted mistake training."
+    eyebrow="Coastal Boating Licence"
+    lede="Prepare for the SBF Coastal exam with the official ELWIS question catalogue. Including the navigation exam – with exam simulation and targeted mistake training."
     cta
   >
     Learn SBF Coastal –<br />the smart study app
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="en"
+    <PageStage slot="media" lang="en" photo="see" screen="see" />
+    <PageStrip
+      slot="after"
       title="At a glance"
-      product="sbfSee"
       items={[
         { k: 'Theory exam', v: '39 questions · 60 min' },
         { k: 'Navigation task', v: '9 questions, at least 7 correct' },
@@ -161,22 +152,22 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Minimum age', v: '16 years' },
       ]}
     />
+  </PageHead>
 
-    <!-- Answer-Snippet: short, quotable direct answer for search engines & AI -->
-    <section class="pg-section">
-      <div class="pg-answer">
-        <p class="pg-answer-label">In short</p>
-        <p class="pg-answer-text">
-          The SBF Coastal (German coastal boating license) is the official permit for recreational boats on the maritime waterways of the North and Baltic Sea. The theory exam covers 39 questions in 60 minutes: a paper of 30 questions (at least 5 of 7 basic and 18 of 23 specific questions correct) plus a navigation task with 9 questions (at least 7 correct). The exam draws on the official ELWIS coastal question catalog; Boatpass trains all content including navigation with exam simulation and mistake training.
-        </p>
-      </div>
-    </section>
+  <PageLayout>
+    <PageToc slot="aside" lang="en" />
 
     <!-- What is SBF Coastal -->
     <section class="pg-section">
       <h2 class="pg-h2">What is the SBF Coastal?</h2>
+      <div class="pg-answer pg-answer--in">
+        <p class="pg-answer-label">In short</p>
+        <p class="pg-answer-text">
+          The SBF Coastal (German coastal boating licence) is the official permit for recreational boats on the maritime waterways of the North and Baltic Sea. The theory exam covers <strong>39 questions in 60 minutes</strong>: a paper of 30 questions (at least <strong>5 of 7 basic and 18 of 23 specific questions</strong> correct) plus a navigation task with 9 questions (at least 7 correct). The exam draws on the official ELWIS coastal question catalogue; BoatPass trains all content including navigation with exam simulation and mistake training.
+        </p>
+      </div>
       <p class="pg-p">
-        The <strong>coastal boating license (SBF Coastal)</strong> permits navigation on maritime waterways – the North and Baltic Sea within the 3-nautical-mile zone. It is the prerequisite for operating recreational boats in the German coastal area and the basis for the <strong>ICC (International Certificate of Competence)</strong>.
+        The <strong>coastal boating licence (SBF Coastal)</strong> permits navigation on maritime waterways – the North and Baltic Sea within the 3-nautical-mile zone. It is the prerequisite for operating recreational boats in the German coastal area and the basis for the <strong>ICC (International Certificate of Competence)</strong>.
       </p>
       <p class="pg-p">
         The SBF Coastal can be obtained separately or combined with the SBF Inland. The combination is possible in a single exam and is cheaper than two individual exams.
@@ -185,11 +176,11 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 
     <!-- How the app helps: placed right after the intro because visitors first want to know whether the app has the real questions (design audit 2026-11-28) -->
     <section class="pg-section">
-      <h2 class="pg-h2">How Boatpass helps with the SBF Coastal</h2>
+      <h2 class="pg-h2">How BoatPass helps with the SBF Coastal</h2>
       <div class="pg-rows">
         {([
-          { icon: 'book', title: 'Complete ELWIS coastal catalog', desc: 'All official questions for the SBF Coastal – including navigation – always up to date.' },
-          { icon: 'compass', title: 'Practice navigation questions specifically', desc: 'The navigation tasks are the hardest part. Boatpass trains them separately.' },
+          { icon: 'book', title: 'Complete ELWIS coastal catalogue', desc: 'All official questions for the SBF Coastal – including navigation – always up to date.' },
+          { icon: 'compass', title: 'Practice navigation questions specifically', desc: 'The navigation tasks are the hardest part. BoatPass trains them separately.' },
           { icon: 'target', title: 'Exam simulation', desc: 'Real exam conditions: 39 questions, 60 minutes, separate passing thresholds – just like on exam day.' },
           { icon: 'refresh', title: 'Mistake training', desc: 'Only practice the questions you don\'t know yet – no wasting time.' },
         ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
@@ -206,36 +197,11 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </div>
     </section>
 
-    <!-- Source transparency: official question catalog -->
-    <section class="pg-section">
-      <CatalogSources lang="en" only="see" />
-    </section>
+    <!-- Source transparency: official question catalogue -->
+    <CatalogSources lang="en" only="see" />
 
-    <!-- Exam structure -->
-    <section class="pg-section">
-      <h2 class="pg-h2">SBF Coastal exam: structure & passing threshold</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Theory exam</p>
-          <p class="pg-card-text">39 questions · 60 minutes<br>incl. navigation</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Basic questions</p>
-          <p class="pg-card-text">7 questions<br>at least 5 correct</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Navigation questions</p>
-          <p class="pg-card-text">9 questions<br>at least 7 correct</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Question catalog</p>
-          <p class="pg-card-text">Official<br>ELWIS coastal catalog</p>
-        </div>
-      </div>
-      <p class="pg-note">
-        The SBF Coastal includes a <strong>navigation task</strong> – this is the most demanding part of the exam. How to solve each task type is shown in the overview <a href="/en/sbf-coastal-navigation-tasks/" class="pg-inline-link">SBF Coastal navigation tasks step by step</a>. Boatpass trains all question types in a targeted way. The official exam fee in 2026 is <strong>€148.38</strong> (theory + practice).
-      </p>
-    </section>
+    <!-- Themen mit Fragen (Audit 2, U11) -->
+    <LicenceTopics lang="en" catalog="see" />
 
     <PracticeBridge variant="navigation" lang="en" />
 
@@ -243,7 +209,10 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Process: from registration to the practical part</h2>
       <p class="pg-p">
-        You register with a recognized examination board (e.g. DMYV). First you take the theory exam incl. navigation task, then comes the <strong>practical exam</strong> on the water.
+        You register with a recognised examination board of the DMYV or DSV. First you take the theory exam incl. navigation task, then comes the <strong>practical exam</strong> on the water.
+      </p>
+      <p class="pg-p">
+        The SBF Coastal includes a <strong>navigation task</strong> – this is the most demanding part of the exam. How to solve each task type is shown in the overview <a href="/en/sbf-coastal-navigation-tasks/" class="pg-inline-link">SBF Coastal navigation tasks step by step</a>.
       </p>
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
@@ -251,8 +220,8 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
           <p class="pg-card-text">Application to the examination board, passport photo and ID – minimum age 16.</p>
         </div>
         <div class="pg-card">
-          <p class="pg-card-title">Practical maneuvers</p>
-          <p class="pg-card-text">Coming alongside and casting off, turning, stopping and the man-overboard maneuver.</p>
+          <p class="pg-card-title">Practical manoeuvres</p>
+          <p class="pg-card-text">Coming alongside and casting off, turning, stopping and the man-overboard manoeuvre.</p>
         </div>
         <div class="pg-card">
           <p class="pg-card-title"><a href="/en/blog/most-important-knots-sbf/" class="pg-card-link">Knots</a></p>
@@ -269,7 +238,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">What does the SBF Coastal cost?</h2>
       <p class="pg-p">
-        Only the official <strong>exam fee of €148.38</strong> (theory + practice) is fixed. The biggest cost block is the preparation course – anyone who learns the theory themselves with the official ELWIS catalog saves exactly that item.
+        Only the official <strong>exam fee of €148.38</strong> (theory + practice) is fixed. The biggest cost block is the preparation course – anyone who learns the theory themselves with the official ELWIS catalogue saves exactly that item.
       </p>
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
@@ -278,11 +247,11 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
         <div class="pg-card">
           <p class="pg-kpi">≈ €500–650</p>
-          <p class="pg-card-text">Complete course (optional)</p>
+          <p class="pg-card-text">Total with a course, exam included (course optional)</p>
         </div>
         <div class="pg-card">
           <p class="pg-kpi pg-kpi--accent">from €9.99</p>
-          <p class="pg-card-text">Learn theory with Boatpass</p>
+          <p class="pg-card-text">Learn theory with BoatPass</p>
         </div>
       </div>
       <PageLink lang="en" href="/en/sbf-costs/">All SBF costs in detail</PageLink>
@@ -292,12 +261,12 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Where may I navigate with the SBF Coastal?</h2>
       <p class="pg-p">
-        The SBF Coastal is valid on the <strong>maritime waterways</strong>: the coastal waters of the North and Baltic Sea up to three nautical miles off the mainland coast, the fairways within the twelve-nautical-mile zone, as well as the seaward estuaries of the Ems, Weser, Elbe, Trave and Warnow and the Kiel Canal. Unlike the SBF Inland, there is no limit on boat length.
+        The SBF Coastal is valid on the <strong>maritime waterways</strong>: the coastal waters of the North and Baltic Sea up to three nautical miles seaward of the baseline, the fairways within the twelve-nautical-mile zone, as well as the Kiel Canal and the lower reaches of the major rivers: the Weser up to Bremen, the Elbe up to the Port of Hamburg, the Trave up to Lübeck, the Warnow up to Rostock and the lower Ems. Unlike the SBF Inland, there is no limit on boat length.
       </p>
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
           <p class="pg-card-title">Where it's valid</p>
-          <p class="pg-card-text">Coastal waters of the North and Baltic Sea, estuary areas and the Kiel Canal.</p>
+          <p class="pg-card-text">Coastal waters of the North and Baltic Sea, the lower reaches of the major rivers and the Kiel Canal.</p>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">Requirements</p>
@@ -314,69 +283,17 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">SBF Coastal or Inland – what do you need?</h2>
       <p class="pg-p">
-        Coastal and Inland are two separate licenses. Anyone who wants to navigate both areas can take them together more cheaply in a
+        Coastal and Inland are two separate licences. Anyone who wants to navigate both areas can take them together more cheaply in a
         <strong>combined exam</strong> (around €178.61 instead of twice separately).
       </p>
-      <!-- min-width activates the overflow-x wrapper's horizontal scroll on narrow screens (like AppComparisonTable/CatalogSources). Without it the table was squeezed to phone width instead, crushing the three columns into unreadable multi-line cells. -->
-      <div class="pg-table">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col"></th>
-              <th scope="col">SBF Inland</th>
-              <th scope="col">SBF Coastal</th>
-            </tr>
-          </thead>
-          <tbody>
-            {compare.map((row, i) => (
-              <tr>
-                <th scope="row">{row.label}</th>
-                <td>{row.binnen}</td>
-                <td>{row.see}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <PageTable hideFirst cols={['Feature', 'SBF Inland', 'SBF Coastal']} rows={compare.map((r) => ({ label: r.label, cells: [r.binnen, r.see] }))} />
       <PageLink lang="en" href="/en/sbf-inland/" class="pg-link--spaced">View SBF Inland in detail</PageLink>
     </section>
 
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Frequently asked questions about the SBF Coastal</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
-    </section>
-
-    <!-- Learn by category -->
-    <section class="pg-section">
-      <h2 class="pg-h2">Learn by category</h2>
-      <p class="pg-p">
-        The official ELWIS question catalog comprises 285 questions and 15 navigation tasks. In the app you practise {categories.reduce((s, c) => s + c.count, 0)} questions across {categories.length} topic areas, because each navigation task consists of 9 sub-questions – practice in a targeted way based on your weak spots.
-      </p>
-      <p class="pg-note pg-note--sm">
-        Source: official question catalog (DSV/DMYV) on <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
-      </p>
-      <div class="pg-rows">
-        {categories.map(c => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={c.icon} size={20} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{c.name}</p>
-              <p class="pg-row-text">{c.desc}</p>
-            </div>
-            <span class="pg-pill">{c.count} questions</span>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Internal links -->

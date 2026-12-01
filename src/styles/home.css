@@ -14,10 +14,8 @@
      pausiert außerhalb des Bildschirms und steht bei reduzierter Bewegung.
    Alle Klassen tragen das Präfix h- (bzw. hh-, hj-, … je Abschnitt).
    Tokens liegen seit 2026-10-17 in brand.css (seitenweit); hier bleiben
-   Layout, Bausteine und die Archivo-Einbindung der Startseite.
+   Layout und Bausteine der Startseite.
    ===================================================================== */
-
-@import '@fontsource-variable/archivo/wdth.css';
 
 .home {
   color: var(--h-text);
@@ -58,9 +56,10 @@
   margin: 0;
   max-width: 17ch;
   font-family: var(--h-display);
+  word-spacing: var(--h-ws);
   font-stretch: 84%;
   font-weight: 720;
-  font-size: clamp(2.3rem, 5.2vw, 4.4rem);
+  font-size: clamp(var(--h-t8), 5.2vw, 4.4rem);
   line-height: 0.96;
   letter-spacing: -0.018em;
   color: var(--h-ink);
@@ -69,7 +68,7 @@
 .hs-lede {
   margin: 20px 0 0;
   max-width: 52ch;
-  font-size: clamp(1.02rem, 1.25vw, 1.15rem);
+  font-size: clamp(var(--h-t4), 1.25vw, var(--h-t5));
   line-height: 1.62;
   color: var(--h-muted);
   text-wrap: pretty;
@@ -120,7 +119,7 @@
   border: 1px solid var(--h-line-2);
   border-radius: var(--h-r-pill);
   font-family: var(--h-sans);
-  font-size: 13px;
+  font-size: var(--h-t1);
   line-height: 1.4;
   color: var(--h-text);
 }

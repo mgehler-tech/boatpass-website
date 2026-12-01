@@ -1,56 +1,65 @@
 ---
+// Die Seite wird für jede unbekannte Adresse ausgeliefert. Ein Hauptweg, ein
+// zweiter Weg, darunter die vier meistbesuchten Seiten als Textlinks.
+import ThemePicture from '../components/ThemePicture.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { PLAY_STORE_URL } from '../data/stores';
+import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
+import waterDay from '../assets/images/hero/water-day-wide.webp';
+import waterDusk from '../assets/images/hero/water-dusk-wide.webp';
+import '../styles/page.css';
 
-const playStoreUrl = PLAY_STORE_URL;
+const links = [
+  { href: '/sbf-binnen/', label: 'SBF Binnen' },
+  { href: '/sbf-see/', label: 'SBF See' },
+  { href: '/sbf-binnen-pruefungsfragen/', label: 'Prüfungsfragen' },
+  { href: '/faq/', label: 'Häufige Fragen' },
+];
 ---
 
 <BaseLayout
-  title="Seite nicht gefunden – zurück zur Boatpass-App"
-  description="Diese Seite existiert nicht oder wurde verschoben. Finde zurück zur Boatpass-Startseite oder zu den SBF-Lerninhalten für Binnen, See und Funkzeugnisse."
+  title="Seite nicht gefunden – zurück zur BoatPass-App"
+  description="Diese Seite existiert nicht oder wurde verschoben. Finde zurück zur BoatPass-Startseite oder zu den SBF-Lerninhalten für Binnen, See und Funkzeugnisse."
   lang="de"
   hasAlternate={false}
   noindex={true}
   showCta={false}
   currentPath="/"
 >
-  <div style="min-height:60vh; display:flex; align-items:center; justify-content:center; padding:120px 24px 80px; text-align:center;">
-    <div style="max-width:560px;">
-      <div style="font-size:88px; font-weight:900; letter-spacing:-4px; color:#3366FF; line-height:1; margin-bottom:8px;">404</div>
-      <h1 style="font-size:clamp(26px,4vw,36px); font-weight:900; letter-spacing:-1.5px; color:#1A1F36; margin-bottom:14px;">
-        Hier ist Niemand an Bord
-      </h1>
-      <p style="font-size:17px; color:#656B78; line-height:1.65; margin-bottom:32px;">
-        Diese Seite gibt es nicht (mehr) oder die Adresse hat einen Tippfehler. Steuere zurück in sicheres Fahrwasser:
+  <DisplayFontPreload slot="head" />
+
+  <section class="nf h-container">
+    <div>
+      <h1 class="pg-title">Hier ist nur Wasser.</h1>
+      <p class="pg-lede">Diese Seite gibt es nicht (mehr), oder die Adresse hat einen Tippfehler.</p>
+      <p class="pg-actions">
+        <a class="h-btn h-btn--plain" href="/">Zur Startseite</a>
+        <a class="h-btn2" href="/tools/welcher-bootsfuehrerschein/">Welcher Schein passt?</a>
       </p>
-      <!-- Aktions-Buttons als eine konsistente Gruppe: einheitliches, am 8px-Raster
-           ausgerichtetes Padding (14px 24px) statt der bisherigen, willkürlichen und
-           untereinander abweichenden Werte (13px 24px beim Primär-, 13px 22px bei den
-           Sekundär-Buttons). 14px vertikal entspricht der projektweiten Button-Konvention
-           (Hero-CTA, Preis-CTAs) und hält die Touch-Fläche sicher über 44px (WCAG 2.5.5);
-           der einheitliche 24px-Horizontalwert lässt die Reihe sauber ausgerichtet wirken.
-           Corporate Design (Farben, Font-Weights, Radius) bleibt unberührt. -->
-      <div style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-bottom:36px;">
-        <a href="/" style="font-size:15px; font-weight:700; color:white; background:#3366FF; padding:14px 24px; border-radius:14px; text-decoration:none; box-shadow:0 8px 24px rgba(51,102,255,0.25);">Zur Startseite</a>
-        <a href="/sbf-binnen/" style="font-size:15px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.15); padding:14px 24px; border-radius:14px; text-decoration:none;">SBF Binnen</a>
-        <a href="/sbf-see/" style="font-size:15px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.15); padding:14px 24px; border-radius:14px; text-decoration:none;">SBF See</a>
-        <a href="/faq/" style="font-size:15px; font-weight:600; color:#1A1F36; background:white; border:1px solid rgba(51,102,255,0.15); padding:14px 24px; border-radius:14px; text-decoration:none;">Häufige Fragen</a>
-      </div>
-      <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" style="font-size:14px; color:#656B78; text-decoration:underline; text-underline-offset:2px;">
-        Oder lade die Boatpass-App für iPhone oder Android →
-      </a>
+      <ul class="nf-links">
+        {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+        <li><a href="/en/" hreflang="en" lang="en">English version</a></li>
+      </ul>
     </div>
-  </div>
+    <div class="nf-photo">
+      <ThemePicture day={waterDay} dusk={waterDusk} widths={[640, 1120]} sizes="(min-width: 1024px) 560px, 100vw" eager />
+    </div>
+  </section>
 
   <style>
-    html.dark h1 { color: #E2E8F0; }
-    html.dark p  { color: #94A3B8; }
-    html.dark a[style*="background:white"],
-    html.dark a[style*="background: white"] {
-      background: #1A2140 !important;
-      color: #E2E8F0 !important;
-      border-color: rgba(90, 120, 255, 0.22) !important;
+    .nf {
+      display: grid;
+      gap: 40px 64px;
+      padding-top: calc(64px + clamp(40px, 6vw, 72px));
+      padding-bottom: clamp(56px, 7vw, 96px);
     }
-    html.dark a[style*="color:#656B78"] { color: #94A3B8 !important; }
+    .nf .pg-title { margin-top: 0; }
+    .nf-links { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 24px 0 0; padding: 0; list-style: none; }
+    .nf-links a { display: inline-flex; align-items: center; min-height: 44px; font: 600 var(--h-t4)/1.3 var(--h-sans); color: var(--h-blue-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    .nf-photo { overflow: hidden; border-radius: var(--h-r-lg); height: clamp(240px, 44vw, 460px); }
+    .nf-photo :global(img) { width: 100%; height: 100%; object-fit: cover; }
+    @media (min-width: 1024px) {
+      .nf { grid-template-columns: minmax(0, 1fr) minmax(0, 560px); align-items: center; }
+      .nf-photo { height: 460px; }
+    }
   </style>
 </BaseLayout>

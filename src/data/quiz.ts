@@ -1,5 +1,5 @@
 /**
- * Zehn echte Fragen aus der Boatpass-App für das „Probier's aus"-Quiz auf der
+ * Zehn echte Fragen aus der BoatPass-App für das „Probier's aus"-Quiz auf der
  * Startseite (Lernweg, Etappe 02).
  *
  * Herkunft: quiz-questions.json ist wortgleich aus den Katalog-Dateien der

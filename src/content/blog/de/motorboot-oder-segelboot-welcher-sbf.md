@@ -3,7 +3,7 @@ title: "Motorboot oder Segelboot – welcher SBF und welche Praxis?"
 seoTitle: "Motorboot oder Segelboot: welcher SBF?"
 description: "Motor oder Segel für den Sportbootführerschein? Unterschiede bei Geltungsbereich, Theorie, Praxis und Lernaufwand – damit du die richtige Wahl triffst."
 date: 2026-07-15
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Vorbereitung"]
 readingTime: 8
 lang: de
@@ -12,8 +12,8 @@ altSlug: "motorboat-or-sailboat-which-sbf"
 faq:
   - question: "Unterscheidet der SBF Binnen zwischen Motor und Segel?"
     answer: "Ja. Der SBF Binnen hat zwei getrennte Geltungsbereiche: unter Motor und unter Segel. Für den Geltungsbereich Segeln kommen 47 zusätzliche Segelfragen und eine eigene praktische Prüfung hinzu. Das Mindestalter liegt unter Motor bei 16 Jahren, unter Segel bereits bei 14 Jahren."
-  - question: "Gilt der SBF See für Motor und Segel gemeinsam?"
-    answer: "Ja. Beim SBF See gibt es keine Aufteilung – der Schein deckt Motor- und Segelboote auf Seeschifffahrtsstraßen gemeinsam ab. Der Fragenkatalog umfasst 285 Fragen ohne gesonderten Segelblock, das Mindestalter liegt einheitlich bei 16 Jahren. Praktische Segelerfahrung sollte man trotzdem gezielt sammeln."
+  - question: "Gilt der SBF See auch fürs Segeln?"
+    answer: "Der SBF See ist eine Fahrerlaubnis für Boote mit Antriebsmaschine (§ 4 SpFV). Reines Segeln ist auf Seeschifffahrtsstraßen führerscheinfrei. Für eine Segelyacht mit mehr als 11,03 kW Motorleistung brauchst du trotzdem den SBF See. Der Fragenkatalog umfasst 285 Fragen ohne gesonderten Segelblock, das Mindestalter liegt einheitlich bei 16 Jahren. Praktische Segelerfahrung sollte man trotzdem gezielt sammeln."
   - question: "Lohnt es sich, Motor und Segel gemeinsam zu lernen?"
     answer: "Wer sich noch nicht festlegen will oder ohnehin beides fahren möchte, spart mit einer gemeinsamen Vorbereitung eine spätere Zusatzprüfung samt neuer Anmeldung und Gebühr, zumal die Basisfragen identisch sind. Wer sicher nur Motorboot fährt, kann sich die 47 Segelfragen und die Segelpraxis sparen."
 ---
@@ -22,7 +22,7 @@ Bevor du mit der Vorbereitung auf den Sportbootführerschein loslegst, stellt si
 
 ## Der SBF Binnen unterscheidet zwischen unter Motor und unter Segel
 
-Beim [SBF Binnen](/sbf-binnen/) gibt es zwei getrennte Geltungsbereiche: **unter Motor** und **unter Segel**. Wer nur mit einem Motorboot fahren will, meldet sich zur Prüfung unter Motor an. Wer auch oder ausschließlich segeln möchte, braucht zusätzlich den Geltungsbereich unter Segel, und das wirkt sich an mehreren Stellen aus:
+Beim [SBF Binnen](/sbf-binnen/) gibt es zwei getrennte Geltungsbereiche: **unter Motor** und **unter Segel**. Wer nur mit einem Motorboot fahren will, meldet sich zur Prüfung unter Motor an. Wer auch oder ausschließlich segeln möchte, braucht den Geltungsbereich unter Segel. Pflicht ist er für Boote mit mehr als 6 m² Segelfläche allerdings nur auf den Berliner und Brandenburger Strecken aus Anlage 8 der SpFV (zum Beispiel Wannsee, Tegeler See und Müggelsee); Vercharterer und Vereine verlangen ihn oft auch anderswo. Er wirkt sich an mehreren Stellen aus:
 
 - **Mindestalter:** Für den SBF Binnen unter Motor gilt ein Mindestalter von 16 Jahren, für den Erwerb unter Segel reichen bereits 14 Jahre.
 - **Theorie:** Zusätzlich zu den [72 Basisfragen](/sbf-basisfragen/) und 181 spezifischen Binnenfragen kommen für den Geltungsbereich Segeln [47 weitere Segelfragen](/sbf-binnen-pruefungsfragen/segeln/) hinzu, die eigens gelernt werden müssen.
@@ -30,11 +30,11 @@ Beim [SBF Binnen](/sbf-binnen/) gibt es zwei getrennte Geltungsbereiche: **unter
 
 Wer den SBF Binnen ausschließlich unter Motor ablegt, muss die Segelfragen nicht lernen und keine Segelpraxis nachweisen. Umgekehrt gilt: Wer nur unter Segel fahren will, kann sich theoretisch auf diesen Geltungsbereich beschränken, allerdings deckt die Praxis der meisten Bootsschulen und Ausbilder in der Realität häufig beide Bereiche gemeinsam ab, weil sich viele Manöver ergänzen.
 
-## Der SBF See gilt für Motor und Segel gemeinsam
+## Der SBF See gilt nur für den Motor
 
-Beim [SBF See](/sbf-see/) gibt es diese Aufteilung nicht. Der amtliche Fragenkatalog für den SBF See umfasst 72 Basisfragen und 213 spezifische See-Fragen, zusammen 285 Fragen, ohne einen gesonderten Block für Segelfragen wie beim SBF Binnen. Der Schein deckt damit sowohl das Führen von Motorbooten als auch von Segelbooten auf Seeschifffahrtsstraßen ab. Das Mindestalter liegt einheitlich bei 16 Jahren.
+Beim [SBF See](/sbf-see/) gibt es diese Aufteilung nicht. Der amtliche Fragenkatalog für den SBF See umfasst 72 Basisfragen und 213 spezifische See-Fragen, zusammen 285 Fragen, ohne einen gesonderten Block für Segelfragen wie beim SBF Binnen. Er ist eine Fahrerlaubnis für Sportboote **mit Antriebsmaschine** (§ 4 SpFV). Für reines Segeln ist auf Seeschifffahrtsstraßen kein Führerschein vorgeschrieben; eine Segelyacht, deren Motor mehr als 11,03 kW (15 PS) leistet, darfst du aber nur mit SBF See führen. Das Mindestalter liegt einheitlich bei 16 Jahren.
 
-Das bedeutet nicht, dass Segeln auf See keine zusätzliche Übung erfordert, im Gegenteil: Wer auf Küstengewässern segeln will, sollte gezielt praktische Erfahrung unter Segel sammeln, unabhängig davon, dass der theoretische Fragenkatalog nicht separat danach unterscheidet. Wie sich der SBF See sonst vom SBF Binnen unterscheidet, etwa bei der zusätzlichen Navigationsaufgabe, erklärt der Beitrag [SBF Binnen vs. SBF See](/blog/sbf-binnen-vs-see/).
+Das bedeutet nicht, dass Segeln auf See keine zusätzliche Übung erfordert, im Gegenteil: Wer auf Küstengewässern segeln will, sollte gezielt praktische Erfahrung unter Segel sammeln, denn Segeln wird beim SBF See weder in der Theorie noch in der Praxis geprüft. Dafür gibt es freiwillige Scheine wie den SKS. Wie sich der SBF See sonst vom SBF Binnen unterscheidet, etwa bei der zusätzlichen Navigationsaufgabe, erklärt der Beitrag [SBF Binnen vs. SBF See](/blog/sbf-binnen-vs-see/).
 
 ## Theorie-Aufwand: Wie viel mehr Lernstoff bringt Segeln?
 
@@ -90,11 +90,11 @@ Wenn du dir noch unsicher bist, welcher Schein und welcher Geltungsbereich zu de
 
 ## Fazit
 
-Motor oder Segel ist mehr als eine Geschmacksfrage, sie entscheidet direkt darüber, wie viel Theorie du lernst und welche praktischen Fertigkeiten du nachweisen musst. Beim SBF Binnen bedeutet der Geltungsbereich Segeln zusätzliche 47 Fragen und eine eigene praktische Prüfung, beim SBF See ist die Trennung dagegen theoretisch nicht vorgesehen, während die praktische Segelerfahrung trotzdem gezielt geübt werden sollte. Überlege dir vor der Anmeldung ehrlich, wie du künftig fahren willst, das spart Lernzeit und unnötige Zusatzprüfungen. Mit der [Bootsführerschein-App von Boatpass](/) kannst du den kompletten offiziellen ELWIS-Fragenkatalog lernen, inklusive der Segelfragen, und gezielt im Prüfungsmodus üben, egal für welchen Geltungsbereich du dich entscheidest.
+Motor oder Segel ist mehr als eine Geschmacksfrage, sie entscheidet direkt darüber, wie viel Theorie du lernst und welche praktischen Fertigkeiten du nachweisen musst. Beim SBF Binnen bedeutet der Geltungsbereich Segeln zusätzliche 47 Fragen und eine eigene praktische Prüfung, der SBF See gilt dagegen nur für den Motor, die Segelpraxis solltest du trotzdem gezielt üben. Überlege dir vor der Anmeldung ehrlich, wie du künftig fahren willst, das spart Lernzeit und unnötige Zusatzprüfungen. Mit der [Bootsführerschein-App von BoatPass](/) kannst du den kompletten offiziellen ELWIS-Fragenkatalog lernen, inklusive der Segelfragen, und gezielt im Prüfungsmodus üben, egal für welchen Geltungsbereich du dich entscheidest.
 
 ## Quellen
 
 - [Sportbootführerscheinverordnung (SpFV), § 6](https://www.gesetze-im-internet.de/spfv/__6.html) – Mindestalter 16 Jahre mit Antriebsmaschine, 14 Jahre unter Segel
 - [SpFV, Anlage 4](https://www.gesetze-im-internet.de/spfv/anlage_4.html) – praktische Prüfung getrennt nach Antriebsart, Pflicht- und sonstige Manöver mit Antriebsmaschine und unter Segel
-- [ELWIS – Sportbootführerscheine](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node.html) – Führerscheinpflicht ab 11,03 kW (Verbrennungsmotor) bzw. 7,5 kW (Elektromotor), SBF See nur mit Antriebsmaschine
+- [ELWIS – Sportbootführerscheine](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node.html) – Führerscheinpflicht über 11,03 kW (Verbrennungsmotor) bzw. 7,5 kW (Elektromotor), SBF See nur mit Antriebsmaschine
 - [ELWIS – Fragenkatalog Binnen](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html) und [Fragenkatalog See](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html) – 72 Basisfragen, 181 spezifische Binnenfragen, 47 Segelfragen und 213 spezifische See-Fragen

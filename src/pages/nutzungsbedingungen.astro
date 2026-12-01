@@ -3,11 +3,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
+import PageToc from '../components/page/PageToc.astro';
 ---
 
 <BaseLayout
-  title="Nutzungsbedingungen der Boatpass SBF-Lernapp"
-  description="Nutzungsbedingungen der Boatpass-Apps für Android und iOS sowie der Website: Einmalkauf statt Abo, Nutzungsrechte, Haftung und dein Widerrufsrecht."
+  title="Nutzungsbedingungen der BoatPass SBF-Lernapp"
+  description="Nutzungsbedingungen der BoatPass-Apps für Android und iOS sowie der Website: Einmalkauf statt Abo, Nutzungsrechte, Haftung und dein Widerrufsrecht."
   lang="de"
   altUrl="https://boatpass.de/en/terms/"
   showCta={false}
@@ -23,6 +24,7 @@ import PageLayout from '../components/page/PageLayout.astro';
   </PageHead>
 
   <PageLayout variant="narrow">
+    <PageToc slot="aside" lang="de" />
 
     <!-- 01 Anbieter -->
     <div class="pg-card pg-card--legal">
@@ -79,11 +81,11 @@ import PageLayout from '../components/page/PageLayout.astro';
       <div class="pg-kvs">
         {[
           ['SBF Binnen', 'Kostenlos mit Tageslimit (15 Fragen/Tag). Vollzugang (300 Fragen) per Einmalkauf.'],
-          ['SBF See', 'Vollzugang (285 Fragen, alle Modi) per Einmalkauf.'],
+          ['SBF See', 'Vollzugang (420 Fragen inkl. 15 Navigationsaufgaben, alle Modi) per Einmalkauf.'],
           ['UKW-Sprechfunk (UBI)', 'Vollzugang (130 Fragen) per Einmalkauf.'],
           ['Kurzstreckenzeugnis (SRC)', 'Vollzugang (180 Fragen) per Einmalkauf.'],
           ['Langstreckenzeugnis (LRC)', 'Vollzugang (76 Fragen) per Einmalkauf.'],
-          ['Pakete', 'SBF Binnen + See als Kombi-Paket sowie das Funk-Paket (UBI + SRC + LRC).'],
+          ['Pakete', '„Binnen + See“ (SBF Binnen und SBF See) sowie das Funk-Paket (UBI + SRC + LRC).'],
           ['Weitere Kataloge', 'Z.&nbsp;B. Bodenseeschifferpatent – in Vorbereitung.'],
         ].map(([name, desc]) => (
           <div class="pg-kv">

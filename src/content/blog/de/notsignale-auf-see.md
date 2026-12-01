@@ -42,6 +42,9 @@ Für den Erwerb und die Verwendung der **roten Fallschirmrakete** (Kategorie P2)
 
 ## Nicht-pyrotechnische Notsignale
 
+![Zwei Flaggen übereinander: blau-weiß kariert, darunter blau-weiß-rot-weiß-blau gestreift](../../../assets/catalog/see/284.webp)
+*Flaggensignal: Fahrzeug in Seenot. [Amtliche Frage 284](/sbf-see-pruefungsfragen/seemannschaft-sicherheit-notsignale/#frage-284)*
+
 Neben der Pyrotechnik kennt die KVR weitere anerkannte Notzeichen, die du ohne besondere Erlaubnis abgeben darfst:
 
 - **Sprechfunk:** der gesprochene Notruf **„MAYDAY"** auf dem UKW-Seefunk-Notkanal (Kanal 16).
@@ -62,7 +65,7 @@ Wer ein Notsignal wahrnimmt, ist zur **Hilfeleistung verpflichtet**, soweit er o
 
 ## Notsignale richtig lernen
 
-In der Theorieprüfung geht es vor allem darum, die Signale zu **erkennen und ihrer Bedeutung zuzuordnen** – welche Farbe wofür steht und welches Signal du selbst geben darfst. Genau diese Fragen kannst du in der Boatpass-App gezielt üben, getrennt nach [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/). Mit Antworten und Erklärungen findest du sie auch bei den [Prüfungsfragen zu Schall- und Notsignalen im SBF Binnen](/sbf-binnen-pruefungsfragen/schallsignale-und-notsignale/) und den [SBF-See-Fragen zu Notsignalen und Seemannschaft](/sbf-see-pruefungsfragen/seemannschaft-sicherheit-notsignale/).
+In der Theorieprüfung geht es vor allem darum, die Signale zu **erkennen und ihrer Bedeutung zuzuordnen** – welche Farbe wofür steht und welches Signal du selbst geben darfst. Genau diese Fragen kannst du in der BoatPass-App gezielt üben, getrennt nach [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/). Mit Antworten und Erklärungen findest du sie auch bei den [Prüfungsfragen zu Schall- und Notsignalen im SBF Binnen](/sbf-binnen-pruefungsfragen/schallsignale-und-notsignale/) und den [SBF-See-Fragen zu Notsignalen und Seemannschaft](/sbf-see-pruefungsfragen/seemannschaft-sicherheit-notsignale/).
 
 Die akustischen Pendants im normalen Fahrbetrieb – wer wann welchen Ton gibt – haben wir im Artikel [Schallsignale beim Sportbootführerschein](/blog/schallsignale-sbf-erklaert/) zusammengefasst. Und wie du im Ernstfall ein Mann-über-Bord-Manöver fährst, liest du in unserem [MOB-Leitfaden](/blog/mann-ueber-bord-manoever/).
 

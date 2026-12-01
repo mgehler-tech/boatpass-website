@@ -3,14 +3,14 @@ title: "Verminderte Sicht und Nebel: Richtig verhalten mit dem Sportbootführers
 seoTitle: "Verminderte Sicht & Nebel: Richtig verhalten"
 description: "Nebel, Regen, Schneefall: Wie du bei verminderter Sicht sicher fährst, welche Regeln auf See und Binnen gelten und worauf es bei Schallsignalen ankommt."
 date: 2026-07-23
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 9
 lang: de
 author: "Marius Gehler"
 altSlug: "how-to-behave-in-restricted-visibility-fog"
 faq:
-  - question: "Was bedeutet „verminderte Sicht” rechtlich?"
+  - question: "Was bedeutet „verminderte Sicht“ rechtlich?"
     answer: "Verminderte Sicht liegt vor, wenn die Sichtweite durch Nebel, Regen, Schneefall oder ähnliche Ursachen nicht mehr ausreicht, um ein unerwartet auftauchendes Fahrzeug rechtzeitig zu erkennen und nach den normalen Ausweichregeln zu reagieren. Sie gilt unabhängig von Tageszeit und einer festen Meterzahl."
   - question: "Welche Geschwindigkeit ist bei verminderter Sicht vorgeschrieben?"
     answer: "Vorgeschrieben ist eine sichere Geschwindigkeit, bei der du rechtzeitig reagieren und notfalls rechtzeitig zum Stillstand kommen kannst. Ein Maschinenfahrzeug muss zudem seine Maschine für ein sofortiges Manöver bereithalten."
@@ -26,7 +26,7 @@ Nebelbänke ziehen oft überraschend schnell auf, und auch starker Regen oder Sc
 
 Verminderte Sicht liegt vor, wenn die Sicht durch Nebel, Regen, Schneefall, Dunst oder ähnliche Ursachen eingeschränkt ist. Eine feste Meterzahl gibt es dafür nicht. Entscheidend ist vielmehr, ob du dich noch „freisehen" kannst: Reicht die Sichtweite nicht mehr aus, um ein unerwartet auftauchendes Fahrzeug so rechtzeitig zu erkennen, dass du noch nach den normalen Ausweichregeln für Fahrzeuge in Sicht reagieren und eine Kollision vermeiden kannst, dann gelten die besonderen Regeln für verminderte Sicht. Das kann schon bei mäßigem Nebel der Fall sein, muss aber nicht an eine bestimmte Sichtweite in Metern gekoppelt sein, sondern hängt auch von Geschwindigkeit, Verkehrsdichte und Revier ab.
 
-Wichtig: Die Regeln für verminderte Sicht gelten unabhängig davon, ob es Tag oder Nacht ist, und unabhängig davon, ob du selbst andere Fahrzeuge schon sehen kannst. Solange **du nicht sicher davon ausgehen kannst, dass andere Fahrzeuge dich rechtzeitig sehen und du sie rechtzeitig siehst**, befindest du dich im Bereich verminderter Sicht.
+Wichtig: Die Regeln für verminderte Sicht gelten unabhängig davon, ob es Tag oder Nacht ist. Regel 19 der KVR gilt dabei nur, solange Fahrzeuge **einander nicht in Sicht** haben; sobald du das andere Fahrzeug siehst, gelten wieder die normalen Ausweichregeln. Solange **du nicht sicher davon ausgehen kannst, dass andere Fahrzeuge dich rechtzeitig sehen und du sie rechtzeitig siehst**, befindest du dich im Bereich verminderter Sicht.
 
 In der Praxis begegnet dir verminderte Sicht in ganz unterschiedlichen Situationen: der klassische Frühnebel über einem See im Frühherbst, der sich erst gegen Mittag lichtet, dichter Seenebel, der auf der Küste innerhalb weniger Minuten aufzieht, aber auch ein plötzlicher Starkregen- oder Schneeschauer mitten am Tag. Allen gemeinsam ist, dass sie die Sicht schlagartig verschlechtern können, während du bereits unterwegs bist. Genau deshalb lohnt es sich, die folgenden Regeln nicht nur für die Prüfung zu lernen, sondern als festen Ablaufplan im Kopf zu haben, den du im Ernstfall sofort abrufen kannst.
 
@@ -59,7 +59,7 @@ Ein Detail, das in der Praxis häufig übersehen wird: Bei verminderter Sicht mu
 
 ## Verminderte Sicht auf Binnenschifffahrtsstraßen
 
-Auf Binnenschifffahrtsstraßen gelten eigene Vorschriften für die Fahrt bei unsichtigem Wetter. Fahrzeuge dürfen dort grundsätzlich nur mit funktionierendem, für die Binnenschifffahrt zugelassenem **Radar** und passender **Funkausrüstung** weiterfahren. Die meisten Sportboote und Kleinfahrzeuge sind mit dieser Ausrüstung jedoch nicht ausgestattet.
+Auf Binnenschifffahrtsstraßen gelten eigene Vorschriften für die Fahrt bei unsichtigem Wetter. Fahrzeuge dürfen dort grundsätzlich nur mit funktionierendem, für die Binnenschifffahrt zugelassenem **Radar** und passender **Funkausrüstung** weiterfahren. Ausnahmen gelten nur auf einzelnen Wasserstraßen (§ 6.34 BinSchStrO). Die meisten Sportboote und Kleinfahrzeuge sind mit dieser Ausrüstung jedoch nicht ausgestattet.
 
 Für dich als Sportbootfahrer heißt das im Klartext: Kannst du kein Radar nutzen, musst du bei unsichtigem Wetter unverzüglich einen **sicheren Liegeplatz** aufsuchen und dort festmachen oder ankern, statt die Fahrt fortzusetzen. Dabei gilt: Die Geschwindigkeit beim Anlaufen des Liegeplatzes an die Sichtverhältnisse, den übrigen Verkehr und die örtlichen Gegebenheiten anpassen, und beim Stoppen möglichst nicht das Fahrwasser blockieren, damit andere, radargestützt fahrende Fahrzeuge weiterhin sicher passieren können. Wer sein Boot ohnehin regelmäßig auf belebten Binnenwasserstraßen bewegt, kennt dieses Prinzip bereits aus dem Umgang mit der Berufsschifffahrt: lieber frühzeitig und deutlich Platz machen, als auf ein knappes Passieren zu hoffen.
 
@@ -81,7 +81,7 @@ Diese Prinzipien decken sich mit den allgemeinen [Ausweichregeln](/blog/ausweich
 
 ## So kommt das Thema in der Prüfung vor
 
-In der Theorieprüfung wird meist nach der grundsätzlichen Systematik gefragt: Welche Geschwindigkeit ist bei verminderter Sicht vorgeschrieben, welche Schallsignale sind zu geben, und wie verhält sich ein Fahrzeug, das ein anderes nur über Radar oder Gehör wahrnimmt. Wer die Grundprinzipien, sichere Geschwindigkeit, verstärkter Ausguck, korrekte Schallsignale und Lichterführung auch tagsüber, einmal verinnerlicht hat, kann die meisten Prüfungsfragen zum Thema logisch herleiten, statt einzelne Fakten auswendig zu lernen. Das Thema verminderte Sicht gehört sowohl beim [SBF Binnen](/sbf-binnen/) als auch beim [SBF See](/sbf-see/) zum Pflichtstoff des ELWIS-Fragenkatalogs. Die Fragen dazu findest du mit Antworten und Erklärungen bei den [Prüfungsfragen zu Schallsignalen und verminderter Sicht (SBF See)](/sbf-see-pruefungsfragen/schallsignale-verminderte-sicht/) und bei den [SBF-Binnen-Fragen zu Wetter, Umwelt und Sicherheit](/sbf-binnen-pruefungsfragen/wetter-umwelt-sicherheit/). Mit der Boatpass-App kannst du genau diese Fragen gezielt trainieren und siehst sofort, welche Zusammenhänge noch nicht sicher sitzen.
+In der Theorieprüfung wird meist nach der grundsätzlichen Systematik gefragt: Welche Geschwindigkeit ist bei verminderter Sicht vorgeschrieben, welche Schallsignale sind zu geben, und wie verhält sich ein Fahrzeug, das ein anderes nur über Radar oder Gehör wahrnimmt. Wer die Grundprinzipien, sichere Geschwindigkeit, verstärkter Ausguck, korrekte Schallsignale und Lichterführung auch tagsüber, einmal verinnerlicht hat, kann die meisten Prüfungsfragen zum Thema logisch herleiten, statt einzelne Fakten auswendig zu lernen. Das Thema verminderte Sicht gehört sowohl beim [SBF Binnen](/sbf-binnen/) als auch beim [SBF See](/sbf-see/) zum Pflichtstoff des ELWIS-Fragenkatalogs. Die Fragen dazu findest du mit Antworten und Erklärungen bei den [Prüfungsfragen zu Schallsignalen und verminderter Sicht (SBF See)](/sbf-see-pruefungsfragen/schallsignale-verminderte-sicht/) und bei den [SBF-Binnen-Fragen zu Wetter, Umwelt und Sicherheit](/sbf-binnen-pruefungsfragen/wetter-umwelt-sicherheit/). Mit der BoatPass-App kannst du genau diese Fragen gezielt trainieren und siehst sofort, welche Zusammenhänge noch nicht sicher sitzen.
 
 ## Fazit
 

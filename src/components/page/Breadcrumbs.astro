@@ -1,0 +1,28 @@
+---
+// Sichtbarer Standort über dem Seitentitel. Ersetzt die frühere Oberzeile in
+// Versalien: gleiche Höhe, aber mit Weg nach oben. Unter 640 px steht nur die
+// Ebene darüber als Zurück-Link, die ganze Kette bräche sonst um.
+import Icon from '../Icon.astro';
+import { parentsOf } from '../../data/breadcrumbs';
+
+interface Props {
+  lang: 'de' | 'en';
+  /** Name der aktuellen Seite (letzte, nicht verlinkte Krume). Entfällt, wo
+      der Titel direkt darunter dasselbe in lang sagt (Blogartikel). */
+  current?: string;
+}
+
+const { lang, current } = Astro.props;
+const parents = parentsOf(Astro.url.pathname, lang);
+---
+
+<nav class="pg-crumbs" aria-label={lang === 'de' ? 'Brotkrumen' : 'Breadcrumb'}>
+  <ol>
+    {parents.map((c, i) => (
+      <li class:list={[i === parents.length - 1 && 'is-parent']}>
+        <a href={c.href}><Icon name="chevronRight" size={16} strokeWidth={2.25} class="pg-crumbs-back" />{c.name}</a>
+      </li>
+    ))}
+    {current && <li class="is-current"><span aria-current="page">{current}</span></li>}
+  </ol>
+</nav>

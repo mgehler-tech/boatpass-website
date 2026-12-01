@@ -3,7 +3,7 @@ title: "Betonnung Nord- vs. Ostsee: Unterschiede im Lateralsystem"
 seoTitle: "Betonnung Nordsee vs. Ostsee: Unterschiede"
 description: "Warum die Betonnung in Nordsee und Ostsee unterschiedlich funktioniert und wie du sie sicher in der Seekarte erkennst. Für die SBF-See-Prüfung erklärt."
 date: 2026-07-10
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 8
 lang: de
@@ -23,6 +23,12 @@ faq:
 Rot backbord, grün steuerbord, wenn du von See kommst: Diese Grundregel des Lateralsystems sitzt bei den meisten SBF-See-Anwärtern schnell. Doch was heißt „von See kommend" eigentlich genau, wenn eine Fahrwasserkennzeichnung zwei Meeresteile miteinander verbindet oder gar keine Gezeiten existieren, an denen man sich orientieren kann? Genau hier unterscheiden sich Nordsee und Ostsee spürbar, und genau das wird in der Prüfung gerne abgefragt. Dieser Artikel erklärt, wie die Richtung der Betonnung tatsächlich festgelegt wird und warum du in der Ostsee öfter einen Blick auf die Seekarte werfen solltest als in der Nordsee.
 
 ## Die Grundregel: Betonnung „von See kommend"
+
+![Stange mit einem Besen, die Borsten zeigen nach oben, daneben ein Baum](../../../assets/catalog/see/192.webp)
+*Backbordseite des Fahrwassers. [Amtliche Frage 192](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-192)*
+
+![Stange mit einem Besen, die Borsten zeigen nach unten](../../../assets/catalog/see/191.webp)
+*Steuerbordseite des Fahrwassers. [Amtliche Frage 191](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-191)*
 
 Im [Lateralsystem der Seezeichen](/blog/seezeichen-lateralsystem/) gilt für Deutschland als Teil der IALA-Region A: Backbordtonnen sind rot, Steuerbordtonnen grün. Welche Seite als Backbord und welche als Steuerbord gilt, hängt von einer gedachten **Fahrtrichtung** ab, der sogenannten **Richtung der Betonnung**. Als Grundregel gilt dabei die Richtung „von See kommend" beziehungsweise flussaufwärts, also die Richtung, in der ein Schiff von See her in einen Hafen, eine Flussmündung oder ein Revier einläuft.
 
@@ -44,7 +50,9 @@ Für einzelne Hafenzufahrten und Flussmündungen an der Ostsee ist die Richtung 
 
 ## Wenn die Richtung nicht eindeutig ist: die Seekarte entscheidet
 
-Für genau diese Zweifelsfälle, ob in der Ostsee, in Kanälen oder an anderen Stellen ohne eindeutige natürliche Richtung, legt die zuständige Behörde die Richtung der Betonnung verbindlich fest und kennzeichnet sie in der amtlichen Seekarte mit einem eigenen **Pfeilsymbol**. Dieses Symbol zeigt dir direkt an, in welche Richtung die Betonnung „gedacht" ist, unabhängig davon, in welche Richtung du tatsächlich fährst.
+Für Fahrwasser, die zwei Meeresteile oder zwei durch Gründe getrennte Wasserflächen verbinden, hat die Seeschifffahrtsstraßen-Ordnung eine eigene Regel (§ 2 Abs. 1 Nr. 2): Steuerbordseite ist die Seite, die ein Fahrzeug an Steuerbord lässt, wenn es **aus westlicher Richtung** kommt, also aus Nord (einschließlich) über West bis Süd (ausschließlich). Ist das Fahrwasser stark gekrümmt, zählt die am weitesten nördlich liegende Einfahrt.
+
+Für die verbleibenden Zweifelsfälle, ob in der Ostsee, in Kanälen oder an anderen Stellen ohne eindeutige natürliche Richtung, legt die zuständige Behörde die Richtung der Betonnung verbindlich fest und kennzeichnet sie in der amtlichen Seekarte mit einem eigenen **Pfeilsymbol**. Dieses Symbol zeigt dir direkt an, in welche Richtung die Betonnung „gedacht" ist, unabhängig davon, in welche Richtung du tatsächlich fährst.
 
 Für die Praxis heißt das: Verlässt du dich in eindeutigen Nordsee-Fahrwassern meist zu Recht auf dein Gefühl für „von See kommend", solltest du an Ostsee-Fahrwassern mit möglicher Mehrdeutigkeit aktiv in der Seekarte nachsehen, wie die Richtung der Betonnung dort definiert ist. Wie du eine Seekarte grundsätzlich liest, erklärt der Beitrag [Seekarte lesen lernen](/blog/seekarte-lesen-lernen/) im Detail.
 
@@ -73,6 +81,9 @@ Der Unterschied liegt also nicht im System selbst, sondern ausschließlich darin
 
 ## Typische Prüfungsfallen
 
+![Leuchttonne grün mit rotem Band, Toppzeichen grüner Kegel mit Spitze nach oben](../../../assets/catalog/see/195.webp)
+*Abzweigung: Steuerbordseite des durchgehenden, Backbordseite des abzweigenden Fahrwassers. [Amtliche Frage 195](/sbf-see-pruefungsfragen/fahrwasser-und-schifffahrtszeichen/#frage-195)*
+
 In der SBF-See-Theorieprüfung wird die Richtung der Betonnung gerne anhand von Kartenausschnitten abgefragt, bei denen du selbst erkennen musst, ob eine Tonne backbord oder steuerbord liegt. Häufige Stolperfallen sind dabei:
 
 - **Automatisches Übertragen der Nordsee-Logik auf die Ostsee**, obwohl an der konkreten Stelle gar keine eindeutige natürliche Richtung vorliegt und stattdessen die Kartenangabe gilt.
@@ -85,7 +96,7 @@ Wer sich einmal bewusst gemacht hat, dass die Betonnungsrichtung nicht immer der
 
 ## Fazit
 
-Das Lateralsystem selbst ist in Nord- und Ostsee identisch, Farben, Formen und Toppzeichen unterscheiden sich nicht. Der entscheidende Unterschied liegt in der Richtung der Betonnung: In der gezeitenreichen Nordsee ergibt sich die Richtung „von See kommend" meist von selbst aus dem natürlichen Strömungsverlauf, in der nahezu gezeitenfreien Ostsee dagegen fehlt diese natürliche Orientierung an vielen Stellen, weshalb die Richtung dort behördlich festgelegt und in der Seekarte mit einem eigenen Pfeilsymbol gekennzeichnet wird. Wer das verinnerlicht hat, liest Kartenausschnitte in der Prüfung sicherer und ist auch im echten Fahrwasser weniger überrascht, wenn Backbord und Steuerbord plötzlich anders liegen als erwartet. In der Boatpass-App kannst du genau solche Kartenaufgaben zur Betonnung mit dem offiziellen ELWIS-Fragenkatalog gezielt üben, getrennt nach [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/).
+Das Lateralsystem selbst ist in Nord- und Ostsee identisch, Farben, Formen und Toppzeichen unterscheiden sich nicht. Der entscheidende Unterschied liegt in der Richtung der Betonnung: In der gezeitenreichen Nordsee ergibt sich die Richtung „von See kommend" meist von selbst aus dem natürlichen Strömungsverlauf, in der nahezu gezeitenfreien Ostsee dagegen fehlt diese natürliche Orientierung an vielen Stellen, weshalb die Richtung dort behördlich festgelegt und in der Seekarte mit einem eigenen Pfeilsymbol gekennzeichnet wird. Wer das verinnerlicht hat, liest Kartenausschnitte in der Prüfung sicherer und ist auch im echten Fahrwasser weniger überrascht, wenn Backbord und Steuerbord plötzlich anders liegen als erwartet. In der BoatPass-App kannst du genau solche Kartenaufgaben zur Betonnung mit dem offiziellen ELWIS-Fragenkatalog gezielt üben, getrennt nach [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/).
 
 ## Quellen
 

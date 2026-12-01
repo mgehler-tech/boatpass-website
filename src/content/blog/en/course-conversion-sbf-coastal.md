@@ -3,7 +3,7 @@ title: "Course Conversion for the SBF Coastal: True, Magnetic & Compass Course E
 seoTitle: "Course Conversion for the SBF Coastal"
 description: "True, magnetic and compass course made simple: the formula, the East/West sign rule and three worked examples for the SBF Coastal navigation task."
 date: 2026-06-05
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 9
 lang: en
@@ -19,7 +19,7 @@ faq:
   - question: "What is the difference between true, magnetic and compass course?"
     answer: "True course is referenced to the geographic north pole, magnetic course to the magnetic north pole, and compass course is simply what your on-board compass reads. Deviation and variation are the corrections that connect them."
   - question: "What is the offset for wind and current?"
-    answer: "The offset corrects for the set caused by wind (leeway) or current so you reach your actual course over ground. Like variation and deviation, it is applied with a sign: a set to starboard counts as plus, a set to port as minus."
+    answer: "The offset corrects for the set caused by wind (leeway) or current so you reach your actual course over ground. Like variation and deviation, it is applied with a sign: a set to starboard counts as plus, a set to port as minus. It does not appear in the 15 official SBF Coastal navigation tasks, but it does in the SKS."
   - question: "How many of the navigation task questions do I need to get right for the SBF Coastal?"
     answer: "The navigation task has 9 sub-questions, and you need at least 7 correct to pass. It is graded separately from the rest of the question catalogue, and course conversion is one of several task types it can include."
 howTo:
@@ -101,7 +101,7 @@ So you steer **077°** on the compass to hold the chart course over ground – w
 
 ## Offset for wind and current
 
-The true course only gets you to your destination if neither wind nor current sets the boat off track. In practice – and in some navigation tasks – you therefore add the **offset**:
+The true course only gets you to your destination if neither wind nor current sets the boat off track. In practice you therefore add the **offset**. It is not required in the 15 official SBF Coastal navigation tasks, but it is in the SKS tasks:
 
 - **Current offset:** corrects for the set caused by current.
 - **Wind offset (leeway):** corrects for wind drift.
@@ -131,7 +131,7 @@ Your actual course over ground is therefore **086°**, even though you steered 0
 
 ## How to practise it properly
 
-Course conversion is pure routine – it has to be second nature, so you can do it without thinking. The best approach is to work through dozens of variants with changing signs until the formula runs automatically. In the [Boatpass app you can train the navigation section](/en/sbf-coastal-exam-questions/) separately from the rest of the question catalogue: with real tasks just like in the exam, immediate feedback, and the option to specifically repeat the task types you are still unsure about. You can also practise the basics behind it – compass, courses and charts – with the [SBF Coastal exam questions on charts, navigation and tides](/en/sbf-coastal-exam-questions/charts-navigation-tides/).
+Course conversion is pure routine – it has to be second nature, so you can do it without thinking. The best approach is to work through dozens of variants with changing signs until the formula runs automatically. In the [BoatPass app you can train the navigation section](/en/sbf-coastal-exam-questions/) separately from the rest of the question catalogue: with real tasks just like in the exam, immediate feedback, and the option to specifically repeat the task types you are still unsure about. You can also practise the basics behind it – compass, courses and charts – with the [SBF Coastal exam questions on charts, navigation and tides](/en/sbf-coastal-exam-questions/charts-navigation-tides/).
 
 To see how course conversion fits into the complete navigation task, read the overview article [SBF Coastal Navigation Tasks Explained](/en/blog/sbf-coastal-navigation-tasks-explained/). The solution for every task type in the navigation task is on the page [SBF Coastal navigation tasks step by step](/en/sbf-coastal-navigation-tasks/). And if you are still deciding which licence fits you, the comparison [SBF Inland vs. Coastal](/en/blog/sbf-inland-vs-coastal/) helps, or browse every German boating licence on the [licences overview](/en/licenses/).
 

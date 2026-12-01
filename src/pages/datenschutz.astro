@@ -1,14 +1,16 @@
 ---
+import Icon from '../components/Icon.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageLink from '../components/page/PageLink.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
+import PageToc from '../components/page/PageToc.astro';
 ---
 
 <BaseLayout
   title="Datenschutzerklärung – SBF-App & Website"
-  description="Datenschutzerklärung der Boatpass-Apps für Android und iOS sowie der Website: Welche Daten wir verarbeiten und welche Rechte du nach der DSGVO hast."
+  description="Datenschutzerklärung der BoatPass-Apps für Android und iOS sowie der Website: Welche Daten wir verarbeiten und welche Rechte du nach der DSGVO hast."
   lang="de"
   altUrl="https://boatpass.de/en/privacy/"
   showCta={false}
@@ -24,6 +26,7 @@ import PageLayout from '../components/page/PageLayout.astro';
   </PageHead>
 
   <PageLayout variant="narrow">
+    <PageToc slot="aside" lang="de" />
 
     <!-- 01 Verantwortlicher -->
     <div class="pg-card pg-card--legal">
@@ -236,13 +239,13 @@ import PageLayout from '../components/page/PageLayout.astro';
           'Beschwerde bei einer Aufsichtsbehörde (Art. 77)',
         ].map(r => (
           <div class="pg-bullet">
-            <span class="pg-bullet-mark">✓</span>
+            <Icon name="check" size={18} strokeWidth={2.25} class="pg-bullet-mark" />
             <span class="pg-bullet-text">{r}</span>
           </div>
         ))}
       </div>
       <p class="pg-note">
-        Zuständige Aufsichtsbehörde: Berliner Beauftragte für Datenschutz und Informationsfreiheit (BlnBDI), Friedrichstr. 219, 10969 Berlin.
+        Zuständige Aufsichtsbehörde: Berliner Beauftragte für Datenschutz und Informationsfreiheit (BlnBDI), Alt-Moabit 59–61, 10555 Berlin.
       </p>
       <p class="pg-note">
         Für alle Anfragen: <a href="mailto:support@boatpass.de" class="pg-inline-link">support@boatpass.de</a>

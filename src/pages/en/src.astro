@@ -4,13 +4,16 @@ import PracticeBridge from '../../components/PracticeBridge.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
-import PageFacts from '../../components/page/PageFacts.astro';
+import PageStage from '../../components/page/PageStage.astro';
+import PageStrip from '../../components/page/PageStrip.astro';
+import PageToc from '../../components/page/PageToc.astro';
 import PageLink from '../../components/page/PageLink.astro';
 import Icon from '../../components/Icon.astro';
 import CatalogSources from '../../components/CatalogSources.astro';
 import type { IconName } from '../../icons';
 import PlatformPrice from '../../components/PlatformPrice.astro';
 import { PLAY_STORE_URL, minPrice, priceText, schemaOffers } from '../../data/stores';
+import PageFaq from '../../components/page/PageFaq.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -28,12 +31,12 @@ const courseSchema = {
   "@context": "https://schema.org",
   "@type": "Course",
   "name": "SRC Exam Preparation – Short Range Certificate (Marine Radio)",
-  "description": "Preparation for the Short Range Certificate (SRC) exam for VHF marine radio with DSC in the coastal area – with the official ELWIS question catalog (180 questions), exam simulation and mistake training.",
+  "description": "Preparation for the Short Range Certificate (SRC) exam for VHF marine radio with DSC in the coastal area – with the official ELWIS question catalogue (180 questions), exam simulation and mistake training.",
   "url": "https://boatpass.de/en/src/",
   "inLanguage": "en",
   "provider": {
     "@type": "Organization",
-    "name": "Boatpass",
+    "name": "BoatPass",
     "url": "https://boatpass.de",
   },
   "educationalLevel": "Beginner",
@@ -59,23 +62,23 @@ const courseSchema = {
 const faqs = [
   {
     q: 'How does the SRC exam work?',
-    a: 'The theoretical SRC exam comprises a paper with 24 multiple-choice questions in 30 minutes – passed from 19 correct answers. Added to that are the written recording of a distress, urgency or safety message and a practical part with four tasks on the DSC radio. The exam draws on the official ELWIS question catalog with 180 questions, which Boatpass trains in full.',
+    a: 'The theoretical SRC exam comprises a paper with 24 multiple-choice questions in 30 minutes – passed from 19 correct answers. Added to that are the written recording of a distress, urgency or safety message and a practical part with four tasks on the DSC radio. The exam draws on the official ELWIS question catalogue with 180 questions, which BoatPass trains in full.',
   },
   {
     q: 'What does the SRC cost?',
-    a: 'The official exam fee for the SRC at the DSV/DMYV is currently around €127.88 (admission, exam and issuance of the certificate). An optional preparation course at a radio school costs an additional €250–350 but is not mandatory. These fees are independent of the Boatpass SRC learning module (one-time ' + priceText('src', 'en') + ').',
+    a: 'The official exam fee for the SRC at the DSV/DMYV is currently around €127.88 (admission, exam and issuance of the certificate). An optional preparation course at a radio school costs an additional €250–350 but is not mandatory. These fees are independent of the BoatPass SRC learning module (one-time ' + priceText('src', 'en') + ').',
   },
   {
     q: 'SRC or UBI – which radio certificate do I need?',
-    a: 'The SRC is the VHF marine radio certificate with DSC for the coastal area (sea area A1), while the UBI covers VHF radio on inland waterways. The two are not mutually creditable. Anyone who wants to radio on the high seas beyond VHF range needs the more extensive LRC.',
+    a: 'The SRC is the VHF marine radio certificate with DSC for the coastal area (sea area A1), while the UBI covers VHF radio on inland waterways. Neither replaces the other. SRC holders, however, only take a shortened supplementary exam for the UBI. If you start with the UBI, plan for the full SRC exam. Anyone who wants to radio on the high seas beyond VHF range needs the more extensive LRC.',
   },
   {
     q: 'From what age can I take the SRC and how long is it valid?',
-    a: 'You can be admitted to the SRC exam from age 15. The SRC is administered by the examination boards of the DSV and DMYV, is internationally recognized and valid without a time limit.',
+    a: 'You receive the SRC from age 15. You can be admitted to the exam up to three months before your 15th birthday. The SRC is administered by the examination boards of the DSV and DMYV, is internationally recognised and valid without a time limit.',
   },
   {
     q: 'Do I need a radio course for the SRC?',
-    a: 'No. A preparation course is not required – you can learn the theory independently with the official question catalog, for example with the Boatpass SRC module. For the practical part, some prior practice on the DSC radio is advisable.',
+    a: 'No. A preparation course is not required – you can learn the theory independently with the official question catalogue, for example with the BoatPass SRC module. For the practical part, some prior practice on the DSC radio is advisable.',
   },
 ];
 
@@ -96,24 +99,26 @@ const definedTermSchema = {
   "@type": "DefinedTerm",
   "name": "SRC",
   "alternateName": "Short Range Certificate",
-  "description": "The Short Range Certificate (SRC) is the official authorization to participate in the worldwide maritime radio service (GMDSS) in the VHF band. It permits the operation of all VHF marine radio installations including DSC.",
+  "description": "The Short Range Certificate (SRC) is the official authorisation to participate in the worldwide maritime radio service (GMDSS) in the VHF band. It permits the operation of all VHF marine radio installations including DSC.",
   "url": "https://boatpass.de/en/src/",
   "inLanguage": "en",
 };
 
 const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Operating procedures', desc: 'Call handling, priorities & speaking procedures', count: 48, icon: 'microphone' },
-  { name: 'DSC procedures', desc: 'Digital Selective Calling, distress DSC & reception', count: 38, icon: 'wifi' },
-  { name: 'Distress & safety traffic', desc: 'Mayday, Pan-Pan, Sécurité & coordination', count: 34, icon: 'shield' },
-  { name: 'Radio regulations', desc: 'ITU regulations, frequencies & certification', count: 30, icon: 'scale' },
-  { name: 'Equipment & technology', desc: 'Setup, operation & maintenance of VHF devices', count: 30, icon: 'satellite' },
+  { name: 'Maritime mobile service & GMDSS', desc: 'Basics, sea areas, certificates & regulations', count: 23, icon: 'scale' },
+  { name: 'Radio equipment & ship stations', desc: 'Equipment, antennas, power supply & identifiers', count: 29, icon: 'satellite' },
+  { name: 'Digital Selective Calling (DSC)', desc: 'MMSI, DSC alerts & reception', count: 16, icon: 'wifi' },
+  { name: 'VHF radiotelephony', desc: 'Channels, range & radio practice', count: 16, icon: 'microphone' },
+  { name: 'Operating procedures & priorities', desc: 'Distress, urgency, safety & routine traffic', count: 31, icon: 'shield' },
+  { name: 'NAVTEX & warnings', desc: 'Navigational and meteorological warnings', count: 9, icon: 'cloud' },
+  { name: 'Search and rescue (SAR)', desc: 'SAR, emergency beacon (EPIRB) & SART', count: 56, icon: 'lifebuoy' },
 ];
 
 ---
 
 <BaseLayout
   title="SRC Study App – Short Range Certificate"
-  description={`Learn the SRC radio certificate: exam format, contents and costs. Boatpass SRC module, one-time payment from ${minPrice(['src'], 'en')} with exam simulation – start today.`}
+  description={`Learn the SRC radio certificate: exam format, contents and costs. BoatPass SRC module, one-time payment from ${minPrice(['src'], 'en')} with exam simulation – start today.`}
   lang="en"
   altUrl="https://boatpass.de/src/"
 >
@@ -128,19 +133,14 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     lang="en"
     eyebrow="Short Range Certificate · Coastal Marine Radio"
     lede="The Short Range Certificate (SRC) is the most widely used marine radio certificate in recreational boating – mandatory for anyone who operates a VHF marine radio with DSC in the coastal area."
-    ctaLabel="Start learning SRC in the app"
     cta
   >
     Learn SRC –<br />Short Range Certificate
-    <span slot="badge">Boatpass SRC module – now available · one-time&nbsp;<PlatformPrice product="src" lang="en" /></span>
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="en"
+    <span slot="badge">BoatPass SRC module – now available · one-time&nbsp;<PlatformPrice product="src" lang="en" /></span>
+    <PageStage slot="media" lang="en" photo="funk" screen="src" />
+    <PageStrip
+      slot="after"
       title="At a glance"
-      product="src"
       items={[
         { k: 'Question catalogue', v: '180 questions' },
         { k: 'Theory', v: '30 min, pass from 19 correct' },
@@ -149,34 +149,34 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Minimum age', v: '15 years' },
       ]}
     />
+  </PageHead>
 
-    <!-- Answer snippet: short, quotable direct answer for search engines & AI -->
-    <section class="pg-section">
-      <div class="pg-answer">
-        <p class="pg-answer-label">In a nutshell</p>
-        <p class="pg-answer-text">
-          The SRC (Short Range Certificate) is the VHF marine radio certificate with DSC for the coastal area (sea area A1). The theory exam comprises a paper of 24 multiple-choice questions in 30 minutes – passed from 19 correct answers. Added to that are the written recording of a distress, urgency or safety message and a practical part with four tasks on the radio. The exam draws on the official ELWIS question catalog (180 questions); Boatpass trains all SRC content with exam simulation and mistake training.
-        </p>
-      </div>
-    </section>
+  <PageLayout>
+    <PageToc slot="aside" lang="en" />
 
     <!-- What is SRC -->
     <section class="pg-section">
       <h2 class="pg-h2">What is the SRC?</h2>
+      <div class="pg-answer pg-answer--in">
+        <p class="pg-answer-label">In a nutshell</p>
+        <p class="pg-answer-text">
+          The SRC (Short Range Certificate) is the VHF marine radio certificate with DSC for the coastal area (sea area A1). The theory exam comprises a paper of <strong>24 multiple-choice questions in 30 minutes</strong> – passed <strong>from 19 correct answers</strong>. Added to that are the written recording of a distress, urgency or safety message and a practical part with four tasks on the radio. The exam draws on the official ELWIS question catalogue (180 questions); BoatPass trains all SRC content with exam simulation and mistake training.
+        </p>
+      </div>
       <p class="pg-p">
-        The <strong>Short Range Certificate (SRC)</strong> is the official authorization to participate in the worldwide maritime radio service (GMDSS) in the <strong>VHF band</strong>. It permits the operation of all VHF marine radio installations including DSC (Digital Selective Calling) with a range of around <strong>35 nautical miles</strong> (sea area A1).
+        The <strong>Short Range Certificate (SRC)</strong> is the official authorisation to participate in the worldwide maritime radio service (GMDSS) in the <strong>VHF band</strong>. It permits the operation of all VHF marine radio installations including DSC (Digital Selective Calling) with a range of around <strong>35 nautical miles</strong> (sea area A1).
       </p>
       <p class="pg-p">
-        The SRC is <strong>mandatory for sailors and motorboaters as soon as a VHF marine radio is used on board</strong> – including in the coastal area. It is administered by the examination boards of the German Sailing Association (DSV) and the German Motor Yachting Association (DMYV), is internationally recognized and valid indefinitely.
+        The SRC is <strong>mandatory for sailors and motorboaters as soon as a VHF marine radio is used on board</strong> – including in the coastal area. It is administered by the examination boards of the German Sailing Association (DSV) and the German Motor Yachting Association (DMYV), is internationally recognised and valid indefinitely.
       </p>
     </section>
 
-    <!-- How Boatpass helps with the SRC: placed right after the intro because visitors first want to know whether the app has the real questions (design audit 2026-11-28) -->
+    <!-- How BoatPass helps with the SRC: placed right after the intro because visitors first want to know whether the app has the real questions (design audit 2026-11-28) -->
     <section class="pg-section">
-      <h2 class="pg-h2">How Boatpass helps with the SRC</h2>
+      <h2 class="pg-h2">How BoatPass helps with the SRC</h2>
       <div class="pg-rows">
         {([
-          { icon: 'book', title: 'Complete SRC question catalog', desc: 'All official SRC questions for the coastal area – fully covered, always up to date.' },
+          { icon: 'book', title: 'Complete SRC question catalogue', desc: 'All official SRC questions for the coastal area – fully covered, always up to date.' },
           { icon: 'target', title: 'Exam simulation', desc: 'Practice under real exam conditions with time pressure and a passing threshold.' },
           { icon: 'refresh', title: 'Mistake training', desc: 'Focus on the questions you don\'t yet have a firm grasp of.' },
           { icon: 'chart', title: 'Progress by category', desc: 'Keep an overview – which topics are already solid, where is more practice needed?' },
@@ -194,10 +194,8 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </div>
     </section>
 
-    <!-- Source transparency: official question catalog -->
-    <section class="pg-section">
-      <CatalogSources lang="en" only="src" />
-    </section>
+    <!-- Source transparency: official question catalogue -->
+    <CatalogSources lang="en" only="src" />
 
     <!-- Who needs it -->
     <section class="pg-section">
@@ -205,7 +203,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <div class="pg-rows">
         {([
           { icon: 'sailboat', title: 'VHF radio on board', desc: 'Sailors and motorboaters with a fixed or portable VHF marine radio (DSC) on board' },
-          { icon: 'waves', title: 'Coastal area & Baltic', desc: 'Anyone traveling on the North and Baltic Sea or in the coastal area (sea area A1)' },
+          { icon: 'waves', title: 'Coastal area & Baltic', desc: 'Anyone travelling on the North and Baltic Sea or in the coastal area (sea area A1)' },
           { icon: 'lifebuoy', title: 'Charter skippers', desc: 'Many charter companies require the SRC for yachts with a radio installation' },
           { icon: 'phone', title: 'Distress call & DSC alert', desc: 'Anyone who needs to be able to correctly send a DSC distress alert and Mayday call in an emergency' },
         ] satisfies { icon: IconName; title: string; desc: string }[]).map(item => (
@@ -232,56 +230,43 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
           <p class="pg-card-title">SRC</p>
           <p class="pg-card-sub">Short Range Certificate</p>
           <ul class="pg-checklist">
-            <li>✓ Coastal marine radio (A1)</li>
-            <li>✓ VHF + DSC</li>
-            <li>✓ Internationally valid</li>
-            <li>✗ No MF/HF</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Coastal marine radio (A1)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />VHF + DSC</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Internationally valid</li>
+            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />No MF/HF</li>
           </ul>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">UBI</p>
           <p class="pg-card-sub">VHF radio inland</p>
           <ul class="pg-checklist">
-            <li>✓ Inland radio (rivers, canals)</li>
-            <li>✓ AIS inland navigation</li>
-            <li>✗ Not valid for marine radio</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Inland radio (rivers, canals)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />ATIS identification</li>
+            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />No GMDSS, marine radio only on federal waterways of zones 1 and 2</li>
           </ul>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">LRC</p>
           <p class="pg-card-sub">Long Range Certificate</p>
           <ul class="pg-checklist">
-            <li>✓ Marine radio worldwide (A1–A4)</li>
-            <li>✓ VHF + MF/HF</li>
-            <li>✓ Satellite radio (GMDSS)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Marine radio worldwide (A1–A4)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />VHF + MF/HF</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Satellite radio (GMDSS)</li>
           </ul>
         </div>
       </div>
       <p class="pg-note pg-note--after">
-        For the vast majority of coastal areas the <strong>SRC</strong> is the right certificate. Anyone who wants to use radio on the high seas needs the <a href="/en/lrc/" class="pg-inline-link">LRC</a>; for inland waters the <a href="/en/ubi/" class="pg-inline-link">UBI</a> is responsible. SRC and UBI are not mutually creditable.
+        For the vast majority of coastal areas the <strong>SRC</strong> is the right certificate. Anyone who wants to use radio on the high seas needs the <a href="/en/lrc/" class="pg-inline-link">LRC</a>; for inland waters the <a href="/en/ubi/" class="pg-inline-link">UBI</a> is responsible. SRC and UBI do not replace each other. With the SRC, however, a supplementary exam is enough for the UBI, so it pays to take the SRC first.
       </p>
     </section>
 
     <!-- Exam structure -->
     <section class="pg-section">
       <h2 class="pg-h2">SRC exam: structure & contents</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Theory</p>
-          <p class="pg-card-text">Written<br>Multiple-choice paper</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Practice</p>
-          <p class="pg-card-text">Operating a DSC radio<br>Distress, urgency & safety traffic</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">English</p>
-          <p class="pg-card-text">Receive & translate distress calls<br>Render German text into English</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Minimum age</p>
-          <p class="pg-card-text">from 15 years<br>admitted to the exam</p>
-        </div>
+      <div class="pg-kvs">
+        <div class="pg-kv"><p class="pg-kv-k">Theory</p><p class="pg-kv-v">Written, Multiple-choice paper</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Practice</p><p class="pg-kv-v">Operating a DSC radio, Distress, urgency & safety traffic</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">English</p><p class="pg-kv-v">Receive & translate distress calls, Render German text into English</p></div>
       </div>
       <div class="pg-card pg-card--soft">
         <p class="pg-note">
@@ -313,7 +298,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
       </div>
       <p class="pg-note pg-note--sm pg-note--after">
-        The official exam fee at the DSV/DMYV is currently around €127.88. A preparation course is not required – you can also learn the theory independently with the official question catalog. These official fees are independent of the Boatpass SRC learning module (one-time {priceText('src', 'en')}).
+        The official exam fee at the DSV/DMYV is currently around €127.88. A preparation course is not required – you can also learn the theory independently with the official question catalogue. These official fees are independent of the BoatPass SRC learning module (one-time {priceText('src', 'en')}).
       </p>
     </section>
 
@@ -321,10 +306,10 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <section class="pg-section">
       <h2 class="pg-h2">Learn by category</h2>
       <p class="pg-p">
-        The SRC question catalog comprises {categories.reduce((s, c) => s + c.count, 0)} questions across {categories.length} topic areas – practice in a targeted way based on your weak spots.
+        The SRC question catalogue comprises {categories.reduce((s, c) => s + c.count, 0)} questions across {categories.length} topic areas – practice in a targeted way based on your weak spots.
       </p>
       <p class="pg-note pg-note--sm">
-        Source: official question catalog on <a href="https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Sprechfunkzeugnisse-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
+        Source: official question catalogue on <a href="https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Sprechfunkzeugnisse-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
       </p>
       <div class="pg-rows">
         {categories.map(c => (
@@ -342,18 +327,18 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </div>
     </section>
 
-    <!-- Boatpass SRC module available -->
+    <!-- BoatPass SRC module available -->
     <section class="pg-section">
       <div class="pg-cta">
         <div class="pg-cta-text">
           <p class="pg-eyebrow">Now available</p>
-          <h2 class="pg-h2">Boatpass SRC module</h2>
-          <p class="pg-p">The SRC module for Boatpass is here – with the same learning concept as SBF Inland & Coastal: official question catalog, exam simulation and targeted mistake training. One-time <strong><PlatformPrice product="src" lang="en" /></strong>, no subscription.</p>
+          <h2 class="pg-h2">BoatPass SRC module</h2>
+          <p class="pg-p">The SRC module for BoatPass is here – with the same learning concept as SBF Inland & Coastal: official question catalogue, exam simulation and targeted mistake training. One-time <strong><PlatformPrice product="src" lang="en" /></strong>, no subscription.</p>
         </div>
         <div class="pg-cta-buy">
           <p class="pg-cta-price"><span class="h-num"><PlatformPrice product="src" lang="en" alt /></span> <span class="pg-cta-unit">one-time purchase</span></p>
           <a class="h-btn h-btn--sm" href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="page-module">
-            Unlock the SRC module in the app
+            Start for free
             <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
             <span class="sr-only h-off-desktop">(opens in new tab)</span>
           </a>
@@ -364,14 +349,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Frequently asked questions about the SRC</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Internal links -->
@@ -384,7 +362,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         <li><a href="/en/blog/marine-radio-basics-beginners/">Marine radio basics: channels, DSC and distress calls<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/marine-radio-in-practice-example-dialogues/">Marine radio in practice: example dialogues for calls<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/distress-signals-at-sea/">Distress signals at sea: what you need to know<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/sbf-coastal/">Learn SBF Coastal with Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/sbf-coastal/">Learn SBF Coastal with BoatPass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
       <PageLink lang="en" href="/en/blog/" class="pg-link--spaced">All articles in the guides</PageLink>
     </section>

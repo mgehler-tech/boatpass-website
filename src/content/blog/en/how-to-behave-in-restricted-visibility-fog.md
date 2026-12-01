@@ -1,9 +1,9 @@
 ---
-title: "Restricted Visibility and Fog: How to Behave With Your Boating License"
+title: "Restricted Visibility and Fog: How to Behave With Your Boating Licence"
 seoTitle: "Restricted Visibility & Fog: How to Behave"
 description: "Fog, rain, snow: how to navigate safely in restricted visibility, which rules apply at sea and inland, and what matters most with sound signals."
 date: 2026-07-23
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 9
 lang: en
@@ -13,20 +13,20 @@ faq:
   - question: "What legally counts as \"restricted visibility\"?"
     answer: "Restricted visibility exists when fog, rain, snowfall or similar causes reduce visibility so much that you can no longer spot an unexpectedly appearing vessel early enough to react under the normal steering and sailing rules. It applies regardless of the time of day and is not tied to one fixed distance."
   - question: "What speed is required in restricted visibility?"
-    answer: "You must proceed at a safe speed that lets you react in time and, if necessary, come to a stop in time. A power-driven vessel must also keep her engines ready for immediate maneuver."
+    answer: "You must proceed at a safe speed that lets you react in time and, if necessary, come to a stop in time. A power-driven vessel must also keep her engines ready for immediate manoeuvre."
   - question: "Do you need to show navigation lights in fog during the day?"
     answer: "Yes. In restricted visibility, navigation lights must be shown regardless of the time of day, whether that means dense fog in the morning or a snow squall in the afternoon."
   - question: "How often must a vessel underway sound signals in fog?"
     answer: "A vessel underway sounds her signal at sea at intervals of not more than two minutes, while a vessel at anchor rings her bell at intervals of not more than one minute."
 ---
 
-Fog banks often roll in surprisingly fast, and heavy rain or snowfall can cut visibility drastically within minutes. For the German [SBF exam](/en/sbf-exam/) (Sportbootführerschein, the boating license), the topic of **restricted visibility** is a fixed part of the syllabus, and in practice it matters even more: if you do not know how to behave once you can barely see other vessels, or cannot see them at all, you are taking on serious risk. This article explains what restricted visibility means in legal terms, which rules apply at sea and on inland waterways, and how to behave correctly as a recreational skipper in practice.
+Fog banks often roll in surprisingly fast, and heavy rain or snowfall can cut visibility drastically within minutes. For the German [SBF exam](/en/sbf-exam/) (Sportbootführerschein, the boating licence), the topic of **restricted visibility** is a fixed part of the syllabus, and in practice it matters even more: if you do not know how to behave once you can barely see other vessels, or cannot see them at all, you are taking on serious risk. This article explains what restricted visibility means in legal terms, which rules apply at sea and on inland waterways, and how to behave correctly as a recreational skipper in practice.
 
 ## What counts as "restricted visibility"?
 
-Restricted visibility exists whenever visibility is reduced by fog, rain, snowfall, haze, or similar causes. There is no fixed distance in meters that defines it. What matters is whether you can still keep a proper lookout with a genuinely clear field of view: if visibility no longer allows you to spot an unexpectedly appearing vessel early enough to react under the normal rules for vessels in sight of one another and avoid a collision, the special rules for restricted visibility apply. That threshold can already be reached in moderate fog, and it is not tied to one specific distance, since it also depends on your speed, traffic density, and the waters you are in.
+Restricted visibility exists whenever visibility is reduced by fog, rain, snowfall, haze, or similar causes. There is no fixed distance in metres that defines it. What matters is whether you can still keep a proper lookout with a genuinely clear field of view: if visibility no longer allows you to spot an unexpectedly appearing vessel early enough to react under the normal rules for vessels in sight of one another and avoid a collision, the special rules for restricted visibility apply. That threshold can already be reached in moderate fog, and it is not tied to one specific distance, since it also depends on your speed, traffic density, and the waters you are in.
 
-Important: the rules for restricted visibility apply regardless of whether it is day or night, and regardless of whether you can currently see other vessels yourself. As long as **you cannot be sure that other vessels see you in time and that you see them in time**, you are operating in restricted visibility.
+Important: the rules for restricted visibility apply regardless of whether it is day or night. COLREG rule 19 only applies while vessels are **not in sight of one another**; as soon as you can see the other vessel, the normal give-way rules apply again. As long as **you cannot be sure that other vessels see you in time and that you see them in time**, you are operating in restricted visibility.
 
 In practice, restricted visibility shows up in very different situations: the classic early-morning fog over a lake in early autumn that only lifts around midday, dense sea fog that rolls in along the coast within minutes, or a sudden heavy rain or snow shower in the middle of the day. What they all have in common is that they can worsen visibility abruptly while you are already underway. That is exactly why it is worth learning the following rules not just for the exam, but as a fixed mental checklist you can call up immediately when it actually happens.
 
@@ -36,16 +36,16 @@ The first and most important principle applies equally at sea and on inland wate
 
 This also means keeping a heightened **lookout**, using every means available: sight and hearing, and radar or AIS if you have them on board. Engine noise makes it harder to hear sound signals from other vessels, or acoustic aids such as whistle buoys and bell buoys. It is therefore worth slowing down and throttling back the engine as much as possible so you do not miss acoustic signals.
 
-## COLREG Rule 19: behavior at sea in restricted visibility
+## COLREG Rule 19: behaviour at sea in restricted visibility
 
 On sea waterways, **Rule 19 of the International Regulations for Preventing Collisions at Sea (COLREGs, known in Germany as the KVR)** specifically governs conduct in restricted visibility. Its key requirements:
 
 - Every vessel must proceed at a **safe speed** adapted to the circumstances of restricted visibility.
-- A **power-driven vessel** must have her engines ready for immediate maneuver.
+- A **power-driven vessel** must have her engines ready for immediate manoeuvre.
 - When complying with the basic rules on lookout, safe speed, and assessing risk of collision, the special circumstances of restricted visibility must be duly taken into account. The steering and sailing rules for vessels in sight of one another (such as stand-on and give-way vessel), by contrast, do **not** apply as long as the vessels are not in sight of each other.
 - A vessel that detects another vessel **solely by radar** must determine whether a close-quarters situation is developing or risk of collision exists. If so, it must take avoiding action in ample time, and if altering course for this purpose, must as far as possible avoid: an alteration of course to port for a vessel forward of the beam, other than a vessel being overtaken, and an alteration of course towards a vessel abeam or abaft the beam.
 
-This radar-specific rule mainly concerns larger vessels equipped with radar. For recreational boats without radar, the practical takeaway is the same: if you become aware of a possible danger only acoustically or via AIS, reduce speed and adjust course as cautiously as possible, and avoid sudden, unpredictable maneuvers that would surprise other vessels.
+This radar-specific rule mainly concerns larger vessels equipped with radar. For recreational boats without radar, the practical takeaway is the same: if you become aware of a possible danger only acoustically or via AIS, reduce speed and adjust course as cautiously as possible, and avoid sudden, unpredictable manoeuvres that would surprise other vessels.
 
 ## Sound signals in restricted visibility
 
@@ -59,7 +59,7 @@ One detail that is often overlooked in practice: in restricted visibility you mu
 
 ## Restricted visibility on inland waterways
 
-Inland waterways have their own regulations for navigating in poor visibility. Vessels there are generally only permitted to continue if they are equipped with functioning **radar** approved for inland navigation and matching **radio equipment**. Most recreational boats and small craft, however, do not carry this equipment.
+Inland waterways have their own regulations for navigating in poor visibility. Vessels there are generally only permitted to continue if they are equipped with functioning **radar** approved for inland navigation and matching **radio equipment**. Exceptions only apply on certain waterways (section 6.34 BinSchStrO). Most recreational boats and small craft, however, do not carry this equipment.
 
 For you as a recreational skipper, that means in plain terms: if you cannot use radar, you must, as soon as visibility becomes restricted, head for a **safe mooring or anchorage** without delay and make fast there, rather than continuing your passage. When doing so, adapt your speed on the approach to the visibility conditions, other traffic, and local circumstances, and once stopped, avoid blocking the fairway as much as possible, so that other vessels navigating by radar can still pass safely. If you regularly cruise busy inland waterways, this principle will already be familiar from dealing with commercial shipping traffic: it is better to give way clearly and early than to hope for a close pass.
 
@@ -71,7 +71,7 @@ A typical example from practice: you are cruising a canal when a fog bank sudden
 
 Beyond the formal rules, a few simple habits help make sure a trip in restricted visibility does not turn into a real risk:
 
-- **Reconsider the trip early:** if the forecast calls for fog, plan your route so you can wait it out in a harbor or a sheltered mooring if needed.
+- **Reconsider the trip early:** if the forecast calls for fog, plan your route so you can wait it out in a harbour or a sheltered mooring if needed.
 - **Log your position:** regularly record your position, course, and speed, whether on a chartplotter or through dead reckoning, so you always know where you are even without visibility. Our article on [modern navigation](/en/blog/gps-chartplotter-vhf-modern-navigation/) explains how GPS, chartplotters, and VHF radios work together.
 - **Throttle back to listen:** sound signals and the wash of other vessels are hard to hear over a wide-open throttle.
 - **Do not push on hoping for the best:** if visibility gets so poor that you can no longer navigate safely, anchoring or mooring is the better choice than continuing an uncertain passage.
@@ -81,11 +81,11 @@ These principles align with the general [right-of-way rules](/en/blog/right-of-w
 
 ## How this comes up in the exam
 
-The theory exam usually tests the underlying logic: what speed is required in restricted visibility, which sound signals must be given, and how a vessel that detects another only by radar or by ear should behave. Once you have internalized the core principles, safe speed, a heightened lookout, correct sound signals, and navigation lights even by day, you can work out most exam questions on the topic logically instead of memorizing isolated facts. Restricted visibility is part of the official ELWIS catalog for both the [SBF Binnen](/en/sbf-inland/) (inland) and the [SBF See](/en/sbf-coastal/) (coastal) exam. The questions, with answers and explanations, are collected under [sound signals and restricted visibility (SBF Coastal)](/en/sbf-coastal-exam-questions/sound-signals-restricted-visibility/) and the [SBF Inland questions on weather, environment and safety](/en/sbf-inland-exam-questions/weather-environment-safety/). With the Boatpass app you can train exactly these questions and immediately see which connections still need more practice.
+The theory exam usually tests the underlying logic: what speed is required in restricted visibility, which sound signals must be given, and how a vessel that detects another only by radar or by ear should behave. Once you have internalized the core principles, safe speed, a heightened lookout, correct sound signals, and navigation lights even by day, you can work out most exam questions on the topic logically instead of memorising isolated facts. Restricted visibility is part of the official ELWIS catalogue for both the [SBF Binnen](/en/sbf-inland/) (inland) and the [SBF See](/en/sbf-coastal/) (coastal) exam. The questions, with answers and explanations, are collected under [sound signals and restricted visibility (SBF Coastal)](/en/sbf-coastal-exam-questions/sound-signals-restricted-visibility/) and the [SBF Inland questions on weather, environment and safety](/en/sbf-inland-exam-questions/weather-environment-safety/). With the BoatPass app you can train exactly these questions and immediately see which connections still need more practice.
 
 ## Conclusion
 
-Restricted visibility from fog, rain, or snow demands one thing above all from you as a recreational skipper: adapted, cautious behavior instead of routine. Reduce your speed, keep a heightened lookout, sound the required signals, and show your navigation lights even during the day. If you lack the necessary equipment, such as radar on inland waterways, heading for a mooring or anchorage without delay is mandatory there and the safer choice over pressing on uncertainly. Once you have internalized these principles, you will get through even an unexpectedly rolling-in fog bank safely, and you will keep a clear head both in the exam and out on the water.
+Restricted visibility from fog, rain, or snow demands one thing above all from you as a recreational skipper: adapted, cautious behaviour instead of routine. Reduce your speed, keep a heightened lookout, sound the required signals, and show your navigation lights even during the day. If you lack the necessary equipment, such as radar on inland waterways, heading for a mooring or anchorage without delay is mandatory there and the safer choice over pressing on uncertainly. Once you have internalized these principles, you will get through even an unexpectedly rolling-in fog bank safely, and you will keep a clear head both in the exam and out on the water.
 
 ## Sources
 

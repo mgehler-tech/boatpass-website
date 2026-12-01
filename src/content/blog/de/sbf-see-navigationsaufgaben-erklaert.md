@@ -3,7 +3,7 @@ title: "SBF See Navigationsaufgaben erklärt – Aufbau, Aufgabentypen & Tipps"
 seoTitle: "SBF See Navigationsaufgaben erklärt"
 description: "Die Navigationsaufgabe ist der anspruchsvollste Teil der SBF-See-Prüfung. Aufbau, Aufgabentypen und wie du dich gezielt darauf vorbereitest."
 date: 2026-06-03
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 9
 lang: de
@@ -62,7 +62,7 @@ Die 15 möglichen Teilfragen decken diese Bereiche ab:
 
 - **Rechtweisender Kurs (rwK):** Der Kurs bezogen auf den geografischen Nordpol. Du liest ihn mit dem Kursdreieck aus der Seekarte ab oder zeichnest ihn ein.
 - **Missweisender Kurs (mwK):** Der rwK korrigiert um die Missweisung – die Abweichung zwischen geografischem und magnetischem Nordpol. Die Missweisung steht in der Seekarte (Kompassrose).
-- **Magnetkompasskurs (MgK):** Der mwK korrigiert um die Ablenkung (Deviation) – die schiffseigene magnetische Störung. Die Deviation entnimmst du einer schiffsbezogenen Tabelle.
+- **Magnetkompasskurs (MgK):** Der mwK korrigiert um die Ablenkung (Deviation) – die schiffseigene magnetische Störung. In der Prüfung steht die Ablenkung in der Aufgabe, an Bord entnimmst du sie der Ablenkungstabelle des Schiffs.
 
 Die Umrechnungsformel: **rwK = MgK + Ablenkung + Missweisung** (oder umgekehrt, je nach Fragestellung).
 
@@ -134,7 +134,7 @@ Die Fragen zu Schifffahrtszeichen und Seekarteneinträgen sind reine Wissensfrag
 
 ## Fazit
 
-Die Navigationsaufgabe beim SBF See ist anspruchsvoll, aber beherrschbar. Es gibt genau 15 Aufgaben im amtlichen Fragenkatalog, und die Aufgabentypen wiederholen sich. Wer alle 15 Aufgaben durcharbeitet, die Umrechnungsformeln beherrscht und mit der echten Seekarte D49 übt, ist gut vorbereitet. In der Boatpass-App kannst du die Navigationsfragen gezielt trainieren – getrennt vom restlichen Fragenkatalog.
+Die Navigationsaufgabe beim SBF See ist anspruchsvoll, aber beherrschbar. Es gibt genau 15 Aufgaben im amtlichen Fragenkatalog, und die Aufgabentypen wiederholen sich. Wer alle 15 Aufgaben durcharbeitet, die Umrechnungsformeln beherrscht und mit der echten Seekarte D49 übt, ist gut vorbereitet. In der BoatPass-App kannst du die Navigationsfragen gezielt trainieren – getrennt vom restlichen Fragenkatalog.
 
 ## Quellen
 

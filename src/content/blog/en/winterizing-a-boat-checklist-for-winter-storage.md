@@ -13,7 +13,7 @@ faq:
   - question: "When should I start winterizing my boat?"
     answer: "Once sustained frost is likely, every system vulnerable to freezing should be drained or protected, many owners start as soon as overnight temperatures regularly hover around freezing. Starting too late risks residual water freezing before the job is finished."
   - question: "What should I do with the engine before winter storage?"
-    answer: "On outboards and many inboards with raw-water cooling, the cooling system needs to be drained or flushed with antifreeze, and the engine oil and filter should be changed before storage. The fuel system should also be prepared, with the right amount of stabilizer depending on your engine and fuel type."
+    answer: "On outboards and many inboards with raw-water cooling, the cooling system needs to be drained or flushed with antifreeze, and the engine oil and filter should be changed before storage. The fuel system should also be prepared, with the right amount of stabiliser depending on your engine and fuel type."
   - question: "How should I store the battery over winter?"
     answer: "Remove the battery or at least disconnect it, and store it somewhere cool, dry, and frost-free. Lead-acid batteries should go into storage fully charged, because a deeply discharged lead-acid battery can freeze at just a few degrees below zero. Check the charge level regularly, since a battery left deeply discharged for months loses significant capacity."
   - question: "Which antifreeze belongs in the drinking water system?"
@@ -56,7 +56,7 @@ The engine is one of the most expensive components on board and deserves special
 - **Store outboards upright.** An outboard should drain in its vertical running position and ideally spend the winter that way too, so the cooling water can run out completely and no residual water collects in the lower unit.
 - **Check the gear oil.** On outboards and sterndrives, it's worth looking at the gear oil before winter. If it looks milky and cloudy instead of clear, water has got into the gearcase. That water can damage the gearcase housing when it freezes, and it also points to worn seals, which is a job for a qualified workshop. You'll find more on routine care in our article on [basic outboard maintenance](/en/blog/outboard-motor-basic-maintenance/).
 - **Change the engine oil and filter.** Old engine oil can contain acids and condensation that attack components over the winter. An oil change before storage makes more sense than one in spring.
-- **Prepare the fuel system.** For built-in diesel tanks, the common advice is to store them as full as possible: the less air in the tank, the less condensation can form, and water in the tank encourages diesel bug, the microorganisms that clog filters and lines. For gasoline, recommendations differ, since the fuel ages over the months. So ask the engine manufacturer or a qualified workshop whether and how much fuel stabilizer is recommended for your engine type, and whether the tank should be left mostly full or with minimal fuel. There's no single figure that applies universally.
+- **Prepare the fuel system.** For built-in diesel tanks, the common advice is to store them as full as possible: the less air in the tank, the less condensation can form, and water in the tank encourages diesel bug, the microorganisms that clog filters and lines. For gasoline, recommendations differ, since the fuel ages over the months. So ask the engine manufacturer or a qualified workshop whether and how much fuel stabiliser is recommended for your engine type, and whether the tank should be left mostly full or with minimal fuel. There's no single figure that applies universally.
 - **Protect cylinders and internals.** On four-stroke engines, it's often recommended to spray a fogging or storage oil into the cylinders through the spark plug holes, as specified by the manufacturer. This also protects against corrosion during the idle period.
 
 If you're not confident you can carry out every step correctly yourself, a qualified workshop is worth the money, especially for more complex inboard engines.
@@ -90,7 +90,7 @@ There's also plenty to consider on the outside of the boat before it goes into s
 - **Check antifouling and coatings** to decide whether spring calls for a touch-up or a full repaint.
 - **Check hatches, windows, and seals** so no rain or meltwater can get in during storage.
 - **Take out loose gear.** Life jackets, distress signals, electronics, and other sensitive items are better stored dry at home than left on the boat, where moisture and cold can affect them. This is especially true for anything whose shelf life or function can suffer from frost.
-- **Use the winter break to service your safety gear.** Inflatable life jackets should be serviced regularly as the manufacturer specifies, typically, on top of your own visual checks, at intervals of no more than two years by the manufacturer or an authorized service station. Winter is the best time for it, since the jackets aren't needed anyway. Our article on [life jacket buoyancy classes](/en/blog/life-jacket-buoyancy-classes/) explains which jacket suits your waters. While you're at it, check the expiry date on your distress signals.
+- **Use the winter break to service your safety gear.** Inflatable life jackets should be serviced regularly as the manufacturer specifies, typically, on top of your own visual checks, at intervals of no more than two years by the manufacturer or an authorised service station. Winter is the best time for it, since the jackets aren't needed anyway. Our article on [life jacket buoyancy classes](/en/blog/life-jacket-buoyancy-classes/) explains which jacket suits your waters. While you're at it, check the expiry date on your distress signals.
 
 ## Choosing your storage location and cover
 
@@ -101,7 +101,7 @@ Where and how your boat spends the winter has a big impact on its condition come
 - **Distribute weight properly.** If the boat sits on stands or a cradle, make sure weight is spread evenly across load-bearing hull sections to avoid deformation over the long storage period.
 - **Don't forget rodent protection.** Mice and rats look for warm, sheltered spots in winter and can damage upholstery, cabling, and insulation. Fine mesh over vents helps keep them out.
 
-Choosing a storage location also has a financial side. A spot in a heated or at least dry shed usually costs more than a simple outdoor storage spot under a cover, but it typically means less upkeep and a better condition come spring. If you trailer your own boat home, you may save on marina storage fees, but you'll need to organize your own space for the boat and rig. Ask your marina or club early about winter storage terms, since spots in popular areas can fill up quickly once the season ends.
+Choosing a storage location also has a financial side. A spot in a heated or at least dry shed usually costs more than a simple outdoor storage spot under a cover, but it typically means less upkeep and a better condition come spring. If you trailer your own boat home, you may save on marina storage fees, but you'll need to organise your own space for the boat and rig. Ask your marina or club early about winter storage terms, since spots in popular areas can fill up quickly once the season ends.
 
 ## Checking your insurance and storage contract
 
@@ -142,7 +142,7 @@ A good winterizing job doesn't end with the last task in autumn, it also makes t
 
 Winterizing itself isn't part of the theoretical Sportbootführerschein (SBF) exam, but for many owners it's just as much a part of everyday boating life as [trailering and launching](/en/blog/trailering-and-launching-a-boat/) or deciding between [owning your own boat and chartering](/en/blog/own-boat-or-charter-boat-sbf/). If you own a boat, it pays to plan realistically for ongoing costs like a mooring, winter storage, and maintenance from the start, our [full cost overview for the Sportbootführerschein](/en/sbf-costs/) gives you a starting point.
 
-For the theoretical exam itself, targeted practice with the official question catalog remains the most important building block. With the [Boatpass app](/en/sbf-inland-exam-questions/) you can study the original [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exam questions and test yourself in exam mode to see how ready you are, before turning your attention to the practical side of owning a boat.
+For the theoretical exam itself, targeted practice with the official question catalogue remains the most important building block. With the [BoatPass app](/en/sbf-inland-exam-questions/) you can study the original [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exam questions and test yourself in exam mode to see how ready you are, before turning your attention to the practical side of owning a boat.
 
 ## Conclusion
 

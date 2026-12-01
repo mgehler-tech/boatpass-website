@@ -3,7 +3,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageLayout from '../components/page/PageLayout.astro';
-import PageFacts from '../components/page/PageFacts.astro';
+import PageStage from '../components/page/PageStage.astro';
+import PageStrip from '../components/page/PageStrip.astro';
+import PageToc from '../components/page/PageToc.astro';
 import PageLink from '../components/page/PageLink.astro';
 import Icon from '../components/Icon.astro';
 import PracticeBridge from '../components/PracticeBridge.astro';
@@ -11,6 +13,7 @@ import CatalogSources from '../components/CatalogSources.astro';
 import type { IconName } from '../icons';
 import PlatformPrice from '../components/PlatformPrice.astro';
 import { PLAY_STORE_URL, minPrice, priceText, schemaOffers } from '../data/stores';
+import PageFaq from '../components/page/PageFaq.astro';
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -18,7 +21,7 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "SRC Seefunk", "item": "https://boatpass.de/src/" },
   ],
 };
@@ -33,7 +36,7 @@ const courseSchema = {
   "inLanguage": "de",
   "provider": {
     "@type": "Organization",
-    "name": "Boatpass",
+    "name": "BoatPass",
     "url": "https://boatpass.de",
   },
   "educationalLevel": "Beginner",
@@ -59,23 +62,23 @@ const courseSchema = {
 const faqs = [
   {
     q: 'Wie läuft die SRC-Prüfung ab?',
-    a: 'Die theoretische SRC-Prüfung umfasst einen Fragebogen mit 24 Multiple-Choice-Fragen in 30 Minuten – bestanden ab 19 richtigen Antworten. Dazu kommen die schriftliche Aufnahme einer Not-, Dringlichkeits- oder Sicherheitsmeldung sowie ein praktischer Teil mit vier Aufgaben am DSC-Funkgerät. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog mit 180 Fragen, den Boatpass vollständig trainiert.',
+    a: 'Die theoretische SRC-Prüfung umfasst einen Fragebogen mit 24 Multiple-Choice-Fragen in 30 Minuten – bestanden ab 19 richtigen Antworten. Dazu kommen die schriftliche Aufnahme einer Not-, Dringlichkeits- oder Sicherheitsmeldung sowie ein praktischer Teil mit vier Aufgaben am DSC-Funkgerät. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog mit 180 Fragen, den BoatPass vollständig trainiert.',
   },
   {
     q: 'Was kostet das SRC?',
-    a: 'Die amtliche Prüfungsgebühr für das SRC beträgt bei DSV/DMYV aktuell rund 127,88 € (Zulassung, Prüfung und Erteilung des Zeugnisses). Ein optionaler Vorbereitungskurs an einer Funkschule kostet zusätzlich etwa 250–350 €, ist aber nicht vorgeschrieben. Diese Gebühren sind unabhängig vom Boatpass SRC-Lernmodul (einmalig ' + priceText('src', 'de') + ').',
+    a: 'Die amtliche Prüfungsgebühr für das SRC beträgt bei DSV/DMYV aktuell rund 127,88 € (Zulassung, Prüfung und Erteilung des Zeugnisses). Ein optionaler Vorbereitungskurs an einer Funkschule kostet zusätzlich etwa 250–350 €, ist aber nicht vorgeschrieben. Diese Gebühren sind unabhängig vom BoatPass SRC-Lernmodul (einmalig ' + priceText('src', 'de') + ').',
   },
   {
     q: 'SRC oder UBI – welches Funkzeugnis brauche ich?',
-    a: 'Das SRC ist das UKW-Seefunkzeugnis mit DSC für den Küstenbereich (Seegebiet A1), das UBI ist für den UKW-Sprechfunk auf Binnenschifffahrtsstraßen zuständig. Beide sind nicht gegenseitig anrechenbar. Wer auf hoher See außerhalb der UKW-Reichweite funken will, benötigt das umfangreichere LRC.',
+    a: 'Das SRC ist das UKW-Seefunkzeugnis mit DSC für den Küstenbereich (Seegebiet A1), das UBI ist für den UKW-Sprechfunk auf Binnenschifffahrtsstraßen zuständig. Keines ersetzt das andere. SRC-Inhaber legen fürs UBI aber nur eine verkürzte Ergänzungsprüfung ab. Wer mit dem UBI anfängt, sollte die volle SRC-Prüfung einplanen. Wer auf hoher See außerhalb der UKW-Reichweite funken will, benötigt das umfangreichere LRC.',
   },
   {
     q: 'Ab welchem Alter kann ich das SRC machen und wie lange ist es gültig?',
-    a: 'Zur SRC-Prüfung zugelassen wirst du ab 15 Jahren. Das SRC wird von den Prüfungsausschüssen des DSV und DMYV abgenommen, ist international anerkannt und zeitlich unbegrenzt gültig.',
+    a: 'Das SRC bekommst du ab 15 Jahren. Zur Prüfung wirst du schon drei Monate vor deinem 15. Geburtstag zugelassen. Das SRC wird von den Prüfungsausschüssen des DSV und DMYV abgenommen, ist international anerkannt und zeitlich unbegrenzt gültig.',
   },
   {
     q: 'Brauche ich für das SRC einen Funkkurs?',
-    a: 'Nein. Ein Vorbereitungskurs ist nicht vorgeschrieben – die Theorie kannst du eigenständig mit dem offiziellen Fragenkatalog lernen, zum Beispiel mit dem Boatpass SRC-Modul. Für den praktischen Teil empfiehlt sich vorab etwas Übung am DSC-Funkgerät.',
+    a: 'Nein. Ein Vorbereitungskurs ist nicht vorgeschrieben – die Theorie kannst du eigenständig mit dem offiziellen Fragenkatalog lernen, zum Beispiel mit dem BoatPass SRC-Modul. Für den praktischen Teil empfiehlt sich vorab etwas Übung am DSC-Funkgerät.',
   },
 ];
 
@@ -102,17 +105,19 @@ const definedTermSchema = {
 };
 
 const categories: { name: string; desc: string; count: number; icon: IconName }[] = [
-  { name: 'Betriebsverfahren', desc: 'Gesprächsabwicklung, Prioritäten & Sprechprozeduren', count: 48, icon: 'microphone' },
-  { name: 'DSC-Verfahren', desc: 'Digital Selective Calling, Notfall-DSC & Empfang', count: 38, icon: 'wifi' },
-  { name: 'Not- & Sicherheitsverkehr', desc: 'Mayday, Pan-Pan, Sécurité & Koordination', count: 34, icon: 'shield' },
-  { name: 'Funkvorschriften', desc: 'ITU-Vorschriften, Frequenzen & Zertifizierung', count: 30, icon: 'scale' },
-  { name: 'Gerätekunde & Technik', desc: 'Aufbau, Bedienung & Wartung von UKW-Geräten', count: 30, icon: 'satellite' },
+  { name: 'Mobiler Seefunkdienst & GMDSS', desc: 'Grundlagen, Seegebiete, Zeugnisse & Vorschriften', count: 23, icon: 'scale' },
+  { name: 'Funkeinrichtungen & Seefunkstellen', desc: 'Geräte, Antennen, Stromversorgung & Kennungen', count: 29, icon: 'satellite' },
+  { name: 'Digitaler Selektivruf (DSC)', desc: 'MMSI, DSC-Alarm & Empfang', count: 16, icon: 'wifi' },
+  { name: 'UKW-Sprechfunk', desc: 'Kanäle, Reichweite & Sprechfunkpraxis', count: 16, icon: 'microphone' },
+  { name: 'Betriebsverfahren & Rangfolgen', desc: 'Not-, Dringlichkeits-, Sicherheits- & Routineverkehr', count: 31, icon: 'shield' },
+  { name: 'NAVTEX & Warnnachrichten', desc: 'Nautische und meteorologische Warnnachrichten', count: 9, icon: 'cloud' },
+  { name: 'Suche & Rettung (SAR)', desc: 'SAR, Seenotfunkbake (EPIRB) & SART', count: 56, icon: 'lifebuoy' },
 ];
 ---
 
 <BaseLayout
   title="SRC Funkzeugnis Lernapp – Short Range Certificate"
-  description={`SRC-Funkzeugnis lernen: Prüfungsaufbau, Inhalte und Kosten im Überblick. Boatpass SRC-Modul einmalig ab ${minPrice(['src'], 'de')} mit Prüfungssimulation – jetzt starten.`}
+  description={`SRC-Funkzeugnis lernen: Prüfungsaufbau, Inhalte und Kosten im Überblick. BoatPass SRC-Modul einmalig ab ${minPrice(['src'], 'de')} mit Prüfungssimulation – jetzt starten.`}
   lang="de"
   altUrl="https://boatpass.de/en/src/"
 >
@@ -127,19 +132,14 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     lang="de"
     eyebrow="Short Range Certificate · Seefunk Küste"
     lede="Das Short Range Certificate (SRC) ist das meistgenutzte Seefunkzeugnis der Sportschifffahrt – Pflicht für jeden, der eine UKW-Seefunkanlage mit DSC im Küstenbereich bedient."
-    ctaLabel="Jetzt SRC lernen in der App"
     cta
   >
     SRC lernen –<br />Kurzstreckenzeugnis Seefunk
-    <span slot="badge">Boatpass SRC-Modul – jetzt verfügbar · einmalig&nbsp;<PlatformPrice product="src" lang="de" /></span>
-  </PageHead>
-
-  <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="de"
+    <span slot="badge">BoatPass SRC-Modul – jetzt verfügbar · einmalig&nbsp;<PlatformPrice product="src" lang="de" /></span>
+    <PageStage slot="media" lang="de" photo="funk" screen="src" />
+    <PageStrip
+      slot="after"
       title="Auf einen Blick"
-      product="src"
       items={[
         { k: 'Fragenkatalog', v: '180 Fragen' },
         { k: 'Theorie', v: '30 Min, bestanden ab 19 richtig' },
@@ -148,20 +148,20 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         { k: 'Mindestalter', v: '15 Jahre' },
       ]}
     />
+  </PageHead>
 
-    <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
-    <section class="pg-section">
-      <div class="pg-answer">
-        <p class="pg-answer-label">Auf den Punkt</p>
-        <p class="pg-answer-text">
-          Das SRC (Short Range Certificate) ist das UKW-Seefunkzeugnis mit DSC für den Küstenbereich (Seegebiet A1). Die theoretische Prüfung umfasst einen Fragebogen mit 24 Multiple-Choice-Fragen in 30 Minuten – bestanden ab 19 richtigen Antworten. Dazu kommen die schriftliche Aufnahme einer Not-, Dringlichkeits- oder Sicherheitsmeldung sowie ein praktischer Teil mit vier Aufgaben am Funkgerät. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog (180 Fragen); Boatpass trainiert alle SRC-Inhalte mit Prüfungssimulation und Fehlertraining.
-        </p>
-      </div>
-    </section>
+  <PageLayout>
+    <PageToc slot="aside" lang="de" />
 
     <!-- Was ist SRC -->
     <section class="pg-section">
       <h2 class="pg-h2">Was ist das SRC?</h2>
+      <div class="pg-answer pg-answer--in">
+        <p class="pg-answer-label">Auf den Punkt</p>
+        <p class="pg-answer-text">
+          Das SRC (Short Range Certificate) ist das UKW-Seefunkzeugnis mit DSC für den Küstenbereich (Seegebiet A1). Die theoretische Prüfung umfasst einen Fragebogen mit <strong>24 Multiple-Choice-Fragen in 30 Minuten</strong> – bestanden <strong>ab 19 richtigen Antworten</strong>. Dazu kommen die schriftliche Aufnahme einer Not-, Dringlichkeits- oder Sicherheitsmeldung sowie ein praktischer Teil mit vier Aufgaben am Funkgerät. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog (180 Fragen); BoatPass trainiert alle SRC-Inhalte mit Prüfungssimulation und Fehlertraining.
+        </p>
+      </div>
       <p class="pg-p">
         Das <strong>Short Range Certificate (SRC)</strong> – auf Deutsch <em>Beschränkt Gültiges Funkbetriebszeugnis</em> – ist die amtliche Erlaubnis zur Teilnahme am weltweiten Seefunkdienst (GMDSS) im <strong>UKW-Bereich</strong>. Es berechtigt zur Bedienung aller UKW-Seefunkanlagen inklusive DSC (Digital Selective Calling) mit einer Reichweite von rund <strong>35 Seemeilen</strong> (Seegebiet A1).
       </p>
@@ -170,9 +170,9 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </p>
     </section>
 
-    <!-- So hilft Boatpass beim SRC: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
+    <!-- So hilft BoatPass beim SRC: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
     <section class="pg-section">
-      <h2 class="pg-h2">So hilft Boatpass beim SRC</h2>
+      <h2 class="pg-h2">So hilft BoatPass beim SRC</h2>
       <div class="pg-rows">
         {([
           { icon: 'book', title: 'Vollständiger SRC-Fragenkatalog', desc: 'Alle offiziellen SRC-Fragen für den Küstenbereich – vollständig abgedeckt, immer aktuell.' },
@@ -194,9 +194,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     </section>
 
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
-    <section class="pg-section">
-      <CatalogSources lang="de" only="src" />
-    </section>
+    <CatalogSources lang="de" only="src" />
 
     <!-- Wer braucht es -->
     <section class="pg-section">
@@ -232,56 +230,43 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
           <p class="pg-card-title">SRC</p>
           <p class="pg-card-sub">Short Range Certificate</p>
           <ul class="pg-checklist">
-            <li>✓ Seefunk Küste (A1)</li>
-            <li>✓ UKW + DSC</li>
-            <li>✓ International gültig</li>
-            <li>✗ Keine Grenz-/Kurzwelle</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Seefunk Küste (A1)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />UKW + DSC</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />International gültig</li>
+            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />Keine Grenz-/Kurzwelle</li>
           </ul>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">UBI</p>
           <p class="pg-card-sub">UKW-Sprechfunk Binnen</p>
           <ul class="pg-checklist">
-            <li>✓ Binnenfunk (Flüsse, Kanäle)</li>
-            <li>✓ AIS Binnenschifffahrt</li>
-            <li>✗ Nicht für Seefunk gültig</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Binnenfunk (Flüsse, Kanäle)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />ATIS-Kennung</li>
+            <li><Icon name="xmark" size={18} strokeWidth={2.25} class="pg-procon-no" />Kein GMDSS, Seefunk nur auf Bundeswasserstraßen der Zonen 1 und 2</li>
           </ul>
         </div>
         <div class="pg-card">
           <p class="pg-card-title">LRC</p>
           <p class="pg-card-sub">Long Range Certificate</p>
           <ul class="pg-checklist">
-            <li>✓ Seefunk weltweit (A1–A4)</li>
-            <li>✓ UKW + Grenz-/Kurzwelle</li>
-            <li>✓ Satellitenfunk (GMDSS)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Seefunk weltweit (A1–A4)</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />UKW + Grenz-/Kurzwelle</li>
+            <li><Icon name="check" size={18} strokeWidth={2.25} class="pg-procon-yes" />Satellitenfunk (GMDSS)</li>
           </ul>
         </div>
       </div>
       <p class="pg-note pg-note--after">
-        Für die allermeisten Küstenreviere ist das <strong>SRC</strong> das richtige Zeugnis. Wer auf hoher See funken will, braucht das <a href="/lrc/" class="pg-inline-link">LRC</a>; für Binnengewässer ist das <a href="/ubi/" class="pg-inline-link">UBI</a> zuständig. SRC und UBI sind nicht gegenseitig anrechenbar.
+        Für die allermeisten Küstenreviere ist das <strong>SRC</strong> das richtige Zeugnis. Wer auf hoher See funken will, braucht das <a href="/lrc/" class="pg-inline-link">LRC</a>; für Binnengewässer ist das <a href="/ubi/" class="pg-inline-link">UBI</a> zuständig. SRC und UBI ersetzen sich nicht. Mit dem SRC reicht fürs UBI aber eine Ergänzungsprüfung, deshalb lohnt sich das SRC zuerst.
       </p>
     </section>
 
     <!-- Prüfungsaufbau -->
     <section class="pg-section">
       <h2 class="pg-h2">SRC-Prüfung: Aufbau & Inhalte</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Theorie</p>
-          <p class="pg-card-text">Schriftlich<br>Multiple-Choice-Fragebogen</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Praxis</p>
-          <p class="pg-card-text">Bedienung am DSC-Funkgerät<br>Not-, Dringlichkeits- & Sicherheitsverkehr</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Englisch</p>
-          <p class="pg-card-text">Notrufe empfangen & übersetzen<br>Deutschen Text ins Englische übertragen</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Mindestalter</p>
-          <p class="pg-card-text">ab 15 Jahren<br>zur Prüfung zugelassen</p>
-        </div>
+      <div class="pg-kvs">
+        <div class="pg-kv"><p class="pg-kv-k">Theorie</p><p class="pg-kv-v">Schriftlich, Multiple-Choice-Fragebogen</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Praxis</p><p class="pg-kv-v">Bedienung am DSC-Funkgerät, Not-, Dringlichkeits- & Sicherheitsverkehr</p></div>
+        <div class="pg-kv"><p class="pg-kv-k">Englisch</p><p class="pg-kv-v">Notrufe empfangen & übersetzen, Deutschen Text ins Englische übertragen</p></div>
       </div>
       <div class="pg-card pg-card--soft">
         <p class="pg-note">
@@ -313,7 +298,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         </div>
       </div>
       <p class="pg-note pg-note--sm pg-note--after">
-        Die amtliche Prüfungsgebühr beträgt bei DSV/DMYV aktuell rund 127,88 €. Ein Vorbereitungskurs ist nicht vorgeschrieben – die Theorie kannst du auch eigenständig mit dem offiziellen Fragenkatalog lernen. Diese amtlichen Gebühren sind unabhängig vom Boatpass SRC-Lernmodul (einmalig {priceText('src', 'de')}).
+        Die amtliche Prüfungsgebühr beträgt bei DSV/DMYV aktuell rund 127,88 €. Ein Vorbereitungskurs ist nicht vorgeschrieben – die Theorie kannst du auch eigenständig mit dem offiziellen Fragenkatalog lernen. Diese amtlichen Gebühren sind unabhängig vom BoatPass SRC-Lernmodul (einmalig {priceText('src', 'de')}).
       </p>
     </section>
 
@@ -342,18 +327,18 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </div>
     </section>
 
-    <!-- Boatpass SRC-Modul verfügbar -->
+    <!-- BoatPass SRC-Modul verfügbar -->
     <section class="pg-section">
       <div class="pg-cta">
         <div class="pg-cta-text">
           <p class="pg-eyebrow">Jetzt verfügbar</p>
-          <h2 class="pg-h2">Boatpass SRC-Modul</h2>
-          <p class="pg-p">Das SRC-Modul für Boatpass ist da – mit dem gleichen Lernkonzept wie SBF Binnen & See: offizieller Fragenkatalog, Prüfungssimulation und gezieltes Fehlertraining. Einmalig <strong><PlatformPrice product="src" lang="de" /></strong>, kein Abo.</p>
+          <h2 class="pg-h2">BoatPass SRC-Modul</h2>
+          <p class="pg-p">Das SRC-Modul für BoatPass ist da – mit dem gleichen Lernkonzept wie SBF Binnen & See: offizieller Fragenkatalog, Prüfungssimulation und gezieltes Fehlertraining. Einmalig <strong><PlatformPrice product="src" lang="de" /></strong>, kein Abo.</p>
         </div>
         <div class="pg-cta-buy">
           <p class="pg-cta-price"><span class="h-num"><PlatformPrice product="src" lang="de" alt /></span> <span class="pg-cta-unit">Einmalkauf</span></p>
           <a class="h-btn h-btn--sm" href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="page-module">
-            SRC-Modul in der App freischalten
+            Kostenlos starten
             <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
             <span class="sr-only h-off-desktop">(öffnet in neuem Tab)</span>
           </a>
@@ -364,14 +349,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Häufige Fragen zum SRC</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Interne Links -->
@@ -384,7 +362,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
         <li><a href="/blog/seefunk-grundlagen-einsteiger/">Seefunk für Einsteiger: Kanäle, DSC und Notruf verstehen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/sprechfunk-praxis-beispieldialoge-anruf-antwort/">Sprechfunk in der Praxis: Beispieldialoge für Anruf und Antwort<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/notsignale-auf-see/">Notsignale auf See: diese Seenotsignale musst du kennen<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/sbf-see/">SBF See lernen mit Boatpass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/sbf-see/">SBF See lernen mit BoatPass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
       <PageLink lang="de" href="/blog/" class="pg-link--spaced">Alle Artikel im Ratgeber</PageLink>
     </section>

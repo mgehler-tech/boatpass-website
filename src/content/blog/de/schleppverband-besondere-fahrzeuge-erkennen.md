@@ -3,7 +3,7 @@ title: "Schleppverband und besondere Fahrzeuge – Signalkörper am Tag erkennen
 seoTitle: "Schleppverband & Signalkörper am Tag"
 description: "Schubverband, Schleppverband und Sonderfahrzeuge: Bälle, Kegel, Raute und Zylinder als Signalkörper am Tag einfach erklärt, für SBF Binnen und SBF See."
 date: 2026-07-21
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -23,11 +23,11 @@ howTo:
       text: "Leite ab, wer nach den Ausweichregeln Vorrang hat und wie viel Abstand nötig ist."
 faq:
   - question: "Was sind Signalkörper und wofür werden sie verwendet?"
-    answer: "Signalkörper, auch Tagzeichen genannt, sind einfache schwarze Formen wie Ball, Kegel, Zylinder und Raute, die tagsüber am Mast oder Want gesetzt werden. Sie zeigen bei Tageslicht an, um was für ein Fahrzeug es sich handelt, wenn Positionslichter nicht sichtbar sind."
+    answer: "Signalkörper, auch Tagzeichen genannt, sind Formen wie Ball, Kegel, Zylinder und Raute, die tagsüber am Mast oder Want gesetzt werden. Nach den KVR sind sie schwarz, auf Binnenschifffahrtsstraßen führt ein Schleppverband gelbe Zeichen. Sie zeigen bei Tageslicht an, um was für ein Fahrzeug es sich handelt, wenn Positionslichter nicht sichtbar sind."
   - question: "Was ist der Unterschied zwischen Schubverband und Schleppverband bei den Signalkörpern?"
     answer: "Ein starr gekoppelter Schubverband wird nach den Kollisionsverhütungsregeln wie ein einziges Fahrzeug behandelt und führt entsprechend nur eine einzige Lichter- beziehungsweise Signalkörper-Kombination. Ein Schleppverband besteht dagegen aus zwei getrennt erkennbaren Einheiten, die jeweils eigene Signalkörper zeigen."
   - question: "Wann muss ein Schleppzug zusätzlich eine Raute führen?"
-    answer: "Überschreitet die Länge des Schleppzugs, gemessen vom Heck des schleppenden bis zum Ende des letzten geschleppten Fahrzeugs, 200 Meter, müssen sowohl das schleppende als auch das geschleppte Fahrzeug eine Raute führen. Ein schwer erkennbarer, teilweise getauchter geschleppter Gegenstand führt zusätzlich eine Raute an seinem äußersten Ende."
+    answer: "Auf See: Überschreitet die Länge des Schleppzugs, gemessen vom Heck des schleppenden bis zum Ende des letzten geschleppten Fahrzeugs, 200 Meter, müssen sowohl das schleppende als auch das geschleppte Fahrzeug eine Raute führen. Ein schwer erkennbarer, teilweise getauchter geschleppter Gegenstand führt zusätzlich eine Raute an seinem äußersten Ende. Auf Binnenschifffahrtsstraßen gibt es die Raute nicht: Dort führt der Schlepper einen gelben Zylinder, das geschleppte Fahrzeug einen gelben Ball (§ 3.09 BinSchStrO)."
   - question: "Wie unterscheidet man manövrierunfähig von manövrierbehindert am Signalkörper?"
     answer: "Manövrierunfähige Fahrzeuge, etwa bei Maschinenausfall, führen zwei schwarze Bälle übereinander. Manövrierbehinderte Fahrzeuge, etwa beim Baggern oder Schleppen eines schweren Verbands, führen drei Signalkörper in der Reihenfolge Ball-Raute-Ball."
 ---
@@ -57,21 +57,43 @@ Auf Binnenwasserstraßen begegnen dir häufig **Verbände**, also mehrere Fahrze
 
 Für dich als Beobachter ist der wichtigste Unterschied, wie das Fahrzeug lichtmäßig auftritt: Ein starr gekoppelter Schubverband wird nach den Kollisionsverhütungsregeln wie **ein einziges Fahrzeug** behandelt und führt entsprechend auch nur eine einzige Positionslichter-Kombination. Ein Schleppverband dagegen besteht aus zwei getrennt erkennbaren Einheiten, dem schleppenden und dem geschleppten Fahrzeug, die jeweils eigene Lichter zeigen. Wie diese Lichter im Einzelnen aussehen, erklärt der Artikel zur [Lichterführung](/blog/lichterfuehrung-erklaert/) genauer.
 
-Gerade auf großen Binnenwasserstraßen wie dem Rhein begegnen dir Schubverbände, die aus mehreren Leichtern bestehen und dadurch deutlich länger und breiter wirken als ein einzelnes Frachtschiff. Für dich als Sportbootführer bedeutet das: Halte bei solchen Verbänden reichlich Abstand und rechne damit, dass sie kaum ausweichen können, selbst wenn du formal Kurshalter wärst. Wie Schubverbände und andere Fahrzeuge auf Binnengewässern gekennzeichnet sind, übst du mit den [Fragen zu Lichtern und Sichtzeichen im SBF Binnen](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/).
+Gerade auf großen Binnenwasserstraßen wie dem Rhein begegnen dir Schubverbände, die aus mehreren Leichtern bestehen und dadurch deutlich länger und breiter wirken als ein einzelnes Frachtschiff. Für dich als Sportbootführer bedeutet das: Halte bei solchen Verbänden reichlich Abstand und rechne damit, dass sie kaum ausweichen können, denn als Kleinfahrzeug musst du ihnen auf Binnenschifffahrtsstraßen ohnehin immer den nötigen Raum lassen. Wie Schubverbände und andere Fahrzeuge auf Binnengewässern gekennzeichnet sind, übst du mit den [Fragen zu Lichtern und Sichtzeichen im SBF Binnen](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/).
 
-### Die Raute bei langen Schleppzügen
+### Schleppverbände auf Binnenschifffahrtsstraßen: gelber Zylinder und gelber Ball
 
-Für Schleppverbände gibt es eine zusätzliche Regel, die tagsüber gilt: Beträgt die Länge des Schleppzugs, gemessen vom Heck des schleppenden Fahrzeugs bis zum äußersten Ende des letzten geschleppten Fahrzeugs oder Gegenstands, **mehr als 200 Meter**, müssen sowohl das schleppende als auch das geschleppte Fahrzeug zusätzlich eine **Raute** dort führen, wo sie am besten zu sehen ist. Ist das letzte Geschleppte ein schwer erkennbares, teilweise getauchtes Fahrzeug oder ein solcher Gegenstand, führt es außerdem eine Raute an oder nahe dem äußersten Ende, damit du als Kreuzungspartner erkennst, wo der Schleppzug tatsächlich endet.
+![Schlepper mit einem schwarz-gelb-schwarz gestreiften Zylinder am Mast](../../../assets/catalog/binnen/121.webp)
+*Schleppfahrzeug an der Spitze eines Schleppverbandes. [Amtliche Frage 121](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/#frage-121)*
+
+![Fahrzeug ohne Aufbau mit einem gelben Ball am Mast](../../../assets/catalog/binnen/122.webp)
+*Fahrzeug eines Schleppverbandes. [Amtliche Frage 122](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/#frage-122)*
+
+Auf Binnenschifffahrtsstraßen gelten für Schleppverbände eigene Tagzeichen (§ 3.09 BinSchStrO), und genau die fragt der SBF Binnen ab (amtliche Fragen 121 und 122):
+
+- **Fahrzeug an der Spitze (Schlepper):** ein **gelber Zylinder**, oben und unten mit je einem schwarzen und einem weißen Streifen eingefasst, auf dem Vorschiff.
+- **Geschlepptes Fahrzeug:** ein **gelber Ball**.
+
+### Auf See: die Raute bei langen Schleppzügen
+
+Auf See gibt es für Schleppverbände eine zusätzliche Regel der KVR, die tagsüber gilt: Beträgt die Länge des Schleppzugs, gemessen vom Heck des schleppenden Fahrzeugs bis zum äußersten Ende des letzten geschleppten Fahrzeugs oder Gegenstands, **mehr als 200 Meter**, müssen sowohl das schleppende als auch das geschleppte Fahrzeug zusätzlich eine **Raute** dort führen, wo sie am besten zu sehen ist. Ist das letzte Geschleppte ein schwer erkennbares, teilweise getauchtes Fahrzeug oder ein solcher Gegenstand, führt es außerdem eine Raute an oder nahe dem äußersten Ende, damit du als Kreuzungspartner erkennst, wo der Schleppzug tatsächlich endet.
 
 Kann ein geschlepptes Fahrzeug, etwa ein unbemannter Ponton, die vorgeschriebenen Lichter oder Signalkörper aus baulichen Gründen nicht führen, müssen alle möglichen Maßnahmen getroffen werden, um es trotzdem zu beleuchten oder zumindest erkennbar zu machen. Für dich als Verkehrsteilnehmer bedeutet das in der Praxis: Siehst du eine Raute an einem sonst unauffälligen Fahrzeug oder Gegenstand, gehört es sehr wahrscheinlich zu einem Schleppverband, und du solltest reichlich Abstand zur gesamten Länge des Zuges halten, nicht nur zum sichtbaren Schlepper.
 
 ## Fischereifahrzeuge erkennen
+
+![Fahrzeug mit zwei schwarzen Kegeln, Spitze auf Spitze](../../../assets/catalog/see/112.webp)
+*Fischendes Fahrzeug, in Fahrt oder vor Anker. [Amtliche Frage 112](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/#frage-112)*
 
 Fischende Fahrzeuge zeigen tagsüber einen **Doppelkegel**: zwei Kegel, deren Spitzen zusammenzeigen, senkrecht übereinander gesetzt. Dieses Zeichen gilt sowohl für Fahrzeuge, die mit einem Schleppnetz (Trawler) fischen, als auch für andere Fischereifahrzeuge, etwa mit Stellnetzen oder Langleinen. Nachts unterscheiden sich beide durch die Farbe ihrer Rundumlichter, tagsüber ist das Zeichen dasselbe.
 
 Reicht bei einem Fischereifahrzeug, das **nicht mit dem Schleppnetz fischt** (etwa mit Stellnetzen oder Langleinen), das ausgebrachte Fanggerät mehr als 150 Meter waagerecht in eine Richtung, zeigt das Fahrzeug zusätzlich einen **Kegel mit der Spitze nach oben** in Richtung des Fanggeräts. So weißt du, auf welcher Seite du dem Fahrzeug besonders viel Platz lassen solltest, um nicht in die ausgebrachten Netze oder Leinen zu geraten. Bei Trawlern liegt das Schleppnetz dagegen direkt achteraus im Kielwasser, weshalb sie dieses zusätzliche Richtungszeichen nicht führen.
 
 ## Manövrierunfähig und manövrierbehindert
+
+![Fahrzeug mit zwei schwarzen Bällen übereinander](../../../assets/catalog/see/99.webp)
+*Manövrierunfähiges Fahrzeug. [Amtliche Frage 99](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/#frage-99)*
+
+![Fahrzeug mit drei schwarzen Signalkörpern übereinander: Ball, Rhombus, Ball](../../../assets/catalog/see/104.webp)
+*Manövrierbehindertes Fahrzeug. [Amtliche Frage 104](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/#frage-104)*
 
 Zwei Begriffe, die in der Prüfung gern verwechselt werden, lassen sich über ihre Signalkörper klar auseinanderhalten:
 
@@ -91,11 +113,17 @@ Wichtig für die Prüfung: Diese Signale sind keine [Notsignale](/blog/notsignal
 
 ## Tiefgangbehinderte Fahrzeuge
 
+![Großes Fahrzeug mit einem schwarzen Zylinder](../../../assets/catalog/see/109.webp)
+*Tiefgangbehindertes Fahrzeug in Fahrt. [Amtliche Frage 109](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/#frage-109)*
+
 Ein tiefgangbehindertes Fahrzeug, also ein großes Schiff, das durch seinen Tiefgang stark an das vorhandene Fahrwasser gebunden ist, darf zusätzlich zu seinen normalen Lichtern einen **Zylinder** dort führen, wo er am besten zu sehen ist. Andere Fahrzeuge sollten einem so gekennzeichneten Schiff möglichst nicht die sichere Durchfahrt versperren, da es kaum Ausweichmöglichkeiten hat.
 
 Für dich als Sportbootfahrer ist die Kategorie besonders in engen Fahrwassern und Zufahrten zu Häfen relevant, wo große Frachter oder Tanker trotz an sich ausreichender Fahrwasserbreite kaum seitlichen Spielraum haben. Der Zylinder ist hier ein deutliches Signal, frühzeitig auf Abstand zu gehen, statt auf ein knappes Passieren zu hoffen.
 
 ## Vor Anker und aufgelaufen
+
+![Fahrzeug mit drei schwarzen Bällen übereinander](../../../assets/catalog/see/106.webp)
+*Grundsitzer, also ein aufgelaufenes Fahrzeug. [Amtliche Frage 106](/sbf-see-pruefungsfragen/lichter-und-signalkoerper/#frage-106)*
 
 Auch für ruhende Fahrzeuge gibt es klare Tagzeichen:
 
@@ -123,7 +151,7 @@ Mit diesem Schema lassen sich die meisten [Prüfungsfragen zu Signalkörpern im 
 
 ## Fazit
 
-Signalkörper übersetzen die wichtigsten nächtlichen Lichterkombinationen in vier einfache Tagesformen: Ball, Kegel, Zylinder und Raute. Schub- und Schleppverbände, Fischereifahrzeuge, manövrierunfähige und manövrierbehinderte Fahrzeuge sowie tiefgangbehinderte, ankernde und aufgelaufene Schiffe lassen sich daran eindeutig erkennen, wenn du die Grundformen und ihre typischen Kombinationen einmal verinnerlicht hast. In der Boatpass-App kannst du genau diese Signalkörper-Fragen gezielt mit dem offiziellen ELWIS-Fragenkatalog üben, bis du jede Kombination auf Anhieb richtig zuordnest.
+Signalkörper übersetzen die wichtigsten nächtlichen Lichterkombinationen in vier einfache Tagesformen: Ball, Kegel, Zylinder und Raute. Schub- und Schleppverbände, Fischereifahrzeuge, manövrierunfähige und manövrierbehinderte Fahrzeuge sowie tiefgangbehinderte, ankernde und aufgelaufene Schiffe lassen sich daran eindeutig erkennen, wenn du die Grundformen und ihre typischen Kombinationen einmal verinnerlicht hast. In der BoatPass-App kannst du genau diese Signalkörper-Fragen gezielt mit dem offiziellen ELWIS-Fragenkatalog üben, bis du jede Kombination auf Anhieb richtig zuordnest.
 
 ## Quellen
 

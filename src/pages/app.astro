@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AppChooser from '../components/AppChooser.astro';
+import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 ---
 
 <!-- noindex: Googlebot-Smartphone trägt „Android" im User-Agent und würde nur die
@@ -13,5 +14,6 @@ import AppChooser from '../components/AppChooser.astro';
   noindex={true}
   showCta={false}
 >
+  <DisplayFontPreload slot="head" />
   <AppChooser lang="de" />
 </BaseLayout>

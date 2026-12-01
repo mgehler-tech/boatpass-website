@@ -3,27 +3,10 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Icon from '../../../components/Icon.astro';
 import PageHead from '../../../components/page/PageHead.astro';
 import PageLayout from '../../../components/page/PageLayout.astro';
+import PageTable from '../../../components/page/PageTable.astro';
 import DisplayFontPreload from '../../../components/page/DisplayFontPreload.astro';
-import { PLAY_STORE_URL, appStoreUrl, bundleSaving, formatPrice, smartAppPath, storePrice, type Platform } from '../../../data/stores';
-
-const playStoreUrl = PLAY_STORE_URL;
-// Das Ergebnis wird erst nach dem Laden gerendert, die Geräteweiche im BaseLayout
-// greift dort nicht mehr – deshalb wählt das Skript den Store-Link selbst.
-const iosUrl = appStoreUrl('en');
-const chooserPath = smartAppPath('en');
-
-// Preise je Store: iPhone/iPad sehen App-Store-Preise, alle anderen Google Play.
-// Die Auswahl trifft das Inline-Skript anhand von html[data-platform].
-const priceSet = (platform: Platform) => ({
-  binnen: storePrice('sbfBinnen', platform, 'en'),
-  see: storePrice('sbfSee', platform, 'en'),
-  ubi: storePrice('ubi', platform, 'en'),
-  src: storePrice('src', platform, 'en'),
-  lrc: storePrice('lrc', platform, 'en'),
-  bundle: storePrice('bundleSbf', platform, 'en'),
-  bundleSave: `Save ${formatPrice(bundleSaving('bundleSbf', ['sbfBinnen', 'sbfSee'], platform), 'en')}`,
-});
-const PS = { android: priceSet('android'), ios: priceSet('ios') };
+import LicenceFinder from '../../../components/LicenceFinder.astro';
+import PageFaq from '../../../components/page/PageFaq.astro';
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -45,7 +28,7 @@ const appSchema = {
   "inLanguage": "en",
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-  "publisher": { "@type": "Organization", "name": "Boatpass", "url": "https://boatpass.de" },
+  "publisher": { "@type": "Organization", "name": "BoatPass", "url": "https://boatpass.de" },
 };
 
 // Static, crawlable and citable decision logic – the same truth as the
@@ -56,7 +39,7 @@ const decisionRows = [
   { plan: 'Motorboat over 15 hp · inland + coast', licence: 'SBF Inland + SBF Coastal (combined exam)', radio: 'UBI + SRC/LRC' },
   { plan: 'Motorboat up to 15 hp / 11.03 kW (combustion) or up to 7.5 kW (electric)', licence: 'no SBF legally required*', radio: 'UBI/SRC only if a radio is on board' },
   { plan: 'Sailing boat without (auxiliary) engine', licence: 'no SBF required*', radio: 'SRC only if a marine radio is on board' },
-  { plan: 'Lake Constance (engine from 6 hp or sail area from 12 m²)', licence: 'Bodenseeschifferpatent', radio: 'UBI if a radio is on board' },
+  { plan: 'Lake Constance (engine above 4.4 kW/6 hp or sail area above 12 m²)', licence: 'Bodenseeschifferpatent', radio: 'UBI if a radio is on board' },
 ];
 
 const faqs = [
@@ -66,7 +49,7 @@ const faqs = [
   },
   {
     q: 'Do I need a licence for a boat under 15 hp?',
-    a: 'No. For recreational boats with a combustion engine up to 15 hp (11.03 kW) no official recreational boating licence is required in Germany. For electric drives the limit is lower – the requirement already applies from 7.5 kW (around 10 hp). Exceptions also apply on some waters such as the Rhine and Lake Constance. For rentals, charter companies often still require proof (e.g. a charter certificate).',
+    a: 'No. For recreational boats with a combustion engine up to 15 hp (11.03 kW) no official recreational boating licence is required in Germany. For electric drives the limit is lower – the requirement already applies above 7.5 kW (around 10 hp). The limits apply on all federal inland and coastal waterways, including the Rhine. Lake Constance and one section of the Spree in Berlin have their own rules. For rentals, charter companies often still require proof (e.g. a charter certificate).',
   },
   {
     q: 'Which radio certificate do I need for my boat?',
@@ -74,7 +57,7 @@ const faqs = [
   },
   {
     q: 'Which licence applies on Lake Constance?',
-    a: 'On Lake Constance the Bodenseeschifferpatent applies. It is mandatory for motorboats from 6 hp and for sailing boats from 12 m² of sail area – the rules therefore differ from the rest of the inland area.',
+    a: 'On Lake Constance the Bodenseeschifferpatent applies. It is mandatory for motorboats above 4.4 kW (6 hp) and for sailing boats with more than 12 m² of sail area – the rules therefore differ from the rest of the inland area.',
   },
 ];
 
@@ -128,28 +111,8 @@ const howToSchema = {
 
   <PageLayout variant="wide">
 
-    <div class="cfg-stage">
-      <!-- Interactive configurator -->
-      <div id="cfg" class="cfg-card">
-        <div class="cfg-head">
-          <div id="cfg-progress" class="cfg-progress"></div>
-          <div id="cfg-progress-bar" class="cfg-progress-bar"><span></span></div>
-        </div>
-        <div id="cfg-question" class="cfg-question" tabindex="-1" aria-live="polite"></div>
-        <div id="cfg-options" class="cfg-options"></div>
-        <div id="cfg-back" class="cfg-back">
-          <button type="button" id="cfg-back-btn" class="cfg-back-btn">
-            <span class="cfg-back-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8.25 4.5 7.5 7.5-7.5 7.5"/></svg></span> Back
-          </button>
-        </div>
-      </div>
-
-      <!-- Result -->
-      <div id="cfg-result" style="display:none;" tabindex="-1"></div>
-
-      <!-- Begleitspalte ab 1024 px: erklärt die drei Kriterien in der Reihenfolge
-           der Fragen und füllt die sonst leere rechte Hälfte. Am Handy aus – dort
-           nennt der Seitenkopf die drei Fragen bereits, der Finder bleibt oben. -->
+    <LicenceFinder lang="en">
+      <!-- Begleitspalte ab 1024 px, am Handy aus. -->
       <aside class="cfg-guide" aria-labelledby="cfg-guide-title">
         <h2 id="cfg-guide-title" class="cfg-guide-title">How the finder decides</h2>
         <p class="cfg-guide-lede">Three answers are enough. They determine which licence and which radio certificate fit your plans.</p>
@@ -165,7 +128,7 @@ const howToSchema = {
             <span class="cfg-guide-num" aria-hidden="true">2</span>
             <div>
               <h3 class="cfg-guide-k">Engine power</h3>
-              <p class="cfg-guide-v">A licence is required above 15 hp for combustion engines and above 7.5 kW for electric drives. Sailing boats without an engine need no SBF.</p>
+              <p class="cfg-guide-v">A licence is required above 15 hp for combustion engines and above 7.5 kW for electric drives. Sailing boats without an engine need no SBF, except on certain waters in Berlin and Brandenburg.</p>
             </div>
           </li>
           <li>
@@ -178,7 +141,7 @@ const howToSchema = {
         </ol>
         <a class="pg-link cfg-guide-link" href="#decision-guide">All cases in the overview<Icon name="chevronRight" size={16} strokeWidth={2.25} class="cfg-guide-chev" /></a>
       </aside>
-    </div>
+    </LicenceFinder>
 
     <!-- Static decision table (always visible, no JS, AI-citable) -->
     <section class="pg-section" id="decision-guide">
@@ -186,43 +149,16 @@ const howToSchema = {
       <p class="pg-p">
         Which boating licence and radio certificate for which plan – the most important cases as an overview.
       </p>
-      <!-- min-width activates the overflow-x wrapper's horizontal scroll on narrow screens (like AppComparisonTable/CatalogSources). Without it the table was squeezed to phone width instead, crushing the three columns into unreadable multi-line cells. -->
-      <div class="pg-table">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">Your plan</th>
-              <th scope="col">Licence</th>
-              <th scope="col">Radio certificate</th>
-            </tr>
-          </thead>
-          <tbody>
-            {decisionRows.map((row) => (
-              <tr>
-                <th scope="row">{row.plan}</th>
-                <td>{row.licence}</td>
-                <td>{row.radio}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <PageTable cols={['Your plan', 'Licence', 'Radio certificate']} rows={decisionRows.map((r) => ({ label: r.plan, cells: [r.licence, r.radio] }))} />
       <p class="pg-note pg-note--sm pg-note--after">
-        * In Germany the licence requirement applies from more than 15 hp (11.03 kW) – for electric drives already from 7.5 kW (around 10 hp). A reform aims to unify this limit technology-neutrally at 11.03 kW, but has not yet come into force. Different rules apply on individual waters (Rhine, Lake Constance).
+        * In Germany the licence requirement applies from more than 15 hp (11.03 kW) – for electric drives already above 7.5 kW (around 10 hp). A reform aims to unify this limit technology-neutrally at 11.03 kW, but has not yet come into force. Different rules apply on Lake Constance and one section of the Spree in Berlin. For sailing boats over 6 m² without an engine, the SBF Inland is only mandatory on the Berlin and Brandenburg waters listed in annex 8 of the SpFV (e.g. Wannsee, Müggelsee, Tegeler See).
       </p>
     </section>
 
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Frequently asked questions</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
     <!-- Internal links -->
@@ -249,361 +185,4 @@ const howToSchema = {
     </section>
 
   </PageLayout>
-
-  <!-- is:global, because the options & result cards are generated at runtime via JS.
-       Astro-scoped styles (data-astro-*) only apply to build-time rendered elements
-       and would leave the dynamic buttons unstyled. -->
-  <style is:global>
-    .cfg-card {
-      background:var(--h-card); border:1px solid var(--h-line); border-radius:24px;
-      padding:32px 28px; box-shadow:0 18px 48px rgba(26,31,54,0.08);
-    }
-    @media (min-width:560px) { .cfg-card { padding:36px 36px; } }
-
-    .cfg-head { margin-bottom:22px; }
-    .cfg-progress {
-      font-size:12px; font-weight:800; color:var(--h-blue-ink); text-transform:uppercase;
-      letter-spacing:1.5px; margin-bottom:10px;
-    }
-    .cfg-progress-bar {
-      height:6px; border-radius:100px; background:rgba(51,102,255,0.12); overflow:hidden;
-    }
-    .cfg-progress-bar > span {
-      display:block; height:100%; width:0%; border-radius:100px;
-      background:var(--h-blue);
-      transition:width .35s cubic-bezier(.4,0,.2,1);
-    }
-    .cfg-question {
-      font-size:clamp(22px,3.2vw,28px); font-weight:800; color:var(--h-ink);
-      letter-spacing:-0.6px; line-height:1.25; margin-bottom:22px;
-    }
-
-    .cfg-options { display:flex; flex-direction:column; gap:12px; }
-    .cfg-opt {
-      display:flex; align-items:center; gap:16px; text-align:left; width:100%;
-      background:var(--h-card); border:1.5px solid var(--h-line); border-radius:16px;
-      padding:18px 18px 18px 20px; cursor:pointer; position:relative;
-      transition:border-color .18s ease, background .18s ease, box-shadow .18s ease, transform .12s ease;
-      animation:cfgIn .3s ease both;
-    }
-    .cfg-opt:hover {
-      border-color:var(--h-blue-ink); background:rgba(51,102,255,0.035);
-      box-shadow:0 10px 26px rgba(51,102,255,0.14); transform:translateY(-2px);
-    }
-    .cfg-opt:active { transform:translateY(0) scale(0.995); }
-    .cfg-opt-text { min-width:0; display:flex; flex-direction:column; }
-    .cfg-opt-label { font-weight:700; color:var(--h-ink); font-size:16.5px; line-height:1.3; }
-    .cfg-opt-sub { font-size:13.5px; color:var(--h-muted); margin-top:3px; line-height:1.4; }
-    .cfg-opt-arrow {
-      margin-left:auto; flex:0 0 auto; display:inline-flex; align-items:center;
-      justify-content:center; width:34px; height:34px; border-radius:50%;
-      background:rgba(51,102,255,0.10); color:var(--h-blue-ink); font-weight:800; font-size:17px;
-      transition:background .18s ease, color .18s ease, transform .18s ease;
-    }
-    .cfg-opt:hover .cfg-opt-arrow {
-      background:var(--h-blue); color:#fff; transform:translateX(3px);
-    }
-
-    @keyframes cfgIn { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
-    @media (prefers-reduced-motion: reduce) { .cfg-opt { animation:none; } }
-
-    .cfg-back { margin-top:22px; display:none; }
-    .cfg-back-btn {
-      display:inline-flex; align-items:center; gap:7px; background:none; border:none;
-      color:var(--h-muted); font-size:14px; font-weight:600; cursor:pointer; padding:6px 2px;
-      transition:color .15s ease;
-    }
-    .cfg-back-btn:hover { color:var(--h-blue-ink); }
-    .cfg-back-btn:hover .cfg-back-arrow { transform:translateX(-3px); }
-    .cfg-back-arrow { display:inline-block; transition:transform .15s ease; }
-
-    .res-card {
-      display:block; background:var(--h-card); border:1px solid var(--h-line);
-      border-radius:16px; padding:20px 22px; text-decoration:none;
-      transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease;
-    }
-    a.res-card:hover {
-      border-color:var(--h-line-2); box-shadow:0 8px 22px rgba(51,102,255,0.12); transform:translateY(-2px);
-    }
-
-    /* Result price (upselling): right of the licence name. */
-    .res-price { text-align:right; }
-    .res-price-num {
-      font-size:20px; font-weight:900; color:var(--h-ink); letter-spacing:-0.5px; line-height:1; white-space:nowrap;
-    }
-    .res-price-note { font-size:11px; font-weight:600; color:var(--h-muted); margin-top:4px; white-space:nowrap; }
-    .res-tag {
-      display:inline-block; font-size:12px; font-weight:700; color:var(--h-muted);
-      background:var(--h-paper-2); border:1px solid var(--h-line); padding:5px 11px; border-radius:100px; white-space:nowrap;
-    }
-    .res-learn { display:inline-block; margin-top:12px; color:var(--h-blue-ink); font-weight:800; font-size:14px; }
-
-    /* Bundle tip below the result cards. */
-    .res-bundle {
-      display:flex; align-items:flex-start; gap:10px; margin-top:14px;
-      background:var(--h-blue-wash);
-      border-radius:14px; padding:14px 16px; font-size:14px; color:var(--h-ink); line-height:1.55;
-    }
-    .res-bundle strong { font-weight:800; }
-    .res-bundle-icon { flex:0 0 auto; font-size:16px; line-height:1.4; }
-    .cfg-restart-btn { display:inline-flex; align-items:center; min-height:40px; padding:0 16px; background:var(--h-card); border:1.5px solid var(--h-line-2); color:var(--h-blue-ink); font-weight:700; font-size:14px; border-radius:var(--h-r-pill); cursor:pointer; }
-    .cfg-restart-btn:hover { border-color:var(--h-blue); }
-
-    /* Ergebnis und Pfeile auf Tokens (Runde 3, 3.6); Logik unverändert. */
-    .res-eyebrow { margin:0 0 12px; }
-    .res-list { display:flex; flex-direction:column; gap:14px; }
-    .res-head { display:flex; align-items:flex-start; gap:12px; }
-    .res-main { min-width:0; }
-    .res-cat { font-size:12px; font-weight:700; color:var(--h-muted); text-transform:uppercase; letter-spacing:.5px; }
-    .res-name { font-family:var(--h-display); font-stretch:84%; font-weight:720; font-size:22px; letter-spacing:-.01em; color:var(--h-ink); }
-    .res-aside { margin-left:auto; flex:0 0 auto; }
-    .res-sub { font-size:14px; color:var(--h-muted); line-height:1.6; margin-top:8px; }
-    .res-learn { display:inline-flex; align-items:center; gap:6px; }
-    .res-learn svg, .cfg-opt-arrow svg, .cfg-back-arrow svg { display:block; }
-    .cfg-back-arrow svg { transform:rotate(180deg); }
-    .res-bundle-icon { display:flex; color:var(--h-blue-ink); }
-    .res-actions { margin-top:22px; display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
-    .res-note { font-size:12.5px; color:var(--h-muted); line-height:1.6; margin-top:14px; }
-    /* ── Desktop-Komposition (Begleitspalte) ─────────────────────────────
-       Die Seite nutzt die breite Spalte, damit der Finder ab 1024 px eine ruhige
-       Begleitspalte bekommt statt einer leeren rechten Hälfte. Alles unter der
-       Bühne bleibt auf 760 px Lesebreite, wie bisher in der schmalen Variante. */
-    .cfg-stage ~ .pg-section { max-width:760px; }
-    .cfg-guide { display:none; }
-    @media (min-width:1024px) {
-      .cfg-stage {
-        display:grid; grid-template-columns:minmax(0,760px) clamp(280px,26vw,340px);
-        gap:clamp(32px,4vw,56px); align-items:start;
-      }
-      /* Begleitspalte fest (280–340 px), damit der Finder bei 1024 px nicht unter
-         ~600 px fällt; ab ~1280 px hat er wieder die vollen 760 px. Konfigurator
-         und Ergebnis teilen sich Zelle 1 – das Skript blendet immer nur eines von
-         beiden ein (display:none/block), das Ergebnis ersetzt also den Finder. */
-      .cfg-stage > #cfg, .cfg-stage > #cfg-result { grid-column:1; grid-row:1; }
-      .cfg-guide {
-        display:block; grid-column:2; grid-row:1;
-        padding:28px 26px; border-radius:24px; background:var(--h-paper-2);
-      }
-    }
-    .cfg-guide-title {
-      margin:0 0 8px; font-family:var(--h-display); font-stretch:84%; font-weight:700;
-      font-size:1.25rem; line-height:1.2; color:var(--h-ink);
-    }
-    .cfg-guide-lede { margin:0 0 22px; font-size:14.5px; line-height:1.6; color:var(--h-muted); }
-    .cfg-guide-list { margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:18px; }
-    .cfg-guide-list > li { display:flex; align-items:flex-start; gap:14px; }
-    /* Echte Reihenfolge (Frage 1 bis 3 im Finder), daher Ziffern statt Icons. */
-    .cfg-guide-num {
-      flex:0 0 auto; display:grid; place-items:center; width:28px; height:28px; border-radius:50%;
-      background:var(--h-card); color:var(--h-blue-ink); font:700 13px/1 var(--h-sans);
-    }
-    .cfg-guide-k { margin:3px 0 4px; font:650 15px/1.35 var(--h-sans); color:var(--h-ink); }
-    .cfg-guide-v { margin:0; font-size:14px; line-height:1.55; color:var(--h-muted); }
-    .cfg-guide-link { margin-top:18px; font-size:14.5px; }
-    .cfg-guide-chev { transform:rotate(90deg); }
-    /* The sticky header (~65 px) must not cover the result heading when it scrolls into view. */
-    #cfg-result { scroll-margin-top:96px; }
-  </style>
-
-  <script is:inline define:vars={{ playStoreUrl, iosUrl, chooserPath, PS }}>
-    // Inline-SVG statt Pfeil-/Emoji-Zeichen (Spec Runde 3, 3.6); Pfade wie in src/icons.ts.
-    var CHEV = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8.25 4.5 7.5 7.5-7.5 7.5"/></svg>';
-    var CHEV_BTN = CHEV.replace('<svg ', '<svg class="h-btn-arrow" ');
-    var BULB = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 18v-5.25m0 0a6.01 6.01 0 0 0 1.5-.189m-1.5.189a6.01 6.01 0 0 1-1.5-.189m3.75 7.478a12.06 12.06 0 0 1-4.5 0m3.75 2.383a14.406 14.406 0 0 1-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 1 0-7.517 0c.85.493 1.509 1.333 1.509 2.316V18"/></svg>';
-    (function () {
-      var platform = document.documentElement.getAttribute('data-platform');
-      var P = PS[platform === 'ios' ? 'ios' : 'android'];
-      var storeUrl = platform === 'ios' ? iosUrl : platform === 'android' ? playStoreUrl : chooserPath;
-      var storeTarget = platform === 'desktop' ? '' : ' target="_blank" rel="noopener noreferrer"';
-      const STEPS = [
-        { id: 'revier', q: 'Where do you want to sail?', options: [
-          { v: 'binnen', label: 'Inland waters', sub: 'rivers, canals & lakes' },
-          { v: 'see', label: 'Coast (North & Baltic Sea)', sub: 'maritime waterways' },
-          { v: 'beides', label: 'Both', sub: 'inland and coast' },
-          { v: 'bodensee', label: 'Lake Constance', sub: 'its own regulation' },
-        ]},
-        { id: 'motor', q: 'How is your boat powered?', options: [
-          { v: 'unter', label: 'Combustion up to 15 hp', sub: 'no more than 11.03 kW' },
-          { v: 'ueber', label: 'Combustion over 15 hp', sub: 'more than 11.03 kW' },
-          { v: 'unter', label: 'Electric up to 7.5 kW', sub: 'around 10 hp' },
-          { v: 'ueber', label: 'Electric over 7.5 kW', sub: 'more than 7.5 kW' },
-          { v: 'segel', label: 'Sailing boat without (auxiliary) engine', sub: '' },
-        ]},
-        // Radio and range in one question: everyone gets the three questions the
-        // intro, menu and teaser promise, and progress never jumps from "3 of 3"
-        // to "4 of 4". At sea the range is part of the answer (coastal = SRC,
-        // worldwide = LRC); inland a plain yes/no is enough (UBI).
-        { id: 'funk', q: 'Do you want to operate a VHF voice radio?', options: function (a) {
-          const nein = { v: 'nein', label: 'No', sub: 'no radio on board' };
-          if (a.revier === 'see' || a.revier === 'beides') {
-            return [
-              nein,
-              { v: 'kueste', label: 'Yes, coastal', sub: 'up to ~35 nm (sea area A1)' },
-              { v: 'weltweit', label: 'Yes, also worldwide / offshore', sub: 'MF/HF & satellite' },
-            ];
-          }
-          return [nein, { v: 'ja', label: 'Yes', sub: 'radio / DSC on board' }];
-        }},
-      ];
-
-      const FS = {
-        binnen: { key: 'binnen', cat: 'Boating licence', name: 'SBF Inland', href: '/en/sbf-inland/', price: P.binnen, sub: 'Mandatory for motorboats over 15 hp on inland waters.' },
-        see: { key: 'see', cat: 'Boating licence', name: 'SBF Coastal', href: '/en/sbf-coastal/', price: P.see, sub: 'Mandatory for motorboats over 15 hp on the coast – with a navigation task.' },
-      };
-      const FUNK = {
-        ubi: { key: 'ubi', cat: 'Radio certificate', name: 'UBI', href: '/en/ubi/', price: P.ubi, sub: 'VHF voice radio certificate for inland shipping radio.' },
-        src: { key: 'src', cat: 'Radio certificate', name: 'SRC', href: '/en/src/', price: P.src, sub: 'VHF marine radio certificate with DSC for coastal areas.' },
-        lrc: { key: 'lrc', cat: 'Radio certificate', name: 'LRC', href: '/en/lrc/', price: P.lrc, sub: 'General operator certificate for worldwide marine radio.' },
-      };
-
-      const answers = {};
-      const path = [];
-
-      const elProgress = document.getElementById('cfg-progress');
-      const elProgressBar = document.querySelector('#cfg-progress-bar > span');
-      const elQuestion = document.getElementById('cfg-question');
-      const elOptions = document.getElementById('cfg-options');
-      const elBackWrap = document.getElementById('cfg-back');
-      const elBackBtn = document.getElementById('cfg-back-btn');
-      const elCfg = document.getElementById('cfg');
-      const elResult = document.getElementById('cfg-result');
-
-      function visibleSteps() {
-        return STEPS.filter(function (s) { return !s.when || s.when(answers); });
-      }
-
-      // focusQuestion moves focus onto the question after the previously
-      // focused option button has been removed from the DOM by the innerHTML
-      // reset below – otherwise focus falls back to <body> and keyboard/
-      // screen-reader users lose their place at every step (WCAG 2.4.3, 4.1.3).
-      // The initial render on page load leaves focus untouched.
-      function render(stepId, focusQuestion) {
-        const steps = visibleSteps();
-        const step = STEPS.find(function (s) { return s.id === stepId; });
-        const idx = steps.indexOf(step);
-        elProgress.textContent = 'Question ' + (idx + 1) + ' of ' + steps.length;
-        if (elProgressBar) {
-          elProgressBar.style.width = Math.round(((idx + 1) / steps.length) * 100) + '%';
-        }
-        elQuestion.textContent = step.q;
-        elOptions.innerHTML = '';
-        const options = typeof step.options === 'function' ? step.options(answers) : step.options;
-        options.forEach(function (opt) {
-          const btn = document.createElement('button');
-          btn.type = 'button';
-          btn.className = 'cfg-opt';
-          btn.innerHTML =
-            '<span class="cfg-opt-text"><span class="cfg-opt-label">' + opt.label + '</span>' +
-            (opt.sub ? '<span class="cfg-opt-sub">' + opt.sub + '</span>' : '') +
-            '</span><span class="cfg-opt-arrow" aria-hidden="true">' + CHEV + '</span>';
-          btn.addEventListener('click', function () { choose(stepId, opt.v); });
-          elOptions.appendChild(btn);
-        });
-        elBackWrap.style.display = path.length ? 'block' : 'none';
-        if (focusQuestion) { elQuestion.focus({ preventScroll: true }); }
-      }
-
-      function choose(stepId, value) {
-        answers[stepId] = value;
-        path.push(stepId);
-        const steps = visibleSteps();
-        const step = STEPS.find(function (s) { return s.id === stepId; });
-        const next = steps[steps.indexOf(step) + 1];
-        if (next) { render(next.id, true); } else { showResult(); }
-      }
-
-      elBackBtn.addEventListener('click', function () {
-        const last = path.pop();
-        if (last) { delete answers[last]; }
-        elResult.style.display = 'none';
-        elCfg.style.display = 'block';
-        const steps = visibleSteps();
-        render(last || steps[0].id, true);
-      });
-
-      function compute() {
-        const recs = [];
-        const a = answers;
-        if (a.revier === 'bodensee') {
-          recs.push({ cat: 'Boating licence', name: 'Bodenseeschifferpatent', href: '/en/licenses/', sub: 'Mandatory licence for Lake Constance (engine from 6 hp / sail from 12 m²). Boatpass module in preparation.', soon: true });
-        } else if (a.motor === 'ueber') {
-          if (a.revier === 'binnen') recs.push(FS.binnen);
-          else if (a.revier === 'see') recs.push(FS.see);
-          else if (a.revier === 'beides') { recs.push(FS.binnen); recs.push(FS.see); }
-        } else {
-          recs.push({ cat: 'Boating licence', name: 'No mandatory licence', href: '/en/licenses/', sub: 'Below the licence threshold (15 hp for combustion, 7.5 kW for electric) no SBF is required. Exceptions apply on the Rhine/Lake Constance; a charter certificate may be needed for rentals.', info: true });
-        }
-        if (a.funk && a.funk !== 'nein') {
-          const seeFunk = a.funk === 'weltweit' ? FUNK.lrc : FUNK.src;
-          if (a.revier === 'binnen' || a.revier === 'bodensee') recs.push(FUNK.ubi);
-          else if (a.revier === 'see') recs.push(seeFunk);
-          else if (a.revier === 'beides') { recs.push(FUNK.ubi); recs.push(seeFunk); }
-        }
-        return recs;
-      }
-
-      function showResult() {
-        const recs = compute();
-        elCfg.style.display = 'none';
-        let html = '<p class="pg-eyebrow res-eyebrow">Your recommendation</p>';
-        html += '<div class="res-list">';
-        recs.forEach(function (r) {
-          // Right column: price (purchasable licence) or status tag (no purchase / soon).
-          let aside;
-          if (r.price) {
-            aside = '<div class="res-price"><div class="res-price-num">' + r.price + '</div>' +
-              '<div class="res-price-note">one-time in Boatpass</div></div>';
-          } else if (r.soon) {
-            aside = '<span class="res-tag">Coming to Boatpass</span>';
-          } else {
-            aside = '<span class="res-tag">No purchase needed</span>';
-          }
-          const learn = r.href && !r.info && !r.soon
-            ? '<span class="res-learn">Learn more' + CHEV + '</span>' : '';
-          const wrap = r.href ? 'a' : 'div';
-          const hrefAttr = r.href ? ' href="' + r.href + '"' : '';
-          html += '<' + wrap + hrefAttr + ' class="res-card">' +
-            '<div class="res-head">' +
-            '<div class="res-main"><div class="res-cat">' + r.cat + '</div>' +
-            '<div class="res-name">' + r.name + '</div></div>' +
-            '<div class="res-aside">' + aside + '</div></div>' +
-            '<div class="res-sub">' + r.sub + '</div>' +
-            learn +
-            '</' + wrap + '>';
-        });
-        html += '</div>';
-
-        // Bundle upselling: if both SBF Inland and SBF Coastal are recommended,
-        // the SBF bundle is cheaper than buying both licences separately.
-        const hasBinnen = recs.some(function (r) { return r.key === 'binnen'; });
-        const hasSee = recs.some(function (r) { return r.key === 'see'; });
-        if (hasBinnen && hasSee) {
-          html += '<div class="res-bundle">' +
-            '<span class="res-bundle-icon" aria-hidden="true">' + BULB + '</span>' +
-            '<span>Tip: get both together in the <strong>SBF bundle for ' + P.bundle + '</strong> – ' + P.bundleSave + ' vs. buying separately.</span>' +
-            '</div>';
-        }
-
-        html += '<div class="res-actions">' +
-          '<a href="' + storeUrl + '"' + storeTarget + ' class="h-btn h-btn--sm" data-cta-position="finder-result">Start learning with Boatpass' + CHEV_BTN + '</a>' +
-          '<button type="button" id="cfg-restart" class="cfg-restart-btn">Start over</button>' +
-          '</div>';
-        html += '<p class="res-note">Prices are for full access to the respective Boatpass learning catalogue (one-time purchase, no subscription). Official exam and administrative fees are not included.</p>';
-        elResult.innerHTML = html;
-        elResult.style.display = 'block';
-        document.getElementById('cfg-restart').addEventListener('click', function () {
-          for (const k in answers) delete answers[k];
-          path.length = 0;
-          elResult.style.display = 'none';
-          elCfg.style.display = 'block';
-          render(STEPS[0].id, true);
-        });
-        elResult.focus({ preventScroll: true });
-        elResult.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-
-      render(STEPS[0].id);
-    })();
-  </script>
-
 </BaseLayout>

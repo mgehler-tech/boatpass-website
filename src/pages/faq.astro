@@ -5,6 +5,7 @@ import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
 import Icon from '../components/Icon.astro';
 import { formatPrice, minPrice, priceText, storePrice, PRICES, type ProductKey } from '../data/stores';
+import PageFaq from '../components/page/PageFaq.astro';
 
 // Preise aus src/data/stores.ts; abweichende Store-Preise nennt priceText() beide.
 const pt = (k: ProductKey) => priceText(k, 'de');
@@ -21,7 +22,7 @@ const categories: { id: string; title: string; faqs: { q: string; a: string }[] 
     faqs: [
       {
         q: 'Was ist der Sportbootführerschein (SBF)?',
-        a: 'Der Sportbootführerschein (SBF) ist die amtliche Fahrerlaubnis für Sportboote in Deutschland. Er ist Pflicht für Motorboote mit mehr als 15 PS (11 kW) auf Bundeswasserstraßen. Es gibt zwei Varianten: SBF Binnen für Binnengewässer und SBF See für Küstengewässer. Wer beide Scheine braucht, kann sie in einer kombinierten Prüfung ablegen.',
+        a: 'Der Sportbootführerschein (SBF) ist die amtliche Fahrerlaubnis für Sportboote in Deutschland. Er ist Pflicht für Motorboote mit mehr als 15 PS (11,03 kW) auf den Binnen- und Seeschifffahrtsstraßen des Bundes. Es gibt zwei Varianten: SBF Binnen für Binnengewässer und SBF See für Küstengewässer. Wer beide Scheine braucht, kann sie in einer kombinierten Prüfung ablegen.',
       },
       {
         q: 'Was ist der Unterschied zwischen SBF Binnen und SBF See?',
@@ -29,7 +30,7 @@ const categories: { id: string; title: string; faqs: { q: string; a: string }[] 
       },
       {
         q: 'Welche Funkzeugnisse gibt es – und brauche ich eines?',
-        a: 'Sobald du eine Funkanlage an Bord bedienst, brauchst du das passende Sprechfunkzeugnis. Für den Binnenfunk (Flüsse, Kanäle) ist das das UBI (UKW-Sprechfunkzeugnis Binnenschifffahrt). Für den Seefunk im Küstenbereich gilt das SRC (Short Range Certificate), für den weltweiten Seefunk inklusive Grenz-/Kurzwelle und Satellit das LRC (Long Range Certificate). Diese Funkzeugnisse sind unabhängig vom SBF und werden in Boatpass als eigene Lernmodule angeboten.',
+        a: 'Sobald du eine Funkanlage an Bord bedienst, brauchst du das passende Sprechfunkzeugnis. Für den Binnenfunk (Flüsse, Kanäle) ist das das UBI (UKW-Sprechfunkzeugnis Binnenschifffahrt). Für den Seefunk im Küstenbereich gilt das SRC (Short Range Certificate), für den weltweiten Seefunk inklusive Grenz-/Kurzwelle und Satellit das LRC (Long Range Certificate). Diese Funkzeugnisse sind unabhängig vom SBF und werden in BoatPass als eigene Lernmodule angeboten.',
       },
       {
         q: 'Welche Lizenz brauche ich für mein Revier?',
@@ -37,15 +38,15 @@ const categories: { id: string; title: string; faqs: { q: string; a: string }[] 
       },
       {
         q: 'Brauche ich für die Ostsee den SBF See oder den SBF Binnen?',
-        a: 'An Nord- und Ostsee gilt der SBF See, denn die Küstengewässer sind Seeschifffahrtsstraßen – der SBF Binnen reicht dort nicht. Wichtig: Die Grenze zwischen See und Binnen verläuft nicht an der Küstenlinie, sondern an den Flussmündungen. Auf der Elbe brauchst du zum Beispiel bis Hamburg den SBF See, oberhalb den SBF Binnen. Für den Bodensee gilt eine eigene Regelung (Bodensee-Schifferpatent). Wer Küste und Binnen befahren möchte, macht beide Scheine – am günstigsten in der Kombiprüfung. Eine vollständige Übersicht, welcher Schein wo gilt, findest du im <a href="/blog/sbf-gueltigkeit-welcher-schein-wo/" class="pg-inline-link">Artikel zur SBF-Gültigkeit</a>.',
+        a: 'An Nord- und Ostsee gilt der SBF See, denn die Küstengewässer sind Seeschifffahrtsstraßen – der SBF Binnen reicht dort nicht. Wichtig: Die Grenze zwischen See und Binnen verläuft nicht an der Küstenlinie, sondern oft weit flussaufwärts. Auf der Elbe brauchst du zum Beispiel bis Hamburg den SBF See, oberhalb den SBF Binnen. Für den Bodensee gilt eine eigene Regelung (Bodensee-Schifferpatent). Wer Küste und Binnen befahren möchte, macht beide Scheine – am günstigsten in der Kombiprüfung. Eine vollständige Übersicht, welcher Schein wo gilt, findest du im <a href="/blog/sbf-gueltigkeit-welcher-schein-wo/" class="pg-inline-link">Artikel zur SBF-Gültigkeit</a>.',
       },
       {
         q: 'SRC oder UBI – welches Funkzeugnis brauche ich?',
-        a: 'Das hängt vom Revier ab. Für den Seefunk an der Küste – also eine UKW-Seefunkanlage mit DSC – brauchst du das SRC (Short Range Certificate). Für den Binnenfunk auf Flüssen und Kanälen ist das UBI (UKW-Sprechfunkzeugnis Binnenschifffahrt) zuständig. Das SRC gilt nicht im Binnenfunk, das UBI nicht im Seefunk – wer beide Reviere befährt, braucht beide Zeugnisse. In Boatpass lernst du UBI und SRC als eigenes Modul für je einmalig ' + pt('ubi') + '.',
+        a: 'Das hängt vom Revier ab. Für den Seefunk an der Küste – also eine UKW-Seefunkanlage mit DSC – brauchst du das SRC (Short Range Certificate). Für den Binnenfunk auf Flüssen und Kanälen ist das UBI (UKW-Sprechfunkzeugnis Binnenschifffahrt) zuständig. Das SRC gilt nicht im Binnenschifffahrtsfunk. Das UBI berechtigt nicht zur Teilnahme am GMDSS, auf Bundeswasserstraßen der Zonen 1 und 2 aber auch zum mobilen Seefunkdienst. Wer an der Küste und binnen funkt, braucht beide Zeugnisse. Am besten machst du zuerst das SRC, denn damit reicht fürs UBI eine verkürzte Ergänzungsprüfung. In BoatPass lernst du UBI und SRC als eigenes Modul für je einmalig ' + pt('ubi') + '.',
       },
       {
         q: 'Was ist der Unterschied zwischen SRC und LRC?',
-        a: 'Beide sind Seefunkzeugnisse und unterscheiden sich vor allem in der Reichweite. Das SRC (Short Range Certificate) gilt für den UKW-Seefunk mit DSC im Küstenbereich (Seegebiet A1, rund 35 Seemeilen). Das LRC (Long Range Certificate) deckt zusätzlich den weltweiten Seefunk über Grenz- und Kurzwelle (MF/HF) sowie Satellitenfunk ab (Seegebiete A1–A4) – nötig für Hochsee- und Blauwasserfahrt. Für Küstenreviere reicht das SRC; das LRC baut darauf auf und ist die Wahl fürs offene Meer. In Boatpass gibt es beide als eigenes Modul (SRC ' + pt('src') + ', LRC ' + pt('lrc') + ').',
+        a: 'Beide sind Seefunkzeugnisse und unterscheiden sich vor allem in der Reichweite. Das SRC (Short Range Certificate) gilt für den UKW-Seefunk mit DSC im Küstenbereich (Seegebiet A1, rund 35 Seemeilen). Das LRC (Long Range Certificate) deckt zusätzlich den weltweiten Seefunk über Grenz- und Kurzwelle (MF/HF) sowie Satellitenfunk ab (Seegebiete A1–A4) – nötig für Hochsee- und Blauwasserfahrt. Für Küstenreviere reicht das SRC; das LRC baut darauf auf und ist die Wahl fürs offene Meer. In BoatPass gibt es beide als eigenes Modul (SRC ' + pt('src') + ', LRC ' + pt('lrc') + ').',
       },
     ],
   },
@@ -55,27 +56,27 @@ const categories: { id: string; title: string; faqs: { q: string; a: string }[] 
     faqs: [
       {
         q: 'Wie alt muss man für den Sportbootführerschein sein?',
-        a: 'Das Mindestalter beträgt für den SBF Binnen und den SBF See unter Motor jeweils 16 Jahre. Für den SBF Binnen unter Segel reicht 14 Jahre. Zur Prüfung anmelden darfst du dich schon etwas früher (ab etwa 15 Jahren und 9 Monaten) – das Mindestalter musst du erst bei der Aushändigung des Führerscheins erreicht haben. Auch wer führerscheinfrei ein Motorboot bis 15 PS fährt, muss auf Binnenschifffahrtsstraßen mindestens 16 Jahre alt sein (§ 1.09 BinSchStrO). Auf Seeschifffahrtsstraßen gibt es für führerscheinfreie Boote kein gesetzliches Mindestalter; dort bleiben die Eltern in der Verantwortung. Mehr zu den Altersregeln für Kinder und Jugendliche auf dem Wasser – inklusive Ruderboot, SUP und DSV-Jugendsegelschein – im <a href="/blog/kinder-jugendliche-boot-fahren-mindestalter/" class="pg-inline-link">Artikel „Ab wann dürfen Kinder Boot fahren?"</a>.',
+        a: 'Das Mindestalter beträgt für den SBF Binnen und den SBF See unter Motor jeweils 16 Jahre. Für den SBF Binnen unter Segel reicht 14 Jahre. Zur Prüfung anmelden darfst du dich schon etwas früher (ab etwa 15 Jahren und 9 Monaten) – das Mindestalter musst du erst bei der Aushändigung des Führerscheins erreicht haben. Auch wer führerscheinfrei ein Motorboot bis 15 PS fährt, muss auf Binnenschifffahrtsstraßen mindestens 16 Jahre alt sein (§ 1.09 BinSchStrO). Ausnahme: Auf bestimmten, in § 1.09 Nr. 5 aufgelisteten Strecken reichen 12 Jahre, wenn das Boot höchstens 5 m lang ist, der Motor höchstens 3,68 kW (5 PS) hat und der Ausweis eines anerkannten Wassersportvereins an Bord ist. Auf Seeschifffahrtsstraßen gibt es für führerscheinfreie Boote kein gesetzliches Mindestalter; dort bleiben die Eltern in der Verantwortung. Mehr zu den Altersregeln für Kinder und Jugendliche auf dem Wasser – inklusive Ruderboot, SUP und DSV-Jugendsegelschein – im <a href="/blog/kinder-jugendliche-boot-fahren-mindestalter/" class="pg-inline-link">Artikel „Ab wann dürfen Kinder Boot fahren?"</a>.',
       },
       {
         q: 'Welche Unterlagen brauche ich für die Prüfungsanmeldung?',
-        a: 'Für die Anmeldung beim Prüfungsausschuss (DMYV oder DSV) brauchst du: den Antrag auf Zulassung zur Prüfung, ein ärztliches Zeugnis für Sportbootführerscheinbewerber (Seh-, Hör- und Farbtest, 12 Monate gültig; laut § 7 SpFV schickt es der Arzt direkt an den Prüfungsausschuss), ein biometrisches Passfoto (35 × 45 mm), einen Zuverlässigkeitsnachweis (Kopie des Kfz-Führerscheins oder ein polizeiliches Führungszeugnis der Belegart O) sowie die Prüfungsgebühr. Ein Kursnachweis ist nicht nötig – du darfst dich auch nach reiner App-Vorbereitung mit Boatpass anmelden.',
+        a: 'Für die Anmeldung beim Prüfungsausschuss (DMYV oder DSV) brauchst du: den Antrag auf Zulassung zur Prüfung, ein ärztliches Zeugnis für Sportbootführerscheinbewerber (Seh-, Hör- und Farbtest, 12 Monate gültig; laut § 7 SpFV schickt es der Arzt direkt an den Prüfungsausschuss), ein biometrisches Passfoto (35 × 45 mm), einen Zuverlässigkeitsnachweis (Kopie des Kfz-Führerscheins oder ein polizeiliches Führungszeugnis der Belegart O) sowie die Prüfungsgebühr. Ein Kursnachweis ist nicht nötig – du darfst dich auch nach reiner App-Vorbereitung mit BoatPass anmelden.',
       },
       {
         q: 'Brauche ich überhaupt einen Bootsführerschein? (15-PS-Regel)',
-        a: 'In Deutschland darfst du Motorboote bis einschließlich 15 PS (11,03 kW) ohne Sportbootführerschein führen – auf Binnen- und Seeschifffahrtsstraßen, auf Binnengewässern ab 16 Jahren. Erst über 15 PS wird der SBF Pflicht. Ausnahmen: Auf dem <a href="/blog/bodensee-schifferpatent/" class="pg-inline-link">Bodensee (Bodensee-Schifferpatent)</a> gilt eine niedrigere Grenze, und einzelne Zonen (z. B. ein Abschnitt der Spree in Berlin) verlangen unabhängig von der Motorleistung einen Schein. Fürs offene Meer oder einen <a href="/blog/charterschein-boot-mieten-ohne-fuehrerschein/" class="pg-inline-link">Charter im Ausland</a> brauchst du fast immer den SBF See.',
+        a: 'In Deutschland darfst du Motorboote bis einschließlich 15 PS (11,03 kW) ohne Sportbootführerschein führen – auf Binnen- und Seeschifffahrtsstraßen, auf Binnengewässern ab 16 Jahren. Erst über 15 PS wird der SBF Pflicht. Ausnahmen: Auf dem <a href="/blog/bodensee-schifferpatent/" class="pg-inline-link">Bodensee (Bodensee-Schifferpatent)</a> gilt eine niedrigere Grenze, und auf einem Abschnitt der Spree in Berlin (Kanzleramtssteg bis Oberbaumbrücke) dürfen Boote unter 11,04 kW nur fahren, wenn der Motor mindestens 3,69 kW hat und ein Führerschein an Bord ist; ohne Motor ist dort keine Fahrt erlaubt. Fürs offene Meer oder einen <a href="/blog/charterschein-boot-mieten-ohne-fuehrerschein/" class="pg-inline-link">Charter im Ausland</a> brauchst du fast immer den SBF See.',
       },
       {
         q: 'Gilt auf dem Boot die 0,5-Promille-Grenze wie beim Auto?',
-        a: 'Nein, nicht in dieser Form. Für Sportboote gilt nicht das StVG, sondern die Binnenschifffahrtsstraßen-Ordnung (BinSchStrO) bzw. die Seeschifffahrtsstraßen-Ordnung (SeeSchStrO): Der Schiffsführer muss jederzeit fahrtüchtig sein. Strafbar wird Trunkenheit über § 315a StGB – relative Fahruntüchtigkeit kann schon bei niedrigen Werten plus Ausfallerscheinungen vorliegen, absolute Fahruntüchtigkeit ab 1,1 Promille. Die sichere Regel lautet: Als Schiffsführer trinkst du keinen Alkohol. Mehr dazu im <a href="/blog/promillegrenze-boot/" class="pg-inline-link">Artikel zur Promillegrenze auf dem Boot</a>.',
+        a: 'Ja. Ab 0,5 Promille im Blut oder 0,25 mg/l in der Atemluft darfst du kein Sportboot führen. Das steht nicht im StVG, sondern in der Binnenschifffahrtsstraßen-Ordnung (§ 1.02 Nr. 7 BinSchStrO) und der Seeschifffahrtsstraßen-Ordnung (§ 3 Abs. 4 SeeSchStrO). Für THC liegt die Grenze bei 3,5 ng/ml im Blutserum. Strafbar wird Trunkenheit über § 315a StGB – relative Fahruntüchtigkeit kann schon bei niedrigen Werten plus Ausfallerscheinungen vorliegen, absolute Fahruntüchtigkeit ab 1,1 Promille. Die sichere Regel lautet: Als Schiffsführer trinkst du keinen Alkohol. Mehr dazu im <a href="/blog/promillegrenze-boot/" class="pg-inline-link">Artikel zur Promillegrenze auf dem Boot</a>.',
       },
       {
         q: 'Wie lange ist der Sportbootführerschein gültig?',
-        a: 'Der deutsche Sportbootführerschein ist unbefristet – lebenslang gültig, ohne Verlängerung oder Erneuerung. Seit 2018 wird er im Scheckkartenformat mit dem ICC (International Certificate of Competence) auf der Rückseite ausgestellt Den ICC erkennen laut UNECE 22 Staaten formell an; in vielen weiteren Charterrevieren wie Griechenland, Italien oder Spanien wird er in der Praxis meist akzeptiert. Vor einem Charter lohnt der Blick in die Regeln des Ziellands. Alte Papierführerscheine ohne ICC kannst du beim DMYV oder DSV auf das neue Format umschreiben lassen.',
+        a: 'Der deutsche Sportbootführerschein ist unbefristet – lebenslang gültig, ohne Verlängerung oder Erneuerung. Seit 2018 wird er im Scheckkartenformat mit dem ICC (International Certificate of Competence) auf der Rückseite ausgestellt. Den ICC erkennen laut UNECE 22 Staaten formell an; in vielen weiteren Charterrevieren wie Griechenland, Italien oder Spanien wird er in der Praxis meist akzeptiert. Vor einem Charter lohnt der Blick in die Regeln des Ziellands. Alte Papierführerscheine ohne ICC kannst du beim DMYV oder DSV auf das neue Format umschreiben lassen.',
       },
       {
         q: 'Was ist der Charterschein – und ersetzt er den SBF?',
-        a: 'Der Charterschein (amtlich Charterbescheinigung) erlaubt es, auf bestimmten ausgewiesenen Binnengewässern – vor allem auf der Mecklenburgischen Seenplatte – ein gemietetes Boot ohne Sportbootführerschein zu führen. Voraussetzung: Das Boot ist maximal 15 m lang und 12 km/h schnell, das Mindestalter liegt meist bei 16 Jahren, dazu kommt eine 2- bis 3-stündige Einweisung durch den Vermieter. Es gelten Auflagen wie Nachtfahrverbot und Fahrverbot ab Windstärke 4. Der Charterschein ersetzt den SBF aber nicht: Er gilt nur fürs Mietboot, nur im ausgewiesenen Revier und nicht im Ausland. Details im <a href="/blog/charterschein-boot-mieten-ohne-fuehrerschein/" class="pg-inline-link">Artikel zum Charterschein</a>.',
+        a: 'Der Charterschein (amtlich Charterbescheinigung) erlaubt es, auf bestimmten ausgewiesenen Binnengewässern – vor allem auf der Mecklenburgischen Seenplatte – ein gemietetes Boot ohne Sportbootführerschein zu führen. Voraussetzung: Das Boot hat fest eingebaute Schlafplätze, ist kürzer als 15 m, höchstens 12 km/h schnell und für höchstens 12 Personen zugelassen. Dazu kommt eine mindestens dreistündige Einweisung durch den Vermieter. Es gelten Auflagen wie Nachtfahrverbot und Fahrverbot ab Windstärke 4. Der Charterschein ersetzt den SBF aber nicht: Er gilt nur fürs Mietboot, nur im ausgewiesenen Revier und nicht im Ausland. Details im <a href="/blog/charterschein-boot-mieten-ohne-fuehrerschein/" class="pg-inline-link">Artikel zum Charterschein</a>.',
       },
     ],
   },
@@ -89,11 +90,11 @@ const categories: { id: string; title: string; faqs: { q: string; a: string }[] 
       },
       {
         q: 'Muss ich einen Kurs besuchen oder kann ich mich selbst vorbereiten?',
-        a: 'Ein Kurs ist nicht vorgeschrieben – du kannst dich vollständig auf eigene Faust vorbereiten. Die offiziellen Fragenkataloge sind öffentlich zugänglich, und Apps wie Boatpass ermöglichen ein strukturiertes Lernen ohne Fahrschule. Viele Prüflinge bestehen den theoretischen Teil ohne Kurs. Für die praktische Prüfung empfiehlt sich jedoch mindestens ein Übungstag auf dem Wasser.',
+        a: 'Ein Kurs ist nicht vorgeschrieben – du kannst dich vollständig auf eigene Faust vorbereiten. Die offiziellen Fragenkataloge sind öffentlich zugänglich, und Apps wie BoatPass ermöglichen ein strukturiertes Lernen ohne Fahrschule. Viele Prüflinge bestehen den theoretischen Teil ohne Kurs. Für die praktische Prüfung empfiehlt sich jedoch mindestens ein Übungstag auf dem Wasser.',
       },
       {
         q: 'Wie lange dauert die Vorbereitung?',
-        a: 'Mit konsequentem Lernen (20–30 Minuten täglich) sind 4–6 Wochen für die Theorie realistisch. Wer gezielt mit dem offiziellen Fragenkatalog übt und Fehler systematisch aufarbeitet, kommt auch schneller ans Ziel. Die Boatpass-App zeigt dir deinen Fortschritt und trainiert gezielt deine Schwachstellen.',
+        a: 'Mit konsequentem Lernen (30–45 Minuten täglich) sind 3–6 Wochen für die Theorie realistisch. Wer gezielt mit dem offiziellen Fragenkatalog übt und Fehler systematisch aufarbeitet, kommt auch schneller ans Ziel. Die BoatPass-App zeigt dir deinen Fortschritt und trainiert gezielt deine Schwachstellen.',
       },
       {
         q: 'Gilt der deutsche SBF auch im Ausland?',
@@ -101,15 +102,15 @@ const categories: { id: string; title: string; faqs: { q: string; a: string }[] 
       },
       {
         q: 'Wie viele Fehler darf man beim SBF haben?',
-        a: 'Beim SBF Binnen darfst du höchstens 2 von 7 Basisfragen und 5 von 23 spezifischen Fragen falsch beantworten – bestanden ist, wer mindestens 5 Basis- und 18 spezifische Fragen richtig hat. Beim SBF See gilt dasselbe für Basis- und Spezifikfragen; zusätzlich musst du von den 9 Navigationsaufgaben mindestens 7 richtig lösen (also höchstens 2 Fehler). Boatpass zeigt dir in der Prüfungssimulation sofort, ob du nach diesen amtlichen Kriterien bestanden hättest.',
+        a: 'Beim SBF Binnen darfst du höchstens 2 von 7 Basisfragen und 5 von 23 spezifischen Fragen falsch beantworten – bestanden ist, wer mindestens 5 Basis- und 18 spezifische Fragen richtig hat. Beim SBF See gilt dasselbe für Basis- und Spezifikfragen; zusätzlich musst du von den 9 Navigationsaufgaben mindestens 7 richtig lösen (also höchstens 2 Fehler). BoatPass zeigt dir in der Prüfungssimulation sofort, ob du nach diesen amtlichen Kriterien bestanden hättest.',
       },
       {
         q: 'Was passiert, wenn ich durch die SBF-Prüfung falle?',
-        a: 'Du kannst die Prüfung wiederholen – nicht bestandene Teile werden einzeln nachgeholt. Hast du nur die Theorie oder nur die Praxis nicht bestanden, wiederholst du auch nur diesen Teil; eine bereits bestandene Teilprüfung musst du in der Regel nicht erneut ablegen. Für eine Wiederholung fällt die Gebühr des jeweiligen Teils erneut an, laut Gebührentabelle der Prüfungsausschüsse etwa 37–48 € für die Theorie und 40–48 € für die Praxis. Wichtig: Alle Teile müssen innerhalb eines Jahres ab der ersten Teilprüfung bestanden sein. Mit dem gezielten Fehlertraining in Boatpass bereitest du genau die Themen nach, an denen es gehakt hat. Was du direkt nach einer nicht bestandenen Prüfung tun solltest, erklärt der <a href="/blog/sbf-binnen-pruefung-nicht-bestanden/" class="pg-inline-link">Artikel „SBF-Binnen-Prüfung nicht bestanden"</a>.',
+        a: 'Du kannst die Prüfung wiederholen – nicht bestandene Teile werden einzeln nachgeholt. Hast du nur die Theorie oder nur die Praxis nicht bestanden, wiederholst du auch nur diesen Teil; eine bereits bestandene Teilprüfung musst du in der Regel nicht erneut ablegen. Für eine Wiederholung fällt die Gebühr des jeweiligen Teils erneut an, laut Gebührentabelle der Prüfungsausschüsse etwa 37–48 € für die Theorie und 40–48 € für die Praxis. Wichtig: Alle Teile müssen innerhalb eines Jahres ab der ersten Teilprüfung bestanden sein. Mit dem gezielten Fehlertraining in BoatPass bereitest du genau die Themen nach, an denen es gehakt hat. Was du direkt nach einer nicht bestandenen Prüfung tun solltest, erklärt der <a href="/blog/sbf-binnen-pruefung-nicht-bestanden/" class="pg-inline-link">Artikel „SBF-Binnen-Prüfung nicht bestanden"</a>.',
       },
       {
         q: 'Wie schwer ist die Navigationsaufgabe beim SBF See?',
-        a: 'Die Navigationsaufgabe gilt für viele als anspruchsvollster Teil des SBF See, ist aber gut lernbar. Du arbeitest mit einer amtlichen Übungsseekarte und löst 9 Aufgaben rund um Kurse (<a href="/blog/kompass-missweisung-deviation-erklaert/" class="pg-inline-link">Kompasskurs, Missweisung und Deviation</a>), Standort- und Distanzbestimmung sowie Gezeiten. Mindestens 7 der 9 Aufgaben müssen richtig sein. Mit etwas Übung an Kartenarbeit, Anlegezirkel und Kursdreieck wird die Aufgabe zur Routine – Boatpass trainiert die zugehörigen Fragen aus dem amtlichen Katalog.',
+        a: 'Die Navigationsaufgabe gilt für viele als anspruchsvollster Teil des SBF See, ist aber gut lernbar. Du arbeitest mit einer amtlichen Übungsseekarte und löst 9 Aufgaben rund um Kurse (<a href="/blog/kompass-missweisung-deviation-erklaert/" class="pg-inline-link">Kompasskurs, Missweisung und Deviation</a>), Standort- und Distanzbestimmung. Gezeiten kommen in keiner der 15 amtlichen Navigationsaufgaben vor. Mindestens 7 der 9 Aufgaben müssen richtig sein. Mit etwas Übung an Kartenarbeit, Zirkel und Kursdreieck wird die Aufgabe zur Routine – BoatPass trainiert die zugehörigen Fragen aus dem amtlichen Katalog.',
       },
     ],
   },
@@ -119,15 +120,15 @@ const categories: { id: string; title: string; faqs: { q: string; a: string }[] 
     faqs: [
       {
         q: 'Wie viele Fragen hat der offizielle SBF-Fragenkatalog?',
-        a: 'Der amtliche SBF-Fragenkatalog wird von DSV und DMYV festgelegt und über ELWIS kostenlos veröffentlicht. Der Katalog Binnen umfasst unter Motor 72 Basisfragen und 181 spezifische Fragen (zusammen 253), plus 47 Segelfragen für den Geltungsbereich Segeln. Der Katalog See enthält 72 Basisfragen und 213 spezifische See-Fragen (zusammen 285). Boatpass enthält den vollständigen aktuellen Katalog für beide Scheine.',
+        a: 'Der amtliche SBF-Fragenkatalog wird vom Bundesverkehrsministerium im Verkehrsblatt bekannt gemacht und über ELWIS kostenlos veröffentlicht. DSV und DMYV nehmen die Prüfungen ab. Der Katalog Binnen umfasst unter Motor 72 Basisfragen und 181 spezifische Fragen (zusammen 253), plus 47 Segelfragen für den Geltungsbereich Segeln. Der Katalog See enthält 72 Basisfragen und 213 spezifische See-Fragen (zusammen 285). BoatPass enthält den vollständigen aktuellen Katalog für beide Scheine.',
       },
       {
         q: 'Aus welchem Fragenkatalog lernen die Funkmodule (UBI, SRC, LRC)?',
-        a: 'Die Funkzeugnisse haben einen eigenen amtlichen Fragenkatalog – nicht den ELWIS/SBF-Katalog. Die Prüfungsfragen für die Seefunkzeugnisse SRC und LRC sowie für das Binnenfunkzeugnis UBI werden von der Bundesnetzagentur herausgegeben (zuständig u. a. die Außenstelle Hamburg für den Seefunk); die Prüfungen selbst nehmen die Ausschüsse von DSV und DMYV ab. Der aktuell gültige Katalog gilt seit der Funkschein-Reform vom 1. Oktober 2018. Boatpass enthält für jedes Funkmodul – UBI, SRC und LRC – den vollständigen offiziellen Katalog.',
+        a: 'Die Funkzeugnisse haben eigene amtliche Fragenkataloge – nicht den SBF-Katalog. Veröffentlicht werden sie vom Amt für Binnen-Verkehrstechnik (ABVT) der Wasserstraßen- und Schifffahrtsverwaltung des Bundes; verbindlich ist die Fassung im Verkehrsblatt. Die Prüfungen nehmen die Ausschüsse von DSV und DMYV ab. Aktuell gelten: UBI seit 1. Oktober 2026, SRC seit 1. Oktober 2018, LRC in der Fassung Februar 2024. BoatPass enthält für jedes Funkmodul – UBI, SRC und LRC – den vollständigen offiziellen Katalog.',
       },
       {
         q: 'Wie aktuell ist der Fragenkatalog in der App?',
-        a: 'Boatpass enthält für jede Lizenz den jeweils aktuellen amtlichen Fragenkatalog. Für SBF Binnen und SBF See ist das der über ELWIS veröffentlichte Katalog von DSV/DMYV; für die Funkmodule UBI, SRC und LRC der amtliche Funk-Fragenkatalog der Bundesnetzagentur. Sobald eine dieser Stellen ihren Katalog aktualisiert, ziehen wir die App zeitnah nach – du lernst also immer mit den Fragen, die auch in der echten Prüfung gestellt werden.',
+        a: 'BoatPass enthält für jede Lizenz den jeweils aktuellen amtlichen Fragenkatalog. Für SBF Binnen und SBF See ist das der über ELWIS veröffentlichte Katalog des Bundesverkehrsministeriums; für die Funkmodule UBI, SRC und LRC sind es die amtlichen Funk-Fragenkataloge, die das ABVT der Wasserstraßen- und Schifffahrtsverwaltung veröffentlicht. Sobald ein Katalog aktualisiert wird, ziehe ich die App zeitnah nach – du lernst also immer mit den Fragen, die auch in der echten Prüfung gestellt werden.',
       },
     ],
   },
@@ -137,37 +138,37 @@ const categories: { id: string; title: string; faqs: { q: string; a: string }[] 
     faqs: [
       {
         q: 'Was kostet die SBF-Prüfung?',
-        a: 'Die amtlichen Prüfungsgebühren (Theorie + Praxis) liegen 2026 bei 130,78 € für den SBF Binnen und 148,38 € für den SBF See. Die kombinierte Prüfung Binnen + See kostet zusammen nur 178,61 € statt 279,16 €. Hinzu kommen optional Kursgebühren (Online-Kurse ab ca. 340 €). Mit der Boatpass-App lernst du die Theorie ohne teuren Vorbereitungskurs.',
+        a: 'Die amtlichen Prüfungsgebühren (Theorie + Praxis) liegen 2026 bei 130,78 € für den SBF Binnen und 148,38 € für den SBF See. Die kombinierte Prüfung Binnen + See kostet zusammen nur 178,61 € statt 279,16 € (erst Binnen, später See) oder 231,81 € (erst See, später Binnen für 83,43 €). Hinzu kommen optional Kursgebühren (Online-Kurse ab ca. 340 €). Mit der BoatPass-App lernst du die Theorie ohne teuren Vorbereitungskurs.',
       },
       {
         q: 'Spare ich Geld mit der Kombiprüfung Binnen + See?',
-        a: 'Ja. Einzeln kosten die amtlichen Prüfungsgebühren 130,78 € (Binnen) und 148,38 € (See), zusammen also 279,16 €. Die kombinierte Prüfung Binnen + See kostet dagegen nur 178,61 € – du sparst rund 100 €. Möglich ist das, weil die 72 Basisfragen bei beiden Scheinen identisch sind und nur einmal geprüft werden. In Boatpass lernst du beide Kataloge im Komplett-Paket für ' + pt('bundleSbf') + ' statt ' + sbfStrike + '.',
+        a: 'Ja. Einzeln kosten die amtlichen Prüfungsgebühren 130,78 € (Binnen) und 148,38 € (See), zusammen also 279,16 €. Wer den SBF See schon hat, zahlt für Binnen nur noch 83,43 €, zusammen 231,81 €. Die kombinierte Prüfung kostet nur 178,61 € – du sparst je nach Reihenfolge rund 53 bis 100 €. Möglich ist das, weil die 72 Basisfragen bei beiden Scheinen identisch sind und nur einmal geprüft werden. In BoatPass lernst du beide Kataloge mit dem Paket „Binnen + See“ für ' + pt('bundleSbf') + ' statt ' + sbfStrike + '.',
       },
       {
         q: 'Was kosten die Funkzeugnisse (UBI, SRC, LRC)?',
-        a: 'Die amtlichen Prüfungsgebühren (Zulassung, Prüfung und Erteilung) liegen beim UBI bei rund 109 €, beim SRC bei rund 128 € und beim LRC bei etwa 188–207 €. Ein Vorbereitungskurs ist freiwillig. In Boatpass lernst du die Theorie als Modul: UBI und SRC für je einmalig ' + pt('ubi') + ', LRC für einmalig ' + pt('lrc') + ' – kein Abo.',
+        a: 'Die amtlichen Prüfungsgebühren (Zulassung, Prüfung und Erteilung) liegen beim UBI bei rund 109 €, beim SRC bei rund 128 € und beim LRC bei 187,48 € (138,63 €, wenn du das SRC schon hast). Ein Vorbereitungskurs ist freiwillig. In BoatPass lernst du die Theorie als Modul: UBI und SRC für je einmalig ' + pt('ubi') + ', LRC für einmalig ' + pt('lrc') + ' – kein Abo.',
       },
       {
-        q: 'Ist die Boatpass-App kostenlos?',
-        a: 'Ja – die App ist kostenlos. Im kostenlosen Modus kannst du täglich 15 Lernfragen bearbeiten und die App kennenlernen. Der Vollzugang für den SBF (unbegrenzte Fragen, Prüfungssimulation, Fehlertraining) ist ein einmaliger Kauf für ' + pt('sbfBinnen') + ' pro Katalog – oder beide SBF-Kataloge als Komplett-Paket für ' + pt('bundleSbf') + ' statt ' + sbfStrike + '. Die Funkmodule UBI, SRC und LRC schaltest du separat frei (ab ' + funkFrom + '). Kein Abo, keine versteckten Kosten.',
+        q: 'Ist die BoatPass-App kostenlos?',
+        a: 'Ja – die App ist kostenlos. Im kostenlosen Modus kannst du täglich 15 Lernfragen bearbeiten und die App kennenlernen. Der Vollzugang für den SBF (unbegrenzte Fragen, Prüfungssimulation, Fehlertraining) ist ein einmaliger Kauf für ' + pt('sbfBinnen') + ' pro Katalog – oder beide SBF-Kataloge im Paket „Binnen + See“ für ' + pt('bundleSbf') + ' statt ' + sbfStrike + '. Die Funkmodule UBI, SRC und LRC schaltest du separat frei (ab ' + funkFrom + '). Kein Abo, keine versteckten Kosten.',
       },
     ],
   },
   {
     id: 'app',
-    title: 'Boatpass-App',
+    title: 'BoatPass-App',
     faqs: [
       {
         q: 'Auf welchen Geräten läuft die App?',
-        a: 'Boatpass gibt es für Android ab Version 8.0 (Google Play) und für iPhone und iPad ab iOS bzw. iPadOS 16 (App Store). Beide Versionen haben denselben Funktionsumfang und dieselben Fragenkataloge.',
+        a: 'BoatPass gibt es für Android ab Version 8.0 (Google Play) und für iPhone und iPad ab iOS bzw. iPadOS 16 (App Store). Beide Versionen haben denselben Funktionsumfang und dieselben Fragenkataloge.',
       },
       {
         q: 'Kann ich meinen Android-Kauf auf dem iPhone nutzen?',
-        a: 'Nein. Google Play und der App Store wickeln Käufe getrennt ab, und Boatpass hat kein eigenes Nutzerkonto, über das sich Käufe übertragen ließen. Ein Kauf gilt deshalb nur auf der Plattform, auf der du ihn getätigt hast. Auf weiteren Geräten derselben Plattform holst du ihn mit demselben Google-Konto bzw. derselben Apple-ID über „Käufe wiederherstellen" zurück.',
+        a: 'Nein. Google Play und der App Store wickeln Käufe getrennt ab, und BoatPass hat kein eigenes Nutzerkonto, über das sich Käufe übertragen ließen. Ein Kauf gilt deshalb nur auf der Plattform, auf der du ihn getätigt hast. Auf weiteren Geräten derselben Plattform holst du ihn mit demselben Google-Konto bzw. derselben Apple-ID über „Käufe wiederherstellen" zurück.',
       },
       {
         q: 'Warum kosten manche Kataloge im App Store anders als bei Google Play?',
-        a: 'Apple erlaubt nur feste Preisstufen, deshalb weichen einzelne Preise ab: UBI und SRC kosten im App Store ' + storePrice('ubi', 'ios', 'de') + ' statt ' + storePrice('ubi', 'android', 'de') + ', LRC dafür ' + storePrice('lrc', 'ios', 'de') + ' statt ' + storePrice('lrc', 'android', 'de') + '. SBF Binnen und SBF See kosten in beiden Stores gleich viel. Das Funk-Paket für UBI, SRC und LRC kostet ' + storePrice('bundleFunk', 'android', 'de') + ' bei Google Play und ' + storePrice('bundleFunk', 'ios', 'de') + ' im App Store.',
+        a: 'App Store und Google Play haben unterschiedliche Preisstufen, deshalb weichen einzelne Preise ab: UBI und SRC kosten im App Store ' + storePrice('ubi', 'ios', 'de') + ' statt ' + storePrice('ubi', 'android', 'de') + ', LRC dafür ' + storePrice('lrc', 'ios', 'de') + ' statt ' + storePrice('lrc', 'android', 'de') + '. SBF Binnen und SBF See kosten in beiden Stores gleich viel. Das Funk-Paket für UBI, SRC und LRC kostet ' + storePrice('bundleFunk', 'android', 'de') + ' bei Google Play und ' + storePrice('bundleFunk', 'ios', 'de') + ' im App Store.',
       },
       {
         q: 'Kann ich die App offline nutzen?',
@@ -194,7 +195,7 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "Häufige Fragen", "item": "https://boatpass.de/faq/" },
   ],
 };
@@ -202,7 +203,7 @@ const breadcrumbSchema = {
 
 <BaseLayout
   title="SBF, Funkzeugnis & Bootsführerschein – FAQ"
-  description="Häufige Fragen zum Sportbootführerschein (SBF Binnen & See) und den Funkzeugnissen UBI, SRC, LRC: Ablauf, Kosten, Fragenkataloge und die Boatpass-App."
+  description="Häufige Fragen zum Sportbootführerschein (SBF Binnen & See) und den Funkzeugnissen UBI, SRC, LRC: Ablauf, Kosten, Fragenkataloge und die BoatPass-App."
   lang="de"
 >
   <DisplayFontPreload slot="head" />
@@ -213,40 +214,72 @@ const breadcrumbSchema = {
   <PageHead
     lang="de"
     eyebrow="FAQ"
-    lede="Alles rund um den Sportbootführerschein, die Funkzeugnisse und die Boatpass-App"
+    lede="Alles rund um den Sportbootführerschein, die Funkzeugnisse und die BoatPass-App"
   >
     Häufige Fragen
   </PageHead>
 
-  <PageLayout variant="narrow">
-    <!-- Kategorie-Navigation: Sprungmarken zu den Themenblöcken -->
-    <nav aria-label="FAQ-Kategorien" class="pg-chips">
-    {categories.map((cat) => (
-      <a
-        href={`#${cat.id}`}
-        class="pg-chip"
-      >
-        {cat.title}
-      </a>
-    ))}
-  </nav>
+  <PageLayout variant="split">
+    <!-- Kategorien: mitlaufende Liste links, unter 1024 px Chips über den Fragen -->
+    <nav slot="nav" aria-label="FAQ-Kategorien" class="pg-side">
+      <ul>
+        {categories.map((cat) => (
+          <li><a href={`#${cat.id}`}>{cat.title}<span class="h-num" aria-hidden="true">{cat.faqs.length}</span></a></li>
+        ))}
+      </ul>
+      <div class="pg-side-ask">
+        <p><strong>Nicht dabei?</strong> Ich antworte persönlich.</p>
+        <a class="pg-inline-link" href="/kontakt/">Frage an Marius</a>
+      </div>
+    </nav>
 
-    {categories.map((cat) => (
-      <section id={cat.id} class="pg-section">
+
+
+    <div class="pg-search h-js-only">
+      <label class="sr-only" for="faq-q">Häufige Fragen durchsuchen</label>
+      <Icon name="search" size={20} strokeWidth={2} />
+      <input type="search" id="faq-q" placeholder="Frage suchen" autocomplete="off" data-faq-search />
+    </div>
+    <p class="pg-search-count" data-faq-count role="status"></p>
+    <p class="pg-p pg-search-none" data-faq-none role="status" hidden>Dazu steht hier noch nichts. <a class="pg-inline-link" href="/kontakt/">Schreib mir deine Frage</a></p>
+
+    {categories.map((cat, i) => (
+      <section id={cat.id} class="pg-section" data-faq-section>
         <h2 class="pg-h2">{cat.title}</h2>
-        <div class="pg-faq">
-          {cat.faqs.map((faq) => (
-            <details class="pg-faq-item">
-              <summary class="pg-faq-q">
-                <h3>{faq.q}</h3>
-                <Icon name="chevronRight" size={18} strokeWidth={2} />
-              </summary>
-              <div class="pg-faq-a pg-card-text" set:html={faq.a} />
-            </details>
-          ))}
-        </div>
+        <PageFaq items={cat.faqs.map((f) => ({ q: f.q, html: f.a }))} open={i === 0} anchors />
       </section>
-  ))}
+    ))}
   </PageLayout>
 </BaseLayout>
 
+<script>
+  // Suche über alle Fragen und Antworten. Ohne Treffer führt der Weg zum Kontakt.
+  import { matches } from '../scripts/search-text';
+  const input = document.querySelector<HTMLInputElement>('[data-faq-search]');
+  const none = document.querySelector<HTMLElement>('[data-faq-none]');
+  const count = document.querySelector<HTMLElement>('[data-faq-count]');
+  const sections = [...document.querySelectorAll<HTMLElement>('[data-faq-section]')];
+  input?.addEventListener('input', () => {
+    const q = input.value;
+    let hits = 0;
+    for (const s of sections) {
+      let inSection = 0;
+      for (const d of s.querySelectorAll<HTMLDetailsElement>('details')) {
+        const ok = matches(d.textContent ?? '', q);
+        d.hidden = !ok;
+        if (ok) inSection++;
+      }
+      s.hidden = inSection === 0;
+      hits += inSection;
+    }
+    if (none) none.hidden = hits > 0;
+    if (count) count.textContent = q.trim() && hits ? `${hits} Treffer` : '';
+  });
+  // Eine verlinkte Antwort (#frage-…) klappt beim Aufruf auf.
+  const openTarget = () => {
+    const el = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+    if (el instanceof HTMLDetailsElement) { el.open = true; el.scrollIntoView({ block: 'center' }); }
+  };
+  openTarget();
+  window.addEventListener('hashchange', openTarget);
+</script>

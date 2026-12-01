@@ -1,0 +1,87 @@
+---
+// Zwei Wege zum Schein als maßstäbliche Balken (sbf-kosten, EN sbf-costs):
+// Theorie selbst lernen gegen Komplettkurs, beide auf derselben Skala. Beträge:
+// amtliche Prüfungsgebühr SBF Binnen und App-Preis; die Kursspanne steht so
+// auch im Text der Seite.
+import { PRICES, formatPrice } from '../data/stores';
+
+interface Props { lang: 'de' | 'en' }
+const { lang } = Astro.props;
+const FEE = 13078;
+const COURSE = [50000, 65000];
+const app = PRICES.sbfBinnen.android!;
+const pct = (c: number) => `${((c / COURSE[1]) * 100).toFixed(1)}%`;
+const euro = (c: number) => (lang === 'de' ? `${c / 100} €` : `€${c / 100}`);
+const t = lang === 'de'
+  ? {
+      title: 'Zwei Wege, ein Schein', lede: 'Beispiel SBF Binnen. Fest ist nur die amtliche Prüfungsgebühr.',
+      self: 'Theorie selbst lernen', selfSum: `ab ${formatPrice(FEE + app, 'de')}`,
+      course: 'Komplettkurs', courseSum: `rund ${COURSE[0] / 100}–${euro(COURSE[1])}`,
+      fee: `Prüfung ${formatPrice(FEE, 'de')}`, app: `BoatPass ${formatPrice(app, 'de')}`,
+      plus: 'plus Praxisstunden nach Bedarf', rest: 'Kurs und Praxis, je nach Anbieter',
+    }
+  : {
+      title: 'Two routes, one licence', lede: 'Example SBF Inland. Only the official exam fee is fixed.',
+      self: 'Study the theory yourself', selfSum: `from ${formatPrice(FEE + app, 'en')}`,
+      course: 'Full course', courseSum: `around ${euro(COURSE[0])}–${COURSE[1] / 100}`,
+      fee: `Exam ${formatPrice(FEE, 'en')}`, app: `BoatPass ${formatPrice(app, 'en')}`,
+      plus: 'plus practical hours as needed', rest: 'course and practice, depending on the provider',
+    };
+---
+
+<div class="cb">
+  <h3 class="cb-title">{t.title}</h3>
+  <p class="cb-lede">{t.lede}</p>
+
+  <div class="cb-way">
+    <p class="cb-head"><strong>{t.self}</strong><span class="cb-sum h-num">{t.selfSum}</span></p>
+    <div class="cb-bar" aria-hidden="true">
+      <i class="cb-fee" style={`width:${pct(FEE)}`}></i><i class="cb-app" style={`width:${pct(app)}`}></i>
+    </div>
+    <p class="cb-key"><span class="cb-k cb-k--fee">{t.fee}</span><span class="cb-k cb-k--app">{t.app}</span><span>{t.plus}</span></p>
+  </div>
+
+  <div class="cb-way">
+    <p class="cb-head"><strong>{t.course}</strong><span class="cb-sum h-num">{t.courseSum}</span></p>
+    <div class="cb-bar" aria-hidden="true">
+      <i class="cb-fee" style={`width:${pct(FEE)}`}></i><i class="cb-course" style={`width:${pct(COURSE[0] - FEE)}`}></i><i class="cb-range" style={`width:${pct(COURSE[1] - COURSE[0])}`}></i>
+    </div>
+    <p class="cb-key"><span class="cb-k cb-k--fee">{t.fee}</span><span class="cb-k cb-k--course">{t.rest}</span></p>
+  </div>
+</div>
+
+<style>
+  .cb {
+    --cb-fee: var(--h-ink);
+    --cb-app: var(--h-blue);
+    --cb-course: #A9B7D9;
+    --cb-course-2: #D5DDEE;
+    margin-top: 24px;
+    padding: 28px;
+    border: 1px solid var(--h-line);
+    border-radius: var(--h-r);
+    background: var(--h-card);
+  }
+  :global(html.dark) .cb { --cb-course: #56658C; --cb-course-2: #2E3A57; }
+  .cb-title { margin: 0; font-family: var(--h-display); word-spacing: var(--h-ws); font-stretch: 84%; font-weight: 700; font-size: var(--h-t6); line-height: 1.15; color: var(--h-ink); }
+  .cb-lede { margin: 6px 0 0; font-size: var(--h-t3); line-height: 1.5; color: var(--h-muted); }
+  .cb-way { margin-top: 26px; }
+  .cb-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 16px; margin: 0; font-size: var(--h-t4); color: var(--h-ink); }
+  .cb-head strong { font-weight: 650; }
+  .cb-sum { font-family: var(--h-display); word-spacing: var(--h-ws); font-stretch: 84%; font-weight: 720; font-size: var(--h-t6); line-height: 1.1; }
+  .cb-bar { display: flex; gap: 2px; height: 22px; margin-top: 10px; overflow: hidden; border-radius: var(--h-r-sm); background: var(--h-paper-2); }
+  .cb-bar i { display: block; flex: none; }
+  .cb-bar i:last-child { flex: 0 1 auto; }
+  .cb-bar { forced-color-adjust: none; }
+  .cb-k::before { forced-color-adjust: none; }
+  .cb-fee { background: var(--cb-fee); }
+  .cb-app { background: var(--cb-app); }
+  .cb-course { background: var(--cb-course); }
+  .cb-range { background: repeating-linear-gradient(135deg, var(--cb-course) 0 4px, var(--cb-course-2) 4px 9px); }
+  .cb-key { display: flex; flex-wrap: wrap; gap: 2px 18px; margin: 10px 0 0; font-size: var(--h-t2); line-height: 1.6; color: var(--h-muted); }
+  .cb-k::before { content: ''; display: inline-block; width: 10px; height: 10px; margin-right: 8px; border-radius: 3px; background: var(--c); }
+  .cb-k--fee { --c: var(--cb-fee); }
+  .cb-k--app { --c: var(--cb-app); }
+  .cb-k--course { --c: var(--cb-course); }
+  @media (max-width: 639.98px) { .cb { padding: 20px; } }
+</style>

@@ -2,7 +2,7 @@
 title: "SBF-Gültigkeit: Welcher Schein gilt wo?"
 description: "Wo gilt der SBF See, wo der SBF Binnen? Die genauen Grenzen an Elbe, Weser und Ostsee – plus Gültigkeit im Ausland mit dem ICC-Äquivalent erklärt."
 date: 2026-05-23
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Führerschein-Vergleich"]
 readingTime: 7
 lang: de
@@ -10,7 +10,7 @@ author: "Marius Gehler"
 altSlug: "sbf-validity-which-license-where"
 faq:
   - question: "Wo gilt der SBF Binnen und wo der SBF See?"
-    answer: "Der SBF Binnen gilt auf Binnenschifffahrtsstraßen (Flüsse, Kanäle und Seen im Landesinneren), der SBF See auf Seeschifffahrtsstraßen (Küstengewässer an Nord- und Ostsee sowie den Unterläufen bestimmter Flüsse). Die genaue Abgrenzung regelt § 1 der Seeschifffahrtsstraßen-Ordnung (SeeSchStrO)."
+    answer: "Der SBF Binnen gilt auf Binnenschifffahrtsstraßen (Bundeswasserstraßen im Landesinneren), der SBF See auf Seeschifffahrtsstraßen (Küstengewässer an Nord- und Ostsee sowie den Unterläufen bestimmter Flüsse). Die genaue Abgrenzung regelt § 1 der Seeschifffahrtsstraßen-Ordnung (SeeSchStrO)."
   - question: "Bis wohin brauche ich auf der Elbe den SBF See?"
     answer: "Von der Mündung bis zum Hamburger Hafen gilt der SBF See (Grenze bei Elbe-km 638,98 am rechten bzw. 633,35 am linken Ufer). Der Hamburger Hafen hat eine rechtliche Sonderstellung: Er zählt nach der Sportbootführerscheinverordnung weder zu den See- noch zu den Binnenschifffahrtsstraßen. In der Praxis gelten dort SBF See und SBF Binnen als ausreichend, eine ausdrückliche Vorschrift dazu haben wir aber nicht gefunden. Oberhalb des Hafens gilt der SBF Binnen."
   - question: "Gilt der deutsche Sportbootführerschein im Ausland?"
@@ -18,14 +18,14 @@ faq:
   - question: "Wie lange ist der SBF gültig?"
     answer: "Der deutsche SBF mit ICC ist lebenslang gültig – ohne Verlängerung oder Erneuerung. Das ist ein Vorteil gegenüber den Führerscheinen einiger anderer Länder, die regelmäßig erneuert werden müssen."
   - question: "Wann brauche ich beide Scheine?"
-    answer: "Wenn du sowohl auf Küstengewässern als auch auf Binnengewässern fahren willst. Die Kombiprüfung spart dabei rund 100 € an Prüfungsgebühren, und die 72 Basisfragen sind bei beiden Scheinen identisch."
+    answer: "Wenn du sowohl auf Küstengewässern als auch auf Binnengewässern fahren willst. Die Kombiprüfung spart dabei je nach Reihenfolge rund 53 bis 100 € an Prüfungsgebühren, und die 72 Basisfragen sind bei beiden Scheinen identisch."
 ---
 
 Eine der häufigsten Fragen rund um den Sportbootführerschein: Wo genau gilt mein Schein? Die Antwort ist nicht immer intuitiv – vor allem in den Flussmündungen an der Küste und im Ausland gibt es Stolperfallen. Hier ist die vollständige Übersicht. Wenn du nur schnell wissen willst, welchen Schein du für dein Vorhaben brauchst, nutze unseren [Bootsführerschein-Finder](/tools/welcher-bootsfuehrerschein/).
 
 ## Die Grundregel
 
-- **SBF Binnen** gilt auf Binnenschifffahrtsstraßen – Flüsse, Kanäle und Seen im Landesinneren.
+- **SBF Binnen** gilt auf Binnenschifffahrtsstraßen – also auf den Flüssen, Kanälen und Seen, die Bundeswasserstraßen sind. Auf Landesgewässern gilt Landesrecht.
 - **SBF See** gilt auf Seeschifffahrtsstraßen – Küstengewässer an Nord- und Ostsee sowie die Unterläufe bestimmter Flüsse.
 
 Die genaue Abgrenzung regelt die **Seeschifffahrtsstraßen-Ordnung (SeeSchStrO), § 1**. Sie definiert für jeden Fluss exakt, ab welchem Punkt der SBF See gilt und wo der SBF Binnen übernimmt. Wie der Geltungsbereich von SeeSchStrO und KVR in der Theorie abgefragt wird, zeigen die [Prüfungsfragen zu Recht und Grundregeln im SBF See](/sbf-see-pruefungsfragen/recht-und-grundregeln/).
@@ -66,10 +66,12 @@ Der NOK verbindet Nord- und Ostsee und gehört zu den Seeschifffahrtsstraßen �
 | Warnow bis Rostock | SBF See |
 | Nord-Ostsee-Kanal | SBF See |
 | Rhein, Donau, Mosel | SBF Binnen |
-| Müritz, Chiemsee, Bodensee* | SBF Binnen |
+| Müritz | SBF Binnen |
+| Bodensee | Bodenseeschifferpatent* |
+| Chiemsee, Ammersee, Starnberger See | Landesrecht: kein SBF vorgeschrieben, Motorboote mit Verbrennungsmotor genehmigungspflichtig |
 | Berliner Gewässer (Havel, Spree) | SBF Binnen |
 
-*\*Für den Bodensee gilt eine eigene Regelung – dort ist das [Bodenseeschifferpatent](/blog/bodensee-schifferpatent/) (BSP) erforderlich.*
+*\*Für den Bodensee gilt eine eigene Regelung – dort ist über 4,4 kW Motorleistung oder 12 m² Segelfläche das [Bodenseeschifferpatent](/blog/bodensee-schifferpatent/) (BSP) erforderlich.*
 
 ## SBF im Ausland: Wo gilt der deutsche Schein?
 
@@ -108,11 +110,11 @@ Der deutsche SBF mit ICC ist **lebenslang gültig** – keine Verlängerung, kei
 
 Wenn du sowohl auf Küstengewässern als auch auf Binnengewässern fahren willst, brauchst du **beide Scheine**. Ein typisches Szenario: Du charterst im Sommerurlaub auf der Ostsee (SBF See) und fährst am Wochenende auf der Müritz (SBF Binnen).
 
-Die Kombiprüfung spart dabei rund 100 € an Prüfungsgebühren – und die [72 Basisfragen](/sbf-basisfragen/) sind bei beiden Scheinen identisch, also lernst du sie nur einmal.
+Die Kombiprüfung spart dabei 53 bis 100 € an Prüfungsgebühren, je nachdem, welchen Schein du sonst zuerst machen würdest – und die [72 Basisfragen](/sbf-basisfragen/) sind bei beiden Scheinen identisch, also lernst du sie nur einmal.
 
 ## Fazit
 
-Die Grenze zwischen [SBF See](/sbf-see/) und [SBF Binnen](/sbf-binnen/) verläuft an den Flussmündungen – nicht an der Küstenlinie. Wer auf der Elbe bis Hamburg fährt, braucht den SBF See. Im Ausland ist der deutsche SBF mit ICC in gut 20 Staaten formell anerkannt, wird in vielen weiteren akzeptiert und ist lebenslang gültig. Wer flexibel auf allen Gewässern fahren will, sollte die Kombiprüfung in Betracht ziehen.
+Die Grenze zwischen [SBF See](/sbf-see/) und [SBF Binnen](/sbf-binnen/) verläuft nicht an der Küstenlinie, sondern oft weit flussaufwärts. Wer auf der Elbe bis Hamburg fährt, braucht den SBF See. Im Ausland ist der deutsche SBF mit ICC in gut 20 Staaten formell anerkannt, wird in vielen weiteren akzeptiert und ist lebenslang gültig. Wer flexibel auf allen Gewässern fahren will, sollte die Kombiprüfung in Betracht ziehen.
 
 ## Quellen
 

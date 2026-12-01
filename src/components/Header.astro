@@ -5,11 +5,15 @@ import Icon from './Icon.astro';
 import ThemeToggle from './ThemeToggle.astro';
 import appIcon from '../assets/images/app-icon.png';
 import { PLAY_STORE_URL } from '../data/stores';
+import { navSection } from '../data/breadcrumbs';
+import { leadPhoto } from '../data/blog-photos';
+import { getCollection } from 'astro:content';
+import { getImage } from 'astro:assets';
 
 /**
  * Kopfzeile aller Seiten (Spec docs/superpowers/specs/2026-10-17-premium-polish-design.md, 4.3;
  * Nachtrag 2026-11-28 in 2026-10-18-premium-round-2-design.md, Abschnitt 10).
- * Vier Einträge (Features · Preise · Führerscheine · Ratgeber), rechts die
+ * Vier Einträge (So lernst du · Preise · Führerscheine · Ratgeber), rechts die
  * DE|EN-Pille, die Hell|Dunkel-Pille (ThemeToggle, Verhalten in
  * src/scripts/theme-toggle.ts) und der CTA. Blog, FAQ und der App-Vergleich
  * liegen im Ratgeber-Menü.
@@ -106,6 +110,8 @@ const guidesGroups: MegaGroup[] = [
   {
     title: t.nav.readGroup,
     items: [
+      { href: de ? '/sbf-binnen-pruefungsfragen/fragebogen/' : '/en/sbf-inland-exam-questions/practice-test/', label: de ? 'Fragebogen Binnen' : 'Inland practice test', desc: de ? 'Online mit Auswertung' : 'Online, with results' },
+      { href: de ? '/sbf-see-pruefungsfragen/fragebogen/' : '/en/sbf-coastal-exam-questions/practice-test/', label: de ? 'Fragebogen See' : 'Coastal practice test', desc: de ? 'Online mit Auswertung' : 'Online, with results' },
       { href: getLocalizedPath(lang, '/blog/'), label: t.nav.blog, desc: de ? 'Artikel rund ums Bootfahren' : 'Articles on boating' },
       { href: getLocalizedPath(lang, '/faq/'), label: t.nav.faq, desc: de ? 'Kurze Antworten' : 'Short answers' },
       { href: de ? '/sbf-app/' : '/en/sbf-app/', label: de ? 'Apps im Vergleich' : 'Apps compared', desc: de ? 'Zehn Apps nebeneinander' : 'Ten apps side by side' },
@@ -122,6 +128,17 @@ const promo = {
 };
 
 const homeHref = getLocalizedPath(lang, '/');
+
+// Aktiver Menüpunkt: Seiten der Bereiche Führerscheine und Ratgeber.
+const section = navSection(currentPath);
+const current = (href: string) => (href === currentPath ? 'page' : undefined);
+
+// Im Ratgeber-Menü steht der neueste Artikel statt noch einmal des Schein-Finders.
+const [latest] = (await getCollection('blog', (e) => e.data.lang === lang))
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const latestHref = (de ? '/blog/' : '/en/blog/') + latest.id.replace(lang + '/', '') + '/';
+const latestPhoto = leadPhoto(latest);
+const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: latestPhoto.day, width: 400, format: 'webp', quality: 70 })).src : null);
 ---
 
 <header class="site-header" data-hero={transparentAtTop ? '' : undefined}>
@@ -137,22 +154,28 @@ const homeHref = getLocalizedPath(lang, '/');
 
     <!-- Hauptnavigation (ab 1024px) -->
     <nav aria-label={de ? 'Hauptnavigation' : 'Main navigation'} class="site-nav">
-      <a href={`${homeHref}#features`} class="nav-link">Features</a>
+      <a href={`${homeHref}#features`} class="nav-link">{de ? 'So lernst du' : 'How it works'}</a>
       <a href={`${homeHref}#pricing`} class="nav-link">{de ? 'Preise' : 'Pricing'}</a>
 
       <!-- Führerscheine / Licences -->
       <div class="nav-dropdown">
-        <a id="licenses-trigger" href={de ? '/fuehrerscheine/' : '/en/licenses/'} class="nav-link nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
-          {de ? 'Führerscheine' : 'Licenses'}
-          <svg class="nav-caret" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
+        <!-- Link und Menüknopf getrennt (Audit 3, X9): Der Link führt zur Übersicht,
+             der Pfeil öffnet das Menü. So kommt man auch per Touch hinein. -->
+        <div class="nav-split">
+          <a id="licenses-trigger" href={de ? '/fuehrerscheine/' : '/en/licenses/'} class:list={['nav-link nav-dropdown-trigger', section === 'licences' && 'is-current']} aria-current={section === 'licences' ? 'true' : undefined}>
+            {de ? 'Führerscheine' : 'Licences'}
+          </a>
+          <button id="licenses-toggle" type="button" class="nav-toggle" aria-expanded="false" aria-controls="licenses-menu" aria-label={de ? 'Menü Führerscheine' : 'Licences menu'}>
+            <svg class="nav-caret" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
         <div id="licenses-menu" class="nav-mega nav-mega--licenses">
           <div class="nav-mega-cols">
             {licensesGroups.map(group => (
               <div class="nav-mega-col">
                 <div class="nav-mega-title">{group.title}</div>
                 {group.items.map(item => (
-                  <a href={item.href} class="nav-mega-item">
+                  <a href={item.href} class="nav-mega-item" aria-current={current(item.href)}>
                     <span class="nav-mega-label">{item.label}</span>
                     <span class="nav-mega-desc">{item.desc}</span>
                   </a>
@@ -175,7 +198,7 @@ const homeHref = getLocalizedPath(lang, '/');
 
       <!-- Ratgeber / Guides -->
       <div class="nav-dropdown">
-        <button id="guides-trigger" type="button" class="nav-link nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+        <button id="guides-trigger" type="button" class:list={['nav-link nav-dropdown-trigger', section === 'guides' && 'is-current']} aria-current={section === 'guides' ? 'true' : undefined} aria-expanded="false" aria-controls="guides-menu">
           {de ? 'Ratgeber' : 'Guides'}
           <svg class="nav-caret" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
@@ -185,7 +208,7 @@ const homeHref = getLocalizedPath(lang, '/');
               <div class="nav-mega-col">
                 <div class="nav-mega-title">{group.title}</div>
                 {group.items.map(item => (
-                  <a href={item.href} class="nav-mega-item">
+                  <a href={item.href} class="nav-mega-item" aria-current={current(item.href)}>
                     <span class="nav-mega-label">{item.label}</span>
                     <span class="nav-mega-desc">{item.desc}</span>
                   </a>
@@ -193,11 +216,11 @@ const homeHref = getLocalizedPath(lang, '/');
               </div>
             ))}
           </div>
-          <a href={promo.href} class="nav-mega-promo">
-            <span class="nav-mega-promo-eyebrow">{promo.eyebrow}</span>
-            <span class="nav-mega-promo-title">{promo.title}</span>
-            <span class="nav-mega-promo-desc">{promo.desc}</span>
-            <span class="nav-mega-promo-cta">{promo.cta}<Icon name="chevronRight" size={14} strokeWidth={2.25} /></span>
+          <a href={latestHref} class:list={['nav-mega-promo', latestImg && 'nav-mega-promo--article']}>
+            {latestImg && <img src={latestImg} alt="" width="400" height="225" loading="lazy" decoding="async" />}
+            <span class="nav-mega-promo-eyebrow">{de ? 'Neu im Ratgeber' : 'Latest guide'}</span>
+            <span class="nav-mega-promo-title">{latest.data.title}</span>
+            <span class="nav-mega-promo-cta">{de ? 'Lesen' : 'Read'}<Icon name="chevronRight" size={14} strokeWidth={2.25} /></span>
           </a>
         </div>
       </div>
@@ -229,13 +252,13 @@ const homeHref = getLocalizedPath(lang, '/');
   <!-- Mobiles Menü (unter 1024px) -->
   <div id="mobile-menu" class="mobile-menu-panel" aria-hidden="true" inert>
     <nav aria-label={de ? 'Mobile Navigation' : 'Mobile navigation'} class="mobile-menu-nav">
-      <a href={`${homeHref}#features`} class="mobile-nav-link">Features</a>
+      <a href={`${homeHref}#features`} class="mobile-nav-link">{de ? 'So lernst du' : 'How it works'}</a>
       <a href={`${homeHref}#pricing`} class="mobile-nav-link">{de ? 'Preise' : 'Pricing'}</a>
 
       <!-- Führerscheine -->
       <div class="mobile-accordion">
         <button type="button" class="mobile-accordion-trigger mobile-nav-link" aria-expanded="false" aria-controls="mobile-acc-body">
-          <span>{de ? 'Führerscheine' : 'Licenses'}</span>
+          <span>{de ? 'Führerscheine' : 'Licences'}</span>
           <span class="accordion-chevron" aria-hidden="true">
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
               <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
@@ -245,13 +268,14 @@ const homeHref = getLocalizedPath(lang, '/');
         <div id="mobile-acc-body" class="mobile-accordion-body">
           <div class="mobile-subnav">
             <a href={promo.href} class="mobile-nav-sublink mobile-nav-sublink--cta">{de ? 'Welcher Schein?' : 'Which licence?'}</a>
+            <a href={de ? '/fuehrerscheine/' : '/en/licenses/'} class="mobile-nav-sublink" aria-current={current(de ? '/fuehrerscheine/' : '/en/licenses/')}>{de ? 'Alle Scheine im Überblick' : 'All licences at a glance'}</a>
             <div class="mobile-divider"></div>
             {licensesGroups.map((group, i) => (
               <>
                 {i > 0 && <div class="mobile-divider"></div>}
                 <div class="mobile-subnav-heading">{group.title}</div>
                 {group.items.map(item => (
-                  <a href={item.href} class="mobile-nav-sublink">{item.label}</a>
+                  <a href={item.href} class="mobile-nav-sublink" aria-current={current(item.href)}>{item.label}</a>
                 ))}
               </>
             ))}
@@ -278,13 +302,15 @@ const homeHref = getLocalizedPath(lang, '/');
                 {i > 0 && <div class="mobile-divider"></div>}
                 <div class="mobile-subnav-heading">{group.title}</div>
                 {group.items.map(item => (
-                  <a href={item.href} class="mobile-nav-sublink">{item.label}</a>
+                  <a href={item.href} class="mobile-nav-sublink" aria-current={current(item.href)}>{item.label}</a>
                 ))}
               </>
             ))}
           </div>
         </div>
       </div>
+
+      <a href={de ? '/kontakt/' : '/en/contact/'} class="mobile-nav-link" aria-current={current(de ? '/kontakt/' : '/en/contact/')}>{t.nav.contact}</a>
 
       <div class="mobile-menu-footer">
         <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" class="mobile-cta-btn h-btn h-btn--sm" data-cta-position="header">
@@ -356,6 +382,14 @@ const homeHref = getLocalizedPath(lang, '/');
     btn?.focus();
   }
 
+  // iPad gedreht (Audit 3, J2): Ab 1024 px gibt es kein mobiles Menü mehr. Offen
+  // bliebe die Seite abgedunkelt und gesperrt, ohne sichtbaren Schließknopf.
+  window.matchMedia('(min-width: 1024px)').addEventListener?.('change', (e) => {
+    if (!e.matches || !menu?.classList.contains('open')) return;
+    closeMenu();
+    (document.querySelector('.logo-link') as HTMLElement | null)?.focus({ preventScroll: true });
+  });
+
   btn?.addEventListener('click', () => {
     menu?.classList.contains('open') ? closeMenu() : openMenu();
   });
@@ -409,7 +443,7 @@ const homeHref = getLocalizedPath(lang, '/');
       const next = (e as FocusEvent).relatedTarget as Node | null;
       if (container.contains(next)) return;
       trigger.setAttribute('aria-expanded', 'false');
-      container.classList.remove('is-dismissed');
+      container.classList.remove('is-dismissed', 'is-open');
     });
 
     // Escape schließt das per Hover oder Fokus geöffnete Megamenü (WCAG 1.4.13:
@@ -418,20 +452,27 @@ const homeHref = getLocalizedPath(lang, '/');
     // Lag der Fokus im Menü, springt er zurück auf den Auslöser.
     document.addEventListener('keydown', (e: KeyboardEvent) => {
       if (e.key !== 'Escape' || container.classList.contains('is-dismissed')) return;
-      if (!container.matches(':hover, :focus-within')) return;
+      if (!container.matches(':hover, :focus-within, .is-open')) return;
       if (container.contains(document.activeElement)) trigger.focus();
       container.classList.add('is-dismissed');
+      container.classList.remove('is-open');
       trigger.setAttribute('aria-expanded', 'false');
     });
     // Wieder öffnen: Maus verlässt das Dropdown oder der Auslöser wird erneut betätigt.
     container.addEventListener('mouseleave', () => container.classList.remove('is-dismissed'));
     trigger.addEventListener('click', () => {
-      if (!container.classList.contains('is-dismissed')) return;
-      container.classList.remove('is-dismissed');
-      trigger.setAttribute('aria-expanded', 'true');
+      // Touch (iPad Safari fokussiert Knöpfe beim Tippen nicht): Der Knopf schaltet selbst.
+      const open = container.classList.toggle('is-open');
+      if (open) container.classList.remove('is-dismissed');
+      trigger.setAttribute('aria-expanded', String(open || container.matches(':focus-within')));
+    });
+    document.addEventListener('pointerdown', (e: PointerEvent) => {
+      if (container.contains(e.target as Node) || !container.classList.contains('is-open')) return;
+      container.classList.remove('is-open');
+      trigger.setAttribute('aria-expanded', 'false');
     });
   }
-  wireDropdown('licenses-trigger');
+  wireDropdown('licenses-toggle');
   wireDropdown('guides-trigger');
 </script>
 
@@ -450,11 +491,7 @@ const homeHref = getLocalizedPath(lang, '/');
     -webkit-backdrop-filter: blur(20px);
     backdrop-filter: blur(20px);
     border-bottom: 1px solid var(--h-line);
-    transition: background-color 0.3s var(--h-ease), border-color 0.3s var(--h-ease);
-  }
-  :global(html.dark) .site-header {
-    background: var(--h-deep);
-    background: color-mix(in srgb, var(--h-deep) 78%, transparent);
+    transition: background-color 0.3s var(--h-ease), border-color 0.3s var(--h-ease), transform 0.25s var(--h-ease);
   }
   /* Startseite ganz oben: Kopfzeile liegt über Papier, keine Fläche nötig.
      Nur mit JavaScript (h-js aus dem BaseLayout): Ohne Skript gäbe es kein
@@ -468,6 +505,10 @@ const homeHref = getLocalizedPath(lang, '/');
     border-bottom-color: transparent;
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
+  }
+  /* Flache Bildschirme (Handy quer, 400 % Zoom): Die Kopfzeile scrollt mit weg. */
+  @media (max-height: 480px) {
+    .site-header { position: absolute; }
   }
   .site-header-bar {
     display: flex;
@@ -483,6 +524,7 @@ const homeHref = getLocalizedPath(lang, '/');
     flex-shrink: 0;
     align-items: center;
     gap: 8px;
+    min-height: 44px;
     font-size: 20px;
     font-weight: 800;
     letter-spacing: -0.5px;
@@ -490,7 +532,7 @@ const homeHref = getLocalizedPath(lang, '/');
     text-decoration: none;
     border-radius: var(--h-r-sm);
   }
-  .logo-link :global(img) { width: 28px; height: 28px; border-radius: 6px; }
+  .logo-link :global(img) { width: 28px; height: 28px; border-radius: var(--h-r-xs); }
   .logo-accent { color: var(--h-blue-ink); }
 
   /* Hauptnavigation */
@@ -503,7 +545,7 @@ const homeHref = getLocalizedPath(lang, '/');
     padding: 0;
     border: 0;
     background: none;
-    font: 500 15px/1 var(--h-sans);
+    font: 500 var(--h-t3)/1 var(--h-sans);
     color: var(--h-text);
     text-decoration: none;
     cursor: pointer;
@@ -511,6 +553,24 @@ const homeHref = getLocalizedPath(lang, '/');
   }
   .nav-link:hover,
   .nav-dropdown:focus-within .nav-dropdown-trigger { color: var(--h-ink); }
+  /* Standort: Der Bereich der aktuellen Seite trägt einen Strich unter dem Wort. */
+  .nav-link.is-current { color: var(--h-ink); font-weight: 600; box-shadow: inset 0 -2px 0 var(--h-blue); }
+  .nav-mega-item[aria-current] .nav-mega-label, .mobile-nav-sublink[aria-current] { color: var(--h-blue-ink); }
+  .nav-split { display: flex; align-items: center; gap: 1px; }
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 44px;
+    margin-right: -8px;
+    padding: 0;
+    border: 0;
+    border-radius: var(--h-r-sm);
+    background: none;
+    color: var(--h-text);
+    cursor: pointer;
+  }
   .nav-caret { opacity: 0.6; transition: transform 0.3s var(--h-ease); }
   .nav-dropdown:hover .nav-caret,
   .nav-dropdown:focus-within .nav-caret { transform: rotate(180deg); }
@@ -536,7 +596,7 @@ const homeHref = getLocalizedPath(lang, '/');
     display: block;
     width: 18px;
     height: 2px;
-    border-radius: 2px;
+    border-radius: var(--h-r-xs);
     background: var(--h-ink);
     transition: transform 0.24s var(--h-ease);
   }
@@ -547,6 +607,7 @@ const homeHref = getLocalizedPath(lang, '/');
 
   .logo-link:focus-visible,
   .nav-link:focus-visible,
+  .nav-toggle:focus-visible,
   .site-burger:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
 
   /* Unter 1024 px: Hell|Dunkel sitzt im mobilen Menü, die Leiste trägt
@@ -570,7 +631,20 @@ const homeHref = getLocalizedPath(lang, '/');
   @media (max-width: 420px) {
     .site-header-bar { gap: 8px; }
     .site-actions { gap: 4px; }
-    .site-actions :global(.h-seg-opt) { min-width: 28px; padding: 0 5px; }
+    /* Schrift an die Breite gedeckelt: Bei 200 % Textgröße liefe die Leiste sonst
+       rechts aus dem Bild (Audit 2, Z4). */
+    .site-actions :global(.h-seg-opt) { min-width: 28px; padding: 0 5px; font-size: min(var(--h-t1), 4.2vw); }
+    .site-cta.h-btn--sm { font-size: min(var(--h-t2), 4.4vw); }
+  }
+  /* Unter 350 px fehlen 13 px für den Menü-Button: engere Abstände statt
+     eines Elements weniger (DE|EN gehört auf jede Breite). */
+  @media (max-width: 349.98px) {
+    .site-header-bar { gap: 4px; padding-inline: 12px; }
+    .site-actions { gap: 2px; }
+    .site-actions :global(.h-seg-opt) { min-width: 25px; padding: 0 3px; }
+    .site-cta.h-btn--sm { padding: 0 9px; }
+    .logo-link { gap: 5px; font-size: var(--h-t5); }
+    .logo-link :global(img) { width: 24px; height: 24px; }
   }
   @media (min-width: 1024px) {
     .site-nav { display: flex; }
@@ -608,7 +682,8 @@ const homeHref = getLocalizedPath(lang, '/');
   /* Unsichtbare Brücke über die Lücke, damit der Hover nicht abreißt */
   .nav-mega::before { content: ''; position: absolute; top: -12px; left: 0; right: 0; height: 12px; }
   .nav-dropdown:hover .nav-mega,
-  .nav-dropdown:focus-within .nav-mega {
+  .nav-dropdown:focus-within .nav-mega,
+  .nav-dropdown.is-open .nav-mega {
     opacity: 1;
     visibility: visible;
     transform: translateX(-50%) translateY(0);
@@ -630,7 +705,7 @@ const homeHref = getLocalizedPath(lang, '/');
   .nav-mega-col { display: flex; flex-direction: column; gap: 2px; width: 224px; }
   .nav-mega-title {
     padding: 8px 10px 6px;
-    font: 600 13px/1.3 var(--h-sans);
+    font: 600 var(--h-t1)/1.3 var(--h-sans);
     color: var(--h-muted);
   }
   .nav-mega-item {
@@ -643,8 +718,8 @@ const homeHref = getLocalizedPath(lang, '/');
     transition: background-color 0.15s ease;
   }
   .nav-mega-item:hover { background: var(--h-blue-wash); }
-  .nav-mega-label { font: 600 15px/1.35 var(--h-sans); color: var(--h-ink); }
-  .nav-mega-desc { font: 400 13px/1.4 var(--h-sans); color: var(--h-muted); }
+  .nav-mega-label { font: 600 var(--h-t3)/1.35 var(--h-sans); color: var(--h-ink); }
+  .nav-mega-desc { font: 400 var(--h-t1)/1.4 var(--h-sans); color: var(--h-muted); }
 
   .nav-mega-promo {
     display: flex;
@@ -657,12 +732,16 @@ const homeHref = getLocalizedPath(lang, '/');
     text-decoration: none;
     transition: transform 0.35s var(--h-ease);
   }
+  .nav-mega-promo--article { padding: 0 0 18px; overflow: hidden; }
+  .nav-mega-promo--article img { width: 100%; height: 112px; margin-bottom: 16px; object-fit: cover; }
+  .nav-mega-promo--article > span { margin-inline: 18px; }
+  .nav-mega-promo--article .nav-mega-promo-cta { margin-top: auto; padding-top: 14px; }
   :global(html.dark) .nav-mega-promo { background: #18213F; }
   .nav-mega-promo:hover { transform: translateY(-2px); }
-  .nav-mega-promo-eyebrow { margin-bottom: 10px; font: 500 12px/1 var(--h-sans); color: var(--h-on-deep-muted); }
-  .nav-mega-promo-title { margin-bottom: 6px; font: 700 15px/1.35 var(--h-sans); color: var(--h-on-deep); }
-  .nav-mega-promo-desc { margin-bottom: auto; font: 400 13px/1.5 var(--h-sans); color: var(--h-on-deep-muted); }
-  .nav-mega-promo-cta { display: inline-flex; align-items: center; gap: 4px; margin-top: 16px; font: 700 13px/1 var(--h-sans); color: var(--h-on-deep); }
+  .nav-mega-promo-eyebrow { margin-bottom: 10px; font: 500 var(--h-t1)/1 var(--h-sans); color: var(--h-on-deep-muted); }
+  .nav-mega-promo-title { margin-bottom: 6px; font: 700 var(--h-t3)/1.35 var(--h-sans); color: var(--h-on-deep); }
+  .nav-mega-promo-desc { margin-bottom: auto; font: 400 var(--h-t1)/1.5 var(--h-sans); color: var(--h-on-deep-muted); }
+  .nav-mega-promo-cta { display: inline-flex; align-items: center; gap: 4px; margin-top: 16px; font: 700 var(--h-t1)/1 var(--h-sans); color: var(--h-on-deep); }
 
   .nav-mega-footer-link {
     flex-basis: 100%;
@@ -674,7 +753,7 @@ const homeHref = getLocalizedPath(lang, '/');
     padding: 0 14px;
     border-top: 1px solid var(--h-line);
     border-radius: 0 0 var(--h-r) var(--h-r);
-    font: 600 13px/1 var(--h-sans);
+    font: 600 var(--h-t1)/1 var(--h-sans);
     color: var(--h-blue-ink);
     text-decoration: none;
     transition: background-color 0.15s ease;
@@ -730,7 +809,7 @@ const homeHref = getLocalizedPath(lang, '/');
     border: 0;
     border-radius: var(--h-r-md);
     background: none;
-    font: 600 18px/1.2 var(--h-sans);
+    font: 600 var(--h-t5)/1.2 var(--h-sans);
     color: var(--h-ink);
     text-align: left;
     text-decoration: none;
@@ -758,6 +837,9 @@ const homeHref = getLocalizedPath(lang, '/');
   }
   .mobile-subnav { display: flex; flex-direction: column; gap: 1px; overflow: hidden; padding: 2px 0 8px; }
   .accordion-open .mobile-accordion-body { grid-template-rows: 1fr; }
+  /* Zugeklappt nicht per Tab erreichbar (Audit 2, Z2; WCAG 2.4.7). */
+  .mobile-subnav { visibility: hidden; transition: visibility 0.3s; }
+  .accordion-open .mobile-subnav { visibility: visible; }
   .accordion-open .accordion-chevron { transform: rotate(180deg); border-color: var(--h-blue); }
 
   .mobile-nav-sublink {
@@ -766,14 +848,14 @@ const homeHref = getLocalizedPath(lang, '/');
     min-height: 44px;
     padding: 0 12px 0 28px;
     border-radius: var(--h-r-sm);
-    font: 500 16px/1.3 var(--h-sans);
+    font: 500 var(--h-t4)/1.3 var(--h-sans);
     color: var(--h-text);
     text-decoration: none;
     transition: background-color 0.15s ease, color 0.15s ease;
   }
   .mobile-nav-sublink:hover { background: var(--h-blue-wash); color: var(--h-ink); }
   .mobile-nav-sublink--cta { font-weight: 600; color: var(--h-blue-ink); }
-  .mobile-subnav-heading { padding: 10px 12px 4px 28px; font: 600 13px/1.3 var(--h-sans); color: var(--h-muted); }
+  .mobile-subnav-heading { padding: 10px 12px 4px 28px; font: 600 var(--h-t1)/1.3 var(--h-sans); color: var(--h-muted); }
   .mobile-divider { height: 1px; margin: 4px 12px; background: var(--h-line); }
 
   /* Fuß: CTA, darunter die Zeile "Darstellung" mit der Hell|Dunkel-Pille. */
@@ -799,7 +881,7 @@ const homeHref = getLocalizedPath(lang, '/');
     gap: 12px;
     min-height: 52px;
   }
-  .mobile-theme-label { font: 500 16px/1.3 var(--h-sans); color: var(--h-text); }
+  .mobile-theme-label { font: 500 var(--h-t4)/1.3 var(--h-sans); color: var(--h-text); }
   /* Ohne JavaScript kann die Pille nichts schalten und ist unsichtbar
      (ThemeToggle.astro); dann auch keine verwaiste Beschriftung. */
   :global(html:not(.h-js)) .mobile-theme-row { display: none; }

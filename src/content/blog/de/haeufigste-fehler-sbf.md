@@ -3,7 +3,7 @@ title: "Die häufigsten Fehler bei der SBF-Prüfung – und wie du sie vermeides
 seoTitle: "Häufigste Fehler in der SBF-Prüfung"
 description: "Diese konkreten Fehler machen die meisten SBF-Kandidaten beim Bootsführerschein – in Theorie, Praxis und Vorbereitung. So vermeidest du sie."
 date: 2026-05-12
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -18,7 +18,7 @@ howTo:
     - name: "Rechtzeitig buchen"
       text: "Buche den Termin, sobald du etwa 60–70 % des Stoffs beherrschst – das motiviert und gibt dir eine feste Deadline."
     - name: "Fristen beachten"
-      text: "Beachte, dass die Anmeldung je nach Prüfungsausschuss oft ein bis zwei Wochen vorher mit Prüfungsgebühr eingehen muss."
+      text: "Beachte, dass der vollständige Antrag spätestens eine Woche vor dem Prüfungstermin beim Prüfungsausschuss sein muss."
 faq:
   - question: "Was ist der häufigste Fehler in der SBF-Theorieprüfung?"
     answer: "Lichterführung und Schallzeichen nur oberflächlich zu lernen ist die häufigste Fehlerquelle. Viele Details wirken ähnlich, haben aber unterschiedliche Bedeutungen, deshalb hilft nur das Verständnis der Logik dahinter statt reines Auswendiglernen."
@@ -27,7 +27,7 @@ faq:
   - question: "Wie läuft die SBF-Prüfung ab?"
     answer: "Sie besteht aus drei Teilen: einer schriftlichen Theorieprüfung mit 30 Multiple-Choice-Fragen in 45 Minuten ohne Hilfsmittel, einer Knotenprüfung sowie einer praktischen Prüfung mit Manövern wie Anlegen, Ablegen und Boje-über-Bord."
   - question: "Ab welcher Motorleistung braucht man einen Sportbootführerschein?"
-    answer: "Ab einer Motorleistung von 11,03 kW, umgerechnet 15 PS, bei Verbrennungsmotoren beziehungsweise 7,5 kW bei Elektromotoren ist ein Führerschein Pflicht. Wer mit einem stärkeren Boot ohne Schein fährt, riskiert Bußgeld und Versicherungsprobleme."
+    answer: "Bei mehr als 11,03 kW Motorleistung, umgerechnet 15 PS, bei Verbrennungsmotoren beziehungsweise 7,5 kW bei Elektromotoren ist ein Führerschein Pflicht. Wer mit einem stärkeren Boot ohne Schein fährt, riskiert Bußgeld und Versicherungsprobleme."
 ---
 
 Jedes Jahr fallen viele SBF-Kandidaten bei der [SBF-Prüfung](/sbf-pruefung-ablauf/) durch – obwohl sie sich vorbereitet haben. Meistens stecken dieselben Fehler dahinter. Hier sind die häufigsten davon, konkret und mit Lösungen.
@@ -48,19 +48,19 @@ Wenn du auf kreuzendem Kurs auf ein anderes Boot blickst und **rotes Licht siehs
 - Ein kurzer Ton (·): "Ich weiche nach **Steuerbord** aus"
 - Zwei kurze Töne (··): "Ich weiche nach **Backbord** aus"
 - Drei kurze Töne (···): "Meine Maschine läuft rückwärts"
-- Fünf kurze Töne (·····): Warnsignal bei Gefahr
+- Fünf kurze Töne (·····): auf See Warnsignal („Ich verstehe deine Absicht nicht“), auf Binnenschifffahrtsstraßen „Man kann mich nicht überholen“
 
-**Lösung:** Lerne diese Regeln nicht auswendig, sondern verstehe die Logik dahinter. Übe mit Bildern und Diagrammen. Die Boatpass-App zeigt Schwachstellen automatisch öfter – Lichterführung sollte in deiner persönlichen Fehlerstatistik auf unter 20% Fehlerquote kommen. Gezielt trainieren kannst du das mit den [Prüfungsfragen zu Lichtern und Sichtzeichen im SBF Binnen](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/).
+**Lösung:** Lerne diese Regeln nicht auswendig, sondern verstehe die Logik dahinter. Übe mit Bildern und Diagrammen. Die BoatPass-App zeigt Schwachstellen automatisch öfter – Lichterführung sollte in deiner persönlichen Fehlerstatistik auf unter 20% Fehlerquote kommen. Gezielt trainieren kannst du das mit den [Prüfungsfragen zu Lichtern und Sichtzeichen im SBF Binnen](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/).
 
 ## Fehler 2: Auswendiglernen statt Verstehen
 
 Die Prüfungsfragen können leicht anders formuliert sein als beim Lernen – wer nur auswendig lernt, stolpert bei der kleinsten Variante. Das gilt besonders für **Ausweich- und Vorfahrtsregeln**:
 
-- Ein Segelboot hat **nicht** immer Vorfahrt vor einem Motorboot. Ein Segelboot, das seine Maschine eingeschaltet hat, gilt als Motorboot.
+- Ein Segelboot hat **nicht** immer Vorfahrt vor einem Motorboot. Ein Segelboot, das seine Maschine eingeschaltet hat, gilt als Motorboot. Und auf Binnenschifffahrtsstraßen muss jedes Kleinfahrzeug, auch unter Segel, den größeren Schiffen Raum lassen.
 - Auf engen Fahrwassern gelten besondere Regeln – tiefgehende Fahrzeuge haben unter Umständen Vorrang.
 - Berufsschifffahrt hat auf Bundeswasserstraßen grundsätzlich Vorrang vor Sportbooten.
 
-**Lösung:** Lies bei jeder falsch beantworteten Frage die Erklärung durch. In der Boatpass-App ist jede Frage mit einer Erklärung versehen, die den Hintergrund erklärt – nicht nur die richtige Antwort zeigt.
+**Lösung:** Lies bei jeder falsch beantworteten Frage die Erklärung durch. In der BoatPass-App ist jede Frage mit einer Erklärung versehen, die den Hintergrund erklärt – nicht nur die richtige Antwort zeigt.
 
 ## Fehler 3: Knoten vernachlässigen – der häufigste Fehler in der Praxis
 
@@ -91,7 +91,7 @@ Prüfungstermine beim DMYV und bei anerkannten Prüfungsausschüssen sind oft **
 **Lösung:**
 1. Geh auf die Website des DMYV-Prüfungsausschusses in deiner Region
 2. Buche den Termin, sobald du etwa **60–70 %** des Stoffs beherrschst – der Termin motiviert und gibt dir eine konkrete Deadline
-3. Beachte: Die Anmeldung muss je nach Prüfungsausschuss oft **ein bis zwei Wochen vorher** mit Prüfungsgebühr eingehen
+3. Beachte: Der vollständige Antrag muss spätestens **eine Woche vor dem Prüfungstermin** beim Prüfungsausschuss sein
 
 Prüfe vor der Anmeldung außerdem, ob du alle [Voraussetzungen für den Sportbootführerschein](/blog/sportbootfuehrerschein-voraussetzungen/) erfüllst – vom Mindestalter bis zum ärztlichen Zeugnis.
 

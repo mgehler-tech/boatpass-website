@@ -1,0 +1,72 @@
+---
+// „Auf dieser Seite" in der rechten Spalte langer Inhaltsseiten (ab 1024 px).
+// Die Liste entsteht im Browser aus den H2 der Lesespalte; ohne JavaScript
+// bleibt die Spalte leer. Markiert wird der Abschnitt an der Lese-Linie.
+interface Props { lang: 'de' | 'en' }
+const { lang } = Astro.props;
+---
+
+<nav class="pg-toc" data-pg-toc aria-label={lang === 'de' ? 'Auf dieser Seite' : 'On this page'} hidden>
+  <p class="pg-toc-title" aria-hidden="true">{lang === 'de' ? 'Auf dieser Seite' : 'On this page'}</p>
+  <ol></ol>
+</nav>
+
+<style is:global>
+  .pg-toc { display: none; }
+  .pg-toc-title { margin: 0 0 8px; padding: 0 12px; font: 650 var(--h-t3)/1.4 var(--h-sans); color: var(--h-ink); }
+  .pg-toc ol { margin: 0; padding: 0; list-style: none; }
+  .pg-toc a { display: block; padding: 7px 12px; border-radius: var(--h-r-sm); font-size: var(--h-t2); line-height: 1.4; color: var(--h-muted); text-decoration: none; }
+  .pg-toc a:hover { background: var(--h-blue-wash); color: var(--h-ink); }
+  .pg-toc a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -2px; }
+  .pg-toc a[aria-current] { background: var(--h-blue-wash); font-weight: 650; color: var(--h-blue-ink); }
+  .pg-main h2[id] { scroll-margin-top: 96px; }
+  @media (min-width: 1024px) {
+    .pg-toc:not([hidden]) { display: block; }
+  }
+  /* Unter 1024 px steht dort nichts: keine leere Rasterzeile vor dem Text. */
+  @media (max-width: 1023.98px) {
+    .pg-aside:has(> .pg-toc:only-child) { display: none; }
+    .pg-layout--read:has(> .pg-aside > .pg-toc:only-child) { grid-template-areas: 'main'; }
+  }
+</style>
+
+<script>
+  const nav = document.querySelector<HTMLElement>('[data-pg-toc]');
+  const list = nav?.querySelector('ol');
+  const heads = [...document.querySelectorAll<HTMLElement>('.pg-main h2')].filter((h) => !h.closest('.pg-cta, .pg-section--related, .pg-banner, [hidden]'));
+  if (nav && list && heads.length >= 4) {
+    const slug = (s: string) => s.toLowerCase().replace(/­/g, '').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+    const links = heads.map((h) => {
+      const own = h.closest<HTMLElement>('section[id]');
+      const target = h.id ? h : own && own.querySelector('h2') === h ? own : h;
+      if (!target.id) {
+        let id = slug(h.textContent ?? '');
+        while (!id || document.getElementById(id)) id += '-2';
+        target.id = id;
+      }
+      const a = document.createElement('a');
+      a.href = `#${target.id}`;
+      a.textContent = (h.textContent ?? '').replace(/­/g, '').trim();
+      const li = document.createElement('li');
+      li.append(a);
+      list.append(li);
+      return a;
+    });
+    nav.hidden = false;
+    const main = document.querySelector('.pg-main');
+    let queued = false;
+    const update = () => {
+      queued = false;
+      let active = -1;
+      heads.forEach((h, i) => { if (h.getBoundingClientRect().top <= 140) active = i; });
+      const last = heads[heads.length - 1];
+      if (active >= 0 && main && main.getBoundingClientRect().bottom <= innerHeight && last.getBoundingClientRect().top < innerHeight * 0.6) active = heads.length - 1;
+      links.forEach((a, i) => (i === active ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+    };
+    const queue = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+    addEventListener('scroll', queue, { passive: true });
+    addEventListener('scrollend', update);
+    addEventListener('resize', queue, { passive: true });
+    update();
+  }
+</script>

@@ -3,7 +3,7 @@ title: "Calculating Tides with the Rule of Twelfths – Simply Explained"
 seoTitle: "Tides: The Rule of Twelfths Explained"
 description: "Rule of twelfths explained: estimate tidal range, high and low water and depth under the keel – with worked examples. Learn to calculate tides now."
 date: 2026-06-02
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 8
 lang: en
@@ -15,7 +15,7 @@ faq:
   - question: "How do you calculate water level with the rule of twelfths?"
     answer: "First divide the tidal range, the difference between high and low water height, by twelve. Then multiply that value by the matching share from the 1 – 2 – 3 – 3 – 2 – 1 sequence for each hour and add it to the low water height, or subtract it while the water is falling."
   - question: "How do you calculate the water under the keel?"
-    answer: "Water depth equals the charted depth relative to chart datum plus the current tidal height, minus the boat's draft. Always build in a safety margin, since wind and air pressure can make the real water level deviate from the forecast."
+    answer: "Water depth equals the charted depth relative to chart datum plus the current tidal height. Subtract the boat's draft and you get the water under the keel. Always build in a safety margin, since wind and air pressure can make the real water level deviate from the forecast."
   - question: "How accurate is the rule of twelfths?"
     answer: "It is an approximation that assumes a smooth, sine-like tidal curve and usually deviates by less than 2.5% of the tidal range. That accuracy is sufficient for passage planning, but the rule reaches its limits in areas with irregular tidal patterns like double high waters."
 howTo:
@@ -45,7 +45,7 @@ Before we start calculating, let's clarify the key terms:
 - **Tidal range:** the height difference between high and low water (tidal range = HW height − LW height).
 - **Chart datum (CD):** the reference level the depth figures on the nautical chart relate to. The tidal height is added to it to get the actual water depth.
 
-On most German coasts there are two high waters and two low waters per day. There are roughly **six hours** between one high water and the following low water. You can revise these terms with the [SBF Coastal exam questions on charts, navigation and tides](/en/sbf-coastal-exam-questions/charts-navigation-tides/).
+On Germany's North Sea coast there are generally two high waters and two low waters per day. In the Baltic Sea the tidal range is so small that tides play practically no role. There are roughly **six hours** between one high water and the following low water. You can revise these terms with the [SBF Coastal exam questions on charts, navigation and tides](/en/sbf-coastal-exam-questions/charts-navigation-tides/).
 
 ## The rule of twelfths
 
@@ -89,7 +89,9 @@ So at 11:00 the water stands about **2.5 m** above chart datum.
 
 In practice what counts is the actual water depth at a given spot. It's the **charted depth** (relative to chart datum) plus the **current tidal height**. Subtract your boat's **draft** from that, and you get the water under the keel:
 
-> Water depth = charted depth + tidal height − draft
+> Water depth = charted depth + tidal height
+>
+> Water under the keel = water depth − draft
 
 Always build in a **safety margin** – wind and air pressure can make the real water level deviate from the forecast.
 
@@ -111,7 +113,7 @@ On the Baltic Sea the tidal range is usually so small that wind and air pressure
 
 ## What comes next?
 
-Basic terms such as tide, tidal range, high and low water are already tested in the theory exam for the [SBF Coastal](/en/sbf-coastal/), but tidal calculations like the rule of twelfths are not required there. Tidal science is covered in more depth in advanced sea qualifications such as the [SKS](/en/blog/sks-coastal-skippers-license/). So the topic is worthwhile for passages in tidal waters, even with the SBF Coastal in your pocket. The article on [using currents and tides for trip planning](/en/blog/using-currents-and-tides-for-trip-planning/) shows how to apply it in practice. For the SBF Coastal exam material, such as the [navigation tasks](/en/blog/sbf-coastal-navigation-tasks-explained/), practice in the Boatpass app with the official ELWIS question catalog. Which tide questions the exam actually asks, and why the navigation task needs no tide calculation, is explained on the page [SBF Coastal navigation tasks](/en/sbf-coastal-navigation-tasks/#tides).
+Basic terms such as tide, tidal range, high and low water are already tested in the theory exam for the [SBF Coastal](/en/sbf-coastal/), but tidal calculations like the rule of twelfths are not required there. Tidal science is covered in more depth in advanced sea qualifications such as the [SKS](/en/blog/sks-coastal-skippers-license/). So the topic is worthwhile for passages in tidal waters, even with the SBF Coastal in your pocket. The article on [using currents and tides for trip planning](/en/blog/using-currents-and-tides-for-trip-planning/) shows how to apply it in practice. For the SBF Coastal exam material, such as the [navigation tasks](/en/blog/sbf-coastal-navigation-tasks-explained/), practice in the BoatPass app with the official ELWIS question catalogue. Which tide questions the exam actually asks, and why the navigation task needs no tide calculation, is explained on the page [SBF Coastal navigation tasks](/en/sbf-coastal-navigation-tasks/#tides).
 
 ## Conclusion
 
@@ -120,6 +122,6 @@ The rule of twelfths makes tidal calculation surprisingly simple: divide the tid
 ## Sources
 
 - [BSH – The tides](https://www.bsh.de/DE/THEMEN/Wasserstand_und_Gezeiten/Gezeiten/gezeiten_node.html) – high and low water, tidal range, chart datum, tide tables and tidal calendar, and weather-related deviations (German Federal Maritime and Hydrographic Agency)
-- [ELWIS – SBF See question catalog, specific questions](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – basic tidal terms in the SBF Coastal exam (questions 249 to 255)
+- [ELWIS – SBF See question catalogue, specific questions](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – basic tidal terms in the SBF Coastal exam (questions 249 to 255)
 - [German Recreational Boat Licence Regulation (SpFV), Annex 3](https://www.gesetze-im-internet.de/spfv/anlage_3.html) – tides as part of the SBF Coastal syllabus (no. 2.3.1)
 - [DWD – Tides on the North Sea and Baltic](https://www.dwd.de/DE/wetter/thema_des_tages/2026/3/15.html) – only weak tides on the Baltic, where wind mainly drives the water level (German Weather Service)

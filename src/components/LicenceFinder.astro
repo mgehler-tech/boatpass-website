@@ -1,0 +1,376 @@
+---
+// Schein-Finder für /tools/welcher-bootsfuehrerschein/ und /en/tools/which-boating-license/.
+// Drei Fragen, dann die Empfehlung. Jeder Schritt steht in der Adresse
+// (?revier=…&motor=…&funk=…): Zurück geht eine Frage zurück, Neuladen und
+// geteilte Links zeigen dasselbe Ergebnis. Der Slot trägt die Begleitspalte.
+import { PLAY_STORE_URL, PRICES, appStoreUrl, bundleSaving, formatPrice, smartAppPath, storePrice, type Platform } from '../data/stores';
+
+interface Props { lang: 'de' | 'en' }
+const { lang } = Astro.props;
+const de = lang === 'de';
+
+const priceSet = (platform: Platform) => {
+  const radio = { ubi: PRICES.ubi[platform] ?? 0, src: PRICES.src[platform] ?? 0, lrc: PRICES.lrc[platform] ?? 0 };
+  return {
+    binnen: storePrice('sbfBinnen', platform, lang),
+    see: storePrice('sbfSee', platform, lang),
+    ubi: storePrice('ubi', platform, lang),
+    src: storePrice('src', platform, lang),
+    lrc: storePrice('lrc', platform, lang),
+    bundle: storePrice('bundleSbf', platform, lang),
+    bundleSave: formatPrice(bundleSaving('bundleSbf', ['sbfBinnen', 'sbfSee'], platform), lang),
+    radioBundle: storePrice('bundleFunk', platform, lang),
+    ubiSrc: formatPrice(radio.ubi + radio.src, lang),
+    ubiLrc: formatPrice(radio.ubi + radio.lrc, lang),
+  };
+};
+
+const config = {
+  prices: { android: priceSet('android'), ios: priceSet('ios') },
+  playUrl: PLAY_STORE_URL,
+  iosUrl: appStoreUrl(lang),
+  chooser: smartAppPath(lang),
+  steps: de
+    ? {
+        revier: { q: 'Wo möchtest du fahren?', o: [['binnen', 'Binnengewässer', 'Flüsse, Kanäle & Seen'], ['see', 'Küste (Nord- & Ostsee)', 'Seeschifffahrtsstraßen'], ['beides', 'Beides', 'Binnen und Küste'], ['bodensee', 'Bodensee', 'eigene Regelung']] },
+        motor: { q: 'Wie ist dein Boot motorisiert?', o: [['unter', 'Verbrenner bis 15 PS', 'höchstens 11,03 kW'], ['ueber', 'Verbrenner über 15 PS', 'mehr als 11,03 kW'], ['unter', 'Elektro bis 7,5 kW', 'rund 10 PS'], ['ueber', 'Elektro über 7,5 kW', 'mehr als 7,5 kW'], ['segel', 'Segelboot ohne (Hilfs-)Motor', '']] },
+        funk: { q: 'Willst du eine UKW-Sprechfunkanlage bedienen?', no: ['nein', 'Nein', 'kein Funk an Bord'], sea: [['kueste', 'Ja, küstennah', 'bis ~35 sm (Seegebiet A1)'], ['weltweit', 'Ja, auch weltweit / Hochsee', 'Grenz-/Kurzwelle & Satellit']], inland: [['ja', 'Ja', 'Funkanlage / DSC an Bord']] },
+      }
+    : {
+        revier: { q: 'Where do you want to sail?', o: [['binnen', 'Inland waters', 'rivers, canals & lakes'], ['see', 'Coast (North & Baltic Sea)', 'maritime waterways'], ['beides', 'Both', 'inland and coast'], ['bodensee', 'Lake Constance', 'its own regulation']] },
+        motor: { q: 'How is your boat powered?', o: [['unter', 'Combustion up to 15 hp', 'no more than 11.03 kW'], ['ueber', 'Combustion over 15 hp', 'more than 11.03 kW'], ['unter', 'Electric up to 7.5 kW', 'around 10 hp'], ['ueber', 'Electric over 7.5 kW', 'more than 7.5 kW'], ['segel', 'Sailing boat without (auxiliary) engine', '']] },
+        funk: { q: 'Do you want to operate a VHF voice radio?', no: ['nein', 'No', 'no radio on board'], sea: [['kueste', 'Yes, coastal', 'up to ~35 nm (sea area A1)'], ['weltweit', 'Yes, also worldwide / offshore', 'MF/HF & satellite']], inland: [['ja', 'Yes', 'radio / DSC on board']] },
+      },
+  recs: de
+    ? {
+        binnen: { cat: 'Sportbootführerschein', name: 'SBF Binnen', href: '/sbf-binnen/', sub: 'Pflicht für Motorboote über 15 PS auf Binnengewässern.' },
+        see: { cat: 'Sportbootführerschein', name: 'SBF See', href: '/sbf-see/', sub: 'Pflicht für Motorboote über 15 PS an der Küste – mit Navigationsaufgabe.' },
+        ubi: { cat: 'Funkzeugnis', name: 'UBI', href: '/ubi/', sub: 'UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk.' },
+        src: { cat: 'Funkzeugnis', name: 'SRC', href: '/src/', sub: 'UKW-Seefunkzeugnis mit DSC für den Küstenbereich.' },
+        lrc: { cat: 'Funkzeugnis', name: 'LRC', href: '/lrc/', sub: 'Allgemeines Funkbetriebszeugnis für den weltweiten Seefunk.' },
+        bodensee: { cat: 'Sportbootführerschein', name: 'Bodenseeschifferpatent', href: '/blog/bodensee-schifferpatent/', tag: 'Bald in BoatPass', sub: 'Pflichtschein für den Bodensee (Motor über 4,4 kW / Segel über 12 m²). BoatPass-Modul in Vorbereitung.' },
+        none: { cat: 'Sportbootführerschein', name: 'Kein Pflicht-Führerschein', href: '/blog/boot-fahren-ohne-fuehrerschein-15-ps/', tag: 'Kein Kauf nötig', sub: 'Unterhalb der Führerscheingrenze (15 PS bei Verbrenner, 7,5 kW bei Elektro) ist kein SBF vorgeschrieben. Ausnahmen gelten auf dem Bodensee, auf der Spree in Berlin-Mitte und für Segler auf bestimmten Berliner Gewässern; zum Mieten kann ein Charterschein nötig sein.' },
+      }
+    : {
+        binnen: { cat: 'Boating licence', name: 'SBF Inland', href: '/en/sbf-inland/', sub: 'Mandatory for motorboats over 15 hp on inland waters.' },
+        see: { cat: 'Boating licence', name: 'SBF Coastal', href: '/en/sbf-coastal/', sub: 'Mandatory for motorboats over 15 hp on the coast – with a navigation task.' },
+        ubi: { cat: 'Radio certificate', name: 'UBI', href: '/en/ubi/', sub: 'VHF voice radio certificate for inland shipping radio.' },
+        src: { cat: 'Radio certificate', name: 'SRC', href: '/en/src/', sub: 'VHF marine radio certificate with DSC for coastal areas.' },
+        lrc: { cat: 'Radio certificate', name: 'LRC', href: '/en/lrc/', sub: 'General operator certificate for worldwide marine radio.' },
+        bodensee: { cat: 'Boating licence', name: 'Bodenseeschifferpatent', href: '/en/blog/lake-constance-boat-license/', tag: 'Coming to BoatPass', sub: 'Mandatory licence for Lake Constance (engine above 4.4 kW / sail above 12 m²). BoatPass module in preparation.' },
+        none: { cat: 'Boating licence', name: 'No mandatory licence', href: '/en/blog/boating-without-license-15-hp/', tag: 'No purchase needed', sub: 'Below the licence threshold (15 hp for combustion, 7.5 kW for electric) no SBF is required. Exceptions apply on Lake Constance, on the Spree in central Berlin and for sailors on certain Berlin waters; a charter certificate may be needed for rentals.' },
+      },
+  t: de
+    ? {
+        progress: 'Frage {n} von {total}', back: 'Zurück', eyebrow: 'Deine Empfehlung', priceNote: 'einmalig in BoatPass', more: 'Mehr erfahren',
+        bundle: 'Spar-Tipp: Beide zusammen im <strong>Paket Binnen + See für {p}</strong>, {s} weniger als einzeln.',
+        radio: 'Spar-Tipp: Das <strong>Funk-Paket mit UBI, SRC und LRC kostet {p}</strong>. Deine beiden Zeugnisse einzeln: {s}.',
+        start: 'Kostenlos starten', startNone: 'Was ohne Führerschein gilt', startLake: 'Das Bodenseeschifferpatent erklärt', restart: 'Nochmal starten',
+        note: 'Preise gelten für den Vollzugang im jeweiligen BoatPass-Lernkatalog (Einmalkauf, kein Abo). Amtliche Prüfungs- und Verwaltungsgebühren sind nicht enthalten.',
+      }
+    : {
+        progress: 'Question {n} of {total}', back: 'Back', eyebrow: 'Your recommendation', priceNote: 'one-time in BoatPass', more: 'Learn more',
+        bundle: 'Tip: get both in the <strong>Inland + Coastal bundle for {p}</strong>, {s} less than buying separately.',
+        radio: 'Tip: the <strong>radio bundle with UBI, SRC and LRC costs {p}</strong>. Your two certificates bought separately: {s}.',
+        start: 'Start for free', startNone: 'What applies without a licence', startLake: 'The Lake Constance licence explained', restart: 'Start over',
+        note: 'Prices are for full access to the respective BoatPass learning catalogue (one-time purchase, no subscription). Official exam and administrative fees are not included.',
+      },
+};
+---
+
+<div class="cfg-stage">
+  <div id="cfg" class="cfg-card" data-finder={JSON.stringify(config)}>
+    <div class="cfg-head">
+      <p id="cfg-progress" class="cfg-progress h-num"></p>
+      <div id="cfg-progress-bar" class="cfg-progress-bar" aria-hidden="true"><span></span></div>
+    </div>
+    <div id="cfg-question" class="cfg-question" tabindex="-1" aria-live="polite"></div>
+    <div id="cfg-options" class="cfg-options" role="group" aria-labelledby="cfg-question"></div>
+    <div id="cfg-back" class="cfg-back">
+      <button type="button" id="cfg-back-btn" class="cfg-back-btn">
+        <span class="cfg-back-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8.25 4.5 7.5 7.5-7.5 7.5" /></svg></span>{config.t.back}
+      </button>
+    </div>
+    <noscript>
+      <p class="pg-p">{de ? 'Der Finder braucht JavaScript. Dieselben Antworten stehen in der ' : 'The finder needs JavaScript. The same answers are in the '}<a class="pg-inline-link" href="#entscheidungshilfe">{de ? 'Entscheidungshilfe weiter unten' : 'decision table further down'}</a>.</p>
+    </noscript>
+  </div>
+  <div id="cfg-result" hidden tabindex="-1"></div>
+  <slot />
+</div>
+
+<script>
+  type Rec = { cat: string; name: string; href: string; sub: string; tag?: string };
+  type Opt = [string, string, string];
+  const cfg = document.getElementById('cfg')!;
+  const D = JSON.parse(cfg.dataset.finder!);
+  const R = D.recs as Record<string, Rec>;
+  const t = D.t as Record<string, string>;
+  const platform = document.documentElement.getAttribute('data-platform');
+  const P = D.prices[platform === 'ios' ? 'ios' : 'android'] as Record<string, string>;
+  const storeUrl = platform === 'ios' ? D.iosUrl : platform === 'android' ? D.playUrl : D.chooser;
+  const storeTarget = platform === 'desktop' ? '' : ' target="_blank" rel="noopener noreferrer"';
+  const CHEV = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8.25 4.5 7.5 7.5-7.5 7.5"/></svg>';
+  const CHEV_BTN = CHEV.replace('<svg ', '<svg class="h-btn-arrow" ');
+  const BULB = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 18v-5.25m0 0a6.01 6.01 0 0 0 1.5-.189m-1.5.189a6.01 6.01 0 0 1-1.5-.189m3.75 7.478a12.06 12.06 0 0 1-4.5 0m3.75 2.383a14.406 14.406 0 0 1-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 1 0-7.517 0c.85.493 1.509 1.333 1.509 2.316V18"/></svg>';
+  const $ = (id: string) => document.getElementById(id)!;
+  const elProgress = $('cfg-progress'), elBar = document.querySelector<HTMLElement>('#cfg-progress-bar > span')!;
+  const elQuestion = $('cfg-question'), elOptions = $('cfg-options'), elBack = $('cfg-back'), elResult = $('cfg-result');
+
+  const KEYS = ['revier', 'motor', 'funk'] as const;
+  type Key = (typeof KEYS)[number];
+  let answers: Partial<Record<Key, string>> = {};
+
+  const optionsFor = (key: Key): Opt[] =>
+    key !== 'funk' ? D.steps[key].o : [D.steps.funk.no, ...(answers.revier === 'see' || answers.revier === 'beides' ? D.steps.funk.sea : D.steps.funk.inland)];
+  const nextKey = () => KEYS.find((k) => !answers[k]);
+
+  // Adresse lesen: nur bekannte Werte in der richtigen Reihenfolge gelten.
+  const fromUrl = () => {
+    const q = new URLSearchParams(location.search);
+    answers = {};
+    for (const k of KEYS) {
+      const v = q.get(k);
+      if (!v || !optionsFor(k).some((o) => o[0] === v)) break;
+      answers[k] = v;
+    }
+  };
+  const toUrl = () => {
+    const u = new URL(location.href);
+    for (const k of KEYS) answers[k] ? u.searchParams.set(k, answers[k]!) : u.searchParams.delete(k);
+    return u;
+  };
+
+  // Der Fokus geht auf die Frage, weil die alte Antwort aus dem Dokument
+  // verschwindet; sonst fiele er auf <body> (WCAG 2.4.3, 4.1.3).
+  function renderStep(key: Key, focus: boolean) {
+    elResult.hidden = true;
+    cfg.hidden = false;
+    const i = KEYS.indexOf(key);
+    elProgress.textContent = t.progress.replace('{n}', String(i + 1)).replace('{total}', String(KEYS.length));
+    elBar.style.width = `${Math.round(((i + 1) / KEYS.length) * 100)}%`;
+    elQuestion.textContent = D.steps[key].q;
+    elOptions.replaceChildren(...optionsFor(key).map(([v, label, sub]) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'cfg-opt';
+      btn.innerHTML = `<span class="cfg-opt-text"><span class="cfg-opt-label">${label}</span>${sub ? `<span class="cfg-opt-sub">${sub}</span>` : ''}</span><span class="cfg-opt-arrow" aria-hidden="true">${CHEV}</span>`;
+      btn.addEventListener('click', () => {
+        answers[key] = v;
+        history.pushState(null, '', toUrl());
+        show(true);
+        if (!nextKey()) window.plausible?.('finder_result', { props: { result: compute().join('+') } });
+      });
+      return btn;
+    }));
+    elBack.style.display = i > 0 ? 'block' : 'none';
+    if (focus) elQuestion.focus({ preventScroll: true });
+  }
+
+  function compute(): string[] {
+    const a = answers;
+    const out: string[] = [];
+    if (a.revier === 'bodensee') out.push('bodensee');
+    else if (a.motor === 'ueber') out.push(...(a.revier === 'beides' ? ['binnen', 'see'] : [a.revier!]));
+    else out.push('none');
+    if (a.funk && a.funk !== 'nein') {
+      const sea = a.funk === 'weltweit' ? 'lrc' : 'src';
+      if (a.revier === 'see') out.push(sea);
+      else out.push('ubi', ...(a.revier === 'beides' ? [sea] : []));
+    }
+    return out;
+  }
+
+  function renderResult(focus: boolean) {
+    const keys = compute();
+    cfg.hidden = true;
+    const card = (k: string) => {
+      const r = R[k];
+      const aside = P[k] ? `<div class="res-aside res-price"><div class="res-price-num">${P[k]}</div><div class="res-price-note">${t.priceNote}</div></div>` : '';
+      return `<a href="${r.href}" class="res-card"><div class="res-head"><div class="res-main">${r.tag ? `<span class="res-tag">${r.tag}</span>` : ''}<div class="res-cat">${r.cat}</div><div class="res-name">${r.name}</div></div>${aside}</div><div class="res-sub">${r.sub}</div>${k === 'none' ? '' : `<span class="res-learn">${t.more}${CHEV}</span>`}</a>`;
+    };
+    const tip = (text: string, p: string, s: string) => `<div class="res-bundle"><span class="res-bundle-icon" aria-hidden="true">${BULB}</span><span>${text.replace('{p}', p).replace('{s}', s)}</span></div>`;
+    let html = `<p class="cfg-progress">${t.eyebrow}</p><div class="res-list">${keys.map(card).join('')}</div>`;
+    if (keys.includes('binnen') && keys.includes('see')) html += tip(t.bundle, P.bundle, P.bundleSave);
+    if (keys.includes('ubi') && (keys.includes('src') || keys.includes('lrc'))) html += tip(t.radio, P.radioBundle, keys.includes('src') ? P.ubiSrc : P.ubiLrc);
+    const paid = keys.some((k) => P[k]);
+    const cta = paid
+      ? `<a href="${storeUrl}"${storeTarget} class="h-btn h-btn--sm" data-cta-position="finder-result">${t.start}${CHEV_BTN}</a>`
+      : `<a href="${R[keys[0]].href}" class="h-btn h-btn--sm">${keys[0] === 'bodensee' ? t.startLake : t.startNone}${CHEV_BTN}</a>`;
+    html += `<div class="res-actions">${cta}<button type="button" id="cfg-restart" class="cfg-restart-btn">${t.restart}</button></div>`;
+    if (paid) html += `<p class="res-note">${t.note}</p>`;
+    elResult.innerHTML = html;
+    elResult.hidden = false;
+    $('cfg-restart').addEventListener('click', () => { answers = {}; history.pushState(null, '', toUrl()); show(true); });
+    if (!focus) return;
+    elResult.focus({ preventScroll: true });
+    elResult.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  }
+
+  function show(focus: boolean) {
+    const key = nextKey();
+    if (key) renderStep(key, focus);
+    else renderResult(focus);
+  }
+
+  $('cfg-back-btn').addEventListener('click', () => {
+    const last = [...KEYS].reverse().find((k) => answers[k]);
+    if (last) delete answers[last];
+    history.pushState(null, '', toUrl());
+    show(true);
+  });
+  window.addEventListener('popstate', () => { fromUrl(); show(true); });
+  fromUrl();
+  show(false);
+</script>
+
+<style is:global>
+  .cfg-card {
+    background:var(--h-card); border:1px solid var(--h-line); border-radius: var(--h-r-lg);
+    padding:32px 28px; box-shadow:0 18px 48px rgba(26,31,54,0.08);
+  }
+  @media (min-width:560px) { .cfg-card { padding:36px 36px; } }
+
+  .cfg-head { margin-bottom:22px; }
+  .cfg-card[hidden], #cfg-result[hidden] { display:none; }
+  .cfg-progress { margin:0 0 10px; font:500 var(--h-t2)/1.4 var(--h-sans); color:var(--h-muted); }
+  .cfg-progress-bar {
+    height:6px; border-radius: var(--h-r-pill); background:rgba(51,102,255,0.12); overflow:hidden;
+  }
+  .cfg-progress-bar > span {
+    display:block; height:100%; width:0%; border-radius: var(--h-r-pill);
+    background:var(--h-blue);
+    transition:width .35s cubic-bezier(.4,0,.2,1);
+  }
+  .cfg-question {
+    font:700 clamp(var(--h-t6),3.2vw,var(--h-t7))/1.15 var(--h-display); font-stretch:84%; word-spacing:var(--h-ws);
+    letter-spacing:-.01em; color:var(--h-ink); margin-bottom:22px;
+  }
+
+  .cfg-options { display:flex; flex-direction:column; gap:12px; }
+  .cfg-opt {
+    display:flex; align-items:center; gap:16px; text-align:left; width:100%;
+    background:var(--h-card); border:1px solid var(--h-line-field); border-radius: var(--h-r);
+    padding:18px 18px 18px 20px; cursor:pointer; position:relative;
+    transition:border-color .18s ease, background .18s ease, box-shadow .18s ease, transform .12s ease;
+    animation:cfgIn .3s ease both;
+  }
+  .cfg-opt:hover {
+    border-color:var(--h-blue-ink); background:rgba(51,102,255,0.035);
+    box-shadow:0 10px 26px rgba(51,102,255,0.14); transform:translateY(-2px);
+  }
+  .cfg-opt:active { transform:translateY(0) scale(0.995); }
+  .cfg-opt-text { min-width:0; display:flex; flex-direction:column; }
+  .cfg-opt:focus-visible, .cfg-question:focus-visible, #cfg-result:focus-visible, .cfg-restart-btn:focus-visible, .cfg-back-btn:focus-visible, .res-card:focus-visible { outline:3px solid var(--h-blue); outline-offset:3px; }
+  .cfg-question:focus:not(:focus-visible), #cfg-result:focus:not(:focus-visible) { outline:none; }
+  .cfg-opt-label { font-weight:650; color:var(--h-ink); font-size: var(--h-t4); line-height:1.3; }
+  .cfg-opt-sub { font-size: var(--h-t2); color:var(--h-muted); margin-top:3px; line-height:1.4; }
+  .cfg-opt-arrow {
+    margin-left:auto; flex:0 0 auto; display:inline-flex; align-items:center;
+    justify-content:center; width:34px; height:34px; border-radius: 50%;
+    background:rgba(51,102,255,0.10); color:var(--h-blue-ink); font-weight:800; font-size: var(--h-t5);
+    transition:background .18s ease, color .18s ease, transform .18s ease;
+  }
+  .cfg-opt:hover .cfg-opt-arrow {
+    background:var(--h-blue); color:#fff; transform:translateX(3px);
+  }
+
+  @keyframes cfgIn { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+  @media (prefers-reduced-motion: reduce) { .cfg-opt { animation:none; } }
+
+  .cfg-back { margin-top:22px; display:none; }
+  .cfg-back-btn {
+    display:inline-flex; align-items:center; gap:7px; background:none; border:none;
+    color:var(--h-muted); font-size: var(--h-t2); font-weight:600; cursor:pointer; min-height:44px; padding:6px 2px;
+    transition:color .15s ease;
+  }
+  .cfg-back-btn:hover { color:var(--h-blue-ink); }
+  .cfg-back-btn:hover .cfg-back-arrow { transform:translateX(-3px); }
+  .cfg-back-arrow { display:inline-block; transition:transform .15s ease; }
+
+  .res-card {
+    display:block; background:var(--h-card); border:1px solid var(--h-line);
+    border-radius: var(--h-r); padding:20px 22px; text-decoration:none;
+    transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+  }
+  a.res-card:hover {
+    border-color:var(--h-line-2); box-shadow:0 8px 22px rgba(51,102,255,0.12); transform:translateY(-2px);
+  }
+
+  /* Ergebnis-Preis (Upselling): rechts neben dem Lizenznamen. */
+  .res-price { text-align:right; }
+  .res-price-num {
+    font:720 var(--h-t6)/1 var(--h-display); font-stretch:84%; color:var(--h-ink); white-space:nowrap;
+  }
+  .res-price-note { font-size: var(--h-t1); font-weight:600; color:var(--h-muted); margin-top:4px; white-space:nowrap; }
+  .res-tag {
+    display:inline-block; font-size: var(--h-t1); font-weight:600; color:var(--h-muted); margin-bottom:8px;
+    background:var(--h-paper-2); border:1px solid var(--h-line); padding:5px 11px; border-radius: var(--h-r-pill); white-space:nowrap;
+  }
+  .res-learn { margin-top:12px; color:var(--h-blue-ink); font-weight:650; font-size: var(--h-t2); }
+
+  /* Bundle-Spartipp unter den Ergebnis-Karten. */
+  .res-bundle {
+    display:flex; align-items:flex-start; gap:10px; margin-top:14px;
+    background:var(--h-blue-wash);
+    border-radius: var(--h-r-md); padding:14px 16px; font-size: var(--h-t2); color:var(--h-ink); line-height:1.55;
+  }
+  .res-bundle strong { font-weight:650; }
+  .res-bundle-icon { flex:0 0 auto; font-size: var(--h-t4); line-height:1.4; }
+  .cfg-restart-btn { display:inline-flex; align-items:center; min-height:44px; padding:0 18px; background:var(--h-card); border:1px solid var(--h-line-field); color:var(--h-blue-ink); font-weight:700; font-size: var(--h-t2); border-radius: var(--h-r-pill); cursor:pointer; }
+  .cfg-restart-btn:hover { border-color:var(--h-blue); }
+
+  /* Ergebnis und Pfeile auf Tokens (Runde 3, 3.6); Logik unverändert. */
+  .res-list { display:flex; flex-direction:column; gap:14px; }
+  .res-head { display:flex; align-items:flex-start; gap:12px; }
+  .res-main { min-width:0; }
+  .res-cat { font-size: var(--h-t2); color:var(--h-muted); }
+  .res-name { font-family:var(--h-display); word-spacing:var(--h-ws); font-stretch:84%; font-weight:720; font-size: var(--h-t6); letter-spacing:-.01em; color:var(--h-ink); }
+  .res-aside { margin-left:auto; flex:0 0 auto; }
+  .res-sub { font-size: var(--h-t2); color:var(--h-muted); line-height:1.6; margin-top:8px; }
+  .res-learn { display:inline-flex; align-items:center; gap:6px; }
+  .res-learn svg, .cfg-opt-arrow svg, .cfg-back-arrow svg { display:block; }
+  .cfg-back-arrow svg { transform:rotate(180deg); }
+  .res-bundle-icon { display:flex; color:var(--h-blue-ink); }
+  .res-actions { margin-top:22px; display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+  .res-note { font-size: var(--h-t1); color:var(--h-muted); line-height:1.6; margin-top:14px; }
+  /* ── Desktop-Komposition (Begleitspalte) ─────────────────────────────
+     Die Seite nutzt die breite Spalte, damit der Finder ab 1024 px eine ruhige
+     Begleitspalte bekommt statt einer leeren rechten Hälfte. Alles unter der
+     Bühne bleibt auf 760 px Lesebreite, wie bisher in der schmalen Variante. */
+  .cfg-stage ~ .pg-section { max-width:760px; }
+  .cfg-guide { display:none; }
+  @media (min-width:1024px) {
+    .cfg-stage {
+      display:grid; grid-template-columns:minmax(0,760px) clamp(280px,26vw,340px);
+      gap:clamp(32px,4vw,56px); align-items:start;
+    }
+    /* Begleitspalte fest (280–340 px), damit der Finder bei 1024 px nicht unter
+       ~600 px fällt; ab ~1280 px hat er wieder die vollen 760 px. Konfigurator
+       und Ergebnis teilen sich Zelle 1 – das Skript blendet immer nur eines von
+       beiden ein (display:none/block), das Ergebnis ersetzt also den Finder. */
+    .cfg-stage > #cfg, .cfg-stage > #cfg-result { grid-column:1; grid-row:1; }
+    .cfg-guide {
+      display:block; grid-column:2; grid-row:1;
+      padding:28px 26px; border-radius: var(--h-r-lg); background:var(--h-paper-2);
+    }
+  }
+  .cfg-guide-title {
+    margin:0 0 8px; font-family:var(--h-display); word-spacing:var(--h-ws); font-stretch:84%; font-weight:700;
+    font-size: var(--h-t6); line-height:1.2; color:var(--h-ink);
+  }
+  .cfg-guide-lede { margin:0 0 22px; font-size: var(--h-t3); line-height:1.6; color:var(--h-muted); }
+  .cfg-guide-list { margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:18px; }
+  .cfg-guide-list > li { display:flex; align-items:flex-start; gap:14px; }
+  /* Echte Reihenfolge (Frage 1 bis 3 im Finder), daher Ziffern statt Icons. */
+  .cfg-guide-num {
+    flex:0 0 auto; display:grid; place-items:center; width:28px; height:28px; border-radius: 50%;
+    background:var(--h-card); color:var(--h-blue-ink); font:700 var(--h-t1)/1 var(--h-sans);
+  }
+  .cfg-guide-k { margin:3px 0 4px; font:650 var(--h-t3)/1.35 var(--h-sans); color:var(--h-ink); }
+  .cfg-guide-v { margin:0; font-size: var(--h-t2); line-height:1.55; color:var(--h-muted); }
+  .cfg-guide-link { margin-top:18px; font-size: var(--h-t3); }
+  .cfg-guide-chev { transform:rotate(90deg); }
+  /* Sticky-Header (ca. 65 px) darf die Ergebnis-Überschrift beim Hineinscrollen nicht verdecken. */
+  #cfg-result { scroll-margin-top:96px; }
+</style>

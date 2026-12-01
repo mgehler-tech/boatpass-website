@@ -3,7 +3,7 @@ title: "Die wichtigsten Knoten für den Sportbootführerschein – Schritt für 
 seoTitle: "Die wichtigsten Knoten für den SBF"
 description: "Welche Knoten du für die SBF-Praxisprüfung beherrschen musst, wofür du sie brauchst und wie du sie übst. Alle prüfungsrelevanten Knoten erklärt."
 date: 2026-05-21
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -54,11 +54,22 @@ Der Prüfer sagt dir den Knoten an – du knüpfst ihn und nennst den Verwendung
 
 ## Die neun prüfungsrelevanten Knoten
 
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/achtknoten-720.webp" srcset="/images/blog/knoten/achtknoten-360.webp 360w, /images/blog/knoten/achtknoten-720.webp 720w, /images/blog/knoten/achtknoten.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Achtknoten" width="1200" height="1137" loading="lazy" decoding="async"></figure>
+<div>
+
 ### 1. Achtknoten
 
-Der Achtknoten ist ein **Stopperknoten**. Er verhindert, dass eine Leine durch einen Block oder eine Öse rutscht. Er ist schnell geknüpft und lässt sich auch unter Last wieder lösen.
+Der Achtknoten ist ein **Stopperknoten**. Er verhindert, dass eine Leine durch einen Block oder eine Öse rutscht. Er ist schnell geknüpft und lässt sich auch nach starker Belastung wieder lösen, sobald die Leine entlastet ist.
 
 **Verwendung:** als Endknoten am Tampen, damit eine Leine nicht ausrauscht.
+
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/kreuzknoten-720.webp" srcset="/images/blog/knoten/kreuzknoten-360.webp 360w, /images/blog/knoten/kreuzknoten-720.webp 720w, /images/blog/knoten/kreuzknoten.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Kreuzknoten" width="1160" height="1200" loading="lazy" decoding="async"></figure>
+<div>
 
 ### 2. Kreuzknoten
 
@@ -66,11 +77,25 @@ Der Kreuzknoten (auch Weberknoten) verbindet **zwei gleich starke Leinen**. Wich
 
 **Verwendung:** zum Verbinden zweier gleich dicker Leinen, z. B. beim Reffen.
 
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/webleinstek-720.webp" srcset="/images/blog/knoten/webleinstek-360.webp 360w, /images/blog/knoten/webleinstek-720.webp 720w, /images/blog/knoten/webleinstek.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Webeleinstek" width="1200" height="727" loading="lazy" decoding="async"></figure>
+<div>
+
 ### 3. Webeleinstek (Webleinstek)
 
 Der Webeleinstek ist ein schnell gelegter Festmacher an einem **Poller, Pfahl oder einer Stange**. Er hält gut unter gleichmäßiger Last, sollte aber gesichert werden.
 
 **Verwendung:** Festmachen an einem Pfahl, Anschlagen von Fendern.
+
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/webleinstek_slip-720.webp" srcset="/images/blog/knoten/webleinstek_slip-360.webp 360w, /images/blog/knoten/webleinstek_slip-720.webp 720w, /images/blog/knoten/webleinstek_slip.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Webeleinstek auf Slip" width="1200" height="649" loading="lazy" decoding="async"></figure>
+<div>
 
 ### 4. Webeleinstek auf Slip
 
@@ -78,11 +103,25 @@ Die „auf Slip"-Variante lässt sich durch Ziehen am losen Ende **schnell wiede
 
 **Verwendung:** schnelles, lösbares Anschlagen, z. B. von Fendern.
 
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/rundtoern-720.webp" srcset="/images/blog/knoten/rundtoern-360.webp 360w, /images/blog/knoten/rundtoern-720.webp 720w, /images/blog/knoten/rundtoern.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Rundtörn mit zwei halben Schlägen" width="1200" height="655" loading="lazy" decoding="async"></figure>
+<div>
+
 ### 5. Rundtörn mit zwei halben Schlägen
 
 Ein sehr sicherer Festmacher: Ein voller Törn um den Poller nimmt die Last auf, zwei halbe Schläge sichern das Ende. Hält auch bei wechselnder Belastung.
 
 **Verwendung:** Festmachen an Poller oder Ring, auch bei Strömung und Wind.
+
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/stopperstek-720.webp" srcset="/images/blog/knoten/stopperstek-360.webp 360w, /images/blog/knoten/stopperstek-720.webp 720w, /images/blog/knoten/stopperstek.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Stopperstek" width="1200" height="703" loading="lazy" decoding="async"></figure>
+<div>
 
 ### 6. Stopperstek
 
@@ -90,11 +129,25 @@ Mit dem Stopperstek schlägst du eine dünnere Leine an eine **dickere, unter Sp
 
 **Verwendung:** Zugentlastung, z. B. eine belastete Leine vorübergehend übernehmen.
 
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/palstek-720.webp" srcset="/images/blog/knoten/palstek-360.webp 360w, /images/blog/knoten/palstek-720.webp 720w, /images/blog/knoten/palstek.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Palstek" width="1200" height="1092" loading="lazy" decoding="async"></figure>
+<div>
+
 ### 7. Palstek
 
 Der Palstek ist der **wichtigste Knoten an Bord**. Er bildet eine feste, sich **nicht zuziehende Schlaufe** und lässt sich auch nach starker Belastung wieder lösen. „Die Schlange kommt aus dem See, um den Baum herum und wieder in den See" ist die klassische Merkhilfe.
 
 **Verwendung:** feste Schlaufe, z. B. zum Festmachen über einen Poller oder als Rettungsschlaufe.
+
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/schotstek_einfach-720.webp" srcset="/images/blog/knoten/schotstek_einfach-360.webp 360w, /images/blog/knoten/schotstek_einfach-720.webp 720w, /images/blog/knoten/schotstek_einfach.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Einfacher Schotstek" width="1200" height="863" loading="lazy" decoding="async"><img src="/images/blog/knoten/schotstek_doppelt-720.webp" srcset="/images/blog/knoten/schotstek_doppelt-360.webp 360w, /images/blog/knoten/schotstek_doppelt-720.webp 720w, /images/blog/knoten/schotstek_doppelt.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Doppelter Schotstek" width="1200" height="675" loading="lazy" decoding="async"></figure>
+<div>
 
 ### 8. Schotstek
 
@@ -102,11 +155,21 @@ Der Schotstek verbindet **zwei unterschiedlich dicke Leinen** – dort, wo der K
 
 **Verwendung:** Verbinden zweier verschieden dicker Leinen.
 
+</div>
+</section>
+
+<section class="ar-knot">
+<figure><img src="/images/blog/knoten/klampe-720.webp" srcset="/images/blog/knoten/klampe-360.webp 360w, /images/blog/knoten/klampe-720.webp 720w, /images/blog/knoten/klampe.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Belegen einer Klampe" width="1200" height="485" loading="lazy" decoding="async"></figure>
+<div>
+
 ### 9. Belegen einer Klampe (Klampenschlag)
 
 Das Belegen einer Klampe ist Pflicht: Die Leine wird in einer Acht um die Klampe geführt und mit einem Kopfschlag gesichert. Falsch belegt rutscht oder klemmt die Leine.
 
 **Verwendung:** Festmachen der Leine an einer Klampe am Boot oder Steg.
+
+</div>
+</section>
 
 ## Tipps zum Üben
 
@@ -124,7 +187,7 @@ Fünf Minuten täglich bringen mehr als eine lange Session vor der Prüfung. Kno
 
 ## Fazit
 
-Für die SBF-See-Praxis musst du von sieben verlangten Knoten aus der Liste der neun mindestens sechs sicher knüpfen und ihren Zweck erklären – Palstek, Rundtörn mit zwei halben Schlägen und das Belegen einer Klampe gehören zu den Wichtigsten. Mit einem Stück Tampen und ein paar Minuten täglich hast du sie schnell drauf. Während du die Praxis übst, kannst du die Theorie parallel in der Boatpass-App mit dem offiziellen ELWIS-Fragenkatalog trainieren – so bist du für beide Prüfungsteile vorbereitet.
+Für die SBF-See-Praxis musst du von sieben verlangten Knoten aus der Liste der neun mindestens sechs sicher knüpfen und ihren Zweck erklären – Palstek, Rundtörn mit zwei halben Schlägen und das Belegen einer Klampe gehören zu den Wichtigsten. Mit einem Stück Tampen und ein paar Minuten täglich hast du sie schnell drauf. Während du die Praxis übst, kannst du die Theorie parallel in der BoatPass-App mit dem offiziellen ELWIS-Fragenkatalog trainieren – so bist du für beide Prüfungsteile vorbereitet.
 
 ## Quellen
 

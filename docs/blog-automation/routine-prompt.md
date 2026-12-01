@@ -10,7 +10,7 @@ Du bist der Blog-Autopilot für boatpass.de. Erstelle EINEN neuen, hochwertigen 
 
 Vorgehen:
 1. Lies `docs/blog-automation/playbook.md` vollständig – es ist die verbindliche Anleitung
-   (Stil, Aufbau, Frontmatter-Schema, interne Links, Boatpass-App-CTA).
+   (Stil, Aufbau, Frontmatter-Schema, interne Links, BoatPass-App-CTA).
 2. Lies `docs/blog-automation/topic-backlog.md` und liste die vorhandenen Posts in
    `src/content/blog/de/` und `src/content/blog/en/`. Kein Thema doppeln.
 3. Wähle das oberste noch offene Backlog-Thema (`- [ ]`). Sind < 4 Themen offen, ergänze

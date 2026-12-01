@@ -1,29 +1,34 @@
 ---
-// Alle Themengebiete eines Katalogs als Chips mit Fragenzahl. Die aktuelle
+// Alle Themengebiete eines Katalogs mit Fragenzahl, als Chips oder (variant
+// "list") als Liste für Seitenspalte und aufklappbare Themenzeile. Die aktuelle
 // Seite ist markiert; Basisfragen und Fragebogen stehen mit dabei, damit jede
-// Themenseite die anderen verlinkt.
+// Themenseite die anderen verlinkt. Auf der Basisfragen-Seite (catalog "basis")
+// sind es Sprungmarken zu ihren fünf Abschnitten.
 import { TOPICS, CATALOGS, topicUrl, practiceUrl, type Lang, type CatalogKey } from '../../data/catalog';
 
 interface Props {
   lang: Lang;
-  catalog: 'binnen' | 'see';
+  catalog: 'binnen' | 'see' | 'basis';
   /** key des aktuellen Themas; 'basis' für die Basisfragen-Seite, 'practice' für den Fragebogen. */
   current?: string;
   label?: string;
+  variant?: 'chips' | 'list';
 }
 
-const { lang, catalog, current, label } = Astro.props;
+const { lang, catalog, current, label, variant = 'chips' } = Astro.props;
 const de = lang === 'de';
 const basisCount = TOPICS.basis.reduce((n, t) => n + t.numbers.length, 0);
-const items: { key: string; href: string; title: string; count?: number }[] = [
-  { key: 'basis', href: CATALOGS.basis.hub[lang], title: de ? 'Basisfragen' : 'Basic questions', count: basisCount },
-  ...TOPICS[catalog as CatalogKey].map(t => ({ key: t.key, href: topicUrl(catalog, t, lang), title: t.title[lang], count: t.numbers.length })),
-  { key: 'practice', href: practiceUrl(catalog, lang), title: de ? 'Fragebogen üben' : 'Practice test' },
-];
+const items: { key: string; href: string; title: string; count?: number }[] = catalog === 'basis'
+  ? TOPICS.basis.map(t => ({ key: t.key, href: `#${t.slug[lang]}`, title: t.title[lang], count: t.numbers.length }))
+  : [
+    { key: 'basis', href: CATALOGS.basis.hub[lang], title: de ? 'Basisfragen' : 'Basic questions', count: basisCount },
+    ...TOPICS[catalog as CatalogKey].map(t => ({ key: t.key, href: topicUrl(catalog, t, lang), title: t.title[lang], count: t.numbers.length })),
+    { key: 'practice', href: practiceUrl(catalog, lang), title: de ? 'Fragebogen üben' : 'Practice test' },
+  ];
 ---
 
 <nav aria-label={label ?? (de ? `Themen ${CATALOGS[catalog].name.de}` : `Topics ${CATALOGS[catalog].name.en}`)}>
-  <ul class="cq-topics">
+  <ul class:list={['cq-topics', variant === 'list' && 'cq-topics--list']}>
     {items.map(i => (
       <li>
         <a href={i.href} aria-current={i.key === current ? 'page' : undefined}>

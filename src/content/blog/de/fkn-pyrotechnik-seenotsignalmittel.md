@@ -3,7 +3,7 @@ title: "FKN und Pyrotechnik an Bord: Seenotsignalmittel erklärt"
 seoTitle: "FKN & Pyrotechnik: Seenotsignalmittel"
 description: "Fachkundenachweis (FKN), Kategorien P1 und P2, Lagerung und Verfallsdatum: Alles Wichtige zu pyrotechnischen Seenotsignalmitteln an Bord kompakt erklärt."
 date: 2026-07-09
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Sicherheit"]
 readingTime: 9
 lang: de
@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "fkn-pyrotechnic-distress-signals"
 faq:
   - question: "Was ist der Fachkundenachweis (FKN)?"
-    answer: "Der Fachkundenachweis (FKN) ist eine sprengstoffrechtliche Erlaubnis nach der 1. SprengV. Mit ihm darfst du bestimmte pyrotechnische Seenotsignalmittel erwerben, besitzen, transportieren und im Ernstfall einsetzen. Der FKN ist nicht Teil des Sportbootführerscheins, wird aber oft zusammen mit der SBF-Ausbildung angeboten."
+    answer: "Der Fachkundenachweis (FKN) belegt die Unterweisung, die § 1 Abs. 2 der 1. SprengV verlangt. Als Inhaber eines amtlichen Sportbootführerscheins bist du damit von der sprengstoffrechtlichen Erlaubnispflicht ausgenommen. Mit ihm darfst du bestimmte pyrotechnische Seenotsignalmittel erwerben, besitzen, transportieren und im Ernstfall einsetzen. Der FKN ist nicht Teil des Sportbootführerscheins, wird aber oft zusammen mit der SBF-Ausbildung angeboten."
   - question: "Für welche Seenotsignalmittel brauche ich den FKN?"
     answer: "Für die stärkeren Signalmittel der Kategorie P2, vor allem die rote Fallschirmsignalrakete. Die rote Handfackel und kleinere Rauchsignale der Kategorie P1 sind dagegen ab 18 Jahren ohne Nachweis erhältlich. Faustregel: Nahbereich ohne Nachweis (P1), größere Reichweite nur mit FKN (P2)."
   - question: "Muss der FKN regelmäßig erneuert werden?"
@@ -25,7 +25,7 @@ howTo:
     - name: "Windrichtung beachten"
       text: "Das Signalmittel in Lee zünden, also mit dem Wind vom eigenen Körper und Boot weg."
     - name: "Arm und Signalmittel wegstrecken"
-      text: "Arm und Signalmittel beim Zünden vom Körper und Gesicht weg nach unten oder zur Seite ausgestreckt halten, wie in der Anleitung vorgegeben."
+      text: "Arm und Signalmittel beim Zünden und Abbrennen vom Körper und Gesicht weg nach Lee ausgestreckt halten, wie in der Anleitung vorgegeben."
     - name: "Nach dem Abbrennen sicher entsorgen"
       text: "Ausgebrannte Hülsen abkühlen lassen und anschließend fachgerecht entsorgen, nicht über den Hausmüll."
 ---
@@ -34,7 +34,7 @@ Rote Fallschirmrakete, Handfackel und Rauchsignal gehören zur Standardausrüstu
 
 ## Was ist der Fachkundenachweis (FKN)?
 
-Der Fachkundenachweis, kurz FKN, ist eine sprengstoffrechtliche Erlaubnis. Sie ist im deutschen Sprengstoffrecht verankert, konkret in der **Ersten Verordnung zum Sprengstoffgesetz (1. SprengV)**. Wer den FKN besitzt, darf bestimmte pyrotechnische Seenotsignalmittel erwerben, besitzen, transportieren und im Ernstfall einsetzen. Ohne diesen Nachweis bleibt der Zugang zu den stärkeren Signalmitteln verwehrt, du machst dich sonst strafbar.
+Der Fachkundenachweis, kurz FKN, ist selbst keine Erlaubnis, sondern der Nachweis für eine **Ausnahme** von der Erlaubnispflicht. Sie steht in der **Ersten Verordnung zum Sprengstoffgesetz (1. SprengV, § 1 Abs. 2)** und gilt für Inhaber eines amtlichen Sportbootführerscheins, die eine Unterweisung nachweisen. Wer den FKN besitzt, darf bestimmte pyrotechnische Seenotsignalmittel erwerben, besitzen, transportieren und im Ernstfall einsetzen. Ohne diesen Nachweis bleibt der Zugang zu den stärkeren Signalmitteln verwehrt, du machst dich sonst strafbar.
 
 Der FKN ist **nicht Bestandteil** des Sportbootführerscheins. Er wird aber häufig zusammen mit der SBF-Ausbildung angeboten, weil beide Themen inhaltlich eng zusammenhängen und viele Bootsschulen und Wassersportvereine entsprechende Kurse parallel durchführen. Wer bereits mit dem SBF beschäftigt ist, kann den FKN also gut mitnehmen, statt ihn später separat nachzuholen.
 
@@ -44,7 +44,7 @@ Pyrotechnische Seenotsignalmittel werden in zwei Kategorien eingeteilt. Diese Ei
 
 ### Kategorie P1: erlaubnisfrei
 
-Zur Kategorie P1 zählen unter anderem die **rote Handfackel** und bestimmte kleinere Rauchsignale. Diese Signalmittel darfst du ab **18 Jahren ohne besonderen Nachweis** kaufen und an Bord mitführen. Die rote Handfackel markiert deine Position aus der Nähe, etwa wenn ein Rettungsfahrzeug bereits in Sichtweite ist, und wird mit einer kurzen Verzögerung gezündet und in Lee über Kopf gehalten.
+Zur Kategorie P1 zählen unter anderem die **rote Handfackel** und bestimmte kleinere Rauchsignale. Diese Signalmittel darfst du ab **18 Jahren ohne besonderen Nachweis** kaufen und an Bord mitführen. Die rote Handfackel markiert deine Position aus der Nähe, etwa wenn ein Rettungsfahrzeug bereits in Sichtweite ist, zündet mit einer kurzen Verzögerung und wird nach Lee so gehalten, dass der Abbrand weder Hand und Augen noch das Boot trifft (amtliche FKN-Frage 6).
 
 ### Kategorie P2: FKN erforderlich
 
@@ -58,7 +58,7 @@ Kurz zusammengefasst: Wer ausschließlich mit roten Handfackeln und den freigege
 
 ## FKN und Sachkundenachweis (SKN) – der Unterschied
 
-Neben dem FKN gibt es den umfangreicheren **Sachkundenachweis (SKN)** für Seenotsignalmittel. Der SKN schließt die Berechtigungen des FKN mit ein, geht in Umfang und Tiefe der Prüfung aber darüber hinaus und ist vor allem in der Berufsschifffahrt oder für größere Fahrzeuge relevant. Für die meisten Sportbootfahrer, die auf dem eigenen Boot oder Charterboot mit den üblichen Signalmitteln der Kategorie P2 unterwegs sein wollen, reicht der FKN völlig aus.
+Neben dem FKN gibt es den **Sachkundenachweis (SKN)**. Er gehört ins Waffenrecht und ist der Nachweis für die **Signalpistole im Kaliber 4 (26,5 mm)**: Wer eine solche Signalpistole dauerhaft besitzen will, braucht neben der Sachkunde eine Waffenbesitzkarte. Für die meisten Sportbootfahrer, die auf dem eigenen Boot oder Charterboot mit den üblichen Signalmitteln der Kategorie P2 unterwegs sein wollen, reicht der FKN völlig aus.
 
 ## Wie du den FKN erwirbst
 
@@ -84,7 +84,7 @@ Die beste Vorbereitung nützt wenig, wenn die Handhabung im Ernstfall unklar ist
 
 - **Anleitung vorher lesen**, nicht erst im Notfall. Jedes Signalmittel trägt eine kurze Gebrauchsanweisung, die sich im Ernstfall unter Stress kaum noch in Ruhe studieren lässt.
 - **Windrichtung beachten** und das Signalmittel stets in Lee zünden, also mit dem Wind vom eigenen Körper weg, um Funken oder Rauch nicht über das eigene Boot zu leiten.
-- **Arm und Signalmittel vom Körper und Gesicht wegstrecken**, beim Zünden möglichst nach unten oder zur Seite ausgestreckt halten, wie es die jeweilige Gebrauchsanweisung vorgibt.
+- **Arm und Signalmittel vom Körper und Gesicht wegstrecken**, beim Zünden und Abbrennen nach Lee und zur Seite ausgestreckt halten, wie es die jeweilige Gebrauchsanweisung vorgibt.
 - **Nach dem Abbrennen sicher entsorgen** oder abkühlen lassen, ausgebrannte Hülsen können noch heiß sein.
 
 Der praktische Teil der FKN-Prüfung übt genau diese Handgriffe unter Anleitung, damit du im echten Notfall nicht zum ersten Mal ein Signalmittel in der Hand hältst.
@@ -97,7 +97,7 @@ Eine einheitliche, für alle Sportboote geltende gesetzliche Mindestausstattung 
 
 Der FKN selbst ist eine eigenständige Prüfung und kein Bestandteil des theoretischen Fragenkatalogs für den Sportbootführerschein. Trotzdem gehören Seenotsignale zum festen Prüfungsstoff im SBF: Du musst wissen, welches Signal wofür steht und welche Bedeutung Farbe und Art des Signals haben. Diese Grundlagen zu Notsignalen, unabhängig von der FKN-Kategorisierung, haben wir ausführlich im Artikel [Notsignale auf See](/blog/notsignale-auf-see/) zusammengefasst. Für den SBF See stehen die passenden Fragen mit Antworten und Erklärungen in den [Prüfungsfragen zu Seemannschaft, Sicherheit und Notsignalen](/sbf-see-pruefungsfragen/seemannschaft-sicherheit-notsignale/), für den SBF Binnen in den [Prüfungsfragen zu Schall- und Notsignalen](/sbf-binnen-pruefungsfragen/schallsignale-und-notsignale/).
 
-Die passenden Prüfungsfragen zu Sicherheit an Bord und Seenotsignalen kannst du gezielt mit dem offiziellen ELWIS-Fragenkatalog in der Boatpass-App üben, getrennt nach [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/). So bist du für die SBF-Theorie bestens vorbereitet, auch wenn der FKN separat dazukommt.
+Die passenden Prüfungsfragen zu Sicherheit an Bord und Seenotsignalen kannst du gezielt mit dem offiziellen ELWIS-Fragenkatalog in der BoatPass-App üben, getrennt nach [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/). So bist du für die SBF-Theorie bestens vorbereitet, auch wenn der FKN separat dazukommt.
 
 ## Häufige Missverständnisse rund um den FKN
 

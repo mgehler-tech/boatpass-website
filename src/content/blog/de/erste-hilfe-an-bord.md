@@ -3,7 +3,7 @@ title: "Erste Hilfe an Bord: Die wichtigsten Maßnahmen auf dem Wasser"
 seoTitle: "Erste Hilfe an Bord: Das Wichtigste"
 description: "Erste Hilfe auf dem Boot: Notruf absetzen, stabile Seitenlage, Wiederbelebung und Sofortmaßnahmen bei Unterkühlung, Seekrankheit und Verletzungen an Bord."
 date: 2026-07-08
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Sicherheit"]
 readingTime: 8
 lang: de
@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "first-aid-on-board"
 faq:
   - question: "Wie setze ich an Bord richtig einen Notruf ab?"
-    answer: "Über Funk auf dem internationalen Not- und Anrufkanal UKW-Kanal 16 mit Schiffsname, Position, Art des Notfalls und Personenzahl, oder telefonisch über die europaweite Notrufnummer 112, sofern Mobilfunkempfang besteht. Gib deine Position so genau wie möglich an, etwa mit GPS-Koordinaten oder markanten Landmarken."
+    answer: "Auf See über Funk auf dem internationalen Not- und Anrufkanal UKW-Kanal 16 mit Schiffsname, Position, Art des Notfalls und Personenzahl, oder telefonisch über die europaweite Notrufnummer 112, sofern Mobilfunkempfang besteht. Gib deine Position so genau wie möglich an, etwa mit GPS-Koordinaten oder markanten Landmarken."
   - question: "Was mache ich, wenn eine Person an Bord nicht mehr normal atmet?"
     answer: "Notruf veranlassen, dann sofort mit Herzdruckmassage in der Mitte des Brustkorbs beginnen, mit 100 bis 120 Kompressionen pro Minute und etwa 5 bis 6 Zentimetern Drucktiefe bei Erwachsenen. Wenn geübt, im Wechsel 30 Kompressionen und 2 Beatmungen durchführen und einen vorhandenen Defibrillator so früh wie möglich einsetzen."
   - question: "Was hilft bei Unterkühlung an Bord?"
@@ -27,7 +27,7 @@ howTo:
     - name: "Herzdruckmassage beginnen"
       text: "Drücke kräftig und schnell in der Mitte des Brustkorbs, mit etwa 100 bis 120 Kompressionen pro Minute und einer Drucktiefe von etwa 5 bis 6 Zentimetern bei Erwachsenen."
     - name: "Beatmung ergänzen, wenn geübt"
-      text: "Wechsle im Verhältnis 30 Kompressionen zu 2 Beatmungen, bis professionelle Hilfe übernimmt oder die Person wieder normal atmet."
+      text: "Wechsle im Verhältnis 30 Kompressionen zu 2 Beatmungen, bis professionelle Hilfe übernimmt oder die Person wieder normal atmet. Nach einem Ertrinkungsunfall beginnst du mit fünf Beatmungen."
     - name: "Defibrillator einsetzen, falls vorhanden"
       text: "Setze einen an Bord oder in erreichbarer Nähe vorhandenen Defibrillator (AED) so früh wie möglich ein, das Gerät führt akustisch durch die Anwendung."
 ---
@@ -53,7 +53,7 @@ Diese kurze Einschätzung entscheidet darüber, welche der folgenden Maßnahmen 
 
 Sobald klar ist, dass professionelle Hilfe gebraucht wird, hat der Notruf Vorrang vor fast allem anderen:
 
-- **Über Funk:** Der internationale Not- und Anrufkanal ist **UKW-Kanal 16**. Ein Mayday-Ruf enthält Schiffsname, Position, Art des Notfalls und Anzahl der Personen an Bord.
+- **Über Funk:** Der internationale Not- und Anrufkanal ist **UKW-Kanal 16**. Ein Mayday-Ruf enthält Schiffsname, Position, Art des Notfalls und Anzahl der Personen an Bord. Das gilt auf See. Auf Binnenschifffahrtsstraßen läuft der Funk über Kanal 10 (Schiff zu Schiff) und die Kanäle der Revierzentralen und Schleusen, im Notfall ebenfalls mit MAYDAY.
 - **Über Telefon:** Auf See und Binnenrevieren erreichst du in Deutschland ebenfalls den Rettungsdienst über den europaweiten Notruf **112**, sofern Mobilfunkempfang besteht.
 - **Position so genau wie möglich angeben:** GPS-Koordinaten, Kartenausschnitt oder markante Landmarken helfen den Rettungskräften, dich schnell zu finden.
 
@@ -74,9 +74,9 @@ Wiederbelebung ist körperlich anstrengend, an Bord zusätzlich erschwert durch 
 
 ## Erste Hilfe bei den häufigsten Notfällen an Bord
 
-### Mann über Bord und Beinahe-Ertrinken
+### Mann über Bord und Ertrinken
 
-Nach einem Sturz ins Wasser steht zunächst die Rettung an Bord im Vordergrund, das eigentliche Manöver dazu haben wir im Beitrag [Mann-über-Bord-Manöver](/blog/mann-ueber-bord-manoever/) beschrieben. Ist die Person an Bord, prüfe Bewusstsein und Atmung wie oben beschrieben. Wichtig: Auch wenn die Person zunächst ansprechbar wirkt, kann sich nach einem Sturz ins kalte Wasser der Zustand noch verschlechtern, deshalb sollte sie in jedem Fall beobachtet und bei Unsicherheit ärztlich untersucht werden.
+Nach einem Sturz ins Wasser steht zunächst die Rettung an Bord im Vordergrund, das eigentliche Manöver dazu haben wir im Beitrag [Mann-über-Bord-Manöver](/blog/mann-ueber-bord-manoever/) beschrieben. Ist die Person an Bord, prüfe Bewusstsein und Atmung wie oben beschrieben. **Atmet eine ertrunkene Person nicht normal, beginnst du mit fünf Beatmungen** und machst dann mit 30 Kompressionen und 2 Beatmungen weiter (ERC-Leitlinien 2025), denn beim Ertrinken fehlt zuerst der Sauerstoff. Wichtig: Auch wenn die Person zunächst ansprechbar wirkt, kann sich nach einem Sturz ins kalte Wasser der Zustand noch verschlechtern, deshalb sollte sie in jedem Fall beobachtet und bei Unsicherheit ärztlich untersucht werden.
 
 ### Unterkühlung (Hypothermie)
 
@@ -121,7 +121,7 @@ Ein gut sortierter, wasserfest verstauter Verbandskasten gehört auf jedes Boot,
 
 Die wirksamste Erste-Hilfe-Maßnahme ist die, die gar nicht erst gebraucht wird. Eine kurze Sicherheitseinweisung für die Crew vor dem Ablegen gehört deshalb auf jedes Boot: Wo liegt der Verbandskasten, wo sind die Rettungswesten verstaut, wie funktioniert die Rettungsinsel oder das Rettungsboot, und wer übernimmt im Notfall welche Aufgabe. Passende Rettungswesten für Crew und Gäste sind dabei die wichtigste vorbeugende Ausrüstung überhaupt, welche Auftriebsklasse für welchen Einsatzzweck geeignet ist, erklärt der Beitrag [Die richtige Rettungsweste wählen](/blog/rettungsweste-auftriebsklassen/). Wer diese Punkte einmal durchgegangen ist, reagiert im echten Notfall spürbar ruhiger und schneller, weil niemand erst suchen oder überlegen muss.
 
-Die Erste-Hilfe-Ausbildung selbst ist zwar kein Bestandteil des theoretischen Prüfungsstoffs, die eigentlichen Prüfungsfragen zu Sicherheit an Bord, Notsignalen und richtigem Verhalten in Gefahrensituationen kannst du dagegen gezielt mit dem offiziellen ELWIS-Fragenkatalog in der Boatpass-App üben, getrennt nach [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/).
+Die Erste-Hilfe-Ausbildung selbst ist zwar kein Bestandteil des theoretischen Prüfungsstoffs, die eigentlichen Prüfungsfragen zu Sicherheit an Bord, Notsignalen und richtigem Verhalten in Gefahrensituationen kannst du dagegen gezielt mit dem offiziellen ELWIS-Fragenkatalog in der BoatPass-App üben, getrennt nach [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/).
 
 ## Übergabe an die Rettungskräfte
 
@@ -134,6 +134,7 @@ Erste Hilfe an Bord folgt denselben Grundprinzipien wie an Land, kommt aber mit 
 ## Quellen
 
 - [DRK – Herz-Lungen-Wiederbelebung](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/herz-lungen-wiederbelebung/) – Drucktiefe 5 bis 6 cm, Frequenz 100 bis 120 pro Minute, Verhältnis 30:2
+- [European Resuscitation Council – Leitlinien 2025 (englisch)](https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english) – Ertrinken: fünf Beatmungen, danach Basismaßnahmen
 - [DRK – Ersticken](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/ersticken/) – bis zu fünf Rückenschläge und fünf Oberbauchkompressionen im Wechsel
 - [DRK – Verbrennungen](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/) und [Unterkühlungen](https://www.drk.de/hilfe-in-deutschland/erste-hilfe/erfrierungen-und-unterkuehlungen/) – Kühlen von Brandwunden, langsames Aufwärmen, warme gezuckerte Getränke, kein Alkohol
-- [DGzRS – Rettungsleitstelle See (MRCC Bremen)](https://www.dgzrs.de/crews-stationen/die-zentrale-der-seenotretter) – Erreichbarkeit im Seenotfall, unter anderem über UKW-Kanal 16
+- [DGzRS – Rettungsleitstelle See (MRCC Bremen)](https://www.seenotretter.de/crews-stationen/rettungsleitstelle-see) – Erreichbarkeit im Seenotfall, unter anderem über UKW-Kanal 16

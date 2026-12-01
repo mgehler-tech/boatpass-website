@@ -40,12 +40,14 @@ Die **Beaufort-Skala** teilt die Windstärke in Stufen von **0 (Windstille) bis 
 
 Einige Orientierungspunkte:
 
-- **0 Bft (Windstille):** Die See ist spiegelglatt.
-- **3 Bft (schwache Brise):** Anfänge der Schaumbildung, kleine Wellen.
-- **5 Bft (frische Brise):** Mäßige Wellen, überall Schaumköpfe.
-- **6 Bft (starker Wind):** Größere Wellen, Schaumkämme – ab hier gibt es **Starkwindwarnungen**.
-- **8 Bft (stürmischer Wind):** Ab Bft 8 wird eine **Sturmwarnung** ausgegeben – deutlich höhere Wellen mit Gischtstreifen. (Bft 9 heißt in der Skala „Sturm"; Bft 8 selbst ist „stürmischer Wind".)
-- **12 Bft (Orkan):** See vollständig weiß, Luft voller Schaum und Gischt.
+<ul class="ar-bft">
+<li><span class="ar-bft-n"><span class="sr-only">Bft </span>0</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:3%"></i></span><span class="ar-bft-t"><strong>Windstille</strong><span>Die See ist spiegelglatt.</span></span></li>
+<li><span class="ar-bft-n"><span class="sr-only">Bft </span>3</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:25%"></i></span><span class="ar-bft-t"><strong>schwache Brise</strong><span>Anfänge der Schaumbildung, kleine Wellen.</span></span></li>
+<li><span class="ar-bft-n"><span class="sr-only">Bft </span>5</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:42%"></i></span><span class="ar-bft-t"><strong>frische Brise</strong><span>Mäßige Wellen, überall Schaumköpfe.</span></span></li>
+<li class="is-warn"><span class="ar-bft-n"><span class="sr-only">Bft </span>6</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:50%"></i></span><span class="ar-bft-t"><strong>starker Wind</strong><em>Starkwindwarnung</em><span>Größere Wellen, Schaumkämme.</span></span></li>
+<li class="is-warn"><span class="ar-bft-n"><span class="sr-only">Bft </span>8</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:67%"></i></span><span class="ar-bft-t"><strong>stürmischer Wind</strong><em>Sturmwarnung</em><span>Deutlich höhere Wellen mit Gischtstreifen. Bft 9 heißt „Sturm“, Bft 8 noch nicht.</span></span></li>
+<li class="is-warn"><span class="ar-bft-n"><span class="sr-only">Bft </span>12</span><span class="ar-bft-bar" aria-hidden="true"><i style="width:100%"></i></span><span class="ar-bft-t"><strong>Orkan</strong><span>See vollständig weiß, Luft voller Schaum und Gischt.</span></span></li>
+</ul>
 
 **Merke:** Starkwindwarnung ab **6 Bft**, Sturmwarnung ab **8 Bft**. Diese Schwellen solltest du auswendig kennen – die Frage nach der Starkwindwarnung gehört zu den [schwierigsten SBF-Prüfungsfragen](/blog/schwierigste-sbf-pruefungsfragen/) überhaupt.
 
@@ -75,7 +77,7 @@ Diese thermischen Winde sind bei ruhiger Großwetterlage am stärksten ausgeprä
 
 Auch ohne Vorhersage kannst du das Wetter „lesen":
 
-- **Fallendes Barometer:** Der Luftdruck sinkt → ein Tief naht, das Wetter verschlechtert sich, oft mit auffrischendem Wind.
+- **Fallendes Barometer:** Der Luftdruck sinkt, ein Tief naht, das Wetter verschlechtert sich, oft mit auffrischendem Wind.
 - **Steigendes Barometer:** besseres, beständigeres Wetter.
 - **Aufziehende, tiefer werdende Bewölkung:** häufig Vorbote einer Warmfront.
 - **Böen und drehender Wind:** können auf eine durchziehende Front hinweisen.
@@ -91,13 +93,13 @@ Vor jeder Fahrt gehört der **Seewetterbericht** zur Vorbereitung. Er nennt unte
 1. **Beaufort-Schwellen** (6 = Starkwind, 8 = Sturm) auswendig lernen.
 2. **Hoch/Tief und Isobaren** verstehen – enge Isobaren = viel Wind.
 3. **Barisches Windgesetz** und **Land-/Seewind** mit einer einfachen Skizze einprägen.
-4. **Wetterzeichen** als Ursache-Wirkung-Paare lernen (fallender Druck → schlechtes Wetter).
+4. **Wetterzeichen** als Ursache-Wirkung-Paare lernen (fallender Druck heißt schlechtes Wetter).
 
 Zum Abfragen eignen sich anschließend die [Wetter-Prüfungsfragen zum SBF See](/sbf-see-pruefungsfragen/wetter/) mit Antworten und Erklärungen.
 
 ## Fazit
 
-Wetterkunde wirkt umfangreich, lässt sich aber auf wenige Kernpunkte reduzieren: die Beaufort-Skala mit ihren Wirkungen und Warnschwellen, der Unterschied zwischen Hoch und Tief, das barische Windgesetz und die thermischen Land-/Seewinde. Wer diese Bausteine versteht, beantwortet die Prüfungsfragen sicher. In der Boatpass-App kannst du die Wetterfragen gezielt mit dem offiziellen ELWIS-Fragenkatalog üben – inklusive der typischen Beaufort-Tabellen.
+Wetterkunde wirkt umfangreich, lässt sich aber auf wenige Kernpunkte reduzieren: die Beaufort-Skala mit ihren Wirkungen und Warnschwellen, der Unterschied zwischen Hoch und Tief, das barische Windgesetz und die thermischen Land-/Seewinde. Wer diese Bausteine versteht, beantwortet die Prüfungsfragen sicher. In der BoatPass-App kannst du die Wetterfragen gezielt mit dem offiziellen ELWIS-Fragenkatalog üben – inklusive der typischen Beaufort-Tabellen.
 
 ## Quellen
 

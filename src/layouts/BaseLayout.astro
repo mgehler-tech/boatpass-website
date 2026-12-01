@@ -9,7 +9,7 @@ import '../styles/global.css';
 // entdeckt er die Datei erst nach dem CSS-Parsing – das kostet Zeit im kritischen Pfad.
 import interLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 import type { AppRating } from '../data/apps';
-import { APP_STORE_ID, PLAY_STORE_URL, appStoreUrl, smartAppPath } from '../data/stores';
+import { APP_STORE_PROVIDER_TOKEN, APP_STORE_ID, PLAY_STORE_URL, appStoreUrl, smartAppPath } from '../data/stores';
 
 interface Props {
   title: string;
@@ -49,6 +49,15 @@ const { title, description, lang, ogImage, ogImageWidth, ogImageHeight, type, sh
         document.documentElement.classList.add('dark');
       }
     } catch (e) {}
+    // Fotos mit Tag- und Abendfassung: nur die Quellen der gewählten Darstellung gelten.
+    window.__themeMedia = function () {
+      var dark = document.documentElement.classList.contains('dark');
+      var list = document.querySelectorAll('source[data-scheme],meta[data-scheme]');
+      for (var i = 0; i < list.length; i++) {
+        var media = (list[i].getAttribute('data-scheme') === 'dark') === dark ? list[i].getAttribute('data-media') || 'all' : 'not all';
+        if (list[i].media !== media) list[i].media = media;
+      }
+    };
   })();
 </script>
     <meta charset="UTF-8" />
@@ -64,7 +73,7 @@ const { title, description, lang, ogImage, ogImageWidth, ogImageHeight, type, sh
     <meta name="apple-itunes-app" content={`app-id=${APP_STORE_ID}`} />
     <!-- Plausible Analytics (cookielos, DSGVO-konform, kein Consent nötig) -->
     <script is:inline defer data-domain="boatpass.de" src="https://plausible.io/js/script.tagged-events.js"></script>
-    <script is:inline define:vars={{ playUrl: PLAY_STORE_URL, iosUrl: appStoreUrl(lang), chooserPath: smartAppPath(lang) }}>
+    <script is:inline define:vars={{ playUrl: PLAY_STORE_URL, iosUrl: appStoreUrl(lang), chooserPath: smartAppPath(lang), appleToken: APP_STORE_PROVIDER_TOKEN }}>
       window.plausible = window.plausible || function () { (window.plausible.q = window.plausible.q || []).push(arguments); };
 
       // Geräteweiche für Store-Links. Generische CTAs verlinken im Markup auf Google Play
@@ -79,13 +88,18 @@ const { title, description, lang, ogImage, ogImageWidth, ogImageHeight, type, sh
         var isIos = !isAndroid && (/iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
         var platform = isAndroid ? 'android' : isIos ? 'ios' : 'desktop';
         document.documentElement.setAttribute('data-platform', platform);
-        if (platform === 'android') return;
+        // Pakete (data-paket) gehen auf jedem Gerät zuerst auf die Auswahlseite: Dort stehen
+        // Preis und die drei Schritte, bevor der Store aufgeht.
         document.addEventListener('DOMContentLoaded', function () {
           var links = document.querySelectorAll('a[href^="' + playUrl + '"]:not([data-store])');
           for (var i = 0; i < links.length; i++) {
-            if (platform === 'ios') {
+            var paket = links[i].getAttribute('data-paket');
+            if (paket) {
+              links[i].href = chooserPath + '?paket=' + paket;
+              links[i].removeAttribute('target');
+            } else if (platform === 'ios') {
               links[i].href = iosUrl;
-            } else {
+            } else if (platform === 'desktop') {
               links[i].href = chooserPath;
               links[i].removeAttribute('target');
             }
@@ -100,21 +114,35 @@ const { title, description, lang, ogImage, ogImageWidth, ogImageHeight, type, sh
       document.addEventListener('click', function (e) {
         var link = e.target.closest('a');
         if (!link || !link.href) return;
-        var event = link.href.indexOf('play.google.com') !== -1 ? 'play_store_click'
-          : link.href.indexOf('apps.apple.com') !== -1 ? 'app_store_click'
+        // Nur die eigenen Store-Einträge sind Konversionen. Auf den App-Vergleichen stehen
+        // auch Store-Links anderer Anbieter; sie laufen als competitor_click.
+        var event = /play\.google\.com\/.*[?&]id=com\.boatpass\.app(&|$)/.test(link.href) ? 'play_store_click'
+          : /apps\.apple\.com\/.*id6797036145/.test(link.href) ? 'app_store_click'
+          : /\/\/(play\.google|apps\.apple)\.com\//.test(link.href) ? 'competitor_click'
           : link.pathname === chooserPath ? 'app_chooser_click'
           : null;
         if (!event) return;
         var positionEl = link.closest('[data-cta-position]');
         var position = positionEl ? positionEl.getAttribute('data-cta-position') : 'other';
-        window.plausible(event, { props: { path: window.location.pathname, position: position } });
+        var props = { path: window.location.pathname, position: position };
+        var paketEl = link.closest('[data-paket]');
+        if (paketEl) props.paket = paketEl.getAttribute('data-paket');
+        // Quelle an den Store weitergeben, damit Play Console und App Store Connect
+        // zeigen, welche Stelle der Website Installationen bringt. Keine Personendaten.
+        var campaign = 'web_' + position.replace(/[^a-z0-9]+/gi, '_');
+        if (event === 'play_store_click' && link.href.indexOf('referrer=') === -1) {
+          link.href += '&referrer=' + encodeURIComponent('utm_source=website&utm_medium=' + document.documentElement.lang + '&utm_campaign=' + campaign);
+        } else if (event === 'app_store_click' && appleToken && link.href.indexOf('ct=') === -1) {
+          link.href += (link.href.indexOf('?') === -1 ? '?' : '&') + 'pt=' + appleToken + '&ct=' + campaign + '&mt=8';
+        }
+        window.plausible(event, { props: props });
       });
     </script>
     <SEO title={title} description={description} lang={lang} ogImage={ogImage} ogImageWidth={ogImageWidth} ogImageHeight={ogImageHeight} type={type} hasAlternate={hasAlternate} altUrl={altUrl} noindex={noindex} appRating={appRating} />
     <!-- Seitenspezifische Head-Einträge, z. B. Font-Preloads der Startseite. -->
     <slot name="head" />
   </head>
-  <body class="min-h-screen bg-background">
+  <body>
     <a href="#main-content" class="skip-link">
       {lang === 'de' ? 'Zum Hauptinhalt springen' : 'Skip to main content'}
     </a>
@@ -122,8 +150,8 @@ const { title, description, lang, ogImage, ogImageWidth, ogImageHeight, type, sh
     <Header lang={lang} altUrl={altUrl} hasAlternate={hasAlternate} currentPath={currentPath} transparentAtTop={heroHeader} />
     <main id="main-content">
       <slot />
+      {showCta && <CtaBanner lang={lang} />}
     </main>
-    {showCta && <CtaBanner lang={lang} />}
     <Footer lang={lang} />
     <script>
       import { initThemeToggles } from '../scripts/theme-toggle';

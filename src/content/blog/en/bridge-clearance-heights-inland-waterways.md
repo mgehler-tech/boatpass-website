@@ -3,7 +3,7 @@ title: "Bridge Clearance Heights on Inland Waterways – What You Need to Know"
 seoTitle: "Bridge Clearance on Inland Waterways"
 description: "Why bridge clearance depends on the water level, how to read clearance boards correctly, and where to find current data for the SBF Inland exam."
 date: 2026-07-15
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Navigation"]
 readingTime: 9
 lang: en
@@ -42,15 +42,24 @@ On **free-flowing rivers**, things look different. There, the water level depend
 
 ## Reading clearance boards and displays at bridges
 
-At many bridges on inland waterways you'll find a **clearance board** or an electronic display right on site, showing the currently available clearance in meters. These displays are usually updated automatically based on the measured water level, or adjusted regularly by the waterway authority.
+![One yellow diamond](../../../assets/catalog/binnen/114.webp)
+*Recommended passage with oncoming traffic. [Official question 114](/en/sbf-inland-exam-questions/signboards-bridges-locks/#question-114)*
+
+![Two yellow diamonds side by side](../../../assets/catalog/binnen/115.webp)
+*Recommended passage without oncoming traffic. [Official question 115](/en/sbf-inland-exam-questions/signboards-bridges-locks/#question-115)*
+
+At many bridges on inland waterways you'll find a **clearance board** or an electronic display right on site, showing the currently available clearance in metres. These displays are usually updated automatically based on the measured water level, or adjusted regularly by the waterway authority.
 
 At bridges with multiple spans, additional signage may indicate which opening is designated for shipping traffic, for example through directional boards or extra markings on the individual bridge spans. Don't automatically head for the widest-looking or closest opening, make sure you use the one actually designated for passage.
 
 ## Light signals at movable bridges
 
-Bascule bridges, lift bridges, and other movable structures often regulate passage through light signals, similar to a traffic light: a red light means passage is closed, a green light means you're clear to proceed. Some bridges only open at set times or on request by radio or phone, so you may need to wait until the bridge operator gives you clearance to pass.
+![Two red lights side by side](../../../assets/catalog/binnen/28.webp)
+*Bridge closed. [Official question 28](/en/sbf-basic-questions/#question-28)*
 
-Always follow whatever signal is shown, and never pass on a red light, even if the bridge looks open enough from where you're sitting. The exact meaning of visual and sound signals on waterways, including signals at bridges and locks, is a fixed part of the route-knowledge material tested in the SBF Inland exam.
+Bascule bridges, lift bridges, and other movable structures often regulate passage through light signals, similar to a traffic light: red lights in any arrangement mean you must not pass, and two green lights side by side mean passage is open (section 6.26 BinSchStrO). There is one exception: if the closed bridge shows two or three red lights side by side with a white light above them, you may pass if the height and the oncoming traffic safely allow it. Some bridges only open at set times or on request by radio or phone, so you may need to wait until the bridge operator gives you clearance to pass.
+
+Always follow whatever signal is shown, and never pass on red without this additional white light, even if the bridge looks open enough from where you're sitting. The exact meaning of visual and sound signals on waterways, including signals at bridges and locks, is a fixed part of the material tested in the SBF Inland exam.
 
 ## Know your own boat's height
 
@@ -60,7 +69,7 @@ Practical tips:
 
 - **Measure your overall height once, precisely.** Ideally use a tape measure from the waterline to the highest fixed point, and write the number down somewhere clearly visible on board.
 - **Build in a safety margin.** Wave action, trim, and small measurement inaccuracies shouldn't leave you passing with literally zero room to spare.
-- **Remember any moving parts.** A folding mast, a foldable antenna, or a retractable bimini can buy you valuable centimeters on a tight passage if you lower them before the bridge.
+- **Remember any moving parts.** A folding mast, a foldable antenna, or a retractable bimini can buy you valuable centimetres on a tight passage if you lower them before the bridge.
 - **Factor in your load.** A heavily loaded boat sits lower in the water, which slightly reduces the height of your highest point above the waterline. On an already tight passage, that can make the difference.
 
 Newer boats often list overall height in the manufacturer's documentation or technical data sheet. If you're on a charter boat, though, don't rely on that figure blindly, check it yourself where possible, especially if extra antennas or hardware have been added since.
@@ -95,17 +104,17 @@ In practice, most critical situations don't come from a lack of knowledge, they 
 - **Estimating your boat's height instead of measuring it.** A rough "that should fit" is the single most common cause of collisions on tight passages.
 - **Forgetting antennas or a flag**, which may look thin and unremarkable but can still mark the highest point on the boat.
 - **Following another boat's lead** without knowing whether its height is really comparable to yours. Just because another boat made it through doesn't automatically mean your boat, possibly with a taller superstructure, has enough clearance too.
-- **Ignoring signals** because the bridge already looks open enough from a distance. Always wait for the actual clearing signal instead of deciding on your own judgment.
+- **Ignoring signals** because the bridge already looks open enough from a distance. Always wait for the actual clearing signal instead of deciding on your own judgement.
 
 Knowing these mistakes, and consciously avoiding them, cuts the risk of a bridge collision considerably.
 
 ## Why this matters for the SBF Inland exam
 
-[Signs and signals at bridges and locks](/en/sbf-inland-exam-questions/signboards-bridges-locks/), along with the basic understanding that clearance heights depend on the water level, are part of the route-knowledge material tested in the theory section of the SBF Inland exam. Once you understand the relationship between the current water level, the reference level, and the posted clearance, you'll be able to confidently answer the related questions in the [ELWIS question catalog](/en/sbf-inland-exam-questions/), and you'll be better prepared for real conditions on the water too.
+[Signs and signals at bridges and locks](/en/sbf-inland-exam-questions/signboards-bridges-locks/) are tested in the theory section of the SBF Inland exam, and the questions are in the [ELWIS question catalogue](/en/sbf-inland-exam-questions/). The catalogue does not ask about the reference level or how to calculate clearance. For real conditions on the water, you should still understand how the current water level, the reference level and the posted clearance relate.
 
 ## Conclusion
 
-Bridge clearance heights aren't a fixed number, they're always a snapshot that depends on the current water level. Once you understand the difference between the reference level and the actual water level, can read clearance boards and light signals correctly, and know your own boat's height precisely, you'll avoid nasty surprises under a bridge. In the [Boatpass app](/en/sbf-inland-exam-questions/) you can train your knowledge of route signs and signals from the official question catalog and get properly prepared for the SBF Inland exam.
+Bridge clearance heights aren't a fixed number, they're always a snapshot that depends on the current water level. Once you understand the difference between the reference level and the actual water level, can read clearance boards and light signals correctly, and know your own boat's height precisely, you'll avoid nasty surprises under a bridge. In the [BoatPass app](/en/sbf-inland-exam-questions/) you can train your knowledge of route signs and signals from the official question catalogue and get properly prepared for the SBF Inland exam.
 
 ## Sources
 

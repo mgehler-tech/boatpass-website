@@ -3,7 +3,7 @@ title: "Sportbootführerschein-Reform 2026: Was sich ändert und was bleibt"
 seoTitle: "Sportbootführerschein-Reform 2026: Änderungen"
 description: "Die geplante SBF-Reform soll den Sportbootführerschein durch Verbandsscheine ersetzen. Was das bedeutet, ob dein Schein gültig bleibt, was bei E-Motoren gilt."
 date: 2026-07-25
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -34,7 +34,7 @@ Diese neuen Dokumente heißen **Verbandsscheine** und sind nicht mehr „amtlich
 
 ## Zeitplan und Übergangsfristen
 
-Das Bundesministerium für Verkehr (BMV) hatte ursprünglich angestrebt, die neue Verordnung zu Beginn der Sportbootsaison 2026 in Kraft treten zu lassen. Dieser Termin ist inzwischen verstrichen: Die Verordnung befindet sich weiterhin in der rechtlichen Prüfung – unter anderem zur Frage der sogenannten Beleihung, also ob eine hoheitliche Aufgabe wie die Führerscheinausstellung ohne förmliche Beleihung an private Verbände übertragen werden darf. Ein neuer, verbindlicher Inkrafttretenstermin steht (Stand August 2026) noch nicht fest; als Zielkorridor für die Übergangsfrist im Führerscheinwesen wird derzeit der 01.01.2028 genannt.
+Das Bundesministerium für Verkehr (BMV) hatte ursprünglich angestrebt, die neue Verordnung zu Beginn der Sportbootsaison 2026 in Kraft treten zu lassen. Dieser Termin ist inzwischen verstrichen: Die Verordnung befindet sich weiterhin in der rechtlichen Prüfung – unter anderem zur Frage der sogenannten Beleihung, also ob eine hoheitliche Aufgabe wie die Führerscheinausstellung ohne förmliche Beleihung an private Verbände übertragen werden darf. Ein neuer, verbindlicher Inkrafttretenstermin steht nach dem letzten öffentlichen Stand (August 2026) noch nicht fest; als Zielkorridor für die Übergangsfrist im Führerscheinwesen wird derzeit der 01.01.2028 genannt.
 
 Konkret bedeutet das aktuell:
 
@@ -53,8 +53,8 @@ Neben dem Wechsel zu Verbandsscheinen bringt die Sportschifffahrtsverordnung ein
 
 Bisher galt:
 
-- **Verbrennungsmotor:** Führerscheinpflicht ab 11,03 kW (15 PS)
-- **Elektromotor:** Führerscheinpflicht ab 7,5 kW (ca. 10 PS)
+- **Verbrennungsmotor:** Führerscheinpflicht über 11,03 kW (15 PS)
+- **Elektromotor:** Führerscheinpflicht über 7,5 kW (ca. 10 PS)
 
 Künftig gilt **einheitlich für alle Antriebsarten:** Führerscheinpflicht ab **11,03 kW (15 PS)**.
 
@@ -95,7 +95,7 @@ Wenn du gerade überlegst, den Sportbootführerschein zu machen, gibt es keinen 
 
 Die Sportbootführerschein-Reform 2026 klingt dramatischer, als sie für die meisten Bootsfahrer tatsächlich ist. Bestehende Führerscheine bleiben gültig, die Prüfungsinhalte ändern sich nicht und die einheitliche 15-PS-Grenze für alle Antriebsarten ist eine sinnvolle Vereinfachung. Die größte offene Frage bleibt, wie sich der Wegfall des amtlichen Status auf die internationale Anerkennung auswirkt.
 
-Falls du gerade auf dem Weg zum Sportbootführerschein bist, bleib dran: Die [Bootsführerschein-App Boatpass](/) enthält den vollständigen ELWIS-Fragenkatalog und einen realistischen Prüfungsmodus, mit dem du dich auf genau die Fragen vorbereitest, die auch in der Prüfung drankommen.
+Falls du gerade auf dem Weg zum Sportbootführerschein bist, bleib dran: Die [Bootsführerschein-App BoatPass](/) enthält den vollständigen ELWIS-Fragenkatalog und einen realistischen Prüfungsmodus, mit dem du dich auf genau die Fragen vorbereitest, die auch in der Prüfung drankommen.
 
 ## Quellen
 
@@ -103,4 +103,4 @@ Falls du gerade auf dem Weg zum Sportbootführerschein bist, bleib dran: Die [Bo
 - [ELWIS – Sportbootführerscheine](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node.html) – aktuell geltende Rechtslage
 - [Sportbootführerscheinverordnung (SpFV)](https://www.gesetze-im-internet.de/spfv/) – gültige Fassung
 
-Stand dieses Artikels: Oktober 2026. Eine neue Verordnung ist bis dahin nicht in Kraft getreten.
+Stand dieses Artikels: 30. November 2026. Eine neue Verordnung ist bis dahin nicht in Kraft getreten.

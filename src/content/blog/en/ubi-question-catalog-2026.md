@@ -1,81 +1,88 @@
 ---
-title: "UBI Question Catalog 2026: What Changes on October 1"
-seoTitle: "UBI Question Catalog 2026: Changes"
-description: "New UBI question catalog from 1 October 2026: VDES replaces MIB, updated legal references and a new radio table. What changes and how to prepare."
+title: "UBI Question Catalogue 2026: What Applies Since October 1"
+seoTitle: "UBI Question Catalogue 2026: What's New"
+description: "New UBI question catalogue since 1 October 2026: eleven new questions, many rewordings and a new radio procedure table. What changed and how to prepare."
 date: 2026-09-09
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 7
 lang: en
 author: "Marius Gehler"
 altSlug: "ubi-fragenkatalog-2026"
 faq:
-  - question: "When does the new UBI question catalog take effect?"
-    answer: "The new UBI complete question catalog 2026 applies from 1 October 2026 and fully replaces the previous 2018 version. Anyone examined from October 2026 onward studies with the new catalog."
-  - question: "Which catalog applies to my UBI exam?"
-    answer: "What matters is the exam date, not the registration date. If your exam is held on or after 1 October 2026, the new 2026 catalog applies; before that, the previous version does."
-  - question: "What changes in terms of content?"
-    answer: "The subject areas of inland waterway radio stay largely the same. Individual questions, technical terms, and legal references were revised. For digital data radio, VDES replaces MIB, and a new radio procedure table applies to the practical exam."
-  - question: "Does the UBI exam structure change?"
-    answer: "The basic structure is unchanged. The theory exam still consists of 22 multiple-choice questions in 60 minutes, passing at 17 correct answers, plus the practical part. What was updated is the content and the radio procedure table."
+  - question: "Since when has the new UBI question catalogue applied?"
+    answer: "The complete UBI question catalogue 2026 has applied since 1 October 2026. It fully replaces the 2023 version."
+  - question: "Which catalogue applies to my UBI exam?"
+    answer: "For every exam since 1 October 2026, the complete catalogue 2026 applies. What counts is the exam date, not the date of registration."
+  - question: "What has changed in terms of content?"
+    answer: "The catalogue still has 130 questions in five sections. According to our comparison of both versions, a good 100 questions have kept their exact wording, eleven were replaced by new ones, and the rest were reworded. A new radio procedure table applies to the practical exam."
+  - question: "Has the structure of the UBI exam changed?"
+    answer: "No. The theory still consists of 22 multiple-choice questions in 60 minutes, passed from 17 correct answers, plus the practical part with taking down a message, transmitting a message and operating the equipment."
 ---
 
-On 1 October 2026, a new question catalog for the UBI radio license takes effect. UBI stands for **UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk**, the German VHF radio certificate for inland shipping. If you plan to take your UBI exam this autumn or later, this change affects you directly. This article explains what is new, what stays the same, and how to prepare with the right version.
+Since 1 October 2026 a new question catalogue has applied to the VHF radiotelephone certificate for inland waterways (UBI). If you are planning your UBI exam, this change affects you directly. This article explains what is new, what has stayed the same and how to prepare with the right version.
 
-## What Happens on 1 October 2026
+## What Changed on 1 October 2026
 
-The UBI is the officially recognized authorization to operate a VHF radio installation on inland waterways. The exam is based on an official question catalog that is regularly updated to reflect the current state of technology and regulations. Until now, the 2018 version applied. It is now being fully replaced by the **UBI complete question catalog 2026**.
+The UBI is the officially recognised permit to operate a VHF radio on German inland waterways. The exam is based on an official question catalogue that is regularly adapted to the current state of technology and regulations. Until the end of September 2026 the 2023 version applied. Since **1 October 2026** the **complete UBI question catalogue 2026** has been the valid one. The version in the official gazette (Verkehrsblatt) is binding; a reading version is published by the ABVT of the Federal Waterways and Shipping Administration.
 
-The new catalog was published in the German Verkehrsblatt (the official transport gazette) and is authoritative for exams from **1 October 2026**. Importantly, this is not a single supplementary sheet or a minor addition, but a completely new version of the catalog. For you as a candidate, that means you should make sure your study material reflects the 2026 version if your exam takes place from October onward.
+For you as a candidate this means: your study material must reflect the 2026 version.
 
-## A New Complete Catalog, Not Just an Update
+## What Has Stayed the Same in the Catalogue
 
-Even though the catalog was fully rewritten, you do not have to start from scratch. The familiar **subject areas of inland waterway radio stay largely the same**: traffic circles and the priority of radio traffic, frequencies and their use, the ATIS system (automatic transmitter identification), distress, urgency, and safety traffic, as well as operating and understanding the radio equipment.
+You don't have to start from scratch. The catalogue still comprises **130 questions** in five sections:
 
-What was revised comes down to three things above all: individual questions and wordings, updated **technical terms**, and adjusted **legal references**. The way you study therefore stays familiar. Once you understand the topics of inland waterway radio, you will find your way around the new catalog quickly. Even so, it pays to look specifically at the revised points rather than continuing blindly with old material.
+- Inland waterway radio (24 questions)
+- Radio equipment and ship stations (30 questions)
+- Traffic circuits (25 questions)
+- Radiotelephony (29 questions)
+- Operating procedures and priorities (22 questions)
 
-## VDES Replaces MIB for Digital Data Radio
+We compared both versions question by question: **a good 100 of the 130 questions** appear again in the same wording. So if you studied the old version, you already know most of it.
 
-The most noticeable technical change concerns digital data radio. The previous catalog included the term **MIB**. The new catalog instead uses **VDES**, the *VHF Data Exchange System*.
+## These Topics Are New
 
-VDES extends digital communication in the VHF range and is closely linked to AIS (Automatic Identification System). For the UBI exam, the focus is not on the technical system architecture but on the correct **conceptual understanding** of the term: you should know that VDES stands for the extended exchange of digital data over VHF and that it replaces the previously listed term in the catalog. If you practice with older study material, this is one of the points where an outdated version stands out.
+**Eleven questions** of the old version were dropped and replaced by new ones. Among other things, the catalogue now asks:
 
-## Updated Legal References
+- how long **test transmissions** may last,
+- which radio certificate the skipper needs for a **combined VHF unit** (inland and marine radio),
+- which **document from the Federal Network Agency** permits the operation of a ship station,
+- what can be derived from the **ATIS code**,
+- which **transmit power** can be set and in which traffic circuit 25 watts are permitted,
+- which **waterway control centres** (Revierzentralen) exist in Germany,
+- whether **portable radios** are permitted on small craft,
+- how an **urgency message is cancelled**.
 
-A question catalog refers in many places to applicable regulations and terminology. In the new UBI catalog, these **legal references were updated** so that the questions match the current legal situation. For candidates, the substance usually shifts little, but the terms and references are brought up to date. This is another reason to study with a current catalog: outdated terminology can cause confusion in an exam based on the 2026 version.
+Among the questions dropped are those on "MIB" (the reporting and information system for inland navigation), on the "ATIS killer" and on amateur radio stations on board.
+
+The remaining changes are **rewordings**: terms, examples of shore stations and designations have been brought up to date. That shifts little in terms of content, but it does change the wording of the answers – one more reason to study with the current catalogue.
 
 ## The New Radio Procedure Table: The Key Practical Change
 
-For the **practical exam**, the new **radio procedure table** (Sprechfunktafel) is often more important than the changes to individual theory questions. The table sets out the structure by which radio traffic is handled in inland waterway radio. It is therefore not just an addition to the catalog, but directly relevant to the exam.
+For the **practical exam**, the new **radio procedure table** (Sprechfunktafel) is often more important than the changes to individual theory questions. It shows the structure by which radio traffic is handled on inland waterways and is therefore directly relevant to the exam.
 
-At its core, it is about clearly distinguishing **distress traffic, urgency traffic, and safety traffic** and handling each one according to the prescribed structure. These are exactly the procedures that need to be second nature in the practical exam. If you rarely pick up the microphone yourself, do not underestimate this part: examination boards watch for the correct sequence of steps, for example when transmitting a distress message. So practice the radio procedure actively according to the new table, not just in your head.
-
-## Which Catalog Applies to Your Exam?
-
-The decisive rule is simple: **what matters is the exam date, not the registration date.** If your exam is held on or after 1 October 2026, the new 2026 complete catalog applies. If it takes place before that, you are examined on the previous version.
-
-This is especially relevant if you register in late summer 2026 but your exam only takes place in October or later. In that case you should study with the new catalog from the start. If your exam date is safely before 1 October, you can still work with the previous version. When in doubt, looking at the new catalog is worthwhile anyway, because most of the content stays the same and you will be on the safe side.
+At its core, you need to clearly distinguish **distress, urgency and safety traffic** and handle each according to the prescribed structure. These are exactly the procedures that have to be second nature in the practical exam. If you rarely pick up the microphone yourself, don't underestimate this part: practise radio procedure actively with the new table, not just in your head.
 
 ## What Stays the Same
 
-For all the changes, the **basic structure of the UBI exam does not change** because of the new catalog. The theory exam still consists of **22 multiple-choice questions** in **60 minutes**, and you pass with at least **17 correct answers**. On top of that comes the practical part with mandatory tasks such as setting up ATIS, equipment knowledge, and correctly transmitting distress, urgency, and safety messages.
+The **basic structure of the exam** has not changed. The theory exam still consists of **22 multiple-choice questions** in **60 minutes**, and you pass with at least **17 correct answers**. If you already hold an SRC or LRC, you only take a **supplementary exam** with 10 questions in 30 minutes (8 points to pass). The practical part consists of **taking down a message, transmitting a message and operating the equipment** in sample cases.
 
-The framework conditions also stay the same: the **minimum age** for the UBI exam is **15**, a preparatory course is not mandatory, and the official total fee for admission, exam, and issuing of the certificate remains around **109 euros** according to the DSV. So what is new is mainly the content and the radio procedure table, not the exam format itself.
+The general conditions remain as well: the **minimum age** for the UBI exam is **15**, a preparation course is not mandatory, and the official total fee for admission, examination and issuing of the certificate is still around **109 euros**. The exams are held by the DMYV and DSV boards.
 
-If you are also wondering whether the UBI or the SRC is the right certificate for you in the first place, our comparison [UBI or SRC](/en/blog/ubi-vs-src-radio-license/) helps you decide. You will also find general information about the certificate on our [UBI](/en/ubi/) page.
+If you are wondering whether the UBI or rather the SRC is the right certificate for you, our comparison [UBI or SRC](/en/blog/ubi-vs-src-radio-license/) will help. You can also find basic information on our [UBI page](/en/ubi/).
 
 ## How to Prepare Now
 
-The single most important recommendation is this: study with the version that matches your exam date. For exams from October 2026 onward, that means working consistently with the **2026 complete catalog** and paying particular attention to the revised points, namely VDES instead of MIB, the updated legal references, and the new radio procedure table.
+Work consistently with the **complete catalogue 2026** and pay particular attention to the new questions and the new radio procedure table. You can recognise older study material by the fact that it still asks about "MIB" or the "ATIS killer".
 
-A proven approach is to work through the topic blocks one by one, deliberately repeat common sources of error, and give the practical part enough attention. The radio procedure according to the new table is graded in the exam just like the theory. If you are also working toward the [SBF Inland](/en/sbf-inland/) license, you can combine radio and license preparation well, because topics such as distress signals and behavior in an emergency overlap. A good companion piece is our article on [distress signals at sea](/en/blog/distress-signals-at-sea/).
+It has proven useful to work through the sections one at a time, to repeat typical sources of error and not to neglect the practical part. If you are taking the [SBF Inland](/en/sbf-inland/) at the same time, you can combine your radio and licence preparation well, because topics such as distress signals and conduct in an emergency overlap. Our article on [distress signals at sea](/en/blog/distress-signals-at-sea/) fits in well here.
 
 ## Conclusion
 
-On 1 October 2026, the UBI complete question catalog 2026 replaces the previous 2018 version. The subject areas stay largely the same; what was revised are individual questions, technical terms, and legal references. The most visible changes are the switch from MIB to VDES for digital data radio and the new radio procedure table for the practical exam. The exam structure itself is unchanged. What always determines which catalog applies is your exam date.
+Since 1 October 2026 the complete UBI question catalogue 2026 has applied, replacing the 2023 version. The five sections and the total of 130 questions have remained, eleven questions were replaced and others reworded. For the practical exam, the new radio procedure table is the most important change. The structure of the exam itself is unchanged.
 
-The **Boatpass app** is already up to date: you study with the current UBI complete question catalog 2026, practice in a realistic exam mode, and train your mistakes specifically, so you go into the exam confident and well prepared, whether your date falls before or after 1 October.
+The **BoatPass app** is up to date: you study with the current complete UBI question catalogue 2026, practise in a realistic exam mode and train specifically on your mistakes.
 
 ## Sources
 
-- [ABVT of the WSV – UBI VHF radio certificate](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UKW-Sprechfunkzeugnisse/UBI_node.html) – UBI complete question catalog 2026, question distribution, practice papers and radio table (valid from 1 October 2026)
+- [ABVT of the WSV – UBI VHF radio certificate](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UKW-Sprechfunkzeugnisse/UBI_node.html) – UBI complete question catalogue 2026, question distribution, practice papers and radio table (valid from 1 October 2026)

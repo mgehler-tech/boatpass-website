@@ -25,6 +25,13 @@ for (const { path, more, chip, about } of [
       expect(total).toBeGreaterThan(12);
       await expect(visibleRows(page)).toHaveCount(12);
 
+      // Der neueste Artikel steht als Aufmacher über der Liste und dort nicht noch einmal (B1).
+      const lead = page.locator('.blog-lead-title a');
+      await expect(lead).toHaveAttribute('href', (await rows(page).first().locator('h3 a').getAttribute('href'))!);
+      // Foto nur, wenn es zum Thema passt (Audit 2, R20).
+      expect(await page.locator('.blog-lead img').count()).toBeLessThanOrEqual(1);
+      await expect(rows(page).first()).toBeHidden();
+
       // Zeile statt Karte: Metazeile mit Datum, Titel als Link, kein Autoren-Avatar pro Zeile
       const first = rows(page).first();
       await expect(first.locator('time')).toHaveAttribute('datetime', /^\d{4}-\d{2}-\d{2}$/);
@@ -37,12 +44,12 @@ for (const { path, more, chip, about } of [
       const button = page.locator('#blog-more');
       await expect(button).toBeVisible();
       await expect(button).toContainText(more);
-      await expect(button).toContainText(String(total - 12));
+      await expect(button).toContainText(String(total - 13));
       await button.click();
-      await expect(visibleRows(page)).toHaveCount(total);
+      await expect(visibleRows(page)).toHaveCount(total - 1);
       await expect(button).toBeHidden();
       // Fokus springt auf den ersten neu eingeblendeten Artikel
-      await expect(rows(page).nth(12).locator('h3 a')).toBeFocused();
+      await expect(rows(page).nth(13).locator('h3 a')).toBeFocused();
     });
 
     test('Suche findet auch Artikel außerhalb der ersten Tranche', async ({ page }) => {

@@ -62,7 +62,7 @@ The engine needs particular attention after winter storage before it's ready for
 
 - **Check the oil level and condition.** If an oil change was done before storage, a visual check is usually enough. If the oil looks milky or the level is low, resolve that before the first start.
 - **Check the spark plugs.** If the cylinders were treated with fogging oil in autumn, refit the spark plugs and check their condition before the first start, as described in our article on [outboard motor basic maintenance](/en/blog/outboard-motor-basic-maintenance/).
-- **Check the fuel system.** Fuel that sat in the tank over winter can lose quality. Filters and lines should be checked and replaced if needed, especially if no stabilizer was used.
+- **Check the fuel system.** Fuel that sat in the tank over winter can lose quality. Filters and lines should be checked and replaced if needed, especially if no stabiliser was used.
 - **Get the cooling system ready again.** If the cooling system was filled with antifreeze, it needs to be removed or flushed according to the manufacturer's instructions before the first trip. When starting the engine, check that the cooling water stream is visibly flowing.
 - **Take the first start-up carefully.** After a long idle period, start the engine with an external water supply or with the boat already in the water, never dry, and pay attention to unusual noises or smells.
 
@@ -137,7 +137,7 @@ A few mistakes show up again and again during the spring check:
 
 Checking over your own boat isn't part of the theoretical Sportbootführerschein (SBF) exam, but for most owners it's just as much a part of everyday boating life as [winterizing in autumn](/en/blog/winterizing-a-boat-checklist-for-winter-storage/) or [trailering and launching](/en/blog/trailering-and-launching-a-boat/). If you own a boat, it pays to plan realistically for the ongoing costs of maintenance, mooring, and gear from the start, our [full cost overview for the Sportbootführerschein](/en/sbf-costs/) gives you a starting point.
 
-For the theoretical exam itself, targeted practice with the official question catalog remains the most important building block. With the [Boatpass app](/en/sbf-inland-exam-questions/) you can study the original [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exam questions and test yourself in exam mode to see how ready you are, before turning your attention to getting your own boat ready for the season.
+For the theoretical exam itself, targeted practice with the official question catalogue remains the most important building block. With the [BoatPass app](/en/sbf-inland-exam-questions/) you can study the original [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exam questions and test yourself in exam mode to see how ready you are, before turning your attention to getting your own boat ready for the season.
 
 ## Conclusion
 

@@ -2,10 +2,13 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
+import PageToc from '../../components/page/PageToc.astro';
+import PageStage from '../../components/page/PageStage.astro';
 import PageFacts from '../../components/page/PageFacts.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import Icon from '../../components/Icon.astro';
 import type { IconName } from '../../icons';
+import PageFaq from '../../components/page/PageFaq.astro';
 
 // EN-Gegenstück zum Navigationsaufgaben-Hub (/sbf-see-navigationsaufgaben/).
 // Inhalt 1:1 wie DE; Prüfungsfakten aus ELWIS und SpFV Anlage 3, Stand Oktober 2026.
@@ -27,7 +30,7 @@ const breadcrumbSchema = {
 const faqs = [
   {
     q: 'How many navigation tasks are there in the SBF Coastal?',
-    a: 'The official question catalog contains 15 navigation tasks. In the exam you get one of them, with 9 sub-questions. The sub-questions come from a fixed pool of 15 question types (catalog questions 286 to 300), for example true course, compass course, bearing, position or dead-reckoning error.',
+    a: 'The official question catalogue contains 15 navigation tasks. In the exam you get one of them, with 9 sub-questions. The sub-questions come from a fixed pool of 15 question types (catalogue questions 286 to 300), for example true course, compass course, bearing, position or dead-reckoning error.',
   },
   {
     q: 'How is the navigation task marked?',
@@ -35,7 +38,7 @@ const faqs = [
   },
   {
     q: 'What is the difference between the navigation task and the chart task?',
-    a: 'There is none. “Chart task” (Kartenaufgabe) is the everyday name, because you solve the navigation task on an excerpt of training chart D49. In the official catalog the part is called the navigation task (Navigationsaufgabe).',
+    a: 'There is none. “Chart task” (Kartenaufgabe) is the everyday name, because you solve the navigation task on an excerpt of training chart D49. In the official catalogue the part is called the navigation task (Navigationsaufgabe).',
   },
   {
     q: 'Which aids are allowed in the navigation task?',
@@ -213,10 +216,10 @@ const mistakes = [
     lang="en"
     eyebrow="SBF Coastal · Navigation task"
     lede="The chart task is the part of the SBF Coastal exam that the inland licence does not have. Here is how it is marked, which task types come up and how to solve each of them step by step."
-    ctaLabel="Practise navigation tasks"
     cta
   >
     SBF Coastal navigation task –<br />step by step
+    <PageStage slot="media" lang="en" photo="see" screen="see" />
   </PageHead>
 
   <PageLayout>
@@ -226,18 +229,19 @@ const mistakes = [
       title="At a glance"
       product="sbfSee"
       items={[
-        { k: 'Tasks in the catalog', v: '15 navigation tasks' },
+        { k: 'Tasks in the catalogue', v: '15 navigation tasks' },
         { k: 'In the exam', v: '1 task · 9 sub-questions' },
         { k: 'Pass mark', v: 'at least 7 of 9 points' },
         { k: 'Time', v: '60 min for the whole paper' },
         { k: 'Chart', v: 'Training chart D49' },
       ]}
     />
+    <PageToc slot="aside" lang="en" />
 
     <div class="pg-answer">
       <p class="pg-answer-label">In short</p>
       <p class="pg-answer-text">
-        In the SBF Coastal theory exam you solve one of 15 official navigation tasks on training chart D49. It has 9 sub-questions, each correct answer earns one point, and you pass with 7 points. The questions cover courses, course conversion, bearings, positions, distance, time, speed and chart symbols. Tides do not come up in the task.
+        In the SBF Coastal theory exam you solve one of 15 official navigation tasks on training chart D49. It has 9 sub-questions, each correct answer earns one point, and you pass <strong>with 7 points</strong>. The questions cover courses, course conversion, bearings, positions, distance, time, speed and chart symbols. Tides do not come up in the task.
       </p>
     </div>
 
@@ -249,7 +253,7 @@ const mistakes = [
       <div class="pg-cards pg-cards--3">
         <div class="pg-card">
           <p class="pg-card-label">Scope</p>
-          <p class="pg-card-text">15 tasks in the official catalog, one of them in the exam. The 9 sub-questions come from a pool of 15 question types.</p>
+          <p class="pg-card-text">15 tasks in the official catalogue, one of them in the exam. The 9 sub-questions come from a pool of 15 question types.</p>
         </div>
         <div class="pg-card">
           <p class="pg-card-label">Marking</p>
@@ -340,7 +344,7 @@ const mistakes = [
         </div>
         <div class="pg-card">
           <p class="pg-card-label">For practice</p>
-          <p class="pg-card-text">A printed copy of training chart D49 and the 15 tasks from the ELWIS catalog. Practise on paper, because there is no screen in the exam.</p>
+          <p class="pg-card-text">A printed copy of training chart D49 and the 15 tasks from the ELWIS catalogue. Practise on paper, because there is no screen in the exam.</p>
         </div>
         <div class="pg-card">
           <p class="pg-card-label">No calculator</p>
@@ -355,7 +359,7 @@ const mistakes = [
         <li><span><strong>Learn the tools:</strong> practise reading a course, plotting a course and measuring distance until the movements are second nature.</span></li>
         <li><span><strong>Automate the sums:</strong> work through course and bearing conversions with changing signs, always with a check.</span></li>
         <li><span><strong>Solve all 15 tasks:</strong> work through every official task once in full on the paper chart and compare it with the model solution.</span></li>
-        <li><span><strong>Under exam conditions:</strong> question paper and navigation task together in 60 minutes. In the <a href="/en/sbf-coastal-exam-questions/" class="pg-inline-link">Boatpass app</a> you practise the full ELWIS catalog and every navigation task in its nine sub-questions.</span></li>
+        <li><span><strong>Under exam conditions:</strong> question paper and navigation task together in 60 minutes. In the <a href="/en/sbf-coastal-exam-questions/" class="pg-inline-link">BoatPass app</a> you practise the full ELWIS catalogue and every navigation task in its nine sub-questions.</span></li>
       </ol>
       <p class="pg-note pg-note--after">
         How the whole exam works, from registration to the practical test, is explained on the page <a href="/en/sbf-exam/" class="pg-inline-link">SBF exam: how it works</a>.
@@ -364,14 +368,7 @@ const mistakes = [
 
     <section class="pg-section">
       <h2 class="pg-h2">Frequently asked questions about the navigation task</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
       <p class="pg-note pg-note--sm pg-note--after">
         Sources (in German): <a href={ELWIS_NAV} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – navigation tasks</a>, <a href={ELWIS_SCORE} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – marking scheme</a>, <a href={ELWIS_SEE} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – specific coastal questions</a> (tides: questions 249 to 255), <a href={SPFV_ANLAGE_3} target="_blank" rel="noopener noreferrer" class="pg-inline-link">SpFV, Annex 3</a> (marking and aids). As of October 2026.
       </p>
@@ -383,12 +380,9 @@ const mistakes = [
         <li><a href="/en/blog/sbf-coastal-navigation-tasks-explained/">SBF Coastal navigation tasks explained – structure and tips<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/course-conversion-sbf-coastal/">Course conversion for the SBF Coastal: true, magnetic and compass course<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/compass-variation-deviation-explained/">Magnetic compass, variation and deviation explained<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/bearing-collision-course-cpa-explained/">Bearing and collision course<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/how-to-read-a-nautical-chart/">How to read a nautical chart – symbols, depths and scale<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/tides-rule-of-twelfths/">Calculating tides with the rule of twelfths<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-coastal-exam-questions/">Practise SBF Coastal exam questions<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-coastal/">SBF Coastal: everything about the coastal licence<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/sbf-coastal-app/">SBF Coastal apps compared<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
     </section>
 

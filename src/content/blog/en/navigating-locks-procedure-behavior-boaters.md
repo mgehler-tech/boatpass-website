@@ -1,9 +1,9 @@
 ---
-title: "Navigating Locks: Procedure and Behavior for Recreational Boaters"
-seoTitle: "Navigating Locks: Procedure & Behavior"
-description: "Locking through with a recreational boat in Germany: signal lights, behavior in the chamber, self-service locks, and what you need for the SBF Inland exam."
+title: "Navigating Locks: Procedure and Behaviour for Recreational Boaters"
+seoTitle: "Navigating Locks: Procedure & Behaviour"
+description: "Locking through with a recreational boat in Germany: signal lights, behaviour in the chamber, self-service locks, and what you need for the SBF Inland exam."
 date: 2026-08-16
-updated: 2026-10-23
+updated: 2026-11-30
 tags: ["Exam Knowledge"]
 readingTime: 9
 lang: en
@@ -34,15 +34,21 @@ howTo:
       text: "Only release the lines once the water level has fully equalized and the exit signal is green, then start the engine and leave the chamber at moderate speed."
 ---
 
-You're approaching a lock, the gates are still closed, and a light signal is flashing in a color combination you can't immediately place. For many newcomers, the first lock passage with their own boat is one of the more unsettling moments on inland waterways. In reality, a lock transit follows a clear, consistent procedure every time. This article walks you through it step by step: how to read the signals, how to behave, and what matters inside the chamber.
+You're approaching a lock, the gates are still closed, and a light signal is flashing in a colour combination you can't immediately place. For many newcomers, the first lock passage with their own boat is one of the more unsettling moments on inland waterways. In reality, a lock transit follows a clear, consistent procedure every time. This article walks you through it step by step: how to read the signals, how to behave, and what matters inside the chamber.
 
 ## How a Lock Works
 
-A lock (Schleuse in German) equalizes the height difference between two water levels, for example where a river drops in elevation or where a canal and a lake sit at different heights. The core element is the lock chamber, an enclosed basin between two gates. If you're traveling upstream, the water level inside the chamber starts lower; during the locking process, water is let in until it matches the upper waterway, and only then does the upper gate open. Going downstream works the other way around: water is drained until the chamber matches the lower level.
+A lock (Schleuse in German) equalizes the height difference between two water levels, for example where a river drops in elevation or where a canal and a lake sit at different heights. The core element is the lock chamber, an enclosed basin between two gates. If you're travelling upstream, the water level inside the chamber starts lower; during the locking process, water is let in until it matches the upper waterway, and only then does the upper gate open. Going downstream works the other way around: water is drained until the chamber matches the lower level.
 
 As a skipper, the technical process happening in the background matters less than behaving correctly before, during, and after the transit, since that's what actually determines a safe and smooth passage.
 
 ## Reading the Lock Signals Correctly
+
+![Two red lights side by side](../../../assets/catalog/binnen/28.webp)
+*Bridge, barrage or lock closed. [Official question 28](/en/sbf-basic-questions/#question-28)*
+
+![Two green lights side by side](../../../assets/catalog/binnen/30.webp)
+*Entry clear, oncoming traffic stopped. [Official question 30](/en/sbf-basic-questions/#question-30)*
 
 Light signals at every lock govern when entry and exit are allowed. The system is standardized nationwide under the Binnenschifffahrtsstraßen-Ordnung, the German inland waterways regulation (you may already know similarly regulated signals from movable bridges, more on that in our article on [bridge clearance heights](/en/blog/bridge-clearance-heights-inland-waterways/)):
 
@@ -66,13 +72,13 @@ When you enter on green, keep your speed moderate and steer calmly toward the po
 
 Once you've reached your position, moor up, covered in detail in the next section. As a rule, don't leave the boat while inside the chamber, except when necessary to contact the lock personnel, for instance at a lock telephone confirming you're ready.
 
-## Behavior Inside the Chamber
+## Behaviour Inside the Chamber
 
 Inside the chamber, the water level changes by sometimes considerable amounts during the locking process, and your boat needs to move with it safely. That's why the most important rule for lines in a lock is this: never make a line fast around a bollard, holding cross, ring, or ladder. The line has to run freely and be paid out or taken in by hand, otherwise your boat risks snagging on the chamber wall as the water rises or falls, which in the worst case can capsize the boat or pull it underwater.
 
-Hold the lines loosely throughout the entire transit and keep adjusting them continuously, since incoming or outgoing water can create noticeable currents and turbulence inside the chamber for short periods. Make sure your boat doesn't collide with the chamber wall, the gates, protective fittings, or neighboring boats; well-placed fenders on both sides of your hull help here (you'll find more on fender placement and handling lines in our article on [docking and undocking](/en/blog/docking-undocking-harbor-maneuvers/)).
+Hold the lines loosely throughout the entire transit and keep adjusting them continuously, since incoming or outgoing water can create noticeable currents and turbulence inside the chamber for short periods. Make sure your boat doesn't collide with the chamber wall, the gates, protective fittings, or neighbouring boats; well-placed fenders on both sides of your hull help here (you'll find more on fender placement and handling lines in our article on [docking and undocking](/en/blog/docking-undocking-harbor-maneuvers/)).
 
-Switch off the engine as soon as you've moored, and only restart it once the exit is cleared by the green signal. This cuts down on exhaust fumes in the enclosed chamber and keeps prop wash from disturbing neighboring boats or their lines. Smoking is off-limits inside the chamber for safety reasons too.
+Switch off the engine as soon as you've moored, and only restart it once the exit is cleared by the green signal. This cuts down on exhaust fumes in the enclosed chamber and keeps prop wash from disturbing neighbouring boats or their lines. Smoking is off-limits inside the chamber for safety reasons too.
 
 ## Leaving the Lock
 
@@ -95,7 +101,7 @@ A frequent mistake is entering too fast, especially when the chamber already loo
 
 ## How This Shows Up in the SBF Exam
 
-Locks are part of the route-knowledge material (Streckenkenntnis) tested in the theory portion of the [SBF Inland](/en/sbf-inland/) exam. Typical questions cover the meaning of the light signals, the priority relationship between commercial and recreational traffic, and the basic rules for mooring inside the chamber. You'll find them collected, with answers and explanations, in the [SBF Inland exam questions on signboards, bridges and locks](/en/sbf-inland-exam-questions/signboards-bridges-locks/). The [official ELWIS question catalog](/en/sbf-inland-exam-questions/) tests less about the technical workings of a lock and more about reliably recognizing the signals and understanding why certain behavioral rules exist. With the **Boatpass app**, you can practice exactly these questions in exam mode and immediately see where any gaps remain before it counts in the real [SBF exam](/en/sbf-exam/).
+How to behave at locks is tested in the theory portion of the [SBF Inland](/en/sbf-inland/) exam. Typical questions cover the meaning of the light signals, the priority relationship between commercial and recreational traffic, and the basic rules for mooring inside the chamber. You'll find them collected, with answers and explanations, in the [SBF Inland exam questions on signboards, bridges and locks](/en/sbf-inland-exam-questions/signboards-bridges-locks/). The [official ELWIS question catalogue](/en/sbf-inland-exam-questions/) tests less about the technical workings of a lock and more about reliably recognising the signals and understanding why certain behavioural rules exist. With the **BoatPass app**, you can practice exactly these questions in exam mode and immediately see where any gaps remain before it counts in the real [SBF exam](/en/sbf-exam/).
 
 ## Conclusion
 

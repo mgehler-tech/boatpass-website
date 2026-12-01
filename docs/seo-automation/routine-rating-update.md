@@ -5,7 +5,7 @@ Diesen Text als **Prompt** der Claude Code Routine einfügen. Repository der Rou
 
 ---
 
-Du prüfst, ob sich Boatpass' Play-Store-Bewertung (Sterne-Score und Anzahl der
+Du prüfst, ob sich BoatPass' Play-Store-Bewertung (Sterne-Score und Anzahl der
 Bewertungen) seit dem letzten Check verändert hat, und aktualisierst den manuell
 gepflegten Wert im Repo entsprechend. Live-Scraping bei jedem Seiten-Build wurde
 bewusst verworfen (siehe Hintergrund unten) – stattdessen wird der Wert hier
@@ -21,9 +21,9 @@ Zuverlässigkeits-Check, der eine falsche Aktualisierung verhindert.
 
 Datenquelle im Repo: `src/data/apps.ts`, Eintrag `id: 'boatpass'`, Felder `rating`
 (Zahl, z. B. `5.0`) und `ratingCount` (Zahl, z. B. `8`). Von dort liest
-`getBoatpassRating()` in dieselbe Datei sowohl das Footer-Badge
-(`src/components/Footer.astro`), die TrustBar auf der Startseite
-(`src/components/TrustBar.astro`) als auch das `MobileApplication`-Schema
+`getBoatPassRating()` in dieselbe Datei sowohl die Bewertungszeile
+(`src/components/StoreRating.astro`, in Hero, Seitenköpfen und Footer) und die Rezensionen der
+Startseite (`src/components/home/HomeReviews.astro`) als auch das `MobileApplication`-Schema
 (`src/pages/index.astro`, `src/pages/en/index.astro`) und die
 App-Vergleichstabelle (`src/components/AppComparisonTable.astro`).
 

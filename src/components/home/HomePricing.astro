@@ -3,14 +3,15 @@
 // je Store aus data/stores (PlatformPrice zeigt auf iPhone/iPad den App-Store-
 // Preis) – nichts ist hier hart kodiert (Fragenzahlen der Pakete sind die
 // Summe ihrer Teile, Streichpreis und Ersparnis kommen je Store aus stores.ts).
-// Aufbau: das Modell (kostenlos → Vollzugang), dann zwei Gruppen mit den
-// Einzellizenzen als Zeilen und dem Paket der Gruppe als Karte daneben, dann
-// der Schein-Finder. Bewusst keine drei Karten mit hervorgehobener Mitte.
+// Aufbau: das Modell (kostenlos → Vollzugang), dann je Gruppe eine Tabelle mit
+// den Einzellizenzen und dem Paket als letzter Zeile, dann der Schein-Finder.
+// Bewusst keine drei Karten mit hervorgehobener Mitte.
 import Icon from '../Icon.astro';
 import SectionHead from './SectionHead.astro';
 import StoreCta from './StoreCta.astro';
 import PlatformPrice from '../PlatformPrice.astro';
 import { useTranslations } from '../../i18n/index';
+import { SHARED_BASIS_QUESTIONS } from '../../data/catalogs';
 import { PLAY_STORE_URL, PRICES, bundleSaving, formatPrice, priceNote, type ProductKey } from '../../data/stores';
 
 interface Props {
@@ -37,23 +38,22 @@ const finderUrl = de ? '/tools/welcher-bootsfuehrerschein/' : '/en/tools/which-b
 type Row = {
   name: string;
   sub: string;
-  note?: string;
   questions: string;
-  topics?: string;
+  /** Zusatz unter der Fragenzahl, z. B. „+ 15 Navigationsaufgaben". */
+  extra?: string;
   product: ProductKey;
   href: string;
-  action: string;
 };
 
-/** Das Paket einer Gruppe: eigene Karte neben den Zeilen (Spec Runde 2, 5.2). */
+/** Das Paket einer Gruppe: letzte Zeile der Tabelle. */
 type Bundle = {
   name: string;
   sub: string;
   questions: string;
+  extra?: string;
   product: ProductKey;
   /** Die enthaltenen Einzelprodukte (Streichpreis, Ersparnis, Katalogzahl). */
   parts: ProductKey[];
-  badge: string;
   choose: string;
 };
 
@@ -64,21 +64,21 @@ const groups: { key: 'sbf' | 'funk'; title: string; note?: string; rows: Row[]; 
     key: 'sbf',
     title: p.sbfHeading,
     rows: [
-      { name: p.catalog1Name, sub: p.catalog1Tagline, questions: p.catalog1Questions, topics: p.catalog1Themes, product: 'sbfBinnen', href: de ? '/sbf-binnen/' : '/en/sbf-inland/', action: p.detailsLink },
-      { name: p.catalog2Name, sub: p.catalog2Desc, note: p.catalog2Highlight, questions: p.catalog2Questions, topics: p.catalog2Themes, product: 'sbfSee', href: de ? '/sbf-see/' : '/en/sbf-coastal/', action: p.detailsLink },
+      { name: p.catalog1Name, sub: p.catalog1Tagline, questions: p.catalog1Questions, product: 'sbfBinnen', href: de ? '/sbf-binnen/' : '/en/sbf-inland/' },
+      { name: p.catalog2Name, sub: p.catalog2Desc, questions: p.catalog2Questions, extra: p.catalog2Extra, product: 'sbfSee', href: de ? '/sbf-see/' : '/en/sbf-coastal/' },
     ],
-    bundle: { name: h.bundleName, sub: p.bundleTagline, questions: sum(p.catalog1Questions, p.catalog2Questions), product: 'bundleSbf', parts: ['sbfBinnen', 'sbfSee'], badge: p.bundleLabel, choose: p.bundleChoose },
+    bundle: { name: h.bundleName, sub: p.bundleTagline, questions: sum(p.catalog1Questions, p.catalog2Questions, String(-SHARED_BASIS_QUESTIONS)), extra: p.catalog2Extra, product: 'bundleSbf', parts: ['sbfBinnen', 'sbfSee'], choose: p.bundleChoose },
   },
   {
     key: 'funk',
     title: p.funkHeading,
     note: p.funkSubtitle,
     rows: [
-      { name: 'SRC', sub: de ? 'Seefunk (Küste)' : 'Sea radio (coastal)', questions: p.srcQuestions, topics: p.srcThemes, product: 'src', href: de ? '/src/' : '/en/src/', action: p.funkMore },
-      { name: 'UBI', sub: de ? 'Binnenfunk' : 'Inland radio', questions: p.catalog3Questions, topics: p.catalog3Themes, product: 'ubi', href: de ? '/ubi/' : '/en/ubi/', action: p.funkMore },
-      { name: 'LRC', sub: de ? 'Seefunk (weltweit)' : 'Sea radio (worldwide)', questions: p.lrcQuestions, topics: p.lrcThemes, product: 'lrc', href: de ? '/lrc/' : '/en/lrc/', action: p.funkMore },
+      { name: 'SRC', sub: de ? 'Seefunk (Küste)' : 'Sea radio (coastal)', questions: p.srcQuestions, product: 'src', href: de ? '/src/' : '/en/src/' },
+      { name: 'UBI', sub: de ? 'Binnenfunk' : 'Inland radio', questions: p.catalog3Questions, product: 'ubi', href: de ? '/ubi/' : '/en/ubi/' },
+      { name: 'LRC', sub: de ? 'Seefunk (weltweit)' : 'Sea radio (worldwide)', questions: p.lrcQuestions, product: 'lrc', href: de ? '/lrc/' : '/en/lrc/' },
     ],
-    bundle: { name: h.funkBundleName, sub: h.funkBundleTagline, questions: sum(p.catalog3Questions, p.srcQuestions, p.lrcQuestions), product: 'bundleFunk', parts: ['ubi', 'src', 'lrc'], badge: p.bundleLabel, choose: p.bundleChoose },
+    bundle: { name: h.funkBundleName, sub: h.funkBundleTagline, questions: sum(p.catalog3Questions, p.srcQuestions, p.lrcQuestions), product: 'bundleFunk', parts: ['ubi', 'src', 'lrc'], choose: p.bundleChoose },
   },
 ];
 // Der Preishinweis gilt für alle Preise und steht am Ende der letzten Gruppe.
@@ -117,62 +117,53 @@ const lastGroup = groups[groups.length - 1].key;
       </div>
     </div>
 
-    <!-- Tarifliste: Einzellizenzen als Zeilen, das Paket der Gruppe als Karte daneben -->
+    <!-- Tarifliste je Gruppe: Einzellizenzen als Zeilen, das Paket als letzte,
+         hinterlegte Zeile. Preise stehen rechtsbündig untereinander. -->
     {groups.map(group => (
       <div class="hp-group">
         <div class="hp-group-head" data-reveal>
           <h3 class="hp-group-title">{group.title}</h3>
           {group.note && <p class="hp-group-note">{group.note}</p>}
         </div>
-        <div class="hp-group-body">
-          <ul class="hp-rows">
-            {group.rows.map(row => (
-              <li data-reveal>
-                <!-- Die ganze Zeile ist der Link zur Detailseite; der Name der
-                     Zeile ergibt sich aus ihrem Inhalt plus „, Details ansehen". -->
-                <a class="hp-row" href={row.href}>
-                  <span class="hp-name">
-                    <span class="hp-name-main">{row.name}</span>
-                    <span class="hp-name-sub">{row.sub}</span>
-                    {row.note && <span class="hp-name-note">{row.note}</span>}
-                  </span>
-                  <span class="hp-cell hp-cell--q h-num"><strong>{row.questions}</strong> {h.colQuestions}</span>
-                  <span class="hp-cell hp-cell--t h-num">{row.topics ? <Fragment><strong>{row.topics}</strong> {h.colTopics}</Fragment> : <span aria-hidden="true">—</span>}</span>
-                  <span class="hp-price">
-                    <span class="hp-price-num h-num"><PlatformPrice product={row.product} lang={lang} /></span>
-                    <span class="hp-price-sub">{h.once}</span>
-                  </span>
-                  <span class="hp-chevron" aria-hidden="true"><Icon name="chevronRight" size={18} strokeWidth={2.25} /></span>
-                  <span class="sr-only">, {row.action}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-          <aside class="hp-bundle" aria-labelledby={`hp-bundle-${group.key}`} data-reveal>
-            <span class="hp-badge">{group.bundle.badge}</span>
-            <h4 id={`hp-bundle-${group.key}`} class="hp-bundle-title">{group.bundle.name}</h4>
-            <p class="hp-bundle-sub">{group.bundle.sub}</p>
-            <p class="hp-bundle-meta h-num"><strong>{group.bundle.questions}</strong> {h.colQuestions} · {group.bundle.parts.length} {p.catalogsLabel}</p>
-            <p class="hp-bundle-price h-num"><PlatformPrice product={group.bundle.product} lang={lang} /></p>
-            <p class="hp-bundle-save">
-              {bundleInfo(group.bundle.product, group.bundle.parts).map(b => (
-                <span class={b.cls}><s class="h-num">{b.strike}</s>{` · ${saveLabel} ${b.save}`}</span>
-              ))}
-            </p>
-            <a class="h-btn h-btn--sm hp-bundle-cta" href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="pricing-bundle">
-              {group.bundle.choose}<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /><span class="sr-only h-off-desktop">{h.newTab}</span>
+        <ul class="hp-rows" data-reveal>
+          {group.rows.map(row => (
+            <li>
+              <!-- Die ganze Zeile ist der Link zur Detailseite. -->
+              <a class="hp-row" href={row.href}>
+                <span class="hp-name">
+                  <span class="hp-name-main">{row.name}</span>
+                  <span class="hp-name-sub">{row.sub}</span>
+                </span>
+                <span class="hp-cell hp-cell--q h-num">{row.questions} {h.colQuestions}{row.extra && <span class="hp-extra">{row.extra}</span>}</span>
+                <span class="hp-price h-num"><PlatformPrice product={row.product} lang={lang} /></span>
+                <span class="hp-go">Details<Icon name="chevronRight" size={16} strokeWidth={2.25} class="hp-chevron" /></span>
+              </a>
+            </li>
+          ))}
+          <li>
+            <a class="hp-row hp-row--bundle" href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="pricing-bundle" data-paket={group.key}>
+              <span class="hp-name">
+                <span class="hp-name-main">{group.bundle.name}</span>
+                <span class="hp-name-sub">{group.bundle.sub}</span>
+              </span>
+              <span class="hp-cell hp-cell--q h-num">
+                {group.bundle.questions} {h.colQuestions}{group.bundle.extra && <span class="hp-extra">{group.bundle.extra}</span>}
+                <span class="hp-save">{bundleInfo(group.bundle.product, group.bundle.parts).map(x => <span class={x.cls}>{`${saveLabel} ${x.save}`}</span>)}</span>
+              </span>
+              <span class="hp-price h-num">
+                <PlatformPrice product={group.bundle.product} lang={lang} />
+                <s class="hp-strike"><span class="sr-only">{de ? 'statt ' : 'instead of '}</span>{bundleInfo(group.bundle.product, group.bundle.parts).map(x => <span class={x.cls}>{x.strike}</span>)}</s>
+              </span>
+              <span class="hp-go"><span class="h-btn h-btn--sm hp-buy">{group.bundle.choose}</span><span class="sr-only h-off-desktop">{h.newTab}</span></span>
             </a>
-            <p class="hp-bundle-note">{p.bundleNote}</p>
-          </aside>
-          {/* Preishinweis je Store (PAngV), Text passend zum Gerät. Direkt am
-              Ende der Preisliste statt unter dem ganzen Block: Am Desktop steht
-              er unter den Zeilen, am Handy nach der letzten Karte. */}
-          {group.key === lastGroup && (
-            <p class="hp-price-note" data-reveal>
-              <span class="pp-android">{priceNote('android', lang)}</span><span class="pp-ios">{priceNote('ios', lang)}</span>
-            </p>
-          )}
-        </div>
+          </li>
+        </ul>
+        {/* Preishinweis je Store (PAngV), Text passend zum Gerät. */}
+        {group.key === lastGroup && (
+          <p class="hp-price-note" data-reveal>
+            <span class="pp-android">{priceNote('android', lang)}</span><span class="pp-ios">{priceNote('ios', lang)}</span>
+          </p>
+        )}
       </div>
     ))}
 
@@ -209,29 +200,31 @@ const lastGroup = groups[groups.length - 1].key;
     .hp-plan + .hp-plan { border-top: 0; border-left: 1px solid var(--h-line); }
   }
   .hp-plan--cta { display: flex; align-items: center; }
-  .hp-plan-label { margin: 0; font-family: var(--h-sans); font-size: 13px; color: var(--h-muted); }
+  .hp-plan-label { margin: 0; font-family: var(--h-sans); font-size: var(--h-t1); color: var(--h-muted); }
   .hp-plan-price {
     margin: 8px 0 6px;
     font-family: var(--h-display);
+    word-spacing: var(--h-ws);
     font-stretch: 82%;
     font-weight: 720;
-    font-size: clamp(2.4rem, 4vw, 3.2rem);
+    font-size: clamp(var(--h-t8), 4vw, 3.2rem);
     line-height: 1;
     color: var(--h-ink);
   }
   .hp-plan-unit {
     font-family: var(--h-sans);
     font-stretch: 100%;
-    font-size: 13px;
+    font-size: var(--h-t1);
     font-weight: 400;
+    word-spacing: normal;
     color: var(--h-muted);
   }
-  .hp-plan-sub { margin: 0; font-size: 15px; color: var(--h-muted); }
+  .hp-plan-sub { margin: 0; font-size: var(--h-t3); color: var(--h-muted); }
   .hp-plan-list {
     margin: 14px 0 0;
     padding: 0;
     list-style: none;
-    font-size: 15px;
+    font-size: var(--h-t3);
     line-height: 1.5;
     color: var(--h-text);
   }
@@ -247,177 +240,83 @@ const lastGroup = groups[groups.length - 1].key;
     align-items: baseline;
     justify-content: space-between;
     gap: 4px 24px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid var(--h-line-2);
+    margin-bottom: 14px;
   }
   .hp-group-title {
     margin: 0;
     font-family: var(--h-display);
+    word-spacing: var(--h-ws);
     font-stretch: 84%;
     font-weight: 700;
-    font-size: clamp(1.4rem, 2.2vw, 1.8rem);
+    font-size: clamp(var(--h-t6), 2.2vw, var(--h-t7));
     line-height: 1.1;
     color: var(--h-ink);
   }
-  .hp-group-note { margin: 0; font-family: var(--h-sans); font-size: 13px; color: var(--h-muted); }
+  .hp-group-note { margin: 0; font-family: var(--h-sans); font-size: var(--h-t1); color: var(--h-muted); }
 
-  /* Die Liste ist Größen-Container: Die Zeile wird nach ihrer eigenen Breite
-     fünfspaltig, nicht nach dem Viewport. Neben der Karte (ab 1024 px) ist sie
-     erst ab etwa 1200 px Fensterbreite breit genug; darunter stapelt sie. */
-  .hp-rows { margin: 0; padding: 0; list-style: none; container-type: inline-size; }
-  /* Haarlinie am Listenelement, damit sie bündig mit der Gruppenlinie beginnt
-     (der Link darunter ragt für die Hover-Fläche 12 px nach links hinaus). */
-  .hp-rows > li { border-bottom: 1px solid var(--h-line-2); }
-
-  /* ── Gruppe: Zeilen links, Paket-Karte rechts (Spec Runde 2, 5.2) ── */
-  .hp-group-body { display: grid; gap: 24px; }
-  @media (min-width: 1024px) {
-    .hp-group-body {
-      grid-template-columns: minmax(0, 1fr) 340px;
-      gap: 0 40px;
-      align-items: start;
-    }
-  }
-  .hp-bundle {
-    padding: 24px;
+  .hp-rows {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow: hidden;
+    border: 1px solid var(--h-line);
     border-radius: var(--h-r);
     background: var(--h-card);
-    box-shadow: inset 0 0 0 1px var(--h-line), 0 1px 2px rgba(11, 21, 48, 0.04), 0 18px 44px -30px rgba(11, 21, 48, 0.3);
   }
-  @media (min-width: 640px) {
-    .hp-bundle { padding: 28px; }
-  }
-  .hp-bundle .hp-badge { display: inline-block; }
-  .hp-bundle-title {
-    margin: 12px 0 0;
-    font-family: var(--h-display);
-    font-stretch: 84%;
-    font-weight: 700;
-    font-size: 26px;
-    line-height: 1.05;
-    color: var(--h-ink);
-  }
-  .hp-bundle-sub { margin: 6px 0 0; font-size: 14.5px; line-height: 1.5; color: var(--h-muted); }
-  .hp-bundle-meta { margin: 14px 0 0; font-family: var(--h-sans); font-size: 13px; color: var(--h-muted); }
-  .hp-bundle-meta strong { font-weight: 500; font-size: 15px; color: var(--h-ink); }
-  .hp-bundle-price {
-    margin: 16px 0 0;
-    font-family: var(--h-display);
-    font-stretch: 82%;
-    font-weight: 720;
-    font-size: 36px;
-    line-height: 1;
-    color: var(--h-ink);
-  }
-  .hp-bundle-save { margin: 6px 0 0; font-family: var(--h-sans); font-size: 13px; color: var(--h-blue-ink); }
-  .hp-bundle-cta { margin-top: 20px; }
-  .hp-bundle-note { margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: var(--h-muted); }
-  /* Preishinweis: mindestens 13 px in --h-muted (6:1 auf Papier), weil
-     Ehrlichkeit bei Preisen ein Grundsatz ist (PRODUCT.md) und kein
-     Kleingedrucktes sein soll. */
-  .hp-price-note {
-    max-width: 72ch;
-    margin: 0;
-    font-size: 13.5px;
-    line-height: 1.55;
-    color: var(--h-muted);
-  }
-  @media (min-width: 1024px) {
-    /* Zeilen und Hinweis links untereinander, die Karte rechts über beide
-       Reihen. Die zweite Reihe ist flexibel: Ist die Karte höher als die
-       Zeilen, wächst nur diese Reihe, und der Hinweis bleibt direkt unter
-       der letzten Zeile statt unter der Karte. */
-    .hp-group-body:has(> .hp-price-note) { grid-template-rows: auto 1fr; }
-    .hp-group-body:has(> .hp-price-note) > .hp-rows { grid-column: 1; grid-row: 1; }
-    .hp-group-body:has(> .hp-price-note) > .hp-bundle { grid-column: 2; grid-row: 1 / span 2; }
-    .hp-group-body > .hp-price-note { grid-column: 1; grid-row: 2; padding-top: 16px; }
-  }
-  /* Zeile = Link. Negativer Außenabstand plus gleich großer Innenabstand,
-     damit die Hover-Fläche über den Text hinausreicht, ohne das Raster zu
-     verschieben. */
+  .hp-rows > li + li { border-top: 1px solid var(--h-line); }
   .hp-row {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas:
-      'name chev'
-      'q t'
-      'price price';
-    gap: 10px 16px;
+    gap: 2px 12px;
     align-items: baseline;
-    min-height: 72px;
-    margin-inline: -12px;
-    padding: 20px 12px;
-    border-radius: var(--h-r-sm);
+    padding: 14px 18px;
     color: inherit;
     text-decoration: none;
     transition: background-color 0.2s ease;
   }
   .hp-row:hover { background: var(--h-blue-wash); }
-  .hp-row:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
-  .hp-name { grid-area: name; }
-  .hp-cell--q { grid-area: q; }
-  .hp-cell--t { grid-area: t; }
-  .hp-price { grid-area: price; }
-  .hp-chevron {
-    grid-area: chev;
-    justify-self: end;
-    align-self: center;
-    color: var(--h-blue-ink);
-    transition: transform 0.3s var(--h-ease);
-  }
-  .hp-chevron svg { display: block; }
-  .hp-row:hover .hp-chevron { transform: translateX(4px); }
-  /* Fünf Spalten erst, wenn der Name mindestens ~215 px bekommt
-     (720 − 506 px feste Spalten und Abstände). */
-  @container (min-width: 720px) {
-    .hp-row {
-      grid-template-columns: minmax(0, 1fr) 110px 110px 170px 20px;
-      grid-template-areas: 'name q t price chev';
-      gap: 24px;
-      padding: 22px 12px;
-    }
-  }
-
-  .hp-name { display: flex; flex-direction: column; gap: 3px; }
-  .hp-name-main {
-    display: inline-flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 10px;
+  .hp-row:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -3px; border-radius: var(--h-r); }
+  .hp-name { display: flex; flex-direction: column; gap: 2px; grid-row: 1; grid-column: 1; min-width: 0; }
+  .hp-name-main { font: 650 var(--h-t5)/1.3 var(--h-sans); color: var(--h-ink); }
+  .hp-name-sub { font-size: var(--h-t2); line-height: 1.45; color: var(--h-muted); }
+  .hp-extra { margin-left: 0.4em; }
+  .hp-extra + .hp-save { display: block; margin-left: 0; }
+  .hp-cell { grid-row: 2; grid-column: 1 / -1; font: 400 var(--h-t2)/1.5 var(--h-sans); color: var(--h-muted); }
+  .hp-price {
+    grid-row: 1;
+    grid-column: 2;
     font-family: var(--h-display);
-    font-stretch: 84%;
-    font-weight: 700;
-    font-size: 24px;
-    line-height: 1.1;
-    color: var(--h-ink);
-  }
-  .hp-badge {
-    padding: 2px 9px;
-    border: 1px solid var(--h-blue-ink);
-    border-radius: var(--h-r-pill);
-    font-family: var(--h-sans);
-    font-stretch: 100%;
-    font-size: 11.5px;
-    font-weight: 500;
-    color: var(--h-blue-ink);
-  }
-  .hp-name-sub { font-size: 14.5px; color: var(--h-muted); }
-  .hp-name-note { font-family: var(--h-sans); font-size: 12.5px; color: var(--h-text); }
-
-  .hp-cell { font-family: var(--h-sans); font-size: 13px; color: var(--h-muted); }
-  .hp-cell strong { font-weight: 500; color: var(--h-ink); font-size: 15px; }
-
-  .hp-price { display: flex; flex-direction: column; gap: 2px; }
-  .hp-price-num {
-    font-family: var(--h-display);
+    word-spacing: var(--h-ws);
     font-stretch: 82%;
     font-weight: 720;
-    font-size: 24px;
-    line-height: 1;
+    font-size: var(--h-t6);
+    line-height: 1.2;
+    text-align: right;
+    white-space: nowrap;
     color: var(--h-ink);
   }
-  .hp-price-sub { font-family: var(--h-sans); font-size: 12.5px; color: var(--h-muted); }
-
+  .hp-strike { display: block; font: 400 var(--h-t2)/1.3 var(--h-sans); word-spacing: normal; color: var(--h-muted); }
+  .hp-save { margin-left: 14px; font-weight: 600; color: var(--h-stbd-ink); }
+  .hp-go { display: none; align-items: center; justify-self: end; gap: 6px; font: 650 var(--h-t3)/1.3 var(--h-sans); color: var(--h-blue-ink); }
+  .hp-chevron { transition: transform 0.3s var(--h-ease); }
+  .hp-row:hover .hp-chevron { transform: translateX(4px); }
+  /* Das Paket: hinterlegt, mit Kaufbutton als Teil der Zeile. */
+  .hp-row--bundle { background: var(--h-blue-wash); }
+  .hp-row--bundle .hp-go { display: grid; grid-column: 1 / -1; justify-self: stretch; margin-top: 10px; }
+  .hp-buy { justify-content: center; padding-inline: 20px; }
+  .hp-row--bundle:hover .hp-buy { background: var(--h-btn-hover); }
+  @media (min-width: 760px) {
+    .hp-row { grid-template-columns: minmax(0, 1fr) 260px 130px 150px; gap: 24px; align-items: center; padding: 16px 28px; }
+    .hp-name-sub, .hp-cell { font-size: var(--h-t3); }
+    .hp-cell { grid-row: 1; grid-column: 2; }
+    .hp-extra { display: block; margin-left: 0; font-size: var(--h-t2); }
+    .hp-price { grid-column: 3; font-size: var(--h-t6); }
+    .hp-go, .hp-row--bundle .hp-go { display: inline-flex; grid-column: 4; justify-self: end; margin: 0; }
+  }
+  /* Preishinweis: mindestens 13 px in --h-muted (6:1 auf Papier), weil
+     Ehrlichkeit bei Preisen ein Grundsatz ist (PRODUCT.md) und kein
+     Kleingedrucktes sein soll. */
+  .hp-price-note { max-width: 72ch; margin: 14px 0 0; font-size: var(--h-t2); line-height: 1.55; color: var(--h-muted); }
 
   /* ── Schein-Finder ── */
   .hp-finder {
@@ -433,13 +332,13 @@ const lastGroup = groups[groups.length - 1].key;
     text-decoration: none;
   }
   .hp-finder-text { display: flex; flex-direction: column; gap: 2px; }
-  .hp-finder-text strong { font-size: 17px; color: var(--h-ink); }
-  .hp-finder-text span { font-size: 15px; color: var(--h-muted); }
+  .hp-finder-text strong { font-size: var(--h-t5); color: var(--h-ink); }
+  .hp-finder-text span { font-size: var(--h-t3); color: var(--h-muted); }
   .hp-finder-cta { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: var(--h-blue-ink); transition: gap 0.3s var(--h-ease); }
   .hp-finder:hover .hp-finder-cta { gap: 10px; }
   .hp-finder:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 4px; }
 
   @media (prefers-reduced-motion: reduce) {
-    .hp-row, .hp-chevron, .hp-finder-cta, .h-btn-arrow { transition: none; }
+    .hp-row, .hp-chevron, .hp-finder-cta { transition: none; }
   }
 </style>

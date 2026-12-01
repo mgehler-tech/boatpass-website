@@ -30,6 +30,7 @@ export function applyTheme(theme: Theme): void {
   } catch {
     /* privater Modus o. ä.: Zustand gilt dann nur für diese Seite */
   }
+  window.__themeMedia?.();
   syncThemeToggles();
 }
 

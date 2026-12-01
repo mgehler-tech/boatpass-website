@@ -57,7 +57,8 @@ function initJourney() {
   let shown = '';
   let prevTimer = 0;
   let tourTimer = 0;
-  const selected = steps.map(() => 0);
+  // Unter 1024 px zeigt jede Karte zuerst den Screen, der die Etappe am besten erklärt.
+  const selected = steps.map((s) => (desktop.matches ? 0 : Number(s.dataset.mobileScreen ?? 0)));
   const toured = steps.map(() => false);
 
   // Zeigt Screen k der Etappe i: auf der Bühne (Wisch), im Handy der Etappe
@@ -130,7 +131,9 @@ function initJourney() {
       toured[i] = true;
       // Am Desktop zeigt die Bühne die Etappe des gedrückten Chips.
       if (desktop.matches) activate(i);
+      else steps[i].dataset.picked = '';
       show(i, k);
+      if (!desktop.matches) chip.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     });
     chip.addEventListener('pointerenter', () => {
       if (current === i) stopTour();
@@ -153,6 +156,45 @@ function initJourney() {
   );
   steps.forEach((s) => io.observe(s));
   activate(0);
+  if (!desktop.matches) selected.forEach((k, i) => show(i, k));
+}
+
+/* ── Lernweg unter 1024 px: Punkte zur Wischreihe ─────────────────────── */
+function initJourneyRow() {
+  const row = document.querySelector<HTMLElement>('.hj-steps');
+  const dots = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-hj-dot]'));
+  if (!row || !dots.length) return;
+  const cards = Array.from(row.children) as HTMLElement[];
+  const small = window.matchMedia('(max-width: 1023.98px)');
+  // Nur als Wischreihe ein Tab-Stopp (WCAG 2.1.1); am Desktop stehen alle Etappen da.
+  const sync = () => {
+    if (small.matches) {
+      row.tabIndex = 0;
+      row.setAttribute('aria-label', row.dataset.rowLabel ?? '');
+    } else {
+      row.removeAttribute('tabindex');
+      row.removeAttribute('aria-label');
+    }
+  };
+  sync();
+  small.addEventListener('change', sync);
+  const mark = () => {
+    const end = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4;
+    let on = 0;
+    cards.forEach((c, i) => { if (c.offsetLeft - row.offsetLeft - row.scrollLeft < row.clientWidth * 0.4) on = i; });
+    if (end) on = cards.length - 1;
+    dots.forEach((d, i) => (i === on ? d.setAttribute('aria-current', 'true') : d.removeAttribute('aria-current')));
+  };
+  let queued = false;
+  row.addEventListener('scroll', () => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => { queued = false; mark(); });
+  }, { passive: true });
+  dots.forEach((d, i) => d.addEventListener('click', () => {
+    const c = cards[i];
+    row.scrollTo({ left: c.offsetLeft - row.offsetLeft - parseFloat(getComputedStyle(row).paddingLeft), behavior: motion ? 'smooth' : 'auto' });
+  }));
 }
 
 /* ── Einblenden beim Scrollen ─────────────────────────────────────────────
@@ -289,3 +331,4 @@ if (motion) {
 }
 
 initJourney();
+initJourneyRow();

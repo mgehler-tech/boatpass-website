@@ -2,17 +2,20 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
+import PageStage from '../components/page/PageStage.astro';
 import PageFacts from '../components/page/PageFacts.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
+import { practiceUrl } from '../data/catalog';
 import CatalogHubTopics from '../components/catalog/CatalogHubTopics.astro';
 import Icon from '../components/Icon.astro';
 import type { IconName } from '../icons';
+import PageFaq from '../components/page/PageFaq.astro';
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://boatpass.de/" },
+    { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
     { "@type": "ListItem", "position": 2, "name": "SBF See", "item": "https://boatpass.de/sbf-see/" },
     { "@type": "ListItem", "position": 3, "name": "Prüfungsfragen", "item": "https://boatpass.de/sbf-see-pruefungsfragen/" },
   ],
@@ -26,11 +29,11 @@ const faqs = [
   },
   {
     q: 'Wie funktioniert die Navigationsaufgabe?',
-    a: 'In der Navigationsaufgabe arbeitest du mit einer Seekarte: Kurse ablesen und umrechnen, Peilungen eintragen und Positionen bestimmen. Von den 9 Fragen musst du mindestens 7 richtig beantworten. Genau dieser Teil wird in der Boatpass-App mit realem Navigationsteil geübt.',
+    a: 'In der Navigationsaufgabe arbeitest du mit einer Seekarte: Kurse ablesen und umrechnen, Peilungen eintragen und Positionen bestimmen. Von den 9 Fragen musst du mindestens 7 richtig beantworten. Genau dieser Teil wird in der BoatPass-App mit realem Navigationsteil geübt.',
   },
   {
     q: 'Wo finde ich die offiziellen SBF-See-Prüfungsfragen?',
-    a: 'Der amtliche Fragenkatalog See wird von ELWIS kostenlos herausgegeben. In der Boatpass-App lernst du den vollständigen aktuellen Katalog für Küste und Seeschifffahrtsstraßen – inklusive Prüfungssimulation mit Navigationsteil.',
+    a: 'Der amtliche Fragenkatalog See wird vom Bundesverkehrsministerium bekannt gemacht und über ELWIS kostenlos veröffentlicht. In der BoatPass-App lernst du den vollständigen aktuellen Katalog für Küste und Seeschifffahrtsstraßen – inklusive Prüfungssimulation mit Navigationsteil.',
   },
   {
     q: 'Wie viele Fragen muss ich richtig haben, um zu bestehen?',
@@ -64,10 +67,14 @@ const faqSchema = {
     lang="de"
     eyebrow="SBF See Prüfungsfragen"
     lede="Der komplette amtliche ELWIS-Katalog See – plus die Navigationsaufgabe mit realem Navigationsteil. Übe alle 39 Prüfungsfragen unter echten Bedingungen."
-    ctaLabel="Kostenlos Fragen üben"
-    cta
+    stageFrom="desktop"
   >
-    SBF See Fragen –<br />inklusive Navigation üben
+    SBF See Fragen üben,<br />mit Navigation
+    <Fragment slot="actions">
+      <a class="h-btn h-btn--plain" href="#themen">Fragen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a class="h-btn2" href={practiceUrl('see', 'de')}>Fragebogen starten</a>
+    </Fragment>
+    <PageStage slot="media" lang="de" photo="see" screen="see" eager={false} />
   </PageHead>
 
   <PageLayout>
@@ -85,12 +92,15 @@ const faqSchema = {
       ]}
     />
 
+    <!-- Üben zuerst: alle Themen und der Fragebogen direkt unter dem Kopf -->
+    <CatalogHubTopics lang="de" catalog="see" />
+
     <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
     <section class="pg-section">
       <div class="pg-answer">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
-          Der amtliche SBF-See-Fragenkatalog umfasst 285 Fragen (72 Basis- + 213 spezifische See-Fragen). Die Theorieprüfung besteht aus 39 Fragen in 60 Minuten: 30 Standardfragen (7 Basis + 23 spezifische) plus 9 Fragen zur Navigationsaufgabe auf der Seekarte. Bestanden hat, wer mindestens 5 von 7 Basisfragen, 18 von 23 spezifischen Fragen und 7 von 9 Navigationsfragen richtig hat. Boatpass trainiert den vollständigen ELWIS-Katalog inklusive realem Navigationsteil.
+          Der amtliche SBF-See-Fragenkatalog umfasst 285 Fragen (72 Basis- + 213 spezifische See-Fragen). Die Theorieprüfung besteht aus <strong>39 Fragen in 60 Minuten</strong>: 30 Standardfragen (7 Basis + 23 spezifische) plus 9 Fragen zur Navigationsaufgabe auf der Seekarte. Bestanden hat, wer mindestens <strong>5 von 7 Basisfragen</strong>, <strong>18 von 23 spezifischen Fragen</strong> und <strong>7 von 9 Navigationsfragen</strong> richtig hat. BoatPass trainiert den vollständigen ELWIS-Katalog inklusive realem Navigationsteil.
         </p>
       </div>
     </section>
@@ -99,18 +109,16 @@ const faqSchema = {
     <section class="pg-section">
       <h2 class="pg-h2">Der offizielle SBF-See-Fragenkatalog</h2>
       <p class="pg-p">
-        Die <strong>Prüfungsfragen für den SBF See</strong> stammen aus dem amtlichen Fragenkatalog (bekannt gemacht vom BMDV, veröffentlicht über ELWIS) für die <strong>Seeschifffahrtsstraßen</strong> (Nord- und Ostsee). Er umfasst <strong>72 Basisfragen und 213 spezifische See-Fragen</strong> (zusammen 285 Fragen). Dazu kommt der entscheidende Teil, den es beim Binnen nicht gibt: die <strong>Navigationsaufgabe</strong>.
+        Die <strong>Prüfungsfragen für den SBF See</strong> stammen aus dem amtlichen Fragenkatalog (bekannt gemacht vom Bundesverkehrsministerium, veröffentlicht über ELWIS) für die <strong>Seeschifffahrtsstraßen</strong> (Nord- und Ostsee). Er umfasst <strong>72 Basisfragen und 213 spezifische See-Fragen</strong> (zusammen 285 Fragen). Dazu kommt der entscheidende Teil, den es beim Binnen nicht gibt: die <strong>Navigationsaufgabe</strong>.
       </p>
       <p class="pg-p">
         Die Theorieprüfung umfasst insgesamt <strong>39 Fragen in 60 Minuten</strong> – 30 Standardfragen plus 9 Fragen zur Navigationsaufgabe auf der Seekarte.
       </p>
       <p class="pg-note pg-note--sm pg-note--after">
-        Quelle: amtlicher Fragenkatalog des BMDV, gültig seit 01.08.2023, kostenlos veröffentlicht über <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
+        Quelle: amtlicher Fragenkatalog des Bundesverkehrsministeriums, gültig seit 01.08.2023, kostenlos veröffentlicht über <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
       </p>
     </section>
 
-    <!-- Alle Fragen nach Themen (Prüfungsfragen-Hubs) -->
-    <CatalogHubTopics lang="de" catalog="see" />
 
     <!-- Aufbau der Prüfung -->
     <section class="pg-section">
@@ -142,7 +150,7 @@ const faqSchema = {
         Die Navigationsaufgabe ist der Teil, vor dem die meisten Prüflinge Respekt haben. Auf der amtlichen <strong>Übungs-Seekarte</strong> trägst du Kurse ab, rechnest sie auf den Kompass um, wertest <strong>Peilungen</strong> aus und bestimmst <strong>Positionen</strong>. Von den 9 Einzelfragen musst du mindestens 7 richtig lösen.
       </p>
       <p class="pg-p">
-        Der große Vorteil: Es gibt insgesamt nur <strong>15 amtliche Navigationsaufgaben</strong>, von denen in der Prüfung eine unverändert gestellt wird. Wer diese 15 Aufgaben mit einem <strong>realen Navigationsteil</strong> durchübt – genau wie in der echten Prüfung – geht souverän in den Prüfungstag. Genau das bildet die Boatpass-App ab.
+        Der große Vorteil: Es gibt insgesamt nur <strong>15 amtliche Navigationsaufgaben</strong>, von denen in der Prüfung eine unverändert gestellt wird. Wer diese 15 Aufgaben mit einem <strong>realen Navigationsteil</strong> durchübt – genau wie in der echten Prüfung – geht souverän in den Prüfungstag. Genau das bildet die BoatPass-App ab.
       </p>
       <p class="pg-p">
         Den Lösungsweg für jeden Aufgabentyp, typische Fehler und das erlaubte Material findest du auf der Seite <a href="/sbf-see-navigationsaufgaben/" class="pg-inline-link">SBF See Navigationsaufgaben Schritt für Schritt</a>.
@@ -175,14 +183,7 @@ const faqSchema = {
     <!-- FAQ -->
     <section class="pg-section">
       <h2 class="pg-h2">Häufige Fragen zum SBF-See-Katalog</h2>
-      <div class="pg-faq">
-        {faqs.map(f => (
-          <div class="pg-faq-item">
-            <h3 class="pg-h3">{f.q}</h3>
-            <p class="pg-card-text">{f.a}</p>
-          </div>
-        ))}
-      </div>
+      <PageFaq items={faqs} />
     </section>
 
 
@@ -193,7 +194,6 @@ const faqSchema = {
         <li><a href="/sbf-see/">SBF See lernen: Überblick & App<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-binnen-pruefungsfragen/">SBF Binnen Prüfungsfragen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-pruefung-ablauf/">SBF Prüfung: Ablauf von Theorie & Praxis<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/sbf-kosten/">Was kostet der Sportbootführerschein?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-see-navigationsaufgaben/">SBF See Navigationsaufgaben Schritt für Schritt<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/sbf-see-navigationsaufgaben-erklaert/">SBF See Navigationsaufgaben erklärt – Aufbau & Tipps<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/schwierigste-sbf-pruefungsfragen/">Die schwierigsten SBF-Prüfungsfragen – und wie du sie meisterst<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
