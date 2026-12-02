@@ -85,6 +85,24 @@ for (const { path, more, chip, about } of [
       }
       expect(page.url()).toMatch(/[?&](kategorie|category)=Navigation/);
     });
+
+    test('Desktop: mitlaufende Seitenspalte verdeckt den Store-Knopf im Abschluss-Banner nicht (WCAG 2.4.11)', async ({ page }) => {
+      await page.setViewportSize({ width: 1280, height: 900 });
+      await page.goto(path);
+      const cta = page.locator('.blog-cta a').first();
+      await cta.focus();
+      await page.waitForTimeout(300);
+      // Der fokussierte Knopf muss an jeder Stelle oben liegen, nicht unter der Aside.
+      const covered = await cta.evaluate(a => {
+        const r = a.getBoundingClientRect();
+        const pts = [0.1, 0.5, 0.9].flatMap(fx => [0.2, 0.5, 0.8].map(fy => [r.left + r.width * fx, r.top + r.height * fy]));
+        return pts.filter(([x, y]) => !a.contains(document.elementFromPoint(x, y))).length;
+      });
+      expect(covered).toBe(0);
+      // Die Spalte läuft weiterhin mit.
+      await page.evaluate(() => window.scrollTo(0, 1400));
+      await expect.poll(() => page.locator('.blog-side-inner').evaluate(e => Math.round(e.getBoundingClientRect().top))).toBe(96);
+    });
   });
 }
 
