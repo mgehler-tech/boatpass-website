@@ -1,7 +1,7 @@
 ---
 title: "Kompass, Missweisung und Deviation einfach erklärt"
-seoTitle: "Kompass: Missweisung & Deviation erklärt"
-description: "Warum zeigt der Bordkompass nicht nach Norden? Missweisung und Deviation verständlich erklärt: Ursachen, Kompassrose und Deviationstabelle für den SBF See."
+seoTitle: "Kompass-Missweisung & Deviationstabelle erklärt"
+description: "Kompass-Missweisung und Deviation einfach erklärt: wo du die Werte findest, wie die Deviationstabelle funktioniert, dazu eine Vergleichstabelle für den SBF See."
 date: 2026-07-04
 updated: 2026-11-30
 tags: ["Navigation"]
