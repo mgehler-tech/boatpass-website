@@ -1,7 +1,7 @@
 ---
 title: "Magnetic Compass, Variation and Deviation Explained Simply"
-seoTitle: "Compass Variation & Deviation Explained"
-description: "Why doesn't a boat compass point exactly north? Variation and deviation explained: causes, compass rose and deviation table for the SBF Coastal exam."
+seoTitle: "Compass Variation & Deviation Table Explained"
+description: "Compass variation and deviation explained simply: where to find each value, how a deviation table works, plus a comparison table for the SBF Coastal exam."
 date: 2026-07-04
 updated: 2026-11-30
 tags: ["Navigation"]

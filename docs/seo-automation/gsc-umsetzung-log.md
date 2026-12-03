@@ -6,3 +6,4 @@ Zeile. Werte = Stand in `gsc-findings.md` **vor** der Änderung. Eine Seite wird
 
 | Datum | Seite | Maßnahme | Top-Query | Position | Impressionen | CTR | PR |
 |---|---|---|---|--:|--:|--:|---|
+| 2026-12-03 | /blog/kompass-missweisung-deviation-erklaert/ | Title und Description auf Tabelle-Query | kompass missweisung tabelle | 8,5 | 878 | 0,1 % | [#496](https://github.com/mgehler-tech/boatpass-website/pull/496) |
