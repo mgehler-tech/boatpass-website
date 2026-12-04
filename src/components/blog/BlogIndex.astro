@@ -105,6 +105,10 @@ const breadcrumbSchema = {
 
   <div class="h-container blog-page">
     <aside class="blog-side">
+      <!-- Sticky sitzt auf dem inneren Block: Die Aside spannt nur die erste
+           Grid-Zeile, so endet das Mitlaufen vor dem Abschluss-Banner und
+           verdeckt dessen Store-Knopf nicht (WCAG 2.4.11). -->
+      <div class="blog-side-inner">
       {journey.length > 0 && (
         <section class="pg-aside-card blog-start" aria-labelledby="start-title">
           <h2 class="pg-aside-title" id="start-title">{t.way}</h2>
@@ -125,6 +129,7 @@ const breadcrumbSchema = {
         <img src="/marius.webp" alt="" width="40" height="40" loading="lazy" decoding="async" />
         <span>{t.byline[0]} <strong>{author}</strong>, {t.byline[1]}</span>
       </a>
+      </div>
     </aside>
 
     <div class="blog-main">
@@ -193,7 +198,8 @@ const breadcrumbSchema = {
   .blog-main { min-width: 0; }
   @media (min-width: 1024px) {
     .blog-page { grid-template-columns: minmax(0, 1fr) 320px; align-items: start; }
-    .blog-side { grid-column: 2; grid-row: 1; position: sticky; top: 96px; }
+    .blog-side { grid-column: 2; grid-row: 1; align-self: stretch; }
+    .blog-side-inner { position: sticky; top: 96px; }
     .blog-main { grid-column: 1; grid-row: 1; }
     .blog-cta { grid-column: 1 / -1; }
   }
@@ -301,7 +307,7 @@ const breadcrumbSchema = {
 
   @media (max-width: 1023.98px) {
     .blog-page { row-gap: 32px; }
-    .blog-side { display: contents; }
+    .blog-side, .blog-side-inner { display: contents; }
     .blog-start { min-width: 0; padding: 0; border: 0; background: none; box-shadow: none; }
     .blog-start .pg-aside-title { margin-bottom: 10px; }
     .start-list { display: flex; gap: 10px; margin-inline: calc(-1 * var(--h-gutter)); padding: 4px var(--h-gutter); overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: var(--h-gutter); scrollbar-width: none; }
