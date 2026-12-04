@@ -11,7 +11,7 @@ import QRCode from 'qrcode';
 import StoreBadges from './StoreBadges.astro';
 import { SHARED_BASIS_QUESTIONS } from '../data/catalogs';
 import {
-  PLAY_STORE_URL, appStoreUrl, bundleSaving, formatPrice, priceText, smartAppPath,
+  APP_STORE_PROVIDER_TOKEN, PLAY_STORE_URL, appStoreUrl, bundleSaving, formatPrice, priceText, smartAppPath,
   type Lang, type ProductKey,
 } from '../data/stores';
 import { useTranslations } from '../i18n/index';
@@ -132,7 +132,7 @@ const t = de
   </div>
 </section>
 
-<script is:inline define:vars={{ playUrl: PLAY_STORE_URL, iosUrl: appStoreUrl(lang) }}>
+<script is:inline define:vars={{ playUrl: PLAY_STORE_URL, iosUrl: appStoreUrl(lang), appleToken: APP_STORE_PROVIDER_TOKEN }}>
   (function () {
     // Paket aus der Preisliste: passende Überschrift und passender Kaufschritt.
     var paket = (location.search.match(/[?&]paket=(sbf|funk)(?:&|$)/) || [])[1];
@@ -141,19 +141,25 @@ const t = de
     }
     // ?ref=… (z. B. passed_sbf_see vom Boarding Pass der App) als Play-Install-Referrer durchreichen,
     // damit die Play Console zeigt, welche Quelle Installs bringt. Nur [a-z0-9_] – nichts einschleusbar.
+    // Social-Bios nutzen ig_…, tt_…, yt_… (z. B. ig_bio): Quelle = Plattform, Medium = social.
+    // Mit Anbieter-Token bekommt auch der App Store die Kampagne (ct = ref), sichtbar in App Store Connect.
     var refMatch = location.search.match(/[?&]ref=([a-z0-9_]{1,40})(?:&|$)/);
     var ref = refMatch ? refMatch[1] : null;
     var play = playUrl;
+    var ios = iosUrl;
     if (ref) {
-      var source = ref.indexOf('passed_') === 0 ? 'share_card' : 'boatpass_link';
-      play += '&referrer=' + encodeURIComponent('utm_source=' + source + '&utm_campaign=' + ref);
-      // Auch der Play-Badge der Seite (Desktop, ?stay) trägt den Referrer
+      var social = { ig: 'instagram', tt: 'tiktok', yt: 'youtube' }[ref.split('_')[0]];
+      var source = social || (ref.indexOf('passed_') === 0 ? 'share_card' : 'boatpass_link');
+      play += '&referrer=' + encodeURIComponent('utm_source=' + source + (social ? '&utm_medium=social' : '') + '&utm_campaign=' + ref);
+      if (appleToken) ios += (ios.indexOf('?') === -1 ? '?' : '&') + 'pt=' + appleToken + '&ct=' + ref + '&mt=8';
+      // Auch die Badges der Seite (Desktop, ?stay) tragen die Quelle
       document.querySelectorAll('.ac a[href^="https://play.google.com/"]').forEach(function (a) { a.href = play; });
+      if (appleToken) document.querySelectorAll('.ac a[href^="https://apps.apple.com/"]').forEach(function (a) { a.href = ios; });
     }
     // Mit Paket bleibt die Seite stehen: Preis und Schritte zuerst, dann der Store.
     if (paket || /[?&]stay\b/.test(location.search)) return;
     var platform = document.documentElement.getAttribute('data-platform');
-    var target = platform === 'ios' ? iosUrl : platform === 'android' ? play : null;
+    var target = platform === 'ios' ? ios : platform === 'android' ? play : null;
     if (!target) return;
     var note = document.getElementById('ac-redirect');
     if (note) note.hidden = false;

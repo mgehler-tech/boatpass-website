@@ -107,6 +107,17 @@ test.describe('Android visitors are sent to Google Play', () => {
     );
   });
 
+  test('a social bio ref reaches Google Play with the platform as source', async ({ page }) => {
+    await page.route('https://plausible.io/**', (route) => route.abort());
+    await page.route('https://play.google.com/**', (route) =>
+      route.fulfill({ status: 200, contentType: 'text/html', body: '<title>Google Play</title>' }),
+    );
+    await page.goto('/app/?ref=ig_bio');
+    await expect(page).toHaveURL(
+      `${PLAY_STORE_URL}&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dig_bio`,
+    );
+  });
+
   test('an invalid ref is dropped instead of reaching the store URL', async ({ page }) => {
     await page.route('https://plausible.io/**', (route) => route.abort());
     await page.route('https://play.google.com/**', (route) =>
