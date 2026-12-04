@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { APP_STORE_URL, PLAY_STORE_URL } from '../../src/data/stores';
+import { APP_STORE_PROVIDER_TOKEN, APP_STORE_URL, PLAY_STORE_URL } from '../../src/data/stores';
 
 /**
  * Guards the business-critical paths from site entry to the app stores.
@@ -103,6 +103,11 @@ test.describe('Navigation → SBF See → app CTA', () => {
 });
 
 test.describe('Store chooser /app/', () => {
+  test('a bio ref gives the App Store badge a campaign link with the provider token', async ({ page }) => {
+    await page.goto(`${CHOOSER}?ref=ig_bio`);
+    await expect(page.locator('#ac-badge-ios')).toHaveAttribute('href', `${APP_STORE_URL}${APP_STORE_URL.includes('?') ? '&' : '?'}pt=${APP_STORE_PROVIDER_TOKEN}&ct=ig_bio&mt=8`);
+  });
+
   test('desktop visitors see both store badges and a QR code instead of a redirect', async ({ page }) => {
     await page.goto(CHOOSER);
     await expect(page).toHaveURL(/\/app\/$/);
