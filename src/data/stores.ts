@@ -20,8 +20,8 @@ export const APP_STORE_URL = `https://apps.apple.com/de/app/boatpass/id${APP_STO
 export const APP_STORE_URL_INTL = `${APP_STORE_URL}?l=en-GB`;
 
 /** Anbieter-Token für App-Store-Kampagnenlinks (App Store Connect, Analytics, Quellen).
- *  Leer = Links bleiben ohne Kampagne, nur Google Play bekommt eine Quelle. */
-export const APP_STORE_PROVIDER_TOKEN = '';
+ *  Aus „Kampagnen-Link erstellen“ (pt=…), am 04.12.2026 ausgelesen. Leer = keine App-Store-Kampagnen. */
+export const APP_STORE_PROVIDER_TOKEN = '129251432';
 
 export type Lang = 'de' | 'en';
 export type Platform = 'android' | 'ios';
