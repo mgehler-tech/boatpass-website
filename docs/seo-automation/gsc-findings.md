@@ -4,18 +4,18 @@
 > **Kein LLM, keine automatischen Code-Änderungen.** Die Bewertung und jede
 > Umsetzung passieren manuell – so bleibt der `git diff` zwischen den Wochen lesbar.
 
-- **Erzeugt:** 2026-11-28 20:08 UTC
-- **Zeitraum:** 2026-10-29 bis 2026-11-25
-- **Vorperiode:** 2026-10-01 bis 2026-10-28
+- **Erzeugt:** 2026-12-04 06:15 UTC
+- **Zeitraum:** 2026-11-04 bis 2026-12-01
+- **Vorperiode:** 2026-10-07 bis 2026-11-03
 
 ## Kennzahlen
 
 | Metrik | Aktuell | Vorperiode | Δ |
 |---|--:|--:|--:|
-| Klicks | 206 | 172 | +20 % |
-| Impressionen | 21.354 | 15.040 | +42 % |
-| CTR gesamt | 0,96 % | 1,14 % | — |
-| Seiten mit Impressionen | 204 | 200 | — |
+| Klicks | 214 | 174 | +23 % |
+| Impressionen | 21.784 | 16.563 | +32 % |
+| CTR gesamt | 0,98 % | 1,05 % | — |
+| Seiten mit Impressionen | 208 | 201 | — |
 
 ## A) Striking Distance (Position 5–20, ≥ 80 Impressionen)
 
@@ -24,48 +24,48 @@ Suchanfrage, über die die Seite gefunden wird.
 
 | Seite | Pos | Impr. | Klicks | CTR | Top-Query (Pos) |
 |---|--:|--:|--:|--:|---|
-| `/blog/notsignale-auf-see/` | 5,3 | 92 | 1 | 1,1 % | — |
-| `/en/blog/sks-coastal-skippers-license/` | 5,4 | 173 | 3 | 1,7 % | — |
-| `/blog/kinder-jugendliche-boot-fahren-mindestalter/` | 5,7 | 274 | 1 | 0,4 % | — |
-| `/en/` | 5,7 | 231 | 2 | 0,9 % | boatpass (4) |
-| `/en/boat-schools/` | 5,9 | 114 | 0 | 0,0 % | boat school (4) |
-| `/blog/schwierigste-sbf-pruefungsfragen/` | 6,1 | 632 | 5 | 0,8 % | durchfallquote bootsführerschein (8) |
-| `/en/sbf-app-free/` | 6,1 | 92 | 0 | 0,0 % | boatpass (8) |
-| `/blog/verhalten-bei-verminderter-sicht-nebel/` | 6,2 | 169 | 3 | 1,8 % | die nebelregen-regeln (19) |
-| `/en/blog/sbf-valid-abroad/` | 6,4 | 107 | 0 | 0,0 % | kann ich den bootsführerschein im ausland machen? (3) |
-| `/en/blog/save-money-boating-license/` | 6,5 | 158 | 0 | 0,0 % | cheapest boating license course online (7) |
-| `/blog/sehtest-sportbootfuehrerschein-anforderungen-ablauf/` | 6,8 | 227 | 3 | 1,3 % | — |
-| `/` | 6,8 | 163 | 11 | 6,7 % | boatpass (3) |
-| `/blog/sportbootfuehrerschein-gesundheitliche-einschraenkung-aerztliches-zeugnis/` | 7,1 | 214 | 1 | 0,5 % | bluthochdruck (2) |
-| `/en/blog/boat-registration-and-identification-requirements-germany/` | 7,2 | 170 | 1 | 0,6 % | boat registration (24) |
-| `/blog/kursumrechnung-sbf-see/` | 7,6 | 1.111 | 10 | 0,9 % | besteckversetzung ermitteln (4) |
-| `/en/faq/` | 7,6 | 103 | 0 | 0,0 % | do kids need a boating license (1) |
-| `/blog/rettungsweste-auftriebsklassen/` | 7,6 | 544 | 5 | 0,9 % | auftriebswesten (22) |
-| `/blog/seefunk-grundlagen-einsteiger/` | 7,8 | 96 | 0 | 0,0 % | — |
-| `/blog/seekarte-lesen-lernen/` | 7,8 | 711 | 6 | 0,8 % | seekarte lesen (8) |
-| `/blog/gezeiten-zwoelftelregel/` | 8,1 | 299 | 5 | 1,7 % | gezeitenberechnung (47) |
-| `/blog/sbf-pruefung-anmelden/` | 8,4 | 175 | 2 | 1,1 % | — |
-| `/sbf-app-kostenlos/` | 8,4 | 924 | 18 | 1,9 % | bootsführerschein app (12) |
-| `/blog/kompass-missweisung-deviation-erklaert/` | 8,5 | 878 | 1 | 0,1 % | kompass missweisung tabelle (8) |
-| `/blog/kollisionsverhuetungsregeln-kvr-ueberblick/` | 8,9 | 338 | 5 | 1,5 % | kollisionsverhütungsregeln (24) |
-| `/blog/verkehrstrennungsgebiete-see/` | 9,1 | 231 | 1 | 0,4 % | — |
-| `/blog/bootskennzeichen-registrierungspflicht-sportboot/` | 9,4 | 207 | 0 | 0,0 % | bootskennzeichnung (49) |
-| `/sbf-binnen-pruefungsfragen/` | 9,6 | 502 | 10 | 2,0 % | elwis fragenkatalog sbf binnen (6) |
-| `/blog/mann-ueber-bord-manoever/` | 9,7 | 360 | 8 | 2,2 % | fahrmanöver (8) |
-| `/blog/betonnung-nordsee-ostsee-unterschiede/` | 9,9 | 243 | 2 | 0,8 % | betonnung (14) |
-| `/en/blog/ubi-vs-src-radio-license/` | 10,9 | 108 | 2 | 1,9 % | ja (6) |
-| `/en/lrc/` | 11,0 | 186 | 1 | 0,5 % | — |
-| `/blog/sportbootfuehrerschein-reform-2026/` | 11,1 | 544 | 20 | 3,7 % | bootsführerschein gültigkeit (54) |
-| `/en/licenses/` | 11,2 | 343 | 1 | 0,3 % | boating license requirements (6) |
-| `/blog/sbf-see-navigationsaufgaben-erklaert/` | 12,1 | 439 | 2 | 0,5 % | sbf see navigationsaufgaben erklärung (8) |
-| `/ubi/` | 12,3 | 95 | 4 | 4,2 % | binnenfunkschein (50) |
-| `/blog/lichterfuehrung-erklaert/` | 12,4 | 1.091 | 4 | 0,4 % | beleuchtung schiff (19) |
-| `/blog/schallsignale-sbf-erklaert/` | 12,7 | 693 | 8 | 1,2 % | sbf binnen schallsignale (9) |
-| `/en/blog/anchoring-basics-anchor-types-mistakes/` | 13,9 | 291 | 1 | 0,3 % | anchoring maneuver (8) |
-| `/blog/ausweichregeln-vorfahrt-wasser/` | 14,4 | 99 | 0 | 0,0 % | kollisionsverhütungsregeln (61) |
-| `/en/src/` | 16,2 | 98 | 1 | 1,0 % | — |
-| `/blog/bodensee-schifferpatent/` | 16,5 | 258 | 2 | 0,8 % | bodenseeschifferpatent (25) |
-| `/blog/anlegen-ablegen-hafenmanoever/` | 16,8 | 284 | 2 | 0,7 % | anlegemanöver (53) |
+| `/blog/notsignale-auf-see/` | 5,3 | 99 | 1 | 1,0 % | — |
+| `/en/sbf-exam/` | 5,4 | 84 | 0 | 0,0 % | boat exam (4) |
+| `/blog/kinder-jugendliche-boot-fahren-mindestalter/` | 5,6 | 267 | 0 | 0,0 % | — |
+| `/en/blog/sks-coastal-skippers-license/` | 5,7 | 158 | 4 | 2,5 % | — |
+| `/en/sbf-costs/` | 5,9 | 442 | 5 | 1,1 % | boat license price (14) |
+| `/blog/schwierigste-sbf-pruefungsfragen/` | 6,0 | 638 | 6 | 0,9 % | sbf see durchfallquote (3) |
+| `/en/sbf-app-free/` | 6,3 | 99 | 0 | 0,0 % | boatpass (8) |
+| `/en/blog/save-money-boating-license/` | 6,7 | 110 | 0 | 0,0 % | cheapest boating license course online (7) |
+| `/blog/sehtest-sportbootfuehrerschein-anforderungen-ablauf/` | 6,9 | 219 | 3 | 1,4 % | — |
+| `/en/` | 6,9 | 201 | 6 | 3,0 % | boatpass (4) |
+| `/blog/verhalten-bei-verminderter-sicht-nebel/` | 7,0 | 149 | 2 | 1,3 % | die nebelregen-regeln (19) |
+| `/en/blog/sbf-valid-abroad/` | 7,0 | 97 | 1 | 1,0 % | kann ich den bootsführerschein im ausland machen? (3) |
+| `/en/blog/boat-handover-check-charter-or-own-boat/` | 7,2 | 89 | 0 | 0,0 % | como esta? (1) |
+| `/en/faq/` | 7,4 | 81 | 0 | 0,0 % | boat pass (7) |
+| `/blog/rettungsweste-auftriebsklassen/` | 7,5 | 564 | 6 | 1,1 % | auftriebswesten (19) |
+| `/en/boat-schools/` | 7,5 | 98 | 0 | 0,0 % | boatpass (3) |
+| `/blog/kursumrechnung-sbf-see/` | 7,7 | 1.086 | 5 | 0,5 % | kursumrechnung (16) |
+| `/blog/gezeiten-zwoelftelregel/` | 8,2 | 340 | 8 | 2,4 % | gezeitenberechnung (42) |
+| `/` | 8,2 | 140 | 13 | 9,3 % | boatpass (2) |
+| `/blog/sbf-pruefung-anmelden/` | 8,2 | 163 | 2 | 1,2 % | — |
+| `/sbf-app-kostenlos/` | 8,2 | 950 | 19 | 2,0 % | bootsführerschein app (12) |
+| `/blog/kompass-missweisung-deviation-erklaert/` | 8,2 | 955 | 3 | 0,3 % | kompass missweisung tabelle (6) |
+| `/blog/seekarte-lesen-lernen/` | 8,3 | 694 | 8 | 1,2 % | seekarte lesen (8) |
+| `/blog/kollisionsverhuetungsregeln-kvr-ueberblick/` | 8,7 | 325 | 6 | 1,8 % | kollisionsverhütungsregeln (22) |
+| `/en/blog/boat-registration-and-identification-requirements-germany/` | 8,7 | 257 | 1 | 0,4 % | boat registration (18) |
+| `/blog/sportbootfuehrerschein-gesundheitliche-einschraenkung-aerztliches-zeugnis/` | 9,0 | 195 | 1 | 0,5 % | bluthochdruck (2) |
+| `/blog/verkehrstrennungsgebiete-see/` | 9,2 | 236 | 0 | 0,0 % | kvr regel 10 (10) |
+| `/blog/bootskennzeichen-registrierungspflicht-sportboot/` | 9,4 | 274 | 0 | 0,0 % | bootskennzeichnung (49) |
+| `/sbf-binnen-pruefungsfragen/` | 9,8 | 487 | 10 | 2,1 % | elwis fragenkatalog sbf binnen (6) |
+| `/blog/mann-ueber-bord-manoever/` | 10,0 | 318 | 8 | 2,5 % | fahrmanöver (8) |
+| `/blog/betonnung-nordsee-ostsee-unterschiede/` | 10,4 | 237 | 1 | 0,4 % | betonnung (13) |
+| `/blog/sportbootfuehrerschein-reform-2026/` | 10,4 | 553 | 19 | 3,4 % | bootsführerschein gültigkeit (54) |
+| `/en/blog/ubi-vs-src-radio-license/` | 12,2 | 142 | 2 | 1,4 % | ja (6) |
+| `/blog/schallsignale-sbf-erklaert/` | 12,6 | 768 | 7 | 0,9 % | sbf binnen schallsignale (9) |
+| `/blog/sbf-see-navigationsaufgaben-erklaert/` | 12,7 | 438 | 2 | 0,5 % | sbf see navigationsaufgaben erklärung (8) |
+| `/blog/lichterfuehrung-erklaert/` | 12,9 | 1.062 | 3 | 0,3 % | boot beleuchtung vorschrift (36) |
+| `/blog/ausweichregeln-vorfahrt-wasser/` | 13,0 | 128 | 0 | 0,0 % | kollisionsverhütungsregeln (61) |
+| `/blog/bodensee-schifferpatent/` | 13,7 | 292 | 2 | 0,7 % | bodenseeschifferpatent (18) |
+| `/en/blog/anchoring-basics-anchor-types-mistakes/` | 13,8 | 352 | 2 | 0,6 % | anchoring (20) |
+| `/en/lrc/` | 14,3 | 160 | 1 | 0,6 % | ja tak til begge forslag (1) |
+| `/en/licenses/` | 14,5 | 295 | 0 | 0,0 % | boating license requirements (6) |
+| `/blog/anlegen-ablegen-hafenmanoever/` | 15,0 | 256 | 2 | 0,8 % | achtermanöver boot (10) |
 
 ## B) CTR-Schwächen (gute Position, zu wenig Klicks)
 
@@ -74,31 +74,31 @@ CTR unter der Hälfte des Positions-Erwartungswerts. Ursache meist schwacher Tit
 
 | Seite | Pos | Impr. | CTR | Erwartet |
 |---|--:|--:|--:|--:|
-| `/blog/kursumrechnung-sbf-see/` | 7,6 | 1.111 | 0,90 % | ~4 % |
-| `/blog/lichterfuehrung-erklaert/` | 12,4 | 1.091 | 0,37 % | ~2 % |
-| `/sbf-app-kostenlos/` | 8,4 | 924 | 1,95 % | ~4 % |
-| `/blog/kompass-missweisung-deviation-erklaert/` | 8,5 | 878 | 0,11 % | ~4 % |
-| `/blog/seekarte-lesen-lernen/` | 7,8 | 711 | 0,84 % | ~4 % |
-| `/blog/schwierigste-sbf-pruefungsfragen/` | 6,1 | 632 | 0,79 % | ~4 % |
-| `/blog/rettungsweste-auftriebsklassen/` | 7,6 | 544 | 0,92 % | ~4 % |
-| `/en/sbf-costs/` | 4,9 | 503 | 1,39 % | ~4 % |
+| `/blog/kursumrechnung-sbf-see/` | 7,7 | 1.086 | 0,46 % | ~4 % |
+| `/blog/lichterfuehrung-erklaert/` | 12,9 | 1.062 | 0,28 % | ~2 % |
+| `/blog/kompass-missweisung-deviation-erklaert/` | 8,2 | 955 | 0,31 % | ~4 % |
+| `/blog/seekarte-lesen-lernen/` | 8,3 | 694 | 1,15 % | ~4 % |
+| `/blog/schwierigste-sbf-pruefungsfragen/` | 6,0 | 638 | 0,94 % | ~4 % |
+| `/blog/rettungsweste-auftriebsklassen/` | 7,5 | 564 | 1,06 % | ~4 % |
+| `/en/sbf-costs/` | 5,9 | 442 | 1,13 % | ~4 % |
+| `/blog/sbf-see-navigationsaufgaben-erklaert/` | 12,7 | 438 | 0,46 % | ~2 % |
 
 ## C) Bewegungen ggü. Vorperiode
 
 **Aufsteiger:**
-- `/blog/lichterfuehrung-erklaert/`: 140 → 1.091 Impr. (+951)
-- `/blog/kompass-missweisung-deviation-erklaert/`: 152 → 878 Impr. (+726)
-- `/blog/seekarte-lesen-lernen/`: 116 → 711 Impr. (+595)
-- `/blog/schallsignale-sbf-erklaert/`: 121 → 693 Impr. (+572)
-- `/blog/sbf-binnen-vs-see/`: 90 → 624 Impr. (+534)
-- `/sbf-app-kostenlos/`: 456 → 924 Impr. (+468)
+- `/blog/lichterfuehrung-erklaert/`: 324 → 1.062 Impr. (+738)
+- `/blog/sbf-binnen-vs-see/`: 99 → 815 Impr. (+716)
+- `/blog/kompass-missweisung-deviation-erklaert/`: 315 → 955 Impr. (+640)
+- `/blog/schallsignale-sbf-erklaert/`: 254 → 768 Impr. (+514)
+- `/blog/seekarte-lesen-lernen/`: 261 → 694 Impr. (+433)
+- `/blog/bootsfuehrerschein-kosten-sparen/`: 130 → 537 Impr. (+407)
 
 **Verlierer:**
-- `/blog/schwierigste-sbf-pruefungsfragen/`: 980 → 632 Impr. (-348)
-- `/blog/sbf-see-navigationsaufgaben-erklaert/`: 731 → 439 Impr. (-292)
-- `/blog/mann-ueber-bord-manoever/`: 545 → 360 Impr. (-185)
-- `/sbf-see-pruefungsfragen/`: 606 → 441 Impr. (-165)
-- `/en/sbf-inland/`: 204 → 79 Impr. (-125)
+- `/blog/schwierigste-sbf-pruefungsfragen/`: 866 → 638 Impr. (-228)
+- `/sbf-see-pruefungsfragen/`: 608 → 408 Impr. (-200)
+- `/blog/mann-ueber-bord-manoever/`: 511 → 318 Impr. (-193)
+- `/blog/sbf-see-navigationsaufgaben-erklaert/`: 626 → 438 Impr. (-188)
+- `/blog/`: 339 → 163 Impr. (-176)
 
 ## D) Themen-Chancen (Query mit Nachfrage, Position > 20, 0 Klicks)
 
@@ -106,18 +106,18 @@ Kandidaten für neue oder vertiefte Inhalte – Rohmaterial für den Blog-Autopi
 
 | Query | Impr. | Pos |
 |---|--:|--:|
-| bootsführerschein kosten | 137 | 53 |
-| ankern | 77 | 49 |
-| beleuchtung boot vorschriften | 42 | 40 |
-| bootsführerschein binnen und see | 41 | 61 |
-| boot beleuchtung vorschrift | 40 | 40 |
-| ankertest | 36 | 70 |
-| bodenseeschifferpatent | 35 | 24 |
-| boat license price | 26 | 21 |
-| bootsführerschein preis | 24 | 30 |
-| ankermanöver | 22 | 40 |
-| bootsschein kosten | 22 | 30 |
-| anlegemanöver | 21 | 53 |
+| bootsführerschein kosten | 171 | 48 |
+| ankern | 83 | 42 |
+| bootsführerschein binnen und see | 53 | 60 |
+| boot beleuchtung vorschrift | 46 | 36 |
+| beleuchtung boot vorschriften | 43 | 43 |
+| beleuchtung schiff | 43 | 21 |
+| ankertest | 33 | 69 |
+| bootsführerschein preis | 30 | 28 |
+| bootsführerschein prüfungsfragen | 25 | 44 |
+| boat license price | 24 | 22 |
+| bootsschein kosten | 22 | 28 |
+| bootsführerschein binnen | 20 | 71 |
 
 ---
 

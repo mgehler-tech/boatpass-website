@@ -1,4 +1,22 @@
 {
-  "generated": "2026-11-28T20:08:49.288Z",
-  "rows": []
+  "generated": "2026-12-04T06:15:13.333Z",
+  "rows": [
+    {
+      "date": "2026-12-03",
+      "page": "/blog/kompass-missweisung-deviation-erklaert/",
+      "action": "Title und Description auf Tabelle-Query",
+      "query": "kompass missweisung tabelle",
+      "before": {
+        "position": 8.5,
+        "impressions": 878,
+        "ctr": 0.1
+      },
+      "pr": "https://github.com/mgehler-tech/boatpass-website/pull/496",
+      "now": {
+        "position": 8.2,
+        "impressions": 955,
+        "ctr": 0.31
+      }
+    }
+  ]
 }

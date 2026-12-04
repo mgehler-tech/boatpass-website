@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T20:08:49.288Z",
+  "generated": "2026-12-04T06:15:13.333Z",
   "rows": [
     {
       "week": "2026-06-01",
@@ -175,6 +175,13 @@
       "impressions": 4947,
       "ctr": 0.97,
       "position": 14.6
+    },
+    {
+      "week": "2026-11-23",
+      "clicks": 49,
+      "impressions": 5537,
+      "ctr": 0.88,
+      "position": 14.3
     }
   ]
 }
