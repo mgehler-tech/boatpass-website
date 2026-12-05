@@ -67,7 +67,7 @@ Du lernst die Theorie über eine Online-Plattform mit Videos und Übungen. Die p
 
 ### 3. Selbstlernen mit App + Praxisstunde separat
 
-Du lernst die Theorie ausschließlich mit einer App (wie BoatPass) – direkt aus dem offiziellen ELWIS-Fragenkatalog. Für die praktische Prüfung buchst du eine einzelne Fahrstunde bei einer Bootsschule.
+Du lernst die Theorie ausschließlich mit einer App (wie BoatPass, [jetzt auch für iPhone und iPad im App Store](/blog/boatpass-jetzt-fuer-iphone-und-ipad/)) – direkt aus dem offiziellen ELWIS-Fragenkatalog. Für die praktische Prüfung buchst du eine einzelne Fahrstunde bei einer Bootsschule.
 
 **Kosten:** Zwischen 200 und 260 € (App einmalig 7,99–9,99 €, Praxisstunde ab 50–100 €, Prüfungsgebühr ab 148 €).
 

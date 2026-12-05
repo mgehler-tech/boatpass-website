@@ -67,7 +67,7 @@ You learn the theory through an online platform with videos and exercises. You b
 
 ### 3. Self-study with an app + separate practice lesson
 
-You learn the theory exclusively with an app (like BoatPass) – directly from the official ELWIS question catalogue. For the practical exam you book a single lesson at a boating school.
+You learn the theory exclusively with an app (like BoatPass, [now also on iPhone and iPad in the App Store](/en/blog/boatpass-now-on-iphone-and-ipad/)) – directly from the official ELWIS question catalogue. For the practical exam you book a single lesson at a boating school.
 
 **Cost:** Between €200 and €260 (app one-time €7.99–9.99, practice lesson from €50–100, exam fee from €148).
 
