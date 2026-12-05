@@ -81,6 +81,7 @@ Even without a forecast you can "read" the weather:
 - **Rising barometer:** better, more settled weather.
 - **Lowering, thickening cloud:** often the herald of a warm front.
 - **Gusts and shifting wind:** can indicate a passing front.
+- **Towering cumulus clouds (cumulonimbus):** signal an approaching thunderstorm. How to spot them early and what to do when lightning threatens is covered in our guide to [thunderstorms and lightning on the water](/en/blog/thunderstorms-lightning-on-the-water/).
 
 As the responsible skipper you must not rely on the forecast alone but be able to assess the current situation yourself.
 

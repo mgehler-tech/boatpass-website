@@ -81,6 +81,7 @@ Auch ohne Vorhersage kannst du das Wetter „lesen":
 - **Steigendes Barometer:** besseres, beständigeres Wetter.
 - **Aufziehende, tiefer werdende Bewölkung:** häufig Vorbote einer Warmfront.
 - **Böen und drehender Wind:** können auf eine durchziehende Front hinweisen.
+- **Turmartig aufquellende Wolken (Cumulonimbus):** kündigen Gewitter an. Wie du sie früh erkennst und dich bei Blitzgefahr verhältst, erklärt unser Artikel zu [Gewitter und Blitzschlag auf dem Wasser](/blog/gewitter-blitzschlag-wasser-verhalten-vorsorge/).
 
 Als verantwortlicher Bootsführer darfst du dich nicht allein auf die Vorhersage verlassen, sondern musst die aktuelle Lage selbst einschätzen können.
 
