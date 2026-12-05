@@ -5,9 +5,11 @@
 /blog/sbf-pruefung-alles-wissenswerte/            /sbf-pruefung-ablauf/  301
 /blog/sbf-pruefung-alles-wissenswerte             /sbf-pruefung-ablauf/  301
 /blog/de/sbf-pruefung-alles-wissenswerte/         /sbf-pruefung-ablauf/  301
+/blog/de/sbf-pruefung-alles-wissenswerte          /sbf-pruefung-ablauf/  301
 /en/blog/sbf-exam-everything-you-need-to-know/    /en/sbf-exam/          301
 /en/blog/sbf-exam-everything-you-need-to-know     /en/sbf-exam/          301
 /blog/en/sbf-exam-everything-you-need-to-know/    /en/sbf-exam/          301
+/blog/en/sbf-exam-everything-you-need-to-know     /en/sbf-exam/          301
 
 /blog/de/*   /blog/:splat       301
 /blog/en/*   /en/blog/:splat    301
