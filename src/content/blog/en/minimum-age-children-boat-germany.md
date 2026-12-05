@@ -102,7 +102,7 @@ A common scenario in practice: the family is out on a chartered boat, one parent
 A few simple principles tend to make a child's first boating experiences positive ones:
 
 - **Start small:** calm water, light traffic, short distances. The move from riding along to actively steering should happen gradually.
-- **Life jacket on, always, even practising in the marina basin.** Children should get used early to the idea that the jacket is simply part of boating.
+- **Life jacket on, always, even practising in the marina basin.** Children should get used early to the idea that the jacket is simply part of boating. What else matters with [children and dogs on board](/en/blog/dogs-and-children-on-board-safety/) is summed up in our safety guide.
 - **Hand over responsibility step by step:** start with simple tasks like holding a course in open, clear conditions, and only later work up to more complex manoeuvres like docking under close guidance.
 - **Explain the rules early:** even before children are allowed to steer themselves, it helps to introduce basic rules, like navigation lights, right of way, or how to behave around other boats, in a playful way. That makes the later step into studying for their own theory exam much easier.
 - **Use club programs:** youth sailing courses with qualified instructors offer a structured, safe framework that parents alone often can't provide.
