@@ -33,7 +33,7 @@ Better:
 
 - Start in an **easy-to-read, familiar area**.
 - Pick a **short route** with the way back in daylight.
-- Plan **reserves** for time and fuel.
+- Plan **reserves** for time and fuel. The separate guide shows how to [plan fuel consumption and range](/en/blog/refuelling-fuel-consumption-range-planning/) properly.
 - Increase distance and difficulty only once you feel confident.
 
 Nobody awards a prize for the longest first trip. A relaxed day with two clean harbour manoeuvres teaches you more than a rushed long-distance cruise.

@@ -102,7 +102,7 @@ Ein häufiger Fall in der Praxis: Die Familie ist mit einem gecharterten Boot un
 Damit die ersten Bootserfahrungen positiv bleiben, haben sich ein paar einfache Grundsätze bewährt:
 
 - **Klein anfangen:** Ruhiges Gewässer, wenig Verkehr, kurze Strecken. Der Übergang von passivem Mitfahren zu aktivem Steuern sollte schrittweise erfolgen.
-- **Rettungsweste immer an, auch beim Üben im Hafenbecken.** Kinder sollten sich früh daran gewöhnen, dass die Weste zum Bootfahren dazugehört.
+- **Rettungsweste immer an, auch beim Üben im Hafenbecken.** Kinder sollten sich früh daran gewöhnen, dass die Weste zum Bootfahren dazugehört. Worauf es bei [Kindern und Hunden an Bord](/blog/hund-und-kinder-an-bord-sicherheit/) sonst noch ankommt, fasst unser Sicherheitsratgeber zusammen.
 - **Verantwortung schrittweise übertragen:** Erst einfache Aufgaben wie das Halten eines Kurses in offener Sicht, später zunehmend komplexere Manöver wie Anlegen unter enger Anleitung.
 - **Regeln früh erklären:** Auch wenn Kinder noch nicht selbst fahren dürfen, hilft es, grundlegende Regeln wie Lichter, Vorfahrt oder Verhalten bei anderen Booten spielerisch zu vermitteln. Das erleichtert später den Einstieg in die eigene Theorieprüfung.
 - **Vereinsangebote nutzen:** Jugendsegelkurse mit qualifizierten Trainern bieten einen strukturierten, sicheren Rahmen, den Eltern allein oft nicht leisten können.

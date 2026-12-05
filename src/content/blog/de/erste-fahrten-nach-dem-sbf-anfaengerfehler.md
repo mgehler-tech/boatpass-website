@@ -33,7 +33,7 @@ Besser:
 
 - Starte in einem **übersichtlichen, bekannten Revier**.
 - Wähle eine **kurze Strecke** mit Rückweg bei Tageslicht.
-- Plane **Reserve** bei Zeit und Kraftstoff ein.
+- Plane **Reserve** bei Zeit und Kraftstoff ein. Wie du [Kraftstoffverbrauch und Reichweite richtig planst](/blog/tanken-kraftstoffverbrauch-reichweite-planen/), zeigt der ausführliche Beitrag zum Tanken.
 - Steigere Entfernung und Schwierigkeit erst, wenn du dich sicher fühlst.
 
 Es gibt keinen Preis für die weiteste erste Fahrt. Ein entspannter Tag mit zwei sauberen Hafenmanövern bringt mehr als ein hektischer Langstreckentörn.
