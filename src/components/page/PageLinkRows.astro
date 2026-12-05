@@ -53,6 +53,22 @@ const wide = rows.some((r) => r.extra || r.product);
   .pg-lrow-price { grid-column: 2; grid-row: 1; font-weight: 650; color: var(--h-ink); text-align: right; }
   .pg-lrow-go { grid-column: 3; grid-row: 1 / 3; color: var(--h-blue-ink); }
   .pg-lrows--wide .pg-lrow-name { font-family: var(--h-display); word-spacing: var(--h-ws); font-stretch: 84%; font-weight: 720; font-size: var(--h-t6); line-height: 1.1; }
+  /* Schmal: amtliche Fragenzahl auch in der Funkzeugnis-Übersicht zeigen – sie
+     trägt die Gestaltung (PRODUCT.md, Prinzip 1 „echtes Material“) und steht
+     auf den Scheinkarten darüber und in den Preisen ebenso am Handy (Prinzip 5
+     „erst mobil“). Eigene, ruhige Zeile unter dem Text; der Pfeil zentriert
+     über alle drei Zeilen. Nur die breite Variante, Maße auf dem 4/8px-Raster. */
+  @media (max-width: 759.98px) {
+    .pg-lrows--wide .pg-lrow-extra {
+      display: block;
+      grid-column: 1 / 3;
+      grid-row: 3;
+      margin-top: 4px;
+      font-size: var(--h-t2);
+      color: var(--h-muted);
+    }
+    .pg-lrows--wide .pg-lrow-go { grid-row: 1 / 4; }
+  }
   @media (min-width: 760px) {
     .pg-lrows a { grid-template-columns: 150px minmax(0, 1fr) 18px; padding: 12px 22px; }
     .pg-lrow-text { grid-column: 2; grid-row: 1; }
