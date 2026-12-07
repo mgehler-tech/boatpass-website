@@ -229,8 +229,11 @@
 .pg-p strong { color: var(--h-ink); font-weight: 650; }
 .pg-note { margin: 0; font-size: var(--h-t3); line-height: 1.65; color: var(--h-muted); }
 .pg-note--sm { margin: -4px 0 20px; font-size: var(--h-t2); }
-.pg-inline-link { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
-.pg-card-link { display: inline-block; margin-block: -10px; padding-block: 10px; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.pg-inline-link { color: var(--h-blue-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.pg-card-link { display: inline-block; margin-block: -10px; padding-block: 10px; color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+/* Mauszeiger-Rückmeldung wie bei Links im Artikeltext: ohne sie änderte sich
+   beim Überfahren kein Pixel, alle anderen Textlinks reagieren auf :hover. */
+:is(.pg-inline-link, .pg-card-link):hover { text-decoration-thickness: 2px; }
 .pg-link--spaced { margin-top: 18px; }
 
 /* ── Antwort-Kasten („Auf den Punkt") ───────────────────────────────── */
