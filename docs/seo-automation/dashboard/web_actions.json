@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T06:15:13.333Z",
+  "generated": "2026-12-10T21:14:40.519Z",
   "rows": [
     {
       "date": "2026-12-03",
@@ -13,9 +13,26 @@
       },
       "pr": "https://github.com/mgehler-tech/boatpass-website/pull/496",
       "now": {
-        "position": 8.2,
-        "impressions": 955,
-        "ctr": 0.31
+        "position": 8,
+        "impressions": 1061,
+        "ctr": 0.28
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "page": "/blog/kursumrechnung-sbf-see/",
+      "action": "Title und Description auf Kursumrechnung",
+      "query": "kursumrechnung",
+      "before": {
+        "position": 7.7,
+        "impressions": 1086,
+        "ctr": 0.46
+      },
+      "pr": "https://github.com/mgehler-tech/boatpass-website/pull/507",
+      "now": {
+        "position": 7.2,
+        "impressions": 1106,
+        "ctr": 0.99
       }
     }
   ]

@@ -1,172 +1,180 @@
 {
-  "generated": "2026-12-04T06:15:13.333Z",
+  "generated": "2026-12-10T21:14:40.519Z",
   "rows": [
     {
       "query": "bootsführerschein kosten",
       "clicks": 0,
-      "impressions": 171,
+      "impressions": 202,
       "ctr": 0,
-      "position": 47.9,
-      "previousPosition": 47.5
+      "position": 43.1,
+      "previousPosition": 50
     },
     {
       "query": "bootsführerschein app",
       "clicks": 0,
-      "impressions": 89,
+      "impressions": 100,
       "ctr": 0,
-      "position": 12.5,
-      "previousPosition": 13.9
-    },
-    {
-      "query": "boatpass",
-      "clicks": 7,
-      "impressions": 88,
-      "ctr": 7.95,
-      "position": 3.7,
-      "previousPosition": 3
+      "position": 14,
+      "previousPosition": 10.7
     },
     {
       "query": "ankern",
       "clicks": 0,
-      "impressions": 83,
+      "impressions": 79,
       "ctr": 0,
-      "position": 41.7,
-      "previousPosition": 60.5
+      "position": 41.2,
+      "previousPosition": 59.1
     },
     {
       "query": "bootsführerschein binnen und see",
       "clicks": 0,
-      "impressions": 53,
+      "impressions": 70,
       "ctr": 0,
-      "position": 60.3,
-      "previousPosition": 55.5
+      "position": 56.6,
+      "previousPosition": 71.1
     },
     {
       "query": "bodenseeschifferpatent",
       "clicks": 0,
-      "impressions": 52,
+      "impressions": 63,
       "ctr": 0,
-      "position": 17.6,
-      "previousPosition": 44
+      "position": 13.2,
+      "previousPosition": 51.5
+    },
+    {
+      "query": "boatpass",
+      "clicks": 7,
+      "impressions": 62,
+      "ctr": 11.29,
+      "position": 3.5,
+      "previousPosition": 3.5
     },
     {
       "query": "boot beleuchtung vorschrift",
       "clicks": 0,
-      "impressions": 46,
+      "impressions": 50,
       "ctr": 0,
-      "position": 36,
-      "previousPosition": 77
-    },
-    {
-      "query": "beleuchtung boot vorschriften",
-      "clicks": 0,
-      "impressions": 43,
-      "ctr": 0,
-      "position": 43.3,
-      "previousPosition": 32.4
+      "position": 40.2,
+      "previousPosition": 44.2
     },
     {
       "query": "beleuchtung schiff",
       "clicks": 0,
-      "impressions": 43,
+      "impressions": 48,
       "ctr": 0,
-      "position": 20.7,
-      "previousPosition": 20.1
+      "position": 24.8,
+      "previousPosition": 21
+    },
+    {
+      "query": "beleuchtung boot vorschriften",
+      "clicks": 0,
+      "impressions": 47,
+      "ctr": 0,
+      "position": 47.7,
+      "previousPosition": 33.4
     },
     {
       "query": "bootsführerschein-app",
       "clicks": 0,
-      "impressions": 38,
+      "impressions": 42,
       "ctr": 0,
-      "position": 12.9,
-      "previousPosition": 5
-    },
-    {
-      "query": "ankertest",
-      "clicks": 0,
-      "impressions": 33,
-      "ctr": 0,
-      "position": 68.7,
-      "previousPosition": 66.6
-    },
-    {
-      "query": "betonnung",
-      "clicks": 0,
-      "impressions": 30,
-      "ctr": 0,
-      "position": 13.4,
-      "previousPosition": 35.4
-    },
-    {
-      "query": "bootsführerschein preis",
-      "clicks": 0,
-      "impressions": 30,
-      "ctr": 0,
-      "position": 28.1,
-      "previousPosition": 22.2
+      "position": 15.3,
+      "previousPosition": 4.4
     },
     {
       "query": "bootsführerschein prüfungsfragen",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 38,
       "ctr": 0,
-      "position": 43.9,
+      "position": 41,
       "previousPosition": null
     },
     {
-      "query": "boat license price",
+      "query": "betonnung",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 31,
       "ctr": 0,
-      "position": 22.5,
-      "previousPosition": 17.4
+      "position": 14.6,
+      "previousPosition": 20.8
     },
     {
-      "query": "boating license requirements",
+      "query": "ankertest",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 29,
       "ctr": 0,
-      "position": 7.4,
-      "previousPosition": 5.3
-    },
-    {
-      "query": "bootsführerschein offene gewässer dresden",
-      "clicks": 0,
-      "impressions": 23,
-      "ctr": 0,
-      "position": 2.9,
-      "previousPosition": null
+      "position": 65.2,
+      "previousPosition": 70.5
     },
     {
       "query": "boat registration",
       "clicks": 0,
+      "impressions": 28,
+      "ctr": 0,
+      "position": 19.5,
+      "previousPosition": 32
+    },
+    {
+      "query": "bootsführerschein preis",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 25.3,
+      "previousPosition": 33.5
+    },
+    {
+      "query": "bootsführerschein preise",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 30.7,
+      "previousPosition": null
+    },
+    {
+      "query": "bodenseepatent",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 27.3,
+      "previousPosition": null
+    },
+    {
+      "query": "bootsprüfung app",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 15.5,
+      "previousPosition": 8.3
+    },
+    {
+      "query": "boat license price",
+      "clicks": 0,
       "impressions": 22,
       "ctr": 0,
-      "position": 19.1,
-      "previousPosition": null
+      "position": 21,
+      "previousPosition": 15.9
+    },
+    {
+      "query": "bootsführerschein binnen",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 70.4,
+      "previousPosition": 79
     },
     {
       "query": "bootsschein kosten",
       "clicks": 0,
       "impressions": 22,
       "ctr": 0,
-      "position": 28.1,
-      "previousPosition": 60.2
+      "position": 16.4,
+      "previousPosition": 67.4
     },
     {
-      "query": "bootsführerschein binnen",
+      "query": "beleuchtung von schiffen",
       "clicks": 0,
       "impressions": 20,
       "ctr": 0,
-      "position": 71.3,
-      "previousPosition": 38
-    },
-    {
-      "query": "bootsführerschein preise",
-      "clicks": 0,
-      "impressions": 20,
-      "ctr": 0,
-      "position": 32.8,
+      "position": 15.4,
       "previousPosition": null
     },
     {
@@ -178,68 +186,60 @@
       "previousPosition": null
     },
     {
-      "query": "bodenseepatent",
+      "query": "bootsführerschein stuttgart",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 19,
       "ctr": 0,
-      "position": 30,
-      "previousPosition": null
-    },
-    {
-      "query": "bootsführerschein gültigkeit",
-      "clicks": 0,
-      "impressions": 18,
-      "ctr": 0,
-      "position": 54.3,
-      "previousPosition": 45.4
+      "position": 43.5,
+      "previousPosition": 46
     },
     {
       "query": "bootsschule stuttgart",
       "clicks": 0,
       "impressions": 18,
       "ctr": 0,
-      "position": 39.9,
-      "previousPosition": null
-    },
-    {
-      "query": "seekarte lesen",
-      "clicks": 1,
-      "impressions": 18,
-      "ctr": 5.56,
-      "position": 8,
-      "previousPosition": null
+      "position": 39.2,
+      "previousPosition": 47.5
     },
     {
       "query": "boat license",
       "clicks": 0,
       "impressions": 17,
       "ctr": 0,
-      "position": 6,
-      "previousPosition": 12.5
+      "position": 6.4,
+      "previousPosition": 4.1
+    },
+    {
+      "query": "boat pass",
+      "clicks": 2,
+      "impressions": 17,
+      "ctr": 11.76,
+      "position": 4.3,
+      "previousPosition": 5.4
     },
     {
       "query": "bootsschein stuttgart",
       "clicks": 0,
       "impressions": 17,
       "ctr": 0,
-      "position": 37.4,
-      "previousPosition": null
+      "position": 36.8,
+      "previousPosition": 38
     },
     {
-      "query": "betonnung see",
+      "query": "anchoring",
       "clicks": 0,
       "impressions": 16,
       "ctr": 0,
-      "position": 9.9,
-      "previousPosition": 22.6
+      "position": 21.8,
+      "previousPosition": 23
     },
     {
-      "query": "boat pass",
-      "clicks": 2,
-      "impressions": 16,
-      "ctr": 12.5,
-      "position": 3.8,
-      "previousPosition": 5.6
+      "query": "beleuchtung schiffe",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 13.3,
+      "previousPosition": 32.7
     }
   ]
 }
