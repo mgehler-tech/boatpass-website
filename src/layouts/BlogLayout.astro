@@ -18,7 +18,7 @@ interface Props {
 }
 
 const { post, lang } = Astro.props;
-const { title, seoTitle, description, date, updated, readingTime, tags, author = 'Marius Gehler', image, imageAlt, altSlug } = post.data;
+const { title, seoTitle, description, date, updated, readingTime, tags, author = 'Marius Gehler', image, imageAlt, altSlug, appPromo } = post.data;
 // <title> nutzt die Kurzform (falls gesetzt), H1 und Schema behalten den vollen Titel.
 const metaTitle = seoTitle ?? title;
 
@@ -284,7 +284,7 @@ const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720)
       </p>
     )}
 
-    <BlogInlineCta lang={lang} />
+    <BlogInlineCta lang={lang} promo={appPromo} />
 
     <div class="ar-foot">
       <!-- FAQ: macht die im Frontmatter hinterlegten Fragen/Antworten sichtbar,

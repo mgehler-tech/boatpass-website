@@ -9,6 +9,7 @@ readingTime: 9
 lang: en
 author: "Marius Gehler"
 altSlug: "kursumrechnung-sbf-see"
+appPromo: navChart
 image: "/images/blog/kursumrechnung-sbf-see.jpg"
 imageAlt: "Nautical chart on a chart table with a parallel course plotter, pencil, and a boat compass in morning light"
 faq:

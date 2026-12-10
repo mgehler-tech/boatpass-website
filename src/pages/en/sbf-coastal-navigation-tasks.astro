@@ -9,6 +9,7 @@ import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import Icon from '../../components/Icon.astro';
 import type { IconName } from '../../icons';
 import PageFaq from '../../components/page/PageFaq.astro';
+import NavChartPromo from '../../components/NavChartPromo.astro';
 
 // EN-Gegenstück zum Navigationsaufgaben-Hub (/sbf-see-navigationsaufgaben/).
 // Inhalt 1:1 wie DE; Prüfungsfakten aus ELWIS und SpFV Anlage 3, Stand Oktober 2026.
@@ -299,6 +300,9 @@ const mistakes = [
         </p>
       </section>
     ))}
+
+    <!-- App: neue Navigationsaufgaben mit Lagekarte -->
+    <NavChartPromo lang="en" position="nav-page-lagekarte" />
 
     <section class="pg-section" id="tides">
       <h2 class="pg-h2">And the tides?</h2>

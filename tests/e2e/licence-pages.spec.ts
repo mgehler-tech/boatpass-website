@@ -292,17 +292,51 @@ test.describe('Funkseiten: Badge und Modul-Karte', () => {
 
 test.describe('PracticeBridge', () => {
   test('DE rendert den Baustein ohne Inline-Farben', async ({ page }) => {
-    await page.goto('/sbf-see/');
+    await page.goto('/src/');
     const de = page.locator('.pg-practice');
     await expect(de).toHaveCount(1);
     await expect(de.locator('.pg-row')).toHaveCount(3);
     await expect(de.locator('[style*="#1A1F36"], [style*="background:white"], [style*="#3366FF"], [style*="#4B5563"]')).toHaveCount(0);
-    await expect(de.locator('h2.pg-h2')).toContainText('Kartenaufgaben digital meistern');
+    await expect(de.locator('h2.pg-h2')).toContainText('Angst vorm Sprechfunk');
   });
   test('EN nutzt denselben Baustein', async ({ page }) => {
-    await page.goto('/en/sbf-coastal/');
+    await page.goto('/en/src/');
     const en = page.locator('.pg-practice');
     await expect(en).toHaveCount(1);
-    await expect(en.locator('h2.pg-h2')).toContainText('Mastering chart tasks');
+    await expect(en.locator('h2.pg-h2')).toContainText('Afraid of radio');
+  });
+});
+
+// Neue Navigationsaufgaben mit Lagekarte (Dezember 2026): je Stelle eigene
+// Plausible-Position, App-Screen der Lagekarte, nicht im Seiteninhaltsverzeichnis.
+test.describe('NavChartPromo', () => {
+  const pages = [
+    { path: '/sbf-see/', pos: 'sbf-see-lagekarte', title: 'Navigationsaufgaben mit Lagekarte' },
+    { path: '/en/sbf-coastal/', pos: 'sbf-see-lagekarte', title: 'Navigation tasks with an area overview' },
+    { path: '/sbf-see-navigationsaufgaben/', pos: 'nav-page-lagekarte', title: 'Navigationsaufgaben mit Lagekarte' },
+    { path: '/en/sbf-coastal-navigation-tasks/', pos: 'nav-page-lagekarte', title: 'Navigation tasks with an area overview' },
+    { path: '/sbf-see-app/', pos: 'sbf-see-app-lagekarte', title: 'Navigationsaufgaben mit Lagekarte' },
+    { path: '/en/sbf-coastal-app/', pos: 'sbf-see-app-lagekarte', title: 'Navigation tasks with an area overview' },
+  ];
+  for (const p of pages) {
+    test(`${p.path} zeigt den Hinweis mit eigener Position`, async ({ page }) => {
+      await page.goto(p.path);
+      const promo = page.locator('.ncp');
+      await expect(promo).toHaveCount(1);
+      await expect(promo).toHaveAttribute('data-cta-position', p.pos);
+      await expect(promo.locator('.ncp-title')).toHaveText(p.title);
+      await expect(promo.locator('.pg-row')).toHaveCount(4);
+      await expect(promo.locator('.ncp-shot img')).toHaveAttribute('alt', /Lage|area overview/);
+      await expect(page.locator('[data-pg-toc] li', { hasText: p.title })).toHaveCount(0);
+    });
+  }
+  test('Kartenartikel im Blog nutzen den Karten-Hinweis, andere den allgemeinen', async ({ page }) => {
+    await page.goto('/blog/kursumrechnung-sbf-see/');
+    await expect(page.locator('#blog-inline-cta')).toContainText('Navigationsaufgaben mit Lagekarte');
+    await expect(page.locator('#blog-inline-cta-play')).toHaveAttribute('data-cta-position', 'blog-inline-lagekarte');
+    await page.goto('/en/blog/how-to-read-a-nautical-chart/');
+    await expect(page.locator('#blog-inline-cta-play')).toHaveAttribute('data-cta-position', 'blog-inline-lagekarte');
+    await page.goto('/blog/5-tipps-sbf-bestehen/');
+    await expect(page.locator('#blog-inline-cta-play')).toHaveAttribute('data-cta-position', 'blog-inline');
   });
 });

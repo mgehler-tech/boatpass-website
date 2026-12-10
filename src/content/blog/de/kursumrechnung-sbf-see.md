@@ -9,6 +9,7 @@ readingTime: 9
 lang: de
 author: "Marius Gehler"
 altSlug: "course-conversion-sbf-coastal"
+appPromo: navChart
 image: "/images/blog/kursumrechnung-sbf-see.jpg"
 imageAlt: "Seekarte auf einem Kartentisch mit Kursdreieck-Lineal, Bleistift und Bootskompass in der Morgensonne"
 faq:

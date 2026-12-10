@@ -9,6 +9,7 @@ import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import Icon from '../components/Icon.astro';
 import type { IconName } from '../icons';
 import PageFaq from '../components/page/PageFaq.astro';
+import NavChartPromo from '../components/NavChartPromo.astro';
 
 // Hub zu den Navigationsaufgaben (Karten­aufgaben) der SBF-See-Prüfung
 // (SEO-Audit 23.10.2026, Content-Lücke 3). Alle Prüfungsfakten aus ELWIS und
@@ -303,6 +304,9 @@ const mistakes = [
         </p>
       </section>
     ))}
+
+    <!-- App: neue Navigationsaufgaben mit Lagekarte -->
+    <NavChartPromo lang="de" position="nav-page-lagekarte" />
 
     <!-- Gezeiten -->
     <section class="pg-section" id="gezeiten">

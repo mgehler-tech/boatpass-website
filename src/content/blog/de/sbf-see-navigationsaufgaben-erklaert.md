@@ -9,6 +9,7 @@ readingTime: 9
 lang: de
 author: "Marius Gehler"
 altSlug: "sbf-coastal-navigation-tasks-explained"
+appPromo: navChart
 faq:
   - question: "Was ist die Navigationsaufgabe beim SBF See?"
     answer: "Die Navigationsaufgabe ist ein eigenständiger Teil der SBF-See-Theorieprüfung. Zusätzlich zu den 30 Multiple-Choice-Fragen bearbeitest du eine Navigationsaufgabe mit 9 Teilfragen. Für die gesamte Theorieprüfung hast du 60 Minuten."

@@ -6,10 +6,15 @@ import { PLAY_STORE_URL } from '../data/stores';
 
 interface Props {
   lang: 'de' | 'en';
+  /** Thema aus dem Frontmatter (appPromo). 'navChart': neue Navigationsaufgaben mit Lagekarte. */
+  promo?: 'navChart';
 }
 
-const { lang } = Astro.props;
+const { lang, promo } = Astro.props;
 const t = useTranslations(lang);
+const copy = promo === 'navChart' ? t.blogInlineCta.navChart : t.blogInlineCta;
+// Eigene Plausible-Position je Thema, damit sich der Karten-Hinweis vom allgemeinen trennen lässt.
+const position = promo === 'navChart' ? 'blog-inline-lagekarte' : 'blog-inline';
 // Generischer CTA: die Geräteweiche im BaseLayout führt iPhone/iPad in den App Store
 // und Desktop auf die Auswahlseite /app/.
 const playStoreUrl = PLAY_STORE_URL;
@@ -26,11 +31,11 @@ const playStoreUrl = PLAY_STORE_URL;
 <aside id="blog-inline-cta" hidden aria-label={lang === 'de' ? 'App-Empfehlung' : 'App recommendation'}>
   <Image src={appIcon} alt="" width={40} height={40} loading="lazy" class="blog-inline-cta-icon" />
   <div class="blog-inline-cta-text">
-    <p class="blog-inline-cta-title">{t.blogInlineCta.title}</p>
-    <p class="blog-inline-cta-subtitle">{t.blogInlineCta.subtitle}</p>
+    <p class="blog-inline-cta-title">{copy.title}</p>
+    <p class="blog-inline-cta-subtitle">{copy.subtitle}</p>
   </div>
-  <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="blog-inline" id="blog-inline-cta-play" class="h-btn h-btn--sm h-btn--plain">
-    {t.blogInlineCta.cta}
+  <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position={position} id="blog-inline-cta-play" class="h-btn h-btn--sm h-btn--plain">
+    {copy.cta}
   </a>
 </aside>
 
