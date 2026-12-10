@@ -255,6 +255,11 @@ export const en: Translations = {
     title: 'Prefer studying on your phone?',
     subtitle: 'The official question catalogue with an explanation for every answer, free to try.',
     cta: 'Start for free',
+    navChart: {
+      title: 'New: navigation tasks with an area overview',
+      subtitle: 'In the BoatPass app you see where in the area a task takes place before you calculate. Plus sketches for your chart entry and a worked solution for every part.',
+      cta: 'Try it for free',
+    },
   },
   // Home page (redesign). The quiz question and the screen labels are taken
   // verbatim from the English app screenshots.
@@ -279,7 +284,7 @@ export const en: Translations = {
     heroNotes: ['Motor and sail', '+ 15 navigation tasks', 'Inland VHF with ATIS', 'Marine VHF with DSC distress', 'Satellite and distress radio'],
     journeyChips: [
       ['Plan for today', 'Study plan & exam readiness', 'Study by topic'],
-      ['Picture questions', 'Explanation & mnemonic', 'Navigation tasks'],
+      ['Picture questions', 'Explanation & mnemonic', 'Navigation with map'],
       ['Logbook per topic', 'Knots'],
       ['Official exam papers', 'Random exam & progress curve', 'Results by section'],
     ],

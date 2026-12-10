@@ -33,7 +33,7 @@ const { lang } = Astro.props;
 <script>
   const nav = document.querySelector<HTMLElement>('[data-pg-toc]');
   const list = nav?.querySelector('ol');
-  const heads = [...document.querySelectorAll<HTMLElement>('.pg-main h2')].filter((h) => !h.closest('.pg-cta, .pg-section--related, .pg-banner, [hidden]'));
+  const heads = [...document.querySelectorAll<HTMLElement>('.pg-main h2')].filter((h) => !h.closest('.pg-cta, .pg-section--related, .pg-banner, .ncp, [hidden]'));
   if (nav && list && heads.length >= 4) {
     const slug = (s: string) => s.toLowerCase().replace(/­/g, '').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
     const links = heads.map((h) => {

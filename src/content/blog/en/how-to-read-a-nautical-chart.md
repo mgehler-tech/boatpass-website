@@ -9,6 +9,7 @@ readingTime: 8
 lang: en
 author: "Marius Gehler"
 altSlug: "seekarte-lesen-lernen"
+appPromo: navChart
 faq:
   - question: "What is chart datum?"
     answer: "Chart datum (CD) is the fixed reference level that all depth figures on a nautical chart are measured from. In tidal waters such as the North Sea it is set deliberately low (at the lowest astronomical tide, LAT), so the actual water depth only rarely falls short of the charted figure. In the Baltic Sea, by contrast, it corresponds roughly to mean sea level."

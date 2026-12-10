@@ -27,6 +27,12 @@ const blog = defineCollection({
     /** Slug des Artikels in der jeweils anderen Sprache (für hreflang DE↔EN). */
     altSlug: z.string().optional(),
     /**
+     * Thema des App-Hinweises im Artikel (BlogInlineCta). Ohne Angabe der
+     * allgemeine Hinweis; 'navChart' stellt die neuen Navigationsaufgaben mit
+     * Lagekarte vor (Artikel rund um Kartenaufgabe, Seekarte, Kursumrechnung).
+     */
+    appPromo: z.enum(['navChart']).optional(),
+    /**
      * Optionale FAQ-Paare für FAQPage-JSON-LD (siehe BlogLayout). Die Fragen und
      * Antworten müssen den im Artikel sichtbaren Inhalt widerspiegeln – nur so ist
      * das Rich-Result-Schema Google-konform. Frage/Antwort als Klartext (kein Markdown).

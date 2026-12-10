@@ -9,6 +9,7 @@ readingTime: 9
 lang: en
 author: "Marius Gehler"
 altSlug: "sbf-see-navigationsaufgaben-erklaert"
+appPromo: navChart
 faq:
   - question: "What is the navigation task in the SBF Coastal exam?"
     answer: "The navigation task is a self-contained part of the SBF Coastal theory exam. In addition to the 30 multiple-choice questions, you work through one navigation task with 9 sub-questions. You have 60 minutes in total for the entire theory exam."

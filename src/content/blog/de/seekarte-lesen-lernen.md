@@ -9,6 +9,7 @@ readingTime: 8
 lang: de
 author: "Marius Gehler"
 altSlug: "how-to-read-a-nautical-chart"
+appPromo: navChart
 faq:
   - question: "Was bedeutet Seekartennull?"
     answer: "Seekartennull (SKN) ist das Bezugsniveau, auf das sich alle Tiefenangaben einer Seekarte beziehen. In Gezeitengewässern wie der Nordsee liegt es bewusst niedrig (am niedrigstmöglichen Gezeitenwasserstand, LAT), damit die angegebene Tiefe nur selten unterschritten wird. In der Ostsee entspricht es dagegen etwa dem mittleren Wasserstand."

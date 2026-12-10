@@ -273,6 +273,11 @@ export const de = {
     title: 'Lieber am Handy lernen?',
     subtitle: 'Der amtliche Fragenkatalog mit Erklärung zu jeder Antwort, kostenlos zum Testen.',
     cta: 'Kostenlos starten',
+    navChart: {
+      title: 'Neu: Navigationsaufgaben mit Lagekarte',
+      subtitle: 'In der BoatPass-App siehst du vor dem Rechnen, wo im Revier die Aufgabe spielt. Dazu Skizzen für deinen Eintrag und den Lösungsweg zu jeder Teilfrage.',
+      cta: 'Kostenlos ausprobieren',
+    },
   },
   // Startseite (Art Direction „Logbuch & Instrumente"). Nur Texte, die es in
   // den übrigen Namespaces noch nicht gibt – Überschriften, Preise,
@@ -307,7 +312,7 @@ export const de = {
     // Konkrete Funktionen je Etappe – alle auf den jeweiligen Screenshots sichtbar.
     journeyChips: [
       ['Plan für heute', 'Lernplan & Prüfungsreife', 'Nach Themen lernen'],
-      ['Bildfragen', 'Erklärung & Merkhilfe', 'Navigationsaufgaben'],
+      ['Bildfragen', 'Erklärung & Merkhilfe', 'Navigation mit Karte'],
       ['Logbuch je Thema', 'Knotenkunde'],
       ['Amtliche Bögen', 'Zufallsprüfung & Formkurve', 'Ergebnis nach Bereichen'],
     ],

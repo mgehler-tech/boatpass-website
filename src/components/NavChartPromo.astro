@@ -1,0 +1,134 @@
+---
+// Hinweis auf die neu gebauten Navigationsaufgaben der App (Dezember 2026):
+// Lagekarte „Lage im Revier", Schrittskizzen, Lösungsweg mit typischem Fehler,
+// „Unterwegs rechnen". Steht dort, wo Leser gerade Navigationsaufgaben lernen
+// (Navigationsaufgaben-Seite, SBF See, SBF-See-App-Vergleich). Jede Stelle hat
+// ein eigenes data-cta-position, damit Plausible die Platzierungen vergleicht.
+//
+// Begriffe wie in der App (Strings.swift: navChartMapTitle, navSketchTitle,
+// navQPitfall, navListOnTheGoTitle). Ehrlich abgegrenzt: Die Lagekarte ist eine
+// vereinfachte Übersicht, gerechnet wird in der Prüfung auf der Übungskarte D49.
+//
+// App-Screen: derselbe wie im Lernweg der Startseite, journey/nav.<lang>.webp
+// (iOS-Simulator, 9:41, Aufgabe 9 mit aufgeklappter Lagekarte).
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import StoreCta from './home/StoreCta.astro';
+import type { IconName } from '../icons';
+import '../styles/page.css';
+
+interface Props {
+  lang: 'de' | 'en';
+  /** data-cta-position für die Plausible-Store-Events. */
+  position: string;
+  /** Überschriftenebene: h2 als eigener Abschnitt, h3 innerhalb eines Abschnitts. */
+  level?: 'h2' | 'h3';
+}
+
+const { lang, position, level = 'h2' } = Astro.props;
+const de = lang === 'de';
+const Heading = level;
+
+const shots = import.meta.glob<{ default: ImageMetadata }>('../assets/images/journey/nav.*.webp', { eager: true });
+const shot = shots[`../assets/images/journey/nav.${lang}.webp`]?.default;
+
+const c = de
+  ? {
+      eyebrow: 'Neu in der App',
+      title: 'Navigationsaufgaben mit Lagekarte',
+      intro: 'Wir haben die Navigationsaufgaben in der BoatPass-App komplett neu gebaut. Bevor du rechnest, siehst du, wo im Revier die Aufgabe spielt. Danach führt dich die App Teilfrage für Teilfrage zur amtlichen Lösung.',
+      points: [
+        { icon: 'mapPin', title: 'Lage im Revier', desc: 'Echte Küste und Watt, dazu die Seezeichen aus dem Aufgabentext, Nordpfeil und Maßstab.' },
+        { icon: 'compass', title: 'So sieht dein Eintrag aus', desc: 'Skizzen für Kurslinie, Peillinien und Position, mit Prüfliste für deinen Eintrag.' },
+        { icon: 'lightbulb', title: 'Lösungsweg und typischer Fehler', desc: 'Jede Teilfrage mit Rechenweg. Liegst du daneben, steht der häufigste Fehler ganz oben.' },
+        { icon: 'phoneDevice', title: 'Unterwegs rechnen', desc: 'Teilfragen ohne Karte, etwa Kursumrechnung oder Fahrzeit, übst du auch in der Bahn.' },
+      ] as { icon: IconName; title: string; desc: string }[],
+      note: 'Die Lagekarte ist eine vereinfachte Übersicht. In der Prüfung zeichnest und rechnest du auf der Übungskarte D49.',
+      cta: 'Kostenlos ausprobieren',
+      alt: 'BoatPass App: Navigationsaufgabe mit Lagekarte „Lage im Revier“ und den Seezeichen der Aufgabe',
+    }
+  : {
+      eyebrow: 'New in the app',
+      title: 'Navigation tasks with an area overview',
+      intro: 'We rebuilt the navigation tasks in the BoatPass app from scratch. Before you calculate, you see where in the area the task takes place. Then the app guides you part by part to the official solution.',
+      points: [
+        { icon: 'mapPin', title: 'Area overview', desc: 'Real coastline and tidal flats, plus the buoys and marks from the task text, north arrow and scale.' },
+        { icon: 'compass', title: 'What your entry looks like', desc: 'Sketches for course line, bearing lines and position, with a checklist for your entry.' },
+        { icon: 'lightbulb', title: 'Worked solution and common mistake', desc: 'Every part with its calculation. If you got it wrong, the most common mistake comes first.' },
+        { icon: 'phoneDevice', title: 'Calculate on the go', desc: 'Parts that need no chart, such as course conversion or travel time, work on the train too.' },
+      ] as { icon: IconName; title: string; desc: string }[],
+      note: 'The area overview is a simplified map. In the exam you plot and calculate on practice chart D49.',
+      cta: 'Try it for free',
+      alt: 'BoatPass app: navigation task with the area overview and the marks from the task',
+    };
+---
+
+<section class:list={['pg-section ncp', shot && 'ncp--shot']} data-cta-position={position}>
+  <div class="ncp-body">
+    <p class="pg-eyebrow ncp-eyebrow">{c.eyebrow}</p>
+    <Heading class="pg-h2 ncp-title">{c.title}</Heading>
+    <p class="pg-p">{c.intro}</p>
+    <div class="pg-rows">
+      {c.points.map((p) => (
+        <div class="pg-row">
+          <span class="pg-row-icon"><Icon name={p.icon} size={20} strokeWidth={1.75} /></span>
+          <div class="pg-row-body">
+            <p class="pg-row-title">{p.title}</p>
+            <p class="pg-row-text">{p.desc}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+    <p class="pg-note ncp-note">{c.note}</p>
+    <StoreCta lang={lang} position={position} label={c.cta} class="ncp-cta" />
+  </div>
+  {shot && (
+    <figure class="ncp-shot">
+      <div class="ncp-phone">
+        <div class="ncp-phone-screen">
+          <Image src={shot} alt={c.alt} widths={[248, 496, 744]} sizes="248px" loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </figure>
+  )}
+</section>
+
+<style>
+  /* Flex mit Umbruch statt Viewport-Breakpoint: Die Hauptspalte ist neben der
+     Seitenleiste oft schmal. wrap-reverse stellt das Handy dann über den Text,
+     die Karte ist der Blickfang; im DOM bleibt der Text zuerst. */
+  .ncp {
+    display: flex;
+    flex-wrap: wrap-reverse;
+    align-items: center;
+    gap: 28px 40px;
+    padding: clamp(22px, 4vw, 32px);
+    border: 1px solid var(--h-line);
+    border-radius: var(--h-r);
+    background: var(--h-card);
+  }
+  .ncp-eyebrow { display: inline-flex; align-items: center; gap: 8px; }
+  .ncp-eyebrow::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--h-stbd);
+  }
+  .ncp-body { flex: 1 1 340px; min-width: 0; }
+  .ncp-title { margin-top: 10px; }
+  .ncp-note { margin-top: 14px; font-size: var(--h-t2); }
+  .ncp :global(.ncp-cta) { margin-top: 20px; }
+  .ncp-shot { --pw: 248px; flex: 0 0 auto; margin: 0 auto; }
+  @media (max-width: 559px) { .ncp-shot { --pw: 210px; } }
+  /* Handyrahmen wie PageStage (.pg-phone); home.css lädt nur auf der Startseite. */
+  .ncp-phone {
+    width: var(--pw);
+    padding: calc(var(--pw) * 0.032);
+    border-radius: calc(var(--pw) * 0.155);
+    background: #0B1024;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1), var(--h-shadow-device);
+  }
+  .ncp-phone-screen { position: relative; aspect-ratio: 1080 / 2340; overflow: hidden; border-radius: calc(var(--pw) * 0.125); background: #F4F6FA; }
+  .ncp-phone-screen :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+</style>
