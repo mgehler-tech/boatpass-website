@@ -60,6 +60,16 @@ html.dark { color-scheme: dark; }
     outline: 3px solid var(--h-blue);
     outline-offset: 2px;
   }
+
+  /* Fokus nicht unter der Kopfzeile verstecken (WCAG 2.4.11): Beim Zurück-
+     Tabben (Umschalt+Tab) scrollt der Browser das fokussierte Element sonst
+     an die Oberkante, also komplett hinter die 64 px hohe, mitlaufende
+     Kopfzeile. 80 px = Kopfzeile + Fokus-Ring + etwas Luft. Über :where()
+     und die Base-Ebene bleiben eigene scroll-margin-Werte (Anker, Katalog)
+     unberührt. */
+  :where(a, button, summary, input, select, textarea, [tabindex]) {
+    scroll-margin-top: 80px;
+  }
 }
 
 /* Bewegung reduzieren für Nutzer mit entsprechender Systemeinstellung
