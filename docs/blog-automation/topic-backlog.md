@@ -62,9 +62,11 @@ Slugs). Bei < 4 offenen Themen neue unten ergänzen. Keine Dopplung mit Bestand.
 - [x] Ruderlage, Drehkreis und Bremsweg – wie Boote auf Manöver reagieren (Themen-Lücke: Manövriereigenschaften, ergänzt Anlegen/Ablegen und Mann-über-Bord; 2026-11-19: ruderlage-drehkreis-bremsweg-manoevrierverhalten / rudder-turning-circle-stopping-distance-boat-handling)
 - [x] Hund und Kinder an Bord – Sicherheit, Rettungswesten und Verhalten auf dem Boot (Themen-Lücke: Familien- und Haustier-Sicherheit, ergänzt Rettungsweste und Kinder am Steuer; 2026-11-26: hund-und-kinder-an-bord-sicherheit / dogs-and-children-on-board-safety)
 - [x] Tanken und Kraftstoffverbrauch planen – Reichweite, Reserve und Sicherheit beim Bunkern (Themen-Lücke: Törnplanung Kraftstoff, ergänzt Außenborder-Basiswartung; 2026-12-03: tanken-kraftstoffverbrauch-reichweite-planen / refuelling-fuel-consumption-range-planning)
-- [ ] Festmacherleinen, Fender und Leinenführung – richtig vertäuen im Hafen (Themen-Lücke: Ausrüstung und Technik, ergänzt Anlegen/Ablegen und Knoten)
+- [x] Festmacherleinen, Fender und Leinenführung – richtig vertäuen im Hafen (Themen-Lücke: Ausrüstung und Technik, ergänzt Anlegen/Ablegen und Knoten; 2026-12-10: festmacherleinen-fender-leinenfuehrung / mooring-lines-fenders-securing-a-boat)
 - [ ] Segeln für Einsteiger – Segelstellungen, Kurse zum Wind und Wende/Halse verständlich erklärt (Themen-Lücke: Segelpraxis, ergänzt Motorboot oder Segelboot)
 - [ ] Fahrwasser, Fahrrinne und Fahrwassermitte – wo Sportboote fahren sollten und wo nicht (Themen-Lücke: Verkehrsraum-Verhalten, ergänzt Seezeichen-Lateralsystem und Ausweichregeln)
 - [ ] Bootsbatterie und Bordelektrik – Starterbatterie, Verbraucherbatterie und Landstrom einfach erklärt (Themen-Lücke: Bordtechnik, ergänzt Außenborder-Basiswartung)
+- [ ] Gasanlage an Bord – Kocher, Gasflaschen und Gaswarner sicher nutzen (Themen-Lücke: Bordtechnik und Brandschutz, ergänzt Sicherheitsausrüstung)
+- [ ] Feuer an Bord – Brandursachen, Feuerlöscher und richtiges Verhalten bei einem Bootsbrand (Themen-Lücke: Notfälle an Bord, ergänzt Erste Hilfe und Sicherheitsausrüstung)
 
 ## Erledigt
