@@ -1,22 +1,22 @@
 ---
 title: "Mooring Lines, Fenders and Line Handling – Securing Your Boat in Harbour"
 seoTitle: "Mooring Lines and Fenders Explained"
-description: "Mooring lines, fenders and line handling explained: which lines a boat needs, how to make them fast and how to secure your boat in harbour, in a box berth and in a lock."
+description: "Mooring lines, fenders and line handling explained: which lines a boat needs and how to secure it alongside a pontoon, in a box berth and in a lock."
 date: 2026-12-10
 tags: ["Preparation"]
-readingTime: 9
+readingTime: 11
 lang: en
 author: "Marius Gehler"
 altSlug: "festmacherleinen-fender-leinenfuehrung"
 faq:
   - question: "Which mooring lines does a boat need alongside a pontoon?"
-    answer: "Alongside a pontoon, a boat is usually secured with a bow line and a stern line plus a forward spring and an aft spring. The bow and stern lines hold the ends of the boat to the pontoon, while the two springs stop the boat surging forwards or backwards. In strong wind or swell, extra lines are added."
+    answer: "Alongside a pontoon, a boat is usually secured with a bow line and a stern line plus a forward spring and an aft spring. The bow and stern lines hold the ends of the boat to the pontoon, while the two springs stop the boat surging forwards or backwards. When strong wind is forecast, extra lines are added."
   - question: "What material is best for mooring lines?"
     answer: "Mooring lines are often made of polyamide (nylon) because it stretches under load and absorbs jerks. Polyester stretches considerably less and is more typically used for sheets and halyards. The right diameter depends on the size and weight of the boat; manufacturers and chandlers provide recommendations."
   - question: "How high should fenders hang?"
     answer: "Fenders should hang exactly where the hull would actually touch the pontoon, quay wall or neighbouring boat. They are tied to the guardrail or a stanchion with a knot that can be released easily, such as a slipped clove hitch, and checked again once the boat is made fast."
   - question: "Why are car tyres banned as fenders in locks?"
-    answer: "According to the official question catalogue, car tyres are not buoyant. If one comes loose, it sinks and can cause significant disruption in the lock."
+    answer: "According to the official question catalogue, car tyres are not buoyant and can cause significant disruption in the lock. If one comes loose, it sinks."
 ---
 
 A good docking manoeuvre only gets you halfway: your boat is only truly secure once the lines are led properly and the fenders hang in the right place. Whether a night in a visitors' harbour stays peaceful or ends with creaking, jerking and scratches on the hull often comes down to small details. This article explains which mooring lines a boat needs, how to lead them and make them fast, and how to use fenders sensibly, alongside a pontoon, in a box berth and in a lock.
@@ -53,7 +53,7 @@ With swell or current, well-tensioned springs are essential. They keep the boat 
 
 ### Breast lines and extra lines
 
-A **breast line** runs roughly at right angles from the boat to the pontoon and pulls it in sideways. It is handy for bringing the boat close to step ashore, but with an offshore wind or a tide it should not stay bar-tight permanently, because it gives the boat no room to move at all.
+A **breast line** runs roughly at right angles from the boat to the pontoon and pulls it in sideways. It is handy for bringing the boat close to step ashore, but with a tide or swell it should not stay bar-tight permanently, because it leaves the boat no room to rise and fall.
 
 When strong wind is forecast, **extra lines** are worthwhile, for example a second bow and stern line on a different cleat. That spreads the load, and if one line parts, the other still holds.
 
@@ -106,7 +106,7 @@ In many harbours, for example on the Baltic coast and on inland lakes, boats lie
 
 ### With a lazy line
 
-In some harbours, especially in the Mediterranean, there are **lazy lines** (mooring lines anchored to the seabed) instead of piles. You come in stern-to or bow-to the quay, pick up the lazy line, which usually leads to the quay via a thinner pick-up line, and make it fast at the other end of the boat. Take care while manoeuvring: a lazy line around the propeller brings any docking manoeuvre to an abrupt end.
+In some harbours, especially in the Mediterranean, there are **ground lines** (mooring lines anchored to the seabed, often loosely called lazy lines) instead of piles. You come in stern-to or bow-to the quay, pick up the thin lazy line on the quay, follow it to the heavier mooring line and make that fast at the other end of the boat. Take care while manoeuvring: a mooring line around the propeller brings any docking manoeuvre to an abrupt end.
 
 ### Rafted up
 

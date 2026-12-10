@@ -1,22 +1,22 @@
 ---
 title: "Festmacherleinen, Fender und Leinenführung – richtig vertäuen im Hafen"
 seoTitle: "Festmacherleinen und Fender richtig nutzen"
-description: "Festmacherleinen, Fender und Leinenführung erklärt: welche Leinen ein Boot braucht, wie du sie belegst und das Boot im Hafen, in der Box und in der Schleuse sicher vertäust."
+description: "Festmacherleinen, Fender und Leinenführung erklärt: welche Leinen ein Boot braucht und wie du es am Steg, in der Box und in der Schleuse sicher vertäust."
 date: 2026-12-10
 tags: ["Vorbereitung"]
-readingTime: 9
+readingTime: 10
 lang: de
 author: "Marius Gehler"
 altSlug: "mooring-lines-fenders-securing-a-boat"
 faq:
   - question: "Welche Festmacherleinen braucht ein Boot am Steg?"
-    answer: "Längsseits am Steg wird ein Boot in der Regel mit Vorleine und Achterleine sowie mit Vorspring und Achterspring festgemacht. Vor- und Achterleine halten Bug und Heck am Steg, die beiden Springs verhindern, dass das Boot nach vorn oder achtern einruckt. Bei viel Wind oder Schwell kommen Zusatzleinen hinzu."
+    answer: "Längsseits am Steg wird ein Boot in der Regel mit Vorleine und Achterleine sowie mit Vorspring und Achterspring festgemacht. Vor- und Achterleine halten Bug und Heck am Steg, die beiden Springs verhindern, dass das Boot nach vorn oder achtern einruckt. Bei angekündigtem Starkwind kommen Zusatzleinen hinzu."
   - question: "Welches Material eignet sich für Festmacherleinen?"
     answer: "Für Festmacher wird häufig Polyamid verwendet, weil es sich unter Last dehnt und so Rucke abfedert. Polyester dehnt sich deutlich weniger und wird eher für Schoten und Fallen eingesetzt. Welche Stärke passt, hängt von Größe und Gewicht des Bootes ab, dazu geben Hersteller und Fachhandel Empfehlungen."
   - question: "Wie hoch hänge ich die Fender?"
     answer: "Die Fender sollen dort hängen, wo der Rumpf den Steg, die Kaimauer oder das Nachbarboot tatsächlich berühren würde. Sie werden mit einem lösbaren Knoten, etwa einem Webeleinstek auf Slip, an der Reling oder einer Relingsstütze angeschlagen und nach dem Festmachen noch einmal kontrolliert."
   - question: "Warum sind Autoreifen als Fender in Schleusen verboten?"
-    answer: "Laut amtlichem Fragenkatalog sind Autoreifen nicht schwimmfähig. Reißen sie ab, sinken sie und können in der Schleuse zu erheblichen Störungen führen."
+    answer: "Laut amtlichem Fragenkatalog sind Autoreifen nicht schwimmfähig und können in der Schleuse zu erheblichen Störungen führen. Reißt einer ab, sinkt er."
 ---
 
 Ein gutes Anlegemanöver ist nur die halbe Miete: Erst wenn die Leinen richtig geführt und die Fender an der richtigen Stelle hängen, liegt dein Boot wirklich sicher. Ob eine Nacht im Gästehafen ruhig bleibt oder mit Knarzen, Rucken und Kratzern am Rumpf endet, entscheidet sich oft an Kleinigkeiten. Hier erfährst du, welche Festmacherleinen ein Boot braucht, wie du sie führst und belegst und wie du Fender sinnvoll einsetzt, am Steg, in der Box und in der Schleuse.
@@ -53,7 +53,7 @@ Gerade bei Schwell oder Strömung sind gut gespannte Springs entscheidend. Sie h
 
 ### Querleinen und Zusatzleinen
 
-Eine **Querleine** (auch Brustleine) läuft etwa rechtwinklig vom Boot zum Steg und zieht es seitlich heran. Sie ist praktisch, um das Boot zum Übersteigen kurz heranzuholen, sollte aber bei ablandigem Wind oder Tide nicht dauerhaft straff stehen, weil sie dem Boot keinerlei Bewegungsspielraum lässt.
+Eine **Querleine** (auch Brustleine) läuft etwa rechtwinklig vom Boot zum Steg und zieht es seitlich heran. Sie ist praktisch, um das Boot zum Übersteigen kurz heranzuholen, sollte aber bei Tide oder Schwell nicht dauerhaft straff stehen, weil sie dem Boot beim Steigen und Fallen keinerlei Spielraum lässt.
 
 Bei angekündigtem Starkwind lohnen sich **zusätzliche Leinen**, etwa eine zweite Vor- und Achterleine auf einer anderen Klampe. So verteilt sich die Last, und reißt eine Leine, hält die andere.
 
@@ -110,7 +110,7 @@ In manchen Häfen, vor allem im Mittelmeer, gibt es statt Pfählen **Muringleine
 
 ### Im Päckchen
 
-Ist der Hafen voll, liegen Boote oft **im Päckchen**, also nebeneinander an einem anderen Boot. Dann brauchst du Fender auf der Seite zum Nachbarboot und eigene Leinen zum Steg oder zur Kaimauer, damit nicht das ganze Gewicht an den Klampen des inneren Bootes hängt. Fragst du freundlich vorher, bevor du längsseits gehst, und gehst über das Vorschiff statt durchs Cockpit, bleibt die Stimmung im Päckchen gut.
+Ist der Hafen voll, liegen Boote oft **im Päckchen**, also nebeneinander an einem anderen Boot. Dann brauchst du Fender auf der Seite zum Nachbarboot und eigene Leinen zum Steg oder zur Kaimauer, damit nicht das ganze Gewicht an den Klampen des inneren Bootes hängt. Fragst du freundlich, bevor du längsseits gehst, und gehst über das Vorschiff statt durchs Cockpit, bleibt die Stimmung im Päckchen gut.
 
 ## Tide, Strömung und Schwell
 
