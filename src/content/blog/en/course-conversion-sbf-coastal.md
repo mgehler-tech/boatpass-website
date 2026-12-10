@@ -1,7 +1,7 @@
 ---
 title: "Course Conversion for the SBF Coastal: True, Magnetic & Compass Course Explained"
-seoTitle: "Course Conversion for the SBF Coastal"
-description: "True, magnetic and compass course made simple: the formula, the East/West sign rule and three worked examples for the SBF Coastal navigation task."
+seoTitle: "Course Conversion SBF: Formula & 3 Examples"
+description: "Course conversion for the SBF Coastal: one formula and the rule East plus, West minus get you from compass to true course – three worked examples, step by step."
 date: 2026-06-05
 updated: 2026-11-30
 tags: ["Navigation"]
