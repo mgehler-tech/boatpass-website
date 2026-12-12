@@ -84,7 +84,7 @@ Springleinen sind besonders bei Strömung oder wechselndem Wind hilfreich, weil 
 
 ## Fender richtig einsetzen
 
-Fender schützen den Rumpf, ersetzen aber kein sauberes Manöver. Ein paar Grundregeln:
+Fender schützen den Rumpf, ersetzen aber kein sauberes Manöver. Welche Leinen und Fender an Bord gehören und wie du das Boot nach dem Anlegen dauerhaft sicherst, erkläre ich im Ratgeber zu [Festmacherleinen, Fendern und Leinenführung](/blog/festmacherleinen-fender-leinenfuehrung/). Ein paar Grundregeln:
 
 - Fender **rechtzeitig** an der Seite anbringen, an der tatsächlich angelegt wird, nicht erst im letzten Moment.
 - Höhe so wählen, dass der Fender **auf Höhe der Stegkante oder des Nachbarbootes** liegt, nicht zu hoch und nicht zu tief.

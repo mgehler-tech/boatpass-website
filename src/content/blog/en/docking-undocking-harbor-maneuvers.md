@@ -84,7 +84,7 @@ Spring lines are especially useful in current or shifting wind, because they kee
 
 ## Using fenders correctly
 
-Fenders protect the hull, but they are no substitute for a clean manoeuvre. A few basic rules:
+Fenders protect the hull, but they are no substitute for a clean manoeuvre. Which lines and fenders belong on board and how to secure the boat for longer once you are alongside is covered in the guide to [mooring lines, fenders and line handling](/en/blog/mooring-lines-fenders-securing-a-boat/). A few basic rules:
 
 - Attach fenders **early**, on the side you will actually be docking against, not at the last moment.
 - Set the height so the fender sits **level with the top of the dock or the neighbouring boat**, neither too high nor too low.
