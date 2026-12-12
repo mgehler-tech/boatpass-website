@@ -326,7 +326,7 @@ test.describe('NavChartPromo', () => {
       await expect(promo).toHaveAttribute('data-cta-position', p.pos);
       await expect(promo.locator('.ncp-title')).toHaveText(p.title);
       await expect(promo.locator('.pg-row')).toHaveCount(4);
-      await expect(promo.locator('.ncp-shot img')).toHaveAttribute('alt', /Lage|area overview/);
+      await expect(promo.locator('.ncp-shot img')).toHaveAttribute('alt', /Lösungsweg auf der Karte|solution on the chart/);
       await expect(page.locator('[data-pg-toc] li', { hasText: p.title })).toHaveCount(0);
     });
   }

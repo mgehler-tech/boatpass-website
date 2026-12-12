@@ -10,7 +10,7 @@
 // vereinfachte Übersicht, gerechnet wird in der Prüfung auf der Übungskarte D49.
 //
 // App-Screen: derselbe wie im Lernweg der Startseite, journey/nav.<lang>.webp
-// (iOS-Simulator, 9:41, Aufgabe 9 mit aufgeklappter Lagekarte).
+// (iOS-Simulator, 9:41, Aufgabe 9, Teil 7: Lösungsweg auf der Karte mit Peilungen).
 import { Image } from 'astro:assets';
 import Icon from './Icon.astro';
 import StoreCta from './home/StoreCta.astro';
@@ -45,7 +45,7 @@ const c = de
       ] as { icon: IconName; title: string; desc: string }[],
       note: 'Die Lagekarte ist eine vereinfachte Übersicht. In der Prüfung zeichnest und rechnest du auf der Übungskarte D49.',
       cta: 'Kostenlos ausprobieren',
-      alt: 'BoatPass App: Navigationsaufgabe mit Lagekarte „Lage im Revier“ und den Seezeichen der Aufgabe',
+      alt: 'BoatPass App: Navigationsaufgabe mit Lösungsweg auf der Karte, Kurslinie und Peilungen zu den Leuchttürmen',
     }
   : {
       eyebrow: 'New in the app',
@@ -59,7 +59,7 @@ const c = de
       ] as { icon: IconName; title: string; desc: string }[],
       note: 'The area overview is a simplified map. In the exam you plot and calculate on practice chart D49.',
       cta: 'Try it for free',
-      alt: 'BoatPass app: navigation task with the area overview and the marks from the task',
+      alt: 'BoatPass app: navigation task with the solution on the chart, course line and bearings to the lighthouses',
     };
 ---
 

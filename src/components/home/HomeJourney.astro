@@ -29,7 +29,7 @@ const t = useTranslations(lang);
 const h = t.home;
 const de = lang === 'de';
 
-// Echte App-Screens (iOS 1.4.x, Simulator, 9:41, einheitliche Demodaten) als
+// Echte App-Screens (iOS 2.0, Simulator, 9:41, einheitliche Demodaten) als
 // journey/<name>.<lang>.webp. Je Etappe mehrere Screens; die Chips schalten sie.
 const files = import.meta.glob<{ default: ImageMetadata }>('../../assets/images/journey/*.webp', { eager: true });
 const shot = (name: string) => files[`../../assets/images/journey/${name}.${lang}.webp`].default;
@@ -48,10 +48,10 @@ const screens: { name: string; alt: string }[][] = de
       [
         { name: 'picture', alt: 'BoatPass App – Bildfrage zu Tafelzeichen mit richtiger Antwort' },
         { name: 'explain', alt: 'BoatPass App – Erklärung zur Antwort mit Merkhilfe' },
-        { name: 'nav', alt: 'BoatPass App – Navigationsaufgabe 9 mit Lagekarte „Lage im Revier“: Watt bei Neuwerk, Leuchttürme und Tonnen' },
+        { name: 'nav', alt: 'BoatPass App – Navigationsaufgabe 9, Teil 7: Lösungsweg auf der Karte mit Kurslinie, GPS-Ort und Peilungen zu den Leuchttürmen Neuwerk und Alte Weser' },
       ],
       [
-        { name: 'logbook', alt: 'BoatPass App – Logbuch mit Fortschritt je Thema' },
+        { name: 'logbook', alt: 'BoatPass App – Logbuch mit Prüfungsreife und Fortschritt je Thema' },
         { name: 'knots', alt: 'BoatPass App – Knotenkunde: Palstek Schritt für Schritt' },
       ],
       [
@@ -69,10 +69,10 @@ const screens: { name: string; alt: string }[][] = de
       [
         { name: 'picture', alt: 'BoatPass app – picture question on signs with the correct answer' },
         { name: 'explain', alt: 'BoatPass app – explanation of the answer with mnemonic' },
-        { name: 'nav', alt: 'BoatPass app – navigation task 9 with the area overview: tidal flats near Neuwerk, lighthouses and buoys' },
+        { name: 'nav', alt: 'BoatPass app – navigation task 9, part 7: solution on the chart with course line, GPS position and bearings to the Neuwerk and Alte Weser lighthouses' },
       ],
       [
-        { name: 'logbook', alt: 'BoatPass app – logbook with progress per topic' },
+        { name: 'logbook', alt: 'BoatPass app – logbook with exam readiness and progress per topic' },
         { name: 'knots', alt: 'BoatPass app – knots: bowline step by step' },
       ],
       [
