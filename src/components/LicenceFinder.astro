@@ -92,7 +92,7 @@ const config = {
       </button>
     </div>
     <noscript>
-      <p class="pg-p">{de ? 'Der Finder braucht JavaScript. Dieselben Antworten stehen in der ' : 'The finder needs JavaScript. The same answers are in the '}<a class="pg-inline-link" href="#entscheidungshilfe">{de ? 'Entscheidungshilfe weiter unten' : 'decision table further down'}</a>.</p>
+      <p class="pg-p">{de ? 'Der Finder braucht JavaScript. Dieselben Antworten stehen in der ' : 'The finder needs JavaScript. The same answers are in the '}<a class="pg-inline-link" href={de ? '#entscheidungshilfe' : '#decision-guide'}>{de ? 'Entscheidungshilfe weiter unten' : 'decision table further down'}</a>.</p>
     </noscript>
   </div>
   <div id="cfg-result" hidden tabindex="-1"></div>
