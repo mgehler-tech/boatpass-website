@@ -33,7 +33,7 @@
 - [SBF Binnen Fragebogen online üben](https://boatpass.de/sbf-binnen-pruefungsfragen/fragebogen/): Die 15 amtlichen Fragebögen oder ein Zufallsbogen mit 30 Fragen kostenlos im Browser, Auswertung wie in der Prüfung.
 - [SBF See Fragebogen online üben](https://boatpass.de/sbf-see-pruefungsfragen/fragebogen/): Die 15 amtlichen Fragebögen oder ein Zufallsbogen mit 30 Fragen kostenlos im Browser, Auswertung wie in der Prüfung (ohne Navigationsaufgabe).
 - [SBF Basisfragen](https://boatpass.de/sbf-basisfragen/): Die 72 Basisfragen des amtlichen Katalogs, gemeinsam für SBF Binnen und SBF See.
-- [SBF See Navigationsaufgabe](https://boatpass.de/sbf-see-navigationsaufgaben/): Navigationsaufgabe beim SBF See: 15 Aufgaben, 9 Teilfragen, 7 Punkte zum Bestehen – Kurs, Peilung, Position und Kursumrechnung erklärt.
+- [SBF See Navigationsaufgabe](https://boatpass.de/sbf-see-navigationsaufgaben/): Navigationsaufgabe beim SBF See: 15 Aufgaben, 9 Teilfragen, 7 Punkte zum Bestehen – Kurs, Peilung, Position und Kursumrechnung erklärt. In der BoatPass-App mit Lagekarte („Lage im Revier“) und geführtem Lösungsweg je Teilfrage (neu seit Dezember 2026).
 - [Führerscheine im Überblick](https://boatpass.de/fuehrerscheine/): Welcher Schein für welches Revier.
 - [UBI Funkzeugnis](https://boatpass.de/ubi/): UKW-Sprechfunkzeugnis Binnenschifffahrt.
 - [SRC Funkzeugnis](https://boatpass.de/src/): Short Range Certificate (Seefunk).
@@ -92,6 +92,7 @@
 
 - [Mit diesen 5 Tipps besteht du die SBF-Prüfung beim ersten Versuch](https://boatpass.de/blog/5-tipps-sbf-bestehen/): Fünf konkrete Tipps für die optimale SBF-Prüfungsvorbereitung – mit echten Fakten zu Prüfungsaufbau, Lernmethoden und dem richtigen Lern-Timing.
 - [Anlegen und Ablegen – Hafenmanöver für Einsteiger](https://boatpass.de/blog/anlegen-ablegen-hafenmanoever/): An- und Ablegen sicher meistern: Wind, Strom und Ruderwirkung richtig einschätzen, Leinen und Fender clever einsetzen für die SBF-Praxisprüfung.
+- [Festmacherleinen, Fender und Leinenführung – richtig vertäuen im Hafen](https://boatpass.de/blog/festmacherleinen-fender-leinenfuehrung/): Festmacherleinen, Fender und Leinenführung erklärt: welche Leinen ein Boot braucht und wie du es am Steg, in der Box und in der Schleuse sicher vertäust.
 - [Außenborder-Basiswartung – einfache Pflege für lange Lebensdauer](https://boatpass.de/blog/aussenborder-basiswartung/): Spülen, Ölwechsel, Zündkerzen, Anode und Propeller: die wichtigsten Wartungsschritte für deinen Außenborder, damit er zuverlässig läuft und lange hält.
 - [Betonnung Nord- vs. Ostsee: Unterschiede im Lateralsystem](https://boatpass.de/blog/betonnung-nordsee-ostsee-unterschiede/): Warum die Betonnung in Nordsee und Ostsee unterschiedlich funktioniert und wie du sie sicher in der Seekarte erkennst. Für die SBF-See-Prüfung erklärt.
 - [BoatPass jetzt für iPhone und iPad: SBF-App im App Store](https://boatpass.de/blog/boatpass-jetzt-fuer-iphone-und-ipad/): BoatPass gibt es jetzt im App Store: SBF Binnen, SBF See, UBI, SRC und LRC auf iPhone und iPad. Was die App kann, was sie kostet und was du beim Kauf wissen solltest.
@@ -169,7 +170,7 @@
 - [SBF Inland Practice Test (EN)](https://boatpass.de/en/sbf-inland-exam-questions/practice-test/): Official papers 1–15 or a random paper with 30 questions, free in the browser, marked like the real exam.
 - [SBF Coastal Practice Test (EN)](https://boatpass.de/en/sbf-coastal-exam-questions/practice-test/): Official papers 1–15 or a random paper with 30 questions, free in the browser, marked like the real exam (without the navigation task).
 - [SBF Basic Questions (EN)](https://boatpass.de/en/sbf-basic-questions/): The 72 basic questions of the official catalog, shared by SBF Inland and SBF Coastal.
-- [SBF Coastal Navigation Task (EN)](https://boatpass.de/en/sbf-coastal-navigation-tasks/): The SBF Coastal navigation task: 15 tasks, 9 sub-questions, 7 points to pass – course, bearing, position and course conversion explained.
+- [SBF Coastal Navigation Task (EN)](https://boatpass.de/en/sbf-coastal-navigation-tasks/): The SBF Coastal navigation task: 15 tasks, 9 sub-questions, 7 points to pass – course, bearing, position and course conversion explained. In the BoatPass app with an area overview map and a guided solution for each sub-question (new since December 2026).
 - [Licenses Overview (EN)](https://boatpass.de/en/licenses/): Which German boating license fits which waters.
 - [UBI Radio Certificate (EN)](https://boatpass.de/en/ubi/): VHF radio certificate for inland navigation.
 - [SRC Radio Certificate (EN)](https://boatpass.de/en/src/): Short Range Certificate (maritime radio).
@@ -232,6 +233,7 @@
 - [Conduct After a Boating Accident: Duties, Reporting, and Preserving Evidence](https://boatpass.de/en/blog/conduct-after-a-boating-accident-duties-and-reporting/): Collision, grounding, or injury on board: what duties apply after a boating accident, when to notify the water police, and how to preserve evidence.
 - [Distress Signals at Sea: The Ones You Need to Know](https://boatpass.de/en/blog/distress-signals-at-sea/): Red parachute rocket, hand flare, Mayday and more: which distress signals exist, what they mean and which ones you may use as a recreational boater.
 - [Docking and Undocking – Harbor Maneuvers for Beginners](https://boatpass.de/en/blog/docking-undocking-harbor-maneuvers/): Master docking and undocking with confidence: judge wind, current and rudder effect correctly, use lines and fenders wisely for the SBF practical exam.
+- [Mooring Lines, Fenders and Line Handling – Securing Your Boat in Harbour](https://boatpass.de/en/blog/mooring-lines-fenders-securing-a-boat/): Mooring lines, fenders and line handling explained: which lines a boat needs and how to secure it alongside a pontoon, in a box berth and in a lock.
 - [Environmental Protection and Water Conservation for Boaters](https://boatpass.de/en/blog/environmental-protection-boating-water-conservation/): Oil, wastewater, trash, and protected areas: what water conservation rules apply on a recreational boat, and what the SBF exam expects on the topic.
 - [Eyesight Test for the German Boating License – Requirements and Process](https://boatpass.de/en/blog/eyesight-test-boating-license-requirements-process/): How strict is the eyesight test for the German boating license? Visual acuity, color vision, process, cost, and what happens if you fail it.
 - [Failed the SBF Inland Exam? Here's What to Do Next](https://boatpass.de/en/blog/failed-sbf-inland-exam-what-to-do-next/): Didn't pass the SBF Inland (SBF Binnen) exam? It's not the end of the road: how the retake works, what to do right away, and how to prepare better.
