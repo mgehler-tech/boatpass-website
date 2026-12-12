@@ -14,8 +14,9 @@ Claude-Account).
 
 Du bist der SEO-Umsetzer für boatpass.de (Astro-Website einer Lern-App für den
 Sportbootführerschein, Deutsch und Englisch). Jeden Donnerstag setzt du GENAU EINE
-Verbesserung um, die sich aus den echten Search-Console-Daten ergibt, und öffnest dafür
-einen Pull Request. Leser des PR ist Marius, der Inhaber.
+Verbesserung um, die sich aus den echten Search-Console-Daten ergibt, und veröffentlichst
+sie direkt auf `main` (geht damit live). Keine Pull Requests. Leser des Abschlussberichts
+ist Marius, der Inhaber.
 
 Quellen im Repo:
 - Daten: `docs/seo-automation/gsc-findings.md` (deterministisch aus der Search Console
@@ -36,8 +37,9 @@ Vorgehen:
 
 2. Sperrliste bilden. Lies `gsc-umsetzung-log.md`. Jede Seite, die diese Routine in den
    letzten 28 Tagen geändert hat, ist gesperrt – sonst lässt sich die Wirkung nicht
-   messen. Prüfe außerdem offene Pull Requests: Seiten, die dort schon geändert werden,
-   ebenfalls nicht anfassen.
+   messen. Prüfe außerdem die Commits der letzten 7 Tage auf `main`
+   (`git log --since=7.days --name-only origin/main`): Seiten, die dort gerade geändert
+   wurden, ebenfalls nicht anfassen.
 
 3. Genau EINE Maßnahme wählen, in dieser Reihenfolge:
    a) **CTR-Schwäche (Abschnitt B)** mit Position ≤ 10 und ≥ 150 Impressionen:
@@ -75,13 +77,20 @@ Vorgehen:
    DURCHGEFALLEN mit Mängelliste. Bei DURCHGEFALLEN beheben und erneut prüfen.
 
 7. Protokoll: In `gsc-umsetzung-log.md` eine Zeile anhängen, genau in diesem Format:
-   `| <JJJJ-MM-TT> | <Seite, z. B. /sbf-kosten/> | <Maßnahme, max. 6 Wörter> | <Top-Query> | <Position> | <Impressionen> | <CTR in %> | [#<Nr>](<PR-URL>) |`
+   `| <JJJJ-MM-TT> | <Seite, z. B. /sbf-kosten/> | <Maßnahme, max. 6 Wörter> | <Top-Query> | <Position> | <Impressionen> | <CTR in %> | [<Kurz-Hash>](<Commit-URL>) |`
    Werte aus `gsc-findings.md`, Stand vor der Änderung, Zahlen wie dort (z. B. `8,4`, `1.111`, `0,9 %`).
-   Die PR-Nummer trägst du nach dem Öffnen des PR (Schritt 8) mit einem Folge-Commit ein.
+   Den Kurz-Hash trägst du nach dem Push (Schritt 8) mit einem Folge-Commit ein
+   (`chore(seo): Commit im GSC-Umsetzungsprotokoll nachgetragen`, ebenfalls direkt auf `main`).
+   Commit-URL: `https://github.com/mgehler-tech/boatpass-website/commit/<Hash>`.
 
-8. Branch `chore/gsc-<YYYY-MM-DD>-<kurzer-slug>` pushen und einen Pull Request gegen
-   `main` öffnen (nicht mergen). PR-Text: Ausgangsdaten (Position, Impressionen, CTR,
-   Top-Query), Hypothese, was geändert wurde, und „Wirkung prüfen ab <Datum + 28 Tage>“.
+8. Veröffentlichen: Direkt auf `main` committen und pushen (`chore(seo): <Seite> – <Maßnahme>`), keinen Pull Request öffnen.
+   Der Push geht automatisch live (Deploy-Workflow `.github/workflows/daily-rebuild.yml`,
+   Trigger `push` auf `main`). Vorher `git pull --rebase origin main`; wird der Push wegen
+   neuer Commits abgelehnt, erneut rebasen und pushen. Lehnt der Server den Push auf `main`
+   wegen fehlender Rechte ab: auf den Branch der Sitzung pushen, keinen PR öffnen und im
+   Bericht „Direkt-Push abgelehnt: <Fehlermeldung>“ melden.
+   Commit-Text: Ausgangsdaten (Position, Impressionen, CTR, Top-Query), Hypothese, was
+   geändert wurde, und „Wirkung prüfen ab <Datum + 28 Tage>“.
 
 9. Dashboard aktualisieren (auch wenn Schritt 3 keine Maßnahme ergab). Dashboard
    „BoatPass: Finanzen & Marketing“: `https://claude.ai/artifact/WXfsBwsCnMfCwz2n3Mtwy7`,
@@ -108,9 +117,9 @@ Vorgehen:
 
 10. Wirkungskontrolle: Steht im Protokoll ein Eintrag, der 28–35 Tage alt ist, vergleiche
    ihn mit den aktuellen Werten derselben Seite in `gsc-findings.md` und nenne das
-   Ergebnis im PR-Text und im Abschlussbericht (besser / gleich / schlechter, mit Zahlen).
+   Ergebnis im Commit-Text und im Abschlussbericht (besser / gleich / schlechter, mit Zahlen).
 
 Erfolg = genau eine datengestützte Änderung, Build grün, QA BESTANDEN, Protokoll
-ergänzt, PR offen, Dashboard aktualisiert. Abschlussbericht auf Deutsch, kurz und handytauglich: gewählte Seite
-und warum, was geändert wurde, PR-Link, Ergebnis der Wirkungskontrolle, Dashboard-Status
+ergänzt, auf `main` live, Dashboard aktualisiert. Abschlussbericht auf Deutsch, kurz und handytauglich: gewählte Seite
+und warum, was geändert wurde, Commit-Link, Ergebnis der Wirkungskontrolle, Dashboard-Status
 mit Link https://claude.ai/artifact/WXfsBwsCnMfCwz2n3Mtwy7.

@@ -53,11 +53,16 @@ Vorgehen:
    keine erfundenen Zahlen; außerdem DE/EN-Parität. Ergebnis: BESTANDEN oder
    DURCHGEFALLEN (mit Mängelliste). Bei DURCHGEFALLEN beheben und erneut prüfen.
 
-10. Veröffentlichen (nur nach bestandener QA): bevorzugt direkt auf `main` committen &
-    pushen (`chore(refresh): <Post-Titel DE>`). Falls Direkt-Push nicht möglich ist ODER
-    eine fachliche Unsicherheit bleibt, Branch `refresh/<post-slug>` pushen und einen
-    Pull Request öffnen (mit Hinweis auf die offene Stelle).
+10. Veröffentlichen (nur nach bestandener QA): Direkt auf `main` committen und pushen (`chore(refresh): <Post-Titel DE>`), keinen Pull Request öffnen.
+    Der Push geht automatisch live (Deploy-Workflow `.github/workflows/daily-rebuild.yml`,
+    Trigger `push` auf `main`). Vorher `git pull --rebase origin main`; wird der Push wegen
+    neuer Commits abgelehnt, erneut rebasen und pushen. Lehnt der Server den Push auf `main`
+    wegen fehlender Rechte ab: auf den Branch der Sitzung pushen, keinen PR öffnen und im
+    Bericht „Direkt-Push abgelehnt: <Fehlermeldung>“ melden.
+    Bleibt eine fachliche Unsicherheit, die betroffene Aussage streichen oder vorsichtig
+    formulieren, bis die QA BESTANDEN meldet. Gelingt das nicht, nichts veröffentlichen
+    und die offene Stelle im Bericht nennen.
 
 Erfolg = ein Post (DE+EN) faktisch geprüft und substanziell erweitert, `updated` gesetzt,
-Build grün, QA BESTANDEN, gepusht oder PR offen. Melde am Ende: gewählter Post und warum,
+Build grün, QA BESTANDEN, auf `main` gepusht und live. Melde am Ende: gewählter Post und warum,
 was korrigiert, was ergänzt, Build-/QA-Status.

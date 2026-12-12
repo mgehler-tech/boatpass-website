@@ -4,7 +4,7 @@ Jede Änderung der Routine „GSC-Umsetzung“ (siehe `routine-gsc-umsetzung.md`
 Zeile. Werte = Stand in `gsc-findings.md` **vor** der Änderung. Eine Seite wird frühestens
 28 Tage nach der letzten Änderung erneut angefasst, damit die Wirkung messbar bleibt.
 
-| Datum | Seite | Maßnahme | Top-Query | Position | Impressionen | CTR | PR |
+| Datum | Seite | Maßnahme | Top-Query | Position | Impressionen | CTR | Commit/PR |
 |---|---|---|---|--:|--:|--:|---|
 | 2026-12-03 | /blog/kompass-missweisung-deviation-erklaert/ | Title und Description auf Tabelle-Query | kompass missweisung tabelle | 8,5 | 878 | 0,1 % | [#496](https://github.com/mgehler-tech/boatpass-website/pull/496) |
 | 2026-12-10 | /blog/kursumrechnung-sbf-see/ | Title und Description auf Kursumrechnung | kursumrechnung | 7,7 | 1.086 | 0,46 % | [#507](https://github.com/mgehler-tech/boatpass-website/pull/507) |

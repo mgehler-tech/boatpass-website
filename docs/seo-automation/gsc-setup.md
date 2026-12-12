@@ -12,7 +12,7 @@ wöchentliche `git diff` der Findings aussagekräftig bleibt.
 Zusätzlich schreibt `scripts/gsc-dashboard-data.mjs` die Datendateien
 `docs/seo-automation/dashboard/web_*.json` (Kennzahlen, Wochenverlauf über 16 Monate,
 Top-Suchanfragen, Top-Seiten, Änderungen mit Wirkung). Um 08:00 deutscher Zeit setzt die
-Claude-Routine „GSC-Umsetzung“ ([Prompt](routine-gsc-umsetzung.md)) eine Verbesserung als PR um
+Claude-Routine „GSC-Umsetzung“ ([Prompt](routine-gsc-umsetzung.md)) eine Verbesserung direkt auf `main` um
 und lädt diese Dateien in den Reiter „Website“ des Dashboards
 [BoatPass: Finanzen & Marketing](https://claude.ai/artifact/WXfsBwsCnMfCwz2n3Mtwy7).
 

@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      pull-requests: write
+      actions: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -37,7 +37,7 @@ jobs:
           claude --dangerously-skip-permissions -p "
           Du bist der technische SEO-Architekt für boatpass.de.
           Deine Aufgabe: die Codebase auf On-Page-SEO-Potenziale analysieren, eine
-          gezielte Verbesserung vornehmen und als Pull Request einreichen.
+          gezielte Verbesserung vornehmen und direkt auf main veröffentlichen.
 
           Das Projektverzeichnis: $(pwd)
           Die Fokus-Keywords: SBF Binnen, SBF See, Funkzeugnis (UBI/SRC), Bootsführerschein.
@@ -77,15 +77,16 @@ jobs:
           - EN/DE-Parität: Falls eine de-Datei geändert wird, die entsprechende en-Datei
             (gleicher Pfad mit /en/-Präfix) inhaltlich äquivalent auf Englisch anpassen.
           - npm ci && npm run build muss mit Exit Code 0 durchlaufen. Fehler selbst beheben.
-          - Branch erstellen: chore/seo-${TODAY}-<kurzes-thema>
-          - Änderungen committen und pushen (git push origin <branch>).
-          - PR gegen main erstellen via: gh pr create --title 'chore(seo): ...' --body '...'
-            PR-Body: Welches Problem behoben? Welche Keywords gestärkt? Welche Dateien geändert?
+          - Kein Branch, kein Pull Request: direkt auf main committen
+            (Commit-Titel 'chore(seo): ...', Commit-Text: was behoben, warum, welche Dateien).
+          - Vor dem Push git pull --rebase origin main, dann git push origin HEAD:main.
+          - Danach den Deploy anstoßen: gh workflow run daily-rebuild.yml --ref main
+            (ein Push mit GITHUB_TOKEN löst den Deploy-Workflow nicht selbst aus).
 
           ## Erfolgskriterien:
           - Build fehlerfrei
           - Genau eine Schwachstelle vollständig behoben
-          - Branch gepusht und PR erstellt
+          - Direkt auf main gepusht und Deploy angestoßen
           - Keine Layout-Änderungen
           - EN/DE-Parität eingehalten
           "

@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      pull-requests: write
+      actions: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -74,8 +74,9 @@ jobs:
           - Keine Layout-Klassen (Tailwind) ändern.
           - EN/DE-Parität: Falls de-Datei geändert, entsprechende en-Datei ebenfalls anpassen.
           - npm ci && npm run build muss mit Exit Code 0 durchlaufen. Fehler selbst beheben.
-          - Branch erstellen: chore/aeo-${TODAY}-<kurzes-thema>
-          - Änderungen committen und pushen (git push origin <branch>).
-          - PR gegen main erstellen via: gh pr create --title 'chore(aeo): ...' --body '...'
-            PR-Body: Welches AEO-Problem behoben? Welche KI-Suchmaschinen profitieren?
+          - Kein Branch, kein Pull Request: direkt auf main committen
+            (Commit-Titel 'chore(aeo): ...', Commit-Text: was behoben, warum, welche Dateien).
+          - Vor dem Push git pull --rebase origin main, dann git push origin HEAD:main.
+          - Danach den Deploy anstoßen: gh workflow run daily-rebuild.yml --ref main
+            (ein Push mit GITHUB_TOKEN löst den Deploy-Workflow nicht selbst aus).
           "

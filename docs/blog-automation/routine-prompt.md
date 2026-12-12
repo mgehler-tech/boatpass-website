@@ -30,11 +30,16 @@ Vorgehen:
    Verifizierbares korrigieren, abschwächen oder streichen – im Zweifel weglassen, bei Bedarf
    recherchieren. Der Prüf-Agent gibt BESTANDEN oder DURCHGEFALLEN (mit Mängelliste) zurück.
    Bei DURCHGEFALLEN beheben und erneut prüfen, bis BESTANDEN. Erst dann veröffentlichen.
-9. Veröffentlichen (nur nach bestandener QA): bevorzugt direkt auf `main` committen & pushen
-   (`feat(blog): <Titel DE>`). Falls Direkt-Push nicht möglich ist ODER ein fachlicher Fehler
-   nicht sicher behoben werden konnte, Branch `blog/<slug-de>` pushen und einen Pull Request
-   öffnen (mit Hinweis auf die offene Stelle).
+9. Veröffentlichen (nur nach bestandener QA): Direkt auf `main` committen und pushen (`feat(blog): <Titel DE>`), keinen Pull Request öffnen.
+   Der Push geht automatisch live (Deploy-Workflow `.github/workflows/daily-rebuild.yml`,
+   Trigger `push` auf `main`). Vorher `git pull --rebase origin main`; wird der Push wegen
+   neuer Commits abgelehnt, erneut rebasen und pushen. Lehnt der Server den Push auf `main`
+   wegen fehlender Rechte ab: auf den Branch der Sitzung pushen, keinen PR öffnen und im
+   Bericht „Direkt-Push abgelehnt: <Fehlermeldung>“ melden.
+   Lässt sich ein fachlicher Fehler nicht sicher beheben, die betroffene Aussage streichen
+   oder vorsichtig formulieren, bis die QA BESTANDEN meldet. Gelingt das nicht, nichts
+   veröffentlichen und die offene Stelle im Bericht nennen.
 
 Erfolg = ein neues DE+EN-Postpaar liegt im Repo, Build grün, QA BESTANDEN, auf main gepusht
-(oder PR offen). Melde am Ende: gewähltes Thema, beide Slugs, Build-Status, QA-Ergebnis,
-ob gepusht oder PR.
+und live. Melde am Ende: gewähltes Thema, beide Slugs, Build-Status, QA-Ergebnis,
+Commit-Hash auf `main`.

@@ -50,10 +50,12 @@ Vorgehen:
    `dist/index.html` den neuen Wert enthält (`grep -o '"aggregateRating":{[^}]*}' dist/index.html`
    sowie `grep -o 'footer-rating[^<]*' dist/index.html` – beide müssen den neuen Score/Count zeigen).
 
-6. Veröffentlichen: direkt auf `main` committen & pushen
-   (`chore(seo): Play-Store-Rating aktualisiert – <neuer Score> / <neue Anzahl>`).
-   Der Push löst automatisch den Deploy-Workflow (`.github/workflows/daily-rebuild.yml`,
-   Trigger `push` auf `main`) aus – kein manuelles Anstoßen nötig.
+6. Veröffentlichen: Direkt auf `main` committen und pushen (`chore(seo): Play-Store-Rating aktualisiert – <neuer Score> / <neue Anzahl>`), keinen Pull Request öffnen.
+   Der Push geht automatisch live (Deploy-Workflow `.github/workflows/daily-rebuild.yml`,
+   Trigger `push` auf `main`). Vorher `git pull --rebase origin main`; wird der Push wegen
+   neuer Commits abgelehnt, erneut rebasen und pushen. Lehnt der Server den Push auf `main`
+   wegen fehlender Rechte ab: auf den Branch der Sitzung pushen, keinen PR öffnen und im
+   Bericht „Direkt-Push abgelehnt: <Fehlermeldung>“ melden.
 
 Erfolg = aktueller Play-Store-Wert ermittelt, mit Repo-Stand verglichen, bei
 Abweichung `apps.ts` aktualisiert und Build/Deploy verifiziert (oder unverändert

@@ -42,10 +42,13 @@ Vorgehen:
 
 7. `npm run build` erneut ausführen – muss fehlerfrei sein.
 
-8. Veröffentlichen: bevorzugt direkt auf `main` committen & pushen
-   (`fix(links): <kurze Zusammenfassung>`). Falls Direkt-Push nicht möglich ist,
-   Branch `fix/links-<datum>` pushen und einen Pull Request öffnen.
+8. Veröffentlichen: Direkt auf `main` committen und pushen (`fix(links): <kurze Zusammenfassung>`), keinen Pull Request öffnen.
+   Der Push geht automatisch live (Deploy-Workflow `.github/workflows/daily-rebuild.yml`,
+   Trigger `push` auf `main`). Vorher `git pull --rebase origin main`; wird der Push wegen
+   neuer Commits abgelehnt, erneut rebasen und pushen. Lehnt der Server den Push auf `main`
+   wegen fehlender Rechte ab: auf den Branch der Sitzung pushen, keinen PR öffnen und im
+   Bericht „Direkt-Push abgelehnt: <Fehlermeldung>“ melden.
 
 Erfolg = alle gefundenen Link-Probleme behoben oder begründet dokumentiert, Build grün,
-gepusht oder PR offen. Melde am Ende: Anzahl geprüfter interner/externer Links, Findings
+auf `main` gepusht und live. Melde am Ende: Anzahl geprüfter interner/externer Links, Findings
 (Liste), was behoben wurde.
