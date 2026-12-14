@@ -167,6 +167,45 @@ test.describe('License Finder full flow → Recommendation → Next step', () =>
     await expect(result.locator(`a[href="${CHOOSER}"]`)).toHaveCount(1);
   });
 
+  // Every answer lives in the address (?revier=…&motor=…&funk=…), so a shared
+  // or reloaded link must land on the same recommendation with its store CTA,
+  // and "Zurück" / browser back must step back one question instead of
+  // dumping the visitor at question 1 or off the page. None of this was
+  // covered: a regression would silently cost every shared finder result.
+  test('a shared result link restores the recommendation; back and restart navigate the steps', async ({ page }) => {
+    await page.goto('/tools/welcher-bootsfuehrerschein/?revier=see&motor=ueber&funk=kueste');
+
+    const result = page.locator('#cfg-result');
+    await expect(result).toBeVisible();
+    await expect(result.locator('a.res-card').filter({ hasText: 'SBF See' })).toHaveAttribute('href', '/sbf-see/');
+    await expect(result.locator('a.res-card').filter({ hasText: 'SRC' })).toHaveAttribute('href', '/src/');
+    await expect(result.locator('.res-actions a')).toHaveAttribute('href', CHOOSER);
+
+    // Browser back from the result goes to question 3 with the earlier answers kept.
+    await page.goto('/tools/welcher-bootsfuehrerschein/?revier=see&motor=ueber');
+    await expect(page.locator('#cfg-progress')).toHaveText('Frage 3 von 3');
+    await page.locator('.cfg-opt', { hasText: 'Ja, küstennah' }).click();
+    await expect(result).toBeVisible();
+    await page.goBack();
+    await expect(result).toBeHidden();
+    await expect(page.locator('#cfg-progress')).toHaveText('Frage 3 von 3');
+    await expect(page).toHaveURL(/\?revier=see&motor=ueber$/);
+
+    // The in-page back button steps back one more question.
+    await page.locator('#cfg-back-btn').click();
+    await expect(page.locator('#cfg-progress')).toHaveText('Frage 2 von 3');
+    await expect(page).toHaveURL(/\?revier=see$/);
+
+    // Finish again, then restart from the result clears every answer.
+    await page.locator('.cfg-opt', { hasText: 'Verbrenner über 15 PS' }).click();
+    await page.locator('.cfg-opt', { hasText: 'Nein' }).click();
+    await expect(result).toBeVisible();
+    await result.locator('#cfg-restart').click();
+    await expect(result).toBeHidden();
+    await expect(page.locator('#cfg-progress')).toHaveText('Frage 1 von 3');
+    await expect(page).toHaveURL(/\/tools\/welcher-bootsfuehrerschein\/$/);
+  });
+
   // The result CTA is injected by the configurator script, so it sits outside
   // every statically tagged section. Without its own data-cta-position the
   // click tracking in BaseLayout files it under "other" and the finder's
