@@ -15,10 +15,14 @@
 }
 
 /* Beaufort-Skala: Balkenlänge = Windstärke von 12 */
-.article-body .ar-bft { margin: 20px 0; padding: 8px 24px; list-style: none; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
-.article-body .ar-bft li { display: grid; grid-template-columns: 40px 150px minmax(0, 1fr); gap: 20px; align-items: center; margin: 0; padding: 13px 0; }
+/* Die Spalten liegen an der Liste und gelten per Subgrid für jede Zeile: Die
+   Zahlenspalte wächst mit dem breitesten Wert (z. B. „135°“ im Kurse-zum-Wind-
+   Raster), statt bei festen 40px mitten in der Zahl umzubrechen, und alle
+   Balken beginnen trotzdem auf einer Linie. */
+.article-body .ar-bft { display: grid; grid-template-columns: minmax(40px, max-content) 150px minmax(0, 1fr); column-gap: 20px; margin: 20px 0; padding: 8px 24px; list-style: none; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
+.article-body .ar-bft li { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; gap: 20px; align-items: center; margin: 0; padding: 13px 0; }
 .ar-bft li + li { border-top: 1px solid var(--h-line); }
-.ar-bft-n { font-family: var(--h-display); font-stretch: 84%; font-weight: 720; font-size: var(--h-t7); line-height: 1; color: var(--h-ink); font-variant-numeric: tabular-nums; }
+.ar-bft-n { font-family: var(--h-display); font-stretch: 84%; font-weight: 720; font-size: var(--h-t7); line-height: 1; color: var(--h-ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .ar-bft-bar { height: 12px; overflow: hidden; border-radius: var(--h-r-pill); background: var(--h-paper-2); }
 .ar-bft-bar i { display: block; height: 100%; border-radius: inherit; background: var(--h-blue); }
 .ar-bft .is-warn .ar-bft-bar i { background: var(--h-beacon); }
@@ -27,8 +31,8 @@
 .ar-bft-t strong { margin-right: 10px; font-size: var(--h-t4); }
 .ar-bft-t em { display: inline-block; padding: 2px 9px; border-radius: var(--h-r-pill); background: var(--h-beacon-wash); font: 600 var(--h-t1)/1.4 var(--h-sans); color: var(--h-beacon-ink); }
 @media (max-width: 700px) {
-  .article-body .ar-bft { padding: 4px 18px; }
-  .article-body .ar-bft li { grid-template-columns: 34px minmax(0, 1fr); gap: 6px 14px; }
+  .article-body .ar-bft { grid-template-columns: minmax(34px, max-content) minmax(0, 1fr); column-gap: 14px; padding: 4px 18px; }
+  .article-body .ar-bft li { gap: 6px 14px; }
   .ar-bft-n { grid-row: 1 / 3; align-self: start; padding-top: 2px; }
   .ar-bft-t { grid-column: 2; grid-row: 1; }
   .ar-bft-bar { grid-column: 2; grid-row: 2; height: 8px; }
