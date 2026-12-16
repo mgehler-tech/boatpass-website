@@ -1,7 +1,7 @@
 ---
 title: "Bootskennzeichen und Registrierungspflicht beim Sportboot"
 seoTitle: "Bootskennzeichen: Pflicht beim Sportboot?"
-description: "Bootskennzeichen und Registrierung erklärt: Wann Sportboote auf Binnen- und Seeschifffahrtsstraßen amtlich gekennzeichnet sein müssen und wer das Kennzeichen vergibt."
+description: "Bootskennzeichen erklärt: Wann Sportboote auf Binnen- und Seeschifffahrtsstraßen amtlich gekennzeichnet sein müssen und wer das Kennzeichen vergibt."
 date: 2026-11-03
 tags: ["Vorbereitung"]
 readingTime: 8

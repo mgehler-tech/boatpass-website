@@ -1,6 +1,6 @@
 ---
 title: "BoatPass jetzt für iPhone und iPad: SBF-App im App Store"
-seoTitle: "BoatPass jetzt für iPhone und iPad"
+seoTitle: "BoatPass jetzt für iPhone und iPad: SBF-App"
 description: "BoatPass jetzt im App Store: SBF Binnen, SBF See, UBI, SRC und LRC auf iPhone und iPad. Funktionen, Preis und Kauf-Infos im Überblick – jetzt ansehen."
 date: 2026-10-15
 updated: 2026-10-23

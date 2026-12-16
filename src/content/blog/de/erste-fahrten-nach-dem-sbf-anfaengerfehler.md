@@ -1,7 +1,7 @@
 ---
 title: "Erste Fahrten nach dem SBF: Anfängerfehler vermeiden"
 seoTitle: "Erste Fahrten nach dem SBF: Anfängerfehler"
-description: "Erste Fahrten nach dem Sportbootführerschein: Die typischen Anfängerfehler bei Planung, Manövern und Wetter und wie du sie mit einfachen Gewohnheiten vermeidest."
+description: "Erste Fahrten nach dem Sportbootführerschein: Typische Anfängerfehler bei Planung, Manövern und Wetter – und wie du sie mit einfachen Routinen vermeidest."
 date: 2026-11-06
 tags: ["Vorbereitung"]
 readingTime: 7
