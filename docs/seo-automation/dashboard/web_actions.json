@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T21:14:40.519Z",
+  "generated": "2026-12-17T11:52:11.634Z",
   "rows": [
     {
       "date": "2026-12-03",
@@ -13,9 +13,9 @@
       },
       "pr": "https://github.com/mgehler-tech/boatpass-website/pull/496",
       "now": {
-        "position": 8,
-        "impressions": 1061,
-        "ctr": 0.28
+        "position": 7.6,
+        "impressions": 1163,
+        "ctr": 0.69
       }
     },
     {
@@ -30,9 +30,26 @@
       },
       "pr": "https://github.com/mgehler-tech/boatpass-website/pull/507",
       "now": {
-        "position": 7.2,
-        "impressions": 1106,
-        "ctr": 0.99
+        "position": 7.1,
+        "impressions": 1068,
+        "ctr": 1.4
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "page": "/sbf-app-kostenlos/",
+      "action": "Title und Description auf Bootsführerschein-App-Query",
+      "query": "bootsführerschein app",
+      "before": {
+        "position": 8.4,
+        "impressions": 948,
+        "ctr": 1.27
+      },
+      "pr": "https://github.com/mgehler-tech/boatpass-website/commit/6b754e62f2e3199612595b85177af04885bdaae4",
+      "now": {
+        "position": 8.3,
+        "impressions": 987,
+        "ctr": 1.01
       }
     }
   ]
