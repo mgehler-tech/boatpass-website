@@ -530,9 +530,16 @@ fieldset.pt-q .cq-num { display: block; }
   .pg-layout--read:has(> .pg-main > [data-pt]) > .pg-aside { order: 1; margin-top: 32px; }
 }
 
-/* Themenzeilen der Übersichtsseiten: ganze Zeile ist der Link */
-.cq-hub-row { color: inherit; text-decoration: none; }
-.cq-hub-row > svg { flex-shrink: 0; color: var(--h-blue-ink); }
+/* Themenzeilen der Übersichtsseiten: ganze Zeile ist der Link.
+   Am Handy brechen die Beschreibungen auf 5–7 Zeilen um; mit dem von .pg-row
+   geerbten align-items:center schwamm die „N Fragen"-Pille samt Chevron dann in
+   der Mitte des langen Textblocks und verlor den Bezug zur Überschrift, die sie
+   auszeichnet. flex-start setzt Pille und Chevron auf die Titelzeile; das
+   margin-top am Chevron (16px) rückt seine Mitte auf die der Pille (≈24px),
+   sodass beide auf einer Linie mit dem Titel sitzen. Einzeilige Zeilen
+   (LicenceTopics) bleiben praktisch unverändert. */
+.cq-hub-row { align-items: flex-start; color: inherit; text-decoration: none; }
+.cq-hub-row > svg { flex-shrink: 0; margin-top: 4px; color: var(--h-blue-ink); }
 .cq-hub-row:hover .pg-row-title { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
 .cq-hub-practice { margin-top: 20px; }
 
