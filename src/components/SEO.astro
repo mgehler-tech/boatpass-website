@@ -1,6 +1,6 @@
 ---
 import { formatRating, type AppRating } from '../data/apps';
-import { ALL_PRODUCTS, APP_STORE_URL, PLAY_STORE_URL, PRICES, maxPrice } from '../data/stores';
+import { ALL_PRODUCTS, APP_STORE_URL, PLAY_STORE_URL, PRICES, maxPrice, priceText } from '../data/stores';
 import { SOCIAL_CHANNELS } from '../data/social';
 
 interface Props {
@@ -125,7 +125,9 @@ const isHomepage = Astro.url.pathname === '/' || Astro.url.pathname === '/en/' |
       "priceCurrency": "EUR",
       "lowPrice": "0",
       "highPrice": maxPrice(ALL_PRODUCTS, 'en').replace('€', ''),
-      "offerCount": "2",
+      // Gratis-Stufe + alle Kaufprodukte. Die Liste unten nennt Einstieg, Einzelkatalog und
+      // das teuerste Paket, damit lowPrice/highPrice durch konkrete Offers gedeckt sind.
+      "offerCount": String(ALL_PRODUCTS.length + 1),
       "offers": [
         {
           "@type": "Offer",
@@ -140,6 +142,13 @@ const isHomepage = Astro.url.pathname === '/' || Astro.url.pathname === '/en/' |
           "priceCurrency": "EUR",
           "name": "SBF-Katalog Vollzugang",
           "description": "Vollzugang SBF Binnen oder SBF See je Katalog – einmaliger Kauf, kein Abo (Google Play und App Store)"
+        },
+        {
+          "@type": "Offer",
+          "price": maxPrice(['bundleFunk'], 'en').replace('€', ''),
+          "priceCurrency": "EUR",
+          "name": "Funk-Paket",
+          "description": `UBI, SRC und LRC – einmaliger Kauf, kein Abo (${priceText('bundleFunk', 'de')})`
         }
       ]
     },
