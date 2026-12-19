@@ -114,7 +114,7 @@ There is a special point for sailors: sailing vessels that are **not clearly fol
 
 The term Fahrwassermitte (mid-fairway) appears twice in the inland catalogue:
 
-- **At high water**, the skipper must adjust speed and **stay in the middle of the fairway as far as possible**, observing any special speed limits and navigation restrictions (question 237). The likely background: the edges are then flooded banks, submerged groynes and drifting debris, and wash damages soaked dykes and banks.
+- **At high water**, the skipper must adjust speed and **stay in the middle of the fairway as far as possible**, observing any special speed limits and navigation restrictions (question 237). The likely background: the edges are then flooded banks, submerged groynes and drifting debris, and [the wash from your own boat](/en/blog/boat-wake-wash-liability/) damages soaked dykes and banks.
 - In a give-way situation: if a sailing vessel is crossing the waterway and a motorised small craft going upstream approaches it in mid-fairway, the **motorised vessel** must give way (question 184).
 
 In normal traffic, the middle is **not** your place. That is where commercial vessels travel and meet each other. Keep towards the edge and leave shipping its room.

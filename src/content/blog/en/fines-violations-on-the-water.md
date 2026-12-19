@@ -56,7 +56,7 @@ Ignoring a right-of-way rule, for example failing to give way to a sailing vesse
 
 ## Ignoring Speed Limits and Protected Areas
 
-Many inland lakes, river sections, and coastal waters have their own speed limits, often combined with protected zones for nature reserves, spawning grounds, or swimming areas. Exceeding these limits or entering restricted zones risks a fine under the relevant shipping regulations or the applicable state nature conservation law. Enforcement is particularly consistent in designated protected areas, such as the Wadden Sea national parks, since both safety and conservation are at stake there. Check the specifics of your cruising area before every trip, our overview of [boating regions in Germany](/en/blog/boating-regions-in-germany/) has more.
+Many inland lakes, river sections, and coastal waters have their own speed limits, often combined with protected zones for nature reserves, spawning grounds, or swimming areas. Exceeding these limits or entering restricted zones risks a fine under the relevant shipping regulations or the applicable state nature conservation law. Enforcement is particularly consistent in designated protected areas, such as the Wadden Sea national parks, since both safety and conservation are at stake there. If excessive speed means your wake or wash damages boats, jetties or banks, you are also liable for the damage, see our article on [boat wake, wash and liability](/en/blog/boat-wake-wash-liability/). Check the specifics of your cruising area before every trip, our overview of [boating regions in Germany](/en/blog/boating-regions-in-germany/) has more.
 
 ## Polluting a Waterway: When a Fine Turns Into a Crime
 

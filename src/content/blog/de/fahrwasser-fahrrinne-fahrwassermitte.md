@@ -114,7 +114,7 @@ Für Segler gilt eine Besonderheit: Segelfahrzeuge, die **nicht deutlich der Ric
 
 Der Begriff „Fahrwassermitte" taucht im Binnen-Fragenkatalog an zwei Stellen auf:
 
-- **Bei Hochwasser** muss der Schiffsführer die Geschwindigkeit anpassen und **soweit wie möglich in der Fahrwassermitte bleiben**, gegebenenfalls besondere Geschwindigkeitsbegrenzungen und Fahrtbeschränkungen beachten (Frage 237). Naheliegender Hintergrund: Am Rand liegen dann überflutete Ufer, Buhnen und Treibgut, und der Wellenschlag schadet den aufgeweichten Deichen und Ufern.
+- **Bei Hochwasser** muss der Schiffsführer die Geschwindigkeit anpassen und **soweit wie möglich in der Fahrwassermitte bleiben**, gegebenenfalls besondere Geschwindigkeitsbegrenzungen und Fahrtbeschränkungen beachten (Frage 237). Naheliegender Hintergrund: Am Rand liegen dann überflutete Ufer, Buhnen und Treibgut, und der [Wellenschlag des eigenen Boots](/blog/wellen-sog-haftung/) schadet den aufgeweichten Deichen und Ufern.
 - In einer Ausweichsituation: Kreuzt ein Fahrzeug unter Segel die Wasserstraße und kommt ihm in der Fahrwassermitte ein Kleinfahrzeug mit Maschinenantrieb zu Berg entgegen, ist das **Fahrzeug mit Maschinenantrieb** ausweichpflichtig (Frage 184).
 
 Im normalen Verkehr ist die Mitte dagegen **nicht** dein Platz. Dort fahren Berufsschiffe, und dort begegnen sie sich. Halte dich zum Rand hin und lass der Schifffahrt Raum.
