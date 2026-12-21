@@ -358,11 +358,15 @@ const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720)
         if (heading.getBoundingClientRect().top <= LINE) active = link;
         else break;
       }
-      // Ende des Textes im Bild: Der letzte Abschnitt ist zu kurz, um je an die
-      // Lese-Linie zu kommen, gilt dann aber als aktiv.
+      // Ende des Textes im Bild: Kann der letzte Abschnitt die Lese-Linie nicht
+      // mehr erreichen (zu wenig Seite darunter), gilt er dann trotzdem als aktiv.
+      // Erreicht er sie noch, entscheidet allein die Lese-Linie – sonst springt
+      // die Markierung nach einem Klick auf „Fazit“ fälschlich auf „Quellen“.
       const last = pairs[pairs.length - 1];
+      const scrollLeft = document.documentElement.scrollHeight - window.innerHeight - window.scrollY;
       if (active && body && last && body.getBoundingClientRect().bottom <= window.innerHeight
-        && last.heading.getBoundingClientRect().top < window.innerHeight * 0.6) active = last.link;
+        && last.heading.getBoundingClientRect().top < window.innerHeight * 0.6
+        && last.heading.getBoundingClientRect().top - LINE > scrollLeft + 1) active = last.link;
       if (active === current) return;
       current?.removeAttribute('aria-current');
       active?.setAttribute('aria-current', 'true');
