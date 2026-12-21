@@ -167,6 +167,9 @@ const platforms = (app: LearningApp) => [app.playUrl && 'Android', app.appStoreU
     .cmp-app--own > tr > * { background: none; }
     .cmp-row > * { padding: 0; border: 0; }
     .cmp-row th { width: auto; }
+    /* „Sportbootführerschein“ ist bei 320 px breiter als die Spalte und lief
+       in die Bewertung daneben. */
+    .cmp-name { hyphens: auto; overflow-wrap: anywhere; }
     .cmp-store { grid-template-columns: 30px auto; }
     .cmp-n, .cmp-platform { display: none; }
     .cmp-price { grid-column: 1 / 3; font-size: var(--h-t2); color: var(--h-muted); }

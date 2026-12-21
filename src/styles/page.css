@@ -79,6 +79,19 @@
 @media (max-width: 639px) {
   .pg-lede { font-size: var(--h-t5); }
 }
+/* Übungsseiten am Handy: Titel kleiner, ein Satz statt Absatz, keine Knöpfe im
+   Kopf (die Seite selbst hat den Umschalter). Der Bogen und die erste Frage
+   stehen so im ersten Bildschirm. */
+.pg-lede--short { display: none; }
+@media (max-width: 639.98px) {
+  .pg-head--compact { padding-top: calc(64px + 16px); }
+  .pg-head--compact .pg-title { margin-top: 8px; font-size: var(--h-t7); line-height: 1.05; }
+  .pg-head--compact .pg-lede { margin-top: 8px; }
+  .pg-head--compact .pg-lede:not(.pg-lede--short), .pg-head--compact .pg-actions { display: none; }
+  .pg-head--compact .pg-lede--short { display: block; }
+  .pg-head--compact > .h-container::after { margin-top: 16px; }
+  .pg-head--compact + .h-container > .pg-layout { padding-top: 16px; gap: 20px; }
+}
 /* Verfügbar-Hinweis mit Preis (Funkseiten): Haarlinie, grüner Punkt, kein Füllton. */
 .pg-badge {
   display: inline-flex;
@@ -591,6 +604,7 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-checks { display: flex; flex-direction: column; gap: 12px; margin: 0; padding: 0; list-style: none; }
 .pg-check { display: flex; align-items: flex-start; gap: 12px; font-size: var(--h-t3); line-height: 1.6; color: var(--h-text); }
 .pg-check-mark { flex-shrink: 0; margin-top: 2px; color: var(--h-stbd-ink); }
+.pg-check-mark--note { color: var(--h-muted); }
 
 /* ── Kontakt (Runde 3b, Task 4): Status-Boxen vor dem Formular ohne Spaltenabstand ── */
 .pg-main > .pg-notice + .pg-notice, .pg-main > .pg-notice + form { margin-top: 0; }
@@ -754,4 +768,14 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 
 @media (max-width: 1023.98px) {
   .pg-head--stage-lg .pg-stage { display: none; }
+}
+
+/* Prüfungsablauf: Die Grafik ist ab 1024 px das Kopfbild, darunter steht sie in
+   der Lesespalte. Sichtbar ist immer nur eine, auch für Screenreader. */
+.xp-hero, .xp-note-above { display: none; }
+.xp-hero .xp { margin-top: 0; }
+@media (min-width: 1024px) {
+  .xp-hero { display: block; min-width: 0; }
+  .xp-note-above { display: inline; }
+  .xp-body, .xp-note-below { display: none; }
 }

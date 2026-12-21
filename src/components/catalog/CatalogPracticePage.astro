@@ -89,7 +89,7 @@ const faqSchema = {
   <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   <script is:inline type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 
-  <PageHead lang={lang} eyebrow={de ? 'Fragebogen' : 'Practice test'} lede={lede}>
+  <PageHead lang={lang} eyebrow={de ? 'Fragebogen' : 'Practice test'} lede={lede} compact={de ? '15 amtliche Bögen oder ein Zufallsbogen, ausgewertet wie in der Prüfung.' : '15 official papers or a random one, marked like the exam.'}>
     {de ? `${name} Fragebogen online üben` : `${name} practice test online`}
   </PageHead>
 

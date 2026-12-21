@@ -1,7 +1,8 @@
 ---
-// „Auf dieser Seite" in der rechten Spalte langer Inhaltsseiten (ab 1024 px).
-// Die Liste entsteht im Browser aus den H2 der Lesespalte; ohne JavaScript
-// bleibt die Spalte leer. Markiert wird der Abschnitt an der Lese-Linie.
+// „Auf dieser Seite" in der rechten Spalte langer Inhaltsseiten (ab 1024 px),
+// darunter dieselbe Liste als aufklappbare Zeile „Inhalt" für Handy und Tablet.
+// Sie entsteht im Browser aus den H2 der Lesespalte; ohne JavaScript bleibt
+// beides weg. Markiert wird am Desktop der Abschnitt an der Lese-Linie.
 interface Props { lang: 'de' | 'en' }
 const { lang } = Astro.props;
 ---
@@ -10,6 +11,15 @@ const { lang } = Astro.props;
   <p class="pg-toc-title" aria-hidden="true">{lang === 'de' ? 'Auf dieser Seite' : 'On this page'}</p>
   <ol></ol>
 </nav>
+<details class="pg-toc-m" data-pg-toc-m hidden>
+  <summary>
+    <span class="pg-toc-m-label">{lang === 'de' ? 'Inhalt' : 'Contents'}</span>
+    <span class="pg-toc-m-count h-num" data-template={lang === 'de' ? '{n} Abschnitte' : '{n} sections'}></span>
+  </summary>
+  <nav aria-label={lang === 'de' ? 'Inhalt' : 'Contents'}>
+    <ol></ol>
+  </nav>
+</details>
 
 <style is:global>
   .pg-toc { display: none; }
@@ -23,10 +33,29 @@ const { lang } = Astro.props;
   @media (min-width: 1024px) {
     .pg-toc:not([hidden]) { display: block; }
   }
-  /* Unter 1024 px steht dort nichts: keine leere Rasterzeile vor dem Text. */
+  .pg-toc-m { border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
+  .pg-toc-m[hidden] { display: none; }
+  .pg-toc-m summary { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 18px; list-style: none; cursor: pointer; border-radius: var(--h-r); }
+  .pg-toc-m summary::-webkit-details-marker { display: none; }
+  .pg-toc-m summary::after { content: ''; width: 8px; height: 8px; margin-left: auto; border-right: 2px solid var(--h-muted); border-bottom: 2px solid var(--h-muted); transform: translateY(-2px) rotate(45deg); transition: transform 0.2s ease; }
+  .pg-toc-m[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+  .pg-toc-m summary:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
+  .pg-toc-m-label { font: 650 var(--h-t4)/1.4 var(--h-sans); color: var(--h-ink); }
+  .pg-toc-m-count { font-size: var(--h-t2); color: var(--h-muted); }
+  .pg-toc-m ol { margin: 0; padding: 0 18px 8px; list-style: none; }
+  .pg-toc-m li { border-top: 1px solid var(--h-line); }
+  .pg-toc-m a { display: flex; align-items: center; min-height: 44px; padding: 8px 0; font: 500 var(--h-t3)/1.4 var(--h-sans); color: var(--h-blue-ink); text-decoration: none; }
+  .pg-toc-m a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -2px; border-radius: var(--h-r-xs); }
+  @media (min-width: 1024px) {
+    .pg-toc-m { display: none; }
+  }
   @media (max-width: 1023.98px) {
-    .pg-aside:has(> .pg-toc:only-child) { display: none; }
-    .pg-layout--read:has(> .pg-aside > .pg-toc:only-child) { grid-template-areas: 'main'; }
+    /* „Inhalt“ steht vor der Faktenkarte, auch wenn er im Quelltext danach kommt. */
+    .pg-aside:has(> .pg-toc-m) { display: flex; flex-direction: column; gap: 16px; }
+    .pg-aside > .pg-toc-m { order: -1; }
+    /* Ohne Liste (kein JavaScript, unter vier Abschnitten) bliebe eine leere Rasterzeile. */
+    .pg-aside:has(> .pg-toc:first-child + .pg-toc-m[hidden]:last-child) { display: none; }
+    .pg-layout--read:has(> .pg-aside > .pg-toc:first-child + .pg-toc-m[hidden]:last-child) { grid-template-areas: 'main'; }
   }
 </style>
 
@@ -53,6 +82,19 @@ const { lang } = Astro.props;
       return a;
     });
     nav.hidden = false;
+    const inline = document.querySelector<HTMLDetailsElement>('[data-pg-toc-m]');
+    if (inline) {
+      inline.querySelector('ol')!.append(...links.map((a) => {
+        const li = document.createElement('li');
+        li.append(a.cloneNode(true));
+        return li;
+      }));
+      const count = inline.querySelector<HTMLElement>('.pg-toc-m-count')!;
+      count.textContent = count.dataset.template!.replace('{n}', String(links.length));
+      // Vor dem Sprung zuklappen, sonst stimmt die Zielhöhe nicht mehr.
+      inline.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) inline.open = false; });
+      inline.hidden = false;
+    }
     const main = document.querySelector('.pg-main');
     let queued = false;
     const update = () => {

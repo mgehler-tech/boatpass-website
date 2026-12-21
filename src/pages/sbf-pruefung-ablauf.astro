@@ -3,7 +3,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
 import PageToc from '../components/page/PageToc.astro';
-import PageStage from '../components/page/PageStage.astro';
 import ExamParts from '../components/ExamParts.astro';
 import PageFacts from '../components/page/PageFacts.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
@@ -99,7 +98,8 @@ const howToSchema = {
     cta
   >
     SBF Prüfung –<br />so läuft sie ab
-    <PageStage slot="media" lang="de" photo="binnen" />
+    {/* Ab 1024 px steht die Prüfungsgrafik im Kopf, darunter in der Lesespalte. */}
+    <div slot="media" class="xp-hero"><ExamParts lang="de" heading="h2" /></div>
   </PageHead>
 
   <PageLayout>
@@ -145,9 +145,9 @@ const howToSchema = {
     <section class="pg-section">
       <h2 class="pg-h2">1. Die theoretische Prüfung</h2>
       <p class="pg-p">
-        In der Theorie beantwortest du einen Fragebogen aus dem amtlichen ELWIS-Katalog. Der Aufbau unterscheidet sich je nach Schein:
+        In der Theorie beantwortest du einen Fragebogen aus dem amtlichen ELWIS-Katalog. <span class="xp-note-below">Der Aufbau unterscheidet sich je nach Schein:</span><span class="xp-note-above">Den Aufbau je Schein zeigt die Grafik oben auf der Seite.</span>
       </p>
-      <ExamParts lang="de" />
+      <div class="xp-body"><ExamParts lang="de" /></div>
     </section>
 
     <!-- Praxis -->

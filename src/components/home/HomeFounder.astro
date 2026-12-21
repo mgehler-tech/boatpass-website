@@ -70,13 +70,18 @@ const contactUrl = lang === 'de' ? '/kontakt/' : '/en/contact/';
   }
 
   /* Am Handy: Überschrift, Foto, Text. */
-  @media (max-width: 1023.98px) {
+  @media (max-width: 699.98px) {
     .hf-grid { gap: 0; }
     .hf-copy { display: contents; }
     .hf-copy > .hs { order: -2; }
     .hf .hf-media { order: -1; margin: 36px 40px 64px 0; }
   }
   .hf-media { position: relative; max-width: 460px; margin-right: 40px; }
+  /* Tablet: Foto und Text nebeneinander, sonst bliebe die rechte Hälfte leer. */
+  @media (min-width: 700px) and (max-width: 1023.98px) {
+    .hf-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 36px; align-items: center; }
+    .hf .hf-media { margin: 0 16px 40px 0; }
+  }
   .hf-portrait {
     margin: 0;
     aspect-ratio: 4 / 5;

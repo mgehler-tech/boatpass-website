@@ -7,7 +7,7 @@
 // jede falsche Antwort verlinkt die Frage auf ihrer Themenseite.
 import StoreCta from '../home/StoreCta.astro';
 import Icon from '../Icon.astro';
-import type { Lang } from '../../data/catalog';
+import { CATALOGS, TOPICS, topicUrl, type Lang } from '../../data/catalog';
 
 interface Props {
   lang: Lang;
@@ -85,12 +85,19 @@ const strings = {
   dropMany: de ? 'Deine {n} Antworten gehen dabei verloren.' : 'Your {n} answers will be lost.',
   dropOne: de ? 'Deine Antwort geht dabei verloren.' : 'Your answer will be lost.',
   firstWrong: de ? 'Zur ersten falschen Antwort' : 'Go to the first wrong answer',
+  // Schwache Themen in der Auswertung; offene Fragen zählen wie in der Prüfung mit.
+  weak: de ? '{n} falsch' : '{n} wrong',
 };
+// Zielseite jeder Frage (Anfang ihrer URL) mit Themenname.
+const topics = [
+  [CATALOGS.basis.hub[lang], de ? 'Basisfragen' : 'Basic questions'],
+  ...TOPICS[catalog].map((topic) => [topicUrl(catalog, topic, lang), topic.title[lang]]),
+];
 // Bearbeitungszeit laut ELWIS-Bewertungsschlüssel: Binnen 45 Minuten, mit Segeln 60.
 const maxMinutes = { plain: 45, segel: 60 };
 ---
 
-<section class="pg-section" data-pt data-src={`/catalog-data/${catalog}-${lang}.json`} data-strings={JSON.stringify(strings)} data-catalog={catalog} data-max={JSON.stringify(binnen ? maxMinutes : { plain: 60, segel: 60 })}>
+<section class="pg-section" data-pt data-src={`/catalog-data/${catalog}-${lang}.json`} data-strings={JSON.stringify(strings)} data-catalog={catalog} data-max={JSON.stringify(binnen ? maxMinutes : { plain: 60, segel: 60 })} data-topics={JSON.stringify(topics)}>
   {/* Auswahl: verschwindet, sobald ein Bogen läuft, und kommt mit „Neuen Bogen
       wählen" zurück. Sonst hinge sie nach der Abgabe halb unter der Kopfzeile. */}
   <div data-pt-intro>
@@ -199,11 +206,16 @@ const maxMinutes = { plain: 45, segel: 60 };
 
   <template data-pt-icon="right"><Icon name="check" size={14} strokeWidth={3} /></template>
   <template data-pt-icon="wrong"><Icon name="xmark" size={14} strokeWidth={3} /></template>
+  <template data-pt-icon="next"><Icon name="chevronRight" size={14} strokeWidth={2.25} /></template>
 
   <div class="pt-result pt-hidden" data-pt-result tabindex="-1">
     <p class="pt-result-title" data-pt-verdict></p>
     <ul class="pt-result-lines" data-pt-lines></ul>
     <p class="pg-p" data-pt-text></p>
+    <div class="pt-weak" data-pt-weak hidden>
+      <h3 class="pt-weak-title">{de ? 'Hier hakt es noch' : 'Where you still slip up'}</h3>
+      <ul></ul>
+    </div>
     {/* Nummernraster: von falsch zu falsch springen (U3). */}
     <ol class="pt-map pt-map--result h-num" data-pt-result-map aria-label={de ? 'Ergebnis je Frage' : 'Result per question'}></ol>
     <p class="pt-legend pt-legend--result" aria-hidden="true"><span class="is-right"><Icon name="check" size={12} strokeWidth={3} />{strings.stateRight}</span><span class="is-wrong"><Icon name="xmark" size={12} strokeWidth={3} />{strings.stateWrong}</span></p>
@@ -279,7 +291,7 @@ const maxMinutes = { plain: 45, segel: 60 };
     const STORE = `pt-${location.pathname}`;
     const resume = root.querySelector<HTMLElement>('[data-pt-resume]')!;
     const onlyWrong = root.querySelector<HTMLButtonElement>('[data-pt-only-wrong]')!;
-    const icon = (k: 'right' | 'wrong') => root.querySelector<HTMLTemplateElement>(`[data-pt-icon="${k}"]`)!.content.cloneNode(true);
+    const icon = (k: 'right' | 'wrong' | 'next') => root.querySelector<HTMLTemplateElement>(`[data-pt-icon="${k}"]`)!.content.cloneNode(true);
     const sheetTitle = (id: string) => (id === 'random' ? s.randomTitle : fill(s.sheetTitle, { n: id }));
     type Saved = { sheet: string; segel: boolean; sec: number; items: [number, number[], string | null][] };
     let jumping = false;
@@ -645,6 +657,7 @@ const maxMinutes = { plain: 45, segel: 60 };
         }
       }
       root.querySelector('[data-pt-result-map]')!.replaceChildren(...cells);
+      showWeakTopics();
       onlyWrong.dataset.n = String(wrongCount);
       onlyWrong.hidden = wrongCount === 0 || wrongCount === current.length;
       setOnlyWrong(false);
@@ -669,6 +682,30 @@ const maxMinutes = { plain: 45, segel: 60 };
       run.parentElement?.insertBefore(result, run);
       result.focus({ preventScroll: true });
       result.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+    }
+
+    // Die bis zu drei Themen mit den meisten Fehlern, jedes führt zum Üben.
+    function showWeakTopics() {
+      const wrong = new Map<string, number>();
+      for (const { q } of current) {
+        if (list.querySelector<HTMLElement>(`fieldset[data-n="${q.n}"]`)?.dataset.ok === 'true') continue;
+        const page = q.url.split('#')[0];
+        wrong.set(page, (wrong.get(page) ?? 0) + 1);
+      }
+      const names = new Map(JSON.parse(root.dataset.topics!) as [string, string][]);
+      const items = [...wrong].filter(([page]) => names.has(page)).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([page, n]) => {
+        const a = el('a');
+        a.href = page;
+        const count = el('span', 'pt-weak-n h-num', fill(s.weak, { n }));
+        count.append(icon('next'));
+        a.append(el('span', undefined, names.get(page)!), count);
+        const li = el('li');
+        li.append(a);
+        return li;
+      });
+      const box = result.querySelector<HTMLElement>('[data-pt-weak]')!;
+      box.querySelector('ul')!.replaceChildren(...items);
+      box.hidden = items.length === 0;
     }
 
     // „Nur falsche zeigen": blendet richtige Fragen und leere Teilüberschriften aus.

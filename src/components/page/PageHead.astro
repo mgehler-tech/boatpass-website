@@ -23,21 +23,25 @@ interface Props {
   stageFrom?: 'all' | 'desktop';
   /** data-cta-position für die Plausible-Store-Events. */
   position?: string;
+  /** Übungsseiten: kurze Lede fürs Handy. Der Kopf wird dort knapper und die
+      Knöpfe entfallen, damit das Üben im ersten Bildschirm beginnt. */
+  compact?: string;
 }
 
-const { lang, eyebrow, lede, cta = false, position = 'page-head', stageFrom = 'all' } = Astro.props;
+const { lang, eyebrow, lede, cta = false, position = 'page-head', stageFrom = 'all', compact } = Astro.props;
 // Überall dieselbe Beschriftung für den Weg in den Store.
 const label = lang === 'de' ? 'Kostenlos starten' : 'Start for free';
 const media = Astro.slots.has('media');
 const after = Astro.slots.has('after');
 ---
 
-<header class:list={['pg-head', media && 'pg-head--media', media && stageFrom === 'desktop' && 'pg-head--stage-lg', after && 'pg-head--after']}>
+<header class:list={['pg-head', media && 'pg-head--media', media && stageFrom === 'desktop' && 'pg-head--stage-lg', after && 'pg-head--after', compact && 'pg-head--compact']}>
   <div class="h-container">
     <div class="pg-head-inner">
       <Breadcrumbs lang={lang} current={eyebrow} />
       <h1 class="pg-title"><slot /></h1>
       <p class="pg-lede">{lede}</p>
+      {compact && <p class="pg-lede pg-lede--short">{compact}</p>}
       {Astro.slots.has('badge') && (
         <p class="pg-badge"><slot name="badge" /></p>
       )}

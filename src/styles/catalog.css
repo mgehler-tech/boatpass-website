@@ -533,6 +533,15 @@ fieldset.pt-q .cq-num { display: block; }
 .pt-map--result button { display: flex; align-items: center; justify-content: center; gap: 4px; }
 .pt-map--result .is-right { border-color: var(--h-stbd); color: var(--h-stbd-ink); background: var(--h-stbd-wash); }
 .pt-map--result .is-wrong { border-color: var(--h-port); color: var(--h-port-ink); background: var(--h-port-wash); }
+.pt-weak { margin: 0 0 18px; }
+.pt-weak[hidden] { display: none; }
+.pt-weak-title { margin: 0 0 6px; font: 650 var(--h-t4)/1.3 var(--h-sans); color: var(--h-ink); }
+.pt-weak ul { margin: 0; padding: 0; list-style: none; }
+.pt-weak li { border-top: 1px solid var(--h-line); }
+.pt-weak a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 8px 0; font: 500 var(--h-t3)/1.35 var(--h-sans); color: var(--h-blue-ink); text-decoration: none; }
+.pt-weak a:hover > span:first-child { text-decoration: underline; text-underline-offset: 3px; }
+.pt-weak a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; border-radius: var(--h-r-xs); }
+.pt-weak-n { display: inline-flex; flex: none; align-items: center; gap: 4px; color: var(--h-muted); white-space: nowrap; }
 .pt-legend--result span { display: inline-flex; align-items: center; gap: 6px; }
 .pt-legend--result span::before { content: none; }
 .pt-legend--result .is-right { color: var(--h-stbd-ink); }
@@ -610,4 +619,10 @@ fieldset.pt-q .cq-num { display: block; }
   .cq-progress-fill, .pt-meter-fill { background: Highlight; forced-color-adjust: none; }
   .cq-progress-track, .pt-meter { outline: 1px solid CanvasText; }
   .cq-mode[aria-pressed='true'], .pt-bar-btn[aria-pressed='true'] { background: Highlight; color: HighlightText; forced-color-adjust: none; }
+}
+
+/* Themenseite am Handy: Den Hinweis zur Antwortreihenfolge erklärt der
+   Umschalter selbst, ohne ihn steht die erste Frage höher. */
+@media (max-width: 639.98px) {
+  .pg-head--compact + .h-container .cq-toolbar-hint { display: none; }
 }

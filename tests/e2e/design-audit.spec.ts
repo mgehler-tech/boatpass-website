@@ -175,12 +175,15 @@ test.describe('404', () => {
 
 test.describe('Katalogseiten', () => {
   for (const path of ['/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/', '/sbf-basisfragen/']) {
-    test(`${path}: Umschalter Lesen/Testen, erste Frage im zweiten Bildschirm, Kopf-Button führt zum Test`, async ({ page }) => {
+    test(`${path}: Umschalter Lesen/Testen, erste Frage im ersten Handy-Bildschirm, Kopf-Button ab Tablet`, async ({ page }) => {
       await page.setViewportSize({ width: 375, height: 812 });
       await page.emulateMedia({ reducedMotion: 'reduce' });
       await page.goto(path);
       await expect(page.locator('.cq-mode')).toHaveCount(2);
-      expect((await page.locator('.cq-list').first().boundingBox())!.y).toBeLessThan(812 * 2);
+      // Am Handy knapper Kopf ohne Knöpfe, der Umschalter ist der Weg zum Test.
+      expect((await page.locator('.cq-list').first().boundingBox())!.y).toBeLessThan(812);
+      await expect(page.locator('.pg-head .pg-actions')).toBeHidden();
+      await page.setViewportSize({ width: 768, height: 900 });
       await page.locator('.pg-head a[href^="#"]').first().click();
       await expect(page.locator('.cq-mode[data-cq-mode="test"]')).toHaveAttribute('aria-pressed', 'true');
       await expect(page.locator('.cq-toolbar')).toBeInViewport();

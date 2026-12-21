@@ -25,7 +25,34 @@ const priceSet = (platform: Platform) => {
   };
 };
 
+// „So geht es weiter“ unter dem Ergebnis. Zahlen und Gebühren stehen so auf
+// den jeweiligen Schein-Seiten; je Schritt: Titel, Erklärung, Linktext, Ziel.
+const next = de
+  ? {
+      title: 'So geht es weiter',
+      learn: 'Theorie lernen', practice: 'Fahrschule für die Praxis', register: 'Zur Prüfung anmelden', costs: 'Kosten im Blick', radio: 'Funkzeugnis dazu', radioPractice: 'Am Funkgerät üben',
+      questions: { binnen: '300 amtliche Fragen, 15 am Tag kostenlos', see: '285 amtliche Fragen und 15 Navigationsaufgaben', beide: '513 Fragen, die gemeinsamen Basisfragen nur einmal' },
+      count: { ubi: 'UBI: 130 Fragen', src: 'SRC: 180 Fragen', lrc: 'LRC: 76 Fragen' },
+      fee: { binnen: '130,78 €', see: '148,38 €', beide: '178,61 €', ubi: '108,71 €', src: '127,88 €', lrc: '187,48 €' },
+      feeSbf: 'Prüfungsgebühr {fee}, Kurs je nach Anbieter', feeRadio: 'Prüfungsgebühr {fee}', ownExam: 'Eigene Prüfung, Gebühr {fee}',
+      practiceText: 'Manöver und Knoten übst du auf dem Wasser', registerText: 'beim Prüfungsausschuss von DMYV oder DSV', radioText: 'Gerät bedienen und Meldungen absetzen, etwa im Funkkurs',
+      show: 'Fragen ansehen', school: 'Fahrschule finden', how: 'So läuft die Prüfung', allCosts: 'Alle Kosten', about: 'Zum {name}', examples: 'Beispieldialoge',
+      href: { binnenQ: '/sbf-binnen-pruefungsfragen/', seeQ: '/sbf-see-pruefungsfragen/', schools: '/bootsfahrschulen/', exam: '/sbf-pruefung-ablauf/', costs: '/sbf-kosten/', dialogs: '/blog/sprechfunk-praxis-beispieldialoge-anruf-antwort/', ubi: '/ubi/', src: '/src/', lrc: '/lrc/' },
+    }
+  : {
+      title: 'What comes next',
+      learn: 'Learn the theory', practice: 'Boat school for the practical', register: 'Register for the exam', costs: 'Costs at a glance', radio: 'Add the radio certificate', radioPractice: 'Practise on the radio',
+      questions: { binnen: '300 official questions, 15 a day for free', see: '285 official questions and 15 navigation tasks', beide: '513 questions, the shared basic questions only once' },
+      count: { ubi: 'UBI: 130 questions', src: 'SRC: 180 questions', lrc: 'LRC: 76 questions' },
+      fee: { binnen: '€130.78', see: '€148.38', beide: '€178.61', ubi: '€108.71', src: '€127.88', lrc: '€187.48' },
+      feeSbf: 'Exam fee {fee}, course price depends on the school', feeRadio: 'Exam fee {fee}', ownExam: 'Separate exam, fee {fee}',
+      practiceText: 'Manoeuvres and knots are practised on the water', registerText: 'with an examination board of DMYV or DSV', radioText: 'Operating the set and sending messages, for example in a radio course',
+      show: 'View questions', school: 'Find a boat school', how: 'How the exam works', allCosts: 'All costs', about: 'About {name}', examples: 'Sample dialogues',
+      href: { binnenQ: '/en/sbf-inland-exam-questions/', seeQ: '/en/sbf-coastal-exam-questions/', schools: '/en/boat-schools/', exam: '/en/sbf-exam/', costs: '/en/sbf-costs/', dialogs: '/en/blog/marine-radio-in-practice-example-dialogues/', ubi: '/en/ubi/', src: '/en/src/', lrc: '/en/lrc/' },
+    };
+
 const config = {
+  next,
   prices: { android: priceSet('android'), ios: priceSet('ios') },
   playUrl: PLAY_STORE_URL,
   iosUrl: appStoreUrl(lang),
@@ -181,6 +208,37 @@ const config = {
     return out;
   }
 
+  // Schritte bis zur Prüfung, passend zur Empfehlung. Ohne Pflichtschein und
+  // ohne Funk (und beim Bodensee) gibt es keine, dort führt der Knopf weiter.
+  function nextSteps(keys: string[]) {
+    const N = D.next;
+    const sbf = keys.filter((k) => k === 'binnen' || k === 'see');
+    const radios = keys.filter((k) => k === 'ubi' || k === 'src' || k === 'lrc');
+    const fill = (text: string, fee: string) => text.replace('{fee}', fee);
+    const about = (k: string) => N.about.replace('{name}', k.toUpperCase());
+    let steps: string[][] = [];
+    if (sbf.length) {
+      const kind = sbf.length === 2 ? 'beide' : sbf[0];
+      steps = [
+        [N.learn, N.questions[kind], N.show, N.href[kind === 'see' ? 'seeQ' : 'binnenQ']],
+        [N.practice, N.practiceText, N.school, N.href.schools],
+        [N.register, N.registerText, N.how, N.href.exam],
+        [N.costs, fill(N.feeSbf, N.fee[kind]), N.allCosts, N.href.costs],
+        ...radios.map((k) => [`${N.radio}: ${k.toUpperCase()}`, fill(N.ownExam, N.fee[k]), about(k), N.href[k]]),
+      ];
+    } else if (radios.length) {
+      steps = [
+        [N.learn, radios.map((k) => N.count[k]).join(', '), about(radios[0]), N.href[radios[0]]],
+        [N.radioPractice, N.radioText, N.examples, N.href.dialogs],
+        [N.register, N.registerText, about(radios[radios.length - 1]), N.href[radios[radios.length - 1]]],
+        [N.costs, fill(N.feeRadio, radios.map((k) => `${k.toUpperCase()} ${N.fee[k]}`).join(', ')), about(radios[0]), N.href[radios[0]]],
+      ];
+    }
+    if (!steps.length) return '';
+    const rows = steps.map(([title, text, label, href], i) => `<li><span class="res-next-num" aria-hidden="true">${i + 1}</span><span class="res-next-body"><span class="res-next-title">${title}</span><span class="res-next-text">${text}</span></span><a class="res-next-link" href="${href}">${label}${CHEV}</a></li>`).join('');
+    return `<section class="res-next"><h2 class="pg-h2 pg-h2--sm">${N.title}</h2><ol>${rows}</ol></section>`;
+  }
+
   function renderResult(focus: boolean) {
     const keys = compute();
     cfg.hidden = true;
@@ -199,6 +257,7 @@ const config = {
       : `<a href="${R[keys[0]].href}" class="h-btn h-btn--sm">${keys[0] === 'bodensee' ? t.startLake : t.startNone}${CHEV_BTN}</a>`;
     html += `<div class="res-actions">${cta}<button type="button" id="cfg-restart" class="cfg-restart-btn">${t.restart}</button></div>`;
     if (paid) html += `<p class="res-note">${t.note}</p>`;
+    html += nextSteps(keys);
     elResult.innerHTML = html;
     elResult.hidden = false;
     $('cfg-restart').addEventListener('click', () => { answers = {}; history.pushState(null, '', toUrl()); show(true); });
@@ -334,6 +393,22 @@ const config = {
   .res-bundle-icon { display:flex; color:var(--h-blue-ink); }
   .res-actions { margin-top:22px; display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
   .res-note { font-size: var(--h-t1); color:var(--h-muted); line-height:1.6; margin-top:14px; }
+  /* „So geht es weiter“: echte Reihenfolge, daher Ziffern. */
+  .res-next { margin-top:32px; }
+  .res-next h2 { margin:0 0 10px; }
+  .res-next ol { margin:0; padding:0; list-style:none; }
+  .res-next li { display:grid; grid-template-columns:28px minmax(0,1fr); gap:4px 14px; align-items:center; padding:12px 0; border-top:1px solid var(--h-line); }
+  .res-next-num { display:grid; place-items:center; width:28px; height:28px; border-radius:50%; background:var(--h-card); color:var(--h-blue-ink); font:700 var(--h-t1)/1 var(--h-sans); }
+  .res-next-body { display:flex; flex-direction:column; }
+  .res-next-title { font:650 var(--h-t3)/1.4 var(--h-sans); color:var(--h-ink); }
+  .res-next-text { font-size: var(--h-t2); line-height:1.5; color:var(--h-muted); }
+  .res-next-link { grid-column:2; justify-self:start; display:inline-flex; align-items:center; gap:4px; min-height:32px; font:600 var(--h-t2)/1.4 var(--h-sans); color:var(--h-blue-ink); text-decoration:none; }
+  .res-next-link:hover { text-decoration:underline; text-underline-offset:3px; }
+  .res-next-link:focus-visible { outline:3px solid var(--h-blue); outline-offset:2px; border-radius: var(--h-r-xs); }
+  @media (min-width:640px) {
+    .res-next li { grid-template-columns:28px minmax(0,1fr) auto; }
+    .res-next-link { grid-column:3; }
+  }
   /* ── Desktop-Komposition (Begleitspalte) ─────────────────────────────
      Die Seite nutzt die breite Spalte, damit der Finder ab 1024 px eine ruhige
      Begleitspalte bekommt statt einer leeren rechten Hälfte. Alles unter der

@@ -63,6 +63,8 @@ export interface Topic {
   title: L;
   /** Einleitung über den Fragen: was das Thema abdeckt, worauf es ankommt. */
   intro: L;
+  /** Kurzfassung für den Seitenkopf am Handy, wo der erste Satz zu lang wäre. */
+  short?: L;
   numbers: number[];
 }
 
@@ -116,6 +118,7 @@ export const TOPICS: Record<CatalogKey, Topic[]> = {
         de: 'Flüssiggas an Bord, Feuerlöscher, Rettungsmittel, Verhalten nach einem Zusammenstoß und wann Notsignale erlaubt sind. Hier geht es um Situationen, in denen es auf dem Wasser wirklich ernst wird.',
         en: 'LPG on board, fire extinguishers, life-saving equipment, what to do after a collision and when distress signals are allowed. These are the situations where things get serious on the water.',
       },
+      short: { de: 'Gas, Feuer, Rettungsmittel und Notsignale an Bord.', en: 'Gas, fire, life-saving equipment and distress signals on board.' },
       numbers: range([62, 72]),
     },
   ],
@@ -128,6 +131,7 @@ export const TOPICS: Record<CatalogKey, Topic[]> = {
         de: 'Für welche Boote der Schein gilt, wo die Verkehrsregeln stehen, wer das Ruder übernehmen darf, Kennzeichen und Register sowie die Regeln für Wasserski und Wassermotorräder. Viel Paragrafenwissen, aber mit klaren Zahlen, die sich gut lernen lassen.',
         en: 'Which boats the licence covers, where the traffic rules are, who may take the helm, registration marks and the rules for water-skiing and personal watercraft. Lots of regulations, but with clear figures that are easy to learn.',
       },
+      short: { de: 'Für welche Boote der Schein gilt und wer das Ruder übernehmen darf.', en: 'Which boats the licence covers and who may take the helm.' },
       numbers: range([73, 86], 173, 214, [221, 236], 252),
     },
     {
@@ -138,6 +142,7 @@ export const TOPICS: Record<CatalogKey, Topic[]> = {
         de: 'Fahrwasser und Fahrrinne, rechtes und linkes Ufer, Berg- und Talfahrt, rote und grüne Tonnen sowie die Hochwassermarken. Der Schlüssel ist die Fließrichtung: Auf Flüssen werden die Ufer mit Blick zu Tal benannt.',
         en: 'Fairway and channel, right and left bank, upstream and downstream, red and green buoys and the high-water marks. The key is the direction of flow: on rivers, banks are named looking downstream.',
       },
+      short: { de: 'Ufer, Berg- und Talfahrt, Tonnen und Hochwassermarken.', en: 'Banks, upstream and downstream, buoys and high-water marks.' },
       numbers: range([87, 103], 218, [237, 242]),
     },
     {
@@ -148,6 +153,7 @@ export const TOPICS: Record<CatalogKey, Topic[]> = {
         de: 'Welche Lichter und Tagzeichen ein Fahrzeug führt, verrät, was es ist und wie du dich verhalten musst: Fähren, Schubverbände, blaue Lichter, Stillliegende und Kleinfahrzeuge. Lern zuerst die Lichter des eigenen Boots, dann die Sonderfälle der Berufsschifffahrt.',
         en: 'The lights and day signals a vessel shows tell you what it is and how to behave: ferries, pushed convoys, blue lights, stationary vessels and small craft. Learn your own boat’s lights first, then the special cases of commercial shipping.',
       },
+      short: { de: 'Was Lichter und Tagzeichen über ein Fahrzeug verraten.', en: 'What lights and day signals tell you about a vessel.' },
       numbers: range([104, 106], [120, 139], [145, 155], 171, 178, 196, [246, 249]),
     },
     {
@@ -158,6 +164,7 @@ export const TOPICS: Record<CatalogKey, Topic[]> = {
         de: 'Liegestellen, Durchfahrtsöffnungen an Brücken, Wehre, Schleusenlichter und die Reihenfolge beim Schleusen. Die meisten Fragen zeigen ein Zeichen. Faustregel: Tafeln mit rotem Rand verbieten, gebieten oder schränken ein, blaue Hinweiszeichen informieren.',
         en: 'Berths, bridge openings, weirs, lock lights and the order of entry into a lock. Most questions show a sign. Rule of thumb: boards with a red border prohibit, require or restrict, blue information signs inform.',
       },
+      short: { de: 'Tafeln, Brückendurchfahrten, Wehre und Schleusen.', en: 'Signboards, bridge openings, weirs and locks.' },
       numbers: range([107, 119], [156, 158], 172, [198, 204], [243, 245]),
     },
     {
@@ -210,6 +217,7 @@ export const TOPICS: Record<CatalogKey, Topic[]> = {
         de: 'Wo KVR und Seeschifffahrtsstraßen-Ordnung gelten, seemännische Sorgfalt, das Manöver des letzten Augenblicks, manövrierunfähig und manövrierbehindert. Diese Begriffe tauchen in vielen anderen Fragen wieder auf, deshalb lohnt es sich, sie zuerst zu lernen.',
         en: 'Where the COLREGs and the German sea waterways regulations apply, seamanlike care, action by the stand-on vessel, not under command and restricted in her ability to manoeuvre. These terms come up in many other questions, so they are worth learning first.',
       },
+      short: { de: 'Welche Regeln gelten und was gute Seemannschaft verlangt.', en: 'Which rules apply and what good seamanship requires.' },
       numbers: range([73, 90], 152, 153, 158),
     },
     {
@@ -230,6 +238,7 @@ export const TOPICS: Record<CatalogKey, Topic[]> = {
         de: 'Nebelsignale, Manöversignale, das allgemeine Gefahr- und Warnsignal und das Verhalten bei verminderter Sicht. Merk dir die Signale als Rhythmus (lang, kurz, kurz), dann lassen sich die Antworten leicht unterscheiden.',
         en: 'Fog signals, manoeuvring signals, the general danger and warning signal and conduct in restricted visibility. Remember the signals as a rhythm (long, short, short), then the answers are easy to tell apart.',
       },
+      short: { de: 'Nebel-, Manöver- und Warnsignale und das Fahren bei schlechter Sicht.', en: 'Fog, manoeuvring and warning signals and restricted visibility.' },
       numbers: range([116, 124], 140, 141, [161, 164], 178, 186, 188, 271),
     },
     {
@@ -240,6 +249,7 @@ export const TOPICS: Record<CatalogKey, Topic[]> = {
         de: 'Kollisionsgefahr erkennen, wer ausweicht und wer Kurs hält, Segler gegen Segler, Verkehrstrennungsgebiete und das Verhalten im Fahrwasser. Die Regeln folgen einer Rangfolge: Wer weniger manövrieren kann, hat Vorrang.',
         en: 'Recognising risk of collision, who gives way and who stands on, sail versus sail, traffic separation schemes and conduct in the fairway. The rules follow a hierarchy: the less manoeuvrable vessel has priority.',
       },
+      short: { de: 'Wer ausweicht, wer Kurs hält und wie du im Fahrwasser fährst.', en: 'Who gives way, who stands on and how to behave in the fairway.' },
       numbers: range([125, 139], [142, 151], 154, 155, [165, 168]),
     },
     {
@@ -250,6 +260,7 @@ export const TOPICS: Record<CatalogKey, Topic[]> = {
         de: 'Steuerbord- und Backbordseite des Fahrwassers, Tonnen und Kardinalzeichen, Sichtzeichen, Sperrgebiete, Ankerverbote und der Nord-Ostsee-Kanal. Wer das Betonnungssystem einmal verstanden hat, braucht für viele Fragen nur noch Farbe und Toppzeichen.',
         en: 'Starboard and port side of the fairway, buoys and cardinal marks, visual signals, restricted areas, anchoring bans and the Kiel Canal. Once you understand the buoyage system, colour and topmark are enough for many questions.',
       },
+      short: { de: 'Tonnen, Kardinalzeichen, Sperrgebiete und Nord-Ostsee-Kanal.', en: 'Buoys, cardinal marks, restricted areas and the Kiel Canal.' },
       numbers: range(156, 157, [169, 177], [179, 185], 187, [189, 203], 208, 260),
     },
     {
@@ -260,6 +271,7 @@ export const TOPICS: Record<CatalogKey, Topic[]> = {
         de: 'Kennungen von Leuchttonnen, Leit-, Richt- und Quermarkenfeuer, Blink-, Blitz-, Funkel- und Gleichtaktfeuer. Die Abkürzungen wie Fl, Oc und Q stehen so auch in der Seekarte.',
         en: 'Characteristics of lit buoys, leading, directional and cross-mark lights, flashing, quick and isophase lights. Abbreviations such as Fl, Oc and Q appear exactly like this on the chart.',
       },
+      short: { de: 'Kennungen von Leuchttonnen und Leuchtfeuern lesen.', en: 'Reading the characters of light buoys and lighthouses.' },
       numbers: range([204, 207], [209, 215], [220, 224]),
     },
     {
@@ -270,6 +282,7 @@ export const TOPICS: Record<CatalogKey, Topic[]> = {
         de: 'Naturschutzgebiete und Nationalparke im Wattenmeer, Seehundbänke, die Nordsee-Befahrensverordnung und die Reinhaltung der Gewässer. Ein kleines Themengebiet mit festen Zahlen, die sich gut lernen lassen.',
         en: 'Nature reserves and national parks in the Wadden Sea, seal banks, the North Sea navigation regulation and keeping the water clean. A small topic with fixed figures that are easy to learn.',
       },
+      short: { de: 'Schutzgebiete, Seehundbänke und sauberes Wasser.', en: 'Protected areas, seal banks and clean water.' },
       numbers: range([216, 219], [225, 230]),
     },
     {
@@ -280,6 +293,7 @@ export const TOPICS: Record<CatalogKey, Topic[]> = {
         de: 'Nautische Veröffentlichungen, Seekarte, Seemeile und Knoten, Kompass, Peilung, Strom- und Windversetzung, AIS sowie Ebbe, Flut und Tidenhub. Diese Grundlagen brauchst du auch für die Navigationsaufgabe.',
         en: 'Nautical publications, charts, nautical mile and knot, compass, bearings, current and leeway, AIS and ebb, flood and tidal range. You also need these basics for the chartwork task.',
       },
+      short: { de: 'Seekarte, Kompass, Peilung, Strom und Gezeiten.', en: 'Charts, compass, bearings, current and tides.' },
       numbers: range([231, 255], 272, 273),
     },
     {
@@ -290,6 +304,7 @@ export const TOPICS: Record<CatalogKey, Topic[]> = {
         de: 'Beaufort-Skala, Isobaren, Luftdruck und Wetterkarte, Starkwind- und Sturmwarnung und die Begriffe aus dem amtlichen Wetterbericht. Wenige Fragen, aber wichtig für jede Törnplanung.',
         en: 'The Beaufort scale, isobars, air pressure and weather maps, strong-wind and gale warnings and the terms used in official forecasts. Few questions, but important for every passage plan.',
       },
+      short: { de: 'Beaufort, Luftdruck, Wetterkarte und Sturmwarnung.', en: 'Beaufort, air pressure, weather maps and gale warnings.' },
       numbers: range([261, 270]),
     },
     {
@@ -300,6 +315,7 @@ export const TOPICS: Record<CatalogKey, Topic[]> = {
         de: 'Schleppen bei Seegang, Sicherheitsmaßnahmen vor schwerem Wetter, Mensch über Bord, Kentern und die Not- und Flaggensignale. Hier geht es um die Lagen, in denen auf See schnell gehandelt werden muss.',
         en: 'Towing in a seaway, safety measures before heavy weather, man overboard, capsizing and distress and flag signals. These are the situations at sea where you have to act fast.',
       },
+      short: { de: 'Schleppen, schweres Wetter, Mensch über Bord und Notsignale.', en: 'Towing, heavy weather, man overboard and distress signals.' },
       numbers: range([256, 259], [274, 285]),
     },
   ],

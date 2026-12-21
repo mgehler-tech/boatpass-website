@@ -3,7 +3,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
 import PageToc from '../../components/page/PageToc.astro';
-import PageStage from '../../components/page/PageStage.astro';
 import ExamParts from '../../components/ExamParts.astro';
 import PageFacts from '../../components/page/PageFacts.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
@@ -99,7 +98,8 @@ const howToSchema = {
     cta
   >
     The SBF exam –<br />how it works
-    <PageStage slot="media" lang="en" photo="binnen" />
+    {/* Ab 1024 px steht die Prüfungsgrafik im Kopf, darunter in der Lesespalte. */}
+    <div slot="media" class="xp-hero"><ExamParts lang="en" heading="h2" /></div>
   </PageHead>
 
   <PageLayout>
@@ -145,9 +145,9 @@ const howToSchema = {
     <section class="pg-section">
       <h2 class="pg-h2">1. The theory exam</h2>
       <p class="pg-p">
-        In the theory you answer a question paper from the official ELWIS catalogue. The structure differs depending on the licence:
+        In the theory you answer a question paper from the official ELWIS catalogue. <span class="xp-note-below">The structure differs depending on the licence:</span><span class="xp-note-above">The graphic at the top of the page shows the structure for each licence.</span>
       </p>
-      <ExamParts lang="en" />
+      <div class="xp-body"><ExamParts lang="en" /></div>
     </section>
 
     <!-- Practice -->

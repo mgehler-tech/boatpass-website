@@ -10,6 +10,7 @@ import '../styles/page.css';
 import '../styles/article.css';
 import type { CollectionEntry } from 'astro:content';
 import { relatedPosts } from '../data/related';
+import { articleLinks } from '../data/article-links';
 import { getCollection, render } from 'astro:content';
 
 interface Props {
@@ -61,32 +62,12 @@ const isoModified = (updated ?? date).toISOString();
 const formattedUpdated = updated ? updated.toLocaleDateString(locale, dateOpts) : null;
 
 const aboutHref = lang === 'de' ? '/ueber-uns/' : '/en/about/';
-const licenceLinks = lang === 'de'
-  ? [
-    { href: '/sbf-binnen/', label: 'SBF Binnen lernen' },
-    { href: '/sbf-see/', label: 'SBF See lernen' },
-    { href: '/sbf-kosten/', label: 'SBF Kosten' },
-    { href: '/src/', label: 'SRC Seefunkzeugnis' },
-    { href: '/ubi/', label: 'UBI Binnenfunk' },
-    { href: '/lrc/', label: 'LRC Funkbetriebszeugnis' },
-    { href: '/faq/', label: 'Häufige Fragen' },
-  ]
-  : [
-    { href: '/en/sbf-inland/', label: 'Learn SBF Inland' },
-    { href: '/en/sbf-coastal/', label: 'Learn SBF Coastal' },
-    { href: '/en/sbf-costs/', label: 'SBF costs' },
-    { href: '/en/src/', label: 'SRC radio certificate' },
-    { href: '/en/ubi/', label: 'UBI inland radio' },
-    { href: '/en/lrc/', label: 'LRC radio certificate' },
-    { href: '/en/faq/', label: 'FAQ' },
-  ];
+// Am Artikelende nur die drei Ziele, die zum Thema passen.
+const licenceLinks = articleLinks(post.id, lang);
 
 // Autor: Foto + vertrauensbildende Bio (Foto liegt in /public/images/marius-gehler.jpg).
 const authorPhoto = '/marius.webp';
 const authorRole = lang === 'de' ? 'Gründer & Entwickler von BoatPass' : 'Founder & Developer of BoatPass';
-const authorBio = lang === 'de'
-  ? 'Marius hat BoatPass mit einem klaren Anspruch entwickelt: eine SBF-Lernapp, die sich am Handy wirklich gut anfühlt – schnell, aufgeräumt und mit dem vollständigen amtlichen ELWIS-Fragenkatalog.'
-  : 'Marius built BoatPass with one clear goal: a boating-licence study app that feels genuinely good on your phone – fast, clean, and powered by the complete official ELWIS question catalogue.';
 // E-E-A-T: Expertise-Signale für Suchmaschinen & KI-Crawler, spiegelt das Person-Schema von /ueber-uns/.
 const authorJobTitle = lang === 'de' ? 'Gründer & Entwickler' : 'Founder & Developer';
 const authorKnowsAbout = lang === 'de'
@@ -297,13 +278,14 @@ const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720)
         </section>
       )}
 
+      <template data-ar-swipe>
+        <p class="ar-swipe" aria-hidden="true">{lang === 'de' ? 'Seitlich wischen für mehr Spalten' : 'Swipe sideways for more columns'}<Icon name="chevronRight" size={16} strokeWidth={2.25} /></p>
+      </template>
+
       <!-- Autor:in: schafft Vertrauen & Nähe -->
       <section class="ar-bio" aria-label={lang === 'de' ? 'Über den Autor' : 'About the author'}>
-        <img src={authorPhoto} alt="" width="72" height="72" loading="lazy" decoding="async" />
-        <div>
-          <p class="ar-bio-name"><a href={aboutHref} rel="author">{author}</a><span>{authorRole}</span></p>
-          <p class="pg-p">{authorBio}</p>
-        </div>
+        <img src={authorPhoto} alt="" width="56" height="56" loading="lazy" decoding="async" />
+        <p class="ar-bio-name"><a href={aboutHref} rel="author">{author}</a><span>{authorRole}</span></p>
       </section>
 
       <!-- Verwandte Artikel: cross-linking zwischen Blogposts -->
@@ -341,6 +323,21 @@ const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720)
      letzte Punkt. Markiert per aria-current, damit es auch vorgelesen wird.
      Bewusst nicht in {showToc && …}: Skripte in Ausdrücken verarbeitet Astro nicht
      zuverlässig (TS/Bundling). Ohne .toc-rail tut das Skript schlicht nichts. */
+  const swipe = document.querySelector<HTMLTemplateElement>('[data-ar-swipe]')?.content.firstElementChild;
+  for (const box of swipe ? document.querySelectorAll<HTMLElement>('.article-body .ar-table') : []) {
+    const hint = swipe!.cloneNode(true) as HTMLElement;
+    hint.hidden = true;
+    box.after(hint);
+    const update = () => {
+      const over = box.scrollWidth - box.clientWidth > 4;
+      box.toggleAttribute('data-scroll', over);
+      box.toggleAttribute('data-more', over && box.scrollLeft + box.clientWidth < box.scrollWidth - 4);
+      hint.hidden = !over;
+    };
+    box.addEventListener('scroll', update, { passive: true });
+    new ResizeObserver(update).observe(box);
+  }
+
   const rail = document.querySelector('.toc-rail');
   if (rail) {
     const LINE = 120;
@@ -395,9 +392,9 @@ const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720)
   .article-main { max-width: 720px; margin-top: 32px; }
   .ar-foot { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(48px, 6vw, 64px); max-width: 720px; margin-top: clamp(48px, 6vw, 64px); }
   .ar-foot .pg-h2--sm { margin-bottom: 8px; }
-  .ar-bio { display: flex; gap: 20px; align-items: flex-start; padding-block: 28px; border-block: 1px solid var(--h-line); }
-  .ar-bio img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex: none; }
-  .ar-bio-name { margin: 0 0 6px; font-size: var(--h-t3); line-height: 1.4; color: var(--h-muted); }
+  .ar-bio { display: flex; gap: 16px; align-items: center; padding-block: 18px; border-block: 1px solid var(--h-line); }
+  .ar-bio img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex: none; }
+  .ar-bio-name { margin: 0; font-size: var(--h-t3); line-height: 1.4; color: var(--h-muted); }
   .ar-bio-name a { display: block; font: 650 var(--h-t5)/1.4 var(--h-sans); color: var(--h-ink); text-decoration: none; }
   .ar-bio-name a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .ar-bio-name span { display: block; }
@@ -512,6 +509,13 @@ const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720)
   .article-body .ar-table { margin-bottom: 1.6em; overflow-x: auto; border-radius: var(--h-r-xs); }
   .article-body .ar-table table { margin-bottom: 0; }
   .article-body .ar-table:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; }
+  /* Läuft die Tabelle über: erste Spalte bleibt stehen, rechts ein weicher Rand,
+     darunter der Hinweis (Skript unten). Sonst blieben Spalten unbemerkt. */
+  .article-body .ar-table[data-scroll] { margin-bottom: 0.4em; }
+  .article-body .ar-table[data-scroll] :is(th, td):first-child { position: sticky; left: 0; z-index: 1; background: var(--h-paper); }
+  .article-body .ar-table[data-more]:not(:focus-visible) { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 48px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 48px), transparent); }
+  .article-body .ar-swipe { display: flex; justify-content: flex-end; align-items: center; gap: 4px; margin: 0 0 1.6em; font: 600 var(--h-t2)/1.4 var(--h-sans); color: var(--h-blue-ink); }
+  .article-body .ar-swipe[hidden] { display: none; }
   .article-body .ar-box { display: inline-block; width: 15px; height: 15px; margin-right: 10px; border: 2px solid var(--h-line-field); border-radius: 4px; vertical-align: -2px; }
   .article-body .contains-task-list { padding-left: 0; list-style: none; }
   .article-body th { padding: 10px 14px 10px 0; border-bottom: 1px solid var(--h-line-2); text-align: left; font-weight: 650; color: var(--h-ink); }

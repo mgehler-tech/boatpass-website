@@ -2,8 +2,8 @@
 // Aufbau der Theorieprüfung als Bild: ein Kästchen je Frage, gefüllt so viele,
 // wie richtig sein müssen, offen so viele, wie falsch sein dürfen. Quelle der
 // Werte: ELWIS-Bewertungsschlüssel, wie auf den Scheinseiten.
-interface Props { lang: 'de' | 'en' }
-const { lang } = Astro.props;
+interface Props { lang: 'de' | 'en'; heading?: 'h2' | 'h3' }
+const { lang, heading: Heading = 'h3' } = Astro.props;
 const de = lang === 'de';
 const exams = [
   {
@@ -23,7 +23,7 @@ const exams = [
   {exams.map((e) => (
     <article class="xp-card">
       <header class="xp-head">
-        <h3 class="xp-name">{e.name}</h3>
+        <Heading class="xp-name">{e.name}</Heading>
         <p class="xp-sum h-num">{e.sum}</p>
       </header>
       <ul class="xp-parts">
@@ -45,7 +45,7 @@ const exams = [
 
 <style>
   .xp { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 20px; }
-  .xp-card { padding: 20px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
+  .xp-card { container-type: inline-size; padding: 20px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
   .xp-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 20px; margin-bottom: 10px; }
   .xp-name { margin: 0; font: 720 var(--h-t6)/1.15 var(--h-display); font-stretch: 84%; word-spacing: var(--h-ws); color: var(--h-ink); }
   .xp-sum { margin: 0; font-size: var(--h-t3); font-weight: 600; color: var(--h-muted); }
@@ -61,6 +61,10 @@ const exams = [
   .xp-key i { width: 14px; height: 14px; border-radius: var(--h-r-xs); background: var(--h-blue); }
   @media (min-width: 760px) {
     .xp-card { padding: 22px 24px; }
+  }
+  /* Alles in einer Zeile erst, wenn die Karte es trägt (im Seitenkopf ist sie
+     schmaler als in der Lesespalte). */
+  @container (min-width: 560px) {
     .xp-part { grid-template-columns: 176px minmax(0, 1fr) auto; }
     .xp-boxes { grid-column: 2; grid-row: 1; gap: 4px; }
     .xp-need { grid-column: 3; }

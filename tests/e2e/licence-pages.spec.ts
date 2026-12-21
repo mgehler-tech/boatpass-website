@@ -92,7 +92,10 @@ test.describe('Spaltenordnung', () => {
     // Ein Store-Button im Kopf, keiner in der Seitenleiste (N4).
     await expect(page.locator('a[data-cta-position="page-aside"]')).toHaveCount(0);
     await page.setViewportSize({ width: 375, height: 812 });
-    await expect(aside).toBeHidden();
+    // Am Handy steht dort nur die zugeklappte Zeile „Inhalt“.
+    await expect(aside.locator('.pg-toc')).toBeHidden();
+    await expect(aside.locator('.pg-toc-m')).toBeVisible();
+    await expect(aside.locator('.pg-toc-m')).not.toHaveAttribute('open', '');
     const s2 = (await strip.boundingBox())!;
     const m2 = (await main.boundingBox())!;
     expect(s2.y + s2.height).toBeLessThanOrEqual(m2.y);

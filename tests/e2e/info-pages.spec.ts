@@ -53,7 +53,8 @@ test.describe('Rechtstexte', () => {
       await expectMigrated(page, path, { h1, facts: 0, cta: false, variant: 'narrow', arrows: false });
       expect(await page.locator('main .pg-card--legal').count()).toBeGreaterThanOrEqual(10);
       await expect(page.locator('main [style*="color:#"], main [style*="background:"]')).toHaveCount(0);
-      await page.addStyleTag({ content: '.pg-toc { display: none !important; }' });
+      // Verzeichnisse (Seitenspalte und „Inhalt“ am Handy) sind Navigation, kein Rechtstext.
+      await page.addStyleTag({ content: '.pg-toc, .pg-toc-m { display: none !important; }' });
       expect(norm(await page.locator('main').innerText())).toBe(norm(fixture(slug)));
     });
   }

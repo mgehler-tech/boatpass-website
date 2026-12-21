@@ -107,6 +107,9 @@ const lede = isBasis
     : 'The 72 basic questions are identical in both catalogues, SBF Inland and SBF Coastal. The theory exam includes 7 of them, and you need at least 5 right.')
   : topic!.intro[lang];
 
+// Am Handy reicht ein kurzer Satz, die erste Frage rückt dafür nach oben.
+const shortLede = topic?.short?.[lang] ?? lede.split(/(?<=[.?!:])\s+/)[0].replace(/:$/, '.');
+
 // Brotkrumen
 const licencePage = { binnen: { de: '/sbf-binnen/', en: '/en/sbf-inland/' }, see: { de: '/sbf-see/', en: '/en/sbf-coastal/' } };
 const crumbs = isBasis
@@ -179,7 +182,7 @@ const topicsTitle = isBasis
   <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   {isBasis && <script is:inline type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
 
-  <PageHead lang={lang} eyebrow={isBasis ? (de ? 'Basisfragen' : 'Basic questions') : topic!.title[lang]} lede={lede}>
+  <PageHead lang={lang} eyebrow={isBasis ? (de ? 'Basisfragen' : 'Basic questions') : topic!.title[lang]} lede={lede} compact={shortLede}>
     {heading}
     {/* Üben geht hier auf der Seite: Der erste Button startet den Selbsttest,
         der Store kommt als zweiter. Ohne JavaScript springt er zur Liste. */}
