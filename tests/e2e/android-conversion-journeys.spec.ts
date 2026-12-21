@@ -34,6 +34,31 @@ test.describe('Android Homepage → Pricing → Play Store CTA', () => {
     expect(await page.locator(`#pricing ${PLAY}`).count()).toBeGreaterThan(0);
     await expect(page.locator('#pricing').locator(NOT_PLAY)).toHaveCount(0);
   });
+
+  // The bundle rows ("Paket holen") are the one pricing CTA that does NOT open
+  // Google Play directly on Android: BaseLayout sends them to /app/?paket=…
+  // first, which must stay open (no auto-redirect) and offer the Play badge.
+  // NOT_PLAY above matches only the bare /app/, so this hop was never checked.
+  for (const { paket, name } of [
+    { paket: 'sbf', name: 'Binnen + See' },
+    { paket: 'funk', name: 'Funk' },
+  ]) {
+    test(`bundle "${name}" → package chooser → Google Play badge`, async ({ page }) => {
+      await page.route(/plausible\.io/, (route) => route.abort());
+      await page.goto('/#pricing');
+      const bundle = page.locator(`#pricing a.hp-row--bundle[data-paket="${paket}"]`);
+      await expect(bundle).toHaveAttribute('href', `/app/?paket=${paket}`);
+      await bundle.click();
+
+      await expect(page).toHaveURL(new RegExp(`/app/\\?paket=${paket}$`));
+      await expect(page.locator('main h1:visible')).toContainText(name);
+      await expect(page.locator('#ac-badge-play')).toBeVisible();
+      await expect(page.locator('#ac-badge-play')).toHaveAttribute('href', PLAY_STORE_URL);
+      // The package view must not redirect away before the visitor sees the price.
+      await page.waitForTimeout(1200);
+      await expect(page).toHaveURL(new RegExp(`/app/\\?paket=${paket}$`));
+    });
+  }
 });
 
 for (const { name, href } of [
