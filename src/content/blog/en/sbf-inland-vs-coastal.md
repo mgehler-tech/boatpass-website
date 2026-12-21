@@ -55,6 +55,7 @@ Valid on German **coastal waterways** in the North Sea and the Baltic. Abroad, t
 | Pass threshold | 5/7 base + 18/23 specific | 5/7 base + 18/23 specific + 7/9 navigation |
 | Key topics | Waterway rules, light signals, sound signals | Chart navigation, compass work, maritime law, lights and signals |
 | Practical exam | Yes | Yes (on coastal waters) |
+| [Knot test](/en/blog/most-important-knots-sbf/) | Yes | Yes |
 
 The **key difference**: SBF Coastal includes a **[written navigation task](/en/sbf-coastal-navigation-tasks/)** – you plot courses on a nautical chart and work with compass bearings. This makes the coastal exam significantly more demanding than the inland exam.
 

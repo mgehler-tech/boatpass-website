@@ -81,9 +81,12 @@ const playPad = ((646 - play.artW) / 2 / 250) * playScale;
   .store-badge:hover { transform: translateY(-2px); }
   .store-badge:focus-visible { outline: 2px solid var(--h-blue); outline-offset: 3px; }
   .store-badge img { display: block; height: var(--sb-h); width: auto; }
+  /* max-width: none – sonst staucht die globale Regel (max-width: 100 %) das
+     Badge mit weggeschnittenem Schutzraum (englische Fassung) um 13 %. */
   .store-badge--play img {
     height: calc(var(--sb-h) * var(--sb-scale));
     margin: 0 calc(var(--sb-h) * var(--sb-pad) * -1);
+    max-width: none;
   }
   :global(html[data-platform='android']) .store-badge--play { order: -1; }
   @media (prefers-reduced-motion: reduce) {

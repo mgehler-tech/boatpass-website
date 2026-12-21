@@ -56,7 +56,7 @@ export const cities: BoatSchoolCity[] = [
     faq: [
       {
         q: { de: 'Wie viele Bootsfahrschulen gibt es in Berlin?', en: 'How many boat schools are there in Berlin?' },
-        a: { de: 'In Berlin gibt es über 20 Bootsfahrschulen, verteilt auf Bezirke wie Köpenick, Spandau, Charlottenburg und Treptow – jeweils in der Nähe von Gewässern.', en: 'Berlin has over 20 boat schools, spread across districts like Köpenick, Spandau, Charlottenburg and Treptow – each near waterways.' },
+        a: { de: 'Eine amtliche Zahl gibt es nicht. Die Liste auf dieser Seite ist eine Auswahl mit Anbietern in Spandau und Köpenick, kein vollständiges Verzeichnis – weitere findest du bei Google Maps.', en: 'There is no official count. The list on this page is a selection with providers in Spandau and Köpenick, not a complete directory – you can find more on Google Maps.' },
       },
       {
         q: { de: 'Was kostet der Bootsführerschein in Berlin?', en: 'How much does a boat licence cost in Berlin?' },

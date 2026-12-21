@@ -257,7 +257,11 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
 .cq-list:not([data-mode='test']) .cq-a { padding-block: 5px; border-color: transparent; color: var(--h-muted); }
 .cq-list:not([data-mode='test']) .cq-a:not(.is-correct) .cq-key { border-color: transparent; background: var(--h-paper); }
 .cq-list:not([data-mode='test']) .cq-a.is-correct { margin-bottom: 6px; padding-block: 10px; color: var(--h-ink); font-weight: 550; }
-@media (min-width: 760px) {
+/* Bild neben den Antworten nur, wenn die Karte breit genug ist. Maßstab ist
+   die Liste, nicht das Fenster: Ab 1024 px nimmt die Seitenspalte Platz weg,
+   die Antworten standen sonst Wort für Wort in einer schmalen Spalte. */
+.cq-list { container: cq-list / inline-size; }
+@container cq-list (min-width: 660px) {
   .cq--fig { display: grid; grid-template-columns: minmax(0, auto) minmax(0, 1fr); column-gap: 24px; align-items: start; }
   .cq--fig > * { grid-column: 1 / -1; }
   .cq--fig > .cq-figs { grid-column: 1; max-width: 320px; margin-bottom: 0; }

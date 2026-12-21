@@ -272,6 +272,11 @@
 }
 @media (min-width: 900px) {
   .pg-cards--3 { grid-template-columns: repeat(3, 1fr); }
+}
+/* Vier nebeneinander erst, wenn die Spalte es trägt: Bei 1024 px nimmt die
+   Seitenspalte Platz weg, die Karten waren sonst nur rund 130 px breit. */
+.pg-section:has(> .pg-cards--4) { container: pg-four / inline-size; }
+@container pg-four (min-width: 740px) {
   .pg-cards--4 { grid-template-columns: repeat(4, 1fr); }
 }
 .pg-card {
