@@ -1,8 +1,8 @@
 ---
 // Vergleichsseiten für Lern-Apps (Hub, See, Binnen, Funk, kostenlos; DE und EN).
-// Aufbau: Kopf wie alle Inhaltsseiten, Kurzantwort, „Welche passt zu dir?",
-// eine Vergleichstabelle (Kurzprofile stecken in ihren aufklappbaren Zeilen),
-// dann Methodik, Plattformen, Stärken und Grenzen, FAQ.
+// Aufbau: Kopf wie alle Inhaltsseiten, rechts darin „Welche passt zu dir?",
+// dann die Vergleichstabelle (Kurzprofile stecken in ihren aufklappbaren
+// Zeilen), Kurzantwort, Methodik, Plattformen, Stärken und Grenzen, FAQ.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Icon from '../components/Icon.astro';
 import AppComparisonTable from './AppComparisonTable.astro';
@@ -127,22 +127,23 @@ const itemListSchema = {
   <script is:inline type="application/ld+json" set:html={JSON.stringify(itemListSchema)} />
   <script is:inline type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 
-  <PageHead lang={lang} eyebrow={badge} lede={heroIntro}>{h1}</PageHead>
-
-  <PageLayout variant="wide">
-    <!-- Der Vergleich kommt zuerst: Dafür ist die Seite da. -->
-    <section class="pg-section">
-      <h2 class="pg-h2">{t.comparison}</h2>
-      <AppComparisonTable apps={apps} lang={lang} caption={tableCaption} />
-    </section>
-
-    <section class="pg-section pg-picks">
-      <h2 class="pg-h2">{t.picks}</h2>
+  <PageHead lang={lang} eyebrow={badge} lede={heroIntro}>
+    {h1}
+    <!-- Die Empfehlung steht im ersten Bild, die Tabelle belegt sie. -->
+    <section slot="media" class="pg-picks" aria-labelledby="picks-title">
+      <h2 class="pg-h2 pg-h2--sm" id="picks-title">{t.picks}</h2>
       <dl class="pg-picks-list">
         {picks.map((p) => (
           <div><dt>{p.need[lang]}</dt><dd>{p.label[lang]}</dd></div>
         ))}
       </dl>
+    </section>
+  </PageHead>
+
+  <PageLayout variant="wide">
+    <section class="pg-section">
+      <h2 class="pg-h2">{t.comparison}</h2>
+      <AppComparisonTable apps={apps} lang={lang} caption={tableCaption} />
     </section>
 
     <!-- Direktantwort: zitierfähig für Suchmaschinen und KI-Übersichten -->

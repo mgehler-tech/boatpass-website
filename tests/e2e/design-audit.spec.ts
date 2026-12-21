@@ -205,7 +205,7 @@ test.describe('Text', () => {
       if (/„[^“”"„]{1,60}"/.test(t)) bad.push(`${p}: gerades Schlusszeichen`);
       if (p.startsWith('/en/') && /\blicens(e|es)\b/i.test(t)) bad.push(`${p}: license`);
       // Britisch statt amerikanisch (Audit 2, W4); die amtlichen Fragen sind ausgenommen.
-      if (p.startsWith('/en/') && !/(exam-questions|basic-questions)/.test(p) && /\b(colors?|colored|meters|maneuvers?|recognized|behavior)\b/i.test(t)) bad.push(`${p}: ${t.match(/.{0,20}\b(colors?|colored|meters|maneuvers?|recognized|behavior)\b.{0,20}/i)![0]}`);
+      if (p.startsWith('/en/') && !/(exam-questions|basic-questions)/.test(p) && /\b(colors?|colored|(?<!flow )meters|maneuvers?|recognized|behavior)\b/i.test(t)) bad.push(`${p}: ${t.match(/.{0,20}\b(colors?|colored|(?<!flow )meters|maneuvers?|recognized|behavior)\b.{0,20}/i)![0]}`);
     }
     expect(bad).toEqual([]);
   });

@@ -80,7 +80,8 @@ for (const { name, href } of [
       await expect(page).toHaveURL(new RegExp(`${href}$`));
 
       await expect(page.locator(`main ${PLAY}`).first()).toBeVisible();
-      await expect(page.locator('main').locator(NOT_PLAY)).toHaveCount(0);
+      // Der QR-Code im Abschlussband führt zu /app/, steht aber nur am Desktop im Bild.
+      await expect(page.locator('main').locator(NOT_PLAY).filter({ visible: true })).toHaveCount(0);
     });
   });
 }

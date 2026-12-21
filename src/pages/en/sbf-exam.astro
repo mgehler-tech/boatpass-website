@@ -4,6 +4,7 @@ import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
 import PageToc from '../../components/page/PageToc.astro';
 import PageStage from '../../components/page/PageStage.astro';
+import ExamParts from '../../components/ExamParts.astro';
 import PageFacts from '../../components/page/PageFacts.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import Icon from '../../components/Icon.astro';
@@ -146,16 +147,7 @@ const howToSchema = {
       <p class="pg-p">
         In the theory you answer a question paper from the official ELWIS catalogue. The structure differs depending on the licence:
       </p>
-      <div class="pg-cards pg-cards--3">
-        <div class="pg-card">
-          <p class="pg-card-label">SBF Inland</p>
-          <div class="pg-card-text">30 questions · 45 minutes<br>7 basic questions (at least 5 correct)<br>23 specific questions (at least 18 correct)</div>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">SBF Coastal</p>
-          <div class="pg-card-text">39 questions · 60 minutes<br>7 basic + 23 coastal questions<br>+ 9 navigation task questions (at least 7 correct)</div>
-        </div>
-      </div>
+      <ExamParts lang="en" />
     </section>
 
     <!-- Practice -->

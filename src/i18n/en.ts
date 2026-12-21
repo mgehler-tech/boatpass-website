@@ -8,7 +8,8 @@ export const en: Translations = {
     about: 'About',
     contact: 'Contact',
     getApp: 'Get App',
-    readGroup: 'Practise & read',
+    practiceGroup: 'Practise questions',
+    readGroup: 'Read up',
     language: 'Language',
   },
   hero: {
@@ -16,7 +17,7 @@ export const en: Translations = {
     headline2: '',
     headlineAccent: 'Boating Licence.',
     licenses: ['SBF Inland', 'SBF Coastal', 'UBI', 'SRC', 'LRC'],
-    subline: 'Study with the official question catalogue – 3 learning modes, instant feedback, exam simulation. Start for free, no account needed.',
+    subline: 'Every official question with explanations and exam simulation. 15 free questions a day, no account and no subscription.',
     cta: 'Start for free',
     ctaIos: 'Free on the App Store',
     stat1Num: 'Official',
@@ -266,7 +267,6 @@ export const en: Translations = {
   home: {
     newTab: '(opens in a new tab)',
     heroData: 'Official question catalogues',
-    heroNote: 'Start without an account, 15 free questions a day. After that a one-off purchase instead of a subscription, for iPhone, iPad and Android.',
     ratingOutOf: 'out of 5 stars',
     ratingCountLabel: 'ratings, iOS and Android',
     heroQr: 'Get it on your phone via QR code',

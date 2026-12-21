@@ -11,6 +11,6 @@ export function leadPhoto(post: CollectionEntry<'blog'>) {
   const text = `${post.id} ${post.data.title}`.toLowerCase();
   if (/funk|radio|src|ubi|lrc|mayday/.test(text)) return { day: funkDay };
   if (/see-|coastal|gezeiten|tide|kurs|chart|karte|navigation|seenot|distress/.test(text)) return { day: seeDay };
-  if (/binnen|inland|schleuse|lock|rhein|see\b|hafen|anleg/.test(text)) return { day: binnenDay };
+  if (/binnen|inland|schleuse|lock|rhein|see\b|hafen|anleg|fahrwasser|fahrrinne|fairway|tonne|betonn|buoy|ankern|anchoring/.test(text)) return { day: binnenDay };
   return null;
 }

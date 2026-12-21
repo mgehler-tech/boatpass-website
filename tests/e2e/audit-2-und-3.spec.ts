@@ -31,7 +31,7 @@ test.describe('Fragebogen', () => {
   const PATH = '/sbf-binnen-pruefungsfragen/fragebogen/';
   const start = async (page: import('@playwright/test').Page) => {
     await page.goto(PATH);
-    await page.selectOption('[data-pt-setup] select', '1');
+    await page.getByRole('radio', { name: 'Amtlicher Fragebogen 1', exact: true }).check();
     await page.locator('.pt-start').click();
     await expect(page.locator('.pt-q')).toHaveCount(30);
   };
@@ -79,9 +79,18 @@ test.describe('Fragebogen', () => {
     await expect(page.locator('[data-pt-count]')).toHaveText('0 von 30 beantwortet');
   });
 
-  test('Auswahlfeld mit 16 px, iOS zoomt nicht (J3)', async ({ page }) => {
+  test('Zufallsbogen und 15 Kacheln: groß genug zum Tippen, der Knopf nennt die Auswahl', async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 740 });
     await page.goto(PATH);
-    expect(await page.locator('[data-pt-setup] select').evaluate(el => parseFloat(getComputedStyle(el).fontSize))).toBeGreaterThanOrEqual(16);
+    await expect(page.locator('.pt-sheet-grid input[type="radio"]')).toHaveCount(15);
+    const tile = (await page.locator('.pt-sheet-grid .pt-sheet').first().boundingBox())!;
+    expect(Math.min(tile.width, tile.height)).toBeGreaterThanOrEqual(44);
+    await expect(page.locator('.pt-start')).toHaveText('Zufallsbogen starten');
+    await page.getByRole('radio', { name: 'Amtlicher Fragebogen 7', exact: true }).check();
+    await expect(page.locator('.pt-start')).toHaveText('Fragebogen 7 starten');
+    // Eine Optionsgruppe: Pfeiltasten wechseln den Bogen.
+    await page.keyboard.press('ArrowRight');
+    await expect(page.locator('.pt-start')).toHaveText('Fragebogen 8 starten');
   });
 });
 
@@ -111,9 +120,10 @@ test.describe('Suche und Kontakt', () => {
 });
 
 test.describe('Messung', () => {
-  test('Textlinks im Footer haben eine eigene Position (K3)', async ({ page }) => {
+  test('Store-Badges im Footer haben eine eigene Position, Textlinks dorthin gibt es nicht mehr (K3)', async ({ page }) => {
     await page.goto('/');
-    await expect(page.locator('.footer-links a[data-store][data-cta-position="footer-link"]')).toHaveCount(2);
+    await expect(page.locator('.footer-store [data-cta-position="footer"] a[data-store]')).toHaveCount(2);
+    await expect(page.locator('.footer-links a[data-store]')).toHaveCount(0);
   });
 
   test('Selbsttest meldet den Start einmal (K6)', async ({ page }) => {
@@ -200,12 +210,12 @@ test('Store-Links bleiben mit Kampagne gültig, auch der englische App-Store-Lin
   // Apple-Kampagnen sind erst mit Anbieter-Token aktiv; der Test setzt einen ein.
   await page.route(u => u.hostname === 'localhost' && ['/', '/en/'].includes(u.pathname), async r => {
     const res = await r.fetch();
-    await r.fulfill({ response: res, body: (await res.text()).replace('appleToken = ""', 'appleToken = "123456"') });
+    await r.fulfill({ response: res, body: (await res.text()).replace(/appleToken = "[^"]*"/, 'appleToken = "123456"') });
   });
   for (const path of ['/', '/en/']) {
     await page.goto(path);
     for (const store of ['ios', 'play'] as const) {
-      const link = page.locator(`.footer-links a[data-store="${store}"]`);
+      const link = page.locator(`.footer-store a[data-store="${store}"]`);
       // Der Klick ergänzt die Kampagne; die Navigation selbst wird unterbunden.
       const href = await link.evaluate((a: HTMLAnchorElement) => {
         a.addEventListener('click', e => e.preventDefault());
@@ -214,7 +224,7 @@ test('Store-Links bleiben mit Kampagne gültig, auch der englische App-Store-Lin
       });
       expect(href.split('?').length, href).toBeLessThanOrEqual(2);
       const url = new URL(href);
-      if (store === 'play') expect(url.searchParams.get('referrer')).toBe(`utm_source=website&utm_medium=${path === '/' ? 'de' : 'en'}&utm_campaign=web_footer_link`);
+      if (store === 'play') expect(url.searchParams.get('referrer')).toBe(`utm_source=website&utm_medium=${path === '/' ? 'de' : 'en'}&utm_campaign=web_footer`);
       else {
         expect(url.searchParams.get('pt')).toBe('123456');
         expect(url.searchParams.get('l')).toBe(path === '/en/' ? 'en-GB' : null);

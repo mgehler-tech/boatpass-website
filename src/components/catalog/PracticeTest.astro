@@ -19,10 +19,10 @@ const de = lang === 'de';
 const binnen = catalog === 'binnen';
 const t = {
   sheet: de ? 'Fragebogen' : 'Exam paper',
-  random: de ? 'Zufallsbogen (7 + 23 Fragen)' : 'Random paper (7 + 23 questions)',
+  randomHint: de ? '7 Basisfragen und 23 spezifische Fragen, jedes Mal neu gemischt' : '7 basic and 23 specific questions, a new mix every time',
+  or: de ? 'oder ein amtlicher Fragebogen' : 'or one of the official papers',
   official: (n: number) => (de ? `Amtlicher Fragebogen ${n}` : `Official paper ${n}`),
   segel: de ? 'Mit Ergänzungsbogen Segeln (7 Fragen)' : 'With sailing supplement (7 questions)',
-  start: de ? 'Bogen starten' : 'Start paper',
 };
 const strings = {
   basis: de ? 'Basisfragen' : 'Basic questions',
@@ -49,6 +49,9 @@ const strings = {
   stateOpen: de ? 'offen' : 'open',
   sheetTitle: t.official(0).replace('0', '{n}'),
   randomTitle: de ? 'Zufallsbogen' : 'Random paper',
+  // Der Startknopf nennt, was gleich beginnt.
+  startRandom: de ? 'Zufallsbogen starten' : 'Start random paper',
+  startSheet: de ? 'Fragebogen {n} starten' : 'Start paper {n}',
   pass: de ? 'Bestanden' : 'Passed',
   fail: de ? 'Noch nicht bestanden' : 'Not passed yet',
   line: de ? '{part}: {score} von {total} richtig (nötig: {min})' : '{part}: {score} of {total} correct (needed: {min})',
@@ -110,20 +113,32 @@ const maxMinutes = { plain: 45, segel: 60 };
     </div>
   </div>
   <form class="pt-setup h-js-only" data-pt-setup>
-    <div class="pt-field">
-      <label for={`pt-sheet-${catalog}`}>{t.sheet}</label>
-      <select id={`pt-sheet-${catalog}`} name="sheet">
-        <option value="random">{t.random}</option>
-        {Array.from({ length: 15 }, (_, i) => <option value={String(i + 1)}>{t.official(i + 1)}</option>)}
-      </select>
-    </div>
+    <fieldset class="pt-sheets">
+      <legend class="sr-only">{t.sheet}</legend>
+      <label class="pt-sheet pt-sheet--random">
+        <input type="radio" name="sheet" value="random" checked />
+        <span class="pt-sheet-face">
+          {strings.randomTitle}
+          <span class="pt-sheet-hint">{t.randomHint}</span>
+        </span>
+      </label>
+      <p class="pt-sheet-or">{t.or}</p>
+      <div class="pt-sheet-grid">
+        {Array.from({ length: 15 }, (_, i) => (
+          <label class="pt-sheet">
+            <input type="radio" name="sheet" value={String(i + 1)} aria-label={t.official(i + 1)} />
+            <span class="pt-sheet-face h-num" aria-hidden="true">{i + 1}</span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
     {binnen && (
       <label class="pt-check">
         <input type="checkbox" name="segel" />
         {t.segel}
       </label>
     )}
-    <button type="submit" class="h-btn h-btn--plain pt-start">{t.start}</button>
+    <button type="submit" class="h-btn h-btn--plain pt-start" data-pt-start>{strings.startRandom}</button>
   </form>
   </div>
 
@@ -402,6 +417,16 @@ const maxMinutes = { plain: 45, segel: 60 };
       updateCount();
     }
 
+    const startBtn = setup.querySelector<HTMLButtonElement>('[data-pt-start]')!;
+    const labelStart = () => {
+      const id = String(new FormData(setup).get('sheet'));
+      startBtn.textContent = id === 'random' ? s.startRandom : fill(s.startSheet, { n: id });
+    };
+    setup.addEventListener('change', labelStart);
+    // Der Browser stellt beim Zurückgehen eine frühere Auswahl wieder her.
+    labelStart();
+    window.addEventListener('pageshow', labelStart);
+
     setup.addEventListener('submit', async e => {
       e.preventDefault();
       const fd = new FormData(setup);
@@ -445,7 +470,7 @@ const maxMinutes = { plain: 45, segel: 60 };
     root.querySelector('[data-pt-resume-drop]')!.addEventListener('click', () => {
       drop();
       offerResume();
-      setup.querySelector('select')?.focus();
+      setup.querySelector<HTMLInputElement>('input[name="sheet"]:checked')?.focus({ preventScroll: true });
     });
     root.querySelector('[data-pt-resume-go]')!.addEventListener('click', async () => {
       const st = readSaved();
@@ -676,7 +701,7 @@ const maxMinutes = { plain: 45, segel: 60 };
       intro.classList.remove('pt-hidden');
       form.querySelector<HTMLButtonElement>('.pt-submit')!.hidden = false;
       setup.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
-      setup.querySelector('select')?.focus();
+      setup.querySelector<HTMLInputElement>('input[name="sheet"]:checked')?.focus({ preventScroll: true });
     }
   }
 </script>

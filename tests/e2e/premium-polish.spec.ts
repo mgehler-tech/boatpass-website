@@ -312,9 +312,9 @@ test.describe('Footer', () => {
     await expect(page.locator('footer .hh-rating')).toHaveCount(1);
     await expect(page.locator('footer .hh-rating')).toContainText(fmt(combined.score, 'de'));
     await expect(page.locator('footer .hh-rating')).toContainText(`${combined.ratings} Bewertungen`);
-    await expect(page.locator('footer .footer-col h2')).toHaveCount(3);
+    await expect(page.locator('footer .footer-col h2')).toHaveCount(4);
     await expect(page.locator('footer .footer-links svg')).toHaveCount(0);
-    await expect(page.locator('footer .footer-col')).toHaveCount(3);
+    await expect(page.locator('footer .footer-col')).toHaveCount(4);
     await expect(page.locator('footer .theme-toggle')).toHaveCount(0);
     await expect(page.locator('footer')).not.toContainText('Entwickelt mit');
     await expect(page.locator('#footer-badge-ios')).toBeVisible();
@@ -339,7 +339,8 @@ test.describe('Hero reduction', () => {
     await expect(page.locator('.hh-actions .hh-rating .h-num')).toHaveText(fmt(combined.score, 'de'));
     await expect(page.locator('.hh-actions .hh-rating')).toContainText(`${combined.ratings} Bewertungen`);
     await expect(page.locator('.hh-rating-score, .hh-data')).toHaveCount(0);
-    await expect(page.locator('.hh-note')).toContainText('Ohne Account starten');
+    await expect(page.locator('.hh-note')).toHaveCount(0);
+    await expect(page.locator('.hh-sub')).toContainText('ohne Account und ohne Abo');
     await expect(page.locator('.hh-catalogs a')).toHaveCount(5);
     await expect(page.locator('.hh-catalogs a').nth(1)).toHaveAttribute('href', '/sbf-see/');
     await expect(page.locator('.hx-rating')).toHaveCount(0);

@@ -2,8 +2,8 @@
 // Abschluss: ein CTA und – nur am Desktop, wo man die App nicht direkt
 // installieren kann – ein QR-Code zur Geräteweiche /app/, die auf dem Handy in
 // den passenden Store leitet. Die offiziellen Store-Badges und die Bewertung
-// stehen direkt darunter im Footer. Der QR-Code entsteht beim Build als SVG.
-import QRCode from 'qrcode';
+// stehen direkt darunter im Footer. Der QR-Code kommt aus AppQr.astro.
+import AppQr from '../AppQr.astro';
 import SectionHead from './SectionHead.astro';
 import StoreCta from './StoreCta.astro';
 import { useTranslations } from '../../i18n/index';
@@ -17,13 +17,6 @@ const { lang } = Astro.props;
 const t = useTranslations(lang);
 const h = t.home;
 const chooserPath = smartAppPath(lang);
-
-const qrSvg = await QRCode.toString(`https://boatpass.de${chooserPath}`, {
-  type: 'svg',
-  margin: 0,
-  errorCorrectionLevel: 'M',
-  color: { dark: '#0B1530ff', light: '#ffffffff' },
-});
 ---
 
 <!-- data-footer-flush: Der Abschnitt endet die Seite vollflächig, der Footer
@@ -44,7 +37,7 @@ const qrSvg = await QRCode.toString(`https://boatpass.de${chooserPath}`, {
 
       <div class="hx-side" data-reveal>
         <a class="hx-qr" href={chooserPath} data-cta-position="final-qr">
-          <span class="hx-qr-code" role="img" aria-label={h.qrAlt} set:html={qrSvg} />
+          <AppQr lang={lang} class="hx-qr-code" />
           <span class="hx-qr-text">
             <img class="hx-qr-icon" src="/images/app-icon.png" alt="" width="40" height="40" loading="lazy" decoding="async" />
             <strong>{h.qrTitle}</strong>

@@ -118,19 +118,12 @@ const faqSchema = city.faq.length > 0 ? {
         <div class="pg-schools">
           {city.schools.map(school => (
             <div class="pg-school">
-              <div class="pg-school-head">
-                <span class="pg-row-icon pg-row-icon--sm">
-                  <Icon name="mapPin" size={18} strokeWidth={1.75} />
-                </span>
-                <div class="pg-row-body">
-                  <h3 class="pg-card-title"><a class="pg-school-name" href={school.website} target="_blank" rel="noopener noreferrer">{school.name}</a></h3>
-                  <p class="pg-row-text">{school.address}</p>
-                </div>
-              </div>
-              <div class="pg-school-tags">
-                {school.licenses.map(lic => (
-                  <span class="pg-pill">{lic}</span>
-                ))}
+              <div>
+                <h3 class="pg-card-title"><a class="pg-school-name" href={school.website} target="_blank" rel="noopener noreferrer">{school.name}</a></h3>
+                <p class="pg-row-text">{school.address}</p>
+                <ul class="pg-school-tags" aria-label={'Licences'}>
+                  {school.licenses.map(lic => <li>{lic}</li>)}
+                </ul>
               </div>
               <div class="pg-school-actions">
                 <a href={school.website} target="_blank" rel="noopener noreferrer" class="pg-school-link">

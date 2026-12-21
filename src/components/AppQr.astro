@@ -1,0 +1,18 @@
+---
+// QR-Code zur Geräteweiche /app/: Am Handy führt sie direkt in den passenden
+// Store. Entsteht beim Build als SVG, weiß hinterlegt vom Aufrufer.
+import QRCode from 'qrcode';
+import { useTranslations } from '../i18n/index';
+import { smartAppPath } from '../data/stores';
+
+interface Props { lang: 'de' | 'en'; class?: string }
+const { lang, class: className } = Astro.props;
+const svg = await QRCode.toString(`https://boatpass.de${smartAppPath(lang)}`, {
+  type: 'svg',
+  margin: 0,
+  errorCorrectionLevel: 'M',
+  color: { dark: '#0B1530ff', light: '#ffffffff' },
+});
+---
+
+<span class={className} role="img" aria-label={useTranslations(lang).home.qrAlt} set:html={svg} />

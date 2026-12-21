@@ -10,7 +10,7 @@
    Seiten. Mit 40px Höhe und 7px vertikalem Padding blieben sie unter der
    WCAG-2.5.5-Trefferfläche (44px) und fielen aus dem Rahmen der übrigen
    interaktiven Elemente dieser Datei, die bereits auf 44px stehen (.cq-toggle,
-   .pt-field select, .pt-check). 44px Höhe und 8px (statt 7px) vertikales
+   .pt-check). 44px Höhe und 8px (statt 7px) vertikales
    Padding bringen sie auf das 4px-Raster und auf dieselbe Treffergröße – mehr
    Luft um die Chips, bessere Tappbarkeit auf dem Handy. Reiner Layout-
    Feinschliff; Farben und Font-Weights des Corporate Designs bleiben unberührt. */
@@ -185,7 +185,6 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
 .cq-num a { position: relative; color: inherit; text-decoration: none; }
 .cq-num a::after { content: ''; position: absolute; inset: -12px -6px; }
 .cq-num a:hover { text-decoration: underline; text-underline-offset: 3px; }
-.cq-section { color: var(--h-muted); font-weight: 500; }
 .cq-q { margin: 0 0 14px; font: 650 var(--h-t5)/1.45 var(--h-sans); color: var(--h-ink); text-wrap: pretty; }
 .cq-figs { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 16px; }
 /* Breite kommt aus dem width-Attribut (höchstens 320 px), so steht der Platz schon vor dem Laden fest. */
@@ -211,6 +210,8 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
 }
 /* Amtliche Wortungetüme („Binnenschiffsuntersuchungsordnung“) brechen bei 320 px sonst aus. */
 .cq-a-text { flex: 1; min-width: 0; hyphens: auto; overflow-wrap: anywhere; }
+/* Nur lange Wörter trennen: „ei-nes“ und „wei-ßes“ lesen sich holprig. */
+:is(.cq-a-text, .pg-row-text, .cq-tbox-v) { hyphenate-limit-chars: 12 5 4; -webkit-hyphenate-limit-before: 5; -webkit-hyphenate-limit-after: 4; }
 .cq-key {
   display: inline-flex;
   align-items: center;
@@ -249,6 +250,18 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
   .cq-a-text { flex-basis: calc(100% - 38px); }
   .cq-a, .cq-pick { row-gap: 2px; }
   .cq-tag { align-self: flex-start; margin-left: 38px; padding-inline: 0; }
+}
+/* Lesemodus: Die Antworten sind hier Text, keine Knöpfe. Nur die richtige
+   steht auf einer Fläche, die übrigen treten zurück. */
+.cq-list:not([data-mode='test']) .cq-answers { gap: 2px; }
+.cq-list:not([data-mode='test']) .cq-a { padding-block: 5px; border-color: transparent; color: var(--h-muted); }
+.cq-list:not([data-mode='test']) .cq-a:not(.is-correct) .cq-key { border-color: transparent; background: var(--h-paper); }
+.cq-list:not([data-mode='test']) .cq-a.is-correct { margin-bottom: 6px; padding-block: 10px; color: var(--h-ink); font-weight: 550; }
+@media (min-width: 760px) {
+  .cq--fig { display: grid; grid-template-columns: minmax(0, auto) minmax(0, 1fr); column-gap: 24px; align-items: start; }
+  .cq--fig > * { grid-column: 1 / -1; }
+  .cq--fig > .cq-figs { grid-column: 1; max-width: 320px; margin-bottom: 0; }
+  .cq--fig > .cq-answers { grid-column: 2; }
 }
 .cq-x { margin: 16px 0 0; padding: 14px 0 0; border-top: 1px solid var(--h-line); }
 .cq-x-label { margin: 0 0 4px; font: 500 var(--h-t2)/1.4 var(--h-sans); color: var(--h-muted); }
@@ -305,21 +318,39 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
 .cq-sources a { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
 
 /* ── Fragebogen ─────────────────────────────────────────────────────── */
-.pt-setup { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 18px; }
-.pt-field { display: flex; flex-direction: column; gap: 6px; min-width: 0; max-width: 100%; }
-.pt-field select { max-width: 100%; }
-.pt-field label { font: 600 var(--h-t1)/1.4 var(--h-sans); color: var(--h-ink); }
-.pt-field select {
-  min-height: 44px;
-  min-width: 220px;
-  padding: 8px 12px;
+.pt-setup { display: grid; gap: 14px; }
+.pt-sheets { display: grid; gap: 12px; min-width: 0; margin: 0; padding: 0; border: 0; }
+/* Auswahl wie im Prüfungs-Screen der App: Zufallsbogen und 15 Kacheln. Das
+   Eingabefeld liegt unsichtbar über seiner Kachel, Tastatur und Vorlesen
+   funktionieren wie bei jeder Optionsgruppe. */
+.pt-sheet { position: relative; display: block; cursor: pointer; }
+.pt-sheet input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.pt-sheet-face {
+  display: grid;
+  place-items: center;
+  min-height: 56px;
   border: 1px solid var(--h-line-field);
-  border-radius: var(--h-r-sm);
+  border-radius: var(--h-r-md);
   background: var(--h-card);
-  /* 16 px: Darunter vergrößert das iPhone die Seite beim Antippen (Audit 3, J3). */
-  font: 500 max(16px, var(--h-t3))/1.3 var(--h-sans);
+  font: 650 var(--h-t4)/1.3 var(--h-sans);
   color: var(--h-ink);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
 }
+.pt-sheet:hover .pt-sheet-face { border-color: var(--h-blue); }
+.pt-sheet input:checked + .pt-sheet-face {
+  border-color: var(--h-blue);
+  background: color-mix(in srgb, var(--h-blue) 9%, var(--h-card));
+  box-shadow: inset 0 0 0 1px var(--h-blue);
+}
+.pt-sheet input:focus-visible + .pt-sheet-face { outline: 3px solid var(--h-blue); outline-offset: 2px; }
+.pt-sheet--random .pt-sheet-face { place-items: start; padding: 14px 20px; font-size: var(--h-t5); }
+.pt-sheet-hint { font: 500 var(--h-t3)/1.45 var(--h-sans); color: var(--h-muted); }
+.pt-sheet-or { margin: 2px 0 -2px; font-size: var(--h-t3); color: var(--h-muted); }
+.pt-sheet-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+@media (min-width: 640px) { .pt-sheet-grid { gap: 10px; } }
+.pt-setup .pt-start { justify-self: start; }
+@media (forced-colors: active) { .pt-sheet input:checked + .pt-sheet-face { outline: 3px solid Highlight; outline-offset: -3px; } }
+@media (prefers-reduced-motion: reduce) { .pt-sheet-face { transition: none; } }
 .pt-start, .pt-submit { cursor: pointer; border: 0; }
 /* Klebende Leiste während des Bogens (top 72px = Kopfzeile 64px + Rand + Luft).
    Zähler und Zeit links, Knöpfe rechts, darunter ein schmaler Fortschrittsbalken.
@@ -509,7 +540,7 @@ fieldset.pt-q .cq-num { display: block; }
 .pt-result-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: 0 0 20px; }
 .pt-app { margin-top: 4px; padding: 20px; }
 .pt-run { scroll-margin-top: 80px; }
-.h-js .pt-setup.h-js-only { display: flex; }
+.h-js .pt-setup.h-js-only { display: grid; }
 
 /* Fragebogenseite am Handy: PageLayout stellt die Seitenleiste („So wird
    gewertet") vor den Inhalt, damit stünde die Hauptaktion (Bogen wählen und
@@ -530,16 +561,26 @@ fieldset.pt-q .cq-num { display: block; }
   .pg-layout--read:has(> .pg-main > [data-pt]) > .pg-aside { order: 1; margin-top: 32px; }
 }
 
-/* Themenzeilen der Übersichtsseiten: ganze Zeile ist der Link.
-   Am Handy brechen die Beschreibungen auf 5–7 Zeilen um; mit dem von .pg-row
-   geerbten align-items:center schwamm die „N Fragen"-Pille samt Chevron dann in
-   der Mitte des langen Textblocks und verlor den Bezug zur Überschrift, die sie
-   auszeichnet. flex-start setzt Pille und Chevron auf die Titelzeile; das
-   margin-top am Chevron (16px) rückt seine Mitte auf die der Pille (≈24px),
-   sodass beide auf einer Linie mit dem Titel sitzen. Einzeilige Zeilen
-   (LicenceTopics) bleiben praktisch unverändert. */
-.cq-hub-row { align-items: flex-start; color: inherit; text-decoration: none; }
-.cq-hub-row > svg { flex-shrink: 0; margin-top: 4px; color: var(--h-blue-ink); }
+/* Themenzeilen: Bild, Titel mit Satz, Fragenzahl, Pfeil. Ab 640 px alles mittig
+   in einer Reihe. Am Handy bricht der Satz auf mehrere Zeilen um: Dort stehen
+   Bild und Pfeil oben beim Titel, die Fragenzahl unter dem Text, sonst bliebe
+   für den Satz nur eine schmale Spalte. */
+.cq-hub-row { gap: 12px 16px; align-items: center; color: inherit; text-decoration: none; }
+.cq-hub-row > svg { flex-shrink: 0; color: var(--h-blue-ink); }
+.cq-hub-row .pg-pill { padding: 0; border: 0; background: none; color: var(--h-muted); font-variant-numeric: tabular-nums; }
+/* Themenbild (TopicThumb): amtliche Tafel oder Zeichnung, überall gleich groß. */
+.cq-thumb { display: grid; flex: none; place-items: center; width: 64px; height: 64px; overflow: hidden; border: 1px solid var(--h-line); border-radius: var(--h-r-md); background: #fff; }
+.cq-thumb svg { display: block; width: 100%; height: 100%; }
+.cq-thumb img { display: block; width: 54px; height: 54px; object-fit: contain; }
+.lt-rows .cq-thumb { width: 48px; height: 48px; border-radius: var(--h-r-sm); }
+.lt-rows .cq-thumb img { width: 40px; height: 40px; }
+@media (max-width: 639.98px) {
+  .pg-rows:not(.lt-rows) > .cq-hub-row { display: grid; grid-template-columns: 52px minmax(0, 1fr) 16px; gap: 4px 14px; align-items: start; }
+  .pg-rows:not(.lt-rows) .cq-thumb { grid-row: 1 / 3; width: 52px; height: 52px; margin-top: 2px; }
+  .pg-rows:not(.lt-rows) .cq-thumb img { width: 42px; height: 42px; }
+  .pg-rows:not(.lt-rows) .pg-pill { grid-column: 2; grid-row: 2; justify-self: start; }
+  .pg-rows:not(.lt-rows) > .cq-hub-row > svg { grid-column: 3; grid-row: 1; margin-top: 3px; }
+}
 .cq-hub-row:hover .pg-row-title { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
 .cq-hub-practice { margin-top: 20px; }
 

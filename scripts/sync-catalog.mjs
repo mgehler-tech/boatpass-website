@@ -12,7 +12,8 @@
  *   Antwort a ist wie im amtlichen Katalog immer die richtige.
  * - Von der Boatpass-Erklärung nur der Anriss (erster Satz, DE/EN). Der Rest
  *   der Erklärung steht nur in der App und gelangt nicht in die Website.
- * - Abbildungen, verkleinert auf höchstens 800 px als WebP.
+ * - Abbildungen, verkleinert auf höchstens 800 px als WebP. Für die kleinen
+ *   Vorlagen steht eine Neuzeichnung in scripts/catalog-figures.mjs.
  * - Die amtlichen Fragebögen (Verteilung der Fragen, VkBl. 2012 S. 224/225).
  *
  * Was bewusst NICHT übernommen wird: der Rest der Erklärungen, die Merkhilfen
@@ -28,6 +29,7 @@ import { join, dirname } from 'node:path';
 import { homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { FIGURES, renderFigure } from './catalog-figures.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const ASSETS = process.argv[2] ?? join(homedir(), 'AndroidStudioProjects/SBFLernApp/app/src/main/assets');
@@ -251,7 +253,8 @@ rmSync(IMG_OUT, { recursive: true, force: true });
 for (const [target, src] of usedImages) {
   const out = join(IMG_OUT, target);
   mkdirSync(dirname(out), { recursive: true });
-  await sharp(src).resize({ width: 800, height: 800, fit: 'inside', withoutEnlargement: true }).webp({ quality: 86 }).toFile(out);
+  if (FIGURES[target]) await renderFigure(target, out);
+  else await sharp(src).resize({ width: 800, height: 800, fit: 'inside', withoutEnlargement: true }).webp({ quality: 86 }).toFile(out);
 }
 
 console.log(`Basis ${basis.length}, Binnen ${binnen.length}, See ${see.length} Fragen, ${usedImages.size} Bilder.`);

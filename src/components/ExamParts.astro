@@ -1,0 +1,69 @@
+---
+// Aufbau der Theorieprüfung als Bild: ein Kästchen je Frage, gefüllt so viele,
+// wie richtig sein müssen, offen so viele, wie falsch sein dürfen. Quelle der
+// Werte: ELWIS-Bewertungsschlüssel, wie auf den Scheinseiten.
+interface Props { lang: 'de' | 'en' }
+const { lang } = Astro.props;
+const de = lang === 'de';
+const exams = [
+  {
+    name: de ? 'SBF Binnen' : 'SBF Inland',
+    sum: de ? '30 Fragen in 45 Minuten' : '30 questions in 45 minutes',
+    parts: [[de ? 'Basisfragen' : 'Basic questions', 7, 5], [de ? 'Spezifische Fragen' : 'Specific questions', 23, 18]],
+  },
+  {
+    name: de ? 'SBF See' : 'SBF Coastal',
+    sum: de ? '39 Fragen in 60 Minuten' : '39 questions in 60 minutes',
+    parts: [[de ? 'Basisfragen' : 'Basic questions', 7, 5], [de ? 'See-Fragen' : 'Coastal questions', 23, 18], [de ? 'Navigationsaufgabe' : 'Navigation task', 9, 7]],
+  },
+] as { name: string; sum: string; parts: [string, number, number][] }[];
+---
+
+<div class="xp">
+  {exams.map((e) => (
+    <article class="xp-card">
+      <header class="xp-head">
+        <h3 class="xp-name">{e.name}</h3>
+        <p class="xp-sum h-num">{e.sum}</p>
+      </header>
+      <ul class="xp-parts">
+        {e.parts.map(([label, total, need]) => (
+          <li class="xp-part">
+            <span class="xp-label">{label}</span>
+            <span class="xp-boxes" aria-hidden="true">{Array.from({ length: total }, (_, i) => <i class:list={{ 'is-free': i >= need }} />)}</span>
+            <span class="xp-need h-num">{de ? `${need} von ${total} nötig` : `${need} of ${total} needed`}</span>
+          </li>
+        ))}
+      </ul>
+    </article>
+  ))}
+  <p class="xp-key" aria-hidden="true">
+    <span><i></i>{de ? 'so viele müssen richtig sein' : 'this many must be correct'}</span>
+    <span><i class="is-free"></i>{de ? 'so viele Fehler sind erlaubt' : 'this many mistakes are allowed'}</span>
+  </p>
+</div>
+
+<style>
+  .xp { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 20px; }
+  .xp-card { padding: 20px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
+  .xp-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 20px; margin-bottom: 10px; }
+  .xp-name { margin: 0; font: 720 var(--h-t6)/1.15 var(--h-display); font-stretch: 84%; word-spacing: var(--h-ws); color: var(--h-ink); }
+  .xp-sum { margin: 0; font-size: var(--h-t3); font-weight: 600; color: var(--h-muted); }
+  .xp-parts { margin: 0; padding: 0; list-style: none; }
+  .xp-part { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 16px; align-items: center; padding: 10px 0; font-size: var(--h-t3); line-height: 1.35; }
+  .xp-label { font-weight: 600; color: var(--h-ink); }
+  .xp-need { font-weight: 600; color: var(--h-stbd-ink); text-align: right; }
+  .xp-boxes { display: flex; grid-column: 1 / -1; grid-row: 2; gap: 3px; }
+  .xp-boxes i { flex: 0 1 14px; height: 20px; border-radius: var(--h-r-xs); background: var(--h-blue); }
+  .xp-boxes i.is-free, .xp-key i.is-free { background: none; box-shadow: inset 0 0 0 1.5px var(--h-line-field); }
+  .xp-key { display: flex; flex-wrap: wrap; gap: 6px 24px; margin: 0; font-size: var(--h-t2); color: var(--h-muted); }
+  .xp-key span { display: inline-flex; align-items: center; gap: 8px; }
+  .xp-key i { width: 14px; height: 14px; border-radius: var(--h-r-xs); background: var(--h-blue); }
+  @media (min-width: 760px) {
+    .xp-card { padding: 22px 24px; }
+    .xp-part { grid-template-columns: 176px minmax(0, 1fr) auto; }
+    .xp-boxes { grid-column: 2; grid-row: 1; gap: 4px; }
+    .xp-need { grid-column: 3; }
+  }
+  @media (forced-colors: active) { .xp-boxes i, .xp-key i { border: 1px solid CanvasText; background: CanvasText; } .xp-boxes i.is-free, .xp-key i.is-free { background: Canvas; } }
+</style>

@@ -4,6 +4,7 @@
 // Fragenzahl und der Fragebogen. Ersetzt die frühere Liste der App-Kategorien.
 import '../../styles/catalog.css';
 import Icon from '../Icon.astro';
+import TopicThumb from './TopicThumb.astro';
 import { TOPICS, CATALOGS, topicUrl, practiceUrl, type Lang } from '../../data/catalog';
 
 interface Props {
@@ -16,8 +17,8 @@ const de = lang === 'de';
 const name = CATALOGS[catalog].name[lang];
 const total = TOPICS[catalog].reduce((n, t) => n + t.numbers.length, 0) + 72;
 const rows = [
-  { href: CATALOGS.basis.hub[lang], title: de ? 'Basisfragen' : 'Basic questions', text: de ? 'Gemeinsam für SBF Binnen und SBF See: Grundbegriffe, Zeichen, Antrieb, Sicherheit.' : 'Shared by SBF Inland and SBF Coastal: basics, signs, propulsion, safety.', count: 72 },
-  ...TOPICS[catalog].map(t => ({ href: topicUrl(catalog, t, lang), title: t.title[lang], text: t.intro[lang].split(/(?<=[.?!])\s/)[0], count: t.numbers.length })),
+  { thumb: 'basis', href: CATALOGS.basis.hub[lang], title: de ? 'Basisfragen' : 'Basic questions', text: de ? 'Gemeinsam für SBF Binnen und SBF See: Grundbegriffe, Zeichen, Antrieb, Sicherheit.' : 'Shared by SBF Inland and SBF Coastal: basics, signs, propulsion, safety.', count: 72 },
+  ...TOPICS[catalog].map(t => ({ thumb: t.slug.de, href: topicUrl(catalog, t, lang), title: t.title[lang], text: t.intro[lang].split(/(?<=[.?!])\s/)[0], count: t.numbers.length })),
 ];
 ---
 
@@ -31,6 +32,7 @@ const rows = [
   <div class="pg-rows">
     {rows.map(r => (
       <a class="pg-row cq-hub-row" href={r.href}>
+        <TopicThumb topic={r.thumb} />
         <div class="pg-row-body">
           <p class="pg-row-title">{r.title}</p>
           <p class="pg-row-text">{r.text}</p>

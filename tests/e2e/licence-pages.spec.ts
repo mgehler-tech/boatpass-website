@@ -256,7 +256,8 @@ test.describe('Funkseiten EN: Badge und Modul-Karte', () => {
     await expect(page.locator('.pg-head .pg-badge')).toBeVisible();
     await expect(page.locator('.pg-head .pg-badge')).toContainText('€');
     await expect(page.locator('.pg-cta a[data-cta-position="page-module"]')).toBeVisible();
-    await expect(page.locator('main a[href="/en/app/"]')).toHaveCount(3);
+    // Ohne den QR-Code im Abschlussband, der erst ab 900 px Breite steht.
+    await expect(page.locator('main a[href="/en/app/"]').filter({ visible: true })).toHaveCount(3);
     await expect(page.locator('main a[href*="play.google.com"]:not([data-store])')).toHaveCount(0);
   });
 });
@@ -274,7 +275,8 @@ test.describe('Funkseiten: Badge und Modul-Karte', () => {
     await expect(cta.locator('a[data-cta-position="page-module"]')).toBeVisible();
     // Geräteweiche entscheidet nach User-Agent, nicht nach Breite: Playwright-Chromium ist „desktop",
     // die drei generischen Play-Links (Kopf, Modul, Abschluss) stehen deshalb auf /app/.
-    await expect(page.locator('main a[href="/app/"]')).toHaveCount(3);
+    // Ohne den QR-Code im Abschlussband, der erst ab 900 px Breite steht.
+    await expect(page.locator('main a[href="/app/"]').filter({ visible: true })).toHaveCount(3);
     await expect(page.locator('main a[href*="play.google.com"]:not([data-store])')).toHaveCount(0);
   });
   test('SRC: Vergleichskarten und Gebührenliste; UBI: Gesamtzeile', async ({ page }) => {
@@ -339,4 +341,17 @@ test.describe('NavChartPromo', () => {
     await page.goto('/blog/5-tipps-sbf-bestehen/');
     await expect(page.locator('#blog-inline-cta-play')).toHaveAttribute('data-cta-position', 'blog-inline');
   });
+});
+
+test('Schein-Karten der Übersicht zeigen den vorgesehenen Bildausschnitt, nicht den Himmel', async ({ page }) => {
+  for (const path of ['/fuehrerscheine/', '/en/licenses/']) {
+    await page.goto(path);
+    const photo = page.locator('.lo-photo img');
+    await expect(photo).toHaveCount(2);
+    for (const img of await photo.all()) {
+      await expect(img).toHaveCSS('object-fit', 'cover');
+      const [i, box] = [(await img.boundingBox())!, (await img.locator('xpath=ancestor::*[contains(@class,"lo-photo")]').boundingBox())!];
+      expect(Math.abs(i.height - box.height), path).toBeLessThanOrEqual(1);
+    }
+  }
 });

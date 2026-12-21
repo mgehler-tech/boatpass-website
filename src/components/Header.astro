@@ -91,27 +91,28 @@ const licensesGroups: MegaGroup[] = [
   },
 ];
 
+// Nach Absicht sortiert: links alles zum Üben, rechts alles zum Nachlesen.
+// Der App-Vergleich ist ein Eintrag statt einer eigenen Spalte mit fünf
+// Links: Die Unterseiten (See, Binnen, Funk, kostenlos) verlinkt die
+// Vergleichsseite selbst (relatedLinks in sbf-app.astro). So bleibt das
+// Ratgeber-Menü bei zwei Spalten wie das Führerscheine-Menü.
+// Die Zahl folgt der Vergleichsseite ("Zehn Apps", sbf-app.astro).
 const guidesGroups: MegaGroup[] = [
   {
-    title: de ? 'Vorbereitung' : 'Preparation',
+    title: t.nav.practiceGroup,
     items: [
-      { href: de ? '/sbf-kosten/' : '/en/sbf-costs/', label: de ? 'SBF Kosten' : 'SBF costs', desc: de ? 'Alle Gebühren im Überblick' : 'Every fee at a glance' },
-      { href: de ? '/sbf-pruefung-ablauf/' : '/en/sbf-exam/', label: de ? 'Prüfung & Ablauf' : 'Exam & process', desc: de ? 'Anmeldung bis Prüfungstag' : 'From registration to exam day' },
       { href: de ? '/sbf-binnen-pruefungsfragen/' : '/en/sbf-inland-exam-questions/', label: de ? 'Prüfungsfragen Binnen' : 'Inland exam questions', desc: de ? 'Amtlicher Katalog erklärt' : 'Official catalogue explained' },
       { href: de ? '/sbf-see-pruefungsfragen/' : '/en/sbf-coastal-exam-questions/', label: de ? 'Prüfungsfragen See' : 'Coastal exam questions', desc: de ? 'Amtlicher Katalog erklärt' : 'Official catalogue explained' },
+      { href: de ? '/sbf-binnen-pruefungsfragen/fragebogen/' : '/en/sbf-inland-exam-questions/practice-test/', label: de ? 'Fragebogen Binnen' : 'Inland practice test', desc: de ? 'Online mit Auswertung' : 'Online, with results' },
+      { href: de ? '/sbf-see-pruefungsfragen/fragebogen/' : '/en/sbf-coastal-exam-questions/practice-test/', label: de ? 'Fragebogen See' : 'Coastal practice test', desc: de ? 'Online mit Auswertung' : 'Online, with results' },
       { href: de ? '/sbf-see-navigationsaufgaben/' : '/en/sbf-coastal-navigation-tasks/', label: de ? 'Navigationsaufgaben See' : 'Coastal navigation tasks', desc: de ? 'Kartenaufgabe Schritt für Schritt' : 'The chart task step by step' },
     ],
   },
-  // Der App-Vergleich ist ein Eintrag statt einer eigenen Spalte mit fünf
-  // Links: Die Unterseiten (See, Binnen, Funk, kostenlos) verlinkt die
-  // Vergleichsseite selbst (relatedLinks in sbf-app.astro). So bleibt das
-  // Ratgeber-Menü bei zwei Spalten wie das Führerscheine-Menü.
-  // Die Zahl folgt der Vergleichsseite ("Zehn Apps", sbf-app.astro).
   {
     title: t.nav.readGroup,
     items: [
-      { href: de ? '/sbf-binnen-pruefungsfragen/fragebogen/' : '/en/sbf-inland-exam-questions/practice-test/', label: de ? 'Fragebogen Binnen' : 'Inland practice test', desc: de ? 'Online mit Auswertung' : 'Online, with results' },
-      { href: de ? '/sbf-see-pruefungsfragen/fragebogen/' : '/en/sbf-coastal-exam-questions/practice-test/', label: de ? 'Fragebogen See' : 'Coastal practice test', desc: de ? 'Online mit Auswertung' : 'Online, with results' },
+      { href: de ? '/sbf-kosten/' : '/en/sbf-costs/', label: de ? 'SBF Kosten' : 'SBF costs', desc: de ? 'Alle Gebühren im Überblick' : 'Every fee at a glance' },
+      { href: de ? '/sbf-pruefung-ablauf/' : '/en/sbf-exam/', label: de ? 'Prüfung & Ablauf' : 'Exam & process', desc: de ? 'Anmeldung bis Prüfungstag' : 'From registration to exam day' },
       { href: getLocalizedPath(lang, '/blog/'), label: t.nav.blog, desc: de ? 'Artikel rund ums Bootfahren' : 'Articles on boating' },
       { href: getLocalizedPath(lang, '/faq/'), label: t.nav.faq, desc: de ? 'Kurze Antworten' : 'Short answers' },
       { href: de ? '/sbf-app/' : '/en/sbf-app/', label: de ? 'Apps im Vergleich' : 'Apps compared', desc: de ? 'Zehn Apps nebeneinander' : 'Ten apps side by side' },

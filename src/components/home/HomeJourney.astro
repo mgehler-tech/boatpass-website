@@ -91,6 +91,11 @@ const steps = t.steps.items.map((item, i) => ({
 const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
 const dotLabel = (n: number, title: string) => (de ? `Etappe ${n}: ${title}` : `Stage ${n}: ${title}`);
 const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
+// Fragebögen der Website: am Desktop in der letzten Etappe, darunter unter der Reihe.
+const tryLabel = de ? 'Gleich hier ausprobieren: ' : 'Try it right here: ';
+const papers = de
+  ? [{ href: '/sbf-binnen-pruefungsfragen/fragebogen/', label: 'Fragebogen Binnen' }, { href: '/sbf-see-pruefungsfragen/fragebogen/', label: 'Fragebogen See' }]
+  : [{ href: '/en/sbf-inland-exam-questions/practice-test/', label: 'Inland exam paper' }, { href: '/en/sbf-coastal-exam-questions/practice-test/', label: 'Coastal exam paper' }];
 ---
 
 
@@ -149,9 +154,8 @@ const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
                 </div>
                 {i === steps.length - 1 && (
                   <p class="hj-try">
-                    {de ? 'Gleich hier ausprobieren: ' : 'Try it right here: '}
-                    <a class="h-link" href={de ? '/sbf-binnen-pruefungsfragen/fragebogen/' : '/en/sbf-inland-exam-questions/practice-test/'}>{de ? 'Fragebogen Binnen' : 'Inland exam paper'}</a>
-                    <a class="h-link" href={de ? '/sbf-see-pruefungsfragen/fragebogen/' : '/en/sbf-coastal-exam-questions/practice-test/'}>{de ? 'Fragebogen See' : 'Coastal exam paper'}</a>
+                    {tryLabel}
+                    {papers.map((p) => <a class="h-link" href={p.href}>{p.label}</a>)}
                   </p>
                 )}
                 {i === 1 && <div data-quiz-home><QuizDemo lang={lang} /></div>}
@@ -165,6 +169,11 @@ const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
         <div class="hj-quizslot h-js-only" data-quiz-slot>
           <button type="button" class="h-btn2 hj-quizopen" data-quiz-open aria-expanded="false" aria-controls="quiz">{quizOpen}</button>
         </div>
+        <!-- Unter 1024 px stehen die Fragebögen unter der Reihe: In der letzten Karte
+             zogen sie alle vier Karten in die Länge. -->
+        <p class="hj-papers">
+          {papers.map((p) => <a class="h-link" href={p.href}>{p.label}</a>)}
+        </p>
         <!-- Sofort nach dem Markup: Unter 1024 px wohnt das Quiz unter der Reihe. -->
         <script is:inline>
           (function () {
@@ -345,8 +354,9 @@ const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
     .hj-shot .hj-inline { display: none; opacity: 1; }
     .hj-step:not([data-picked]) .hj-inline.is-mobile,
     .hj-step[data-picked] .hj-inline.is-active { display: block; }
-    .hj-try { display: grid; gap: 0; margin: 16px 0 0; font-size: var(--h-t4); color: var(--h-muted); }
-    .hj-try .h-link { display: flex; align-items: center; min-height: 44px; width: fit-content; }
+    .hj-try { display: none; }
+    .hj-papers { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 24px; margin: 8px 0 0; }
+    .hj-papers .h-link { display: inline-flex; align-items: center; min-height: 44px; }
     .hj .hj-title { font-size: var(--h-t6); line-height: 1.1; }
     .hj .hj-desc { margin: 10px 0 0; font-size: var(--h-t4); line-height: 1.5; }
     .hj-marker { background: var(--h-blue-wash) !important; color: var(--h-blue-ink) !important; }
@@ -381,7 +391,7 @@ const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
       padding: 28px 0 36px;
     }
     .hj-step + .hj-step { margin-top: 0; }
-    .hj-shot { display: none; }
+    .hj-shot, .hj-papers { display: none; }
     .hj-try { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; margin: 24px 0 0; font-size: var(--h-t4); color: var(--h-muted); }
 
     /* Die Bühne klebt nur so hoch, wie das Gerät samt Luft ist (nicht fenster-

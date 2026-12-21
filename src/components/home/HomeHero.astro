@@ -87,18 +87,15 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
           <StoreRating lang={lang} />
         </div>
 
-        <a class="hh-qr hh-cta-desktop" href={smartAppPath(lang)} data-cta-position="hero-qr">
-          <Icon name="qrCode" size={18} strokeWidth={1.75} />
-          <span>{h.heroQr}</span>
-        </a>
-
-        <p class="hh-note">{h.heroNote}</p>
-
-        <!-- Einstieg für alle, die den Schein noch nicht kennen (Audit 2, U6). -->
-        <p class="hh-finder">
-          {lang === 'de' ? 'Unsicher?' : 'Not sure?'}
-          <a class="h-link" href={lang === 'de' ? '/tools/welcher-bootsfuehrerschein/' : '/en/tools/which-boating-license/'}>{lang === 'de' ? 'Finde deinen Schein' : 'Find your licence'}</a>
-        </p>
+        <!-- Zwei ruhige Nebenwege in einer Zeile: aufs Handy (nur Desktop) und für
+             alle, die den Schein noch nicht kennen (Audit 2, U6). -->
+        <div class="hh-more">
+          <a class="hh-side hh-qr hh-cta-desktop" href={smartAppPath(lang)} data-cta-position="hero-qr">
+            <Icon name="qrCode" size={18} strokeWidth={1.75} />
+            <span>{h.heroQr}</span>
+          </a>
+          <a class="hh-side hh-finder" href={lang === 'de' ? '/tools/welcher-bootsfuehrerschein/' : '/en/tools/which-boating-license/'}>{lang === 'de' ? 'Finde deinen Schein' : 'Find your licence'}</a>
+        </div>
       </div>
 
       <!-- Foto-Paneel mit Schein-Wähler: Die Chips wechseln die Prüfungsfrage,
@@ -262,13 +259,14 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   html[data-platform='desktop'] .hh-cta-desktop { display: flex !important; }
   html[data-platform='desktop'] .hh-cta-device { display: none; }
 
-  .hh-qr {
+  .hh-more { display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; margin-top: 20px; }
+  .hh-side {
+    display: inline-flex;
     align-items: center;
     gap: 8px;
     width: fit-content;
     min-height: 44px;
-    margin-top: 8px;
-    font-size: var(--h-t2);
+    font-size: var(--h-t3);
     font-weight: 600;
     color: var(--h-blue-ink);
     text-decoration: underline;
@@ -277,22 +275,9 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
     transition: text-decoration-color 0.2s ease;
   }
-  .hh-qr:hover { text-decoration-color: currentColor; }
-  .hh-qr:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; border-radius: var(--h-r-sm); }
-  .hh-qr svg { flex: none; }
-
-  /* Fakten als ein Satz statt vier Häkchen. */
-  .hh-note {
-    margin: 20px 0 0;
-    max-width: 46ch;
-    font-size: var(--h-t3);
-    line-height: 1.6;
-    color: var(--h-muted);
-    text-wrap: pretty;
-  }
-
-  .hh-finder { margin: 4px 0 0; font-size: var(--h-t3); line-height: 1.6; color: var(--h-muted); }
-  .hh-finder a { display: inline-flex; align-items: center; min-height: 44px; }
+  .hh-side:hover { text-decoration-color: currentColor; }
+  .hh-side:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; border-radius: var(--h-r-sm); }
+  .hh-side svg { flex: none; }
 
   /* Handy quer: Überschrift, Satz und Knopf passen zusammen ins Bild (Audit 3, J4). */
   @media (max-height: 480px) {

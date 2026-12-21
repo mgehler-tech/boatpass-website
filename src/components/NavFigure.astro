@@ -1,0 +1,91 @@
+---
+// Zeichnung zu jedem der sechs Aufgabentypen der Navigationsaufgabe. Frei
+// gezeichnet, keine echte Seekarte; die Werte sind die ausgedachten Beispiele
+// der Seite. Feste Höhe, das Bild wird seitlich beschnitten statt verkleinert:
+// So bleibt die Beschriftung am Handy lesbar. Alles Wesentliche steht deshalb
+// zwischen x = 256 und x = 544.
+interface Props { n: 1 | 2 | 3 | 4 | 5 | 6; lang: 'de' | 'en' }
+const { n, lang } = Astro.props;
+const de = lang === 'de';
+
+const INK = '#0b1530', BLUE = '#2449d8', RED = '#c42222';
+const f = (v: number) => v.toFixed(1);
+/** Punkt in Richtung `deg` (rechtweisend, Nord oben) im Abstand `r`. */
+const at = (x: number, y: number, deg: number, r: number) => [x + Math.sin((deg * Math.PI) / 180) * r, y - Math.cos((deg * Math.PI) / 180) * r] as const;
+const text = (x: number, y: number, t: string, o: { c?: string; a?: string; s?: number } = {}) =>
+  `<text x="${f(x)}" y="${f(y)}" font-size="${o.s ?? 15}" font-weight="650" text-anchor="${o.a ?? 'start'}" fill="${o.c ?? INK}" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">${t}</text>`;
+const line = (a: readonly number[], b: readonly number[], c: string, w = 3.5, d = '') => `<path d="M${f(a[0])} ${f(a[1])}L${f(b[0])} ${f(b[1])}" stroke="${c}" stroke-width="${w}" fill="none"${d ? ` stroke-dasharray="${d}"` : ''}/>`;
+const dot = (p: readonly number[]) => `<circle cx="${f(p[0])}" cy="${f(p[1])}" r="6.500" fill="#fff" stroke="${INK}" stroke-width="3"/>`;
+const grid = [...Array(7)].map((_, i) => line([40 + i * 120, 0], [40 + i * 120, 280], 'rgb(11 21 48 / .12)', 1)).join('') + [50, 140, 230].map(y => line([0, y], [800, y], 'rgb(11 21 48 / .12)', 1)).join('');
+const chart = `<rect width="800" height="280" fill="#d3e6f4"/><path d="M0 196C70 186 110 226 170 236s90 14 116 44H0z" fill="#b2d2e9"/><path d="M640 0c-6 36 30 54 58 74s58 18 102 30V0z" fill="#f3e7c3" stroke="${INK}" stroke-opacity=".35"/><path d="M588 0c-4 50 42 76 82 98s80 24 130 40" fill="none" stroke="${INK}" stroke-opacity=".25" stroke-dasharray="3 5"/>${grid}`;
+const plain = '<rect width="800" height="280" fill="#e6edf8"/>';
+
+const figures: Record<number, () => { label: string; body: string }> = {
+  1: () => {
+    const s = [330, 104], e = at(330, 104, 125, 196), r = 56, a = at(330, 104, 125, r);
+    return {
+      label: de ? 'Kartenskizze: Kurslinie von Start zu Ziel. Der Winkel zwischen Meridian und Kurslinie beträgt 125 Grad.' : 'Chart sketch: course line from start to destination. The angle between meridian and course line is 125 degrees.',
+      body: chart + line([330, 280], [330, 14], INK, 2) + `<path d="M330 8l-6 14h12z" fill="${INK}"/><path d="M330 104V${104 - r}A${r} ${r} 0 0 1 ${f(a[0])} ${f(a[1])}Z" fill="${RED}" fill-opacity=".13"/><path d="M330 ${104 - r}A${r} ${r} 0 0 1 ${f(a[0])} ${f(a[1])}" fill="none" stroke="${RED}" stroke-width="3.500"/>`
+        + line(at(330, 104, 305, 54), at(330, 104, 125, 250), BLUE, 2, '7 6') + line(s, e, BLUE) + dot(s) + dot(e)
+        + text(316, 110, 'Start', { a: 'end' }) + text(e[0] + 14, e[1] + 4, de ? 'Ziel' : 'End') + text(396, 84, de ? 'rwK 125°' : '125° true', { c: RED }) + text(424, 146, de ? 'Kurslinie' : 'Course') + text(320, 262, 'Meridian', { a: 'end' }),
+    };
+  },
+  2: () => {
+    const b = (x: number, k: string, v: string) => `<rect x="${x - 42}" y="104" width="84" height="70" rx="12" fill="#fff" stroke="rgb(11 21 48 / .25)"/><text x="${x}" y="130" font-size="14" font-weight="550" text-anchor="middle" fill="#525d78">${k}</text><text x="${x}" y="159" font-size="23" font-weight="700" text-anchor="middle" fill="${INK}">${v}</text>`;
+    const arc = (x1: number, x2: number, y: number, h: number, c: string) => `<path d="M${x1} ${y}Q${(x1 + x2) / 2} ${y + h} ${x2} ${y}" fill="none" stroke="${c}" stroke-width="2.500"/><path d="M${x2} ${y}l${x2 > x1 ? -11 : 11} ${h < 0 ? -3 : 3}M${x2} ${y}l${x2 > x1 ? -1 : 1} ${h < 0 ? -11 : 11}" stroke="${c}" stroke-width="2.500" stroke-linecap="round"/>`;
+    const t = (x: number, y: number, s: string, c: string) => `<text x="${x}" y="${y}" font-size="14.500" font-weight="650" text-anchor="middle" fill="${c}">${s}</text>`;
+    const [rw, mw, mg, V, D] = de ? ['rwK', 'mwK', 'MgK', 'Mw', 'Abl'] : ['true', 'magnetic', 'compass', 'var.', 'dev.'];
+    return {
+      label: de ? 'Rechenweg: rwK 125 Grad minus Missweisung minus 1 Grad ergibt mwK 126 Grad, minus Ablenkung plus 3 Grad ergibt MgK 123 Grad. Die Probe läuft in Gegenrichtung mit Plus.' : 'Calculation: true course 125 degrees minus variation of minus 1 degree gives magnetic course 126 degrees, minus deviation of plus 3 degrees gives compass course 123 degrees. The check runs the other way with plus.',
+      body: plain + b(298, rw, '125°') + b(400, mw, '126°') + b(502, mg, '123°') + arc(306, 392, 98, -46, BLUE) + arc(408, 494, 98, -46, BLUE) + arc(494, 408, 180, 46, '#525d78') + arc(392, 306, 180, 46, '#525d78')
+        + t(349, 58, `− ${V} (−1°)`, BLUE) + t(453, 58, `− ${D} (+3°)`, BLUE) + t(349, 228, `+ ${V} (−1°)`, '#525d78') + t(453, 228, `+ ${D} (+3°)`, '#525d78') + t(400, 256, de ? 'Probe' : 'Check', '#525d78'),
+    };
+  },
+  3: () => {
+    const o = [400, 200], a = at(400, 200, 325, 172), b = at(400, 200, 45, 160);
+    return {
+      label: de ? 'Kartenskizze: Zwei Peilungen zu einem Leuchtturm und einer Tonne. Wo sich die beiden Standlinien schneiden, liegt der beobachtete Ort.' : 'Chart sketch: two bearings to a lighthouse and a buoy. The observed position lies where the two position lines cross.',
+      body: chart + line(at(400, 200, 145, 44), a, BLUE) + line(at(400, 200, 225, 44), b, BLUE) + dot(a) + dot(b) + `<circle cx="400" cy="200" r="10" fill="none" stroke="${RED}" stroke-width="3"/><circle cx="400" cy="200" r="3" fill="${RED}"/>`
+        + text(a[0] + 14, a[1] - 2, de ? 'Leuchtturm' : 'Lighthouse') + text(b[0], b[1] - 16, de ? 'Tonne' : 'Buoy', { a: 'middle' }) + text(338, 142, de ? 'rwP 325°' : '325° true', { a: 'end', c: BLUE }) + text(470, 158, de ? 'rwP 045°' : '045° true', { c: BLUE }) + text(400, 264, de ? 'beobachteter Ort' : 'Observed position', { a: 'middle', c: RED }),
+    };
+  },
+  4: () => {
+    const s = [286, 168], k = at(286, 168, 70, 184), o = [k[0] + 24, k[1] + 72];
+    return {
+      label: de ? 'Kartenskizze: Vom Start führt die Kurslinie zum Koppelort. Die Besteckversetzung ist die Linie vom Koppelort zum beobachteten Ort.' : 'Chart sketch: the course line leads from the start to the dead-reckoning position. The dead-reckoning error is the line from there to the observed position.',
+      body: chart + line(s, k, BLUE) + line(k, o, RED, 3.5, '8 5') + dot(s) + dot(k) + `<circle cx="${f(o[0])}" cy="${f(o[1])}" r="10" fill="#fff" stroke="${RED}" stroke-width="3"/><circle cx="${f(o[0])}" cy="${f(o[1])}" r="3" fill="${RED}"/>`
+        + text(286, 196, 'Start', { a: 'middle' }) + text(k[0], k[1] - 18, de ? 'Koppelort' : 'Dead reckoning', { a: 'middle' }) + text(k[0] - 2, k[1] + 82, de ? 'Besteckversetzung' : 'Dead-reckoning error', { a: 'end', c: RED }) + text(o[0] + 40, o[1] + 34, de ? 'beobachteter Ort' : 'Observed position', { a: 'end' }),
+    };
+  },
+  5: () => {
+    const a = [296, 208], b = at(296, 208, 42, 144);
+    const scale = [...Array(9)].map((_, i) => `<rect x="506" y="${40 + i * 24}" width="14" height="24" fill="${i % 2 ? '#fff' : INK}" stroke="${INK}" stroke-width="1.500"/>`).join('');
+    return {
+      label: de ? 'Kartenskizze: Die Strecke zwischen zwei Punkten wird mit dem Zirkel an die Breitenskala am seitlichen Kartenrand übertragen. Eine Bogenminute entspricht einer Seemeile, hier sind es 6 Seemeilen.' : 'Chart sketch: the distance between two points is transferred with dividers to the latitude scale at the side of the chart. One minute of arc is one nautical mile, here it is 6 nautical miles.',
+      body: chart + scale + line(a, b, BLUE) + dot(a) + dot(b) + `<path d="M500 64H486V208H500" fill="none" stroke="${RED}" stroke-width="3"/>` + line([b[0] + 10, b[1] - 2], [482, 64], RED, 1.5, '4 5') + line([a[0] + 10, a[1]], [482, 208], RED, 1.5, '4 5')
+        + text(474, 142, de ? '6 sm' : '6 nm', { a: 'end', c: RED }) + text(544, 28, de ? 'Breitenskala' : 'Latitude scale', { a: 'end' }) + text(498, 252, de ? '1′ = 1 sm' : '1′ = 1 nm', { a: 'end' }) + text(a[0], a[1] + 28, 'A', { a: 'middle' }) + text(b[0] - 16, b[1] - 8, 'B', { a: 'end' }),
+    };
+  },
+  6: () => {
+    const parts = de
+      ? [['Fl', 'Blitz'], ['(3)', '3er-Gruppe'], ['15s', 'Wiederkehr'], ['36m', 'Feuerhöhe'], ['21M', 'Tragweite']]
+      : [['Fl', 'Flash'], ['(3)', 'Group of 3'], ['15s', 'Period'], ['36m', 'Elevation'], ['21M', 'Range']];
+    const xs = [286, 336, 396, 458, 520];
+    return {
+      label: de ? 'Leuchtfeuer in der Seekarte mit der Kennung Fl(3) 15s 36m 21M: Blitz, Dreiergruppe, Wiederkehr 15 Sekunden, Feuerhöhe 36 Meter, Tragweite 21 Seemeilen.' : 'Light on the chart with the characteristic Fl(3) 15s 36m 21M: flash, group of three, period 15 seconds, elevation 36 metres, range 21 nautical miles.',
+      body: chart + `<path d="M404 58C420 40 446 26 462 30s2 26-14 34-34 4-44-6z" fill="#b5179e" fill-opacity=".75"/><path d="M400 46l3.800 9.300 10 .8-7.700 6.500 2.400 9.800-8.500-5.300-8.500 5.300 2.400-9.800-7.700-6.500 10-.8z" fill="${INK}"/><circle cx="400" cy="60" r="2.500" fill="#fff"/>`
+        + parts.map(([k, v], i) => { const low = i % 2 === 1; return line([xs[i], 142], [xs[i], low ? 212 : 172], INK, 1.5) + text(xs[i], 132, k, { a: 'middle', s: 24 }) + text(xs[i], low ? 232 : 192, v, { a: 'middle', s: 14 }); }).join(''),
+    };
+  },
+};
+const { label, body } = figures[n]();
+---
+
+<figure class="nav-fig">
+  <svg viewBox="0 0 800 280" preserveAspectRatio="xMidYMid slice" role="img" aria-label={label} set:html={body} />
+</figure>
+
+<style>
+  .nav-fig { margin: 18px 0 20px; overflow: hidden; border: 1px solid var(--h-line); border-radius: var(--h-r); }
+  .nav-fig svg { display: block; width: 100%; height: 280px; font-family: var(--h-sans); font-variant-numeric: tabular-nums; }
+</style>

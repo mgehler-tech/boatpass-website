@@ -10,7 +10,8 @@ export const de = {
     contact: 'Kontakt',
     getApp: 'App laden',
     // Dritte Gruppe im Ratgeber-Menü (Blog, FAQ)
-    readGroup: 'Üben & Lesen',
+    practiceGroup: 'Fragen üben',
+    readGroup: 'Nachlesen',
     // aria-label des Sprachlinks im Header; beginnt mit dem sichtbaren Text
     // „EN", damit der zugängliche Name das Label enthält (WCAG 2.5.3).
     language: 'Sprache',
@@ -30,7 +31,7 @@ export const de = {
     // Trennwörterbuch des Browsers abhängt, das nicht überall vorhanden ist.
     headlineAccent: 'Sportboot­führerschein.',
     licenses: ['SBF Binnen', 'SBF See', 'UBI', 'SRC', 'LRC'],
-    subline: 'Lern mit dem offiziellen Fragenkatalog – 3 Lernmodi, sofortiges Feedback, Prüfungssimulation. Kostenlos starten, kein Account nötig.',
+    subline: 'Alle amtlichen Fragen mit Erklärung und Prüfungssimulation. 15 Fragen täglich gratis, ohne Account und ohne Abo.',
     cta: 'Kostenlos starten',
     ctaIos: 'Kostenlos im App Store',
     stat1Num: 'Offiziell',
@@ -287,7 +288,6 @@ export const de = {
     newTab: '(öffnet in neuem Tab)',
     heroData: 'Amtliche Fragenkataloge',
     // Faktenzeile unter dem Button, ein Satz statt vier Häkchen.
-    heroNote: 'Ohne Account starten, 15 Fragen täglich gratis. Danach Einmalkauf statt Abo, für iPhone, iPad und Android.',
     ratingOutOf: 'von 5 Sternen',
     // Einzeilige Bewertung im Hero: „4,96 · 29 Bewertungen · iOS & Android".
     // Quelle immer nennen: Footer und Rezensionen zeigen beide Stores einzeln.

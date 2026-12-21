@@ -11,8 +11,10 @@ import seeDay from '../../assets/images/hero/see-day.webp';
 import seeDusk from '../../assets/images/hero/see-dusk.webp';
 import funkDay from '../../assets/images/hero/funk-day.webp';
 import waterDusk from '../../assets/images/hero/water-dusk.webp';
+import navDe from '../../assets/images/journey/nav.de.webp';
+import navEn from '../../assets/images/journey/nav.en.webp';
 
-export type StageScreen = 'binnen' | 'see' | 'ubi' | 'src' | 'lrc';
+export type StageScreen = 'binnen' | 'see' | 'ubi' | 'src' | 'lrc' | 'nav';
 
 interface Props {
   lang: 'de' | 'en';
@@ -26,14 +28,17 @@ interface Props {
 const { lang, photo, screen, eager = true } = Astro.props;
 const photos = { binnen: [binnenDay, binnenDusk], see: [seeDay, seeDusk], funk: [funkDay, waterDusk] } as const;
 const screens = import.meta.glob<{ default: ImageMetadata }>('../../assets/images/hero-app/*.webp', { eager: true });
-const shot = screen ? screens[`../../assets/images/hero-app/${screen}.${lang}.webp`].default : undefined;
+const navShots = { de: navDe, en: navEn };
+const shot = screen === 'nav' ? navShots[lang] : screen ? screens[`../../assets/images/hero-app/${screen}.${lang}.webp`].default : undefined;
 
 const app = shot ? await getImage({ src: shot, widths: [240, 480, 720], sizes: '222px', format: 'webp' }) : undefined;
 const alt = {
-  de: { binnen: 'SBF Binnen', see: 'SBF See', ubi: 'UBI', src: 'SRC', lrc: 'LRC' },
-  en: { binnen: 'SBF Inland', see: 'SBF Coastal', ubi: 'UBI', src: 'SRC', lrc: 'LRC' },
+  de: { binnen: 'SBF Binnen', see: 'SBF See', ubi: 'UBI', src: 'SRC', lrc: 'LRC', nav: '' },
+  en: { binnen: 'SBF Inland', see: 'SBF Coastal', ubi: 'UBI', src: 'SRC', lrc: 'LRC', nav: '' },
 }[lang];
-const altText = screen && (lang === 'de' ? `Lernen für ${alt[screen]} in der BoatPass-App` : `Studying for ${alt[screen]} in the BoatPass app`);
+const altText = screen === 'nav'
+  ? (lang === 'de' ? 'Gelöste Navigationsaufgabe mit Lagekarte in der BoatPass-App' : 'Solved navigation task with situation chart in the BoatPass app')
+  : screen && (lang === 'de' ? `Lernen für ${alt[screen]} in der BoatPass-App` : `Studying for ${alt[screen]} in the BoatPass app`);
 ---
 
 <div class:list={['pg-stage', !screen && 'pg-stage--photo']}>

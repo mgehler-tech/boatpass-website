@@ -124,7 +124,7 @@
    liefen auf dem Desktop sonst über ~1160px (bis ~155 Zeichen pro Zeile).
    720px sind ~85 Zeichen pro Zeile und gelten für Text, FAQ und Links gleich,
    damit eine Seite nur eine Textbreite hat. */
-.pg-layout--wide :is(.pg-p, .pg-faq, .pg-answer, .pg-note, .pg-related, .pg-picks) { max-width: 720px; }
+.pg-layout--wide :is(.pg-p, .pg-faq, .pg-answer, .pg-note, .pg-related) { max-width: 720px; }
 @media (min-width: 1024px) {
   .pg-layout--read {
     grid-template-columns: minmax(0, 1fr) 320px;
@@ -483,11 +483,13 @@ html.dark .pg-banner-cta { background: var(--h-btn); color: #fff; }
 a.pg-card { display: block; text-decoration: none; transition: border-color 0.2s var(--h-ease), transform 0.2s var(--h-ease); }
 a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-card-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; font: 700 var(--h-t2)/1.4 var(--h-sans); color: var(--h-blue-ink); }
-.pg-schools { display: flex; flex-direction: column; gap: 14px; margin-bottom: 20px; }
-.pg-school { padding: 20px 22px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
-.pg-school-head { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 14px; }
-.pg-school-head .pg-row-icon { margin-top: 2px; }
-.pg-school-head .pg-card-title { margin-bottom: 2px; }
+/* Eine Liste statt einzelner Karten: links Name, Adresse und Scheine, ab 640 px
+   rechts die Kontaktwege, so lassen sich die Schulen vergleichen. */
+.pg-schools { margin-bottom: 20px; overflow: hidden; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
+.pg-school { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px 24px; align-items: center; padding: 18px 20px; }
+.pg-school + .pg-school { border-top: 1px solid var(--h-line); }
+.pg-school .pg-card-title { margin-bottom: 2px; }
+@media (min-width: 640px) { .pg-school { grid-template-columns: minmax(0, 1fr) auto; } }
 .pg-school-name { display: inline-block; margin-block: -4px; padding-block: 4px; color: inherit; text-decoration: none; }
 .pg-school-name:hover { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
 .pg-school-name:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; border-radius: var(--h-r-xs); }
@@ -496,7 +498,8 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 @media (max-width: 1023.98px) {
   .pg-layout--read:has(> .pg-main > :is(#fahrschulen, #schools)) { grid-template-areas: 'main' 'aside'; }
 }
-.pg-school-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.pg-school-tags { display: flex; flex-wrap: wrap; margin: 4px 0 0; padding: 0; list-style: none; font: 600 var(--h-t2)/1.5 var(--h-sans); color: var(--h-text); }
+.pg-school-tags li + li::before { content: '·'; margin: 0 7px; color: var(--h-muted); }
 .pg-school-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 /* Website- und Telefon-Link bleiben mind. 44 px hohe Tap-Flächen (WCAG 2.5.5). */
 .pg-school-link {
@@ -665,10 +668,18 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-layout--split .pg-section[hidden] + .pg-section { margin-top: 32px; }
 
 /* ── „Welche passt zu dir?" (App-Vergleich) ─────────────────────────── */
-.pg-picks-list { margin: 0; border-top: 1px solid var(--h-line); }
-.pg-picks-list > div { display: grid; gap: 2px 32px; padding: 12px 0; border-bottom: 1px solid var(--h-line); }
-.pg-picks-list dt { font-size: var(--h-t4); line-height: 1.5; color: var(--h-muted); }
-.pg-picks-list dd { margin: 0; font: 650 var(--h-t4)/1.5 var(--h-sans); color: var(--h-ink); }
+/* Steht im Seitenkopf rechts (Slot „media"), am Handy unter der Lede. */
+.pg-picks { padding: 20px 20px 8px; border: 1px solid var(--h-line); border-radius: var(--h-r-lg); background: var(--h-card); }
+.pg-picks .pg-h2 { margin: 0 0 8px; }
+@media (min-width: 1024px) {
+  .pg-head--media > .h-container:has(> .pg-picks) { align-items: start; }
+  .pg-picks { padding: 24px 28px 10px; }
+}
+.pg-picks-list { margin: 0; }
+.pg-picks-list > div { display: grid; gap: 2px 24px; padding: 11px 0; }
+.pg-picks-list > div + div { border-top: 1px solid var(--h-line); }
+.pg-picks-list dt { font-size: var(--h-t3); line-height: 1.5; color: var(--h-muted); }
+.pg-picks-list dd { margin: 0; font: 650 var(--h-t3)/1.5 var(--h-sans); color: var(--h-ink); }
 @media (min-width: 640px) {
   .pg-picks-list > div { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: baseline; }
 }

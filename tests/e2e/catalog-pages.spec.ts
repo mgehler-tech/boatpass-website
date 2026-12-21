@@ -24,7 +24,7 @@ test.describe('Themenseiten', () => {
           const res = await request.get(topicUrl(catalog, topic, lang));
           expect(res.status(), topicUrl(catalog, topic, lang)).toBe(200);
           const html = await res.text();
-          expect(html.match(/<article class="cq"/g)?.length, topicUrl(catalog, topic, lang)).toBe(topic.numbers.length);
+          expect(html.match(/<article class="cq[ "]/g)?.length, topicUrl(catalog, topic, lang)).toBe(topic.numbers.length);
         }
       }
     }
@@ -162,7 +162,7 @@ test.describe('Fragebogen', () => {
   test('DE Binnen: amtlicher Bogen 1 mit allen richtigen Antworten ist bestanden', async ({ page }) => {
     await expectMigrated(page, practiceUrl('binnen', 'de'), { h1: /SBF Binnen Fragebogen/, facts: 5, cta: false });
     await page.setViewportSize({ width: 1280, height: 900 });
-    await page.locator('[data-pt-setup] select').selectOption('1');
+    await page.locator('[data-pt-setup] input[value=\"1\"]').check();
     await page.locator('[data-pt-setup] button[type="submit"]').click();
     const qs = page.locator('fieldset.pt-q');
     await expect(qs).toHaveCount(30);
@@ -182,7 +182,7 @@ test.describe('Fragebogen', () => {
 
   test('DE Binnen: mit Ergänzungsbogen Segeln 37 Fragen, falsche Antworten verlinken die Frage', async ({ page }) => {
     await page.goto(practiceUrl('binnen', 'de'));
-    await page.locator('[data-pt-setup] select').selectOption('3');
+    await page.locator('[data-pt-setup] input[value=\"3\"]').check();
     await page.locator('[data-pt-setup] input[name="segel"]').check();
     await page.locator('[data-pt-setup] button[type="submit"]').click();
     await expect(page.locator('fieldset.pt-q')).toHaveCount(37);
@@ -205,7 +205,7 @@ test.describe('Fragebogen', () => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.setViewportSize({ width: 375, height: 812 });
     await page.goto(practiceUrl('binnen', 'de'));
-    await page.locator('[data-pt-setup] select').selectOption('1');
+    await page.locator('[data-pt-setup] input[value=\"1\"]').check();
     await page.locator('[data-pt-setup] button[type="submit"]').click();
     const qs = page.locator('fieldset.pt-q');
     await expect(qs).toHaveCount(30);

@@ -199,7 +199,7 @@ test.describe('Fahrschulen', () => {
     await expect(facts).toContainText(`${berlin.schools.length}`);
     await expect(page.locator('.pg-aside .pg-aside-price')).toContainText(/ab/);
     await expect(page.locator('.pg-school')).toHaveCount(berlin.schools.length);
-    await expect(page.locator('.pg-school .pg-pill')).toHaveCount(berlin.schools.reduce((n, s) => n + s.licenses.length, 0));
+    await expect(page.locator('.pg-school-tags li')).toHaveCount(berlin.schools.reduce((n, s) => n + s.licenses.length, 0));
     await expect(page.locator('a.pg-banner[href*="google"]')).toHaveCount(1);
     // Fahrschulen zuerst, der Kopf führt hin (Audit 2, U10). Danach „Gewässer“ mit Schein-Link
     // (ohne die doppelten Info-Karten), zwei Kennzahlen zur Prüfung, drei Lernzeilen.

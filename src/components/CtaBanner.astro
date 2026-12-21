@@ -1,6 +1,11 @@
 ---
+// Abschluss der Unterseiten. Am Desktop kann man die App nicht installieren:
+// Dort steht rechts der QR-Code zur Geräteweiche, wie im Abschluss der
+// Startseite. Am Handy und Tablet bleibt der eine Knopf.
+import AppQr from './AppQr.astro';
+import StoreCta from './home/StoreCta.astro';
 import { useTranslations } from '../i18n/index';
-import { PLAY_STORE_URL } from '../data/stores';
+import { smartAppPath } from '../data/stores';
 
 interface Props {
   lang: 'de' | 'en';
@@ -8,9 +13,7 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = useTranslations(lang);
-// Generischer CTA: die Geräteweiche im BaseLayout führt iPhone/iPad in den App Store
-// und Desktop auf die Auswahlseite /app/.
-const playStoreUrl = PLAY_STORE_URL;
+const de = lang === 'de';
 ---
 
 <!-- h-container statt max-w-6xl/px-6: Der Banner steht damit auf denselben
@@ -20,11 +23,15 @@ const playStoreUrl = PLAY_STORE_URL;
     <div class="cta-banner-text">
       <h2 class="cta-banner-title" id="cta-banner-title">{t.ctaBanner.title}</h2>
       <p class="cta-banner-subtitle">{t.ctaBanner.subtitle}</p>
+      <div class="cta-banner-action">
+        <StoreCta lang={lang} position="bottom-banner" id="cta-banner" label={t.ctaBanner.cta} />
+        <p class="cta-banner-platforms">{de ? 'iPhone, iPad und Android' : 'iPhone, iPad and Android'}</p>
+      </div>
     </div>
-    <div class="cta-banner-action">
-      <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="bottom-banner" id="cta-banner-play" class="h-btn h-btn--plain">{t.ctaBanner.cta}</a>
-      <p class="cta-banner-platforms">{lang === 'de' ? 'iPhone, iPad und Android' : 'iPhone, iPad and Android'}</p>
-    </div>
+    <a class="cta-banner-qr" href={smartAppPath(lang)} data-cta-position="bottom-banner-qr">
+      <span>{de ? 'Scannen und auf dem Handy weiterlernen' : 'Scan and carry on learning on your phone'}</span>
+      <AppQr lang={lang} class="cta-banner-code" />
+    </a>
   </div>
 </section>
 
@@ -41,7 +48,7 @@ const playStoreUrl = PLAY_STORE_URL;
     background: var(--h-deep);
     color: var(--h-on-deep);
     border-radius: var(--h-r-lg);
-    padding: 48px 56px;
+    padding: 40px 40px 40px 56px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -81,20 +88,30 @@ const playStoreUrl = PLAY_STORE_URL;
     line-height: 1.55;
   }
 
-  .cta-banner-action {
-    flex-shrink: 0;
-  }
+  .cta-banner-action { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 24px; }
 
   /* Weißer Fokusring wie auf .h-deep der Startseite: Blau verschwände auf der dunklen Fläche. */
-  .cta-banner-action .h-btn:focus-visible { outline-color: #fff; }
+  .cta-banner-action :global(.h-btn:focus-visible) { outline-color: #fff; }
 
-  .cta-banner-platforms {
-    margin-top: 10px;
-    font-size: var(--h-t1);
-    font-weight: 600;
-    color: var(--h-on-deep-muted);
-    text-align: center;
+  .cta-banner-platforms { margin: 0; font-size: var(--h-t2); font-weight: 500; color: var(--h-on-deep-muted); }
+
+  .cta-banner-qr { display: none; }
+  @media (min-width: 900px) {
+    :global(html[data-platform='desktop']) .cta-banner-qr {
+      display: flex;
+      flex: none;
+      align-items: center;
+      gap: 24px;
+      font: 600 var(--h-t4)/1.45 var(--h-sans);
+      color: var(--h-on-deep);
+      text-decoration: none;
+    }
+    .cta-banner-qr > span:first-child { max-width: 17ch; text-align: right; }
+    .cta-banner-qr:hover > span:first-child { text-decoration: underline; text-underline-offset: 4px; }
+    .cta-banner-qr:focus-visible { outline: 3px solid #fff; outline-offset: 6px; border-radius: var(--h-r-sm); }
   }
+  .cta-banner-qr :global(.cta-banner-code) { display: block; width: 152px; height: 152px; padding: 14px; border-radius: var(--h-r); background: #fff; line-height: 0; }
+  .cta-banner-qr :global(.cta-banner-code svg) { display: block; width: 100%; height: 100%; }
 
   @media (max-width: 768px) {
     .cta-banner-card {
@@ -109,9 +126,7 @@ const playStoreUrl = PLAY_STORE_URL;
     .cta-banner-subtitle {
       font-size: var(--h-t3);
     }
-    .cta-banner-action {
-      width: 100%;
-    }
-    .cta-banner-action .h-btn { width: 100%; }
+    .cta-banner-action { flex-direction: column; align-items: stretch; }
+    .cta-banner-action :global(.h-btn) { justify-content: center; width: 100%; }
   }
 </style>

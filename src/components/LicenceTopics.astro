@@ -4,6 +4,7 @@
 // U11). Vorher standen hier die Kategorien der App als Zeilen ohne Ziel.
 import '../styles/catalog.css';
 import Icon from './Icon.astro';
+import TopicThumb from './catalog/TopicThumb.astro';
 import PageLink from './page/PageLink.astro';
 import { TOPICS, CATALOGS, topicUrl, practiceUrl, type Lang } from '../data/catalog';
 
@@ -15,10 +16,10 @@ const count = (n: number) => (de ? `${n} Fragen` : `${n} questions`);
 const basis = TOPICS.basis.reduce((n, t) => n + t.numbers.length, 0);
 const total = basis + topics.reduce((n, t) => n + t.numbers.length, 0);
 const rows = [
-  { href: CATALOGS.basis.hub[lang], title: de ? 'Basisfragen' : 'Basic questions', pill: count(basis) },
-  ...topics.map((t) => ({ href: topicUrl(catalog, t, lang), title: t.title[lang], pill: count(t.numbers.length) })),
+  { thumb: 'basis', href: CATALOGS.basis.hub[lang], title: de ? 'Basisfragen' : 'Basic questions', pill: count(basis) },
+  ...topics.map((t) => ({ thumb: t.slug.de, href: topicUrl(catalog, t, lang), title: t.title[lang], pill: count(t.numbers.length) })),
   ...(catalog === 'see'
-    ? [{ href: de ? '/sbf-see-navigationsaufgaben/' : '/en/sbf-coastal-navigation-tasks/', title: de ? 'Navigationsaufgaben' : 'Navigation tasks', pill: de ? '15 Aufgaben' : '15 tasks' }]
+    ? [{ thumb: 'navigationsaufgaben', href: de ? '/sbf-see-navigationsaufgaben/' : '/en/sbf-coastal-navigation-tasks/', title: de ? 'Navigationsaufgaben' : 'Navigation tasks', pill: de ? '15 Aufgaben' : '15 tasks' }]
     : []),
 ];
 const name = CATALOGS[catalog].name[lang];
@@ -35,6 +36,7 @@ const source = `https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine
   <div class="pg-rows lt-rows">
     {rows.map((r) => (
       <a class="pg-row cq-hub-row" href={r.href}>
+        <TopicThumb topic={r.thumb} />
         <div class="pg-row-body"><p class="pg-row-title">{r.title}</p></div>
         <span class="pg-pill">{r.pill}</span>
         <Icon name="chevronRight" size={16} strokeWidth={2.25} />

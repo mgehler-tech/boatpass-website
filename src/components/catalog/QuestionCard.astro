@@ -3,6 +3,7 @@
 // in amtlicher Reihenfolge (a ist richtig und markiert) und der Anriss der
 // BoatPass-Erklärung. Auf die App weist nur die Karte alle paar Fragen hin
 // (AppTeaser), nicht mehr jede einzelne Frage (Audit 2, U13).
+// Eine einzelne Abbildung steht ab 760 px neben den Antworten: Sie ist die Frage.
 // Im Selbsttest (QuestionList) mischt ein Skript die Reihenfolge und verdeckt
 // Markierung und Erklärung bis zur Antwort.
 import { FIGURE_ALT } from '../../data/figure-alts';
@@ -16,24 +17,16 @@ interface Props {
   q: CatalogQuestion;
 }
 
-const { lang, catalog, q } = Astro.props;
+const { lang, q } = Astro.props;
 const de = lang === 'de';
 const images = import.meta.glob<{ default: ImageMetadata }>('/src/assets/catalog/**/*.webp', { eager: true });
 const keys = ['A', 'B', 'C', 'D'];
 const anchor = questionAnchor(q.n, lang);
-const sectionLabel: Record<string, { de: string; en: string }> = {
-  basis: { de: 'Basisfrage', en: 'Basic question' },
-  binnen: { de: 'Spezifische Frage Binnen', en: 'Specific question Inland' },
-  segeln: { de: 'Spezifische Frage Segeln', en: 'Specific question Sailing' },
-  see: { de: 'Spezifische Frage See', en: 'Specific question Coastal' },
-};
-const section = sectionLabel[catalog === 'basis' ? 'basis' : q.section];
 ---
 
-<article class="cq" id={anchor} data-q>
+<article class:list={['cq', { 'cq--fig': q.img.length === 1 }]} id={anchor} data-q>
   <p class="cq-num">
     <a href={`#${anchor}`}>{de ? 'Frage' : 'Question'} {q.n}</a>
-    {section && <span class="cq-section">· {section[lang]}</span>}
   </p>
   <h3 class="cq-q">{q.q[lang]}</h3>
   {q.img.length > 0 && (

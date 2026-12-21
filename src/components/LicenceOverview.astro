@@ -75,12 +75,14 @@ const radio = [
   .lo-card:hover { border-color: var(--h-line-2); }
   .lo-card:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; }
   .lo-photo { display: block; height: 170px; overflow: hidden; }
-  .lo-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 38%; transition: transform 0.6s var(--h-ease); }
-  .lo-card:hover .lo-photo img { transform: scale(1.02); }
+  /* Foto und Pfeil kommen aus Kindkomponenten (ThemePicture, Icon): Ohne :global
+     greift die Regel dort nicht, und die Karten zeigten nur Himmel. */
+  .lo-photo :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: 50% 38%; transition: transform 0.6s var(--h-ease); }
+  .lo-card:hover .lo-photo :global(img) { transform: scale(1.02); }
   .lo-body { display: block; padding: 18px 20px 20px; }
   .lo-name { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-family: var(--h-display); word-spacing: var(--h-ws); font-stretch: 84%; font-weight: 720; font-size: var(--h-t7); line-height: 1.1; color: var(--h-ink); }
-  .lo-go { flex: none; color: var(--h-blue-ink); transition: transform 0.35s var(--h-ease); }
-  .lo-card:hover .lo-go { transform: translateX(4px); }
+  .lo-card :global(.lo-go) { flex: none; color: var(--h-blue-ink); transition: transform 0.35s var(--h-ease); }
+  .lo-card:hover :global(.lo-go) { transform: translateX(4px); }
   .lo-text { display: block; margin-top: 8px; font-size: var(--h-t4); line-height: 1.5; color: var(--h-text); }
   .lo-meta { display: block; margin-top: 12px; font-size: var(--h-t3); color: var(--h-muted); }
   .lo-links { display: flex; flex-wrap: wrap; gap: 4px 32px; }
@@ -91,5 +93,5 @@ const radio = [
     .lo-body { padding: 22px 26px 26px; }
     .lo-text { font-size: var(--h-t5); }
   }
-  @media (prefers-reduced-motion: reduce) { .lo-photo img, .lo-go { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .lo-photo :global(img), .lo-card :global(.lo-go) { transition: none; } }
 </style>
