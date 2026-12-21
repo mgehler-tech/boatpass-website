@@ -101,6 +101,15 @@ test.describe('Spaltenordnung', () => {
     expect(s2.y + s2.height).toBeLessThanOrEqual(m2.y);
   });
 
+  test('ohne JavaScript bleibt am Handy keine leere Spalte vor dem Text', async ({ browser, baseURL }) => {
+    const ctx = await browser.newContext({ baseURL, javaScriptEnabled: false, viewport: { width: 375, height: 812 } });
+    const page = await ctx.newPage();
+    await page.route(/plausible\.io/, r => r.abort());
+    await page.goto('/sbf-binnen/');
+    await expect(page.locator('.pg-aside')).toHaveCSS('display', 'none');
+    await ctx.close();
+  });
+
   test('Abschnittsnavigation: Sprung markiert den Abschnitt, am Seitenende den letzten', async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.emulateMedia({ reducedMotion: 'reduce' });

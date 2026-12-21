@@ -530,7 +530,10 @@ fieldset.pt-q .cq-num { display: block; }
 .pt-resume-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-top: 12px; }
 .pt-dialog-box[hidden] { display: none; }
 .pt-map--result { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
-.pt-map--result button { display: flex; align-items: center; justify-content: center; gap: 4px; }
+.pt-map--result button { display: flex; align-items: center; justify-content: center; gap: 4px; padding: 0; white-space: nowrap; }
+/* Bei 320 px passen in sechs Spalten Zahl und Zeichen nicht nebeneinander,
+   „10“ brach in zwei Zeilen. */
+@media (max-width: 359.98px) { .pt-map--result { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 .pt-map--result .is-right { border-color: var(--h-stbd); color: var(--h-stbd-ink); background: var(--h-stbd-wash); }
 .pt-map--result .is-wrong { border-color: var(--h-port); color: var(--h-port-ink); background: var(--h-port-wash); }
 .pt-weak { margin: 0 0 18px; }

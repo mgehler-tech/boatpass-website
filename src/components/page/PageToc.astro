@@ -53,9 +53,11 @@ const { lang } = Astro.props;
     /* „Inhalt“ steht vor der Faktenkarte, auch wenn er im Quelltext danach kommt. */
     .pg-aside:has(> .pg-toc-m) { display: flex; flex-direction: column; gap: 16px; }
     .pg-aside > .pg-toc-m { order: -1; }
-    /* Ohne Liste (kein JavaScript, unter vier Abschnitten) bliebe eine leere Rasterzeile. */
-    .pg-aside:has(> .pg-toc:first-child + .pg-toc-m[hidden]:last-child) { display: none; }
-    .pg-layout--read:has(> .pg-aside > .pg-toc:first-child + .pg-toc-m[hidden]:last-child) { grid-template-areas: 'main'; }
+    /* Ohne Liste (kein JavaScript, unter vier Abschnitten) bliebe eine leere
+       Rasterzeile. Astro schreibt das Skript unten mit in die Spalte, darum
+       zählt es hier nicht als Inhalt. */
+    .pg-aside:has(> .pg-toc-m[hidden]):not(:has(> :not(.pg-toc, .pg-toc-m, script))) { display: none; }
+    .pg-layout--read:has(> .pg-aside > .pg-toc-m[hidden]):not(:has(> .pg-aside > :not(.pg-toc, .pg-toc-m, script))) { grid-template-areas: 'main'; }
   }
 </style>
 

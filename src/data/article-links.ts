@@ -14,7 +14,9 @@ const LINKS: Record<Key, Record<Lang, { href: string; label: string }>> = {
 
 const RADIO = /(^|-)(funk|funkschein|seefunk|sprechfunk|funkzeugnis|ubi|src|lrc|radio|vhf)/;
 const BOTH = /(^|-)(binnen-vs-see|inland-vs-coastal)/;
-const INLAND = /(^|-)(binnen|inland|schleuse|lock|bruecken|bridge|bodensee|constance|schleppverband|towing|fahrwasser|fairway)/;
+// Fahrwasser und Schleppverbände fehlen hier mit Absicht: Sie gelten binnen
+// wie auf See, also greift die Vorgabe mit beiden Scheinen.
+const INLAND = /(^|-)(binnen|inland|schleuse|lock|bruecken|bridge|bodensee|constance)/;
 const SEA = /(^|-)(see($|-)|seekarte|seewetter|seenot|seezeichen|coastal|sea($|-)|ostsee|nordsee|north-sea|baltic|nautical-chart|gezeiten|tides|kursumrechnung|course-conversion|peilung|bearing|kompass|compass|kvr|kollisionsverhuetung|colregs|sks|sportkuesten|verkehrstrennung|traffic-separation|notsignale|distress|betonnung|buoyage|stroemung|currents|marine-weather)/;
 
 export function articleLinks(id: string, lang: Lang) {
