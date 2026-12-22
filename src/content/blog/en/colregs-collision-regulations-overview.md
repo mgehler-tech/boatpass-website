@@ -24,7 +24,7 @@ howTo:
   steps:
     - name: "Start with the basic duties"
       text: "Lookout, safe speed, and good seamanship are the foundation for everything else."
-    - name: "Practice the give-way rules on situations"
+    - name: "Practise the give-way rules on situations"
       text: "Sketch encounters or use exam images and decide each time who gives way."
     - name: "Learn lights and shapes in groups"
       text: "First the basic lights, then the special cases with memory aids."
@@ -102,7 +102,7 @@ In fog or heavy rain, when vessels **cannot see** each other, the give-way rules
 At first glance the COLREGs seem dry, but they are easy to structure:
 
 1. **Start with the basic duties:** lookout, safe speed, and good seamanship are the foundation for everything else.
-2. **Practice the give-way rules on situations:** sketch encounters or use exam images and decide each time who gives way. The [SBF Coastal exam questions on right of way and traffic separation](/en/sbf-coastal-exam-questions/right-of-way-traffic-separation/) are ideal for this.
+2. **Practise the give-way rules on situations:** sketch encounters or use exam images and decide each time who gives way. The [SBF Coastal exam questions on right of way and traffic separation](/en/sbf-coastal-exam-questions/right-of-way-traffic-separation/) are ideal for this.
 3. **Learn lights and shapes in groups:** first the basic lights, then the special cases with memory aids. Then test yourself with the [SBF Coastal questions on lights and shapes](/en/sbf-coastal-exam-questions/lights-and-shapes/).
 4. **Count sound signals out loud:** short and long blasts stick better when you hear them.
 

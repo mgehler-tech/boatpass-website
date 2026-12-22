@@ -64,7 +64,7 @@ The hardest topic areas in the [SBF Coastal](/en/sbf-coastal/):
 
 The hardest SBF Inland question concerns trim errors on a dinghy on close-hauled courses – with an error rate of around 48%. Almost every second candidate answers it incorrectly.
 
-**Why?** The [sailing questions](/en/sbf-inland-exam-questions/sailing/) (47 questions in the catalogue) are generally the hardest in the [SBF Inland](/en/sbf-inland/). Anyone who takes the SBF Inland under engine only doesn't have to answer the sailing questions. But anyone who adds the sailing scope should practice this topic block especially intensively.
+**Why?** The [sailing questions](/en/sbf-inland-exam-questions/sailing/) (47 questions in the catalogue) are generally the hardest in the [SBF Inland](/en/sbf-inland/). Anyone who takes the SBF Inland under engine only doesn't have to answer the sailing questions. But anyone who adds the sailing scope should practise this topic block especially intensively.
 
 ### The typical problem areas in the SBF Inland
 

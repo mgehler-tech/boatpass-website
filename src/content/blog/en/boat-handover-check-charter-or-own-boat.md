@@ -142,7 +142,7 @@ So you forget nothing, here is the flow in short:
 
 ## Conclusion
 
-A handover check costs a little time but saves stress, money and, in an emergency, safety. If you check papers, equipment and technology systematically, use the briefing actively and take the handover protocol seriously, you start your first trip more relaxed. That holds for a charter boat as much as for your own. The check does not replace a professional survey or a question to the charter company, but it is a solid foundation. If you are still preparing for the exam, you can practice the [SBF Inland exam questions](/en/sbf-inland-exam-questions/) and [SBF Coastal exam questions](/en/sbf-coastal-exam-questions/) with the BoatPass app in exam mode, using the official ELWIS question catalogue, so that at your first handover you have not only the boat but also the rules firmly under control.
+A handover check costs a little time but saves stress, money and, in an emergency, safety. If you check papers, equipment and technology systematically, use the briefing actively and take the handover protocol seriously, you start your first trip more relaxed. That holds for a charter boat as much as for your own. The check does not replace a professional survey or a question to the charter company, but it is a solid foundation. If you are still preparing for the exam, you can practise the [SBF Inland exam questions](/en/sbf-inland-exam-questions/) and [SBF Coastal exam questions](/en/sbf-coastal-exam-questions/) with the BoatPass app in exam mode, using the official ELWIS question catalogue, so that at your first handover you have not only the boat but also the rules firmly under control.
 
 ## Sources
 

@@ -83,7 +83,7 @@ Taken together, these consequences show how something that looks minor at first 
 
 ## How This Comes Up in the Exam
 
-In the theory portion of both the SBF Binnen and SBF See exams, a skipper's basic legal duties are regularly tested, including right-of-way rules, equipment requirements, and conduct after an accident. The [official ELWIS question catalogue](/en/sbf-coastal-exam-questions/) tests less about specific fine amounts and more about understanding which duties exist and why. With the **BoatPass app**, you can practice exactly these questions in exam mode and get immediate feedback on where gaps remain, before it counts in the real [SBF exam](/en/sbf-exam/). The basic duties on sea waterways are collected in the [SBF Coastal exam questions on law and basic rules](/en/sbf-coastal-exam-questions/law-and-basic-rules/).
+In the theory portion of both the SBF Binnen and SBF See exams, a skipper's basic legal duties are regularly tested, including right-of-way rules, equipment requirements, and conduct after an accident. The [official ELWIS question catalogue](/en/sbf-coastal-exam-questions/) tests less about specific fine amounts and more about understanding which duties exist and why. With the **BoatPass app**, you can practise exactly these questions in exam mode and get immediate feedback on where gaps remain, before it counts in the real [SBF exam](/en/sbf-exam/). The basic duties on sea waterways are collected in the [SBF Coastal exam questions on law and basic rules](/en/sbf-coastal-exam-questions/law-and-basic-rules/).
 
 ## Conclusion
 

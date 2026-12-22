@@ -99,7 +99,7 @@ There is no single, legally mandated minimum equipment list for pyrotechnic sign
 
 The FKN itself is a separate exam and not part of the theoretical question catalogue for the recreational boating licence. Distress signals are, however, a fixed part of the SBF exam syllabus: you need to know which signal stands for what, and what the colour and type of a signal mean. We've covered these distress-signal basics, independent of FKN categorization, in detail in the article [Distress Signals at Sea](/en/blog/distress-signals-at-sea/). For the SBF Coastal, the matching questions with answers and explanations are in the [exam questions on seamanship, safety and distress signals](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/), and for the SBF Inland in the [exam questions on sound and distress signals](/en/sbf-inland-exam-questions/sound-and-distress-signals/).
 
-You can practice the relevant exam questions on onboard safety and distress signals with the official ELWIS question catalogue in the BoatPass app, split by [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/). That gives you solid SBF theory preparation, even though the FKN comes as a separate step.
+You can practise the relevant exam questions on onboard safety and distress signals with the official ELWIS question catalogue in the BoatPass app, split by [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/). That gives you solid SBF theory preparation, even though the FKN comes as a separate step.
 
 ## Common misconceptions about the FKN
 

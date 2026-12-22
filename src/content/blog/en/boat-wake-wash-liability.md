@@ -48,7 +48,7 @@ The rule names situations calling for particular care, among them:
 
 Section 6.20 no. 2 contains one restriction: towards **small craft**, the explicit duty to reduce speed near moored, loading or stationary vessels does not apply. The general duty of care (section 1.04) and the ban on causing damage through wake do apply to them as well.
 
-In short: where damage is possible, you have to **come off the throttle early enough** that your wave is already small by the time it reaches the obstacle. Braking too late does not help, because the wave you have already created keeps running. You can practice where exactly to reduce speed with the [SBF Inland exam questions on right of way and meeting](/en/sbf-inland-exam-questions/right-of-way-and-meeting/).
+In short: where damage is possible, you have to **come off the throttle early enough** that your wave is already small by the time it reaches the obstacle. Braking too late does not help, because the wave you have already created keeps running. You can practise where exactly to reduce speed with the [SBF Inland exam questions on right of way and meeting](/en/sbf-inland-exam-questions/right-of-way-and-meeting/).
 
 ## Suction: The Underestimated Hazard
 

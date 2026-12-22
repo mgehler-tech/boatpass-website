@@ -110,7 +110,7 @@ Even with a limitation, a lot can be arranged safely. A few ideas that need no s
 
 ## Exam and preparation
 
-The theory part of the exam consists of questions from the official ELWIS catalogue, which you can study calmly and at your own pace. That is an advantage especially if you are managing a limitation: you choose your study times and repeat as often as you need. Everything about the exam procedure is on the [exam procedure page](/en/sbf-exam/). With the **BoatPass app** you practice the official questions in exam mode, at home or on the go, in small sessions and with direct feedback on where you stand.
+The theory part of the exam consists of questions from the official ELWIS catalogue, which you can study calmly and at your own pace. That is an advantage especially if you are managing a limitation: you choose your study times and repeat as often as you need. Everything about the exam procedure is on the [exam procedure page](/en/sbf-exam/). With the **BoatPass app** you practise the official questions in exam mode, at home or on the go, in small sessions and with direct feedback on where you stand.
 
 ## Conclusion
 

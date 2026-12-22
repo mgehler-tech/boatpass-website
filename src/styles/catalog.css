@@ -78,6 +78,8 @@
 .cq-tbox summary:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; border-radius: var(--h-r); }
 .cq-tbox-v { flex: 1; min-width: 0; font-weight: 650; color: var(--h-ink); }
 .cq-tbox-n { flex: none; font-size: var(--h-t2); }
+/* 320 px: „Thema“ nur noch vorlesen, sonst bricht der Name in fünf Zeilen. */
+@media (max-width: 359.98px) { .cq-tbox-k { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } }
 .cq-tbox nav { padding: 0 18px 12px; }
 .cq-tbox .cq-topics--list a { min-height: 44px; }
 @media (max-width: 1023.98px) {

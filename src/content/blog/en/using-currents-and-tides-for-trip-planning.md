@@ -100,7 +100,7 @@ Making these steps a habit noticeably increases your safety and peace of mind, e
 
 ## How this comes up in the exam
 
-The theory part of the [SBF See](/en/sbf-coastal/) (the coastal licence) covers the basic concepts around [tides, current, and their effect on navigation](/en/sbf-coastal-exam-questions/charts-navigation-tides/). Tides and current do not appear in the [navigation task](/en/blog/sbf-coastal-navigation-tasks-explained/), however. While practical trip planning goes beyond the pure exam syllabus, a solid grasp of how these factors interact helps you answer the related questions in the official ELWIS question catalogue with confidence. In the BoatPass app you can practice the questions on tides and current specifically and immediately see where any gaps in your knowledge remain.
+The theory part of the [SBF See](/en/sbf-coastal/) (the coastal licence) covers the basic concepts around [tides, current, and their effect on navigation](/en/sbf-coastal-exam-questions/charts-navigation-tides/). Tides and current do not appear in the [navigation task](/en/blog/sbf-coastal-navigation-tasks-explained/), however. While practical trip planning goes beyond the pure exam syllabus, a solid grasp of how these factors interact helps you answer the related questions in the official ELWIS question catalogue with confidence. In the BoatPass app you can practise the questions on tides and current specifically and immediately see where any gaps in your knowledge remain.
 
 ## Conclusion
 

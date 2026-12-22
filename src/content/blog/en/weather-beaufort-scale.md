@@ -100,7 +100,7 @@ Afterwards, test yourself with the [SBF Coastal weather exam questions](/en/sbf-
 
 ## Conclusion
 
-Weather seems vast but reduces to a few core points: the Beaufort scale with its effects and warning thresholds, the difference between high and low, the baric wind law, and the thermal land/sea breezes. Understand these building blocks and you'll answer the exam questions confidently. In the BoatPass app you can practice the weather questions specifically with the official ELWIS question catalogue – including the typical Beaufort tables.
+Weather seems vast but reduces to a few core points: the Beaufort scale with its effects and warning thresholds, the difference between high and low, the baric wind law, and the thermal land/sea breezes. Understand these building blocks and you'll answer the exam questions confidently. In the BoatPass app you can practise the weather questions specifically with the official ELWIS question catalogue – including the typical Beaufort tables.
 
 ## Sources
 

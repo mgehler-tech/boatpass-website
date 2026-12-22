@@ -55,7 +55,7 @@ On inland waterways you regularly encounter **convoys**, meaning several craft t
 
 For you as an observer, the key difference is how the formation appears at night: a rigidly coupled pushed convoy is treated under the collision regulations as **a single vessel** and therefore shows only one set of navigation lights. A towed convoy, on the other hand, consists of two separately recognisable units, the towing vessel and the vessel being towed, each showing its own lights. The article on [navigation lights](/en/blog/navigation-lights-explained/) explains those light combinations in detail.
 
-On large inland waterways such as the Rhine, you regularly meet pushed convoys made up of several barges, which makes them noticeably longer and wider than a single cargo ship. For you as a recreational skipper, that means giving these convoys plenty of room and assuming they have very little room to manoeuvre, and as a small craft on inland waterways you always have to leave them the room they need anyway. You can practice how pushed convoys and other vessels are marked on inland waters with the [SBF Inland questions on lights and day signals](/en/sbf-inland-exam-questions/lights-and-day-signals/).
+On large inland waterways such as the Rhine, you regularly meet pushed convoys made up of several barges, which makes them noticeably longer and wider than a single cargo ship. For you as a recreational skipper, that means giving these convoys plenty of room and assuming they have very little room to manoeuvre, and as a small craft on inland waterways you always have to leave them the room they need anyway. You can practise how pushed convoys and other vessels are marked on inland waters with the [SBF Inland questions on lights and day signals](/en/sbf-inland-exam-questions/lights-and-day-signals/).
 
 ### Towed convoys on inland waterways: yellow cylinder and yellow ball
 
@@ -147,7 +147,7 @@ With this approach you can reliably work through most [SBF Coastal exam question
 
 ## Conclusion
 
-Day shapes translate the most important night-time light combinations into four simple daytime forms: ball, cone, cylinder, and diamond. Pushed and towed convoys, fishing vessels, vessels not under command or restricted in their ability to manoeuvre, and vessels constrained by draught, at anchor, or aground can all be identified unambiguously once you have internalized the basic shapes and their typical combinations. The BoatPass app lets you practice exactly these day-shape questions using the official ELWIS question catalogue, until you can identify every combination correctly on the first try.
+Day shapes translate the most important night-time light combinations into four simple daytime forms: ball, cone, cylinder, and diamond. Pushed and towed convoys, fishing vessels, vessels not under command or restricted in their ability to manoeuvre, and vessels constrained by draught, at anchor, or aground can all be identified unambiguously once you have internalized the basic shapes and their typical combinations. The BoatPass app lets you practise exactly these day-shape questions using the official ELWIS question catalogue, until you can identify every combination correctly on the first try.
 
 ## Sources
 

@@ -108,7 +108,7 @@ As soon as you notice a constant bearing, it is time to act, not to wait:
 
 ## Conclusion
 
-A constant bearing combined with a decreasing distance is one of the most reliable warning signs of a risk of collision on the water, with no electronics required. Anyone who takes bearings regularly, whether using a fixed reference point on their own boat or a handbearing compass, spots critical situations early and can react in time and unambiguously. CPA and TCPA are simply the technical, radar-based version of the same basic principle. In the BoatPass app you can practice the questions on collision avoidance and right-of-way rules with the official ELWIS question catalogue.
+A constant bearing combined with a decreasing distance is one of the most reliable warning signs of a risk of collision on the water, with no electronics required. Anyone who takes bearings regularly, whether using a fixed reference point on their own boat or a handbearing compass, spots critical situations early and can react in time and unambiguously. CPA and TCPA are simply the technical, radar-based version of the same basic principle. In the BoatPass app you can practise the questions on collision avoidance and right-of-way rules with the official ELWIS question catalogue.
 
 ## Sources
 

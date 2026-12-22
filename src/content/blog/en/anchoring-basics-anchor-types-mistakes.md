@@ -87,7 +87,7 @@ Retrieving the anchor also follows a clear sequence:
 
 ## Anchor light: showing up at night
 
-A boat at anchor must be visible at night. For that it shows a **white all-round light**, the anchor light, instead of its usual running lights. Exactly how lights work at anchor and underway, and how to recognise other vessel types at night, is covered in detail in the article [Navigation Lights Explained](/en/blog/navigation-lights-explained/). You can practice the light patterns for vessels at anchor and other craft at sea with the [SBF Coastal exam questions on lights and shapes](/en/sbf-coastal-exam-questions/lights-and-shapes/).
+A boat at anchor must be visible at night. For that it shows a **white all-round light**, the anchor light, instead of its usual running lights. Exactly how lights work at anchor and underway, and how to recognise other vessel types at night, is covered in detail in the article [Navigation Lights Explained](/en/blog/navigation-lights-explained/). You can practise the light patterns for vessels at anchor and other craft at sea with the [SBF Coastal exam questions on lights and shapes](/en/sbf-coastal-exam-questions/lights-and-shapes/).
 
 ## Anchorage etiquette: consideration for others
 

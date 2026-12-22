@@ -65,7 +65,7 @@ Anyone who notices a distress signal is **obliged to render assistance**, as far
 
 ## Learning distress signals properly
 
-The theory exam is mainly about **recognising the signals and matching them to their meaning** – which colour stands for what, and which signal you may give yourself. You can practice exactly these questions in the BoatPass app, separated by [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/). With answers and explanations, you'll also find them among the [SBF Inland exam questions on sound and distress signals](/en/sbf-inland-exam-questions/sound-and-distress-signals/) and the [SBF Coastal questions on distress signals and seamanship](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/).
+The theory exam is mainly about **recognising the signals and matching them to their meaning** – which colour stands for what, and which signal you may give yourself. You can practise exactly these questions in the BoatPass app, separated by [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/). With answers and explanations, you'll also find them among the [SBF Inland exam questions on sound and distress signals](/en/sbf-inland-exam-questions/sound-and-distress-signals/) and the [SBF Coastal questions on distress signals and seamanship](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/).
 
 The acoustic counterparts in normal operation – who gives which sound and when – are summarised in our article on [sound signals for the boating licence](/en/blog/sound-signals-sbf-explained/). And how to perform a man-overboard manoeuvre in an emergency is covered in our [MOB guide](/en/blog/man-overboard-maneuver/).
 

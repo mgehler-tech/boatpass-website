@@ -24,7 +24,7 @@ howTo:
   steps:
     - name: "Understand the exam structure"
       text: "The theory exam is split into base questions and specific questions that must each be passed separately – study both blocks evenly."
-    - name: "Practice under real exam conditions"
+    - name: "Practise under real exam conditions"
       text: "Complete at least 3–5 full mock exams, timed and without looking anything up."
     - name: "Train your weak spots"
       text: "Focus on the questions you repeatedly get wrong instead of reviewing topics you already know."
@@ -47,7 +47,7 @@ This means: Even if your total score looks fine, you can fail if one block falls
 
 **What this means for your study plan:** Ensure you're solid in both [base questions](/en/sbf-basic-questions/) (general nautical fundamentals) and inland-specific questions (navigation rules, light signals, waterway signs). Track both separately when doing practice runs.
 
-## Tip 2: Practice under real exam conditions
+## Tip 2: Practise under real exam conditions
 
 Most candidates study individual questions – but never practice answering **30 questions in 45 minutes** without immediate feedback. That's exactly what the real exam feels like.
 

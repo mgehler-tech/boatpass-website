@@ -56,4 +56,12 @@ const source = `https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine
 <style>
   .lt-links { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-top: 16px; }
   .lt-rows :global(.pg-row) { align-items: center; padding-block: 12px; }
+  /* Bei 320 px blieben dem Titel neben der Anzahl nur 94 px, er brach in vier
+     Zeilen. Die Anzahl steht dort darunter. */
+  @media (max-width: 359.98px) {
+    .lt-rows :global(.pg-row) { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 2px 14px; }
+    .lt-rows :global(.pg-row > :first-child) { grid-row: 1 / 3; }
+    .lt-rows :global(.pg-pill) { grid-column: 2; grid-row: 2; justify-self: start; }
+    .lt-rows :global(.pg-row > svg) { grid-column: 3; grid-row: 1 / 3; }
+  }
 </style>

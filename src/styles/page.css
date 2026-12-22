@@ -482,6 +482,8 @@ html.dark .pg-banner-cta { background: var(--h-btn); color: #fff; }
    Der Schein-Finder nutzt seit dem UX-Audit 2026-11-28 die breite Variante mit
    Begleitspalte und begrenzt seine Abschnitte selbst auf 760 px. */
 .pg-layout--narrow { display: block; }
+/* „Inhalt“ klebte am Handy und Tablet ohne Abstand an der ersten Karte. */
+@media (max-width: 1023.98px) { .pg-layout--narrow > .pg-aside { margin-bottom: 24px; } }
 .pg-layout--narrow .pg-main { max-width: 760px; }
 @media (min-width: 1024px) {
   .pg-layout--narrow:has(> .pg-aside) { display: grid; grid-template: 'main aside' auto / minmax(0, 760px) minmax(200px, 300px); justify-content: space-between; gap: 48px; align-items: start; }

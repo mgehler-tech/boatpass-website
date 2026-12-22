@@ -21,7 +21,7 @@ howTo:
       text: "Distinguish power-driven from sailing vessels using the masthead light."
     - name: "Learn the special lights"
       text: "Learn the special lights last, using the common memory rhymes."
-    - name: "Practice with images"
+    - name: "Practise with images"
       text: "Practice recognising light combinations using exam images from the viewing angle."
 faq:
   - question: "What lights does a power-driven vessel show underway?"
@@ -129,13 +129,13 @@ From 12 m upward the requirements increase: the masthead light must then be visi
 1. **First the basic lights** (masthead, sidelights, sternlight) and their arcs.
 2. **Then the distinction** between motor and sail via the masthead light.
 3. **Finally the special lights** with the memory rhymes.
-4. **Practice with images:** exam questions show light combinations – train recognising them from the viewing angle. You'll find matching picture questions with answers and explanations among the [SBF Coastal exam questions on lights and shapes](/en/sbf-coastal-exam-questions/lights-and-shapes/).
+4. **Practise with images:** exam questions show light combinations – train recognising them from the viewing angle. You'll find matching picture questions with answers and explanations among the [SBF Coastal exam questions on lights and shapes](/en/sbf-coastal-exam-questions/lights-and-shapes/).
 
 ## Conclusion
 
 Navigation lights can be derived from a few building blocks: masthead light (225°, forward), sidelights (green/red, 112.5° each) and sternlight (135°, aft). The masthead light distinguishes motor from sail, the minimum visibility ranges are fixed exam material, and the rhymes ("red over red – the captain is dead") help with the special lights. Once these building blocks are second nature, you'll also recognise unfamiliar light combinations reliably in the exam. To see how this knowledge applies on an actual [night passage](/en/blog/boating-at-night/), check out the companion article.
 
-The BoatPass app gives you the typical exam images straight from the official ELWIS question catalogue, lets you practice them in exam mode under realistic conditions, and shows you right away which light combinations still trip you up.
+The BoatPass app gives you the typical exam images straight from the official ELWIS question catalogue, lets you practise them in exam mode under realistic conditions, and shows you right away which light combinations still trip you up.
 
 ## Sources
 
