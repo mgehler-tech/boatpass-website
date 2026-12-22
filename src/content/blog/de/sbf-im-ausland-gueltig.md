@@ -91,7 +91,7 @@ Die Niederlande haben zwei Gesichter für Wassersportler: das dichte, weitverzwe
 
 ### Binnengewässer: CEVNI als Schlüssel
 
-Auf niederländischen Binnengewässern ist überhaupt nur dann eine Fahrerlaubnis nötig, wenn dein Boot länger als 15 m ist oder schneller als 20 km/h fahren kann – darunter reicht kein Führerschein, auch kein niederländischer. Oberhalb dieser Grenze akzeptieren die Niederlande den **ICC Inland** auf der Rückseite deines SBF Binnen als gleichwertigen Nachweis; einen zusätzlichen niederländischen Vaarbewijs brauchst du in der Regel nicht.
+Auf niederländischen Binnengewässern ist überhaupt nur dann eine Fahrerlaubnis nötig, wenn dein Boot länger als 15 m ist oder schneller als 20 km/h fahren kann – darunter brauchst du keinen Führerschein, auch keinen niederländischen. Oberhalb dieser Grenze akzeptieren die Niederlande den **ICC Inland** auf der Rückseite deines SBF Binnen als gleichwertigen Nachweis; einen zusätzlichen niederländischen Vaarbewijs brauchst du in der Regel nicht.
 
 Die **CEVNI-Kenntnisse** (Code Européen des Voies de la Navigation Intérieure – Verkehrsregeln auf europäischen Binnenwasserstraßen), die für die Gültigkeit der Kategorie „Inland" auf dem ICC nötig sind, deckt die deutsche SBF-Binnen-Prüfung bereits ab. DMYV und DSV stellen den ICC Inland ohne separate CEVNI-Zusatzprüfung aus.
 
