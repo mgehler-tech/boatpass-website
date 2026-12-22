@@ -34,6 +34,9 @@ Vorgehen:
 
 4. Falls sinnvoll und noch nicht vorhanden: `faq`-Frontmatter (2–4 Paare) ergänzen –
    Fragen/Antworten müssen den sichtbaren Artikelinhalt widerspiegeln (FAQPage-JSON-LD).
+   „Kurz gesagt“ (`short`-Frontmatter) mitziehen: Jede geänderte Zahl oder Regel auch dort
+   ändern. Fehlt es und hat der Artikel nach dem Refresh ab ca. 1.500 Wörter, ergänzen
+   (Regeln in `docs/blog-automation/playbook.md`, Abschnitt „Kurz gesagt“).
 
 5. Interne Links prüfen: 1–2 kontextuelle Links auf Pillar-Seiten (`/sbf-binnen`,
    `/sbf-see`, `/src`) oder thematisch passende neuere Posts ergänzen, wo natürlich.
@@ -42,7 +45,7 @@ Vorgehen:
    `readingTime` an die neue Länge anpassen, `description` nachschärfen falls schwach.
 
 7. EN/DE-Parität ist Pflicht: beide Sprachversionen müssen nach dem Refresh inhaltlich
-   äquivalent sein (gleiche Abschnitte, gleiche Fakten, gleiche FAQ).
+   äquivalent sein (gleiche Abschnitte, gleiche Fakten, gleiche FAQ, gleiches „Kurz gesagt“).
 
 8. `npm install` (falls nötig) und `npm run build` ausführen – muss fehlerfrei sein.
    Bei Fehlern beheben, bis grün.

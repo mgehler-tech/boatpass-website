@@ -18,7 +18,8 @@ Vorgehen:
 4. Schreibe je ~1500–2000 Wörter (DE + EN), nach Playbook. Keine erfundenen Zahlen/Fakten.
 5. Lege an: `src/content/blog/de/<slug-de>.md` und `src/content/blog/en/<slug-en>.md`
    (Slug = Dateiname, keine Umlaute; date = heute; tags aus Bestand: Vorbereitung /
-   Prüfungswissen bzw. Exam Knowledge; author "Marius Gehler"; altSlug gegenseitig korrekt).
+   Prüfungswissen bzw. Exam Knowledge; author "Marius Gehler"; altSlug gegenseitig korrekt;
+   `short` = „Kurz gesagt“ mit 3–4 Antworten nur aus dem Artikel, in DE und EN).
 6. Hake das Thema in `topic-backlog.md` ab (`- [x]` + Datum + beide Slugs).
 7. Führe `npm install` (falls nötig) und `npm run build` aus – muss fehlerfrei sein
    (Frontmatter-Schema in `src/content.config.ts`). Bei Fehlern beheben, bis grün.

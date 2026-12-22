@@ -52,8 +52,25 @@ readingTime: <Zahl>    # realistische Lesezeit in Minuten (ca. Wörter / 200)
 lang: de               # bzw. en
 author: "Marius Gehler"
 altSlug: "<slug der anderen Sprache>"   # für hreflang DE↔EN, MUSS gegenseitig stimmen
+short:                 # „Kurz gesagt“ / „In short“, Pflicht ab ca. 1.500 Wörtern (s. u.)
+  - label: "Niederlande"
+    text: "Auf Binnengewässern brauchst du einen Schein erst über 15 m Länge oder mehr als 20 km/h."
 ---
 ```
+
+### „Kurz gesagt“ (`short`)
+
+Der Kasten steht über dem Artikel und gibt die Antworten, wegen derer jemand die Seite öffnet.
+
+- **3–4 Einträge**, zuletzt schreiben, wenn der Artikel fertig ist.
+- `label`: Stichwort, höchstens 45 Zeichen (Land, Frist, Situation). `text`: höchstens
+  150 Zeichen, ein bis zwei kurze Sätze, die konkrete Antwort statt „Hier erfährst du …“.
+- **Nur Aussagen aus dem Artikel.** Jede Zahl muss dort genauso stehen, Einschränkungen
+  („meist“, „in der Regel“) bleiben erhalten.
+- Klartext ohne Markdown und Links. DE und EN haben dieselben Einträge in derselben Reihenfolge.
+- Überschrift und Gestaltung setzt das Layout, im Artikeltext nichts davon wiederholen.
+- **Bestehende Artikel:** Ändert sich im Text eine Zahl oder Regel, `short` in beiden Sprachen
+  mitziehen. Fehlt es bei einem Artikel ab ca. 1.500 Wörtern, beim Überarbeiten ergänzen.
 
 Bestehende Tags (DE): `Vorbereitung`, `Prüfungswissen`. EN-Pendants: `Vorbereitung` = `Preparation`, `Prüfungswissen` = `Exam Knowledge`.
 Neue Tags nur, wenn wirklich nötig und konsistent in beiden Sprachen.
@@ -124,6 +141,7 @@ Mängelliste.
 - [ ] Thema nicht schon vorhanden (keine Dopplung mit Bestand)
 - [ ] DE + EN erstellt, `altSlug` gegenseitig korrekt
 - [ ] Frontmatter vollständig, `date` = heute, `tags` aus Bestand
+- [ ] „Kurz gesagt“ (`short`) in DE und EN: 3–4 Einträge, jede Aussage und Zahl steht so im Artikel
 - [ ] Interne Links zeigen auf existierende Seiten; BoatPass-App-CTA vorhanden
 - [ ] Kein Em-Dash „—" im Text (verbotenes Zeichen, stattdessen „–" oder Komma/Punkt)
 - [ ] „BoatPass", britisches Englisch, keine Pfeile oder Häkchen als Zeichen
