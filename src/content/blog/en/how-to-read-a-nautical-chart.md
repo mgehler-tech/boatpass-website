@@ -35,6 +35,13 @@ howTo:
       text: "Check the depth figures, depth contours and any charted shoals or wrecks along the course line. Charted depths refer to chart datum; in tidal waters you add the current tidal height."
     - name: "Plot your own position with the time"
       text: "Record your position with the date, time and, ideally, your dead-reckoning position from course, speed and elapsed time, so it stays traceable during and after the passage where you were."
+short:
+  - label: "Distance"
+    text: "Measure it at the side of the chart. One minute of latitude is one nautical mile."
+  - label: "Depths"
+    text: "Refer to chart datum: lowest astronomical tide in the North Sea, roughly mean sea level in the Baltic."
+  - label: "Compass rose"
+    text: "Shows true north and the variation for this part of the chart."
 ---
 
 At first glance, a nautical chart looks like an ordinary map with a few extra numbers scattered across it. In reality, it uses its own system of symbols that tells you everything you need for a safe passage: how deep the water is, where the dangers lie, and how to fix your position. For the German boating licence [SBF Coastal (SBF See)](/en/sbf-coastal/), reading a nautical chart is a fixed part of the exam material. This article explains the basics so you can find your way around any chart.

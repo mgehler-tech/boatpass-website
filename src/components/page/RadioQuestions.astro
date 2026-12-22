@@ -1,0 +1,54 @@
+---
+// Funkseiten (/ubi/, /src/, /lrc/): fünf amtliche Fragen zum Antippen, jede mit
+// Erklärung und Merkhilfe wie in der App. Darunter Preis und Weg in die App.
+// Ohne JavaScript entfallen die Fragen, Preis und Knopf bleiben.
+import QuizDemo from '../home/QuizDemo.astro';
+import StoreCta from '../home/StoreCta.astro';
+import PlatformPrice from '../PlatformPrice.astro';
+import { RADIO_QUESTIONS, RADIO_TOTAL } from '../../data/quiz';
+
+interface Props {
+  licence: 'ubi' | 'src' | 'lrc';
+  lang: 'de' | 'en';
+}
+
+const { licence, lang } = Astro.props;
+const de = lang === 'de';
+const name = licence.toUpperCase();
+const total = RADIO_TOTAL[licence];
+const questions = RADIO_QUESTIONS.filter((x) => x.licence === licence);
+const all = de ? `Alle ${total} Fragen in der App` : `All ${total} questions in the app`;
+---
+
+<section class="pg-section rq">
+  <h2 class="pg-h2">{de ? `Teste dich: fünf amtliche Fragen zum ${name}` : `Test yourself: five official ${name} questions`}</h2>
+  <QuizDemo
+    lang={lang}
+    id="fragen"
+    questions={questions}
+    label={de ? `${name}-Prüfungsfragen` : `${name} exam questions`}
+    cta={all}
+    ctaPosition="page-module-quiz"
+  />
+  <div class="rq-buy">
+    <p class="rq-price">
+      {de ? '15 Fragen am Tag kostenlos.' : '15 questions a day for free.'}{' '}
+      {de ? `Der ganze ${name}-Katalog einmalig, ohne Abo:` : `The full ${name} catalogue as a one-time purchase, no subscription:`}{' '}
+      <strong><PlatformPrice product={licence} lang={lang} alt altClass="rq-alt" /></strong>
+    </p>
+    <StoreCta lang={lang} position="page-module" label={all} />
+  </div>
+</section>
+
+<style>
+  .rq :global(.hq) { margin-top: 0; max-width: none; }
+  .rq-buy { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 28px; margin-top: 20px; }
+  .rq-price { flex: 1 1 280px; margin: 0; font-size: var(--h-t3); line-height: 1.5; color: var(--h-text); text-wrap: pretty; }
+  .rq-price strong { color: var(--h-ink); font-weight: 650; }
+  .rq-price :global(.rq-alt) { display: block; font-size: var(--h-t2); font-weight: 450; color: var(--h-muted); }
+</style>
+
+<style is:global>
+  /* Nach der Auswertung steht derselbe Knopf schon in der Karte. */
+  .rq:has([data-result]:not([hidden])) .rq-buy .h-btn { display: none; }
+</style>

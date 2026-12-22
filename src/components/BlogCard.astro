@@ -8,7 +8,7 @@ import type { CollectionEntry } from 'astro:content';
   (Datum · Kategorie · Lesezeit), Titel, einzeiliger Teaser. Der Autor steht
   einmal im Seitenkopf, weil ohnehin jeder Artikel von Marius ist.
   Nur von den beiden Blog-Übersichten genutzt (per grep geprüft).
-  Hooks für Suche und Filter der Übersicht: data-tags, data-search.
+  Hooks für Suche und Filter der Übersicht: data-tags, data-search, data-heads.
   Der Link trägt nur den Titel als Namen (sauber für Screenreader); sein ::after
   spannt die Klickfläche über die ganze Zeile.
 */
@@ -27,10 +27,15 @@ const formattedDate = date.toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB',
 const isoDay = date.toISOString().slice(0, 10);
 const category = tags[0] ?? '';
 // Kategorie mit in den Suchtext, damit "Navigation" auch ohne Filter-Chip trifft
-const searchText = `${title} ${description} ${tags.join(' ')}`.toLowerCase();
+const searchText = `${description} ${tags.join(' ')}`;
+// Zwischenüberschriften: findet auch, was erst weiter unten im Artikel steht
+const heads = [...(post.body ?? '').matchAll(/^#{2,3} (.+)$/gm)]
+  .map((m) => m[1].replace(/[*_`]|\]\([^)]*\)|\[/g, '').trim())
+  .filter((h) => !/^(Fazit|Quellen|Conclusion|Sources)$/.test(h))
+  .join(' · ');
 ---
 
-<li class="blog-row" data-tags={tags.join(',')} data-search={searchText}>
+<li class="blog-row" data-tags={tags.join(',')} data-search={searchText} data-heads={heads}>
   <p class="blog-row-meta">
     <time datetime={isoDay}>{formattedDate}</time>
     {category && <span class="blog-row-cat">{category}</span>}
@@ -104,6 +109,12 @@ const searchText = `${title} ${description} ${tags.join(' ')}`.toLowerCase();
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
+  }
+  /* Am Handy nur Thema, Titel und Lesezeit: Die Beschreibung wiederholte meist
+     den Titel und brach mitten im Satz ab. */
+  @media (max-width: 639.98px) {
+    .blog-row { padding: 16px 18px; }
+    .blog-row-desc { display: none; }
   }
   /* Ab Tablet-Breite reicht eine Zeile Teaser – die Liste soll scannbar bleiben. */
   @media (min-width: 640px) {

@@ -42,9 +42,10 @@ export function parentsOf(path: string, lang: Lang): Crumb[] {
 }
 
 /** Abschnitt der Hauptnavigation, zu dem ein Pfad gehört (aktiver Menüpunkt). */
-export function navSection(path: string): 'licences' | 'guides' | undefined {
+export function navSection(path: string): 'licences' | 'practice' | 'guides' | undefined {
   const p = path.replace(/^\/en(?=\/)/, '');
   if (/^\/(fuehrerscheine|licenses|sbf-binnen|sbf-inland|sbf-see|sbf-coastal|ubi|src|lrc|bootsfahrschulen|boat-schools|tools)\//.test(p)) return 'licences';
-  if (/^\/(blog|faq|sbf-kosten|sbf-costs|sbf-pruefung-ablauf|sbf-exam|sbf-basisfragen|sbf-basic-questions|sbf-app|sbf-.*-app|funkschein-app|radio-certificate-app|sbf-app-.*|sbf-.*-(pruefungsfragen|exam-questions|navigationsaufgaben|navigation-tasks))\//.test(p)) return 'guides';
+  if (/^\/(sbf-basisfragen|sbf-basic-questions|sbf-.*-(pruefungsfragen|exam-questions|navigationsaufgaben|navigation-tasks))\//.test(p)) return 'practice';
+  if (/^\/(blog|faq|sbf-kosten|sbf-costs|sbf-pruefung-ablauf|sbf-exam|sbf-app|sbf-.*-app|funkschein-app|radio-certificate-app|sbf-app-.*)\//.test(p)) return 'guides';
   return undefined;
 }

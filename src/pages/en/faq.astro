@@ -241,7 +241,13 @@ const breadcrumbSchema = {
       <input type="search" id="faq-q" placeholder="Search questions" autocomplete="off" data-faq-search />
     </div>
     <p class="pg-search-count" data-faq-count role="status"></p>
-    <p class="pg-p pg-search-none" data-faq-none role="status" hidden>Nothing on that here yet. <a class="pg-inline-link" href="/en/contact/">Send me your question</a></p>
+    <div class="pg-search-none" data-faq-none hidden>
+      <p class="pg-p" role="status" data-faq-none-text></p>
+      <div class="pg-topics">
+        {['Costs', 'Exam', 'Registration', 'Minimum age', 'Radio', 'Alcohol', 'App'].map((x) => <button type="button" class="pg-topic" data-topic={x}>{x}</button>)}
+      </div>
+      <p class="pg-p">Not what you need? <a class="pg-inline-link" href="/en/contact/">Send me your question</a> or search the <a class="pg-inline-link" href="/en/blog/">guides</a>.</p>
+    </div>
 
     {categories.map((cat, i) => (
       <section id={cat.id} class="pg-section" data-faq-section>
@@ -254,18 +260,21 @@ const breadcrumbSchema = {
 
 <script>
   // Suche über alle Fragen und Antworten. Ohne Treffer führt der Weg zum Kontakt.
-  import { matches } from '../../scripts/search-text';
+  import { parse, score, via, type Group } from '../../scripts/search-text';
   const input = document.querySelector<HTMLInputElement>('[data-faq-search]');
   const none = document.querySelector<HTMLElement>('[data-faq-none]');
   const count = document.querySelector<HTMLElement>('[data-faq-count]');
   const sections = [...document.querySelectorAll<HTMLElement>('[data-faq-section]')];
+  const noneText = document.querySelector<HTMLElement>('[data-faq-none-text]');
+  // Nur hier: Zu Knoten gibt es keine eigene Frage, wohl aber zur Praxisprüfung.
+  const own: Group[] = [{ typed: ['knots', 'knot'], finds: ['practical exam'], label: 'the practical exam' }];
   input?.addEventListener('input', () => {
-    const q = input.value;
+    const parts = parse(input.value, 'en', own);
     let hits = 0;
     for (const s of sections) {
       let inSection = 0;
       for (const d of s.querySelectorAll<HTMLDetailsElement>('details')) {
-        const ok = matches(d.textContent ?? '', q);
+        const ok = score([d.textContent ?? ''], parts, 'en') > 0;
         d.hidden = !ok;
         if (ok) inSection++;
       }
@@ -273,8 +282,17 @@ const breadcrumbSchema = {
       hits += inSection;
     }
     if (none) none.hidden = hits > 0;
-    if (count) count.textContent = q.trim() && hits ? `${hits} ${hits === 1 ? 'match' : 'matches'}` : '';
+    if (noneText) noneText.textContent = hits > 0 ? '' : 'Nothing on that here yet. One of these topics might help:';
+    const also = via(parts, 'en');
+    if (count) count.textContent = parts.length && hits ? `${hits} ${hits === 1 ? 'match' : 'matches'}${also ? `, including ${also}` : ''}` : '';
   });
+  document.querySelectorAll<HTMLButtonElement>('[data-topic]').forEach((b) => b.addEventListener('click', () => {
+    if (!input) return;
+    input.value = b.dataset.topic ?? '';
+    input.dispatchEvent(new Event('input'));
+    input.focus({ preventScroll: true });
+    input.scrollIntoView({ block: 'nearest' });
+  }));
   // Eine verlinkte Antwort (#frage-…) klappt beim Aufruf auf.
   const openTarget = () => {
     const el = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;

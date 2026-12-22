@@ -80,6 +80,8 @@ Besides the classic bow and stern lines (running lengthwise along the boat, made
 - The **forward spring** runs from the bow diagonally aft to a cleat on the dock and prevents the boat from drifting forward.
 - The **aft spring** runs from the stern diagonally forward to a cleat on the dock and prevents the boat from drifting backward.
 
+<!-- zeichnung: laengsseits -->
+
 Spring lines are especially useful in current or shifting wind, because they keep the boat stable lengthwise, while bow and stern lines mainly counteract sideways movement. A spring line can also be used cleverly to swing the boat in a controlled way around its fixed point when docking or undocking, by applying gentle power against the taut line.
 
 ## Using fenders correctly

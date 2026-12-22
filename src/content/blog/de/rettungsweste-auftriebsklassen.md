@@ -20,6 +20,15 @@ faq:
     answer: "Eine 50N-Schwimmhilfe unterstützt nur einen bewussten, aktiven Schwimmer und ist offiziell keine Rettungsweste. Sie dreht eine bewusstlose Person nicht eigenständig auf den Rücken. Erst Rettungswesten ab der 150N-Klasse sind dafür ausgelegt, das Gesicht einer bewusstlosen Person über Wasser zu halten."
   - question: "Wann müssen Kinder an Bord eine Rettungsweste tragen?"
     answer: "Eine eigene gesetzliche Tragepflicht für Kinder auf Sportbooten enthält die Binnenschifffahrtsstraßen-Ordnung (BinSchStrO) nicht. Trotzdem sollten Kinder an Deck oder im offenen Boot immer eine CE-gekennzeichnete, zum Körpergewicht passende Rettungsweste nach EN ISO 12402 tragen. Für Babys bis 15 kg gibt es eigens genormte 100N-Modelle mit automatischer Kopfdrehung. Als Skipper solltest du sicherstellen, dass jedes Kind an Bord eine passende Weste trägt."
+short:
+  - label: "50N"
+    text: "Schwimmhilfe für aktive Schwimmer, keine Rettungsweste."
+  - label: "100N"
+    text: "Für ruhige Gewässer."
+  - label: "150N"
+    text: "Der übliche Standard auf See. Soll auch Bewusstlose auf den Rücken drehen."
+  - label: "275N"
+    text: "Für extreme Verhältnisse weit draußen."
 ---
 
 Eine Rettungsweste liegt im Schrank, ist zu warm, sitzt unbequem – und landet deshalb dort, wo sie am wenigsten hilft. Doch selbst wer die Weste konsequent trägt, hat sie oft ohne großes Nachdenken gekauft. Die Auftriebsklassen nach **EN ISO 12402** klingen technisch, sind aber die entscheidende Grundlage dafür, ob eine Weste im Ernstfall ihr Versprechen hält. Denn nicht jede Weste kann eine bewusstlose Person aus der Bauchlage drehen und das Gesicht über Wasser halten – und genau darauf kommt es an, wenn du nicht mehr selbst schwimmen kannst.

@@ -60,7 +60,8 @@ for (const { path, more, chip, about } of [
       expect(title.length).toBeGreaterThan(0);
 
       await page.locator('#blog-search').fill(title);
-      await expect(last).toBeVisible();
+      // Seit Runde 3 stehen die besten Treffer oben, die Zeile wandert also nach vorn.
+      await expect(visibleRows(page).first().locator('h3 a')).toHaveText(title);
       await expect(page.locator('#blog-noresults')).toBeHidden();
 
       await page.locator('#blog-search').fill('zzzz-kein-treffer-zzzz');

@@ -602,9 +602,11 @@ fieldset.pt-q .cq-num { display: block; }
 .cq-hub-row:hover .pg-row-title { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
 .cq-hub-practice { margin-top: 20px; }
 
-/* Fragenseiten am Handy: erst die Themen, dann die Fakten. */
+/* Fragenseiten am Handy und Tablet: ohne „Auf einen Blick“. Die Karte stand
+   ganz unten und nannte die Zahlen ein weiteres Mal. */
 @media (max-width: 1023.98px) {
-  .pg-layout--read:has(> .pg-main > :is(#themen, #topics)) { grid-template-areas: 'main' 'aside'; }
+  .pg-layout--read:has(> .pg-main > :is(#themen, #topics)) { grid-template-areas: 'main'; }
+  .pg-layout--read:has(> .pg-main > :is(#themen, #topics)) > .pg-aside { display: none; }
 }
 
 /* ── Flache Bildschirme (Handy quer, 400 % Zoom) ─────────────────────────

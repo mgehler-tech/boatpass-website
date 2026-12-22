@@ -30,6 +30,15 @@ faq:
     answer: "Auf See: Überschreitet die Länge des Schleppzugs, gemessen vom Heck des schleppenden bis zum Ende des letzten geschleppten Fahrzeugs, 200 Meter, müssen sowohl das schleppende als auch das geschleppte Fahrzeug eine Raute führen. Ein schwer erkennbarer, teilweise getauchter geschleppter Gegenstand führt zusätzlich eine Raute an seinem äußersten Ende. Auf Binnenschifffahrtsstraßen gibt es die Raute nicht: Dort führt der Schlepper einen gelben Zylinder, das geschleppte Fahrzeug einen gelben Ball (§ 3.09 BinSchStrO)."
   - question: "Wie unterscheidet man manövrierunfähig von manövrierbehindert am Signalkörper?"
     answer: "Manövrierunfähige Fahrzeuge, etwa bei Maschinenausfall, führen zwei schwarze Bälle übereinander. Manövrierbehinderte Fahrzeuge, etwa beim Baggern oder Schleppen eines schweren Verbands, führen drei Signalkörper in der Reihenfolge Ball-Raute-Ball."
+short:
+  - label: "Zwei Bälle übereinander"
+    text: "Manövrierunfähig, etwa bei Maschinenausfall."
+  - label: "Ball, Raute, Ball"
+    text: "Manövrierbehindert, etwa beim Baggern."
+  - label: "Raute auf See"
+    text: "Schleppzug über 200 Meter, an beiden Fahrzeugen."
+  - label: "Schleppverband Binnen"
+    text: "Schlepper mit gelbem Zylinder, geschlepptes Fahrzeug mit gelbem Ball."
 ---
 
 Bei Tageslicht helfen dir keine Positionslichter weiter, denn die sieht man erst in der Dämmerung. Trotzdem musst du auch tagsüber erkennen können, ob vor dir ein normales Boot, ein Schleppzug oder ein manövrierbehindertes Fahrzeug fährt. Dafür gibt es die **Signalkörper**, auch Tagzeichen genannt: einfache schwarze Formen, die an Mast oder Want gesetzt werden. Dieser Artikel erklärt die wichtigsten Signalkörper für Schub- und Schleppverbände sowie für besondere Fahrzeuge, ein Thema aus den [Kollisionsverhütungsregeln](/blog/ausweichregeln-vorfahrt-wasser/), das sowohl im [SBF Binnen](/sbf-binnen/) als auch im [SBF See](/sbf-see/) geprüft wird.

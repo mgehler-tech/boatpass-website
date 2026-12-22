@@ -20,6 +20,15 @@ faq:
     answer: "Operating a vessel while unfit is a criminal offence under § 316 StGB; with concrete danger to others, § 315a StGB applies, with up to two years' imprisonment for negligence. You also risk fines, revocation of the SBF by the GDWS, and loss of insurance coverage."
   - question: "Are passengers on a boat allowed to drink alcohol?"
     answer: "Passengers who aren't operating the boat are generally not bound to a specific limit. Anyone who takes the helm, even spontaneously, becomes the skipper and must stay sober. On maritime waterways, the skipper of a passenger vessel may not drink any alcohol while on duty under way (§ 3(5) SeeSchStrO)."
+short:
+  - label: "From 0.5 per mille"
+    text: "An administrative offence: 350 to 2,500 euros on inland, 750 to 2,500 euros on coastal waterways."
+  - label: "From 1.1 per mille"
+    text: "A criminal offence, even without visible impairment."
+  - label: "From 0.3 per mille"
+    text: "Unsteady handling or an accident can make it a criminal offence too."
+  - label: "Passengers"
+    text: "May generally drink as long as they don't take the helm."
 ---
 
 Many recreational boaters assume that either the exact same alcohol rules apply on the water as on the road, or that there's no fixed limit at all on a boat. Neither is quite right. German law does set a specific limit for skippers, structured similarly to the road traffic rule but resting on separate legislation – and past a certain point it becomes a criminal offence regardless of road traffic law. Whether you're preparing for your [Sportbootführerschein](/en/sbf-coastal/) or already out on the water, knowing the rules can save you from serious consequences.

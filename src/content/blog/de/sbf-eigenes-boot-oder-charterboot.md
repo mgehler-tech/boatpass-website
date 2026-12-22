@@ -18,6 +18,15 @@ faq:
     answer: "Ein eigenes Boot passt eher zu Leuten, die regelmäßig und spontan über viele Jahre fahren, ein festes Revier mit Liegeplatz haben und ihr Boot individuell ausstatten möchten. Wer dagegen nur im Urlaub fährt oder verschiedene Reviere kennenlernen will, ist mit Chartern meist besser bedient."
   - question: "Gibt es Zwischenlösungen zwischen eigenem Boot und Charter?"
     answer: "Ja, dazu zählen Bootsbeteiligungen, bei denen sich mehrere Personen ein Boot teilen, sowie Vercharterungsmodelle, bei denen Eigentümer ihr Boot in Zeiten der Nichtnutzung selbst vermieten. Solche Modelle können laufende Kosten senken, bringen aber eigene organisatorische Fragen mit sich."
+short:
+  - label: "Eigenes Boot"
+    text: "Passt, wenn du regelmäßig und spontan fährst und ein festes Revier mit Liegeplatz hast."
+  - label: "Chartern"
+    text: "Passt, wenn du nur im Urlaub fährst oder verschiedene Reviere kennenlernen willst."
+  - label: "Fixkosten"
+    text: "Liegeplatz, Wartung, Winterlager und Versicherung fallen an, egal wie oft du fährst."
+  - label: "Führerschein"
+    text: "Den SBF brauchst du in beiden Fällen. Nur auf bestimmten Binnengewässern reicht der Charterschein."
 ---
 
 Der Sportbootführerschein ist bestanden oder steht kurz bevor, und jetzt stellt sich die nächste Frage: eigenes Boot kaufen oder lieber chartern? Beide Wege haben ihre Berechtigung, aber sie passen zu ganz unterschiedlichen Lebenssituationen. Dieser Beitrag ordnet die wichtigsten Unterschiede, damit du eine Entscheidung triffst, die zu deinem Fahrverhalten, deinem Budget und deiner Zeit passt.

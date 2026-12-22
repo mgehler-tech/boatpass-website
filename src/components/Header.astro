@@ -91,23 +91,36 @@ const licensesGroups: MegaGroup[] = [
   },
 ];
 
-// Nach Absicht sortiert: links alles zum Üben, rechts alles zum Nachlesen.
-// Der App-Vergleich ist ein Eintrag statt einer eigenen Spalte mit fünf
-// Links: Die Unterseiten (See, Binnen, Funk, kostenlos) verlinkt die
-// Vergleichsseite selbst (relatedLinks in sbf-app.astro). So bleibt das
-// Ratgeber-Menü bei zwei Spalten wie das Führerscheine-Menü.
-// Die Zahl folgt der Vergleichsseite ("Zehn Apps", sbf-app.astro).
-const guidesGroups: MegaGroup[] = [
+// Üben ist die häufigste Aufgabe auf der Website und hat deshalb einen eigenen
+// Menüpunkt. Bis Dezember 2026 stand es unter „Ratgeber“, wo es niemand sucht.
+const practiceGroups: MegaGroup[] = [
   {
-    title: t.nav.practiceGroup,
+    title: t.nav.practiceRead,
     items: [
-      { href: de ? '/sbf-binnen-pruefungsfragen/' : '/en/sbf-inland-exam-questions/', label: de ? 'Prüfungsfragen Binnen' : 'Inland exam questions', desc: de ? 'Amtlicher Katalog erklärt' : 'Official catalogue explained' },
-      { href: de ? '/sbf-see-pruefungsfragen/' : '/en/sbf-coastal-exam-questions/', label: de ? 'Prüfungsfragen See' : 'Coastal exam questions', desc: de ? 'Amtlicher Katalog erklärt' : 'Official catalogue explained' },
-      { href: de ? '/sbf-binnen-pruefungsfragen/fragebogen/' : '/en/sbf-inland-exam-questions/practice-test/', label: de ? 'Fragebogen Binnen' : 'Inland practice test', desc: de ? 'Online mit Auswertung' : 'Online, with results' },
-      { href: de ? '/sbf-see-pruefungsfragen/fragebogen/' : '/en/sbf-coastal-exam-questions/practice-test/', label: de ? 'Fragebogen See' : 'Coastal practice test', desc: de ? 'Online mit Auswertung' : 'Online, with results' },
+      { href: de ? '/sbf-binnen-pruefungsfragen/' : '/en/sbf-inland-exam-questions/', label: de ? 'Prüfungsfragen Binnen' : 'Inland exam questions', desc: de ? 'Nach Themen, mit Erklärung' : 'By topic, with explanations' },
+      { href: de ? '/sbf-see-pruefungsfragen/' : '/en/sbf-coastal-exam-questions/', label: de ? 'Prüfungsfragen See' : 'Coastal exam questions', desc: de ? 'Nach Themen, mit Erklärung' : 'By topic, with explanations' },
       { href: de ? '/sbf-see-navigationsaufgaben/' : '/en/sbf-coastal-navigation-tasks/', label: de ? 'Navigationsaufgaben See' : 'Coastal navigation tasks', desc: de ? 'Kartenaufgabe Schritt für Schritt' : 'The chart task step by step' },
     ],
   },
+  {
+    title: t.nav.practiceTest,
+    items: [
+      { href: de ? '/sbf-binnen-pruefungsfragen/fragebogen/' : '/en/sbf-inland-exam-questions/practice-test/', label: de ? 'Fragebogen Binnen' : 'Inland practice test', desc: de ? 'Online mit Auswertung' : 'Online, with results' },
+      { href: de ? '/sbf-see-pruefungsfragen/fragebogen/' : '/en/sbf-coastal-exam-questions/practice-test/', label: de ? 'Fragebogen See' : 'Coastal practice test', desc: de ? 'Online mit Auswertung' : 'Online, with results' },
+    ],
+  },
+];
+const practicePromo = {
+  href: de ? '/sbf-binnen-pruefungsfragen/fragebogen/' : '/en/sbf-inland-exam-questions/practice-test/',
+  eyebrow: de ? 'Sofort loslegen' : 'Start right away',
+  title: de ? 'SBF Binnen: 30 Fragen wie in der Prüfung' : 'SBF Inland: 30 questions like in the exam',
+  cta: de ? 'Fragebogen starten' : 'Start practice test',
+};
+
+// Ratgeber: alles zum Nachlesen. Der App-Vergleich ist ein Eintrag, seine
+// Unterseiten (See, Binnen, Funk, kostenlos) verlinkt die Vergleichsseite
+// selbst. Die Zahl folgt ihr („Zehn Apps“, sbf-app.astro).
+const guidesGroups: MegaGroup[] = [
   {
     title: t.nav.readGroup,
     items: [
@@ -130,7 +143,7 @@ const promo = {
 
 const homeHref = getLocalizedPath(lang, '/');
 
-// Aktiver Menüpunkt: Seiten der Bereiche Führerscheine und Ratgeber.
+// Aktiver Menüpunkt: Führerscheine, Fragen üben oder Ratgeber.
 const section = navSection(currentPath);
 const current = (href: string) => (href === currentPath ? 'page' : undefined);
 
@@ -193,6 +206,34 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
           <a href={boatSchoolUrl} class="nav-mega-footer-link">
             {de ? 'Bootsfahrschule in deiner Nähe finden' : 'Find a boat school near you'}
             <Icon name="chevronRight" size={14} strokeWidth={2.25} class="nav-mega-footer-arrow" />
+          </a>
+        </div>
+      </div>
+
+      <!-- Fragen üben / Practise -->
+      <div class="nav-dropdown">
+        <button id="practice-trigger" type="button" class:list={['nav-link nav-dropdown-trigger', section === 'practice' && 'is-current']} aria-current={section === 'practice' ? 'true' : undefined} aria-expanded="false" aria-controls="practice-menu">
+          {t.nav.practiceMenu}
+          <svg class="nav-caret" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div id="practice-menu" class="nav-mega">
+          <div class="nav-mega-cols">
+            {practiceGroups.map(group => (
+              <div class="nav-mega-col">
+                <div class="nav-mega-title">{group.title}</div>
+                {group.items.map(item => (
+                  <a href={item.href} class="nav-mega-item" aria-current={current(item.href)}>
+                    <span class="nav-mega-label">{item.label}</span>
+                    <span class="nav-mega-desc">{item.desc}</span>
+                  </a>
+                ))}
+              </div>
+            ))}
+          </div>
+          <a href={practicePromo.href} class="nav-mega-promo">
+            <span class="nav-mega-promo-eyebrow">{practicePromo.eyebrow}</span>
+            <span class="nav-mega-promo-title">{practicePromo.title}</span>
+            <span class="nav-mega-promo-cta nav-mega-promo-cta--end">{practicePromo.cta}<Icon name="chevronRight" size={14} strokeWidth={2.25} /></span>
           </a>
         </div>
       </div>
@@ -286,6 +327,25 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
         </div>
       </div>
 
+      <!-- Fragen üben: fünf Ziele, ohne Zwischenüberschriften -->
+      <div class="mobile-accordion">
+        <button type="button" class="mobile-accordion-trigger mobile-nav-link" aria-expanded="false" aria-controls="mobile-acc-practice-body">
+          <span>{t.nav.practiceMenu}</span>
+          <span class="accordion-chevron" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </button>
+        <div id="mobile-acc-practice-body" class="mobile-accordion-body">
+          <div class="mobile-subnav">
+            {practiceGroups.flatMap((g) => g.items).map((item) => (
+              <a href={item.href} class="mobile-nav-sublink" aria-current={current(item.href)}>{item.label}</a>
+            ))}
+          </div>
+        </div>
+      </div>
+
       <!-- Ratgeber (inkl. Blog und FAQ) -->
       <div class="mobile-accordion">
         <button type="button" class="mobile-accordion-trigger mobile-nav-link" aria-expanded="false" aria-controls="mobile-acc-guides-body">
@@ -298,14 +358,8 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
         </button>
         <div id="mobile-acc-guides-body" class="mobile-accordion-body">
           <div class="mobile-subnav">
-            {guidesGroups.map((group, i) => (
-              <>
-                {i > 0 && <div class="mobile-divider"></div>}
-                <div class="mobile-subnav-heading">{group.title}</div>
-                {group.items.map(item => (
-                  <a href={item.href} class="mobile-nav-sublink" aria-current={current(item.href)}>{item.label}</a>
-                ))}
-              </>
+            {guidesGroups[0].items.map((item) => (
+              <a href={item.href} class="mobile-nav-sublink" aria-current={current(item.href)}>{item.label}</a>
             ))}
           </div>
         </div>
@@ -474,6 +528,7 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
     });
   }
   wireDropdown('licenses-toggle');
+  wireDropdown('practice-trigger');
   wireDropdown('guides-trigger');
 </script>
 
@@ -647,6 +702,13 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
     .logo-link { gap: 5px; font-size: var(--h-t5); }
     .logo-link :global(img) { width: 24px; height: 24px; }
   }
+  /* Fünf Menüpunkte: Zwischen 1024 und 1160 px rücken sie enger zusammen,
+     statt dass „So lernst du“ in drei Zeilen bricht. */
+  .site-nav :is(.nav-link, .nav-split) { white-space: nowrap; }
+  @media (max-width: 1159.98px) {
+    .site-nav { gap: 16px; }
+    .site-nav .nav-link { font-size: var(--h-t2); }
+  }
   @media (min-width: 1024px) {
     .site-nav { display: flex; }
     .site-actions { gap: 12px; }
@@ -696,8 +758,11 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
     visibility: hidden;
     transform: translateX(-50%) translateY(-6px);
   }
-  /* Beide Megamenüs haben zwei Spalten plus Promo-Kachel (684 px) und hängen
-     mittig unter ihrem Auslöser. Die frühere Sonderbreite des Ratgebers (drei
+  /* Ratgeber: eine Spalte plus Kachel. */
+  .nav-mega--guides { width: calc(224px + 196px + 8px + 24px); }
+  .nav-mega-promo-cta--end { margin-top: auto; padding-top: 16px; }
+  /* Führerscheine und Fragen üben haben zwei Spalten plus Kachel (684 px), alle
+     hängen mittig unter ihrem Auslöser. Die frühere Sonderbreite des Ratgebers (drei
      Spalten, mittig unter der ganzen Navigation) ist mit dem App-Vergleich als
      Einzeleintrag entfallen; bei 1024 px bleibt auch unter "Ratgeber" rund
      90 px Luft zum rechten Rand. */

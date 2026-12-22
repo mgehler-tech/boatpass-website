@@ -32,6 +32,15 @@ howTo:
       text: "Der Arzt trägt die Ergebnisse ein, bestätigt die Tauglichkeit und unterschreibt das Formular."
     - name: "Zeugnis an den Prüfungsausschuss geben"
       text: "Laut Verordnung schickt der Arzt das Zeugnis im verschlossenen Umschlag direkt an den Prüfungsausschuss, du erhältst eine Abschrift. Manche Ausschüsse lassen es auch mit dem Antrag einreichen. Bei der Anmeldung darf es nicht älter als 12 Monate sein."
+short:
+  - label: "Sehschärfe"
+    text: "Mindestens 0,8, mit oder ohne Brille oder Kontaktlinsen."
+  - label: "Wo"
+    text: "Den Sehtest macht auch ein Optiker. Das ärztliche Zeugnis unterschreibt ein Arzt, der Hausarzt reicht."
+  - label: "Rot-Grün-Schwäche"
+    text: "Schließt dich nicht automatisch aus. Eine Grünschwäche ist bis zu einem Grenzwert zulässig."
+  - label: "Gültigkeit"
+    text: "Das Zeugnis gilt 12 Monate ab Ausstellung."
 ---
 
 Ohne ausreichendes Sehvermögen kein Sportbootführerschein, denn wer Lichter, Tonnen und andere Fahrzeuge nicht sicher erkennt, gefährdet sich und andere auf dem Wasser. Deshalb gehört der Sehtest zu den formalen Voraussetzungen für die Prüfungsanmeldung. Dieser Artikel zeigt, was dabei genau geprüft wird, wie der Ablauf funktioniert und was du tun kannst, wenn deine Sehschärfe an der Grenze liegt.

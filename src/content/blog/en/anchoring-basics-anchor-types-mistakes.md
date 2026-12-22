@@ -34,6 +34,15 @@ howTo:
       text: "Apply gentle reverse power, or let the boat drift back under wind or current, so the anchor sets into the bottom."
     - name: "Check that it's holding"
       text: "Take bearings on two fixed landmarks or watch your position on GPS to confirm the boat is holding station rather than continuing to drift."
+short:
+  - label: "Which anchor"
+    text: "Modern plow or spade types for sand and mud, a grapnel for rock and weed."
+  - label: "Chain and rode"
+    text: "Pay out far more than the depth suggests. The pull has to stay flat."
+  - label: "Most common mistake"
+    text: "Too little chain: the pull gets steep and the anchor drags."
+  - label: "At night"
+    text: "Show a white all-round light."
 ---
 
 Anchoring looks simple at first glance, but in practice it often goes wrong: the anchor doesn't hold, the boat suddenly swings across a neighbouring boat overnight, or the chain rattles out far too short. Safe anchoring is really a matter of **preparation and paying out the right amount of chain or rode**. This article explains the common anchor types, how an anchoring manoeuvre works, and which mistakes to avoid, so your next night at anchor is relaxed instead of restless.
@@ -65,6 +74,8 @@ Either way, the **right amount** of chain or rode paid out, known as scope, is e
 ## How much chain or rode should you pay out?
 
 As a rough guideline for most recreational boats: the flatter the angle of pull on the anchor, the better it digs in and the more securely it holds. That's why you pay out significantly more chain or rode than the water depth alone would suggest, the ratio of length paid out to water depth (including freeboard up to the bow roller) is known as scope. With rope alone you tend to pay out more than with heavy chain, because rope doesn't lie flat on its own. How much is appropriate in any given case depends on water depth, seabed type, expected wind, and the length of ground tackle you have on board. When in doubt, pay out more rather than less, and factor in the actual water depth as the water level rises or falls with the tide.
+
+<!-- zeichnung: ankern -->
 
 ## The anchoring manoeuvre step by step
 

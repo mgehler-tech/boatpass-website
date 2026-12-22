@@ -18,6 +18,15 @@ faq:
     answer: "Weil die Sorgfaltspflicht, Gewässerverunreinigungen zu vermeiden, ausdrücklich zu den Pflichten eines Sportbootführers gehört. Der ELWIS-Fragenkatalog prüft entsprechend Grundwissen zu Öl, Abfall, Abwasser und dem Verhalten in Naturschutzgebieten."
   - question: "Muss ich in Naturschutzgebieten besondere Regeln beachten?"
     answer: "Ja. In vielen Schutzgebieten gelten Fahrverbote, Geschwindigkeitsbegrenzungen oder Mindestabstände zu Ufer, Schilf und Flachwasserzonen. Diese Befahrensregelungen sind vor Ort ausgeschildert oder in den amtlichen Sportbootkarten verzeichnet und sollten vor der Tour geprüft werden."
+short:
+  - label: "Bilgenwasser"
+    text: "Nur über Bord, wenn es ölfrei ist. Sonst an eine Entsorgungsstation."
+  - label: "Chemietoilette"
+    text: "Inhalt an Land abgeben, viele Häfen haben dafür Stationen."
+  - label: "Schutzgebiete"
+    text: "Fahrverbote, Tempolimits und Mindestabstände vor der Tour prüfen."
+  - label: "In der Prüfung"
+    text: "Öl, Abfall, Abwasser und Verhalten in Naturschutzgebieten kommen dran."
 ---
 
 Ein Boot zu führen bedeutet auch, Verantwortung für das Gewässer zu übernehmen, auf dem man unterwegs ist. Öl, Abwasser und Müll gehören nicht ins Wasser, und in vielen Revieren gelten zusätzliche Regeln zum Schutz von Flora und Fauna. Dieser Artikel zeigt, welche Sorgfaltspflichten für Sportbootführer gelten, wie du dich im Alltag richtig verhältst und warum Umweltschutz auch in der SBF-Prüfung eine Rolle spielt.

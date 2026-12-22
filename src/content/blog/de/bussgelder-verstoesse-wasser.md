@@ -18,6 +18,15 @@ faq:
     answer: "Seit der Zusammenlegung der bis 2017 getrennten See- und Binnen-Verordnungen zur einheitlichen Sportbootführerscheinverordnung (SpFV) entscheidet für beide Geltungsbereiche, Binnen wie See, dieselbe Behörde über die Entziehung: die Generaldirektion Wasserstraßen und Schifffahrt (GDWS), etwa bei wiederholten Verstößen gegen Auflagen."
   - question: "Kann Gewässerverunreinigung durch ein Boot eine Straftat sein?"
     answer: "Ja. Wer unbefugt ein Gewässer verunreinigt, etwa durch das Ablassen von Öl oder Bilgenwasser, macht sich nach Paragraf 324 StGB strafbar. Es drohen Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe, unabhängig von etwaigen zusätzlichen Bußgeldern nach den Schifffahrtsordnungen."
+short:
+  - label: "Ohne Führerschein"
+    text: "Ordnungswidrigkeit. Verstöße gegen die BinSchStrO können bis zu 10.000 Euro kosten."
+  - label: "Nach einem Unfall"
+    text: "Folgen feststellen und Identität preisgeben. Wer das nicht tut, begeht eine Ordnungswidrigkeit."
+  - label: "Öl im Wasser"
+    text: "Straftat nach § 324 StGB: Geldstrafe oder bis zu fünf Jahre Haft."
+  - label: "Entzug des SBF"
+    text: "Darüber entscheidet die GDWS, für Binnen und See."
 ---
 
 Ein Bußgeldbescheid nach einer Bootskontrolle ist ärgerlich, aber verkraftbar. Aus manchen Verstößen auf dem Wasser wird jedoch mehr: der Entzug des [Sportbootführerscheins](/sbf-see/), ein Strafverfahren oder Ärger mit der Bootsversicherung. Wer weiß, welche Fehler besonders teuer werden können und warum, kann sie gezielt vermeiden. Dieser Artikel gibt einen Überblick über die häufigsten Verstöße, ihre rechtliche Einordnung und die tatsächlichen Konsequenzen, ganz ohne Panikmache, aber mit den nötigen Fakten.

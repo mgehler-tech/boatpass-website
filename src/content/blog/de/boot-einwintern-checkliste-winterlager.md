@@ -35,6 +35,15 @@ howTo:
       text: "Rumpf reinigen, Antifouling und Dichtungen prüfen und lose Ausrüstung wie Rettungswesten und Elektronik trocken einlagern."
     - name: "Abdeckung und Lagerort wählen"
       text: "Zwischen Wasser, Kran oder Trailer entscheiden, eine belüftete Persenning oder Halle wählen und auf gleichmäßige Gewichtsverteilung sowie Nagetierschutz achten."
+short:
+  - label: "Wann"
+    text: "Bevor dauerhafter Frost kommt. Viele beginnen, wenn die Nächte regelmäßig um den Gefrierpunkt liegen."
+  - label: "Motor"
+    text: "Kühlsystem entleeren oder mit Frostschutz spülen, Öl und Filter vor der Einlagerung wechseln."
+  - label: "Batterie"
+    text: "Bleibatterien voll geladen, kühl, trocken und frostfrei lagern."
+  - label: "Trinkwasser"
+    text: "Nur Frostschutz für Trinkwasseranlagen verwenden, nie Kühlerfrostschutz aus dem Auto."
 ---
 
 Sobald die Temperaturen fallen und die Saison sich dem Ende zuneigt, beginnt für viele Bootsbesitzer die wichtigste Wartungsphase des Jahres: das Einwintern. Wer sein Boot gründlich auf die kalte Jahreszeit vorbereitet, erspart sich im Frühjahr teure Reparaturen durch Frostschäden, korrodierte Bauteile oder eine leere Batterie. Dieser Artikel gibt dir eine praktische Checkliste an die Hand, damit du nichts Wichtiges übersiehst, egal ob dein Boot im Wasser, an Land oder auf dem Trailer überwintert.

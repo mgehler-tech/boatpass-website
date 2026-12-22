@@ -20,6 +20,15 @@ faq:
     answer: "Wer fahruntüchtig ein Boot führt, macht sich nach § 316 StGB strafbar; bei konkreter Gefährdung greift § 315a StGB mit bis zu zwei Jahren Freiheitsstrafe bei Fahrlässigkeit. Dazu drohen Bußgeld, Entzug des SBF durch die GDWS und der Verlust des Versicherungsschutzes."
   - question: "Dürfen Mitfahrer auf dem Boot Alkohol trinken?"
     answer: "Passagiere, die nicht das Boot führen, sind in der Regel an keine Promillegrenze gebunden. Wer aber später das Steuer übernehmen soll oder spontan die Schiffsführung übernimmt, wird rechtlich zum Schiffsführer und muss nüchtern bleiben. Auf Seeschifffahrtsstraßen darf der Schiffsführer eines Fahrgastschiffs während der Dienstzeit in Fahrt gar keinen Alkohol trinken (§ 3 Abs. 5 SeeSchStrO)."
+short:
+  - label: "Ab 0,5 Promille"
+    text: "Ordnungswidrigkeit: 350 bis 2.500 Euro auf Binnen-, 750 bis 2.500 Euro auf Seeschifffahrtsstraßen."
+  - label: "Ab 1,1 Promille"
+    text: "Straftat, auch ohne erkennbare Ausfälle."
+  - label: "Ab 0,3 Promille"
+    text: "Mit unsicherer Fahrweise oder Unfall kann es ebenfalls strafbar sein."
+  - label: "Mitfahrer"
+    text: "Dürfen in der Regel trinken, solange sie nicht ans Steuer gehen."
 ---
 
 Viele Bootfahrer glauben, auf dem Wasser gelten entweder exakt dieselben Regeln wie im Auto oder gar keine feste Promillegrenze. Beides ist so nicht richtig. Die Rechtslage für Schiffsführer auf deutschen Gewässern hat eine eigene Grenze, die strukturell an die Straßenverkehrsregel erinnert, aber auf einem anderen Gesetz beruht – und ab einem bestimmten Wert wird daraus unabhängig vom Straßenverkehrsrecht eine Straftat. Wer seinen [Sportbootführerschein](/sbf-see/) hat und regelmäßig auf Flüssen, Seen oder der Küste unterwegs ist, sollte die Regeln genau kennen. Denn die Konsequenzen von Fehlverhalten reichen vom Bußgeld über strafrechtliche Folgen bis zum Entzug des Führerscheins.

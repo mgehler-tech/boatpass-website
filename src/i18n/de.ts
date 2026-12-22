@@ -11,6 +11,9 @@ export const de = {
     getApp: 'App laden',
     // Dritte Gruppe im Ratgeber-Menü (Blog, FAQ)
     practiceGroup: 'Fragen üben',
+    practiceMenu: 'Fragen üben',
+    practiceRead: 'Mit Lösung lesen',
+    practiceTest: 'Prüfung simulieren',
     readGroup: 'Nachlesen',
     // aria-label des Sprachlinks im Header; beginnt mit dem sichtbaren Text
     // „EN", damit der zugängliche Name das Label enthält (WCAG 2.5.3).

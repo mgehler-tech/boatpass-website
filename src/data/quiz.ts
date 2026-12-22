@@ -16,8 +16,9 @@
  * die Scheine (SBF Binnen, gemeinsame Basisfragen, SBF See, SRC, UBI).
  */
 import questions from './quiz-questions.json';
+import radio from './radio-questions.json';
 
-export type QuizLicence = 'binnen' | 'see' | 'basis' | 'src' | 'ubi';
+export type QuizLicence = 'binnen' | 'see' | 'basis' | 'src' | 'ubi' | 'lrc';
 
 interface Localized {
   de: string;
@@ -26,6 +27,8 @@ interface Localized {
 
 export interface QuizQuestion {
   id: string;
+  /** Nummer im amtlichen Katalog (Funkseiten). */
+  number?: number;
   catalog: string;
   licence: QuizLicence;
   question: Localized;
@@ -37,10 +40,16 @@ export interface QuizQuestion {
 
 export const QUIZ_QUESTIONS = questions as QuizQuestion[];
 
+/** Je Funkzeugnis fünf amtliche Fragen für /ubi/, /src/ und /lrc/, nach denselben Regeln. */
+export const RADIO_QUESTIONS = radio as QuizQuestion[];
+/** Umfang der amtlichen Kataloge (ubi_2026.json, src_2018.json, lrc_2024.json). */
+export const RADIO_TOTAL = { ubi: 130, src: 180, lrc: 76 } as const;
+
 export const QUIZ_LICENCE_LABELS: Record<QuizLicence, Localized> = {
   binnen: { de: 'SBF Binnen', en: 'SBF Inland' },
   see: { de: 'SBF See', en: 'SBF Coastal' },
   basis: { de: 'SBF Binnen & See', en: 'SBF Inland & Coastal' },
   src: { de: 'SRC', en: 'SRC' },
   ubi: { de: 'UBI', en: 'UBI' },
+  lrc: { de: 'LRC', en: 'LRC' },
 };

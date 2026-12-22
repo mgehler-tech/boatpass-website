@@ -15,6 +15,15 @@ faq:
     answer: "Bei einer Patenthalse, also einer unfreiwilligen Halse, schlägt der Baum unkontrolliert auf die andere Seite. Laut amtlichem Fragenkatalog kann das zu Verletzungen der Crew, zu Riggschäden und zur Kenterung führen."
   - question: "Zeigt der Verklicker den wahren oder den scheinbaren Wind?"
     answer: "Stander und Verklicker zeigen in Fahrt den scheinbaren Wind, also den Wind, der sich aus wahrem Wind und Fahrtwind zusammensetzt. Die Richtung des wahren Windes erkennst du an Flaggen oder anderen Anzeichen an Land."
+short:
+  - label: "Wende"
+    text: "Der Bug dreht durch den Wind."
+  - label: "Halse"
+    text: "Das Heck dreht durch den Wind, der Großbaum schwenkt über das Boot. Vorher die Großschot dichtholen."
+  - label: "Patenthalse"
+    text: "Eine ungewollte Halse. Sie kann zu Verletzungen, Riggschäden und zur Kenterung führen."
+  - label: "Verklicker"
+    text: "Zeigt in Fahrt den scheinbaren Wind, nicht den wahren."
 ---
 
 Wer zum ersten Mal auf einem Segelboot sitzt, hört plötzlich Wörter wie anluven, raumschots oder Q-Wende, und ein Großbaum schwingt bedrohlich über den Kopf. Dabei folgt Segeln ein paar klaren Grundprinzipien, die sich gut verstehen lassen. Dieser Beitrag erklärt dir die Kurse zum Wind, die passende Segelstellung, den Unterschied zwischen wahrem und scheinbarem Wind sowie Wende und Halse, so dass du die Segelfragen für den SBF Binnen nicht nur auswendig lernst, sondern wirklich verstehst.

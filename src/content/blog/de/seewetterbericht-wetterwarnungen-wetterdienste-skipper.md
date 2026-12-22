@@ -30,6 +30,15 @@ faq:
     answer: "Eine Starkwindwarnung gilt ab 6 Beaufort, eine Sturmwarnung ab 8 Beaufort. Diese Schwellen solltest du kennen, um Warnmeldungen im Seewetterbericht richtig einzuordnen."
   - question: "Reicht eine Wetter-App für die Törnplanung aus?"
     answer: "Eine App ist eine sinnvolle Ergänzung, ersetzt aber nicht den offiziellen Seewetterbericht mit Warnungen. Als verantwortlicher Bootsführer solltest du dich vor der Fahrt an einer amtlichen Quelle wie dem DWD orientieren und dich nicht allein auf eine einzelne App verlassen."
+short:
+  - label: "Amtliche Quelle"
+    text: "Der Seewetterbericht des DWD unter dwd.de/seewetter, mehrmals täglich."
+  - label: "Warnungen"
+    text: "Starkwind ab 6 Beaufort, Sturm ab 8 Beaufort."
+  - label: "Ohne Mobilfunk"
+    text: "NAVTEX auf 518 kHz (Englisch) und 490 kHz (Deutsch), dazu UKW-Seefunk."
+  - label: "Wetter-App"
+    text: "Gute Ergänzung, ersetzt aber die amtliche Warnung nicht."
 ---
 
 Ein Blick aus dem Fenster reicht nicht, um sicher zu entscheiden, ob heute die richtige Zeit für einen Törn ist. Genauso wichtig wie das Verständnis von Windstärken und Wetterzeichen ist die Frage, **wo** du verlässliche, aktuelle Wetterinformationen herbekommst, bevor und während du unterwegs bist. Dieser Artikel stellt die wichtigsten offiziellen Wetterdienste für Sportbootfahrer vor: den Seewetterbericht des Deutschen Wetterdienstes, NAVTEX, UKW-Seefunk und Apps, und zeigt, wie du Warnungen für deine Planung richtig einordnest. Die meteorologischen Grundlagen wie die Beaufort-Skala erklärt unser Artikel zur [Wetterkunde für den SBF See](/blog/wetterkunde-beaufort/); hier geht es um die praktische Seite: die passenden Quellen finden und nutzen.

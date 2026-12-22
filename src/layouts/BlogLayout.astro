@@ -8,6 +8,7 @@ import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageFaq from '../components/page/PageFaq.astro';
 import '../styles/page.css';
 import '../styles/article.css';
+import '../styles/figures.css';
 import type { CollectionEntry } from 'astro:content';
 import { relatedPosts } from '../data/related';
 import { articleLinks } from '../data/article-links';
@@ -19,7 +20,7 @@ interface Props {
 }
 
 const { post, lang } = Astro.props;
-const { title, seoTitle, description, date, updated, readingTime, tags, author = 'Marius Gehler', image, imageAlt, altSlug, appPromo } = post.data;
+const { title, seoTitle, description, date, updated, readingTime, tags, author = 'Marius Gehler', image, imageAlt, altSlug, appPromo, short } = post.data;
 // <title> nutzt die Kurzform (falls gesetzt), H1 und Schema behalten den vollen Titel.
 const metaTitle = seoTitle ?? title;
 
@@ -244,6 +245,14 @@ const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720)
     <!-- Content -->
     <div class="article-main">
       <div class="article-body">
+        {short && (
+          <section class="ar-short" aria-labelledby="ar-short-title">
+            <p class="ar-short-title" id="ar-short-title">{lang === 'de' ? 'Kurz gesagt' : 'In short'}</p>
+            <dl>
+              {short.map((s) => <div><dt>{s.label}</dt><dd>{s.text}</dd></div>)}
+            </dl>
+          </section>
+        )}
         <slot />
       </div>
       {showToc && (

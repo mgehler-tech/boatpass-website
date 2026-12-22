@@ -34,6 +34,15 @@ howTo:
       text: "Avoid contact with the rail, shrouds, mast, and other conductive parts, stay as low in the boat as you can, and don't go into the water."
     - name: "Check the boat and electronics after a nearby strike"
       text: "Check the compass against known reference points, inspect GPS, radio, and the electrical system for damage, and look over the hull and fittings for scorch marks."
+short:
+  - label: "Distance"
+    text: "Divide the seconds between lightning and thunder by three to get the approximate kilometres."
+  - label: "30-30 rule"
+    text: "Under 30 seconds: get to safety. Only 30 minutes after the last thunder is it over."
+  - label: "Caught out"
+    text: "Head for a harbour or sheltered bay, life jackets on, stay low in the boat, don't touch metal."
+  - label: "After a strike"
+    text: "Check the compass, navigation equipment and hull."
 ---
 
 A glassy-calm lake, hardly any wind, and suddenly a dark wall of cloud builds on the horizon. Thunderstorms are one of the weather situations you need to take especially seriously on the water, because you're usually the most exposed point for a long way around, and there's no building nearby to duck into. This article explains how to spot an approaching thunderstorm early, how to prepare yourself and your boat, and how to behave on board once a storm is on top of you.

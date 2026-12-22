@@ -32,6 +32,15 @@ howTo:
       text: "Plane Alternativen und Pufferzeiten ein, falls sich die Abfahrt verzögert oder sich die Wetterlage ändert."
     - name: "Aktuelle Vorhersage kurz vor Fahrtantritt prüfen"
       text: "Prüfe die aktuelle Vorhersage kurz vor Fahrtantritt, da Wind und Luftdruck den tatsächlichen Wasserstand und die Stromverhältnisse gegenüber der Tabelle verschieben können."
+short:
+  - label: "Start"
+    text: "So legen, dass der Strom in Fahrtrichtung läuft. Gegenstrom kostet Zeit und Kraftstoff."
+  - label: "Tidenkalender"
+    text: "Zeiten und Höhen von Hoch- und Niedrigwasser an einem Bezugsort."
+  - label: "Stromatlas"
+    text: "Richtung und Stärke des Stroms im Verlauf einer Tide."
+  - label: "Häufiger Fehler"
+    text: "Nur auf den Startpunkt schauen und keine Reservezeit einplanen."
 ---
 
 Auf tidebeeinflussten Revieren wie der Nordsee, aber auch auf manchen Flüssen mit Gezeiteneinfluss, entscheidet die richtige Fahrtzeit oft darüber, ob ein Törn entspannt verläuft oder zur Zitterpartie wird. Wer Strömung und Tide bei der Planung berücksichtigt, spart nicht nur Sprit und Zeit, sondern reduziert auch das Risiko, an ungünstigen Stellen in Grundberührung oder gefährliche Verhältnisse zu geraten. Dieser Artikel zeigt, wie du als Sportbootführer die Grundlagen der Törnplanung mit Strömung und Tide praktisch angehst.

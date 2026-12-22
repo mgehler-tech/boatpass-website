@@ -18,6 +18,15 @@ faq:
     answer: "The SBF Coastal is required for the Baltic Sea, since it counts as a maritime waterway. Its smaller tidal range compared with the North Sea still makes it more approachable for beginners."
   - question: "How does the North Sea differ from the Baltic in navigational terms?"
     answer: "The North Sea, especially the Wadden Sea, has a much more pronounced tidal range, so water depths and channels change noticeably over the course of a day. That makes careful trip planning more essential than on the Baltic."
+short:
+  - label: "Mecklenburg lakes"
+    text: "On the federal waterways, the SBF Inland is enough."
+  - label: "Baltic and North Sea"
+    text: "SBF Coastal. The North Sea has a much larger tidal range and needs more careful planning."
+  - label: "Lake Constance"
+    text: "Instead of the SBF, the Lake Constance Boating Licence (BSP) applies."
+  - label: "State waters"
+    text: "Smaller waters follow state law."
 ---
 
 Germany offers a surprisingly wide range of boating regions, from calm lake districts to busy rivers and tidal coastlines. If you've just passed your [Sportbootführerschein](/en/sbf-exam/), the German sport boat licence, you're often left wondering which region actually fits your licence and your level of experience. This article walks you through the best-known regions and explains which licence applies where.

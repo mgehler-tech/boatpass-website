@@ -62,7 +62,8 @@ const legalLinks: FooterLink[] = [
   { href: de ? '/nutzungsbedingungen/' : '/en/terms/', label: t.footer.terms },
 ];
 
-// Gleiche Gruppen und Namen wie im Ratgeber-Menü des Headers.
+// Gleiche Gruppen und Namen wie im Header. Am Handy (mit JavaScript) klappen die
+// drei langen Gruppen auf; Über uns und Kontakt bleiben offen.
 const columns: { heading: string; links: FooterLink[] }[] = [
   { heading: de ? 'Lizenzen' : 'Licences', links: licenseLinks },
   { heading: t.nav.practiceGroup, links: practiceLinks },
@@ -82,10 +83,18 @@ const columns: { heading: string; links: FooterLink[] }[] = [
 
     <!-- Link-Spalten -->
     <div class="footer-cols">
-      {columns.map((col) => (
-        <div class="footer-col">
-          <h2 class="footer-col-title">{col.heading}</h2>
-          <ul class="footer-links">
+      {columns.map((col, i) => (
+        <div class:list={['footer-col', col.links === aboutLinks && 'footer-col--row']} data-footer-col>
+          <h2 class="footer-col-title">
+            <span class="footer-col-name">{col.heading}</span>
+            {col.links !== aboutLinks && (
+              <button type="button" class="footer-toggle" aria-expanded="false" aria-controls={`footer-links-${i}`}>
+                {col.heading}
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </button>
+            )}
+          </h2>
+          <ul class="footer-links" id={`footer-links-${i}`}>
             {col.links.map((link) => (
               <li>
                 <a href={link.href}>{link.label}</a>
@@ -123,6 +132,16 @@ const columns: { heading: string; links: FooterLink[] }[] = [
     </div>
   </div>
 </footer>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.footer-toggle').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const open = btn.getAttribute('aria-expanded') !== 'true';
+      btn.setAttribute('aria-expanded', String(open));
+      btn.closest('[data-footer-col]')?.classList.toggle('is-open', open);
+    });
+  });
+</script>
 
 <style>
   .site-footer {
@@ -178,6 +197,35 @@ const columns: { heading: string; links: FooterLink[] }[] = [
   }
   .footer-links a:hover { color: var(--h-ink); text-decoration: underline; text-underline-offset: 4px; }
 
+  .footer-toggle { display: none; }
+  @media (max-width: 639.98px) {
+    :global(.h-js) .footer-cols { display: block; margin-bottom: 20px; }
+    :global(.h-js) .footer-col { border-top: 1px solid var(--h-line-2); }
+    :global(.h-js) .footer-col-title { margin: 0; }
+    :global(.h-js) .footer-col:not(.footer-col--row) .footer-col-name { display: none; }
+    :global(.h-js) .footer-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      min-height: 52px;
+      padding: 0;
+      border: 0;
+      background: none;
+      font: 600 var(--h-t3)/1.4 var(--h-sans);
+      color: var(--h-ink);
+      text-align: left;
+      cursor: pointer;
+    }
+    .footer-toggle svg { flex: none; transition: transform 0.2s ease; }
+    .footer-toggle[aria-expanded='true'] svg { transform: rotate(180deg); }
+    :global(.h-js) .footer-col:not(.footer-col--row, .is-open) .footer-links { display: none; }
+    :global(.h-js) .footer-col.is-open .footer-links { padding-bottom: 10px; }
+    :global(.h-js) .footer-col--row .footer-col-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    :global(.h-js) .footer-col--row .footer-links { display: flex; flex-wrap: wrap; gap: 0 28px; padding-top: 8px; }
+    .footer-col--row { position: relative; }
+  }
+
   /* ── Social ── */
   .footer-social {
     display: flex;
@@ -223,8 +271,8 @@ const columns: { heading: string; links: FooterLink[] }[] = [
   .footer-legal-link:hover { color: var(--h-ink); text-decoration: underline; text-underline-offset: 4px; }
   .footer-made { margin: 0 0 0 auto; font-size: var(--h-t1); color: var(--h-muted); }
 
-  .site-footer a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
+  .site-footer :is(a, button):focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
   @media (prefers-reduced-motion: reduce) {
-    .footer-links a, .footer-social-links a { transition: none; }
+    .footer-links a, .footer-social-links a, .footer-toggle svg { transition: none; }
   }
 </style>

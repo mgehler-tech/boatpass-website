@@ -18,6 +18,15 @@ faq:
     answer: "Für die Ostsee ist der SBF See erforderlich, da es sich um Seeschifffahrtsstraßen handelt. Der geringere Tidenhub im Vergleich zur Nordsee macht sie für viele Einsteiger dennoch zugänglicher."
   - question: "Was unterscheidet die Nordsee navigatorisch von der Ostsee?"
     answer: "Die Nordsee, insbesondere das Wattenmeer, hat einen deutlich ausgeprägteren Tidenhub, wodurch sich Wassertiefen und Fahrrinnen im Tagesverlauf spürbar verändern. Das erfordert eine sorgfältigere Törnplanung als auf der Ostsee."
+short:
+  - label: "Seenplatte"
+    text: "Auf den Bundeswasserstraßen reicht der SBF Binnen."
+  - label: "Ostsee und Nordsee"
+    text: "SBF See. Die Nordsee hat viel mehr Tidenhub und verlangt genauere Planung."
+  - label: "Bodensee"
+    text: "Statt des SBF gilt das Bodensee-Schifferpatent."
+  - label: "Landesgewässer"
+    text: "Kleinere Gewässer folgen dem Landesrecht."
 ---
 
 Deutschland bietet eine überraschend große Bandbreite an Wassersport-Revieren, von ruhigen Seenplatten über belebte Flüsse bis zur tidenbeeinflussten Küste. Wer seinen [Sportbootführerschein](/sbf-pruefung-ablauf/) frisch in der Tasche hat, steht oft vor der Frage, welches Revier eigentlich zum eigenen Schein und zur eigenen Erfahrung passt. Dieser Artikel gibt dir einen Überblick über die bekanntesten Reviere und ordnet ein, welcher SBF dort jeweils gefragt ist.

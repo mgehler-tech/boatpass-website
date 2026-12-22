@@ -34,6 +34,15 @@ howTo:
       text: "Have the engine, electrics, radio and ground tackle explained, ask questions and, if possible, do a short test run."
     - name: "Sign the handover protocol"
       text: "Record all defects and damage in the handover protocol and have both sides sign it before you cast off."
+short:
+  - label: "Why"
+    text: "Once you take over, you are responsible. Damage must be in the handover protocol before you cast off."
+  - label: "In the handover protocol"
+    text: "Condition of hull and superstructure, tank levels, equipment, defects, both signatures, plus photos."
+  - label: "Briefing"
+    text: "Have the engine, electrics, radio, anchor gear and safety equipment shown to you."
+  - label: "Used boat"
+    text: "Check it just as carefully. For bigger purchases, an independent survey can be worthwhile."
 ---
 
 You passed the exam, the boat is at the pontoon, and all you want to do is head out. That is exactly the moment to take a calm look at the boat. A structured **handover check** takes a little time, protects you from unpleasant surprises underway, and with a charter boat saves you from disputes over damage you did not cause. This article shows what to check before you cast off for the first time.

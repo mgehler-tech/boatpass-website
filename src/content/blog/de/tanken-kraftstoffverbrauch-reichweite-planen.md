@@ -17,6 +17,15 @@ faq:
     answer: "Am zuverlässigsten ist die eigene Messung: vor der Fahrt volltanken, Betriebsstunden und gefahrene Strecke notieren und beim nächsten Volltanken die nachgefüllte Menge durch die Stunden teilen. Herstellerangaben und Tankanzeigen sind nur grobe Anhaltspunkte."
   - question: "Was tun, wenn beim Tanken Kraftstoff ins Wasser oder in die Bilge gelangt?"
     answer: "Kraftstoff oder Öl in der Bilge nimmst du mit Lappen oder Ölbindetüchern auf und entsorgst das Material an Land umweltgerecht. Spülmittel ist keine Lösung, weil es den Kraftstoff nur verteilt. Gelangt Kraftstoff ins Gewässer, meldest du das dem Hafenmeister oder den zuständigen Behörden."
+short:
+  - label: "Beim Tanken"
+    text: "Motor aus, keine elektrischen Schalter, kein offenes Feuer, Überlaufen verhindern."
+  - label: "Reserve"
+    text: "Drittelregel als Faustregel: ein Drittel hin, ein Drittel zurück, ein Drittel Reserve."
+  - label: "Verbrauch"
+    text: "Volltanken, Betriebsstunden notieren, beim nächsten Volltanken die Menge durch die Stunden teilen."
+  - label: "Kraftstoff in der Bilge"
+    text: "Mit Ölbindetüchern aufnehmen, kein Spülmittel."
 ---
 
 Ein leerer Tank ist auf dem Wasser deutlich ärgerlicher als an Land: Es gibt keinen Seitenstreifen, Wind und Strömung versetzen dich, und Hilfe ist nicht immer schnell da. Mit etwas Planung lässt sich das fast immer vermeiden. Hier geht es darum, wie du den Verbrauch deines Bootes realistisch einschätzt, Reichweite und Reserve berechnest und beim Tanken die Sicherheitsregeln einhältst, die auch im amtlichen Fragenkatalog stehen.

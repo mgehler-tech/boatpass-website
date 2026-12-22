@@ -18,6 +18,15 @@ faq:
     answer: "Aktuelle Werte liefern die Pegelstände der Wasserstraßen- und Schifffahrtsverwaltung, die Nachrichten für die Binnenschifffahrt (NfB) sowie die Elektronischen Wasserstraßen-Informationsdienste (ELWIS). Kartenwerke und Törnführer geben zumindest die Bezugswerte an."
   - question: "Was mache ich, wenn ich mir bei einer Durchfahrt nicht sicher bin?"
     answer: "Im Zweifel nicht durchfahren. Prüfe den aktuellen Pegelstand gegen den Bezugswert, fahre notfalls langsam heran und beobachte die Höhentafel, statt riskant auf Verdacht durchzufahren."
+short:
+  - label: "Steigt der Pegel"
+    text: "wird es unter der Brücke niedriger. Die Höhe ist kein fester Wert."
+  - label: "Höhenangaben"
+    text: "beziehen sich auf den Bezugswasserstand. Liegt der Pegel darüber, bleibt weniger Platz."
+  - label: "Aktuelle Werte"
+    text: "stehen in den Pegelständen der WSV, in den Nachrichten für die Binnenschifffahrt und in ELWIS."
+  - label: "Im Zweifel"
+    text: "nicht durchfahren."
 ---
 
 Eine Brücke, die gestern noch problemlos Platz für deinen Mast bot, kann heute nach starkem Regen deutlich niedriger wirken. Der Grund: Die **Durchfahrtshöhe** an Brücken ist keine feste Zahl, sondern hängt vom aktuellen Wasserstand ab. Wer das nicht auf dem Schirm hat, riskiert eine böse Kollision mit der Brückenunterkante. Dieser Artikel erklärt, wie Durchfahrtshöhen entstehen, wie du sie unterwegs richtig einschätzt und was dabei für den [SBF Binnen](/sbf-binnen/) wichtig ist.

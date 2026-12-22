@@ -2,21 +2,24 @@
 // Aufbau der Theorieprüfung als Bild: ein Kästchen je Frage, gefüllt so viele,
 // wie richtig sein müssen, offen so viele, wie falsch sein dürfen. Quelle der
 // Werte: ELWIS-Bewertungsschlüssel, wie auf den Scheinseiten.
-interface Props { lang: 'de' | 'en'; heading?: 'h2' | 'h3' }
-const { lang, heading: Heading = 'h3' } = Astro.props;
+interface Props { lang: 'de' | 'en'; heading?: 'h2' | 'h3'; /** Nur ein Schein, z. B. auf den Prüfungsfragen-Seiten. */ only?: 'binnen' | 'see' }
+const { lang, heading: Heading = 'h3', only } = Astro.props;
 const de = lang === 'de';
-const exams = [
+const all = [
   {
+    key: 'binnen',
     name: de ? 'SBF Binnen' : 'SBF Inland',
     sum: de ? '30 Fragen in 45 Minuten' : '30 questions in 45 minutes',
     parts: [[de ? 'Basisfragen' : 'Basic questions', 7, 5], [de ? 'Spezifische Fragen' : 'Specific questions', 23, 18]],
   },
   {
+    key: 'see',
     name: de ? 'SBF See' : 'SBF Coastal',
     sum: de ? '39 Fragen in 60 Minuten' : '39 questions in 60 minutes',
     parts: [[de ? 'Basisfragen' : 'Basic questions', 7, 5], [de ? 'See-Fragen' : 'Coastal questions', 23, 18], [de ? 'Navigationsaufgabe' : 'Navigation task', 9, 7]],
   },
-] as { name: string; sum: string; parts: [string, number, number][] }[];
+] as { key: string; name: string; sum: string; parts: [string, number, number][] }[];
+const exams = only ? all.filter((e) => e.key === only) : all;
 ---
 
 <div class="xp">

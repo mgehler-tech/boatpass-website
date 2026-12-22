@@ -22,6 +22,15 @@ faq:
     answer: "Nein. Als Brodica (Motorboot) gilt in Kroatien jedes Wasserfahrzeug mit mehr als 2,5 m Rumpflänge oder mehr als 5 kW Motorleistung, und dafür ist grundsätzlich ein Führerschein nötig. Die kursierende Ausnahme für Mietboote war nur ein Ministeriumsvorschlag von 2022 und nie in Kraft."
   - question: "Ab wann brauche ich in Italien wirklich einen Bootsführerschein?"
     answer: "Nach Art. 39 des Codice della Nautica da Diporto ist die Patente ab mehr als 30 kW (40,8 PS) oder bei Fahrten über 6 Seemeilen von der Küste Pflicht. Da Charteryachten meist stärker motorisiert sind, brauchst du in der Praxis den ICC Coastal."
+short:
+  - label: "Kroatien"
+    text: "SBF See mit ICC, auf Charteryachten in der Regel auch das SRC. Die 15-PS-Regel gilt dort nicht."
+  - label: "Niederlande"
+    text: "Auf Binnengewässern brauchst du einen Schein erst über 15 m Länge oder mehr als 20 km/h."
+  - label: "Italien"
+    text: "Pflicht ab mehr als 30 kW (40,8 PS) oder über 6 Seemeilen von der Küste."
+  - label: "Alter Papierschein"
+    text: "Enthält kein ICC. Lass ihn vorher beim DMYV oder DSV umschreiben."
 ---
 
 Der Sommerurlaub ist geplant, die Charteryacht gebucht – und dann die bange Frage: Reicht mein deutscher Sportbootführerschein im Ausland überhaupt? In den beliebtesten europäischen Segelrevieren – Kroatien, Niederlande, Italien – hast du als SBF-Inhaber grundsätzlich gute Karten. Aber jedes Land hat eigene Regeln, und wer unvorbereitet antritt, riskiert Ärger mit der Küstenwache. Dieser Artikel erklärt, was du wirklich wissen musst.

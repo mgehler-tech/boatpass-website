@@ -80,6 +80,8 @@ Neben den klassischen Vor- und Achterleinen (längs zum Boot geführt, vorne und
 - Der **Vorspring** verläuft vom Bug schräg nach achtern zu einem Poller am Steg und verhindert, dass das Boot nach vorn wegtreibt.
 - Der **Achterspring** verläuft vom Heck schräg nach vorn zu einem Poller am Steg und verhindert, dass das Boot nach achtern wegtreibt.
 
+<!-- zeichnung: laengsseits -->
+
 Springleinen sind besonders bei Strömung oder wechselndem Wind hilfreich, weil sie das Boot in Längsrichtung stabil halten, während Vor- und Achterleine eher seitlichen Bewegungen entgegenwirken. Ein Spring lässt sich zudem geschickt nutzen, um das Boot beim An- oder Ablegen kontrolliert um den Festmacherpunkt zu drehen, indem du gegen die feste Leine leicht Fahrt gibst.
 
 ## Fender richtig einsetzen

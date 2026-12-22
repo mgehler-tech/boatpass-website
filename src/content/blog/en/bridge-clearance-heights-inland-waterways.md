@@ -18,6 +18,15 @@ faq:
     answer: "Current data is published by the federal waterway authority's water level service, notices to inland skippers, and the ELWIS electronic waterway information service. Charts and cruising guides at least list the reference values."
   - question: "What should I do if I'm not sure a bridge will clear my boat?"
     answer: "When in doubt, don't go under. Double-check the current water level against the reference value, approach slowly and observe the clearance board if needed, rather than risking a guess."
+short:
+  - label: "When the water rises"
+    text: "there is less room under the bridge. The clearance is not a fixed value."
+  - label: "Published heights"
+    text: "refer to a reference water level. If the river is higher, you have less room."
+  - label: "Current values"
+    text: "are in the WSV water levels, the notices for inland navigation (NfB) and ELWIS."
+  - label: "If in doubt"
+    text: "don't go through."
 ---
 
 A bridge that gave your mast plenty of clearance yesterday can look a lot lower today after heavy rain. The reason: **bridge clearance** on inland waterways isn't a fixed number, it depends on the current water level. If you don't keep that in mind, you risk a nasty collision with the underside of a bridge. This article explains how clearance heights come about, how to judge them correctly underway, and why they matter for the [SBF Inland (SBF Binnen)](/en/sbf-inland/) exam.

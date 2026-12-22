@@ -18,6 +18,15 @@ faq:
     answer: "You can register three months before the minimum age: at 15 years 9 months for the SBF Inland and Coastal under power, and 13 years 9 months for the SBF Inland under sail. The licence is issued only at the actual minimum age; minors need a guardian's written consent."
   - question: "What is the DSV youth sailing certificate?"
     answer: "The DSV Jugendsegelschein (formerly Jüngstensegelschein) is a club-level certificate from the German Sailing Association for children from age 7; it can be taken until the 14th birthday and stays valid until the 17th birthday. It's not an official government licence, so it doesn't replace the recreational boating licence, but it serves as a training and racing credential within sailing clubs."
+short:
+  - label: "Without an engine"
+    text: "Rowing boat, canoe, kayak and SUP: no statutory minimum age."
+  - label: "Motorboat inland"
+    text: "From 16, even licence-free up to 15 HP. Exceptions exist only on certain stretches with a club card."
+  - label: "Boating licence"
+    text: "From 16 with an engine, from 14 for inland waters under sail."
+  - label: "Exam registration"
+    text: "Possible three months before you reach the minimum age."
 ---
 
 "Can my child take the helm yet?" It's a question most parents ask sooner or later on a family boating trip. The answer depends heavily on what kind of boat is involved: a canoe on a lake is a completely different legal matter from a motorboat on the Baltic Sea. This article explains which minimum age applies to which type of boat, when it makes sense to register for the recreational boating licence, and what parents should keep in mind when it comes to supervision and safety.

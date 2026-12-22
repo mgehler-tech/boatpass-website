@@ -51,7 +51,8 @@ const t = de
       byline: ['Geschrieben von', 'Gründer von BoatPass'],
       newest: 'Neu', min: 'Min.', all: 'Alle Artikel', sort: 'neueste zuerst',
       search: 'Artikel durchsuchen', filter: 'Nach Kategorie filtern', every: 'Alle',
-      none: 'Keine Artikel gefunden. Versuch einen anderen Suchbegriff.', more: 'Mehr laden',
+      none: 'Dazu gibt es noch keinen Artikel. Vielleicht hilft eines dieser Themen:',
+      topics: ['Prüfung', 'Kosten', 'Funk', 'Navigation', 'Vorfahrt', 'Knoten', 'Wetter', 'Ausland'], more: 'Mehr laden',
       way: 'Neu hier? Dein Weg', ctaTitle: 'Vom Lesen zum Bestehen',
       ctaText: 'Über 1.000 offizielle ELWIS-Prüfungsfragen, Prüfungssimulation und Fehlertraining.', cta: 'Kostenlos starten',
     }
@@ -61,7 +62,8 @@ const t = de
       byline: ['Written by', 'founder of BoatPass'],
       newest: 'New', min: 'min', all: 'All articles', sort: 'newest first',
       search: 'Search articles', filter: 'Filter by category', every: 'All',
-      none: 'No articles found. Try a different search term.', more: 'Load more',
+      none: 'No article on that yet. One of these topics might help:',
+      topics: ['Exam', 'Costs', 'Radio', 'Navigation', 'Right of way', 'Knots', 'Weather', 'Abroad'], more: 'Load more',
       way: 'New here? Your path', ctaTitle: 'From reading to passing',
       ctaText: 'Over 1,000 official ELWIS exam questions, exam simulation and mistake training.', cta: 'Start for free',
     };
@@ -173,7 +175,12 @@ const breadcrumbSchema = {
           {posts.map(post => <BlogCard post={post} lang={lang} />)}
         </ul>
 
-        <p id="blog-noresults" class="blog-noresults" hidden>{t.none}</p>
+        <div id="blog-noresults" class="blog-noresults" hidden>
+          <p>{t.none}</p>
+          <div class="pg-topics">
+            {t.topics.map((x) => <button type="button" class="pg-topic" data-topic={x}>{x}</button>)}
+          </div>
+        </div>
 
         <div class="blog-more">
           <button type="button" id="blog-more" class="h-btn2 blog-more-btn" aria-controls="blog-list" hidden>
@@ -287,7 +294,8 @@ const breadcrumbSchema = {
   :global(.h-js) .blog-list:not(.is-ready) > :global(.blog-row:nth-child(n+14)),
   :global(.h-js) .blog-list:not(.is-ready) > :global(.blog-row:first-child) { display: none; }
 
-  .blog-noresults { margin: 0; padding: 40px 20px; text-align: center; font-size: var(--h-t4); color: var(--h-muted); background: var(--h-card); border-radius: var(--h-r); }
+  .blog-noresults { padding: 24px 20px; font-size: var(--h-t4); line-height: 1.5; color: var(--h-text); background: var(--h-card); border-radius: var(--h-r); }
+  .blog-noresults p { margin: 0 0 14px; }
 
   .blog-more { display: flex; justify-content: center; margin-top: 20px; }
   .blog-more-btn { font-family: inherit; cursor: pointer; }
@@ -328,7 +336,7 @@ const breadcrumbSchema = {
 </style>
 
 <script>
-  import { matches as hit } from '../../scripts/search-text';
+  import { parse, score, via } from '../../scripts/search-text';
   /* Suche, Kategorie-Filter und „Mehr laden".
      - Gefiltert wird immer über ALLE Zeilen, nicht nur über die sichtbare Tranche.
      - Ohne Suche und Filter fehlt die erste Zeile: Sie steht als Aufmacher darüber.
@@ -339,10 +347,12 @@ const breadcrumbSchema = {
     const list = document.getElementById('blog-list');
     if (!list) return;
     const de = document.documentElement.lang === 'de';
+    const lang = de ? 'de' : 'en';
     const PARAM = de ? 'kategorie' : 'category';
     const BATCH = Number(list.dataset.batch) || 12;
     const rows = Array.from(list.querySelectorAll<HTMLElement>('.blog-row'));
     const lead = rows[0];
+    const fields = new Map(rows.map((r) => [r, [r.querySelector('.blog-row-link')?.textContent ?? '', r.dataset.search ?? '', r.dataset.heads ?? '']]));
     const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>('.cat-btn'));
     const searchInput = document.getElementById('blog-search') as HTMLInputElement | null;
     const noResults = document.getElementById('blog-noresults');
@@ -354,14 +364,25 @@ const breadcrumbSchema = {
     let activeCat = 'all';
     let query = '';
     let expanded = false;
+    let sorted = false; // Liste gerade nach Treffern statt nach Datum geordnet
 
     const apply = () => {
       const plain = activeCat === 'all' && query === '';
+      const parts = parse(query, lang);
+      const points = new Map(rows.map(row => [row, score(fields.get(row) ?? [], parts, lang)]));
       const matches = rows.filter(row => {
         if (plain && row === lead) return false;
         const tags = (row.dataset.tags || '').split(',');
-        return (activeCat === 'all' || tags.includes(activeCat)) && hit(row.dataset.search || '', query);
+        return (activeCat === 'all' || tags.includes(activeCat)) && (points.get(row) ?? 0) > 0;
       });
+      // Beste Treffer zuerst: Titel vor Beschreibung vor Zwischenüberschrift, bei
+      // Gleichstand neueste zuerst. Ohne Suche wieder die gewohnte Reihenfolge.
+      if (query !== '') matches.sort((a, b) => (points.get(b) ?? 0) - (points.get(a) ?? 0));
+      if (query !== '' || sorted) {
+        list.append(...matches, ...rows.filter(r => !matches.includes(r)));
+        if (query === '') list.append(...rows);
+        sorted = query !== '';
+      }
       const limit = expanded || query !== '' ? Infinity : BATCH;
       const matchSet = new Set(matches);
       rows.forEach(row => { row.hidden = !matchSet.has(row); });
@@ -382,6 +403,8 @@ const breadcrumbSchema = {
           ? shown < total ? `${shown} von ${total} Artikeln` : `${total} Artikel`
           : shown < total ? `${shown} of ${total} articles` : `${total} ${total === 1 ? 'article' : 'articles'}`;
       }
+      const also = query !== '' && total > 0 ? via(parts, lang) : '';
+      if (status && also) status.textContent += de ? `, auch zu „${also}“` : `, including ${also}`;
       list.classList.add('is-ready');
     };
 
@@ -414,6 +437,20 @@ const breadcrumbSchema = {
     searchInput?.addEventListener('input', () => {
       query = searchInput.value.trim();
       apply();
+    });
+
+    document.querySelectorAll<HTMLButtonElement>('[data-topic]').forEach(b => {
+      b.addEventListener('click', () => {
+        if (!searchInput) return;
+        searchInput.value = query = b.dataset.topic ?? '';
+        setCategory('all');
+        const url = new URL(window.location.href);
+        url.searchParams.delete(PARAM);
+        history.replaceState({}, '', url);
+        apply();
+        searchInput.focus({ preventScroll: true });
+        searchInput.scrollIntoView({ block: 'nearest' });
+      });
     });
 
     more?.addEventListener('click', () => {

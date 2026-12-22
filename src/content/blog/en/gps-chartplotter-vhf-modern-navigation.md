@@ -18,6 +18,15 @@ faq:
     answer: "AIS shows the position, course, speed, and name of other vessels that transmit a signal, which is especially valuable around larger commercial ships. It doesn't replace keeping a lookout, since smaller sport boats without a transponder remain invisible to you."
   - question: "Is the Sportbootführerschein enough to operate a VHF radio?"
     answer: "No, operating a radio also requires a separate radio operator's certificate, either the UBI for inland waterways or the SRC for coastal waters depending on your cruising area. This certificate must be obtained independently of the Sportbootführerschein."
+short:
+  - label: "GPS and plotter"
+    text: "A good addition, but no substitute for chart, compass and bearings."
+  - label: "Compass or GPS"
+    text: "The compass shows where the bow points. GPS shows your course over ground."
+  - label: "AIS"
+    text: "Only shows vessels that transmit. Small boats without a transponder stay invisible."
+  - label: "Radio"
+    text: "Needs its own certificate: UBI for inland waters, SRC for the coast."
 ---
 
 Hardly any modern sport boat goes without a GPS receiver, a chartplotter, or a VHF radio these days. These devices make boating more convenient and, in many situations, safer too. At the same time, they don't replace the fundamentals you learn for the [SBF See](/en/sbf-coastal/), Germany's Sportbootführerschein für See, the required licence for skippering sport boats above a certain engine power on coastal waters; instead, they build on top of them. This article explains how GPS, chartplotters, AIS, and VHF radio work together, where their strengths and limits lie, and how modern electronics fit sensibly into classic navigation.

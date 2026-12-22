@@ -7,25 +7,37 @@
 // Alle Fragen stehen im HTML; das Skript zeigt jeweils eine. Ohne JavaScript
 // bleibt der Block ausgeblendet (.h-js-only) – der Lernweg funktioniert dann
 // mit Text und Screenshot allein.
+//
+// Mit `questions` und `id` auch auf den Funkseiten im Einsatz: dort fünf
+// amtliche Fragen je Funkzeugnis (page/RadioQuestions.astro).
 import Icon from '../Icon.astro';
 import StoreCta from './StoreCta.astro';
 import { useTranslations } from '../../i18n/index';
-import { QUIZ_QUESTIONS, QUIZ_LICENCE_LABELS } from '../../data/quiz';
+import { QUIZ_QUESTIONS, QUIZ_LICENCE_LABELS, type QuizQuestion } from '../../data/quiz';
 
 interface Props {
   lang: 'de' | 'en';
+  /** Fragen statt der zehn der Startseite. */
+  questions?: QuizQuestion[];
+  id?: string;
+  /** Beschriftung im Kopf der Karte. */
+  label?: string;
+  /** Knopf nach der Auswertung: Text und data-cta-position. */
+  cta?: string;
+  ctaPosition?: string;
 }
 
-const { lang } = Astro.props;
-const q = useTranslations(lang).home.quiz;
+const { lang, questions = QUIZ_QUESTIONS, id = 'quiz', label, cta, ctaPosition = 'quiz-result' } = Astro.props;
+const home = useTranslations(lang).home;
+const q = home.quiz;
 const keys = ['A', 'B', 'C', 'D'];
-const total = QUIZ_QUESTIONS.length;
+const total = questions.length;
 const counter = (n: number) => q.counter.replace('{n}', String(n)).replace('{total}', String(total));
-const idBase = `hq-${lang}`;
+const idBase = id === 'quiz' ? `hq-${lang}` : id;
 ---
 
 <div
-  id="quiz"
+  id={id}
   class="hq h-js-only"
   data-quiz
   data-total={total}
@@ -39,20 +51,20 @@ const idBase = `hq-${lang}`;
   data-result-low={q.resultLow}
 >
   <div class="hq-head">
-    <span class="hq-label">{q.label}</span>
+    <span class="hq-label">{label ?? q.label}</span>
     <span class="hq-counter h-num" data-counter-text aria-hidden="true">{counter(1)}</span>
   </div>
 
   <!-- Logbuch-Strichliste: je Frage ein Feld, grün/rot sobald beantwortet. -->
   <ol class="hq-progress" aria-hidden="true">
-    {QUIZ_QUESTIONS.map((_, i) => <li class:list={['hq-seg', { 'is-current': i === 0 }]} data-seg={i}></li>)}
+    {questions.map((_, i) => <li class:list={['hq-seg', { 'is-current': i === 0 }]} data-seg={i}></li>)}
   </ol>
 
   <div class="hq-main">
-    {QUIZ_QUESTIONS.map((item, i) => (
+    {questions.map((item, i) => (
       <section class="hq-item" data-item={i} data-correct={item.correct} hidden={i !== 0} aria-labelledby={`${idBase}-q${i}`}>
         <p class="hq-source">
-          <span class="sr-only">{counter(i + 1)} · </span>{q.sourcePrefix} · {QUIZ_LICENCE_LABELS[item.licence][lang]}
+          <span class="sr-only">{counter(i + 1)} · </span>{item.number ? home.heroQuestionSource.replace('{n}', String(item.number)) : q.sourcePrefix} · {QUIZ_LICENCE_LABELS[item.licence][lang]}
         </p>
         <p class="hq-question" id={`${idBase}-q${i}`} tabindex="-1">{item.question[lang]}</p>
 
@@ -93,7 +105,7 @@ const idBase = `hq-${lang}`;
       <p class="hq-result-score h-num" id={`${idBase}-result`} tabindex="-1" data-result-score></p>
       <p class="hq-result-text" data-result-text></p>
       <div class="hq-result-actions">
-        <StoreCta lang={lang} position="quiz-result" />
+        <StoreCta lang={lang} position={ctaPosition} label={cta} />
         <button type="button" class="hq-restart" data-restart>
           <Icon name="refresh" size={16} strokeWidth={2} />{q.restart}
         </button>
@@ -236,6 +248,7 @@ const idBase = `hq-${lang}`;
     .hq-answer { gap: 10px; padding: 9px 12px 9px 9px; font-size: var(--h-t3); }
   }
 
+  .hq-text { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
   .hq-hint {
     margin: 14px 0 0;
     font-family: var(--h-sans);

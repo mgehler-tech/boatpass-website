@@ -18,6 +18,15 @@ faq:
     answer: "Ja. Bei verminderter Sicht müssen die Navigationslichter unabhängig von der Tageszeit gesetzt werden, egal ob dichter Nebel am Vormittag oder eine Schneeböe am Nachmittag herrscht."
   - question: "Wie oft muss ein fahrendes Boot bei Nebel Schallsignale geben?"
     answer: "Ein Fahrzeug in Fahrt gibt sein Schallsignal auf See mindestens alle zwei Minuten ab, ein Fahrzeug vor Anker läutet die Glocke in Abständen von höchstens einer Minute."
+short:
+  - label: "Tempo"
+    text: "So langsam, dass du rechtzeitig reagieren und stoppen kannst. Maschine bereithalten."
+  - label: "Lichter"
+    text: "Auch tagsüber setzen."
+  - label: "Schallsignale auf See"
+    text: "In Fahrt mindestens alle zwei Minuten, vor Anker die Glocke höchstens im Minutenabstand."
+  - label: "Ohne Radar auf Binnenschifffahrtsstraßen"
+    text: "Unverzüglich anlegen oder ankern."
 ---
 
 Nebelbänke ziehen oft überraschend schnell auf, und auch starker Regen oder Schneefall können die Sicht innerhalb weniger Minuten drastisch verschlechtern. Für die [SBF-Prüfung](/sbf-pruefung-ablauf/) ist das Thema **verminderte Sicht** ein fester Bestandteil, in der Praxis ist es sogar noch wichtiger: Wer nicht weiß, wie er sich verhalten muss, wenn er andere Fahrzeuge kaum noch oder gar nicht mehr sehen kann, geht ein erhebliches Risiko ein. Dieser Artikel erklärt, was verminderte Sicht rechtlich bedeutet, welche Regeln auf See und auf Binnenschifffahrtsstraßen gelten und wie du dich als Sportbootfahrer in der Praxis richtig verhältst.

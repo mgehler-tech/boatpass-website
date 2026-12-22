@@ -6,6 +6,7 @@ import PageStage from '../components/page/PageStage.astro';
 import PageFacts from '../components/page/PageFacts.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import { practiceUrl } from '../data/catalog';
+import ExamParts from '../components/ExamParts.astro';
 import CatalogHubTopics from '../components/catalog/CatalogHubTopics.astro';
 import Icon from '../components/Icon.astro';
 import type { IconName } from '../icons';
@@ -104,42 +105,21 @@ const faqSchema = {
       </div>
     </section>
 
+    <!-- Aufbau der Prüfung -->
+    <section class="pg-section">
+      <h2 class="pg-h2">So ist die Theorieprüfung aufgebaut</h2>
+      <ExamParts lang="de" only="binnen" />
+    </section>
+
     <!-- Der Katalog -->
     <section class="pg-section">
-      <h2 class="pg-h2">Der offizielle SBF-Binnen-Fragenkatalog</h2>
+      <h2 class="pg-h2">Woher die Fragen kommen</h2>
       <p class="pg-p">
-        Die <strong>Prüfungsfragen für den SBF Binnen</strong> stammen aus dem amtlichen Fragen- und Antwortenkatalog, den das <strong>Bundesverkehrsministerium</strong> im Verkehrsblatt bekannt gemacht hat und der über <strong>ELWIS</strong> kostenlos veröffentlicht wird. Für den Geltungsbereich <strong>unter Motor</strong> umfasst er <strong>72 Basisfragen und 181 spezifische Binnenfragen</strong> (zusammen 253 Fragen). Wer zusätzlich <strong>unter Segel</strong> fahren möchte, lernt 47 weitere Segelfragen.
-      </p>
-      <p class="pg-p">
-        In der echten Theorieprüfung wird daraus ein Bogen mit <strong>30 Fragen</strong> zusammengestellt – 7 Basisfragen und 23 spezifische Fragen. Wer den Katalog systematisch durcharbeitet, kennt am Prüfungstag jede mögliche Frage.
+        Die <strong>Prüfungsfragen für den SBF Binnen</strong> stammen aus dem amtlichen Fragen- und Antwortenkatalog, den das <strong>Bundesverkehrsministerium</strong> im Verkehrsblatt bekannt gemacht hat und der über <strong>ELWIS</strong> kostenlos veröffentlicht wird. Wer ihn systematisch durcharbeitet, kennt am Prüfungstag jede mögliche Frage.
       </p>
       <p class="pg-note pg-note--sm pg-note--after">
         Quelle: amtlicher Fragenkatalog des Bundesverkehrsministeriums, gültig seit 01.08.2023, kostenlos veröffentlicht über <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
       </p>
-    </section>
-
-
-    <!-- Aufbau der Prüfung -->
-    <section class="pg-section">
-      <h2 class="pg-h2">So ist die Theorieprüfung aufgebaut</h2>
-      <div class="pg-cards pg-cards--4">
-        <div class="pg-card">
-          <p class="pg-card-label">Prüfungsbogen</p>
-          <p class="pg-card-text">30 Fragen · 45 Minuten<br>Multiple Choice</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Basisfragen</p>
-          <p class="pg-card-text">7 Fragen<br>mind. 5 richtig</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Spezifische Fragen</p>
-          <p class="pg-card-text">23 Fragen<br>mind. 18 richtig</p>
-        </div>
-        <div class="pg-card">
-          <p class="pg-card-label">Fragenkatalog</p>
-          <p class="pg-card-text">253 Fragen (Motor)<br>+ 47 Segelfragen</p>
-        </div>
-      </div>
     </section>
 
     <!-- Effektiv üben -->

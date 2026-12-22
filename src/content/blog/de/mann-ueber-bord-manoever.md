@@ -56,6 +56,8 @@ Sobald der Prüfer „Mann über Bord!" (bzw. „Boje über Bord an Steuerbord/B
 
 Nimm sofort den Schub heraus und schlage das **Ruder hart auf die Seite des Verunglückten** ein. Dadurch dreht das **Heck – und damit die Schraube – vom Verunglückten weg**. Das ist der wichtigste Sicherheitsaspekt des gesamten Manövers: Niemals darf die drehende Schraube in die Nähe der Person geraten.
 
+<!-- zeichnung: mob -->
+
 ### 3. Verunglückten im Auge behalten
 
 Lass den Verunglückten **nicht aus den Augen**. An Bord wird üblicherweise eine Person abgestellt, die ununterbrochen mit ausgestrecktem Arm auf den Verunglückten zeigt. Auf dem Wasser ist eine treibende Person erstaunlich schnell nicht mehr zu sehen.

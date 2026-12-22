@@ -15,6 +15,15 @@ faq:
     answer: "On inland waters and on day trips close to shore, a liferaft is usually not carried. For trips further offshore or across open sea areas, however, it is an important piece of rescue equipment. What matters is the area, the distance from the coast, the water temperature and how quickly help can reach you."
   - question: "How often does a liferaft need servicing?"
     answer: "A liferaft must be inspected and repacked by an approved service station as specified by the manufacturer, and at least every two years. This is also the answer the official SBF question catalogue gives for inflatable life-saving equipment. The date of the next service is usually shown on the container or in the service record."
+short:
+  - label: "Mandatory list"
+    text: "Germany has no comprehensive one for private boats. Individual duties come from rules such as the COLREGs."
+  - label: "Responsibility"
+    text: "The equipment has to suit the boat, the waters and the crew. As skipper, that is up to you."
+  - label: "Liferaft"
+    text: "Not usual close to land and on inland waters, but important further offshore."
+  - label: "Servicing"
+    text: "The liferaft as specified by the manufacturer, at least every two years."
 ---
 
 Having life jackets on board is a given for most boaters. But what else belongs on a recreational boat so that you are not empty-handed in an emergency? This article gives you an overview of the most important **rescue equipment** and other **safety gear**, from lifebuoy and fire extinguisher to the **liferaft**, and shows you how to choose it to suit your boat and your waters. It is written with the German boating licence, the **Sportbootführerschein (SBF)**, in mind.

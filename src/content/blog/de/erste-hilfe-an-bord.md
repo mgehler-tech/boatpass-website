@@ -30,6 +30,13 @@ howTo:
       text: "Wechsle im Verhältnis 30 Kompressionen zu 2 Beatmungen, bis professionelle Hilfe übernimmt oder die Person wieder normal atmet. Nach einem Ertrinkungsunfall beginnst du mit fünf Beatmungen."
     - name: "Defibrillator einsetzen, falls vorhanden"
       text: "Setze einen an Bord oder in erreichbarer Nähe vorhandenen Defibrillator (AED) so früh wie möglich ein, das Gerät führt akustisch durch die Anwendung."
+short:
+  - label: "Notruf auf See"
+    text: "UKW-Kanal 16 mit Schiffsname, Position, Art des Notfalls und Personenzahl. Mit Empfang auch 112."
+  - label: "Keine normale Atmung"
+    text: "Notruf, dann Herzdruckmassage: 100 bis 120 pro Minute, 5 bis 6 cm tief."
+  - label: "Unterkühlung"
+    text: "Raus aus Wind und Nässe, trockene Kleidung, langsam wärmen, Gliedmaßen nicht massieren."
 ---
 
 Auf dem Wasser ist Hilfe oft weiter weg als an Land: kein Krankenwagen, der in wenigen Minuten da ist, sondern Funkkontakt, Anfahrtszeit und manchmal ein Rettungsboot, das erst noch auslaufen muss. Genau deshalb ist jeder Skipper in einem Notfall zunächst auf sich selbst gestellt. Dieser Artikel fasst zusammen, welche Erste-Hilfe-Grundlagen an Bord besonders wichtig sind und wie du in den häufigsten Notfallsituationen richtig reagierst.

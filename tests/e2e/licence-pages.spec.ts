@@ -134,8 +134,9 @@ test.describe('SBF Binnen vollständig', () => {
     await expect(page.locator('.pg-table table')).toHaveCount(1);
     await expect(page.locator('.pg-table thead th').first()).toHaveText('Merkmal');
     await expect(page.locator('.pg-faq .pg-faq-item')).toHaveCount(5);
-    // Erste Zeilenliste ist seit dem Design-Audit 28.11.2026 „So hilft BoatPass" (4), die Themen (Basisfragen + 8, verlinkt: Audit 2, U11) folgen später.
-    await expect(page.locator('.pg-rows').first().locator('.pg-row')).toHaveCount(4);
+    // Runde 3: erst die Themen (Basisfragen + 8, verlinkt: Audit 2, U11), dann „So hilft BoatPass" (4).
+    await expect(page.locator('.pg-rows').nth(0).locator('a.pg-row')).toHaveCount(9);
+    await expect(page.locator('.pg-rows').nth(1).locator('.pg-row')).toHaveCount(4);
     await expect(page.locator('.pg-section', { has: page.locator('h2', { hasText: 'Lernen nach Kategorie' }) }).locator('a.pg-row')).toHaveCount(9);
     // 6 statt 30: die lange Linkliste hat erschlagen, der Rest steht im Ratgeber (Design-Audit 28.11.2026).
     await expect(page.locator('.pg-section--related ul.pg-related a')).toHaveCount(6);
@@ -182,7 +183,10 @@ test.describe('Lizenzseiten: Produktabschnitt oben, kurze Linkliste', () => {
       // „Auf den Punkt" steht im ersten Abschnitt statt in einem eigenen (Audit 2, R6).
       await expect(sections.nth(0).locator('.pg-answer')).toHaveCount(1);
       await expect(sections.nth(0).locator('h2.pg-h2')).toHaveText(/^(Was ist|What is)/);
-      await expect(sections.nth(1).locator('h2.pg-h2')).toHaveText(product);
+      // SBF-Seiten: dazwischen die Themen des Katalogs (Runde 3).
+      const topics = /sbf-/.test(path);
+      if (topics) await expect(sections.nth(1).locator('h2.pg-h2')).toHaveText(/^(Lernen nach Kategorie|Learn by category)$/);
+      await expect(sections.nth(topics ? 2 : 1).locator('h2.pg-h2')).toHaveText(product);
       const related = page.locator('.pg-section--related');
       await expect(related.locator('ul.pg-related a')).toHaveCount(6);
       await expect(related.locator(`a.pg-link[href="${blog}"]`)).toHaveCount(1);
@@ -267,7 +271,7 @@ test.describe('Funkseiten EN: Badge und Modul-Karte', () => {
     await page.goto('/en/ubi/');
     await expect(page.locator('.pg-head .pg-badge')).toBeVisible();
     await expect(page.locator('.pg-head .pg-badge')).toContainText('€');
-    await expect(page.locator('.pg-cta a[data-cta-position="page-module"]')).toBeVisible();
+    await expect(page.locator('.rq a[data-cta-position="page-module"]')).toBeVisible();
     // Ohne den QR-Code im Abschlussband, der erst ab 900 px Breite steht.
     await expect(page.locator('main a[href="/en/app/"]').filter({ visible: true })).toHaveCount(3);
     await expect(page.locator('main a[href*="play.google.com"]:not([data-store])')).toHaveCount(0);
@@ -275,15 +279,16 @@ test.describe('Funkseiten EN: Badge und Modul-Karte', () => {
 });
 
 test.describe('Funkseiten: Badge und Modul-Karte', () => {
-  test('UBI: Badge mit Preis im Kopf (375px), Modul-Karte ohne Verlauf, drei Store-Links', async ({ page }) => {
+  test('UBI: Badge mit Preis im Kopf (375px), Fragen mit Preis, drei Store-Links', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
     await page.goto('/ubi/');
     await expect(page.locator('.pg-head .pg-badge')).toBeVisible();
     await expect(page.locator('.pg-head .pg-badge')).toContainText('€');
-    const cta = page.locator('.pg-cta');
-    await expect(cta).toHaveCount(1);
-    expect(await cta.evaluate(el => getComputedStyle(el).backgroundImage)).toBe('none');
-    await expect(cta.locator('h2')).toContainText('BoatPass UBI-Modul');
+    // Seit Runde 3 statt des Kastens „Jetzt verfügbar“: fünf amtliche Fragen mit Preis und Knopf.
+    await expect(page.locator('.pg-cta')).toHaveCount(0);
+    const cta = page.locator('.rq');
+    await expect(cta.locator('h2')).toContainText('fünf amtliche Fragen zum UBI');
+    await expect(cta.locator('.rq-price')).toContainText('€');
     await expect(cta.locator('a[data-cta-position="page-module"]')).toBeVisible();
     // Geräteweiche entscheidet nach User-Agent, nicht nach Breite: Playwright-Chromium ist „desktop",
     // die drei generischen Play-Links (Kopf, Modul, Abschluss) stehen deshalb auf /app/.

@@ -15,6 +15,15 @@ faq:
     answer: "In an accidental gybe the boom slams across to the other side without control. According to the official question catalogue, this can cause injuries to the crew, damage to the rig and capsizing."
   - question: "Does the wind vane show the true or the apparent wind?"
     answer: "While the boat is moving, burgees and wind vanes show the apparent wind, which combines the true wind with the headwind created by the boat's own motion. You can tell the direction of the true wind from flags or other signs on shore."
+short:
+  - label: "Tacking"
+    text: "The bow turns through the wind."
+  - label: "Gybing"
+    text: "The stern turns through the wind and the boom swings across the boat. Haul in the mainsheet first."
+  - label: "Accidental gybe"
+    text: "An unintended gybe. It can cause injuries, rig damage and capsizing."
+  - label: "Wind vane"
+    text: "Under way it shows the apparent wind, not the true wind."
 ---
 
 The first time you step onto a sailing boat, you suddenly hear words like luffing up, broad reach or "Q-turn", while a boom swings menacingly over your head. Yet sailing follows a handful of clear principles that are easy to grasp. This article explains the points of sail, how to set your sails, the difference between true and apparent wind, and how to tack and gybe, so that you don't just memorise the sailing questions for the German inland boating licence (*SBF Binnen*) but actually understand them.

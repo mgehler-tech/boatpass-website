@@ -15,6 +15,15 @@ faq:
     answer: "Eine gesetzliche Pflicht gibt es nicht, sinnvoll ist eine Hundeschwimmweste aber fast immer. Wichtig sind eine gute Passform, ein stabiler Haltegriff auf dem Rücken zum Herausheben und eine auffällige Farbe. Die Norm EN ISO 12402 gilt nur für Personen, bei Hundewesten kommt es deshalb besonders auf die eigene Prüfung von Sitz und Verarbeitung an."
   - question: "Was tun, wenn der Hund über Bord fällt?"
     answer: "Nicht hinterherspringen. Behandle die Situation wie ein Mann-über-Bord-Manöver: den Hund im Blick behalten, Motor bzw. Propeller vom Tier fernhalten, ruhig zurückmanövrieren und den Hund am Haltegriff der Weste an Bord ziehen. Wer selbst ins Wasser springt, bringt eine zweite Person in Gefahr."
+short:
+  - label: "Kinder"
+    text: "An Deck und im offenen Boot immer Rettungsweste, auch im Hafen. Eine Tragepflicht steht nicht in der BinSchStrO."
+  - label: "Hund"
+    text: "Keine Pflicht, aber sinnvoll: eine gut sitzende Weste mit Haltegriff in auffälliger Farbe."
+  - label: "Hund über Bord"
+    text: "Nicht hinterherspringen. Im Blick behalten, Propeller fernhalten, am Haltegriff herausziehen."
+  - label: "Beim Baden"
+    text: "Der Motor ist aus."
 ---
 
 Ein Tag auf dem Wasser mit der ganzen Familie, vielleicht noch mit dem Hund an Bord, gehört für viele zu den schönsten Seiten am Bootfahren. Gleichzeitig verändern Kinder und Tiere die Lage an Bord spürbar: Sie bewegen sich unberechenbarer, schätzen Gefahren anders ein und sind im Wasser deutlich verletzlicher als erwachsene Crewmitglieder. In diesem Artikel erfährst du, wie du Rettungswesten richtig auswählst, welche Bordregeln sich bewährt haben und wie du dich auf typische Notfälle mit Kind oder Hund vorbereitest.

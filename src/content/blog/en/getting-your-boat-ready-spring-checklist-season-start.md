@@ -38,6 +38,15 @@ howTo:
       text: "Confirm boat papers and registration are valid, review your insurance coverage, and sort out your slip and launch date early."
     - name: "Use the first outing as a shakedown run"
       text: "In calm weather and familiar waters, test all systems under real conditions before heading out on a longer trip."
+short:
+  - label: "When"
+    text: "A few weeks before the first trip, so there is time for spare parts and the workshop."
+  - label: "Engine"
+    text: "Check oil level, spark plugs and fuel system, and the cooling water pump when you start up."
+  - label: "Safety"
+    text: "Check life jackets, the expiry dates of your flares and the first-aid kit."
+  - label: "First trip"
+    text: "Plan it as a calm test run in familiar waters."
 ---
 
 After months in winter storage, most boat owners want to cast off the moment the first warm days arrive. But launching a boat without checking it over first risks unpleasant surprises out on the water, from a weak battery to a leak that developed unnoticed during the off-season. This article gives you a practical checklist so your boat starts the new season safely and reliably.

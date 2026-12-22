@@ -16,6 +16,15 @@ faq:
     answer: "Der SBF See ist eine Fahrerlaubnis für Boote mit Antriebsmaschine (§ 4 SpFV). Reines Segeln ist auf Seeschifffahrtsstraßen führerscheinfrei. Für eine Segelyacht mit mehr als 11,03 kW Motorleistung brauchst du trotzdem den SBF See. Der Fragenkatalog umfasst 285 Fragen ohne gesonderten Segelblock, das Mindestalter liegt einheitlich bei 16 Jahren. Praktische Segelerfahrung sollte man trotzdem gezielt sammeln."
   - question: "Lohnt es sich, Motor und Segel gemeinsam zu lernen?"
     answer: "Wer sich noch nicht festlegen will oder ohnehin beides fahren möchte, spart mit einer gemeinsamen Vorbereitung eine spätere Zusatzprüfung samt neuer Anmeldung und Gebühr, zumal die Basisfragen identisch sind. Wer sicher nur Motorboot fährt, kann sich die 47 Segelfragen und die Segelpraxis sparen."
+short:
+  - label: "SBF Binnen"
+    text: "Motor und Segel sind getrennt. Segeln bringt 47 Fragen und eine eigene Praxisprüfung mit."
+  - label: "SBF See"
+    text: "Gilt für Boote mit Motor. Reines Segeln ist auf Seeschifffahrtsstraßen führerscheinfrei."
+  - label: "Mindestalter"
+    text: "16 Jahre unter Motor, 14 Jahre unter Segel beim SBF Binnen."
+  - label: "Beides zusammen"
+    text: "Spart eine spätere Zusatzprüfung samt Anmeldung und Gebühr."
 ---
 
 Bevor du mit der Vorbereitung auf den Sportbootführerschein loslegst, stellt sich eine Grundsatzfrage: Willst du vor allem Motorboot fahren, willst du segeln, oder beides? Diese Entscheidung wirkt sich nicht nur auf den Führerschein selbst aus, sondern auch auf den Lernstoff, die praktische Prüfung und den Aufwand bis zur Prüfungsreife. Dieser Beitrag ordnet die Unterschiede, damit du gezielt planen kannst.

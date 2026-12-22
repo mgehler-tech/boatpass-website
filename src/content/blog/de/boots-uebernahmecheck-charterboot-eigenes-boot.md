@@ -34,6 +34,15 @@ howTo:
       text: "Lass dir Motor, Bordelektrik, Funk und Ankergeschirr erklären, stelle Fragen und fahre möglichst eine kurze Probefahrt."
     - name: "Übergabeprotokoll unterschreiben"
       text: "Halte alle Mängel und Schäden im Übergabeprotokoll fest und lass es von beiden Seiten unterschreiben, bevor du ablegst."
+short:
+  - label: "Warum"
+    text: "Mit der Übernahme trägst du die Verantwortung. Schäden müssen vor dem Ablegen im Protokoll stehen."
+  - label: "Ins Protokoll"
+    text: "Zustand von Rumpf und Aufbauten, Tankstände, Ausrüstung, Mängel, beide Unterschriften, dazu Fotos."
+  - label: "Einweisung"
+    text: "Motor, Bordelektrik, Funk, Ankergeschirr und Sicherheitsausrüstung zeigen lassen."
+  - label: "Gebrauchtboot"
+    text: "Genauso prüfen. Bei größeren Anschaffungen lohnt ein unabhängiges Gutachten."
 ---
 
 Der Schein ist bestanden, das Boot liegt am Steg, und du willst eigentlich nur noch losfahren. Genau in diesem Moment lohnt sich ein ruhiger Blick aufs Boot. Ein strukturierter **Übernahmecheck** braucht etwas Zeit, schützt dich vor unangenehmen Überraschungen unterwegs und bewahrt dich bei Charter vor Streit um Schäden, die du nicht verursacht hast. Dieser Beitrag zeigt, was du prüfen solltest, bevor du zum ersten Mal ablegst.

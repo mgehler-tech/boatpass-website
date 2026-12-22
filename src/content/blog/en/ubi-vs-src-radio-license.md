@@ -20,6 +20,15 @@ faq:
     answer: "The SRC theory exam consists of 24 multiple-choice questions in 30 minutes (at least 19 correct), plus a practical component on a DSC radio and an English-language component. The official exam fee through DSV/DMYV is roughly 128 euros."
   - question: "Do I need both radio certificates – UBI and SRC?"
     answer: "That depends on your area of operation. The UBI is enough if you only boat on inland waters, and the SRC if you only operate along the coast. If you cover both areas, you need both certificates. It is best to start with the SRC, because a shortened supplementary exam is then enough for the UBI."
+short:
+  - label: "UBI"
+    text: "For inland waterways: 22 questions in 60 minutes, fee around 109 euros."
+  - label: "SRC"
+    text: "For the coast: 24 questions in 30 minutes plus an English part, fee around 128 euros."
+  - label: "Both areas"
+    text: "Start with the SRC, then a shortened supplementary exam is enough for the UBI."
+  - label: "With the SBF alone"
+    text: "Not enough once you operate a VHF radio on board."
 ---
 
 The moment you have a VHF radio on board, the Sportbootführerschein (SBF) alone is not enough. Operating a VHF radio station in German waters requires its own certificate, and this is exactly where many aspiring skippers get confused between two abbreviations: **UBI** and **SRC**. They sound similar but cover completely different areas of operation. This article explains what each certificate actually is, who needs which one, and how to prepare.

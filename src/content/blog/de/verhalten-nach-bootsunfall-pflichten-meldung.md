@@ -34,6 +34,15 @@ howTo:
       text: "Vor der Weiterfahrt Rumpf, Ruder und Antrieb kontrollieren und im Zweifel Hilfe anfordern statt mit einem beschädigten Boot ein zusätzliches Risiko einzugehen."
     - name: "Versicherung unverzüglich informieren"
       text: "Den Unfall der eigenen Bootsversicherung ohne schuldhaftes Zögern melden, notfalls zunächst formlos per Telefon oder E-Mail."
+short:
+  - label: "Zuerst"
+    text: "Anhalten, allen helfen, Unfallfolgen feststellen und deine Identität angeben."
+  - label: "Polizei"
+    text: "Bei Verletzten, größeren Schäden, Umweltgefahr oder Streit um die Schuld, notfalls über 110."
+  - label: "Beweise"
+    text: "Fotos, GPS-Position, Kontaktdaten, Zeugen und ein Eintrag im Bordbuch."
+  - label: "Versicherung"
+    text: "Unverzüglich melden, nicht erst im Heimathafen."
 ---
 
 Ein Zusammenstoß mit einem anderen Boot, eine Grundberührung oder ein Sturz an Bord: Bootsunfälle passieren selten dramatisch, aber sie passieren. Wer in dem Moment weiß, was zu tun ist, statt es erst hinterher herauszufinden, schützt sich selbst, andere Beteiligte und im Zweifel auch seinen Versicherungsschutz. Dieser Artikel erklärt, welche Pflichten nach einem Unfall auf dem Wasser gelten, wann und wie du ihn melden musst und worauf es bei der Beweissicherung ankommt.

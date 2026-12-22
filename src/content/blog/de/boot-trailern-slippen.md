@@ -34,6 +34,15 @@ howTo:
       text: "Vertäue das Boot sofort, sobald es frei schwimmt, an einem Steg, einer Boje oder mit der Person, die im Boot wartet."
     - name: "Trailer zügig aus der Rampe fahren"
       text: "Fahre den Trailer zügig aus der Rampe, damit die nächste Person mit ihrem Gespann slippen kann, und parke das leere Gespann erst danach."
+short:
+  - label: "Führerschein"
+    text: "Fürs Gespann zählt deine Kfz-Fahrerlaubnis, nicht der Sportbootführerschein."
+  - label: "Verzurren"
+    text: "Bug mit Sicherungsseil oder Kette ohne Spiel, dazu Spanngurte im Heckbereich."
+  - label: "Vor dem Slippen"
+    text: "Ablaufstopfen einsetzen. Er wird gern vergessen."
+  - label: "An der Rampe"
+    text: "Rückwärts, bis die Räder gerade im Wasser stehen, dann Feststellbremse, Boot an der Leine halten und lösen."
 ---
 
 Ein eigener Bootstrailer eröffnet dir Freiheiten, die ein fester Liegeplatz nicht bietet: Du kannst dein Boot mit zu unterschiedlichen Gewässern nehmen, es zu Hause winterfest abstellen und musst keine dauerhafte Liegeplatzmiete zahlen. Doch wer trailert, übernimmt auch Verantwortung, die über das reine Bootfahren hinausgeht, vom rechtssicheren Transport auf der Straße bis zum kontrollierten Slippen am Gewässer. Dieser Artikel gibt dir einen praktischen Überblick über das, was du zum Thema Trailern und Slippen wissen solltest.

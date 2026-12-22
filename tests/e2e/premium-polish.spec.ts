@@ -91,13 +91,13 @@ test.describe('ThemeToggle', () => {
 });
 
 test.describe('Header', () => {
-  test('has four nav entries, a DE|EN pill, a theme pill and a CTA', async ({ page }) => {
+  test('has five nav entries, a DE|EN pill, a theme pill and a CTA', async ({ page }) => {
     await page.goto('/');
-    await expect(page.locator('nav.site-nav > *')).toHaveCount(4);
-    // „Ratgeber" statt „Blog" (Audit 2, W9); Fragebögen stehen im Menü (U12).
+    await expect(page.locator('nav.site-nav > *')).toHaveCount(5);
+    // „Ratgeber" statt „Blog" (Audit 2, W9); Fragebögen stehen unter „Fragen üben“ (Runde 3).
     await expect(page.locator('nav.site-nav a', { hasText: 'Blog' })).toHaveCount(0);
     await expect(page.locator('#guides-menu a', { hasText: 'Alle Artikel' })).toHaveCount(1);
-    await expect(page.locator('#guides-menu a[href$="/fragebogen/"]')).toHaveCount(2);
+    await expect(page.locator('#practice-menu a.nav-mega-item[href$="/fragebogen/"]')).toHaveCount(2);
     await expect(page.locator('#guides-menu a', { hasText: 'FAQ' })).toHaveCount(1);
     const lang = page.locator('header nav.lang-switcher a.lang-option');
     await expect(lang).toHaveCount(2);
@@ -112,7 +112,7 @@ test.describe('Header', () => {
     await expect(page.locator('#guides-menu .nav-mega-icon, #licenses-menu .nav-mega-icon')).toHaveCount(0);
   });
 
-  // Ratgeber: zwei Spalten plus Kachel; der App-Vergleich ist ein Eintrag,
+  // Ratgeber: eine Spalte plus Kachel; der App-Vergleich ist ein Eintrag,
   // die Unterseiten verlinkt /sbf-app/ selbst. Keine toten "bald"-Einträge.
   test('mega menus list only clickable entries, the app comparison is one link (DE and EN)', async ({ page }) => {
     for (const { path, compare, label } of [
@@ -120,7 +120,8 @@ test.describe('Header', () => {
       { path: '/en/', compare: '/en/sbf-app/', label: 'Apps compared' },
     ]) {
       await page.goto(path);
-      await expect(page.locator('#guides-menu .nav-mega-col')).toHaveCount(2);
+      await expect(page.locator('#guides-menu .nav-mega-col')).toHaveCount(1);
+      await expect(page.locator('#practice-menu .nav-mega-col')).toHaveCount(2);
       await expect(page.locator('#guides-menu .nav-mega-promo')).toHaveCount(1);
       const link = page.locator(`#guides-menu a.nav-mega-item[href="${compare}"]`);
       await expect(link).toHaveCount(1);
@@ -129,7 +130,7 @@ test.describe('Header', () => {
       await expect(page.locator(`#mobile-acc-guides-body a[href="${compare}"]`)).toHaveCount(1);
       await expect(page.locator('#mobile-acc-guides-body a[href*="-app"]:not([href$="/sbf-app/"])')).toHaveCount(0);
       // Jeder Eintrag beider Menüs ist ein Link (früher: Bodenseeschifferpatent "bald").
-      await expect(page.locator('#licenses-menu .nav-mega-item:not(a), #guides-menu .nav-mega-item:not(a)')).toHaveCount(0);
+      await expect(page.locator('#licenses-menu .nav-mega-item:not(a), #practice-menu .nav-mega-item:not(a), #guides-menu .nav-mega-item:not(a)')).toHaveCount(0);
       await expect(page.locator('#mobile-menu .mobile-nav-sublink:not(a)')).toHaveCount(0);
       await expect(page.locator('header.site-header')).not.toContainText(/Bodensee|Lake Constance/);
     }
@@ -216,10 +217,13 @@ test.describe('Header', () => {
   test('mega menu stays inside a 1024px viewport', async ({ page }) => {
     await page.setViewportSize({ width: 1024, height: 768 });
     await page.goto('/');
-    await page.locator('#guides-trigger').hover();
-    const box = await page.locator('#guides-menu').boundingBox();
-    expect(box!.x).toBeGreaterThanOrEqual(0);
-    expect(box!.x + box!.width).toBeLessThanOrEqual(1024);
+    for (const name of ['licenses', 'practice', 'guides']) {
+      await page.locator(`#${name}-trigger`).hover();
+      await expect(page.locator(`#${name}-menu`)).toBeVisible();
+      const box = await page.locator(`#${name}-menu`).boundingBox();
+      expect(box!.x).toBeGreaterThanOrEqual(0);
+      expect(box!.x + box!.width).toBeLessThanOrEqual(1024);
+    }
   });
 
   test('Escape closes the mega menu opened by keyboard focus or hover (WCAG 1.4.13)', async ({ page }) => {

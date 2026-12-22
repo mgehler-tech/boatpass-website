@@ -34,6 +34,15 @@ howTo:
       text: "Tie up immediately once the boat is floating free, at a dock, a mooring buoy, or with the person waiting in the boat."
     - name: "Clear the ramp promptly"
       text: "Clear the ramp promptly with the trailer so the next person in line can launch, and only park the empty rig once you're clear of the ramp."
+short:
+  - label: "Licence"
+    text: "For the car and trailer, your driving licence counts, not the boating licence."
+  - label: "Securing the boat"
+    text: "Bow with a safety cable or chain and no slack, plus straps at the stern."
+  - label: "Before launching"
+    text: "Fit the drain plug. It is easily forgotten."
+  - label: "On the ramp"
+    text: "Reverse until the wheels are just in the water, set the handbrake, hold the boat on a line and release it."
 ---
 
 Owning a boat trailer opens up freedoms a fixed berth doesn't offer: you can take your boat to different waters, store it at home over winter, and skip paying for a permanent mooring. But trailering also means taking on responsibility that goes beyond boat handling itself, from getting the road transport right to launching in a controlled way at the ramp. This article gives you a practical overview of what you should know about trailering and launching.

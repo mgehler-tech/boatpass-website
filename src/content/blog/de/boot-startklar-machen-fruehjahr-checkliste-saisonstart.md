@@ -38,6 +38,15 @@ howTo:
       text: "Bootspapiere und Kennzeichen kontrollieren, den Versicherungsschutz überprüfen und den Liegeplatz beziehungsweise Slip-Termin rechtzeitig klären."
     - name: "Erste Ausfahrt der Saison als Probefahrt nutzen"
       text: "Bei ruhigem Wetter in vertrautem Revier alle Systeme unter realen Bedingungen testen, bevor eine längere Tour ansteht."
+short:
+  - label: "Wann"
+    text: "Einige Wochen vor der ersten Ausfahrt, damit Zeit für Ersatzteile und Werkstatt bleibt."
+  - label: "Motor"
+    text: "Ölstand, Zündkerzen und Kraftstoffsystem prüfen, beim Start auch die Kühlwasserpumpe."
+  - label: "Sicherheit"
+    text: "Rettungswesten, Ablaufdatum der Signalmittel und Erste-Hilfe-Ausrüstung kontrollieren."
+  - label: "Erste Ausfahrt"
+    text: "Als ruhige Probefahrt im vertrauten Revier planen."
 ---
 
 Nach Monaten im Winterlager wollen die meisten Bootsbesitzer am liebsten sofort ablegen, sobald die ersten warmen Tage kommen. Wer sein Boot aber ungeprüft zu Wasser lässt, riskiert unangenehme Überraschungen mitten auf dem Wasser, von einer schwachen Batterie bis zu einem Leck, das sich in der Winterpause unbemerkt entwickelt hat. Dieser Artikel gibt dir eine praktische Checkliste an die Hand, damit dein Boot sicher und zuverlässig in die neue Saison startet.

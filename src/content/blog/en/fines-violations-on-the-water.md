@@ -18,6 +18,15 @@ faq:
     answer: "The Generaldirektion Wasserstraßen und Schifffahrt (GDWS), Germany's central inland waterways authority, decides on revoking a German recreational boating licence, for the inland and coastal scope alike. Since the pre-2017 separate ordinances were merged into a single recreational boating licence ordinance (SpFV), this same authority handles both, for example after repeated violations of conditions attached to the licence."
   - question: "Can polluting a waterway with a boat be a criminal offence?"
     answer: "Yes. Unlawfully polluting a body of water, for example by discharging oil or bilge water, is a criminal offence under Section 324 of the German Criminal Code. It carries a prison sentence of up to five years or a fine, independent of any additional regulatory fines under the shipping regulations."
+short:
+  - label: "Without a licence"
+    text: "A regulatory offence. Breaches of the BinSchStrO can cost up to 10,000 euros."
+  - label: "After an accident"
+    text: "Establish the consequences and give your identity. Failing to do so is a regulatory offence."
+  - label: "Oil in the water"
+    text: "A criminal offence under Section 324 StGB: a fine or up to five years in prison."
+  - label: "Losing the SBF"
+    text: "The GDWS decides, for both inland and coastal waters."
 ---
 
 A fine after a routine check on the water is annoying but manageable. Some violations, though, turn into something bigger: losing your [recreational boating licence](/en/sbf-coastal/), a criminal case, or trouble with your boat insurer. Knowing which mistakes get expensive, and why, lets you avoid them deliberately. This article gives an overview of the most common violations on German waters, how they're legally classified, and their real consequences, no scaremongering, just the facts you need.

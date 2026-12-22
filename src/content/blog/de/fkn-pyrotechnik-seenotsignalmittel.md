@@ -28,6 +28,15 @@ howTo:
       text: "Arm und Signalmittel beim Zünden und Abbrennen vom Körper und Gesicht weg nach Lee ausgestreckt halten, wie in der Anleitung vorgegeben."
     - name: "Nach dem Abbrennen sicher entsorgen"
       text: "Ausgebrannte Hülsen abkühlen lassen und anschließend fachgerecht entsorgen, nicht über den Hausmüll."
+short:
+  - label: "Ohne FKN, ab 18"
+    text: "Rote Handfackel und kleinere Rauchsignale (Kategorie P1)."
+  - label: "Nur mit FKN"
+    text: "Stärkere Signalmittel der Kategorie P2, vor allem die rote Fallschirmsignalrakete."
+  - label: "Gültigkeit"
+    text: "Der FKN gilt unbefristet. Die Signalmittel selbst haben ein Verfallsdatum."
+  - label: "Mit dem SBF"
+    text: "Der FKN ist nicht enthalten, wird aber oft zusammen mit der Ausbildung angeboten."
 ---
 
 Rote Fallschirmrakete, Handfackel und Rauchsignal gehören zur Standardausrüstung an Bord, doch nicht jedes Signalmittel darfst du einfach kaufen und mitführen. Für die stärkeren pyrotechnischen Seenotsignale brauchst du den **Fachkundenachweis (FKN)**. Dieser Artikel erklärt, was der FKN ist, welche Signalmittel dafür infrage kommen, wie du ihn erwirbst und wie du Pyrotechnik an Bord richtig lagerst und entsorgst.

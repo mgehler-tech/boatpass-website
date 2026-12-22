@@ -40,6 +40,15 @@ howTo:
       text: "Propeller regelmäßig abnehmen und prüfen, die Opferanode rechtzeitig tauschen und das Getriebeöl im Unterwassergehäuse wechseln."
     - name: "Wartungsplan einhalten und Inspektion einplanen"
       text: "Serviceheft und Herstellerplan als Grundlage nutzen und regelmäßige Inspektionen bei einer Fachwerkstatt einplanen."
+short:
+  - label: "Nach jeder Fahrt"
+    text: "Kühlsystem mit Süßwasser spülen, besonders nach Salz- oder Brackwasser."
+  - label: "Beim Start"
+    text: "Prüfen, ob der Pilotstrahl fließt. Bleibt er aus oder ist er schwach, droht Überhitzung."
+  - label: "Impeller und Öl"
+    text: "Nach Wartungsplan des Herstellers wechseln, den Impeller auch bei wenig Betriebsstunden."
+  - label: "E10"
+    text: "Nur tanken, wenn das Handbuch oder die Freigabeliste es erlaubt, und nicht monatelang stehen lassen."
 ---
 
 Ein Außenborder ist robust gebaut, verzeiht aber Nachlässigkeit bei der Pflege nur begrenzt. Wer regelmäßig ein paar einfache Wartungsschritte einhält, verringert das Risiko eines Motorschadens deutlich, erhält den Wert seines Bootes und hat auf dem Wasser weniger böse Überraschungen. Dieser Artikel gibt dir einen praktischen Überblick über die wichtigsten Pflegepunkte, ersetzt aber nicht das Bedienungshandbuch deines Motors, das immer die verbindliche Grundlage für Intervalle und Vorgehensweisen ist.

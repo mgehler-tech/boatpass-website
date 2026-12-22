@@ -40,6 +40,15 @@ howTo:
       text: "Remove and inspect the propeller regularly, replace the sacrificial anode in time, and change the gear oil in the lower unit."
     - name: "Follow the maintenance schedule and book inspections"
       text: "Use the service book and manufacturer's schedule as your baseline, and schedule regular inspections with a qualified workshop."
+short:
+  - label: "After every trip"
+    text: "Flush the cooling system with fresh water, especially after salt or brackish water."
+  - label: "When starting"
+    text: "Check that the telltale stream is flowing. If it is missing or weak, the engine may overheat."
+  - label: "Impeller and oil"
+    text: "Change them according to the manufacturer's service schedule, the impeller even at low running hours."
+  - label: "E10"
+    text: "Only use it if the manual or the manufacturer's approval list allows it, and don't leave it standing for months."
 ---
 
 An outboard motor is built to take a beating, but it only tolerates neglect up to a point. Stick to a handful of simple maintenance habits and you significantly cut the risk of an engine failure, protect your boat's resale value, and reduce unpleasant surprises out on the water. This article gives you a practical overview of the most important care points, but it doesn't replace your engine's owner's manual, which always remains the authoritative source for intervals and procedures.

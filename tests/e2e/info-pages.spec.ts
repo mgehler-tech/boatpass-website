@@ -184,7 +184,7 @@ test.describe('FAQ', () => {
     expect(await page.locator('main details.pg-faq-item:visible').count()).toBeLessThan(total);
     await page.locator('[data-faq-search]').fill('zzzz-nichts');
     await expect(page.locator('[data-faq-none]')).toBeVisible();
-    await expect(page.locator('[data-faq-none] a')).toHaveAttribute('href', '/kontakt/');
+    await expect(page.locator('[data-faq-none] a').first()).toHaveAttribute('href', '/kontakt/');
   });
   test('EN parity', async ({ page }) => {
     await expectMigrated(page, '/en/faq/', { h1: /Frequently Asked Questions/, facts: 0, cta: false, variant: 'split' });
@@ -192,6 +192,6 @@ test.describe('FAQ', () => {
     await expect(page.locator('.pg-sidenav .pg-side li a')).toHaveCount(sections);
     await expect(page.locator('main details.pg-faq-item').first()).toHaveAttribute('open', '');
     await page.locator('[data-faq-search]').fill('zzzz-nothing');
-    await expect(page.locator('[data-faq-none] a')).toHaveAttribute('href', '/en/contact/');
+    await expect(page.locator('[data-faq-none] a').first()).toHaveAttribute('href', '/en/contact/');
   });
 });

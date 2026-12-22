@@ -18,6 +18,15 @@ faq:
     answer: "For ambiguous cases, such as in the Baltic, in canals, or where two channels meet, the responsible authority fixes the direction and marks it on the official chart with a dedicated arrow symbol. This symbol shows the defined direction regardless of which way you're actually sailing."
   - question: "How does the buoyage run through the Kiel Canal?"
     answer: "The buoyage and buoy numbering follow a fixed direction from the North Sea side at Brunsbüttel to the Baltic side at Kiel. If you sail from Kiel toward Brunsbüttel, you're moving against that direction, so the red buoys are on your right and the green ones on your left."
+short:
+  - label: "The same in both seas"
+    text: "Coming from seaward, red buoys are to port and green buoys to starboard."
+  - label: "North Sea"
+    text: "The direction usually follows from the tidal stream."
+  - label: "Baltic Sea"
+    text: "With hardly any tides, that cue is often missing. In doubt, the arrow symbol on the chart decides."
+  - label: "Kiel Canal"
+    text: "The buoyage runs from Brunsbüttel to Kiel."
 ---
 
 Red to port, green to starboard, coming in from seaward: most SBF See candidates pick up this basic rule of the lateral system quickly. But what does "from seaward" actually mean when a channel connects two different sea areas, or when there are no tides to orient yourself by at all? This is exactly where the North Sea and the Baltic Sea differ noticeably, and it's a favourite topic in the exam. This article explains how the direction of buoyage is actually determined and why you should check the chart more often in the Baltic than in the North Sea.

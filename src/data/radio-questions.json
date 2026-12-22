@@ -1,0 +1,557 @@
+[
+  {
+    "id": "ubi_2023_39",
+    "number": 39,
+    "catalog": "ubi_2026.json",
+    "licence": "ubi",
+    "question": {
+      "de": "Was bedeutet „ATIS”?",
+      "en": "What does 'ATIS' stand for?"
+    },
+    "answers": [
+      {
+        "de": "Automatisches Schiffsidentifizierungssystem",
+        "en": "Automatic Ship Identification System"
+      },
+      {
+        "de": "Automatisches Senderidentifizierungssystem",
+        "en": "Automatic Transmitter Identification System"
+      },
+      {
+        "de": "Automatisches Verkehrsinformationssystem",
+        "en": "Automatic Traffic Information System"
+      },
+      {
+        "de": "Automatisches Transponderabfragesystem",
+        "en": "Automatic Transponder Interrogation System"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "de": "„ATIS“ heißt Automatisches Senderidentifizierungssystem (Automatic Transmitter Identification System). Es kennzeichnet die sendende Funkstelle, also die Schiffsfunkstelle, nicht das Schiff als Objekt wie das ähnlich klingende AIS.",
+      "en": "“ATIS” stands for Automatic Transmitter Identification System. It identifies the transmitting station, i.e. the ship radio station, not the vessel as an object like the similarly named AIS."
+    },
+    "mnemonic": {
+      "de": "ATIS = Transmitter: es kennzeichnet den Sender (die Funkstelle). AIS dagegen verfolgt das Schiff.",
+      "en": "ATIS = Transmitter: it identifies the sender (the station). AIS, by contrast, tracks the ship."
+    }
+  },
+  {
+    "id": "ubi_2023_90",
+    "number": 90,
+    "catalog": "ubi_2026.json",
+    "licence": "ubi",
+    "question": {
+      "de": "Mit welcher Leistung sendet eine Schiffsfunkstelle auf UKW-Kanal 10?",
+      "en": "At what power does a ship radio station transmit on VHF channel 10?"
+    },
+    "answers": [
+      {
+        "de": "Maximal 5 Watt",
+        "en": "5 watts maximum"
+      },
+      {
+        "de": "5 bis 25 Watt",
+        "en": "5 to 25 watts"
+      },
+      {
+        "de": "Maximal 1 Watt",
+        "en": "1 watt maximum"
+      },
+      {
+        "de": "10 bis 25 Watt",
+        "en": "10 to 25 watts"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "de": "Kanal 10 ist der Hauptkanal des Verkehrskreises Schiff–Schiff. Die Sendeleistung wird dort automatisch auf höchstens 1 Watt begrenzt. So bleibt der Funkverkehr auf den Nahbereich beschränkt.",
+      "en": "Channel 10 is the main channel of the Ship–Ship traffic category. Transmit power there is automatically limited to a maximum of 1 watt. This keeps the traffic to short range."
+    },
+    "mnemonic": {
+      "de": "Kanal 10 = Nahbereich: höchstens 1 Watt.",
+      "en": "Channel 10 = short range: 1 watt maximum."
+    }
+  },
+  {
+    "id": "ubi_2023_114",
+    "number": 114,
+    "catalog": "ubi_2026.json",
+    "licence": "ubi",
+    "question": {
+      "de": "Welcher Funkverkehr ist einzuleiten, wenn eine Person über Bord gefallen ist?",
+      "en": "Which radio communications must be initiated if a person has fallen overboard?"
+    },
+    "answers": [
+      {
+        "de": "Notverkehr",
+        "en": "Distress traffic"
+      },
+      {
+        "de": "Dringlichkeitsverkehr",
+        "en": "Urgency traffic"
+      },
+      {
+        "de": "Sicherheitsverkehr",
+        "en": "Safety traffic"
+      },
+      {
+        "de": "Routineverkehr",
+        "en": "Routine traffic"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "de": "Eine Person im Wasser („Mann über Bord“) befindet sich in unmittelbarer Lebensgefahr. Das ist ein Notfall (MAYDAY).",
+      "en": "A person in the water (“man overboard”) faces immediate danger to life. This is a distress situation (MAYDAY)."
+    },
+    "mnemonic": {
+      "de": "Mann über Bord heißt Lebensgefahr: Notverkehr mit MAYDAY.",
+      "en": "Man overboard means a life is at risk: distress traffic with MAYDAY."
+    }
+  },
+  {
+    "id": "ubi_2023_128",
+    "number": 128,
+    "catalog": "ubi_2026.json",
+    "licence": "ubi",
+    "question": {
+      "de": "Welche Meldung ist zu verbreiten, wenn ein treibender Baumstamm beobachtet wird, der eine Gefahr für den Verkehr darstellt?",
+      "en": "Which message should be broadcast if a drifting log is observed that poses a danger to navigation?"
+    },
+    "answers": [
+      {
+        "de": "Notmeldung",
+        "en": "Distress message"
+      },
+      {
+        "de": "Dringlichkeitsmeldung",
+        "en": "Urgency message"
+      },
+      {
+        "de": "keine Meldung",
+        "en": "No message"
+      },
+      {
+        "de": "Sicherheitsmeldung",
+        "en": "Safety message"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "de": "Ein treibender Baumstamm bedroht nicht zwingend sofort Leben, gefährdet aber die allgemeine Sicherheit der Schifffahrt. Das fällt unter das Sicherheitszeichen SECURITE.",
+      "en": "A drifting tree trunk does not necessarily endanger life immediately, but it threatens the general safety of navigation, which falls under the safety signal SECURITE."
+    },
+    "mnemonic": {
+      "de": "Treibender Baumstamm = Gefahr für alle Schiffe: SECURITE. Keine direkte Lebensgefahr, aber Schifffahrt bedroht.",
+      "en": "Drifting tree trunk = hazard for all vessels: SECURITE. No direct threat to life, but navigation at risk."
+    }
+  },
+  {
+    "id": "ubi_2023_119",
+    "number": 119,
+    "catalog": "ubi_2026.json",
+    "licence": "ubi",
+    "question": {
+      "de": "Was bedeuten die Worte SILENCE FINI?",
+      "en": "What do the words SILENCE FINI mean?"
+    },
+    "answers": [
+      {
+        "de": "Einer Funkstelle, die den Notverkehr stört, wird Funkstille geboten",
+        "en": "A radio station disturbing the distress traffic is commanded to observe radio silence"
+      },
+      {
+        "de": "Der Notverkehr ist beendet",
+        "en": "The distress traffic has ended"
+      },
+      {
+        "de": "Dringlichkeits- und Sicherheitsverkehr darf wieder aufgenommen werden",
+        "en": "Urgency and safety traffic may be resumed"
+      },
+      {
+        "de": "Alle Funkstellen müssen Funkstille einhalten",
+        "en": "All radio stations must observe radio silence"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "de": "Mit SILENCE FINI wird bekanntgegeben, dass der Notverkehr beendet ist. Der Kanal ist damit wieder für den normalen Funkverkehr frei.",
+      "en": "SILENCE FINI announces that the distress traffic has ended. The channel is then free again for normal radio traffic."
+    },
+    "mnemonic": {
+      "de": "SILENCE FINI = „Stille fertig“: der Notverkehr ist beendet, Kanal wieder frei.",
+      "en": "SILENCE FINI = “silence finished”: the distress traffic has ended, channel free again."
+    }
+  },
+  {
+    "id": "src_2018_53",
+    "number": 53,
+    "catalog": "src_2018.json",
+    "licence": "src",
+    "question": {
+      "de": "Was bedeutet „DSC” im mobilen Seefunkdienst?",
+      "en": "What does \"DSC\" mean in the maritime mobile service?"
+    },
+    "answers": [
+      {
+        "de": "Funküberwachung auf zwei Funkkanälen (Dual Watch)",
+        "en": "Monitoring two radio channels (Dual Watch)"
+      },
+      {
+        "de": "Gegensprechen auf zwei Frequenzen im Gegensatz zu Wechselsprechen auf einer Frequenz",
+        "en": "Duplex working on two frequencies as opposed to simplex on one frequency"
+      },
+      {
+        "de": "Digitaler Selektivruf",
+        "en": "Digital Selective Calling"
+      },
+      {
+        "de": "Digitales System für die Telekommunikation an Bord",
+        "en": "A digital system for telecommunications on board"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "de": "DSC steht für „Digital Selective Calling“, den Digitalen Selektivruf. Es ist kein Dual Watch und kein Duplexverfahren.",
+      "en": "DSC stands for \"Digital Selective Calling\", a digital selective call. It is not Dual Watch and not a duplex method."
+    },
+    "mnemonic": {
+      "de": "DSC = Digital Selective Calling = Digitaler Selektivruf.",
+      "en": "DSC = Digital Selective Calling."
+    }
+  },
+  {
+    "id": "src_2018_138",
+    "number": 138,
+    "catalog": "src_2018.json",
+    "licence": "src",
+    "question": {
+      "de": "Auf welchem UKW-Kanal findet der Notverkehr vorzugsweise statt?",
+      "en": "On which VHF channel does distress traffic preferably take place?"
+    },
+    "answers": [
+      {
+        "de": "Kanal 16",
+        "en": "Channel 16"
+      },
+      {
+        "de": "Kanal 70",
+        "en": "Channel 70"
+      },
+      {
+        "de": "Kanal 69",
+        "en": "Channel 69"
+      },
+      {
+        "de": "Kanal 06",
+        "en": "Channel 06"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "de": "Der Notverkehr auf UKW findet vorzugsweise auf Kanal 16 statt.",
+      "en": "Distress traffic on VHF preferably takes place on channel 16."
+    },
+    "mnemonic": {
+      "de": "Notverkehr UKW findet vorzugsweise auf Kanal 16 statt (DSC-Alarm auf Ch70, aber Notverkehr auf Ch16).",
+      "en": "VHF distress traffic takes place preferably on channel 16 (DSC alert on Ch70, but traffic on Ch16)."
+    }
+  },
+  {
+    "id": "src_2018_61",
+    "number": 61,
+    "catalog": "src_2018.json",
+    "licence": "src",
+    "question": {
+      "de": "Was wird als „Maritime Mobile Service Identity (MMSI)” bezeichnet?",
+      "en": "What is referred to as the \"Maritime Mobile Service Identity (MMSI)\"?"
+    },
+    "answers": [
+      {
+        "de": "Maritimes Informationssystem",
+        "en": "A maritime information system"
+      },
+      {
+        "de": "Rufnummer im Seefunkdienst",
+        "en": "A call number in the maritime radio service"
+      },
+      {
+        "de": "Landeskennung einer Seefunkstelle (z.B. 211)",
+        "en": "A country identifier of a ship station (e.g. 211)"
+      },
+      {
+        "de": "Aussendung, die die Sicherheit der Schifffahrt betrifft",
+        "en": "A transmission concerning the safety of shipping"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "de": "Die MMSI (Maritime Mobile Service Identity) ist die Rufnummer einer Funkstelle im Seefunkdienst, die digitale „Adresse“ für DSC-Anrufe. Nicht zu verwechseln mit der MSI (Sicherheitsnachricht) oder der MID (Länderkennzahl).",
+      "en": "The MMSI (Maritime Mobile Service Identity) is a station's call number in the maritime radio service, the digital \"address\" for DSC calls. Not to be confused with MSI (safety information) or MID (country digits)."
+    },
+    "mnemonic": {
+      "de": "MMSI = die Funk-„Telefonnummer“ des Schiffs.",
+      "en": "MMSI = the ship's radio \"phone number\"."
+    }
+  },
+  {
+    "id": "src_2018_85",
+    "number": 85,
+    "catalog": "src_2018.json",
+    "licence": "src",
+    "question": {
+      "de": "Wie ist die Rangfolge der Aussendungen im Seefunkdienst festgelegt?",
+      "en": "How is the priority order of transmissions in the maritime radio service defined?"
+    },
+    "answers": [
+      {
+        "de": "Not, Sicherheit, Dringlichkeit, Routine",
+        "en": "Distress, safety, urgency, routine"
+      },
+      {
+        "de": "Routine, Sicherheit, Dringlichkeit, Not",
+        "en": "Routine, safety, urgency, distress"
+      },
+      {
+        "de": "Routine, Dringlichkeit, Sicherheit, Not",
+        "en": "Routine, urgency, safety, distress"
+      },
+      {
+        "de": "Not, Dringlichkeit, Sicherheit, Routine",
+        "en": "Distress, urgency, safety, routine"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "de": "Die Rangfolge der Aussendungen im Seefunk lautet: Not, Dringlichkeit, Sicherheit, Routine. In dieser Reihenfolge haben sie Vorrang: Not geht immer vor.",
+      "en": "The priority order of transmissions in maritime radio is: distress, urgency, safety, routine. In this order they take precedence: distress always comes first."
+    },
+    "mnemonic": {
+      "de": "Reihenfolge: Not → Dringlichkeit → Sicherheit → Routine (MAYDAY, PAN PAN, SECURITE, dann Alltag).",
+      "en": "Order: distress → urgency → safety → routine (MAYDAY, PAN PAN, SECURITE, then everyday)."
+    }
+  },
+  {
+    "id": "src_2018_80",
+    "number": 80,
+    "catalog": "src_2018.json",
+    "licence": "src",
+    "question": {
+      "de": "Wovon hängt die Reichweite einer UKW-Funkanlage hauptsächlich ab?",
+      "en": "What does the range of a VHF radio installation mainly depend on?"
+    },
+    "answers": [
+      {
+        "de": "Bordnetzspannung",
+        "en": "On-board supply voltage"
+      },
+      {
+        "de": "Antennenhöhe",
+        "en": "Antenna height"
+      },
+      {
+        "de": "Tageszeit",
+        "en": "Time of day"
+      },
+      {
+        "de": "Wetter",
+        "en": "Weather"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "de": "Wegen der quasioptischen Ausbreitung hängt die Reichweite einer UKW-Anlage vor allem von der Antennenhöhe ab: je höher die Antenne, desto weiter. Bordnetzspannung, Tageszeit oder Wetter sind nicht der entscheidende Faktor.",
+      "en": "Because of quasi-optical propagation, the range of a VHF installation depends mainly on antenna height: the higher the antenna, the farther. Supply voltage, time of day or weather are not the deciding factor."
+    },
+    "mnemonic": {
+      "de": "UKW-Reichweite: vor allem Antennenhöhe. Höher = weiter.",
+      "en": "VHF range: mainly antenna height. Higher = farther."
+    }
+  },
+  {
+    "id": "lrc_2024_3",
+    "number": 3,
+    "catalog": "lrc_2024.json",
+    "licence": "lrc",
+    "question": {
+      "de": "Was ist eine „Land-Erdfunkstelle“ (LES)?",
+      "en": "What is a \"Land Earth Station\" (LES)?"
+    },
+    "answers": [
+      {
+        "de": "Küstenfunkstelle für den öffentlichen Nachrichtenaustausch auf Grenzwelle",
+        "en": "A coast station for public correspondence on medium frequency"
+      },
+      {
+        "de": "Ortsfeste Funkstelle des mobilen Seefunkdienstes über Satelliten",
+        "en": "A fixed station of the maritime mobile-satellite service"
+      },
+      {
+        "de": "Funkstelle des Revier- und Hafenfunkdienstes auf UKW",
+        "en": "A station of the port operations service and ship movement service on VHF"
+      },
+      {
+        "de": "Mobile Funkstelle des Navigationsfunkdienstes über Satelliten",
+        "en": "A mobile station of the radionavigation-satellite service"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "de": "Eine Land-Erdfunkstelle (Land Earth Station, LES) ist die ortsfeste Erdfunkstelle des mobilen Seefunkdienstes über Satelliten. Sie steht fest an Land und bildet die Brücke zwischen dem Satellitensystem und den terrestrischen Netzen. Nicht zu verwechseln mit einer Küstenfunkstelle (terrestrisch).",
+      "en": "A Land Earth Station (LES) is the fixed earth station of the maritime mobile-satellite service. It is located on land and bridges the satellite system and the terrestrial networks. Not to be confused with a coast station (terrestrial)."
+    },
+    "mnemonic": {
+      "de": "Land Earth Station: das „Land“ verrät es: ortsfest an Land. Das mobile Gegenstück an Bord ist die Schiffs-Erdfunkstelle (SES).",
+      "en": "Land Earth Station: the “Land” gives it away: fixed, ashore. The mobile counterpart on board is the Ship Earth Station (SES)."
+    }
+  },
+  {
+    "id": "lrc_2024_45",
+    "number": 45,
+    "catalog": "lrc_2024.json",
+    "licence": "lrc",
+    "question": {
+      "de": "Welches ist die internationale Not- und Sicherheitsfrequenz für den Sprechfunkverkehr im Grenzwellenbereich (GW/MF)?",
+      "en": "What is the international distress and safety frequency for radiotelephony in the medium frequency (MF) band?"
+    },
+    "answers": [
+      {
+        "de": "2187,5 kHz",
+        "en": "2187.5 kHz"
+      },
+      {
+        "de": "2614,0 kHz",
+        "en": "2614.0 kHz"
+      },
+      {
+        "de": "3161,0 kHz",
+        "en": "3161.0 kHz"
+      },
+      {
+        "de": "2182,0 kHz",
+        "en": "2182.0 kHz"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "de": "2182 kHz ist die internationale Not- und Sicherheitsfrequenz für den Sprechfunk im Grenzwellenbereich. Die DSC-Ankündigung läuft dagegen auf 2187,5 kHz.",
+      "en": "2182 kHz is the international distress and safety frequency for radiotelephony in the MF band. The DSC announcement, by contrast, runs on 2187.5 kHz."
+    },
+    "mnemonic": {
+      "de": "2182 kHz = Sprech-Not-Frequenz GW. 2187,5 kHz = DSC-Ankündigung.",
+      "en": "2182 kHz = MF voice distress frequency. 2187.5 kHz = DSC announcement."
+    }
+  },
+  {
+    "id": "lrc_2024_34",
+    "number": 34,
+    "catalog": "lrc_2024.json",
+    "licence": "lrc",
+    "question": {
+      "de": "In welchem Frequenz- bzw. Wellenbereich tritt die „Tote Zone“ besonders auf?",
+      "en": "In which frequency or wave band does the skip zone particularly occur?"
+    },
+    "answers": [
+      {
+        "de": "Kurzwelle (KW/HF)",
+        "en": "High frequency (HF)"
+      },
+      {
+        "de": "Langwelle (LW/LF)",
+        "en": "Low frequency (LF)"
+      },
+      {
+        "de": "Ultrakurzwelle (UKW/VHF)",
+        "en": "Very high frequency (VHF)"
+      },
+      {
+        "de": "Grenzwelle (GW/MF)",
+        "en": "Medium frequency (MF)"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "de": "Die „Tote Zone” tritt vor allem bei Kurzwelle auf: Sie liegt zwischen dem Ende der Bodenwellenreichweite und dem ersten Auftreffpunkt der Raumwelle. Dort ist kein Empfang möglich.",
+      "en": "The skip zone (\"dead zone\") occurs mainly on HF: it lies between the end of the ground-wave range and the first landing point of the sky wave. No reception is possible there."
+    },
+    "mnemonic": {
+      "de": "Tote Zone = KW-Lücke zwischen Bodenwelle und erstem Raumwellen-Sprung.",
+      "en": "Skip zone = HF gap between ground wave and the first sky-wave hop."
+    }
+  },
+  {
+    "id": "lrc_2024_69",
+    "number": 69,
+    "catalog": "lrc_2024.json",
+    "licence": "lrc",
+    "question": {
+      "de": "Was ist bei dem Ausschalten einer Inmarsat C-Anlage zu beachten?",
+      "en": "What must be observed when switching off an Inmarsat C installation?"
+    },
+    "answers": [
+      {
+        "de": "Vom Bordnetz trennen",
+        "en": "Disconnect from the ship's power supply"
+      },
+      {
+        "de": "Zuerst auf „stand by“ schalten, dann vom Bordnetz trennen",
+        "en": "Switch to standby first, then disconnect from the ship's power supply"
+      },
+      {
+        "de": "Vorheriges Ausloggen",
+        "en": "Log out first"
+      },
+      {
+        "de": "Der CES mitteilen, ab wann das Schiff nicht zu erreichen ist",
+        "en": "Inform the CES about when the vessel will be unreachable"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "de": "Vor dem Ausschalten einer Inmarsat-C-Anlage muss man sich ausloggen. Die Abmeldung geht an die Network Co-ordination Station (NCS) der Ozeanregion. Eine gesonderte Mitteilung an eine CES ist nicht nötig. So weiß das Netz, dass das Schiff nicht erreichbar ist, und versucht nicht vergeblich, ihm Nachrichten zuzustellen.",
+      "en": "Before switching off an Inmarsat C installation you must log out. The log-out goes to the Network Co-ordination Station (NCS) of the ocean region. No separate notice to a CES is needed. The network then knows that the ship is unreachable and does not try in vain to deliver messages to it."
+    },
+    "mnemonic": {
+      "de": "Inmarsat C ausschalten: zuerst ausloggen, sonst denkt das Netz, das Schiff ist noch erreichbar.",
+      "en": "Switch off Inmarsat C: log out first, otherwise the network assumes the ship is still reachable."
+    }
+  },
+  {
+    "id": "lrc_2024_64",
+    "number": 64,
+    "catalog": "lrc_2024.json",
+    "licence": "lrc",
+    "question": {
+      "de": "Zur Herstellung welcher Verbindungen wird im Inmarsat-System die Vorwahl +870 benötigt?",
+      "en": "For which connections is the prefix +870 required in the Inmarsat system?"
+    },
+    "answers": [
+      {
+        "de": "Verbindungen zu Festnetz-Anschlüssen",
+        "en": "Connections to landline subscribers"
+      },
+      {
+        "de": "Verbindungen zu Inmarsat-Terminals",
+        "en": "Connections to Inmarsat terminals"
+      },
+      {
+        "de": "Verbindungen innerhalb des Seegebiets A4",
+        "en": "Connections within sea area A4"
+      },
+      {
+        "de": "Verbindungen zur Verbreitung von MSI",
+        "en": "Connections for broadcasting MSI"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "de": "Die Vorwahl +870 ist der weltweite Ländercode für Inmarsat. Sie wird für Verbindungen zu Inmarsat-Terminals benutzt und findet das Schiff automatisch, egal, über welchen Satelliten es eingebucht ist.",
+      "en": "The prefix +870 is the worldwide country code for Inmarsat. It is used for connections to Inmarsat terminals and locates the ship automatically, regardless of which satellite it is logged into."
+    },
+    "mnemonic": {
+      "de": "+870 = Inmarsat-Vorwahl (findet das Terminal automatisch).",
+      "en": "+870 = Inmarsat prefix (locates the terminal automatically)."
+    }
+  }
+]

@@ -17,6 +17,15 @@ faq:
     answer: "Ein Boot hat keine Bremse. Du nimmst zuerst das Gas weg und lässt es auslaufen. Reicht das nicht, legst du nach einer kurzen Pause im Leerlauf den Rückwärtsgang ein und gibst dosiert Gas. Wie lang der Stoppweg ist, hängt stark von Bootstyp, Gewicht, Geschwindigkeit, Wind und Strömung ab."
   - question: "Warum schwenkt das Heck beim Kurvenfahren aus?"
     answer: "Ein Boot dreht sich um einen Drehpunkt, der bei Vorausfahrt im vorderen Teil des Rumpfes liegt. Das Heck schwenkt deshalb zur Außenseite der Kurve aus. In engen Häfen und an Stegen musst du diesen Heckschwung einplanen, damit du nichts berührst."
+short:
+  - label: "Lenken"
+    text: "Ein Boot lenkt mit dem Heck. Beim Abdrehen schwenkt es zur Außenseite der Kurve."
+  - label: "Langsame Fahrt"
+    text: "Ohne Wasser am Ruder reagiert das Boot träge. Ein kurzer Schub mit eingeschlagenem Ruder hilft."
+  - label: "Rückwärts"
+    text: "Bei rechtsgängigem Propeller zieht das Heck meist nach Backbord (Radeffekt)."
+  - label: "Bremsen"
+    text: "Gas weg, auslaufen lassen, dann nach kurzem Leerlauf dosiert rückwärts."
 ---
 
 Ein Auto lenkt mit den Vorderrädern, bremst auf trockener Straße zuverlässig und bleibt dort stehen, wo du es abstellst. Ein Boot macht nichts davon. Es lenkt mit dem Heck, gleitet nach dem Gaswegnehmen weiter, lässt sich von Wind und Strom versetzen und dreht sich um einen Punkt, der sich je nach Fahrt verschiebt. Wer diese Eigenheiten kennt, fährt entspannter, plant Manöver vorausschauend und besteht die praktische Prüfung deutlich leichter. In diesem Artikel erfährst du, wie **Ruderlage, Drehkreis und Bremsweg** zusammenhängen und was das für deine Praxis bedeutet.
@@ -66,6 +75,8 @@ Die genaue Lage hängt von Rumpfform, Gewichtsverteilung und Geschwindigkeit ab.
 ### Das Heck schwenkt aus
 
 Weil das Boot bei Vorausfahrt vorn dreht, **schwenkt das Heck zur Außenseite der Kurve** aus. Das ist der Grund, warum man nicht dicht an einem Steg oder einem liegenden Boot vorbeifahren und erst im letzten Moment abdrehen sollte: Der Bug kommt frei, das Heck schlägt aber in Richtung Hindernis. Plane deshalb beim Abdrehen immer seitlichen Abstand für den Heckschwung ein.
+
+<!-- zeichnung: heckschwung -->
 
 Beim **Ablegen** kannst du diesen Effekt bewusst nutzen. Liegt das Boot längsseits am Steg, kommt der Bug oft nicht frei, wenn du einfach mit eingeschlagenem Ruder voraus fährst, weil das Heck in den Steg drückt. Häufig ist es besser, zuerst das Heck freizubekommen, etwa mit Unterstützung einer Springleine oder durch kurzes Rückwärtsfahren. Mehr dazu findest du im Artikel [Anlegen und Ablegen – Hafenmanöver für Einsteiger](/blog/anlegen-ablegen-hafenmanoever/).
 

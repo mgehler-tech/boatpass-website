@@ -17,6 +17,15 @@ faq:
     answer: "The most reliable way is to measure it yourself: fill up before the trip, note engine hours and distance, and at the next fill-up divide the amount added by the hours run. Manufacturer figures and fuel gauges are only rough guides."
   - question: "What should I do if fuel gets into the water or the bilge while refuelling?"
     answer: "Soak up fuel or oil in the bilge with rags or oil-absorbent pads and dispose of the material properly ashore. Washing-up liquid is not a solution, as it only disperses the fuel. If fuel gets into the water, report it to the harbour master or the relevant authorities."
+short:
+  - label: "When refuelling"
+    text: "Engine off, no electrical switches, no open flames, prevent overflow."
+  - label: "Reserve"
+    text: "The rule of thirds as a rough guide: one third out, one third back, one third in reserve."
+  - label: "Consumption"
+    text: "Fill up, note the engine hours, and at the next fill-up divide the amount by the hours."
+  - label: "Fuel in the bilge"
+    text: "Soak it up with oil-absorbent cloths, no washing-up liquid."
 ---
 
 Running out of fuel is far more of a problem on the water than on land: there is no hard shoulder, wind and current push you off course, and help is not always close by. With a little planning, it can almost always be avoided. This article shows you how to estimate your boat's consumption realistically, calculate range and reserve, and follow the refuelling safety rules that also appear in the official German question catalogue for the Sportbootführerschein (SBF), Germany's recreational boating licence.

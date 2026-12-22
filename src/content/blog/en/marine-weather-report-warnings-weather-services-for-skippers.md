@@ -30,6 +30,15 @@ faq:
     answer: "A strong-wind warning applies from Beaufort force 6, and a gale warning from force 8. You should know these thresholds so you can correctly interpret warning messages in the marine weather report."
   - question: "Is a weather app enough for trip planning?"
     answer: "An app is a useful addition, but it does not replace the official marine weather report with its warnings. As the responsible skipper, you should check an official source such as the DWD before every trip and not rely on a single app alone."
+short:
+  - label: "Official source"
+    text: "The DWD marine weather report at dwd.de/seewetter, several times a day."
+  - label: "Warnings"
+    text: "Strong wind from Beaufort 6, gale from Beaufort 8."
+  - label: "Without mobile reception"
+    text: "NAVTEX on 518 kHz (English) and 490 kHz (German), plus marine VHF."
+  - label: "Weather app"
+    text: "A good addition, but no substitute for official warnings."
 ---
 
 Glancing out the window isn't enough to decide safely whether today is the right time for a trip. Just as important as understanding wind forces and weather signs is knowing **where** to get reliable, up-to-date weather information before and during your trip. This article introduces the key official weather services for recreational skippers: the German national weather service's marine weather report, NAVTEX, VHF marine radio, and apps, and shows how to correctly interpret warnings for your planning. The underlying meteorology, such as the Beaufort scale, is covered in our article on [weather basics for the SBF See](/en/blog/weather-beaufort-scale/); this article focuses on the practical side: finding and using the right sources.

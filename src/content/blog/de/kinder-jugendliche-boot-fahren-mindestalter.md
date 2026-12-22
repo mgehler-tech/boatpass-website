@@ -18,6 +18,15 @@ faq:
     answer: "Die Anmeldung ist drei Monate vor dem Mindestalter möglich: mit 15 Jahren und 9 Monaten für SBF Binnen und See unter Motor, mit 13 Jahren und 9 Monaten für SBF Binnen unter Segel. Der Schein wird erst ab Mindestalter ausgehändigt; Minderjährige brauchen die Einverständniserklärung eines Erziehungsberechtigten."
   - question: "Was ist der DSV-Jugendsegelschein?"
     answer: "Der DSV-Jugendsegelschein (früher Jüngstensegelschein) ist ein vereinsinterner Schein des Deutschen Segler-Verbandes für Kinder ab 7 Jahren; ablegen kann man ihn bis zum 14. Geburtstag, gültig bleibt er bis zum 17. Geburtstag. Er ist nicht amtlich, ersetzt also nicht den Sportbootführerschein, sondern dient als Ausbildungs- und Regattanachweis im Verein."
+short:
+  - label: "Ohne Motor"
+    text: "Ruderboot, Kanu, Kajak und SUP: kein gesetzliches Mindestalter."
+  - label: "Motorboot Binnen"
+    text: "Ab 16, auch führerscheinfrei bis 15 PS. Ausnahmen gibt es nur auf einzelnen Strecken mit Vereinsausweis."
+  - label: "Sportbootführerschein"
+    text: "Ab 16 unter Motor, ab 14 für Binnen unter Segel."
+  - label: "Anmeldung zur Prüfung"
+    text: "Schon drei Monate vor dem Mindestalter möglich."
 ---
 
 „Darf mein Kind schon mal ans Ruder?" Diese Frage stellen sich viele Eltern spätestens beim ersten gemeinsamen Bootsausflug. Die Antwort hängt stark davon ab, um welches Boot es geht: Ein Kanu auf dem See ist rechtlich etwas völlig anderes als ein Motorboot auf der Ostsee. Dieser Artikel gibt einen Überblick, welches Mindestalter für welche Bootsart gilt, wann sich die Anmeldung zum Sportbootführerschein lohnt und worauf Eltern in Sachen Aufsicht und Sicherheit achten sollten.

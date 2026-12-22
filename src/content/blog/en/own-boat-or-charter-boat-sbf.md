@@ -18,6 +18,15 @@ faq:
     answer: "Owning a boat tends to suit people who go out regularly and spontaneously over many years, have a fixed cruising area with a berth, and want to fit out their boat to their own taste. Anyone who mainly goes out on holiday or wants to try different cruising areas is usually better served by chartering."
   - question: "Are there middle options between owning and chartering?"
     answer: "Yes, these include boat-sharing arrangements where several people share one boat, and owner-charter models where owners rent out their own boat during periods they are not using it. Such models can lower ongoing costs but bring their own organisational questions."
+short:
+  - label: "Your own boat"
+    text: "Fits if you go out regularly and spontaneously and have home waters with a berth."
+  - label: "Chartering"
+    text: "Fits if you only sail on holiday or want to explore different waters."
+  - label: "Fixed costs"
+    text: "Berth, maintenance, winter storage and insurance are due no matter how often you go out."
+  - label: "Licence"
+    text: "You need the SBF either way. Only on certain inland waters is the charter certificate enough."
 ---
 
 You've passed the Sportbootführerschein, Germany's sport boat licence, or you're about to, and now the next question comes up: buy your own boat, or keep chartering? Both paths have their place, but they suit very different lifestyles. This article sorts out the key differences so you can make a call that actually fits how you boat, your budget, and your time.

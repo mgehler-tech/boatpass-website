@@ -17,6 +17,15 @@ faq:
     answer: "Fenders should hang exactly where the hull would actually touch the pontoon, quay wall or neighbouring boat. They are tied to the guardrail or a stanchion with a knot that can be released easily, such as a slipped clove hitch, and checked again once the boat is made fast."
   - question: "Why are car tyres banned as fenders in locks?"
     answer: "According to the official question catalogue, car tyres are not buoyant and can cause significant disruption in the lock. If one comes loose, it sinks."
+short:
+  - label: "Alongside"
+    text: "Bow line, stern line and two springs. The springs stop the boat surging back and forth."
+  - label: "Material"
+    text: "Polyamide stretches under load and absorbs jerks. Polyester stretches far less."
+  - label: "Fenders"
+    text: "Hang them where the hull would touch the pontoon, quay or neighbouring boat."
+  - label: "In a lock"
+    text: "Car tyres are banned as fenders because they don't float."
 ---
 
 A good docking manoeuvre only gets you halfway: your boat is only truly secure once the lines are led properly and the fenders hang in the right place. Whether a night in a visitors' harbour stays peaceful or ends with creaking, jerking and scratches on the hull often comes down to small details. This article explains which mooring lines a boat needs, how to lead them and make them fast, and how to use fenders sensibly, alongside a pontoon, in a box berth and in a lock.
@@ -48,6 +57,8 @@ The **bow line** runs from the bow forwards to the pontoon, the **stern line** f
 
 - The **forward spring** runs from the foredeck diagonally aft to the pontoon and stops the boat moving forwards.
 - The **aft spring** runs from the aft deck diagonally forwards to the pontoon and stops the boat moving backwards.
+
+<!-- zeichnung: laengsseits -->
 
 With swell or current, well-tensioned springs are essential. They keep the boat in position so that the fenders stay exactly where they are meant to protect it.
 
@@ -103,6 +114,8 @@ Alongside, you classically lie with bow line, stern line and two springs. The fe
 ### In a box berth between piles
 
 In many harbours, for example on the Baltic coast and on inland lakes, boats lie in **box berths**: bow or stern to the pontoon, with lines to two piles on the other side. Ideally you drop the lines over the piles as you enter, while you are still passing them. Then you make the bow or stern fast to the pontoon. Fenders go on the sides if the box is narrow or the neighbouring boats lie close.
+
+<!-- zeichnung: box -->
 
 ### With a lazy line
 

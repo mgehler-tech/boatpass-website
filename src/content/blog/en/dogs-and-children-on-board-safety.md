@@ -15,6 +15,15 @@ faq:
     answer: "There is no legal requirement, but a dog life jacket makes sense almost every time. What matters is a good fit, a sturdy grab handle on the back for lifting, and a bright colour. The EN ISO 12402 standard only covers people, so with dog jackets it is especially important to check the fit and build quality yourself."
   - question: "What should I do if my dog falls overboard?"
     answer: "Do not jump in after it. Treat it like a man overboard manoeuvre: keep the dog in sight, keep the engine and propeller away from the animal, manoeuvre back calmly and lift the dog on board by the handle of its life jacket. Jumping in yourself puts a second person at risk."
+short:
+  - label: "Children"
+    text: "Always a life jacket on deck and in an open boat, even in harbour. The BinSchStrO does not require it by law."
+  - label: "Dog"
+    text: "Not required, but sensible: a well-fitting vest with a handle in a bright colour."
+  - label: "Dog overboard"
+    text: "Don't jump in after it. Keep it in sight, keep the propeller away, lift it out by the handle."
+  - label: "When swimming"
+    text: "The engine is off."
 ---
 
 A day on the water with the whole family, maybe with the dog along too, is one of the best parts of boating. At the same time, children and animals noticeably change things on board: they move less predictably, judge danger differently and are far more vulnerable in the water than adult crew. This article explains how to choose the right life jackets, which rules on board work well and how to prepare for typical emergencies involving a child or a dog.

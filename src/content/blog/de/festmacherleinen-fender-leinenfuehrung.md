@@ -17,6 +17,15 @@ faq:
     answer: "Die Fender sollen dort hängen, wo der Rumpf den Steg, die Kaimauer oder das Nachbarboot tatsächlich berühren würde. Sie werden mit einem lösbaren Knoten, etwa einem Webeleinstek auf Slip, an der Reling oder einer Relingsstütze angeschlagen und nach dem Festmachen noch einmal kontrolliert."
   - question: "Warum sind Autoreifen als Fender in Schleusen verboten?"
     answer: "Laut amtlichem Fragenkatalog sind Autoreifen nicht schwimmfähig und können in der Schleuse zu erheblichen Störungen führen. Reißt einer ab, sinkt er."
+short:
+  - label: "Längsseits"
+    text: "Vorleine, Achterleine und zwei Springs. Die Springs verhindern das Vor- und Zurückrucken."
+  - label: "Material"
+    text: "Polyamid dehnt sich unter Last und federt Rucke ab. Polyester dehnt sich deutlich weniger."
+  - label: "Fender"
+    text: "Dort hängen, wo der Rumpf Steg, Kaimauer oder Nachbarboot berühren würde."
+  - label: "Schleuse"
+    text: "Autoreifen als Fender sind verboten, sie schwimmen nicht."
 ---
 
 Ein gutes Anlegemanöver ist nur die halbe Miete: Erst wenn die Leinen richtig geführt und die Fender an der richtigen Stelle hängen, liegt dein Boot wirklich sicher. Ob eine Nacht im Gästehafen ruhig bleibt oder mit Knarzen, Rucken und Kratzern am Rumpf endet, entscheidet sich oft an Kleinigkeiten. Hier erfährst du, welche Festmacherleinen ein Boot braucht, wie du sie führst und belegst und wie du Fender sinnvoll einsetzt, am Steg, in der Box und in der Schleuse.
@@ -48,6 +57,8 @@ Die **Springleinen** verhindern, dass das Boot in Längsrichtung vor- und zurüc
 
 - Der **Vorspring** läuft vom Vorschiff schräg nach achtern zum Steg und hält das Boot davon ab, nach vorn zu laufen.
 - Der **Achterspring** läuft vom Achterschiff schräg nach vorn zum Steg und hält das Boot davon ab, nach achtern zu laufen.
+
+<!-- zeichnung: laengsseits -->
 
 Gerade bei Schwell oder Strömung sind gut gespannte Springs entscheidend. Sie halten das Boot so in Position, dass die Fender dort bleiben, wo sie schützen sollen.
 
@@ -103,6 +114,8 @@ Längsseits liegst du klassisch mit Vorleine, Achterleine und zwei Springs. Die 
 ### In der Box zwischen Pfählen
 
 In vielen Häfen, etwa an der Ostsee und auf Binnenseen, liegen Boote in **Boxen**: mit dem Bug oder Heck zum Steg und mit Leinen zu zwei Pfählen auf der anderen Seite. Die Leinen zu den Pfählen legst du am besten schon beim Einfahren über, solange du noch an ihnen vorbeifährst. Danach werden Bug oder Heck zum Steg festgemacht. Fender hängen an den Seiten, wenn die Box eng ist oder Nachbarboote dicht liegen.
+
+<!-- zeichnung: box -->
 
 ### Mit Muringleine
 

@@ -1,0 +1,23 @@
+/* Zeichnungen im Dunkelmodus: dasselbe SVG mit Nachtfarben. Die Regeln
+   überschreiben die Farbattribute in components/NavFigure.astro und
+   integrations/article-figures.mjs; wer dort eine Farbe ändert, zieht sie hier nach. */
+html.dark .nav-fig [fill="#d3e6f4"] { fill: #15283d; }
+html.dark .nav-fig [fill="#b2d2e9"] { fill: #1e3a58; }
+html.dark .nav-fig [fill="#f3e7c3"] { fill: #423a26; }
+html.dark .nav-fig [fill="#e6edf8"] { fill: #141b2c; }
+html.dark .nav-fig [fill="#fff"] { fill: #15283d; }
+html.dark .nav-fig rect[fill="#fff"] { fill: #222c44; }
+html.dark .nav-fig [stroke="#fff"] { stroke: #15283d; }
+html.dark .nav-fig [fill="#0b1530"] { fill: #eef2fb; }
+html.dark .nav-fig [stroke="#0b1530"] { stroke: #eef2fb; }
+html.dark .nav-fig [fill="#2449d8"] { fill: #9ab3ff; }
+html.dark .nav-fig [stroke="#2449d8"] { stroke: #9ab3ff; }
+html.dark .nav-fig [fill="#c42222"] { fill: #ff9089; }
+html.dark .nav-fig [stroke="#c42222"] { stroke: #ff9089; }
+html.dark .nav-fig [fill="#525d78"] { fill: #adb8d0; }
+html.dark .nav-fig [stroke="#525d78"] { stroke: #adb8d0; }
+html.dark .nav-fig [fill="#b5179e"] { fill: #ff6ad5; }
+html.dark .nav-fig [stroke="rgb(11 21 48 / .12)"] { stroke: rgb(238 242 251 / 0.12); }
+html.dark .nav-fig [stroke="rgb(11 21 48 / .25)"] { stroke: rgb(238 242 251 / 0.25); }
+html.dark .nav-fig [fill="#fefefe"] { fill: #2c3a5a; }
+html.dark .nav-fig [stroke="#b2d2e9"] { stroke: #1e3a58; }

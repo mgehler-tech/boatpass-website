@@ -17,6 +17,15 @@ faq:
     answer: "Auf Seeschifffahrtsstraßen haben Fahrzeuge, die in ein Fahrwasser einlaufen, es queren, darin drehen oder ihre Anker- und Liegeplätze verlassen, die Vorfahrt der dem Fahrwasserverlauf folgenden Fahrzeuge zu beachten."
   - question: "Wann soll man in der Fahrwassermitte fahren?"
     answer: "Der Binnen-Fragenkatalog nennt Hochwasser als Fall: Dann muss der Schiffsführer die Geschwindigkeit anpassen und soweit wie möglich in der Fahrwassermitte bleiben. Im normalen Verkehr ist die Mitte dagegen der Raum der Berufsschifffahrt, du hältst dich zum Rand hin."
+short:
+  - label: "Fahrwasser"
+    text: "Der Teil der Wasserstraße, den der durchgehende Schiffsverkehr benutzt."
+  - label: "Fahrrinne"
+    text: "Der Teil davon, in dem bestimmte Breiten und Tiefen vorgehalten werden."
+  - label: "Mit dem Sportboot"
+    text: "Rechts halten, zügig und rechtwinklig queren, nie im Fahrwasser ankern."
+  - label: "Fahrwassermitte"
+    text: "Nur in Ausnahmen wie Hochwasser."
 ---
 
 Wer zum ersten Mal mit dem eigenen Boot auf einer Wasserstraße unterwegs ist, sieht vor allem Tonnen, Großschifffahrt und viel Wasser. Wo genau du fahren darfst, wo du besser nicht fährst und was „Fahrwasser", „Fahrrinne" und „Fahrwassermitte" eigentlich bedeuten, ist dabei gar nicht so selbstverständlich. Dieser Artikel erklärt die Begriffe so, wie sie im amtlichen Fragenkatalog stehen, und zeigt, was daraus für deine Praxis und deine SBF-Prüfung folgt.

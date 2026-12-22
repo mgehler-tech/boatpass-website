@@ -28,6 +28,15 @@ howTo:
       text: "War es mangelnde Vorbereitung, Nervosität unter Zeitdruck oder Pech bei den gezogenen Fragen bzw. dem geforderten Manöver? Die ehrliche Antwort entscheidet, wie du dich für die Wiederholung vorbereitest."
     - name: "Nicht sofort wieder planlos weiterlernen"
       text: "Wer einfach nur noch mehr Fragen durchklickt, ohne die eigenen Schwachstellen zu kennen, verschenkt Zeit. Gezieltes Training bringt deutlich mehr als reines Wiederholen des bereits Gekonnten."
+short:
+  - label: "Wiederholen"
+    text: "So oft wie nötig. Eine gesetzliche Obergrenze gibt es nicht."
+  - label: "Was"
+    text: "In der Regel nur den Teil, der nicht bestanden ist: Theorie oder Praxis."
+  - label: "Frist"
+    text: "Alle Teile müssen innerhalb eines Jahres ab der ersten Teilprüfung bestanden sein."
+  - label: "Kosten"
+    text: "Neu anmelden und eine eigene, meist geringere Gebühr zahlen."
 ---
 
 Du hast die [SBF-Binnen-Prüfung](/sbf-binnen/) nicht bestanden und fragst dich jetzt, wie es weitergeht? Die gute Nachricht zuerst: Das ist kein Beinbruch und erst recht nicht das Ende deines Weges zum Sportbootführerschein. Viele erfolgreiche Skipper haben einen Prüfungsteil beim ersten Anlauf nicht geschafft und sitzen heute trotzdem am Steuer. Dieser Artikel erklärt, wie die Wiederholung abläuft, was du jetzt konkret tun solltest und wie du dich gezielter vorbereitest, damit es beim nächsten Mal klappt.

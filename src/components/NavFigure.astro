@@ -4,6 +4,8 @@
 // der Seite. Feste Höhe, das Bild wird seitlich beschnitten statt verkleinert:
 // So bleibt die Beschriftung am Handy lesbar. Alles Wesentliche steht deshalb
 // zwischen x = 256 und x = 544.
+// Nachtfarben: styles/figures.css, dort jede neue Farbe nachziehen.
+import '../styles/figures.css';
 interface Props { n: 1 | 2 | 3 | 4 | 5 | 6; lang: 'de' | 'en' }
 const { n, lang } = Astro.props;
 const de = lang === 'de';
@@ -88,27 +90,4 @@ const { label, body } = figures[n]();
 <style>
   .nav-fig { margin: 18px 0 20px; overflow: hidden; border: 1px solid var(--h-line); border-radius: var(--h-r); }
   .nav-fig svg { display: block; width: 100%; height: 280px; font-family: var(--h-sans); font-variant-numeric: tabular-nums; }
-</style>
-
-<style is:global>
-  /* Dunkelmodus: dieselbe Zeichnung mit Nachtfarben. Die Regeln überschreiben
-     die Farbattribute oben; wer dort eine Farbe ändert, zieht sie hier nach. */
-  html.dark .nav-fig [fill="#d3e6f4"] { fill: #15283d; }
-  html.dark .nav-fig [fill="#b2d2e9"] { fill: #1e3a58; }
-  html.dark .nav-fig [fill="#f3e7c3"] { fill: #423a26; }
-  html.dark .nav-fig [fill="#e6edf8"] { fill: #141b2c; }
-  html.dark .nav-fig [fill="#fff"] { fill: #15283d; }
-  html.dark .nav-fig rect[fill="#fff"] { fill: #222c44; }
-  html.dark .nav-fig [stroke="#fff"] { stroke: #15283d; }
-  html.dark .nav-fig [fill="#0b1530"] { fill: #eef2fb; }
-  html.dark .nav-fig [stroke="#0b1530"] { stroke: #eef2fb; }
-  html.dark .nav-fig [fill="#2449d8"] { fill: #9ab3ff; }
-  html.dark .nav-fig [stroke="#2449d8"] { stroke: #9ab3ff; }
-  html.dark .nav-fig [fill="#c42222"] { fill: #ff9089; }
-  html.dark .nav-fig [stroke="#c42222"] { stroke: #ff9089; }
-  html.dark .nav-fig [fill="#525d78"] { fill: #adb8d0; }
-  html.dark .nav-fig [stroke="#525d78"] { stroke: #adb8d0; }
-  html.dark .nav-fig [fill="#b5179e"] { fill: #ff6ad5; }
-  html.dark .nav-fig [stroke="rgb(11 21 48 / .12)"] { stroke: rgb(238 242 251 / 0.12); }
-  html.dark .nav-fig [stroke="rgb(11 21 48 / .25)"] { stroke: rgb(238 242 251 / 0.25); }
 </style>

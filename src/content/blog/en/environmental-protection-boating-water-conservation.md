@@ -18,6 +18,15 @@ faq:
     answer: "Because the duty of care to avoid polluting waterways is explicitly one of a skipper's obligations. The official ELWIS question catalogue tests basic knowledge on oil, waste, wastewater, and behaviour in protected areas accordingly."
   - question: "Do special rules apply in nature reserves?"
     answer: "Yes. Many protected areas have no-go zones, speed limits, or minimum distances from the shore, reeds, and shallow water zones. These navigation restrictions are usually signposted locally or listed on official recreational boating charts and should be checked before the trip."
+short:
+  - label: "Bilge water"
+    text: "Only overboard if it is free of oil. Otherwise take it to a disposal station."
+  - label: "Chemical toilet"
+    text: "Empty it ashore, many harbours have stations for this."
+  - label: "Protected areas"
+    text: "Check bans, speed limits and minimum distances before your trip."
+  - label: "In the exam"
+    text: "Oil, waste, sewage and conduct in nature reserves all come up."
 ---
 
 Skippering a boat also means taking responsibility for the waterway you're moving through. Oil, wastewater, and trash don't belong in the water, and many boating regions have additional rules to protect plants and wildlife. This article covers the duties of care that apply to recreational boaters, how to handle them in everyday boating, and why environmental protection also shows up in the SBF exam (Sportbootführerschein, the German recreational boating licence).

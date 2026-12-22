@@ -20,6 +20,15 @@ faq:
     answer: "Die SRC-Theorie umfasst 24 Multiple-Choice-Fragen in 30 Minuten (mindestens 19 richtig), dazu ein praktischer Teil am DSC-Funkgerät und ein Englisch-Teil. Die amtliche Prüfungsgebühr bei DSV/DMYV liegt bei rund 128 €."
   - question: "Brauche ich beide Funkzeugnisse – UBI und SRC?"
     answer: "Das hängt vom Fahrtgebiet ab. Nur auf Binnengewässern reicht das UBI, nur an der Küste das SRC. Wer beide Reviere befährt, braucht beide Zeugnisse. Fang am besten mit dem SRC an, denn dann reicht fürs UBI eine verkürzte Ergänzungsprüfung."
+short:
+  - label: "UBI"
+    text: "Für Binnenschifffahrtsstraßen: 22 Fragen in 60 Minuten, Gebühr rund 109 €."
+  - label: "SRC"
+    text: "Für die Küste: 24 Fragen in 30 Minuten, dazu ein Englisch-Teil, Gebühr rund 128 €."
+  - label: "Beide Reviere"
+    text: "Fang mit dem SRC an, dann reicht fürs UBI eine verkürzte Ergänzungsprüfung."
+  - label: "Nur mit SBF"
+    text: "Reicht nicht, sobald du eine UKW-Funkanlage an Bord bedienst."
 ---
 
 Sobald ein Funkgerät an Bord ist, reicht der Sportbootführerschein allein nicht mehr aus. Wer eine UKW-Funkanlage bedienen will, braucht dafür ein eigenes Funkzeugnis – und genau hier verwechseln viele angehende Skipper zwei Abkürzungen: **UBI** und **SRC**. Beide klingen ähnlich, regeln aber völlig unterschiedliche Reviere. Dieser Artikel erklärt, was hinter den beiden Zeugnissen steckt, wer welches braucht und wie du dich am besten vorbereitest.

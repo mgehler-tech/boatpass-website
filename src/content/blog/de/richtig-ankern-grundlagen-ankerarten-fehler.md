@@ -34,6 +34,15 @@ howTo:
       text: "Setze den Motor sachte rückwärts ein oder lass das Boot durch Wind bzw. Strom zurücktreiben, damit sich der Anker in den Grund zieht."
     - name: "Halt prüfen"
       text: "Peile zwei feste Landmarken oder beobachte per GPS, ob das Boot seine Position hält, statt weiter zu driften."
+short:
+  - label: "Welcher Anker"
+    text: "Bügel- oder Pflugscharanker für Sand und Schlick, Draggen für Fels und Kraut."
+  - label: "Kette und Leine"
+    text: "Deutlich mehr stecken, als die Wassertiefe vermuten lässt. Der Zug muss flach bleiben."
+  - label: "Häufigster Fehler"
+    text: "Zu wenig Kette: Der Zug wird steil, der Anker rutscht."
+  - label: "Nachts"
+    text: "Ein weißes Rundumlicht zeigen."
 ---
 
 Ankern gehört zu den Manövern, die auf den ersten Blick simpel wirken, in der Praxis aber häufig schiefgehen: Der Anker hält nicht, das Boot dreht in der Nacht plötzlich quer zum Nachbarn, oder die Kette rasselt viel zu kurz durch die Klüse. Dabei ist sicheres Ankern vor allem eine Frage der **Vorbereitung und der richtigen Menge Kette oder Leine**. Dieser Artikel erklärt dir die gängigen Ankerarten, wie ein Ankermanöver abläuft und welche Fehler du vermeiden solltest, damit die nächste Nacht vor Anker entspannt statt unruhig wird.
@@ -65,6 +74,8 @@ Wichtig für sicheres Halten ist in jedem Fall die **ausreichende Menge** an Ket
 ## Wie viel Kette oder Leine steckst du?
 
 Als grober Anhaltspunkt gilt bei den meisten Sportbooten: Je flacher der Zugwinkel am Anker, desto besser gräbt er sich ein und desto sicherer hält er. Deshalb wird deutlich mehr Kette oder Leine gesteckt, als die Wassertiefe allein vermuten lässt, das Verhältnis aus gesteckter Länge zu Wassertiefe (samt Freibord bis zur Klüse) wird als **Scope** bezeichnet. Bei reiner Leine wird tendenziell mehr gesteckt als bei schwerer Kette, weil die Leine sich nicht von allein flach auflegt. Wie viel im Einzelfall angemessen ist, hängt von Wassertiefe, Grundbeschaffenheit, erwartetem Wind und der Länge des vorhandenen Ankergeschirrs ab, im Zweifel gilt: lieber mehr stecken als zu wenig, und die tatsächliche Wassertiefe bei steigendem oder fallendem Wasserstand (Tide) mit einplanen.
+
+<!-- zeichnung: ankern -->
 
 ## Das Ankermanöver Schritt für Schritt
 

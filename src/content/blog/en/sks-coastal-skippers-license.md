@@ -18,6 +18,13 @@ faq:
     answer: "The theory exam consists of a questionnaire with 30 free-text questions covering navigation, maritime law, meteorology and seamanship, plus a separate chart-based navigation task, each with 90 minutes to complete."
   - question: "How far from the coast does the SKS qualify you to sail?"
     answer: "The SKS qualifies you to operate power and sailing yachts in coastal waters up to 12 nautical miles from the mainland coast."
+short:
+  - label: "What"
+    text: "A voluntary official licence after the SBF Coastal, for coastal waters up to 12 nautical miles."
+  - label: "Requirements"
+    text: "The SBF Coastal and at least 300 documented nautical miles in coastal waters."
+  - label: "Theory"
+    text: "30 free-text questions and a chart task, 90 minutes each."
 ---
 
 Once you hold the [SBF See](/en/sbf-coastal/) and spend regular time on coastal waters, three letters tend to come up sooner or later: **SKS**, short for Sportküstenschifferschein, Germany's coastal skipper's licence. Unlike the Sportbootführerschein, the SKS is not a legally mandated licence but a voluntary, officially recognised qualification that matters most when chartering abroad and moving on to larger yachts and wider cruising grounds. This article explains what the SKS actually is, which requirements apply, and how the theory and practical exams are structured.

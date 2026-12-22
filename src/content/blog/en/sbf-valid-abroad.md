@@ -22,6 +22,15 @@ faq:
     answer: "No. In Croatia, any vessel over 2.5 m hull length or over 5 kW engine power counts as a 'brodica' (motorboat) and generally requires a licence. The widely circulated exemption for rental boats was only a 2022 ministry proposal and never became law."
   - question: "At what point do I actually need a licence in Italy?"
     answer: "Under Article 39 of the Codice della Nautica da Diporto, a licence is mandatory above 30 kW (40.8 hp) or more than 6 nautical miles from the coast. Since charter boats almost always exceed 30 kW, you need the ICC Coastal in practice."
+short:
+  - label: "Croatia"
+    text: "SBF Coastal with the ICC, and usually the SRC on charter yachts. The 15-HP rule does not apply there."
+  - label: "Netherlands"
+    text: "On inland waters you only need a licence above 15 m in length or more than 20 km/h."
+  - label: "Italy"
+    text: "Required above 30 kW (40.8 HP) or more than 6 nautical miles from the coast."
+  - label: "Old paper licence"
+    text: "Contains no ICC. Have it converted by the DMYV or DSV first."
 ---
 
 You've booked the charter, packed your bags – and now you're wondering whether your German Sportbootführerschein (recreational boat licence) actually holds up abroad. Good news: in most European charter destinations, it does. But each country has its own rules, and the details matter more than you might expect. Here's what you need to know before you cast off.

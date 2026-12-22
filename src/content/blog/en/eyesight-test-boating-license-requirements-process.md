@@ -32,6 +32,15 @@ howTo:
       text: "The doctor enters the results, confirms your fitness, and signs the form."
     - name: "Get the certificate to the examination board"
       text: "Under the regulation, the doctor sends the certificate in a sealed envelope directly to the examination board and you receive a copy. Some boards also accept it enclosed with the application. At registration it must be no more than 12 months old."
+short:
+  - label: "Visual acuity"
+    text: "At least 0.8, with or without glasses or contact lenses."
+  - label: "Where"
+    text: "An optician can do the eye test. The medical certificate must be signed by a doctor, your GP is enough."
+  - label: "Red-green colour weakness"
+    text: "Does not rule you out automatically. A green weakness is allowed up to a set limit."
+  - label: "Validity"
+    text: "The certificate is valid for 12 months from the date of issue."
 ---
 
 No boating licence without adequate eyesight, because anyone who can't reliably tell lights, buoys, and other vessels apart puts themselves and others at risk on the water. That's why the eye test is one of the formal requirements for exam registration. This article explains exactly what's tested, how the process works, and what you can do if your visual acuity is borderline.

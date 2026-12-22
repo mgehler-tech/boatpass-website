@@ -18,6 +18,15 @@ faq:
     answer: "In Zweifelsfällen, etwa in der Ostsee, in Kanälen oder wo zwei Fahrwasser aufeinandertreffen, legt die zuständige Behörde die Richtung verbindlich fest und markiert sie in der amtlichen Seekarte mit einem eigenen Pfeilsymbol. Dieses Symbol zeigt die festgelegte Richtung unabhängig von deiner tatsächlichen Fahrtrichtung."
   - question: "Wie verläuft die Betonnung am Nord-Ostsee-Kanal?"
     answer: "Die Betonnung und Tonnennummerierung folgt einer festen Richtung von der Nordseeseite bei Brunsbüttel zur Ostseeseite bei Kiel. Fährst du von Kiel nach Brunsbüttel, fährst du gegen diese Richtung, dann liegen rote Tonnen auf deiner rechten und grüne auf deiner linken Seite."
+short:
+  - label: "Gleich in beiden Meeren"
+    text: "Von See kommend liegen rote Tonnen an Backbord, grüne an Steuerbord."
+  - label: "Nordsee"
+    text: "Die Richtung ergibt sich meist aus dem Gezeitenstrom."
+  - label: "Ostsee"
+    text: "Ohne nennenswerte Gezeiten fehlt diese Orientierung oft. Im Zweifel gilt das Pfeilsymbol in der Seekarte."
+  - label: "Nord-Ostsee-Kanal"
+    text: "Die Betonnung läuft von Brunsbüttel nach Kiel."
 ---
 
 Rot backbord, grün steuerbord, wenn du von See kommst: Diese Grundregel des Lateralsystems sitzt bei den meisten SBF-See-Anwärtern schnell. Doch was heißt „von See kommend" eigentlich genau, wenn eine Fahrwasserkennzeichnung zwei Meeresteile miteinander verbindet oder gar keine Gezeiten existieren, an denen man sich orientieren kann? Genau hier unterscheiden sich Nordsee und Ostsee spürbar, und genau das wird in der Prüfung gerne abgefragt. Dieser Artikel erklärt, wie die Richtung der Betonnung tatsächlich festgelegt wird und warum du in der Ostsee öfter einen Blick auf die Seekarte werfen solltest als in der Nordsee.

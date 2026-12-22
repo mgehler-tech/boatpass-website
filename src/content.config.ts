@@ -33,6 +33,12 @@ const blog = defineCollection({
      */
     appPromo: z.enum(['navChart']).optional(),
     /**
+     * „Kurz gesagt“ über dem Text langer Artikel (ab etwa 1500 Wörtern): drei bis
+     * vier Antworten, jede mit kurzem Stichwort. Nur Aussagen, die der Artikel selbst
+     * macht; ändert sich dort eine Zahl, hier mitziehen. DE und EN gleich.
+     */
+    short: z.array(z.object({ label: z.string().max(45), text: z.string().max(150) })).min(3).max(4).optional(),
+    /**
      * Optionale FAQ-Paare für FAQPage-JSON-LD (siehe BlogLayout). Die Fragen und
      * Antworten müssen den im Artikel sichtbaren Inhalt widerspiegeln – nur so ist
      * das Rich-Result-Schema Google-konform. Frage/Antwort als Klartext (kein Markdown).

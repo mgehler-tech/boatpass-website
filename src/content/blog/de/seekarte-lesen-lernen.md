@@ -35,6 +35,13 @@ howTo:
       text: "Kontrolliere Tiefenangaben, Tiefenlinien und eingezeichnete Untiefen oder Wracks entlang der Kurslinie. Die Kartentiefe bezieht sich auf Seekartennull, im Tidenrevier addierst du die aktuelle Gezeitenhöhe hinzu."
     - name: "Eigene Position mit Uhrzeit eintragen"
       text: "Trage die gefahrene Position mit Datum, Uhrzeit und möglichst der Koppelposition aus Kurs, Fahrt und vergangener Zeit ein, damit während und nach der Fahrt nachvollziehbar bleibt, wo du warst."
+short:
+  - label: "Entfernung"
+    text: "Am seitlichen Kartenrand abgreifen. Eine Bogenminute Breite ist eine Seemeile."
+  - label: "Tiefen"
+    text: "Beziehen sich auf Seekartennull: Nordsee niedrigster Gezeitenwasserstand, Ostsee etwa mittlerer Wasserstand."
+  - label: "Kompassrose"
+    text: "Zeigt rechtweisend Nord und die Missweisung für diesen Kartenausschnitt."
 ---
 
 Eine Seekarte sieht auf den ersten Blick aus wie eine gewöhnliche Landkarte mit ein paar zusätzlichen Zahlen. Tatsächlich steckt darin ein eigenes Zeichensystem, das dir alles verrät, was du für eine sichere Fahrt brauchst: wie tief das Wasser ist, wo Gefahren lauern und wie du deine Position bestimmst. Für den [SBF See](/sbf-see/) gehört das Lesen einer Seekarte zum festen Prüfungsstoff. Dieser Artikel erklärt die Grundlagen, damit du dich auf jeder Karte zurechtfindest.

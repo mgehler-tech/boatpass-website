@@ -28,6 +28,15 @@ howTo:
       text: "Hold your arm and the device out to leeward, away from your body and face, as instructed on the packaging."
     - name: "Dispose of it safely after use"
       text: "Let the burnt-out casing cool down, then dispose of it properly instead of throwing it in household waste."
+short:
+  - label: "Without the FKN, from 18"
+    text: "Red hand flare and smaller smoke signals (category P1)."
+  - label: "Only with the FKN"
+    text: "Stronger category P2 signals, above all the red parachute rocket."
+  - label: "Validity"
+    text: "The FKN never expires. The flares themselves do."
+  - label: "With the SBF"
+    text: "The FKN is not included, but is often offered alongside the training."
 ---
 
 Red parachute rockets, hand flares and smoke signals are standard safety gear on board, but you can't simply buy and carry every type. For the more powerful pyrotechnic distress signals, German law requires a **competence certificate, the Fachkundenachweis (FKN)**. This article explains what the FKN is, which signal devices it covers, how you obtain it, and how to store and dispose of pyrotechnics on board correctly.

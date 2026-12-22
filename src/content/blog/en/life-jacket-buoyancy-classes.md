@@ -20,6 +20,15 @@ faq:
     answer: "A 50N buoyancy aid only supports a conscious, active swimmer and is not officially classed as a life jacket. It will not rotate an unconscious person face-up on its own. Only life jackets from the 150N class upward are designed to keep an unconscious person's face above water."
   - question: "When do children on board have to wear a life jacket?"
     answer: "The Inland Waterways Traffic Regulations (BinSchStrO) contain no specific legal requirement for children on recreational boats to wear a life jacket. Even so, children should always wear a CE-marked life jacket compliant with EN ISO 12402, matched to their body weight, whenever they are on deck or in an open boat. Specially certified 100N models exist for babies up to 15 kg with automatic head-turning. As the skipper, you should make sure every child on board wears a jacket that fits."
+short:
+  - label: "50N"
+    text: "A buoyancy aid for active swimmers, not a life jacket."
+  - label: "100N"
+    text: "For calm waters."
+  - label: "150N"
+    text: "The usual standard at sea. Designed to turn even an unconscious person onto their back."
+  - label: "275N"
+    text: "For extreme offshore conditions."
 ---
 
 A life jacket stowed below deck or left hanging in a locker saves nobody. Yet even boaters who do wear one often picked it without understanding what the label actually means. The buoyancy classes defined by **EN ISO 12402** sound technical, but they determine one crucial thing: whether your jacket will turn an unconscious person face-up in the water – or just keep them floating a few centimetres higher while waves roll over their face.

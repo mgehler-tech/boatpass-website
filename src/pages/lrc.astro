@@ -12,10 +12,10 @@ import PracticeBridge from '../components/PracticeBridge.astro';
 import CatalogSources from '../components/CatalogSources.astro';
 import type { IconName } from '../icons';
 import PlatformPrice from '../components/PlatformPrice.astro';
-import { PLAY_STORE_URL, minPrice, priceText, schemaOffers } from '../data/stores';
+import { minPrice, priceText, schemaOffers } from '../data/stores';
 import PageFaq from '../components/page/PageFaq.astro';
+import RadioQuestions from '../components/page/RadioQuestions.astro';
 
-const playStoreUrl = PLAY_STORE_URL;
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -319,24 +319,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </div>
     </section>
 
-    <!-- BoatPass LRC-Modul verfügbar -->
-    <section class="pg-section">
-      <div class="pg-cta">
-        <div class="pg-cta-text">
-          <p class="pg-eyebrow">Jetzt verfügbar</p>
-          <h2 class="pg-h2">BoatPass LRC-Modul</h2>
-          <p class="pg-p">Das LRC-Modul für BoatPass ist da – mit dem gleichen Lernkonzept wie SBF Binnen & See: offizieller Fragenkatalog, Prüfungssimulation und gezieltes Fehlertraining. Einmalig <strong><PlatformPrice product="lrc" lang="de" /></strong>, kein Abo.</p>
-        </div>
-        <div class="pg-cta-buy">
-          <p class="pg-cta-price"><span class="h-num"><PlatformPrice product="lrc" lang="de" alt /></span> <span class="pg-cta-unit">Einmalkauf</span></p>
-          <a class="h-btn h-btn--sm" href={playStoreUrl} target="_blank" rel="noopener noreferrer" data-cta-position="page-module">
-            Kostenlos starten
-            <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
-            <span class="sr-only h-off-desktop">(öffnet in neuem Tab)</span>
-          </a>
-        </div>
-      </div>
-    </section>
+    <RadioQuestions licence="lrc" lang="de" />
 
     <!-- FAQ -->
     <section class="pg-section">

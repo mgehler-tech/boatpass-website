@@ -34,6 +34,15 @@ howTo:
       text: "Kontakt mit Reling, Wanten, Mast und anderen leitfähigen Bauteilen meiden, möglichst tief im Boot bleiben und nicht ins Wasser gehen."
     - name: "Nach einem nahen Einschlag Boot und Elektronik prüfen"
       text: "Kompass gegen bekannte Referenzpunkte prüfen, GPS, Funkgerät und Bordelektrik auf Schäden kontrollieren und Rumpf sowie Beschläge auf Schmauchspuren untersuchen."
+short:
+  - label: "Entfernung"
+    text: "Sekunden zwischen Blitz und Donner durch drei teilen, das ergibt ungefähr die Kilometer."
+  - label: "30-30-Regel"
+    text: "Unter 30 Sekunden: in Sicherheit bringen. Erst 30 Minuten nach dem letzten Donner ist es vorbei."
+  - label: "Unterwegs überrascht"
+    text: "Hafen oder geschützte Bucht ansteuern, Westen an, tief im Boot bleiben, kein Metall anfassen."
+  - label: "Nach einem Einschlag"
+    text: "Kompass, Navigationsgeräte und Rumpf prüfen."
 ---
 
 Ein spiegelglatter See, kaum Wind, und plötzlich türmt sich am Horizont eine dunkle Wolkenwand auf. Gewitter gehören zu den Wetterlagen, die auf dem Wasser besonders ernst zu nehmen sind, denn du bist meist der exponierteste Punkt weit und breit und hast keine Möglichkeit, dich schnell in ein Gebäude zu flüchten. Dieser Artikel zeigt, wie du ein aufziehendes Gewitter frühzeitig erkennst, wie du dich und dein Boot richtig vorbereitest und wie du dich während eines Gewitters an Bord verhältst.

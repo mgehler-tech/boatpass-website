@@ -36,6 +36,15 @@ howTo:
       text: "Clean the hull, check the antifouling and seals, and store loose gear like life jackets and electronics somewhere dry."
     - name: "Choose a cover and storage location"
       text: "Decide between storing in the water, on a crane, or on a trailer, choose a ventilated cover or a hall, and pay attention to even weight distribution and rodent protection."
+short:
+  - label: "When"
+    text: "Before lasting frost sets in. Many start once nights are regularly around freezing."
+  - label: "Engine"
+    text: "Drain the cooling system or flush it with antifreeze, and change oil and filter before storage."
+  - label: "Battery"
+    text: "Store lead-acid batteries fully charged, cool, dry and frost-free."
+  - label: "Drinking water"
+    text: "Use only antifreeze made for drinking water systems, never automotive coolant."
 ---
 
 As temperatures drop and the season winds down, many boat owners face the most important maintenance phase of the year: winterizing. Prepare your boat thoroughly for the cold months and you save yourself expensive repairs come spring, from frost damage to corroded parts to a dead battery. This article gives you a practical checklist so you don't miss anything important, whether your boat spends the winter in the water, ashore, or on a trailer.

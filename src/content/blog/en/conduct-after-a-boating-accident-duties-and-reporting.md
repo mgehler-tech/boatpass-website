@@ -34,6 +34,15 @@ howTo:
       text: "Inspect the hull, rudder, and drive before continuing, and call for help rather than risk further damage with an impaired boat."
     - name: "Notify your insurer without delay"
       text: "Report the accident to your boat insurer without undue delay, informally by phone or email at first if needed."
+short:
+  - label: "First"
+    text: "Stop, help everyone, establish the consequences and give your identity."
+  - label: "Police"
+    text: "For injuries, major damage, environmental risk or disputed fault, if necessary via 110."
+  - label: "Evidence"
+    text: "Photos, GPS position, contact details, witnesses and a logbook entry."
+  - label: "Insurance"
+    text: "Report it without delay, not only once you are back in your home port."
 ---
 
 A collision with another boat, a grounding, or a fall on board: boating accidents rarely happen dramatically, but they happen. Knowing what to do in the moment, rather than figuring it out afterward, protects you, everyone else involved, and potentially your insurance cover as well. This article explains what duties apply after an accident on the water, when and how to report it, and what matters when it comes to preserving evidence.

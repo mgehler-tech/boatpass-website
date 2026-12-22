@@ -56,6 +56,8 @@ As soon as the examiner calls "Man overboard!" (or "Buoy overboard to starboard/
 
 Immediately take off the throttle and put the **helm hard over towards the side of the casualty**. This swings the **stern – and with it the propeller – away from the casualty**. This is the single most important safety aspect of the whole manoeuvre: the turning propeller must never get near the person.
 
+<!-- zeichnung: mob -->
+
 ### 3. Keep the casualty in view
 
 **Don't take your eyes off** the casualty. On board, one person is usually assigned to point continuously at the casualty with an outstretched arm. On the water, a drifting person disappears from view surprisingly fast.

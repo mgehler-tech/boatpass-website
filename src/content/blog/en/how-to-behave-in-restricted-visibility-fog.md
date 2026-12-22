@@ -18,6 +18,15 @@ faq:
     answer: "Yes. In restricted visibility, navigation lights must be shown regardless of the time of day, whether that means dense fog in the morning or a snow squall in the afternoon."
   - question: "How often must a vessel underway sound signals in fog?"
     answer: "A vessel underway sounds her signal at sea at intervals of not more than two minutes, while a vessel at anchor rings her bell at intervals of not more than one minute."
+short:
+  - label: "Speed"
+    text: "Slow enough to react and stop in time. Keep the engine ready."
+  - label: "Lights"
+    text: "Switch them on during the day too."
+  - label: "Sound signals at sea"
+    text: "Under way at least every two minutes, at anchor the bell at intervals of no more than one minute."
+  - label: "Without radar on inland waterways"
+    text: "Moor or anchor without delay."
 ---
 
 Fog banks often roll in surprisingly fast, and heavy rain or snowfall can cut visibility drastically within minutes. For the German [SBF exam](/en/sbf-exam/) (Sportbootführerschein, the boating licence), the topic of **restricted visibility** is a fixed part of the syllabus, and in practice it matters even more: if you do not know how to behave once you can barely see other vessels, or cannot see them at all, you are taking on serious risk. This article explains what restricted visibility means in legal terms, which rules apply at sea and on inland waterways, and how to behave correctly as a recreational skipper in practice.

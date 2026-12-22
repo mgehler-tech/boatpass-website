@@ -32,6 +32,15 @@ howTo:
       text: "Build in alternatives and buffer time in case departure is delayed or the weather changes."
     - name: "Check the latest forecast before departure"
       text: "Check the latest forecast shortly before you set off, since wind and air pressure can shift the actual water level and current conditions away from the tabulated values."
+short:
+  - label: "Departure"
+    text: "Time it so the current runs your way. A contrary current costs time and fuel."
+  - label: "Tide tables"
+    text: "Times and heights of high and low water at a reference location."
+  - label: "Current atlas"
+    text: "Direction and strength of the stream over the course of a tide."
+  - label: "Common mistake"
+    text: "Looking only at the starting point and leaving no time in reserve."
 ---
 
 On tidal waters such as the North Sea, and on some rivers with tidal influence, choosing the right departure time can be the difference between a relaxed trip and a stressful one. Recreational skippers who factor current and tide into their planning not only save fuel and time, they also cut the risk of running aground or ending up in dangerous conditions at the wrong spot. This article walks through the basics of trip planning with current and tide in mind, for anyone holding a German boating licence (Sportbootführerschein, SBF) or planning to sail tidal waters.

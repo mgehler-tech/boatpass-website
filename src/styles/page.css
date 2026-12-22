@@ -271,26 +271,9 @@
 /* ── Karten ─────────────────────────────────────────────────────────── */
 .pg-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin: 0 0 18px; }
 .pg-cards:last-child { margin-bottom: 0; }
-/* .pg-cards--4 nimmt die 2-Spalten-Zwischenstufe (1 → 2×2 → 4): vier Karten
-   füllen beide Reihen vollständig. .pg-cards--3 trägt fast überall genau drei
-   Karten – dort ließe dieselbe Zwischenstufe die dritte Karte allein in einer
-   zweiten Reihe mit leerer Zelle daneben stehen (unsauberes, asymmetrisches
-   Alignment). Deshalb bewusst dieselbe symmetrische Leiter wie bei den
-   Feature-Karten der Startseite (1-spaltig → 3-spaltig, ohne 2er-Stufe): so
-   verwaist nie eine Karte, und auf Tablets steht jede Karte ruhig auf voller
-   Breite statt gequetscht in einer halbleeren Reihe. Corporate Design
-   (Farben, Weights) unberührt – reiner Layout-Feinschliff. */
-@media (min-width: 560px) {
-  .pg-cards--4 { grid-template-columns: repeat(2, 1fr); }
-}
+/* Drei Karten: 1 → 3 ohne 2er-Stufe, sonst stünde die dritte allein. */
 @media (min-width: 900px) {
   .pg-cards--3 { grid-template-columns: repeat(3, 1fr); }
-}
-/* Vier nebeneinander erst, wenn die Spalte es trägt: Bei 1024 px nimmt die
-   Seitenspalte Platz weg, die Karten waren sonst nur rund 130 px breit. */
-.pg-section:has(> .pg-cards--4) { container: pg-four / inline-size; }
-@container pg-four (min-width: 740px) {
-  .pg-cards--4 { grid-template-columns: repeat(4, 1fr); }
 }
 .pg-card {
   padding: 20px;
@@ -514,9 +497,11 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-school-name:hover { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
 .pg-school-name:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; border-radius: var(--h-r-xs); }
 .pg-city-cta { margin-top: 24px; }
-/* Stadtseiten am Handy: erst die Fahrschulen, dann die Fakten (Audit 2, U10). */
+/* Stadtseiten am Handy und Tablet: ohne „Auf einen Blick“. Die Karte stand dort
+   nach den weiterführenden Artikeln und wiederholte nur die Seite. */
 @media (max-width: 1023.98px) {
-  .pg-layout--read:has(> .pg-main > :is(#fahrschulen, #schools)) { grid-template-areas: 'main' 'aside'; }
+  .pg-layout--read:has(> .pg-main > :is(#fahrschulen, #schools)) { grid-template-areas: 'main'; }
+  .pg-layout--read:has(> .pg-main > :is(#fahrschulen, #schools)) > .pg-aside { display: none; }
 }
 .pg-school-tags { display: flex; flex-wrap: wrap; margin: 4px 0 0; padding: 0; list-style: none; font: 600 var(--h-t2)/1.5 var(--h-sans); color: var(--h-text); }
 .pg-school-tags li + li::before { content: '·'; margin: 0 7px; color: var(--h-muted); }
@@ -607,6 +592,12 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-check { display: flex; align-items: flex-start; gap: 12px; font-size: var(--h-t3); line-height: 1.6; color: var(--h-text); }
 .pg-check-mark { flex-shrink: 0; margin-top: 2px; color: var(--h-stbd-ink); }
 .pg-check-mark--note { color: var(--h-muted); }
+/* Liste zum Abhaken mit Titel und Erklärung (Prüfungsunterlagen). */
+.pg-docs { margin: 0; padding: 4px 20px; list-style: none; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
+.pg-docs li { display: flex; gap: 14px; padding: 14px 0; font-size: var(--h-t3); line-height: 1.5; color: var(--h-text); }
+.pg-docs li + li { border-top: 1px solid var(--h-line); }
+.pg-docs svg { flex: none; margin-top: 3px; color: var(--h-stbd-ink); }
+.pg-docs strong { display: block; font-weight: 650; color: var(--h-ink); }
 
 /* ── Kontakt (Runde 3b, Task 4): Status-Boxen vor dem Formular ohne Spaltenabstand ── */
 .pg-main > .pg-notice + .pg-notice, .pg-main > .pg-notice + form { margin-top: 0; }
@@ -683,6 +674,12 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-search input::placeholder { color: var(--h-muted); opacity: 1; }
 .pg-search input:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 1px; }
 .pg-main > .pg-search-none { margin-top: 24px; }
+.pg-search-none > .pg-p:last-child { margin: 18px 0 0; }
+/* Themen zum Antippen, wenn die Suche nichts findet */
+.pg-topics { display: flex; flex-wrap: wrap; gap: 8px; }
+.pg-topic { min-height: 44px; padding: 6px 16px; border: 1px solid var(--h-line); border-radius: var(--h-r-pill); background: var(--h-card); font: 600 var(--h-t3)/1.3 var(--h-sans); color: var(--h-blue-ink); cursor: pointer; }
+.pg-topic:hover { border-color: var(--h-line-2); color: var(--h-ink); }
+.pg-topic:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
 .pg-main > .pg-search-count { margin: 12px 0 0; font: 600 var(--h-t3)/1.4 var(--h-sans); color: var(--h-muted); }
 .pg-main > .pg-search-count:empty { margin: 0; }
 .pg-faq-item[id] { scroll-margin-top: 88px; }

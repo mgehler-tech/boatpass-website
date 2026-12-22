@@ -17,6 +17,15 @@ faq:
     answer: "On German maritime waterways, vessels entering a fairway, crossing it, turning in it or leaving their anchorage or berth must respect the right of way of vessels following the course of the fairway."
   - question: "When should you keep to the middle of the fairway?"
     answer: "The inland catalogue names high water as the case: the skipper must then adjust speed and stay in the middle of the fairway as far as possible. In normal traffic, however, the middle belongs to commercial shipping and you keep towards the edge."
+short:
+  - label: "Fairway"
+    text: "The part of the waterway used by through traffic."
+  - label: "Channel"
+    text: "The part of it where certain widths and depths are maintained."
+  - label: "In a recreational boat"
+    text: "Keep to the right, cross quickly and at right angles, never anchor in the fairway."
+  - label: "Middle of the fairway"
+    text: "Only in exceptional cases such as high water."
 ---
 
 The first time you take your own boat out on a waterway, what you mostly see is buoys, commercial shipping and a lot of water. Where exactly you may go, where you had better not, and what the German terms **Fahrwasser** (fairway), **Fahrrinne** (navigable channel) and **Fahrwassermitte** (mid-fairway) actually mean is less obvious than it seems. This article explains the terms as the official question catalogue for the German recreational boating licence (Sportbootführerschein, SBF) defines them, and shows what follows for your boating and your exam.

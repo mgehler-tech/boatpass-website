@@ -18,6 +18,13 @@ faq:
     answer: "Die Missweisung steht in der Kompassrose der Seekarte für den jeweiligen Kartenausschnitt. Die Deviation steht in der bootseigenen Deviationstabelle, die für jeden Kompasskurs einzeln ermittelt wird und nur für genau diesen Kompass an genau diesem Einbauort gilt."
   - question: "Warum ändert sich die Deviation mit dem gesteuerten Kurs, die Missweisung aber nicht?"
     answer: "Die Deviation entsteht durch Störfelder an Bord, die sich bei einer Drehung des Bootes relativ zum Erdmagnetfeld anders ausrichten, deshalb ist sie kursabhängig. Die Missweisung hängt dagegen nur vom Ort auf der Erde ab und bleibt bei einem Kurswechsel unverändert."
+short:
+  - label: "Missweisung"
+    text: "Unterschied zwischen rechtweisend und missweisend Nord. Sie hängt nur vom Ort ab."
+  - label: "Deviation"
+    text: "Unterschied zwischen missweisend und Kompass-Nord. Sie hängt von Boot und Kurs ab."
+  - label: "Wo steht was"
+    text: "Missweisung in der Kompassrose der Seekarte, Deviation in der Deviationstabelle deines Bootes."
 ---
 
 Der Magnetkompass ist eines der ältesten Navigationsinstrumente überhaupt, und er steckt bis heute in praktisch jedem Boot. Trotzdem zeigt seine Nadel fast nie exakt zum geografischen Nordpol. Wer verstehen will, warum das so ist, muss zwei Begriffe auseinanderhalten: **Missweisung** und **Deviation**. Beide sind Grundlagenwissen für den [SBF See](/sbf-see/) und die Basis für jede Kursumrechnung. Dieser Artikel erklärt, wie der Kompass funktioniert und woher seine beiden systematischen Fehler kommen.

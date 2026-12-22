@@ -30,6 +30,13 @@ howTo:
       text: "Alternate 30 compressions with 2 breaths, until professional help takes over or the person starts breathing normally again. After a drowning accident, start with five rescue breaths."
     - name: "Use a defibrillator if available"
       text: "If a defibrillator (AED) is on board or nearby, use it as early as possible, the device will guide you through its use with voice prompts."
+short:
+  - label: "Distress call at sea"
+    text: "VHF channel 16 with vessel name, position, type of emergency and number of people. With reception, also 112."
+  - label: "Not breathing normally"
+    text: "Call for help, then chest compressions: 100 to 120 per minute, 5 to 6 cm deep."
+  - label: "Hypothermia"
+    text: "Out of wind and wet, dry clothes, warm up slowly, don't massage the limbs."
 ---
 
 On the water, help is often further away than on land: there's no ambulance arriving within minutes, only a radio call, a transit time, and sometimes a rescue boat that still has to get underway. That's exactly why, in an emergency, every skipper is initially on their own. This article summarises the first aid basics that matter most on board and how to respond correctly in the most common emergencies.

@@ -17,6 +17,15 @@ faq:
     answer: "A boat has no brakes. First you take off the throttle and let it coast. If that is not enough, you pause briefly in neutral, then engage reverse and apply throttle gradually. How long the stopping distance is depends heavily on the type of boat, its weight, speed, wind and current."
   - question: "Why does the stern swing out when turning?"
     answer: "A boat turns around a pivot point that lies in the forward part of the hull when moving ahead. The stern therefore swings toward the outside of the turn. In tight harbours and near jetties you need to allow for this stern swing so you do not hit anything."
+short:
+  - label: "Steering"
+    text: "A boat steers with its stern. When you turn, the stern swings to the outside of the curve."
+  - label: "At low speed"
+    text: "Without water flowing past the rudder, the boat responds sluggishly. A short burst with the rudder over helps."
+  - label: "Going astern"
+    text: "With a right-handed propeller, the stern usually pulls to port (prop walk)."
+  - label: "Stopping"
+    text: "Throttle off, let it coast, then after a short pause in neutral, gently astern."
 ---
 
 A car steers with its front wheels, brakes reliably on a dry road and stays exactly where you park it. A boat does none of that. It steers with its stern, keeps gliding after you take off the throttle, gets pushed around by wind and current and turns around a point that shifts depending on how it is moving. Once you understand these quirks, you handle a boat more calmly, plan manoeuvres ahead and find the practical exam for the German recreational boating licence (**Sportbootführerschein**, SBF) much easier. This article explains how **rudder angle, turning circle and stopping distance** fit together and what that means for you at the helm.
@@ -66,6 +75,8 @@ Its exact position depends on hull shape, weight distribution and speed. For pra
 ### The stern swings out
 
 Because the boat pivots near the front when moving ahead, **the stern swings toward the outside of the turn**. That is why you should not pass close to a jetty or a moored boat and turn away only at the last moment: the bow clears, but the stern swings toward the obstacle. Always leave enough room to the side for the stern swing when you turn away.
+
+<!-- zeichnung: heckschwung -->
 
 When **leaving a berth** you can use this effect deliberately. If the boat is lying alongside a jetty, simply motoring ahead with the rudder over often fails, because the stern pushes into the jetty. It is frequently better to get the stern clear first, for example with the help of a spring line or by briefly going astern. You can read more in [Docking and Undocking – Harbour Manoeuvres for Beginners](/en/blog/docking-undocking-harbor-maneuvers/).
 

@@ -15,6 +15,15 @@ faq:
     answer: "Auf Binnengewässern und bei Tagesfahrten in Landnähe ist eine Rettungsinsel meist nicht üblich. Für Fahrten weiter vor der Küste oder über offene Seegebiete ist sie dagegen ein wichtiges Rettungsmittel. Entscheidend sind Revier, Entfernung zur Küste, Wassertemperatur und wie schnell Hilfe dich erreichen kann."
   - question: "Wie oft muss eine Rettungsinsel gewartet werden?"
     answer: "Eine Rettungsinsel muss entsprechend der Herstellerangabe, mindestens aber alle 2 Jahre, von einer dafür zugelassenen Servicestation geprüft und neu gepackt werden. So steht es auch im amtlichen Fragenkatalog für aufblasbare Rettungsmittel. Das Datum der nächsten Wartung steht in der Regel auf dem Behälter oder im Wartungsnachweis."
+short:
+  - label: "Pflichtliste"
+    text: "Für private Sportboote gibt es in Deutschland keine umfassende. Einzelne Pflichten stehen etwa in den KVR."
+  - label: "Verantwortung"
+    text: "Die Ausrüstung muss zu Boot, Revier und Besatzung passen. Dafür stehst du als Schiffsführer ein."
+  - label: "Rettungsinsel"
+    text: "In Landnähe und auf Binnengewässern unüblich, weiter draußen ein wichtiges Rettungsmittel."
+  - label: "Wartung"
+    text: "Rettungsinsel nach Herstellerangabe, mindestens alle 2 Jahre."
 ---
 
 Rettungswesten an Bord zu haben, ist für die meisten selbstverständlich. Doch was gehört sonst noch auf ein Sportboot, damit du im Ernstfall nicht mit leeren Händen dastehst? Dieser Beitrag gibt dir einen Überblick über die wichtigsten **Rettungsmittel** und die übrige **Sicherheitsausrüstung**, von Rettungsring und Feuerlöscher bis zur **Rettungsinsel**, und zeigt, wie du sie passend zu Boot und Revier auswählst.

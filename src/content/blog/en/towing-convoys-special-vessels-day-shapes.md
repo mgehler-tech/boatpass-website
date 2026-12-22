@@ -30,6 +30,15 @@ faq:
     answer: "At sea: if the length of the tow, measured from the stern of the towing vessel to the end of the last vessel towed, exceeds 200 metres, both the towing vessel and the vessel being towed must exhibit a diamond shape. A partially submerged, inconspicuous object being towed also carries a diamond at its after end. There is no diamond on Germany's inland waterways: there the towing vessel shows a yellow cylinder and the towed vessel a yellow ball (section 3.09 BinSchStrO)."
   - question: "How do you tell not under command from restricted in ability to manoeuvre by day shape?"
     answer: "A vessel not under command, for example after an engine failure, shows two black balls one above the other. A vessel restricted in her ability to manoeuvre, for example while dredging or towing a heavy convoy, shows three shapes in the order ball-diamond-ball."
+short:
+  - label: "Two balls, one above the other"
+    text: "Not under command, for example after engine failure."
+  - label: "Ball, diamond, ball"
+    text: "Restricted in ability to manoeuvre, for example when dredging."
+  - label: "Diamond at sea"
+    text: "A tow longer than 200 metres, on both vessels."
+  - label: "Tow on inland waters"
+    text: "The tug shows a yellow cylinder, the towed vessel a yellow ball."
 ---
 
 Navigation lights are no help in broad daylight, since you only see them once it gets dark. Yet you still need to tell, in full daylight, whether the vessel ahead is an ordinary boat, part of a towing convoy, or a vessel restricted in her ability to manoeuvre. That is what **shapes** (day shapes) are for: simple black shapes hoisted on the mast or stay. This article explains the most important day shapes for pushed and towed convoys and for special vessels, a topic from the [International Regulations for Preventing Collisions at Sea](/en/blog/right-of-way-collision-rules/) that comes up in both the German [SBF Binnen](/en/sbf-inland/) (inland waters) and [SBF See](/en/sbf-coastal/) (coastal waters) exams.

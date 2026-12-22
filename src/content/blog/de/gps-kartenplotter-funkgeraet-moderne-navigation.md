@@ -18,6 +18,15 @@ faq:
     answer: "AIS zeigt Position, Kurs, Fahrt und Namen anderer Schiffe an, die ein Signal senden, besonders wertvoll bei größeren Berufsschiffen. Es ersetzt aber nicht den Ausguck, da kleinere Sportboote ohne Transponder für dich unsichtbar bleiben."
   - question: "Reicht der Sportbootführerschein zum Betrieb eines Funkgeräts?"
     answer: "Nein, für den Betrieb eines Funkgeräts brauchst du zusätzlich ein eigenes Sprechfunkzeugnis, je nach Fahrtgebiet das UBI für Binnengewässer oder das SRC für Küstengewässer. Dieses Zeugnis ist unabhängig vom Sportbootführerschein zu erwerben."
+short:
+  - label: "GPS und Plotter"
+    text: "Gute Ergänzung, aber kein Ersatz für Karte, Kompass und Peilung."
+  - label: "Kompass oder GPS"
+    text: "Der Kompass zeigt, wohin der Bug zeigt. Das GPS zeigt den Kurs über Grund."
+  - label: "AIS"
+    text: "Zeigt nur Schiffe, die senden. Kleine Boote ohne Transponder bleiben unsichtbar."
+  - label: "Funkgerät"
+    text: "Braucht ein eigenes Zeugnis: UBI für Binnen, SRC für die Küste."
 ---
 
 Kaum ein modernes Sportboot kommt heute noch ohne GPS-Empfänger, Kartenplotter oder Funkgerät aus. Diese Geräte machen das Fahren komfortabler und in vielen Situationen auch sicherer. Gleichzeitig ersetzen sie nicht das Grundwissen, das du für den [SBF See](/sbf-see/) lernst, sondern bauen darauf auf. Dieser Artikel erklärt, wie GPS, Kartenplotter, AIS und Funkgerät zusammenspielen, wo ihre Stärken und Grenzen liegen und wie sich moderne Elektronik sinnvoll in die klassische Navigation einfügt.

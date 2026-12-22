@@ -9,6 +9,7 @@ import tailwindcss from '@tailwindcss/vite';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import typography from './src/integrations/typography.mjs';
+import articleFigures from './src/integrations/article-figures.mjs';
 
 const SITE = 'https://boatpass.de';
 const OUT_DIR = fileURLToPath(new URL('./dist/', import.meta.url));
@@ -60,6 +61,7 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()]
   },
+  markdown: { remarkPlugins: [articleFigures] },
   integrations: [
     mdx(),
     typography(),

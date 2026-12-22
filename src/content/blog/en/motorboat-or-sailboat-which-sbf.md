@@ -16,6 +16,15 @@ faq:
     answer: "The SBF Coastal is a licence for boats with an engine (section 4 SpFV). Pure sailing is licence-free on sea waterways. A sailing yacht with more than 11.03 kW of engine power still requires the SBF Coastal. The question catalogue contains 285 questions with no separate sailing block, and the minimum age is uniformly 16. You should still build up practical sailing experience deliberately."
   - question: "Is it worth studying engine and sail together?"
     answer: "If you're not ready to commit, or you want to run both anyway, preparing for both together saves you a later add-on exam along with a new registration and fee, especially since the base questions are identical. If you're certain you'll only run a motorboat, you can skip the 47 sailing questions and the sailing practical."
+short:
+  - label: "SBF Inland"
+    text: "Motor and sail are separate. Sailing adds 47 questions and its own practical exam."
+  - label: "SBF Coastal"
+    text: "Covers boats with an engine. Pure sailing on coastal waterways needs no licence."
+  - label: "Minimum age"
+    text: "16 with an engine, 14 under sail for the SBF Inland."
+  - label: "Both together"
+    text: "Saves you a later extra exam with its registration and fee."
 ---
 
 Before you start preparing for the Sportbootführerschein, Germany's sport boat licence, there's a basic question to settle: do you mainly want to run a motorboat, do you want to sail, or both? That choice affects more than just the licence itself. It shapes how much you have to study, what the practical exam looks like, and how long it takes until you're exam-ready. This article sorts out the differences so you can plan with a clear picture.
