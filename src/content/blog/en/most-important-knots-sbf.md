@@ -166,7 +166,7 @@ The sheet bend joins **two lines of different thickness** – where the reef kno
 
 Cleating a line is mandatory: the line is led in a figure eight around the cleat and secured with a locking turn. Done wrong, the line slips or jams.
 
-**Use:** making the line fast to a cleat on the boat or dock.
+**Use:** making the line fast to a cleat on the boat or dock. For which lines you need, see [mooring lines, fenders and securing a boat](/en/blog/mooring-lines-fenders-securing-a-boat/).
 
 </div>
 </section>

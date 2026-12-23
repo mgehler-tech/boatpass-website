@@ -28,7 +28,7 @@ Germany belongs to **IALA Region A**. This matters because the colouring of the 
 
 ## The Lateral System: Channel Boundaries
 
-Lateral sea marks mark the **sides of a channel**. The colour tells you which side the mark is on – relative to the **direction "from seaward" (toward the harbour / upstream)**.
+Lateral sea marks mark the **sides of a channel**. The colour tells you which side the mark is on – relative to the **direction "from seaward" (toward the harbour / upstream)**. For where to steer a recreational boat within these limits, see [fairway, channel and mid-channel](/en/blog/fairway-channel-mid-channel-where-to-drive/).
 
 ### Port Side: Red
 
