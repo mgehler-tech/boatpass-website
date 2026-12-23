@@ -75,6 +75,16 @@ Der Kasten steht über dem Artikel und gibt die Antworten, wegen derer jemand di
 Bestehende Tags (DE): `Vorbereitung`, `Prüfungswissen`. EN-Pendants: `Vorbereitung` = `Preparation`, `Prüfungswissen` = `Exam Knowledge`.
 Neue Tags nur, wenn wirklich nötig und konsistent in beiden Sprachen.
 
+### Prüfungsfrage und Checkliste im Artikel
+
+33 Artikel zeigen eine amtliche Frage („So wird das gefragt“, `src/data/article-questions.ts`), drei eine
+Checkliste (`src/data/checklists.ts`). Beide hängen an der id einer Zwischenüberschrift, in DE und EN.
+
+- **Überschrift geändert?** Den Eintrag in der Datei mit anpassen, sonst fehlt die Frage oder Gruppe
+  (Warnung im Build, Test `design-runde-4.spec.ts` schlägt an).
+- **Neuer Artikel:** Frage nur eintragen, wenn genau dieser Abschnitt die richtige Antwort erklärt und das
+  Bild der Frage dort nicht schon mit Lösung steht. Wortlaut kommt aus dem Katalog, nie abtippen.
+
 ## Stil & Aufbau (am Bestand orientiert)
 
 - **Länge:** ~1.500–2.000 Wörter, ehrlicher Mehrwert.

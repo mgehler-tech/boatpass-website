@@ -111,7 +111,6 @@ const t = de
         removeEventListener('pointerdown', off, true);
         removeEventListener('keydown', off, true);
       };
-      window.plausible?.('checklist_print', { props: { list: root.dataset.ckl! } });
       window.print();
       addEventListener('pointerdown', off, true);
       addEventListener('keydown', off, true);

@@ -33,7 +33,7 @@ const text = de
   : { right: 'Correct!', wrong: 'Not quite. The correct answer is {key}.', mine: 'Your answer' };
 ---
 
-<section class="aq" aria-labelledby="aq-title" data-aq data-text={JSON.stringify(text)} data-catalog={catalog}>
+<section class="aq" aria-labelledby="aq-title" data-aq data-text={JSON.stringify(text)}>
   <p class="aq-title" id="aq-title">{de ? 'So wird das gefragt' : 'How the exam asks it'}</p>
   <div class="cq-list" data-aq-list>
     <QuestionCard
@@ -68,7 +68,6 @@ const text = de
       const li = (e.target as Element).closest('.cq-pick')?.closest<HTMLElement>('.cq-a');
       if (!li || 'answered' in card.dataset) return;
       mark(card, Number(li.dataset.i), text);
-      window.plausible?.('article_question', { props: { catalog: box.dataset.catalog ?? '', right: String(li.dataset.i === '0') } });
     });
   }
 </script>
