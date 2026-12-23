@@ -1,0 +1,120 @@
+---
+// Checkliste zum Abhaken oben in drei Ratgeber-Artikeln, gedruckt genau eine
+// Seite A4 (Runde 4, Nr. 7). Punkte: data/checklists.ts. Die Haken bleiben im
+// Browser (localStorage), nichts wird übertragen. Ohne Skript lässt sich
+// abhaken, aber nicht speichern.
+import '../styles/checklist.css';
+import Icon from './Icon.astro';
+
+interface Props {
+  lang: 'de' | 'en';
+  slug: string;
+  title: string;
+  groups: { label: string; items: string[] }[];
+}
+
+const { lang, slug, title, groups } = Astro.props;
+const de = lang === 'de';
+const total = groups.reduce((n, g) => n + g.items.length, 0);
+const t = de
+  ? {
+      head: 'Checkliste zum Abhaken', count: '{n} von {total} erledigt', print: 'Drucken, eine Seite A4',
+      clear: 'Haken entfernen', undo: 'Rückgängig', local: 'Deine Haken bleiben nur in diesem Browser gespeichert.',
+      boat: 'Boot', date: 'Datum', notes: 'Notizen', more: 'Erklärung zu jedem Punkt',
+    }
+  : {
+      head: 'Checklist to tick off', count: '{n} of {total} done', print: 'Print, one A4 page',
+      clear: 'Clear ticks', undo: 'Undo', local: 'Your ticks are stored only in this browser.',
+      boat: 'Boat', date: 'Date', notes: 'Notes', more: 'Each item explained',
+    };
+---
+
+<section class="ckl" aria-labelledby="ckl-title" data-ckl={slug} data-count={t.count} data-clear={t.clear} data-undo={t.undo}>
+  <div class="ckl-head">
+    <p class="ckl-title" id="ckl-title">{t.head}</p>
+    <p class="ckl-count h-js-only h-num" role="status" data-ckl-count>{t.count.replace('{n}', '0').replace('{total}', String(total))}</p>
+  </div>
+  <div class="ckl-sheet" aria-hidden="true">
+    <p class="ckl-sheet-title">{title}</p>
+    <p class="ckl-field">{t.boat}: <i></i></p>
+    <p class="ckl-field ckl-field--s">{t.date}: <i></i></p>
+  </div>
+  <div class="ckl-actions h-js-only">
+    <button type="button" class="ckl-btn" data-ckl-print><Icon name="printer" size={18} strokeWidth={2} />{t.print}</button>
+    <button type="button" class="ckl-link" data-ckl-clear hidden>{t.clear}</button>
+  </div>
+  <div class="ckl-groups">
+    {groups.map((g, i) => (
+      <div class="ckl-group" role="group" aria-labelledby={`ckl-${i}`}>
+        <p class="ckl-label" id={`ckl-${i}`}>{g.label}</p>
+        {g.items.map((item) => (
+          <label class="ckl-item"><input type="checkbox" autocomplete="off" /><span set:html={item} /></label>
+        ))}
+      </div>
+    ))}
+    <div class="ckl-notes" aria-hidden="true"><p class="ckl-label">{t.notes}</p><i></i><i></i><i></i></div>
+  </div>
+  <p class="ckl-local h-js-only">{t.local}</p>
+  <p class="ckl-url" aria-hidden="true">{t.more}: boatpass.de{Astro.url.pathname}</p>
+</section>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-ckl]')) {
+    const KEY = `ckl-${root.dataset.ckl}`;
+    const boxes = [...root.querySelectorAll<HTMLInputElement>('.ckl-item input')];
+    const count = root.querySelector<HTMLElement>('[data-ckl-count]')!;
+    const clear = root.querySelector<HTMLButtonElement>('[data-ckl-clear]')!;
+    // Gemerkt wird der Text, nicht die Nummer: Kommt im Artikel ein Punkt dazu,
+    // rutschen die Haken nicht auf den nächsten. Die Gruppe trennt gleiche Texte.
+    const name = (box: HTMLInputElement) => {
+      const group = box.closest('.ckl-group')!.querySelector('.ckl-label')!.textContent;
+      return `${group}: ${box.nextElementSibling!.textContent}`;
+    };
+    let undo: string[] | null = null;
+    const ticked = () => boxes.filter((b) => b.checked).map(name);
+    const show = () => {
+      const n = boxes.filter((b) => b.checked).length;
+      count.textContent = root.dataset.count!.replace('{n}', String(n)).replace('{total}', String(boxes.length));
+      clear.hidden = n === 0 && !undo;
+      clear.textContent = undo ? root.dataset.undo! : root.dataset.clear!;
+    };
+    const apply = (names: string[]) => boxes.forEach((b) => { b.checked = names.includes(name(b)); });
+    const save = () => {
+      try {
+        const names = ticked();
+        if (names.length) localStorage.setItem(KEY, JSON.stringify(names));
+        else localStorage.removeItem(KEY);
+      } catch { /* privates Fenster */ }
+    };
+    try {
+      const names = JSON.parse(localStorage.getItem(KEY) ?? '[]') as unknown;
+      if (Array.isArray(names)) apply(names as string[]);
+    } catch { /* unlesbar: leer anfangen */ }
+    show();
+    root.addEventListener('change', () => { undo = null; save(); show(); });
+    clear.addEventListener('click', () => {
+      const back = undo;
+      undo = back ? null : ticked();
+      apply(back ?? []);
+      save();
+      show();
+    });
+
+    // Nur die Liste drucken (Regeln in checklist.css). Die Klasse bleibt bis zur
+    // nächsten Eingabe: Auf dem iPhone meldet Safari „fertig“, bevor der
+    // Druckdialog die Seite gezeichnet hat.
+    root.querySelector('[data-ckl-print]')!.addEventListener('click', () => {
+      const html = document.documentElement;
+      html.classList.add('print-list');
+      const off = () => {
+        html.classList.remove('print-list');
+        removeEventListener('pointerdown', off, true);
+        removeEventListener('keydown', off, true);
+      };
+      window.plausible?.('checklist_print', { props: { list: root.dataset.ckl! } });
+      window.print();
+      addEventListener('pointerdown', off, true);
+      addEventListener('keydown', off, true);
+    });
+  }
+</script>

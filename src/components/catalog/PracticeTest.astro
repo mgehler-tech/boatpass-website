@@ -86,6 +86,14 @@ const strings = {
   dropMany: de ? 'Deine {n} Antworten gehen dabei verloren.' : 'Your {n} answers will be lost.',
   dropOne: de ? 'Deine Antwort geht dabei verloren.' : 'Your answer will be lost.',
   firstWrong: de ? 'Zur ersten falschen Antwort' : 'Go to the first wrong answer',
+  // Ergebnisse der amtlichen Bögen, gespeichert im Browser (Runde 4, Nr. 6).
+  best: de ? 'beste Punktzahl {score} von {total}' : 'best score {score} of {total}',
+  bestPassed: de ? 'bestanden' : 'passed',
+  bestFailed: de ? 'noch nicht bestanden' : 'not passed yet',
+  kept: de ? '{n} von 15 bestanden. Gespeichert nur in diesem Browser.' : '{n} of 15 passed. Stored only in this browser.',
+  keptClear: de ? 'Löschen' : 'Delete',
+  keptGone: de ? 'Ergebnisse gelöscht.' : 'Results deleted.',
+  keptUndo: de ? 'Rückgängig' : 'Undo',
   // Schwache Themen in der Auswertung; offene Fragen zählen wie in der Prüfung mit.
   weak: de ? '{n} falsch' : '{n} wrong',
 };
@@ -139,6 +147,10 @@ const maxMinutes = { plain: 45, segel: 60 };
           </label>
         ))}
       </div>
+      <p class="pt-kept" data-pt-kept hidden>
+        <span role="status" data-pt-kept-text></span>
+        <button type="button" class="pt-link" data-pt-kept-btn></button>
+      </p>
     </fieldset>
     {binnen && (
       <label class="pt-check">
@@ -489,6 +501,62 @@ const maxMinutes = { plain: 45, segel: 60 };
       if (active) window.plausible?.('paper_start', { props: { catalog: root.dataset.catalog!, paper: sheetId === 'random' ? 'random' : 'official' } });
     }
 
+    // Ergebnisse der 15 amtlichen Bögen: der beste Versuch je Bogen, nur im
+    // Browser (localStorage), nichts wird übertragen. Gewertet wird der Bogen mit
+    // seinen 30 Fragen; der Ergänzungsbogen Segeln zählt wie in der Prüfung extra.
+    type Best = Record<string, { score: number; total: number; pass: boolean }>;
+    const BEST = `pt-best-${root.dataset.catalog}`;
+    const kept = root.querySelector<HTMLElement>('[data-pt-kept]')!;
+    const keptText = kept.querySelector<HTMLElement>('[data-pt-kept-text]')!;
+    const keptBtn = kept.querySelector<HTMLButtonElement>('[data-pt-kept-btn]')!;
+    let gone: Best | null = null;
+    const readBest = (): Best => {
+      try { return (JSON.parse(localStorage.getItem(BEST) ?? '{}') ?? {}) as Best; } catch { return {}; }
+    };
+    const writeBest = (best: Best) => {
+      try {
+        if (Object.keys(best).length) localStorage.setItem(BEST, JSON.stringify(best));
+        else localStorage.removeItem(BEST);
+      } catch { /* privates Fenster */ }
+      showBest();
+    };
+    const showBest = () => {
+      const best = readBest();
+      const n = Object.values(best).filter(b => b.pass).length;
+      setup.querySelectorAll<HTMLInputElement>('.pt-sheet-grid input').forEach(input => {
+        const face = input.nextElementSibling as HTMLElement;
+        const b = best[input.value];
+        input.setAttribute('aria-label', sheetTitle(input.value) + (b ? `, ${fill(s.best, { score: b.score, total: b.total })}, ${b.pass ? s.bestPassed : s.bestFailed}` : ''));
+        face.classList.toggle('is-passed', Boolean(b?.pass));
+        face.querySelector('.pt-best')?.remove();
+        if (!b) return;
+        const mark = el('span', 'pt-best', `${b.score}/${b.total}`);
+        if (b.pass) mark.append(icon('right'));
+        face.append(mark);
+      });
+      const any = Object.keys(best).length > 0;
+      if (any) gone = null;
+      kept.hidden = !any && !gone;
+      keptText.textContent = any ? fill(s.kept, { n }) : gone ? s.keptGone : '';
+      keptBtn.textContent = any ? s.keptClear : s.keptUndo;
+    };
+    const keepBest = (score: number, total: number, pass: boolean) => {
+      if (sheetId === 'random') return;
+      const best = readBest();
+      const old = best[sheetId];
+      if (old && (old.pass !== pass ? old.pass : old.score >= score)) return;
+      writeBest({ ...best, [sheetId]: { score, total, pass } });
+    };
+    keptBtn.addEventListener('click', () => {
+      const back = gone;
+      if (back) { writeBest(back); return; }
+      gone = readBest();
+      writeBest({});
+    });
+    // Bogen in einem zweiten Tab abgegeben.
+    addEventListener('storage', e => { if (e.key === BEST || e.key === null) showBest(); });
+    showBest();
+
     offerResume();
     root.querySelector('[data-pt-resume-drop]')!.addEventListener('click', () => {
       drop();
@@ -675,6 +743,7 @@ const maxMinutes = { plain: 45, segel: 60 };
       const parts = (['basis', 'spec', 'segeln'] as const).filter(p => total[p] > 0);
       const pass = parts.every(p => score[p] >= MIN[p]);
       result.dataset.pass = String(pass);
+      keepBest(score.basis + score.spec, total.basis + total.spec, score.basis >= MIN.basis && score.spec >= MIN.spec);
       window.plausible?.('paper_submit', { props: { catalog: root.dataset.catalog!, pass: String(pass), right: score.basis + score.spec + score.segeln } });
       result.querySelector('[data-pt-verdict]')!.textContent = pass ? s.pass : s.fail;
       const lines = result.querySelector<HTMLElement>('[data-pt-lines]')!;

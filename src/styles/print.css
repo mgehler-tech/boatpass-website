@@ -1,0 +1,17 @@
+/* Drucken: Text und Bilder ohne Menü, Knöpfe und App-Hinweise. Die Nachtfarben
+   gelten nur am Bildschirm (brand.css), gedruckt wird immer dunkel auf weiß. */
+@page { size: A4; margin: 14mm; }
+@media print {
+  html, body { background: #fff !important; }
+  .skip-link, .header-sentinel, .site-header, .site-footer,
+  .cta-banner-wrap, #blog-inline-cta, .cq-app, .pg-banner, .ar-practice,
+  .pg-crumbs, .toc-inline, .toc-rail, .ar-swipe,
+  .h-btn, .h-js-only, .cq-next, .aq-more,
+  .ar-foot > nav, .ar-foot > section:has(.ar-related),
+  button:not(.cq-pick) { display: none !important; }
+  .ar, .pg-head { padding-top: 0 !important; }
+  .article-main { display: block !important; }
+  h1, h2, h3 { break-after: avoid; }
+  figure, img, table, .cq, .ar-short { break-inside: avoid; }
+  p, li { orphans: 3; widows: 3; }
+}

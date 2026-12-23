@@ -10,7 +10,7 @@
   --font-family-sans: 'Inter Variable', 'Inter Ersatz', 'Inter Ersatz R', system-ui, sans-serif;
 }
 
-html.dark { color-scheme: dark; }
+@media screen { html.dark { color-scheme: dark; } }
 
 /* Skip-Link – normalerweise unsichtbar, erscheint bei Tastaturfokus */
 .skip-link {

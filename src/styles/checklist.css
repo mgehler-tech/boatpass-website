@@ -1,0 +1,54 @@
+/* Checkliste im Artikel (Checklist.astro): am Bildschirm eine Karte zum
+   Abhaken, gedruckt eine eigene Seite A4 in zwei Spalten. */
+.ckl { margin: 0 0 36px; padding: 22px 22px 18px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
+.article-body .ckl p { margin: 0; }
+.ckl-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 16px; }
+.article-body .ckl-title { font: 700 var(--h-t5)/1.3 var(--h-sans); color: var(--h-ink); }
+.article-body .ckl-count { font: 600 var(--h-t3)/1.4 var(--h-sans); color: var(--h-muted); }
+.h-js .ckl-actions.h-js-only { display: flex; }
+.ckl-actions { flex-wrap: wrap; align-items: center; gap: 4px 18px; margin-top: 14px; }
+.ckl-btn { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; padding: 0 18px; border: 1px solid var(--h-line-field); border-radius: var(--h-r-pill); background: none; font: 600 var(--h-t3)/1.2 var(--h-sans); color: var(--h-ink); cursor: pointer; }
+.ckl-btn:hover { border-color: var(--h-blue); color: var(--h-blue-ink); }
+.ckl-link { min-height: 44px; padding: 0; border: 0; background: none; font: 600 var(--h-t3)/1.3 var(--h-sans); color: var(--h-blue-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; cursor: pointer; }
+.ckl-link[hidden] { display: none; }
+:is(.ckl-btn, .ckl-link):focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
+.ckl-group { break-inside: avoid; padding-top: 20px; }
+.article-body .ckl-label { padding-bottom: 8px; font: 650 var(--h-t4)/1.4 var(--h-sans); color: var(--h-ink); }
+.ckl-item { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 8px 0; border-top: 1px solid var(--h-line); font-size: var(--h-t4); line-height: 1.4; color: var(--h-text); cursor: pointer; }
+.ckl-item input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--h-btn); cursor: pointer; }
+.ckl-item input:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
+.ckl-item input:checked + span { color: var(--h-muted); text-decoration: line-through; }
+.article-body .ckl-local { margin-top: 16px; font-size: var(--h-t2); line-height: 1.5; color: var(--h-muted); }
+.ckl-sheet, .ckl-notes, .ckl-url { display: none; }
+@media (min-width: 640px) {
+  .ckl { padding: 24px 28px 20px; }
+  .ckl-groups { columns: 2; column-gap: 32px; }
+}
+
+@media print {
+  .ckl { padding: 0; border: 0; }
+  .ckl-item { break-inside: avoid; min-height: 0; }
+
+  /* „Drucken“ in der Liste: alles andere auf der Seite weglassen. */
+  html.print-list main > :not(.ar),
+  html.print-list .ar > :not(.article-main),
+  html.print-list .article-main > :not(.article-body),
+  html.print-list .article-body > :not(.ckl),
+  html.print-list .ckl-head { display: none !important; }
+  html.print-list :is(.ar, .article-main, .article-body) { display: block; max-width: none; margin: 0; padding: 0 !important; }
+  html.print-list .ckl { margin: 0; color: #000; }
+  html.print-list .ckl-sheet { display: flex; align-items: baseline; gap: 5mm; padding-bottom: 3mm; border-bottom: 0.5mm solid #000; }
+  html.print-list .article-body .ckl-sheet-title { flex: 1; font: 700 15pt/1.2 var(--h-sans); color: #000; }
+  html.print-list .article-body .ckl-field { display: flex; align-items: baseline; gap: 1.5mm; font: 9pt/1.2 var(--h-sans); color: #000; }
+  .ckl-field i { display: block; width: 32mm; border-bottom: 0.2mm solid #000; }
+  .ckl-field--s i { width: 18mm; }
+  html.print-list .ckl-groups { columns: 2; column-gap: 9mm; }
+  html.print-list .ckl-group { padding-top: 4.5mm; }
+  html.print-list .article-body .ckl-label { padding-bottom: 1.2mm; font: 700 11.5pt/1.3 var(--h-sans); color: #000; }
+  html.print-list .ckl-item { align-items: flex-start; gap: 2.5mm; padding: 1.5mm 0; border-top: 0.2mm solid #bbb; font-size: 10.5pt; line-height: 1.3; color: #000; }
+  html.print-list .ckl-item input { width: 4mm; height: 4mm; margin-top: 0.3mm; }
+  html.print-list .ckl-item input:checked + span { color: #000; }
+  html.print-list .ckl-notes { display: block; break-inside: avoid; padding-top: 4.5mm; }
+  .ckl-notes i { display: block; height: 8mm; border-bottom: 0.2mm solid #888; }
+  html.print-list .article-body .ckl-url { display: block; margin-top: 6mm; font: 8pt/1.4 var(--h-sans); color: #444; }
+}

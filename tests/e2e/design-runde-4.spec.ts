@@ -1,5 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import { ARTICLE_QUESTIONS } from '../../src/data/article-questions';
+import { CHECKLISTS } from '../../src/data/checklists';
 
 /**
  * Design-Runde 4 (23.12.2026): Lade- und Fehlerzustand im Fragebogen, Rückmeldung
@@ -368,4 +369,110 @@ test('Deutsche Seiten sagen „Schein“ statt „Lizenz“, Rechtstexte ausgeno
     if (found) hits.push(`${url}: ${found.trim()}`);
   }
   expect(hits).toEqual([]);
+});
+
+test.describe('Fragebögen: bestandene Bögen bleiben sichtbar', () => {
+  // Amtlichen Bogen ausfüllen: `wrong` Fragen falsch, der Rest richtig.
+  async function take(page: Page, sheet: number, wrong: number) {
+    await page.locator('.pt-sheet-grid .pt-sheet').nth(sheet - 1).click();
+    await page.locator('[data-pt-start]').click();
+    await expect(page.locator('fieldset.pt-q')).toHaveCount(30);
+    await page.evaluate((w) => {
+      [...document.querySelectorAll('fieldset.pt-q')].reverse().forEach((fs, i) => {
+        fs.querySelector<HTMLInputElement>(i < w ? '.pt-opt:not([data-orig="0"]) input' : '.pt-opt[data-orig="0"] input')!.click();
+      });
+    }, wrong);
+    await page.locator('[data-pt-bar-submit]').click();
+    await expect(page.locator('[data-pt-verdict]')).toBeVisible();
+    await page.locator('[data-pt-again]').click();
+  }
+
+  for (const [path, passed, failed, kept, clear, gone, undo] of [
+    ['/sbf-binnen-pruefungsfragen/fragebogen/', 'Amtlicher Fragebogen 2, beste Punktzahl 28 von 30, bestanden', 'Amtlicher Fragebogen 3, beste Punktzahl 20 von 30, noch nicht bestanden', '1 von 15 bestanden. Gespeichert nur in diesem Browser.', 'Löschen', 'Ergebnisse gelöscht.', 'Rückgängig'],
+    ['/en/sbf-coastal-exam-questions/practice-test/', 'Official paper 2, best score 28 of 30, passed', 'Official paper 3, best score 20 of 30, not passed yet', '1 of 15 passed. Stored only in this browser.', 'Delete', 'Results deleted.', 'Undo'],
+  ] as const) {
+    test(path, async ({ page }) => {
+      await page.goto(path);
+      const line = page.locator('[data-pt-kept]');
+      await expect(line).toBeHidden();
+      await take(page, 2, 2);
+      await take(page, 3, 10);
+      // Ein schlechterer Versuch überschreibt den besten nicht.
+      await take(page, 2, 12);
+      await page.reload();
+      await expect(page.getByRole('radio', { name: passed, exact: true })).toBeVisible();
+      await expect(page.getByRole('radio', { name: failed, exact: true })).toBeVisible();
+      await expect(page.locator('.pt-sheet-face.is-passed')).toHaveCount(1);
+      await expect(page.locator('.pt-best')).toHaveText(['28/30', '20/30']);
+      await expect(line.locator('[data-pt-kept-text]')).toHaveText(kept);
+
+      await line.getByRole('button', { name: clear }).click();
+      await expect(page.locator('.pt-best')).toHaveCount(0);
+      await expect(line.locator('[data-pt-kept-text]')).toHaveText(gone);
+      await line.getByRole('button', { name: undo }).click();
+      await expect(page.locator('.pt-best')).toHaveCount(2);
+      await line.getByRole('button', { name: clear }).click();
+      await page.reload();
+      await expect(line).toBeHidden();
+      expect(await page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith('pt-best')))).toEqual([]);
+    });
+  }
+});
+
+test.describe('Checklisten zum Abhaken und Drucken', () => {
+  const pages = (pdf: Buffer) => (pdf.toString('latin1').match(/\/Type\s*\/Page\b(?!s)/g) ?? []).length;
+
+  for (const list of CHECKLISTS) for (const lang of ['de', 'en'] as const) {
+    const path = `${lang === 'de' ? '/blog/' : '/en/blog/'}${list.slug[lang]}/`;
+    test(`alle Gruppen, Haken bleiben, eine Seite A4: ${path}`, async ({ page }) => {
+      await page.addInitScript(() => { window.print = () => { document.documentElement.dataset.printed = '1'; }; });
+      await page.goto(path);
+      const box = page.locator('.ckl');
+      // Kein Abschnitt ist beim Umschreiben des Artikels verloren gegangen.
+      await expect(box.locator('.ckl-group .ckl-label')).toHaveText(list.groups.map((g) => g.label[lang]));
+      const items = box.locator('.ckl-item');
+      const total = await items.count();
+      expect(total).toBeGreaterThan(20);
+      await items.nth(0).click();
+      await items.nth(3).click();
+      const count = box.locator('[data-ckl-count]');
+      await expect(count).toHaveText(lang === 'de' ? `2 von ${total} erledigt` : `2 of ${total} done`);
+      await page.reload();
+      await expect(count).toHaveText(lang === 'de' ? `2 von ${total} erledigt` : `2 of ${total} done`);
+      await expect(items.nth(3).locator('input')).toBeChecked();
+
+      const clear = box.locator('[data-ckl-clear]');
+      await clear.click();
+      await expect(items.locator('input:checked')).toHaveCount(0);
+      await clear.click();
+      await expect(items.locator('input:checked')).toHaveCount(2);
+
+      await box.locator('[data-ckl-print]').click();
+      await expect(page.locator('html')).toHaveAttribute('data-printed', '1');
+      expect(pages(await page.pdf({ preferCSSPageSize: true }))).toBe(1);
+      await page.emulateMedia({ media: 'print' });
+      await expect(box.locator('.ckl-sheet-title')).toHaveText(list.title[lang]);
+      await expect(page.locator('.ar-title')).toBeHidden();
+      await page.emulateMedia({ media: null });
+      // Danach druckt der Browser wieder den ganzen Artikel.
+      await page.keyboard.press('Shift');
+      await expect(page.locator('html')).not.toHaveClass(/print-list/);
+      expect(pages(await page.pdf({ preferCSSPageSize: true }))).toBeGreaterThan(2);
+    });
+  }
+});
+
+test('Gedruckt wird ohne Menü, Knöpfe und App-Hinweise, auch aus dem Nachtmodus dunkel auf weiß', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('theme', 'dark'));
+  for (const path of ['/blog/ausweichregeln-vorfahrt-wasser/', '/en/sbf-costs/', '/sbf-binnen-pruefungsfragen/wetter-umwelt-sicherheit/']) {
+    await page.goto(path);
+    await expect(page.locator('html')).toHaveClass(/dark/);
+    await page.emulateMedia({ media: 'print' });
+    for (const gone of ['.site-header', '.site-footer', '.cta-banner-wrap', '.h-btn', '.cq-app', '#blog-inline-cta', '.cq-toolbar']) {
+      await expect(page.locator(gone).filter({ visible: true }), `${path} ${gone}`).toHaveCount(0);
+    }
+    const ink = await page.locator('main p').filter({ visible: true }).first().evaluate((el) => getComputedStyle(el).color.match(/[\d.]+/g)!.slice(0, 3).map(Number));
+    expect(Math.max(...ink), path).toBeLessThan(140);
+    await page.emulateMedia({ media: null });
+  }
 });

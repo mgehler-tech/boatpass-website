@@ -112,6 +112,8 @@
   --h-shadow-device: 0 60px 120px -40px rgba(11,21,48,.55), 0 10px 24px -12px rgba(11,21,48,.35);
 }
 
+/* Nur am Bildschirm: Auf Papier wäre die helle Nachtschrift unlesbar. */
+@media screen {
 html.dark {
   --h-paper: #0F1117;
   --h-paper-2: #141926;
@@ -141,6 +143,7 @@ html.dark {
   --h-deep: #172447;
   --h-deep-edge: rgba(200, 214, 255, 0.14);
   --h-shadow-device: 0 60px 120px -40px rgba(0,0,0,.8), 0 10px 24px -12px rgba(0,0,0,.6);
+}
 }
 
 /* ── Nur mit JavaScript sinnvoll (Quiz, Theme-Umschalter) ───────────────

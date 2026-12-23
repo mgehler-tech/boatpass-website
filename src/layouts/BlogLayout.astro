@@ -7,6 +7,7 @@ import Breadcrumbs from '../components/page/Breadcrumbs.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageFaq from '../components/page/PageFaq.astro';
 import ArticleQuestion from '../components/catalog/ArticleQuestion.astro';
+import Checklist from '../components/Checklist.astro';
 import '../styles/page.css';
 import '../styles/article.css';
 import '../styles/figures.css';
@@ -14,6 +15,7 @@ import type { CollectionEntry } from 'astro:content';
 import { relatedPosts } from '../data/related';
 import { articleLinks } from '../data/article-links';
 import { articleQuestion, splitAfterSection } from '../data/article-questions';
+import { checklistFor } from '../data/checklists';
 import { getCollection, render } from 'astro:content';
 
 interface Props {
@@ -67,8 +69,10 @@ const formattedUpdated = updated ? updated.toLocaleDateString(locale, dateOpts) 
 // Amtliche Prüfungsfrage am Ende des Abschnitts, der sie erklärt. Fehlt die
 // Überschrift (Artikel umgeschrieben), erscheint der Artikel ohne Frage; der
 // Build bricht nicht ab, tests/e2e/design-runde-4.spec.ts meldet es.
-const asked = articleQuestion(post.id.replace(/^(de|en)\//, ''), lang);
+const slug = post.id.replace(/^(de|en)\//, '');
+const asked = articleQuestion(slug, lang);
 const body = await Astro.slots.render('default');
+const checklist = checklistFor(slug, lang, body);
 const parts = asked ? splitAfterSection(body, asked.heading) : null;
 if (asked && !parts) console.warn(`[article-questions] ${post.id}: Abschnitt „${asked.heading}“ fehlt, Frage ${asked.catalog} ${asked.n} ausgelassen`);
 
@@ -263,6 +267,7 @@ const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720)
             </dl>
           </section>
         )}
+        {checklist && <Checklist lang={lang} slug={slug} title={checklist.title} groups={checklist.groups} />}
         <Fragment set:html={parts?.[0] ?? body} />
         {asked && parts && <ArticleQuestion lang={lang} catalog={asked.catalog} n={asked.n} />}
         {parts && <Fragment set:html={parts[1]} />}
