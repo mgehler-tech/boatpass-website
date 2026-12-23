@@ -7,6 +7,8 @@ Gilt für jede Sitzung, lokal wie in der Cloud, und für alle Routinen.
 - Jede Änderung an der Website geht direkt auf `main` und damit live: Der Workflow
   `.github/workflows/daily-rebuild.yml` baut und deployt bei jedem Push auf `main`.
 - Keine Pull Requests öffnen, auch nicht als Entwurf.
+- Das gilt auch, wenn der gespeicherte Prompt einer Routine noch einen eigenen Branch oder
+  einen Pull Request verlangt (z. B. „SEO Optimizer“): trotzdem direkt auf `main`.
 - Ablauf: `npm run build` muss grün sein, dann committen, `git pull --rebase origin main`
   und `git push origin HEAD:main`. Wird der Push wegen neuer Commits abgelehnt, erneut
   rebasen und pushen.
