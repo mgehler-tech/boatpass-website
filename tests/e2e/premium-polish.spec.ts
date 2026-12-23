@@ -168,10 +168,16 @@ test.describe('Header', () => {
   });
 
   // Unter 1024 px: Logo · DE|EN · kompakter Store-CTA · Menü in einer Zeile.
-  for (const { path, width, short, name } of [
-    { path: '/en/', width: 360, short: 'Get', name: 'Get App' },
-    { path: '/', width: 360, short: 'Laden', name: 'App laden' },
-    { path: '/', width: 375, short: 'Laden', name: 'App laden' },
+  // Ab 375 px steht die volle Beschriftung im Knopf (Runde 4, Nr. 11).
+  for (const { path, width, label, name } of [
+    { path: '/en/', width: 360, label: 'short', name: 'Get App' },
+    { path: '/', width: 360, label: 'short', name: 'App laden' },
+    { path: '/', width: 374, label: 'short', name: 'App laden' },
+    { path: '/', width: 375, label: 'long', name: 'App laden' },
+    { path: '/en/', width: 375, label: 'long', name: 'Get App' },
+    { path: '/', width: 390, label: 'long', name: 'App laden' },
+    { path: '/', width: 421, label: 'long', name: 'App laden' },
+    { path: '/', width: 479, label: 'long', name: 'App laden' },
   ]) {
     test(`logo, language pill, store CTA and menu fit one row at ${width}px (${path})`, async ({ page }) => {
       await page.setViewportSize({ width, height: 780 });
@@ -186,8 +192,11 @@ test.describe('Header', () => {
       await expect(cta).toBeVisible();
       await expect(cta).toHaveAttribute('data-cta-position', 'header');
       await expect(cta).toHaveAccessibleName(name);
-      await expect(cta.locator('.site-cta-short')).toHaveText(short);
-      await expect(cta.locator('.site-cta-long')).toBeHidden();
+      await expect(cta.locator('.site-cta-long')).toHaveText(name);
+      await expect(cta.locator('.site-cta-long')).toBeVisible({ visible: label === 'long' });
+      await expect(cta.locator('.site-cta-short')).toHaveText(en ? 'Get' : 'Laden');
+      await expect(cta.locator('.site-cta-short')).toBeVisible({ visible: label === 'short' });
+      expect((await cta.boundingBox())!.height).toBeLessThan(50);
       await expect(page.locator('header .site-actions .theme-toggle')).toBeHidden();
       const logo = (await page.locator('.logo-link').boundingBox())!;
       const lang = (await page.locator('nav.lang-switcher').boundingBox())!;

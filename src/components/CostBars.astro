@@ -1,53 +1,71 @@
 ---
 // Zwei Wege zum Schein als maßstäbliche Balken (sbf-kosten, EN sbf-costs):
-// Theorie selbst lernen gegen Komplettkurs, beide auf derselben Skala. Beträge:
-// amtliche Prüfungsgebühr SBF Binnen und App-Preis; die Kursspanne steht so
-// auch im Text der Seite.
+// Theorie selbst lernen gegen Komplettkurs, umschaltbar für Binnen, See und
+// beide Scheine, alle auf derselben Skala. Beträge: amtliche Prüfungsgebühren
+// und App-Preise, die Kursspanne steht so auch im Text der Seite. Für einen Kurs
+// zu beiden Scheinen nennt die Seite keinen Preis, also auch die Grafik nicht.
+// Umgeschaltet wird mit einer Optionsgruppe und :has(), ohne Skript.
 import { PRICES, formatPrice } from '../data/stores';
 
 interface Props { lang: 'de' | 'en' }
 const { lang } = Astro.props;
-const FEE = 13078;
+const de = lang === 'de';
 const COURSE = [50000, 65000];
-const app = PRICES.sbfBinnen.android!;
 const pct = (c: number) => `${((c / COURSE[1]) * 100).toFixed(1)}%`;
-const euro = (c: number) => (lang === 'de' ? `${c / 100} €` : `€${c / 100}`);
-const t = lang === 'de'
+const price = (c: number) => formatPrice(c, lang);
+const range = de ? `rund ${COURSE[0] / 100}–${COURSE[1] / 100} €` : `around €${COURSE[0] / 100}–${COURSE[1] / 100}`;
+const t = de
   ? {
-      title: 'Zwei Wege, ein Schein', lede: 'Beispiel SBF Binnen. Fest ist nur die amtliche Prüfungsgebühr.',
-      self: 'Theorie selbst lernen', selfSum: `ab ${formatPrice(FEE + app, 'de')}`,
-      course: 'Komplettkurs', courseSum: `rund ${COURSE[0] / 100}–${euro(COURSE[1])}`,
-      fee: `Prüfung ${formatPrice(FEE, 'de')}`, app: `BoatPass ${formatPrice(app, 'de')}`,
+      title: 'Zwei Wege zum Schein', lede: 'Fest ist nur die amtliche Prüfungsgebühr.', pick: 'Für welchen Schein?',
+      self: 'Theorie selbst lernen', from: 'ab', course: 'Komplettkurs', fee: 'Prüfung',
       plus: 'plus Praxisstunden nach Bedarf', rest: 'Kurs und Praxis, je nach Anbieter',
+      open: 'je nach Anbieter', openRest: 'Kurs für beide Scheine: Preis beim Anbieter erfragen',
     }
   : {
-      title: 'Two routes, one licence', lede: 'Example SBF Inland. Only the official exam fee is fixed.',
-      self: 'Study the theory yourself', selfSum: `from ${formatPrice(FEE + app, 'en')}`,
-      course: 'Full course', courseSum: `around ${euro(COURSE[0])}–${COURSE[1] / 100}`,
-      fee: `Exam ${formatPrice(FEE, 'en')}`, app: `BoatPass ${formatPrice(app, 'en')}`,
+      title: 'Two routes to your licence', lede: 'Only the official exam fee is fixed.', pick: 'Which licence?',
+      self: 'Study the theory yourself', from: 'from', course: 'Full course', fee: 'Exam',
       plus: 'plus practical hours as needed', rest: 'course and practice, depending on the provider',
+      open: 'depends on the provider', openRest: 'Course for both licences: ask the provider for a price',
     };
+const plans = [
+  { key: 'binnen', tab: de ? 'Binnen' : 'Inland', fee: 13078, app: PRICES.sbfBinnen.android!, product: 'BoatPass', known: true },
+  { key: 'see', tab: de ? 'See' : 'Coastal', fee: 14838, app: PRICES.sbfSee.android!, product: 'BoatPass', known: true },
+  { key: 'beide', tab: de ? 'Beide' : 'Both', fee: 17861, app: PRICES.bundleSbf.android!, product: de ? 'BoatPass-Paket' : 'BoatPass bundle', known: false },
+];
 ---
 
 <div class="cb">
   <h3 class="cb-title">{t.title}</h3>
   <p class="cb-lede">{t.lede}</p>
 
-  <div class="cb-way">
-    <p class="cb-head"><strong>{t.self}</strong><span class="cb-sum h-num">{t.selfSum}</span></p>
-    <div class="cb-bar" aria-hidden="true">
-      <i class="cb-fee" style={`width:${pct(FEE)}`}></i><i class="cb-app" style={`width:${pct(app)}`}></i>
-    </div>
-    <p class="cb-key"><span class="cb-k cb-k--fee">{t.fee}</span><span class="cb-k cb-k--app">{t.app}</span><span>{t.plus}</span></p>
-  </div>
+  <fieldset class="cb-tabs">
+    <legend class="sr-only">{t.pick}</legend>
+    {plans.map((p, i) => (
+      <label class="cb-tab"><input type="radio" name="cb-plan" value={p.key} checked={i === 0} autocomplete="off" /><span>{p.tab}</span></label>
+    ))}
+  </fieldset>
 
-  <div class="cb-way">
-    <p class="cb-head"><strong>{t.course}</strong><span class="cb-sum h-num">{t.courseSum}</span></p>
-    <div class="cb-bar" aria-hidden="true">
-      <i class="cb-fee" style={`width:${pct(FEE)}`}></i><i class="cb-course" style={`width:${pct(COURSE[0] - FEE)}`}></i><i class="cb-range" style={`width:${pct(COURSE[1] - COURSE[0])}`}></i>
+  {plans.map((p) => (
+    <div class="cb-plan" data-cb={p.key}>
+      <div class="cb-way">
+        <p class="cb-head"><strong>{t.self}</strong><span class="cb-sum h-num">{t.from} {price(p.fee + p.app)}</span></p>
+        <div class="cb-bar" aria-hidden="true">
+          <i class="cb-fee" style={`width:${pct(p.fee)}`}></i><i class="cb-app" style={`width:${pct(p.app)}`}></i>
+        </div>
+        <p class="cb-key"><span class="cb-k cb-k--fee">{t.fee} {price(p.fee)}</span><span class="cb-k cb-k--app">{p.product} {price(p.app)}</span><span>{t.plus}</span></p>
+      </div>
+
+      <div class="cb-way">
+        <p class="cb-head"><strong>{t.course}</strong><span class="cb-sum h-num">{p.known ? range : t.open}</span></p>
+        <div class="cb-bar" aria-hidden="true">
+          <i class="cb-fee" style={`width:${pct(p.fee)}`}></i>
+          {p.known && <i class="cb-course" style={`width:${pct(COURSE[0] - p.fee)}`}></i>}
+          <i class="cb-range" style={`width:${pct(COURSE[1] - (p.known ? COURSE[0] : p.fee))}`}></i>
+        </div>
+        <p class="cb-key"><span class="cb-k cb-k--fee">{t.fee} {price(p.fee)}</span><span class="cb-k cb-k--course">{p.known ? t.rest : t.openRest}</span></p>
+      </div>
     </div>
-    <p class="cb-key"><span class="cb-k cb-k--fee">{t.fee}</span><span class="cb-k cb-k--course">{t.rest}</span></p>
-  </div>
+  ))}
 </div>
 
 <style>
@@ -65,6 +83,22 @@ const t = lang === 'de'
   :global(html.dark) .cb { --cb-course: #56658C; --cb-course-2: #2E3A57; }
   .cb-title { margin: 0; font-family: var(--h-display); word-spacing: var(--h-ws); font-stretch: 84%; font-weight: 700; font-size: var(--h-t6); line-height: 1.15; color: var(--h-ink); }
   .cb-lede { margin: 6px 0 0; font-size: var(--h-t3); line-height: 1.5; color: var(--h-muted); }
+  /* Bei 200 % Schrift auf 320 px passen die drei Wörter nicht nebeneinander. */
+  .cb-tabs { display: inline-flex; flex-wrap: wrap; min-width: 0; max-width: 100%; margin: 18px 0 0; padding: 4px; border: 0; border-radius: 26px; background: var(--h-paper-2); }
+  .cb-tab { position: relative; display: block; cursor: pointer; }
+  .cb-tab input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+  .cb-tab span { display: grid; place-items: center; min-height: 44px; padding: 0 clamp(12px, 5vw, 20px); border-radius: var(--h-r-pill); font: 600 var(--h-t3)/1.2 var(--h-sans); color: var(--h-muted); }
+  .cb-tab:hover span { color: var(--h-ink); }
+  .cb-tab input:checked + span { background: var(--h-card); color: var(--h-ink); box-shadow: 0 1px 3px rgb(11 21 48 / 0.14); }
+  :global(html.dark) .cb-tab input:checked + span { background: color-mix(in srgb, #fff 14%, transparent); box-shadow: none; }
+  .cb-tab input:focus-visible + span { outline: 3px solid var(--h-blue); outline-offset: 2px; }
+  @media (forced-colors: active) { .cb-tab input:checked + span { background: Highlight; color: HighlightText; forced-color-adjust: none; } }
+  /* Gedruckt nur der gewählte Schein, ohne die beiden anderen Knöpfe. */
+  @media print { .cb-tab:not(:has(:checked)) { display: none; } }
+  .cb-plan { display: none; }
+  .cb:has([value='binnen']:checked) [data-cb='binnen'],
+  .cb:has([value='see']:checked) [data-cb='see'],
+  .cb:has([value='beide']:checked) [data-cb='beide'] { display: block; }
   .cb-way { margin-top: 26px; }
   .cb-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 16px; margin: 0; font-size: var(--h-t4); color: var(--h-ink); }
   .cb-head strong { font-weight: 650; }

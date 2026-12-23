@@ -26,7 +26,7 @@ test.describe('SBF-Kosten', () => {
     expect(await page.locator('.pg-table').first().evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
     await expect(table.locator('tbody tr').first().locator('.pg-table-k').first()).toBeVisible();
     // Kostenwege als maßstäbliche Balken (L4)
-    await expect(page.locator('.cb-bar')).toHaveCount(2);
+    await expect(page.locator('.cb-bar').filter({ visible: true })).toHaveCount(2);
   });
   test('EN parity', async ({ page }) => {
     await expectMigrated(page, '/en/sbf-costs/', { h1: /cost/i, facts: 5 });

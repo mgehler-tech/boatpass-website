@@ -59,7 +59,7 @@ const platforms = (app: LearningApp) => [app.playUrl && 'Android', app.appStoreU
     </tr>
   </thead>
   {apps.map(app => (
-    <tbody class:list={['cmp-app', app.isOwn && 'cmp-app--own', app.isOwn && 'is-open']}>
+    <tbody class:list={['cmp-app', app.isOwn && 'cmp-app--own', app.isOwn && 'is-open']} id={`app-${app.id}`}>
       <tr class="cmp-row">
         <th scope="row">
           <span class="cmp-name">{app.name}</span>
@@ -101,6 +101,26 @@ const platforms = (app: LearningApp) => [app.playUrl && 'Android', app.appStoreU
 <p class="pg-note pg-note--after">{t.asOf}</p>
 
 <script>
+  const setOpen = (app: Element, open: boolean) => {
+    app.classList.toggle('is-open', open);
+    app.querySelector('.cmp-toggle')?.setAttribute('aria-expanded', String(open));
+  };
+
+  // „Welche passt zu dir?“: Der Name springt per Anker zur Zeile, hier klappt sie
+  // auf. Zwei Apps desselben Anbieters öffnen sich zusammen.
+  document.addEventListener('click', (e) => {
+    const link = (e.target as Element).closest<HTMLElement>('[data-cmp-open]');
+    if (!link) return;
+    const rows = link.dataset.cmpOpen!.split(' ').map((id) => document.getElementById(`app-${id}`)).filter((r) => r !== null);
+    rows.forEach((r) => setOpen(r, true));
+    // Nach dem Sprung geht es mit Tab und Vorleser in dieser Zeile weiter.
+    requestAnimationFrame(() => rows[0]?.querySelector<HTMLElement>('.cmp-toggle')?.focus({ preventScroll: true }));
+  });
+  if (location.hash.startsWith('#app-')) {
+    const row = document.getElementById(location.hash.slice(1));
+    if (row) setOpen(row, true);
+  }
+
   for (const table of document.querySelectorAll<HTMLElement>('[data-cmp]')) {
     // Die ganze Zeile klappt auf; Links und der Knopf behalten ihr Verhalten.
     table.addEventListener('click', (e) => {
@@ -108,14 +128,14 @@ const platforms = (app: LearningApp) => [app.playUrl && 'Android', app.appStoreU
       const row = target.closest('.cmp-row');
       if (!row || target.closest('a')) return;
       const app = row.parentElement!;
-      const open = app.classList.toggle('is-open');
-      app.querySelector('.cmp-toggle')?.setAttribute('aria-expanded', String(open));
+      setOpen(app, !app.classList.contains('is-open'));
     });
   }
 </script>
 
 <style is:global>
   .cmp-frame { border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); overflow: hidden; }
+  .cmp-app { scroll-margin-top: 88px; }
   .cmp { width: 100%; border-collapse: separate; border-spacing: 0; }
   .cmp-caption { margin: 0 0 14px; font-size: var(--h-t3); line-height: 1.5; color: var(--h-muted); }
   .cmp thead th { padding: 14px 24px 12px; text-align: left; font: 500 var(--h-t2)/1.3 var(--h-sans); color: var(--h-muted); }

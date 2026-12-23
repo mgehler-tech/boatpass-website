@@ -38,7 +38,7 @@ export const de = {
     cta: 'Kostenlos starten',
     ctaIos: 'Kostenlos im App Store',
     stat1Num: 'Offiziell',
-    stat1Label: 'Lizenzen',
+    stat1Label: 'Scheine',
     stat2Num: '3',
     stat2Label: 'Lernmodi',
     stat3Num: 'Kostenlos',
@@ -112,7 +112,7 @@ export const de = {
   pricing: {
     chip: 'Preise',
     title: 'Kostenlos starten. Nur zahlen, was du brauchst.',
-    subtitle: 'Teste alle Lizenzen kostenlos – 15 Fragen täglich über alle Lizenzen. Kaufe nur, was du wirklich brauchst.',
+    subtitle: 'Teste alle Scheine kostenlos – 15 Fragen täglich über alle Scheine. Kaufe nur, was du wirklich brauchst.',
     available: 'Verfügbar',
     price: storePrice('sbfBinnen', 'android', 'de'),
     ctaFree: 'Kostenlos starten',
@@ -122,15 +122,15 @@ export const de = {
     themesUnit: 'Themengebiete',
     // Free-vs-Paid-Gegenüberstellung – einmal zentral vor den Lizenz-Karten
     freeLabel: 'Kostenlos',
-    freeFeatures: ['15 Lernfragen/Tag (alle Lizenzen)', 'Alle Lizenzen antestbar'],
+    freeFeatures: ['15 Lernfragen/Tag (alle Scheine)', 'Alle Scheine antestbar'],
     compareFreeSub: 'Ohne Account und ohne Zahlungsdaten',
     comparePaidLabel: 'Vollzugang',
     comparePaidSub: 'Einmal zahlen, kein Abo',
     comparePaidBadge: 'Empfohlen',
-    comparePaidPrice: `ab ${minPrice(ALL_PRODUCTS, 'de')} pro Lizenz`,
+    comparePaidPrice: `ab ${minPrice(ALL_PRODUCTS, 'de')} pro Schein`,
     comparePaidFeatures: ['Unbegrenzt lernen statt 15 Fragen am Tag', 'Unbegrenzte Prüfungssimulationen'],
     catalog1Name: 'SBF Binnen',
-    catalog1Tagline: 'Die Einstiegslizenz für Binnengewässer',
+    catalog1Tagline: 'Der Einstiegsschein für Binnengewässer',
     catalog1Questions: '300',
     // 8, nicht 7: Die 300 Fragen sind der Katalog inkl. Segel-Geltungsbereich
     // (253 Motor + 47 Segel). Dazu gehören 8 Kategorien – "Segeln" ist die achte.
@@ -138,7 +138,7 @@ export const de = {
     catalog1Themes: '8',
     catalog1Note: 'Mit Vorkenntnissen lernst du weniger – die App passt sich an',
     catalog2Name: 'SBF See',
-    catalog2Desc: 'Die Lizenz für Küsten- und Seegewässer',
+    catalog2Desc: 'Der Schein für Küsten- und Seegewässer',
     // Amtlicher Katalog. Die 15 Navigationsaufgaben (135 Teilfragen) zählen extra.
     catalog2Questions: '285',
     catalog2Extra: '+ 15 Navigationsaufgaben',
@@ -166,7 +166,7 @@ export const de = {
     freeTrialNote: 'Im Tageslimit testbar',
     bundleLabel: 'Spar-Tipp',
     bundleName: 'Binnen + See',
-    bundleDesc: 'SBF Binnen + SBF See – beide Lizenzen in einem Kauf',
+    bundleDesc: 'SBF Binnen + SBF See – beide Scheine in einem Kauf',
     bundlePrice: storePrice('bundleSbf', 'android', 'de'),
     bundleSave: `Spare ${formatPrice(bundleSaving('bundleSbf', ['sbfBinnen', 'sbfSee'], 'android'), 'de')}`,
     bundleCta: 'Paket freischalten',
@@ -174,7 +174,7 @@ export const de = {
     soonLabel: 'Bald verfügbar',
     // Redesign der Preis-Sektion (Startseite) – Header, SBF-Karten, Funk, Katalog-Hinweis
     v2Chip: 'Amtliche Fragenkataloge',
-    v2Title: 'Wähle deine Lizenz',
+    v2Title: 'Wähle deinen Schein',
     v2Subtitle: 'Alle Fragen stammen aus dem amtlichen Katalog in der aktuell gültigen Fassung. Ändert sich der Katalog, kommen die neuen Fragen ohne Zusatzkosten in die App.',
     v2MetaCatalogs: 'Aktuelle Kataloge',
     v2MetaValid: 'Gültig für alle Prüfungen 2026',
@@ -211,8 +211,8 @@ export const de = {
   catalogSources: {
     chip: 'Amtliche Quellen',
     title: 'Womit du lernst, kannst du nachprüfen.',
-    intro: 'Für jede Lizenz steht hier der amtliche Fragenkatalog, seine gültige Fassung und der direkte Link zur amtlichen Quelle. Prüf es selbst nach.',
-    colLicense: 'Lizenz',
+    intro: 'Für jeden Schein steht hier der amtliche Fragenkatalog, seine gültige Fassung und der direkte Link zur amtlichen Quelle. Prüf es selbst nach.',
+    colLicense: 'Schein',
     colCatalog: 'Amtlicher Fragenkatalog',
     colStand: 'Amtliche Fassung',
     colSource: 'Offizielle Quelle',
@@ -270,7 +270,7 @@ export const de = {
   },
   ctaBanner: {
     title: 'Bereit für deine Prüfung?',
-    subtitle: '15 Fragen am Tag über alle Lizenzen, ohne Account und ohne Zahlungsdaten.',
+    subtitle: '15 Fragen am Tag über alle Scheine, ohne Account und ohne Zahlungsdaten.',
     cta: 'Kostenlos starten',
   },
   blogInlineCta: {
@@ -300,9 +300,9 @@ export const de = {
     ratingSourceIos: 'Bewertungen im App Store',
     // Haupt-CTA je Gerät (StoreCta): Android, iPhone/iPad, sonst hero.cta.
     ctaPlay: 'Kostenlos bei Google Play',
-    phoneAlt: 'BoatPass App – Startbildschirm mit Lizenz, Fortschritt, Streak und Lernmodi',
+    phoneAlt: 'BoatPass App – Startbildschirm mit Schein, Fortschritt, Streak und Lernmodi',
     // Schein-Wähler im Hero: Chips wechseln Prüfungsfrage, Foto und Faktenzeile.
-    heroPickerLabel: 'Lizenz wählen',
+    heroPickerLabel: 'Schein wählen',
     // Prüfungsfrage im Hero (HeroQuestion): je Schein eine echte Frage zum Antippen.
     heroQuestionSource: 'Amtliche Frage {n}',
     heroQuestionHint: 'Echte Prüfungsfrage. Tippe auf eine Antwort.',
@@ -350,12 +350,12 @@ export const de = {
     freePrice: '0 €',
     fullFrom: 'ab',
     fullPrice: minPrice(ALL_PRODUCTS, 'de'),
-    fullUnit: 'pro Lizenz',
+    fullUnit: 'pro Schein',
     bundleName: 'Binnen + See',
     funkBundleName: 'Funk-Paket',
     funkBundleTagline: 'UBI + SRC + LRC – alle drei Funkzeugnisse in einem Kauf',
     // Spaltenköpfe der Tarifliste
-    colLicence: 'Lizenz',
+    colLicence: 'Schein',
     colQuestions: 'Fragen',
     colTopics: 'Themen',
     colPrice: 'Preis',

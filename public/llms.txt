@@ -44,7 +44,7 @@
 
 ## Tools
 
-- [Welchen Bootsführerschein brauche ich?](https://boatpass.de/tools/welcher-bootsfuehrerschein/): Kostenloser Finder – 3 Fragen zu Revier, Motorleistung und Funk, dann die passende Lizenz (SBF Binnen/See, UBI, SRC, LRC) plus Entscheidungstabelle.
+- [Welchen Bootsführerschein brauche ich?](https://boatpass.de/tools/welcher-bootsfuehrerschein/): Kostenloser Finder – 3 Fragen zu Revier, Motorleistung und Funk, dann der passende Schein (SBF Binnen/See, UBI, SRC, LRC) plus Entscheidungstabelle.
 
 ## App-Vergleich
 

@@ -302,3 +302,70 @@ test.describe('Amtliche Fragen in Artikeln', () => {
     await context.close();
   });
 });
+
+test.describe('Kosten-Grafik für Binnen, See und beide', () => {
+  for (const [path, sums, course, open] of [
+    ['/sbf-kosten/', ['ab 140,77 €', 'ab 158,37 €', 'ab 195,59 €'], 'rund 500–650 €', 'je nach Anbieter'],
+    ['/en/sbf-costs/', ['from €140.77', 'from €158.37', 'from €195.59'], 'around €500–650', 'depends on the provider'],
+  ] as const) {
+    test(`Umschalten wechselt Summe und Kurs: ${path}`, async ({ page }) => {
+      await page.goto(path);
+      const box = page.locator('.cb');
+      const shown = box.locator('.cb-plan:visible');
+      for (const [i, sum] of sums.entries()) {
+        await box.locator('.cb-tab').nth(i).click();
+        await expect(shown).toHaveCount(1);
+        await expect(shown.locator('.cb-sum').first()).toHaveText(sum);
+        await expect(shown.locator('.cb-sum').last()).toHaveText(i === 2 ? open : course);
+        expect((await box.locator('.cb-tab').nth(i).boundingBox())!.height).toBeGreaterThanOrEqual(44);
+      }
+      // Pfeiltasten wechseln wie in jeder Optionsgruppe.
+      await page.keyboard.press('ArrowLeft');
+      await expect(shown.locator('.cb-sum').first()).toHaveText(sums[1]);
+    });
+  }
+});
+
+test.describe('App-Vergleich: „Welche passt zu dir?“', () => {
+  for (const [path, both, single] of [
+    ['/sbf-app/', 'Apps von Ralf Goritz', 'Bootsschule1'],
+    ['/en/sbf-app/', 'Apps by Ralf Goritz', 'Bootsschule1'],
+  ] as const) {
+    test(`Namen öffnen ihre Zeile: ${path}`, async ({ page }) => {
+      await page.goto(path);
+      const row = (id: string) => page.locator(`#app-${id}`);
+      await expect(row('goritz-binnen').locator('.cmp-more')).toBeHidden();
+      await page.locator('.pg-picks').getByRole('link', { name: both }).click();
+      for (const id of ['goritz-binnen', 'goritz-see']) {
+        await expect(row(id).locator('.cmp-more')).toBeVisible();
+        await expect(row(id).locator('.cmp-toggle')).toHaveAttribute('aria-expanded', 'true');
+      }
+      await expect(row('goritz-binnen').locator('.cmp-row')).toBeInViewport();
+      await expect(row('goritz-binnen').locator('.cmp-toggle')).toBeFocused();
+      await page.locator('.pg-picks').getByRole('link', { name: single }).click();
+      await expect(row('bootsschule1').locator('.cmp-more')).toBeVisible();
+      // Jeder Link hat ein Ziel auf der Seite.
+      const missing = await page.locator('.pg-picks a').evaluateAll((as) => as.filter((a) => !document.querySelector((a as HTMLAnchorElement).hash)).length);
+      expect(missing).toBe(0);
+    });
+  }
+});
+
+test('Deutsche Seiten sagen „Schein“ statt „Lizenz“, Rechtstexte ausgenommen', async ({ page, request }) => {
+  test.setTimeout(120_000);
+  const urls = [...(await (await request.get('/sitemap-0.xml')).text()).matchAll(/<loc>https:\/\/boatpass\.de(\/[^<]*)<\/loc>/g)]
+    .map((m) => m[1]).filter((u) => !u.startsWith('/en/') && u !== '/nutzungsbedingungen/');
+  expect(urls.length).toBeGreaterThan(100);
+  await page.goto('about:blank');
+  const hits: string[] = [];
+  for (const url of urls) {
+    const html = await (await request.get(url)).text();
+    const found = await page.evaluate((h) => {
+      const doc = new DOMParser().parseFromString(h, 'text/html');
+      doc.querySelectorAll('script:not([type="application/ld+json"]), style').forEach((el) => el.remove());
+      return doc.documentElement.textContent!.match(/.{0,30}lizenz.{0,20}/i)?.[0];
+    }, html);
+    if (found) hits.push(`${url}: ${found.trim()}`);
+  }
+  expect(hits).toEqual([]);
+});

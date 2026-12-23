@@ -86,7 +86,10 @@ const t = lang === 'de'
 
 // „Bedarf → App" nur mit Apps, die auf dieser Seite verglichen werden.
 const ids = new Set(apps.map((a) => a.id));
-const picks = APP_PICKS.filter((p) => p.ids.some((id) => ids.has(id)));
+// Jeder Name führt zu seiner Zeile im Vergleich und klappt sie auf (AppComparisonTable).
+const picks = APP_PICKS
+  .map((p) => ({ ...p, ids: p.ids.filter((id) => ids.has(id)) }))
+  .filter((p) => p.ids.length > 0);
 
 const breadcrumbSchema = {
   '@context': 'https://schema.org',
@@ -134,7 +137,7 @@ const itemListSchema = {
       <h2 class="pg-h2 pg-h2--sm" id="picks-title">{t.picks}</h2>
       <dl class="pg-picks-list">
         {picks.map((p) => (
-          <div><dt>{p.need[lang]}</dt><dd>{p.label[lang]}</dd></div>
+          <div><dt>{p.need[lang]}</dt><dd><a href={`#app-${p.ids[0]}`} data-cmp-open={p.ids.join(' ')}>{p.label[lang]}</a></dd></div>
         ))}
       </dl>
     </section>

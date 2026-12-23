@@ -23,8 +23,8 @@ import { getImage } from 'astro:assets';
  * den Fuß des mobilen Menüs. Grund: Der Weg in den Store ist die wichtigste
  * Handlung und soll auf dem Handy ohne Menü erreichbar sein; die Darstellung
  * stellt man selten um. Für zwei Pillen plus CTA reicht die Breite bei 360 px
- * nicht, deshalb trägt der CTA unter 480 px nur das Verb ("Laden"/"Get"),
- * sein zugänglicher Name bleibt "App laden"/"Get App". Beide Hell|Dunkel-Pillen
+ * nicht. Der CTA verliert unter 480 px den Pfeil und unter 375 px auch „App“
+ * („Laden“/„Get“), sein zugänglicher Name bleibt „App laden“/„Get App“. Beide Hell|Dunkel-Pillen
  * schalten denselben Zustand (theme-toggle.ts bindet alle .theme-choice).
  *
  * Auf der Startseite (transparentAtTop) ist die Kopfzeile ganz oben transparent
@@ -672,16 +672,17 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
     .site-actions :global(.theme-toggle) { display: none; }
   }
   /* Schmale Handys: Logo · DE|EN · CTA · Menü müssen in eine Zeile passen.
-     Bei 360 px bleiben 328 px Inhalt: Logo ≤ 133 + 8 + DE|EN 66 + 4 + CTA
-     "Laden" ~66 + 4 + Menü 44 − 10 Außenabstand ≈ 315. Mit vollem "App laden"
-     samt Pfeil (~118) liefe die Zeile über, deshalb unter 480 px nur das Verb
-     und kein Pfeil; ab 480 px ist für die volle Beschriftung Platz. */
+     Unter 480 px entfällt der Pfeil. „App laden“ (~88) passt ab 375 px; bei
+     360 px bleiben 328 px Inhalt: Logo ≤ 133 + 8 + DE|EN 66 + 4 + CTA „Laden“
+     ~66 + 4 + Menü 44 − 10 Außenabstand ≈ 315, deshalb dort nur das Verb. */
   @media (max-width: 479.98px) {
     /* Doppelte Klasse: schlägt .h-btn--sm aus brand.css unabhängig von der
        Reihenfolge im Bundle. */
-    .site-cta.h-btn--sm { padding: 0 12px; }
-    .site-cta-long,
+    .site-cta.h-btn--sm { padding: 0 11px; }
     .site-cta :global(.h-btn-arrow) { display: none; }
+  }
+  @media (max-width: 374.98px) {
+    .site-cta-long { display: none; }
     .site-cta-short { display: inline; }
   }
   @media (max-width: 420px) {

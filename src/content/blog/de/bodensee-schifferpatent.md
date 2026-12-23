@@ -121,7 +121,7 @@ Auch für **Charterfahrer** ist das BSP relevant. Wer ein Boot am Bodensee miete
 
 Das BSP gilt ausschließlich auf dem Bodensee. Es berechtigt dich nicht zur Fahrt auf anderen deutschen Binnengewässern oder auf Küstengewässern. Willst du in anderen Revieren fahren, brauchst du den passenden Schein für das jeweilige Gewässer – SBF Binnen für deutsche Binnenwasser, SBF See für die Küste.
 
-Umgekehrt gilt das BSP auch auf dem österreichischen und schweizerischen Teil des Bodensees – das ist ein Vorteil seiner internationalen Grundlage. Du kannst mit dem deutschen BSP den gesamten See befahren, ohne zusätzliche nationale Lizenzen für die anderen Länder zu benötigen.
+Umgekehrt gilt das BSP auch auf dem österreichischen und schweizerischen Teil des Bodensees – das ist ein Vorteil seiner internationalen Grundlage. Du kannst mit dem deutschen BSP den gesamten See befahren, ohne zusätzliche nationale Scheine für die anderen Länder zu benötigen.
 
 ## Fazit
 

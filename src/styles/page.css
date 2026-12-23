@@ -701,6 +701,9 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-picks-list > div + div { border-top: 1px solid var(--h-line); }
 .pg-picks-list dt { font-size: var(--h-t3); line-height: 1.5; color: var(--h-muted); }
 .pg-picks-list dd { margin: 0; font: 650 var(--h-t3)/1.5 var(--h-sans); color: var(--h-ink); }
+.pg-picks-list a { display: inline-block; margin-block: -11px; padding-block: 11px; color: var(--h-blue-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.pg-picks-list a:hover { text-decoration-thickness: 2px; }
+.pg-picks-list a:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -3px; border-radius: var(--h-r-xs); }
 @media (min-width: 640px) {
   .pg-picks-list > div { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: baseline; }
 }
