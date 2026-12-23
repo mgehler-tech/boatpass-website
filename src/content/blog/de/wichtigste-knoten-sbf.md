@@ -166,7 +166,7 @@ Der Schotstek verbindet **zwei unterschiedlich dicke Leinen** – dort, wo der K
 
 Das Belegen einer Klampe ist Pflicht: Die Leine wird in einer Acht um die Klampe geführt und mit einem Kopfschlag gesichert. Falsch belegt rutscht oder klemmt die Leine.
 
-**Verwendung:** Festmachen der Leine an einer Klampe am Boot oder Steg.
+**Verwendung:** Festmachen der Leine an einer Klampe am Boot oder Steg. Welche Leinen du dafür brauchst, zeigt der Beitrag [Festmacherleinen, Fender und Leinenführung](/blog/festmacherleinen-fender-leinenfuehrung/).
 
 </div>
 </section>

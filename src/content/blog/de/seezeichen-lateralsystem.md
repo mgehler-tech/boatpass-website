@@ -28,7 +28,7 @@ Deutschland gehört zur **IALA-Region A**. Das ist wichtig, weil die Farbgebung 
 
 ## Das Lateralsystem: Fahrwasser-Begrenzung
 
-Laterale Seezeichen markieren die **Seiten eines Fahrwassers**. Die Farbe sagt dir, auf welcher Seite das Zeichen steht – bezogen auf die **Richtung „von See" (in Richtung Hafen / flussaufwärts)**.
+Laterale Seezeichen markieren die **Seiten eines Fahrwassers**. Die Farbe sagt dir, auf welcher Seite das Zeichen steht – bezogen auf die **Richtung „von See" (in Richtung Hafen / flussaufwärts)**. Wo du innerhalb dieser Begrenzung mit dem Sportboot fährst, liest du unter [Fahrwasser, Fahrrinne und Fahrwassermitte](/blog/fahrwasser-fahrrinne-fahrwassermitte/).
 
 ### Backbordseite: rot
 
