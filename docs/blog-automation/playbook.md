@@ -79,6 +79,8 @@ Neue Tags nur, wenn wirklich nötig und konsistent in beiden Sprachen.
 
 - **Länge:** ~1.500–2.000 Wörter, ehrlicher Mehrwert.
 - **Ansprache:** „du" (DE), direkt und freundlich-sachlich. EN: „you".
+- **Wer spricht:** Marius allein, also „ich" (EN: „I") oder neutral, nie „wir/unser" für BoatPass.
+  Verweise heißen „im Artikel zu …" / „in the article on …", nicht „in unserem Artikel".
 - **Struktur:** Einleitung (2–3 Sätze, Problem/Versprechen) → mehrere `##`-Abschnitte,
   bei Bedarf `###` → abschließender `## Fazit`.
 - **Formatierung:** zentrale Begriffe **fett**, Aufzählungen wo sinnvoll. Keine Tabellen
