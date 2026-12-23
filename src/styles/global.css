@@ -94,7 +94,9 @@
 }
 
 /* Plattform-Preise (PlatformPrice.astro): iPhone/iPad sehen den App-Store-Preis,
-   alle anderen den Google-Play-Preis. data-platform setzt das BaseLayout. */
+   alle anderen den Google-Play-Preis. data-platform setzt das BaseLayout.
+   Die Alt-Zeile bekommt ihre Farbe vom Umfeld (altClass), nie per opacity:
+   Das drückt den Text im hellen Modus unter 4,5:1. */
 .pp-ios { display: none; }
 html[data-platform="ios"] .pp-ios { display: inline; }
 html[data-platform="ios"] .pp-android { display: none; }
