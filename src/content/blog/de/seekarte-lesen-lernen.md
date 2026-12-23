@@ -1,22 +1,24 @@
 ---
 title: "Seekarte lesen lernen – Symbole, Tiefenangaben und Maßstäbe"
-seoTitle: "Seekarte lesen: Symbole, Tiefen & Navigation"
-description: "Seekartennull, Untiefen, Kompassrose und Maßstab: So liest du eine Seekarte sicher für den SBF See. Die wichtigsten Symbole verständlich erklärt."
+seoTitle: "Seekarte lesen: Symbole, Farben & Abkürzungen"
+description: "Was bedeuten Grün, Blau und Weiß, unterstrichene Zahlen und Kürzel wie Fl oder Wk? So liest du eine Seekarte für den SBF See, mit Rechenbeispiel."
 date: 2026-07-03
-updated: 2026-10-23
+updated: 2026-12-23
 tags: ["Navigation"]
-readingTime: 8
+readingTime: 10
 lang: de
 author: "Marius Gehler"
 altSlug: "how-to-read-a-nautical-chart"
 appPromo: navChart
 faq:
+  - question: "Was bedeuten die Farben auf einer Seekarte?"
+    answer: "Gelb steht für Land, Grün für Flächen, die bei Niedrigwasser trockenfallen, Blau für flaches und Weiß für tieferes Wasser. Ab welcher Tiefe Blau in Weiß übergeht, hängt von der Karte ab."
   - question: "Was bedeutet Seekartennull?"
-    answer: "Seekartennull (SKN) ist das Bezugsniveau, auf das sich alle Tiefenangaben einer Seekarte beziehen. In Gezeitengewässern wie der Nordsee liegt es bewusst niedrig (am niedrigstmöglichen Gezeitenwasserstand, LAT), damit die angegebene Tiefe nur selten unterschritten wird. In der Ostsee entspricht es dagegen etwa dem mittleren Wasserstand."
+    answer: "Seekartennull (SKN) ist das Bezugsniveau, auf das sich alle Tiefenangaben einer Seekarte beziehen. In Gezeitengewässern wie der Nordsee liegt es bewusst niedrig (am niedrigstmöglichen Gezeitenwasserstand, LAT), damit die angegebene Tiefe nur selten unterschritten wird. In der Ostsee entspricht es dagegen etwa dem mittleren Wasserstand und heißt auf neueren Karten BSCD2000."
   - question: "Warum misst man Entfernungen auf der Seekarte an der Breitenskala?"
     answer: "Weil eine Bogenminute der geografischen Breite exakt einer Seemeile entspricht, während eine Bogenminute der Länge je nach Breitengrad unterschiedlich lang ist. Deshalb wird die Entfernung immer am seitlichen Kartenrand auf Höhe der gemessenen Strecke abgegriffen."
   - question: "Was ist der Vorteil der Mercator-Projektion?"
-    answer: "Bei der Mercator-Projektion erscheint eine Linie mit konstantem Kompasskurs als gerade Strecke auf der Karte, was die praktische Kartenarbeit stark vereinfacht. Der Nachteil ist eine zunehmende Verzerrung von Flächen und Abständen zu den Polen hin."
+    answer: "Bei der Mercator-Projektion erscheint eine Linie mit konstantem Kurs als gerade Strecke auf der Karte, was die praktische Kartenarbeit stark vereinfacht. Der Nachteil ist eine zunehmende Verzerrung von Flächen und Abständen zu den Polen hin."
   - question: "Was zeigt eine Kompassrose auf der Seekarte?"
     answer: "Eine Kompassrose zeigt den rechtweisenden Nordpfeil sowie die für den Kartenausschnitt geltende Missweisung, die für die Kursumrechnung benötigt wird."
 howTo:
@@ -40,6 +42,8 @@ short:
     text: "Am seitlichen Kartenrand abgreifen. Eine Bogenminute Breite ist eine Seemeile."
   - label: "Tiefen"
     text: "Beziehen sich auf Seekartennull: Nordsee niedrigster Gezeitenwasserstand, Ostsee etwa mittlerer Wasserstand."
+  - label: "Farben"
+    text: "Gelb ist Land, Grün fällt trocken, Blau ist flaches und Weiß tieferes Wasser."
   - label: "Kompassrose"
     text: "Zeigt rechtweisend Nord und die Missweisung für diesen Kartenausschnitt."
 ---
@@ -51,6 +55,19 @@ Eine Seekarte sieht auf den ersten Blick aus wie eine gewöhnliche Landkarte mit
 Eine Straßenkarte zeigt dir, wo du fahren darfst. Eine Seekarte zeigt dir vor allem, wo du **nicht** fahren solltest. Untiefen, Wracks, Sperrgebiete und Strömungen sind auf dem Wasser oft unsichtbar, in der Karte aber genau verzeichnet. Deshalb ist die Seekarte dein wichtigstes Hilfsmittel zur Törnplanung und zur laufenden Standortkontrolle an Bord.
 
 Herausgeber der amtlichen deutschen Seekarten ist das **Bundesamt für Seeschifffahrt und Hydrographie (BSH)**. Es gibt die Karten in verschiedenen Ausgaben heraus und aktualisiert sie regelmäßig, damit neue Baustellen, Wracks oder veränderte Fahrwasser berücksichtigt werden.
+
+## Die Farben auf der Seekarte
+
+Bevor du einzelne Zahlen liest, verrät dir schon die Farbe viel über das Revier:
+
+| Farbe | Bedeutung |
+| --- | --- |
+| Gelb | **Land** |
+| Grün | **trockenfallende Flächen**, zum Beispiel Watt: bei Hochwasser überflutet, bei Niedrigwasser trocken |
+| Blau | **flaches Wasser**, oft in zwei Abstufungen |
+| Weiß | **tieferes Wasser** |
+
+Ab welcher Tiefe Blau in Weiß übergeht, ist nicht auf jeder Karte gleich. Weiß heißt also nicht automatisch „tief genug für mich". Verlass dich auf die Tiefenzahlen und Tiefenlinien, die Farbe dient nur dem ersten Überblick.
 
 ## Kartenarten und Maßstab: vom Überblick zum Detail
 
@@ -77,15 +94,26 @@ Diese Beziehung zwischen Seemeile und Breitenminute ist die Grundlage für Entfe
 
 ## Die Mercator-Projektion: warum Kurslinien gerade sind
 
-Die meisten Seekarten für die Küsten- und Seenavigation nutzen die **Mercator-Projektion**. Dabei werden Meridiane und Breitenparallelen als gerade, zueinander parallele Linien dargestellt, statt wie auf der Kugelerde als gekrümmte Linien. Der große Vorteil: Eine Linie mit **konstantem Kompasskurs** (eine sogenannte Loxodrome) erscheint auf der Karte als gerade Strecke. Das macht die praktische Kartenarbeit deutlich einfacher, denn du kannst einen Kurs mit dem Parallellineal direkt als Gerade zwischen Ausgangs- und Zielpunkt einzeichnen, statt ihn ständig neu berechnen zu müssen.
+Die meisten Seekarten für die Küsten- und Seenavigation nutzen die **Mercator-Projektion**. Dabei werden Meridiane und Breitenparallelen als gerade, zueinander parallele Linien dargestellt, statt wie auf der Kugelerde als gekrümmte Linien. Der große Vorteil: Eine Linie mit **konstantem Kurs** (eine sogenannte Loxodrome) erscheint auf der Karte als gerade Strecke. Das macht die praktische Kartenarbeit deutlich einfacher, denn du kannst einen Kurs mit dem Parallellineal direkt als Gerade zwischen Ausgangs- und Zielpunkt einzeichnen, statt ihn ständig neu berechnen zu müssen.
 
 Der Nachteil der Mercator-Projektion zeigt sich erst bei sehr großen Entfernungen: Flächen und Abstände werden zu den Polen hin zunehmend verzerrt dargestellt. Für die Reviere, die du mit dem SBF See befährst, spielt das aber praktisch keine Rolle.
 
-## Tiefenangaben lesen: Seekartennull und Solltiefen
+## Tiefenangaben lesen: Seekartennull und Kartentiefen
 
-Die Zahlen im Wasser auf der Karte sind **Tiefenangaben**, meist in Metern. Sie beziehen sich nicht auf den aktuellen Wasserstand, sondern auf ein festgelegtes Bezugsniveau, das **Seekartennull (SKN)**. In Gezeitengewässern wie der Nordsee ist dieses Niveau bewusst niedrig angesetzt (am niedrigstmöglichen Gezeitenwasserstand, LAT), damit die angegebene Tiefe nur selten unterschritten wird. In der nahezu gezeitenfreien Ostsee entspricht Seekartennull dagegen etwa dem mittleren Wasserstand, die tatsächliche Tiefe kann dort also auch geringer sein als angegeben. Die tatsächliche Wassertiefe an einer Stelle ergibt sich aus der Kartentiefe plus der aktuellen Gezeitenhöhe. Wie du diese Gezeitenhöhe berechnest, erklärt der Artikel zur [Zwölftelregel](/blog/gezeiten-zwoelftelregel/) ausführlich.
+Die Zahlen im Wasser auf der Karte sind **Tiefenangaben**. In deutschen Seekarten stehen sie in **Metern und Dezimetern** ([Frage 236](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/#frage-236)): Die große Ziffer nennt die Meter, die kleine tiefgestellte die Dezimeter. 3<sub>5</sub> bedeutet also 3,5 m.
 
-Besonders wichtig sind **trockenfallende Flächen**: Bereiche, die bei Niedrigwasser aus dem Wasser ragen, etwa Wattflächen. Sie werden auf der Karte anders eingefärbt oder schraffiert dargestellt als dauerhaft überflutete Flächen, und die zugehörigen Höhenangaben sind meist unterstrichen, um sie von normalen Tiefenangaben zu unterscheiden.
+Die Zahlen beziehen sich nicht auf den aktuellen Wasserstand, sondern auf ein festgelegtes Bezugsniveau, das **Seekartennull (SKN)**. In Gezeitengewässern wie der Nordsee ist dieses Niveau bewusst niedrig angesetzt (am niedrigstmöglichen Gezeitenwasserstand, LAT), damit die angegebene Tiefe nur selten unterschritten wird. In der nahezu gezeitenfreien Ostsee entspricht Seekartennull dagegen etwa dem mittleren Wasserstand. Auf neueren Karten steht dafür die Bezeichnung **BSCD2000** (Baltic Sea Chart Datum 2000). Bei ablandigem Wind kann der Wasserstand darunter sinken, die tatsächliche Tiefe kann dort also auch geringer sein als angegeben. Die tatsächliche Wassertiefe an einer Stelle ergibt sich aus der Kartentiefe plus der aktuellen Gezeitenhöhe. Wie du diese Gezeitenhöhe berechnest, erklärt der Artikel zur [Zwölftelregel](/blog/gezeiten-zwoelftelregel/) ausführlich.
+
+Besonders wichtig sind **trockenfallende Flächen**: Bereiche, die bei Niedrigwasser aus dem Wasser ragen, etwa Wattflächen. Sie sind auf der Karte grün eingefärbt, und die zugehörigen Höhenangaben sind unterstrichen, um sie von normalen Tiefenangaben zu unterscheiden.
+
+### Rechenbeispiel: Reicht das Wasser?
+
+Dein Boot hat 1,1 m Tiefgang, die Gezeitenhöhe beträgt gerade 1,6 m:
+
+- **Normale Tiefenzahl 1<sub>8</sub>:** 1,8 m Kartentiefe + 1,6 m Gezeitenhöhe = **3,4 m Wasser**. Unter dem Kiel bleiben 2,3 m.
+- **Unterstrichene Zahl <u>0<sub>9</sub></u>:** Die Fläche liegt 0,9 m **über** Seekartennull. 1,6 m Gezeitenhöhe − 0,9 m = **0,7 m Wasser**. Hier sitzt du fest.
+
+Den Strich unter der Zahl zu übersehen, macht in diesem Beispiel 1,8 m Unterschied. Plane außerdem immer eine Reserve für Wellen, Wind und Ungenauigkeiten ein.
 
 **Tiefenlinien** verbinden Punkte gleicher Tiefe und geben dir auf einen Blick ein Gefühl dafür, wie flach oder steil das Gewässer an einer Stelle abfällt. Enge, dicht beieinanderliegende Tiefenlinien bedeuten einen steilen Übergang, weit auseinanderliegende Linien einen flachen, langsam abfallenden Grund.
 
@@ -99,7 +127,25 @@ Neben den reinen Tiefenzahlen kennzeichnet die Seekarte einzelne Gefahrenstellen
 - **Wracks** haben ein eigenes Symbol und werden häufig zusätzlich mit einer Einzelgefahrenstelle als Seezeichen gekennzeichnet.
 - **Sperrgebiete** (etwa militärische Übungsgebiete, Naturschutzzonen oder Kabeltrassen) sind farblich oder durch gestrichelte Grenzlinien mit erläuterndem Text abgegrenzt.
 
-Wenn du unsicher bist, wie ein Symbol zu lesen ist, hilft die Kartenlegende weiter, die in jedem Kartensatz mitgeliefert wird und alle verwendeten Zeichen erklärt.
+Wenn du unsicher bist, wie ein Symbol zu lesen ist, hilft die **Karte 1 / INT 1** weiter. Trotz ihres Namens ist sie ein Heft, das alle Zeichen, Abkürzungen und Begriffe deutscher Seekarten erklärt. Genau danach fragt auch die Prüfung ([Frage 237](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/#frage-237)).
+
+## Wichtige Abkürzungen auf der Seekarte
+
+Neben Symbolen stehen auf der Karte viele Kürzel. Sie stammen aus dem Englischen und sind international einheitlich:
+
+| Kürzel | Bedeutung |
+| --- | --- |
+| Fl | **Blitzfeuer**: Licht kürzer als Dunkelheit, Blitz unter 2 Sekunden |
+| LFl | **Blinkfeuer**: wie Fl, aber mindestens 2 Sekunden Licht |
+| Oc | **Unterbrochenes Feuer**: Licht länger als Dunkelheit |
+| Iso | **Gleichtaktfeuer**: Licht und Dunkelheit gleich lang |
+| Q | **Funkelfeuer**: 50 bis 60 Lichterscheinungen pro Minute |
+| Whis | **Heultonne** |
+| Wk | **Wrack** |
+| Obstn | **Schifffahrtshindernis** |
+| S, M, St, R | **Grund**: Sand, Schlick, Steine, Fels |
+
+An einem Leuchtturm steht dann zum Beispiel „Fl(2) R 10s 15m 8M". Das heißt: zwei Blitze in Rot, Wiederkehr 10 Sekunden, Feuerhöhe 15 Meter, Tragweite 8 Seemeilen. Achte auf den Unterschied zwischen kleinem **m** (Meter) und großem **M** (Seemeilen). Die Angaben zum Grund helfen dir beim [Ankern](/blog/richtig-ankern-grundlagen-ankerarten-fehler/), denn Sand hält meist besser als Fels.
 
 ## Landmarken und Peilobjekte für die Kartenarbeit
 
@@ -118,21 +164,23 @@ Auf größeren Küstenkarten findest du außerdem eine oder mehrere **Kompassros
 Für die Navigationsaufgabe brauchst du neben dem Lesen auch das aktive Arbeiten mit der Karte. Zwei Hilfsmittel gehören dazu:
 
 - **Stechzirkel:** Damit greifst du eine Strecke auf der Karte ab und überträgst sie zur Distanzmessung auf die Breitenskala am seitlichen Kartenrand, auf Höhe der gemessenen Strecke.
-- **Parallellineal (oder Kursdreieck):** Damit legst du eine Kurslinie zwischen zwei Punkten fest und "wanderst" parallel zur nächstgelegenen Kompassrose, um dort den rechtweisenden Kurs abzulesen.
+- **Parallellineal (oder Kursdreieck):** Damit legst du eine Kurslinie zwischen zwei Punkten fest und „wanderst“ parallel zur nächstgelegenen Kompassrose, um dort den rechtweisenden Kurs abzulesen.
 
 Deine eigene Position trägst du mit Datum, Uhrzeit und möglichst der Koppelposition (aus Kurs, Fahrt und vergangener Zeit) in die Karte ein. So lässt sich im Nachhinein und während der Fahrt jederzeit nachvollziehen, wo du warst und wo du als Nächstes hinsteuerst. Genau dieses Zusammenspiel aus Kartenlesen und Kartenarbeit prüft die [Navigationsaufgabe](/blog/sbf-see-navigationsaufgaben-erklaert/) beim SBF See. Wie du jeden Aufgabentyp auf der Übungskarte löst, zeigt die Seite [SBF See Navigationsaufgaben Schritt für Schritt](/sbf-see-navigationsaufgaben/).
 
 ## Karten aktuell halten
 
-Seekarten sind keine statischen Dokumente. Neue Wracks, veränderte Fahrwassertiefen oder neu aufgestellte Seezeichen werden fortlaufend über **Nachrichten für Seefahrer (NfS)** veröffentlicht, mit denen Karteninhaber ihre Karten von Hand oder digital berichtigen. Wer mit veralteten Karten unterwegs ist, riskiert, dass wichtige Gefahrenstellen fehlen oder Seezeichen nicht mehr an der eingezeichneten Position liegen.
+Seekarten sind keine statischen Dokumente. Neue Wracks, veränderte Fahrwassertiefen oder neu aufgestellte Seezeichen werden fortlaufend über **Nachrichten für Seefahrer (NfS)** veröffentlicht, mit denen Karteninhaber ihre Karten von Hand oder digital berichtigen. Wer mit veralteten Karten unterwegs ist, riskiert, dass wichtige Gefahrenstellen fehlen oder Seezeichen nicht mehr an der eingezeichneten Position liegen. In der Prüfung lautet die Antwort entsprechend: Vor Gebrauch musst du dich überzeugen, dass die Karte **auf den neuesten Stand berichtigt** ist ([Frage 235](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/#frage-235)).
 
 ## Papierkarte und elektronische Seekarte
 
 Auf vielen Booten läuft heute zusätzlich ein Kartenplotter oder eine Navigations-App, die dieselben Inhalte digital darstellt. Die Symbole und Prinzipien bleiben gleich, nur die Darstellung ist elektronisch statt gedruckt. Für die SBF-See-Prüfung wird trotzdem die Arbeit mit der Papierkarte verlangt, denn wer die Systematik einmal von Hand verstanden hat, überträgt sie mühelos auf jeden Plotter, egal von welchem Hersteller. Die Papierkarte bleibt zudem die zuverlässige Rückfalloption, falls die Bordelektronik einmal ausfällt.
 
+Beim Kauf lohnt sich ein genauer Blick, denn das BSH ordnet sein Papierangebot seit 2025 neu. Neue regionale Karten erscheinen im großen Format **DIN A0** und auf Englisch, zuerst für die Nordsee, danach für die Ostsee. Die bisherigen nationalen A1-Karten verschwinden erst, wenn die jeweiligen Nachfolger veröffentlicht sind. Das deutsche Seegebiet bleibt laut BSH vollständig mit Papierkarten abgedeckt. Für kleine Kartentische gibt es weiterhin Sportbootkarten privater Verlage. Achte auch dort auf Ausgabejahr und Berichtigungsstand.
+
 ## So bereitest du dich vor
 
-[Kartenkunde-Fragen](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/) im theoretischen Teil der SBF-See-Prüfung testen genau dieses Grundverständnis: Symbole erkennen, Tiefenangaben richtig interpretieren und Entfernungen korrekt an der Breitenskala abgreifen. In der [BoatPass-App](/sbf-see-pruefungsfragen/) kannst du die passenden Fragen aus dem offiziellen ELWIS-Fragenkatalog gezielt trainieren, inklusive der typischen Kartenausschnitte, wie sie auch in der Prüfung vorkommen.
+[Kartenkunde-Fragen](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/) im theoretischen Teil der SBF-See-Prüfung testen genau dieses Grundverständnis: Symbole erkennen, Tiefenangaben richtig interpretieren und Entfernungen korrekt an der Breitenskala abgreifen. In der [BoatPass-App](/sbf-see-app/) kannst du die passenden Fragen aus dem offiziellen ELWIS-Fragenkatalog gezielt trainieren.
 
 ## Fazit
 
@@ -140,7 +188,8 @@ Eine Seekarte lesen zu können bedeutet, ihre Sprache aus Symbolen, Tiefenangabe
 
 ## Quellen
 
-- [BSH – Deutsches Seekartennull](https://www.bsh.de/DE/THEMEN/Vermessung_und_Kartographie/Seekartennull/Deutsches_Seekartennull/deutsches-seekartennull_node.html) – Bezugsniveau der Tiefenangaben: LAT in der Nordsee, mittlerer Wasserstand in der Ostsee
+- [BSH – Deutsches Seekartennull](https://www.bsh.de/DE/THEMEN/Vermessung_und_Kartographie/Seekartennull/Deutsches_Seekartennull/deutsches-seekartennull_node.html) – Bezugsniveau der Tiefenangaben: LAT in der Nordsee, BSCD2000 (etwa mittlerer Wasserstand) in der Ostsee
 - [BSH – Seekartenwerk des BSH](https://www.bsh.de/DE/PUBLIKATIONEN/Seekartenwerk/seekartenwerk-des-BSH_node.html) – amtliche deutsche Seekarten nach dem Zeichenschlüssel Karte 1/INT 1
+- [Deutsche Flagge – Angebot von Papierseekarten neu strukturiert](https://www.deutsche-flagge.de/de/aktuelles/nachrichten-archiv/nachrichten-2025/vorrang-digitalisierung-angebot-von-papierseekarten-neu-strukturiert) – neue regionale A0-Karten des BSH (2025)
 - [BSH – Nachrichten für Seefahrer (NfS)](https://www.bsh.de/DE/THEMEN/Schifffahrt/Nautische_Informationen/Nachrichten_fuer_Seefahrer/Nachrichten_fuer_Seefahrer_node.html) – wöchentliche Berichtigungen für Seekarten
-- [ELWIS – Fragenkatalog SBF See, Spezifische Fragen](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – amtliche Prüfungsfragen zu Tiefenangaben, Karte 1/INT 1 und Seemeile (Fragen 236 bis 240)
+- [ELWIS – Fragenkatalog SBF See, Spezifische Fragen](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node.html) – amtliche Prüfungsfragen zu Feuerkennungen, Tiefenangaben, Karte 1/INT 1 und Seemeile (u. a. Fragen 215, 220 bis 223 und 235 bis 240)
