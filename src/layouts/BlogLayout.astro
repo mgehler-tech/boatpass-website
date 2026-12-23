@@ -6,12 +6,14 @@ import Icon from '../components/Icon.astro';
 import Breadcrumbs from '../components/page/Breadcrumbs.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageFaq from '../components/page/PageFaq.astro';
+import ArticleQuestion from '../components/catalog/ArticleQuestion.astro';
 import '../styles/page.css';
 import '../styles/article.css';
 import '../styles/figures.css';
 import type { CollectionEntry } from 'astro:content';
 import { relatedPosts } from '../data/related';
 import { articleLinks } from '../data/article-links';
+import { articleQuestion, splitAfterSection } from '../data/article-questions';
 import { getCollection, render } from 'astro:content';
 
 interface Props {
@@ -61,6 +63,14 @@ const formattedDate = date.toLocaleDateString(locale, dateOpts);
 const isoDate = date.toISOString();
 const isoModified = (updated ?? date).toISOString();
 const formattedUpdated = updated ? updated.toLocaleDateString(locale, dateOpts) : null;
+
+// Amtliche Prüfungsfrage am Ende des Abschnitts, der sie erklärt. Fehlt die
+// Überschrift (Artikel umgeschrieben), erscheint der Artikel ohne Frage; der
+// Build bricht nicht ab, tests/e2e/design-runde-4.spec.ts meldet es.
+const asked = articleQuestion(post.id.replace(/^(de|en)\//, ''), lang);
+const body = await Astro.slots.render('default');
+const parts = asked ? splitAfterSection(body, asked.heading) : null;
+if (asked && !parts) console.warn(`[article-questions] ${post.id}: Abschnitt „${asked.heading}“ fehlt, Frage ${asked.catalog} ${asked.n} ausgelassen`);
 
 const aboutHref = lang === 'de' ? '/ueber-uns/' : '/en/about/';
 // Am Artikelende nur die drei Ziele, die zum Thema passen.
@@ -253,7 +263,9 @@ const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720)
             </dl>
           </section>
         )}
-        <slot />
+        <Fragment set:html={parts?.[0] ?? body} />
+        {asked && parts && <ArticleQuestion lang={lang} catalog={asked.catalog} n={asked.n} />}
+        {parts && <Fragment set:html={parts[1]} />}
       </div>
       {showToc && (
         <nav class="toc-rail" aria-labelledby="toc-rail-title">

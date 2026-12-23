@@ -1,0 +1,192 @@
+---
+// Suche in allen amtlichen Fragen eines Scheins (Runde 4, Nr. 4): Wort oder
+// amtliche Nummer. Die Fragen (dieselbe Datei wie beim Fragebogen) werden erst
+// geladen, wenn das Feld den Fokus bekommt. Treffer führen zur Frage mit Lösung
+// und Erklärung. Die Themenliste daneben trägt data-qs-topics und weicht den
+// Treffern; ohne JavaScript bleibt das Feld weg.
+import Icon from '../Icon.astro';
+import type { Lang } from '../../data/catalog';
+
+interface Props {
+  lang: Lang;
+  catalog: 'binnen' | 'see';
+  total: number;
+  /** Seite → Themenname, für die Zeile über jedem Treffer. */
+  topics: [string, string][];
+}
+
+const { lang, catalog, total, topics } = Astro.props;
+const de = lang === 'de';
+const text = de
+  ? {
+      question: 'Frage {n}', one: 'Eine Frage mit „{q}“', many: '{n} Fragen mit „{q}“', number: 'Frage {q}',
+      none: 'Keine Frage mit „{q}“ gefunden. Versuch ein anderes Wort oder schau in den Themen.',
+      more: 'Weitere {n} anzeigen', loading: 'Fragen werden geladen …',
+      error: 'Die Fragen konnten nicht geladen werden. Prüfe deine Verbindung und versuch es noch einmal.',
+    }
+  : {
+      question: 'Question {n}', one: 'One question with “{q}”', many: '{n} questions with “{q}”', number: 'Question {q}',
+      none: 'No question with “{q}”. Try another word or browse the topics.',
+      more: 'Show {n} more', loading: 'Loading questions …',
+      error: 'The questions could not be loaded. Check your connection and try again.',
+    };
+// Ein Wort, das in diesem Katalog wirklich vorkommt.
+const example = de
+  ? `Wort oder Nummer, z. B. ${catalog === 'binnen' ? 'Schleuse' : 'Tonne'}`
+  : `Word or number, e.g. ${catalog === 'binnen' ? 'lock' : 'buoy'}`;
+const label = de ? `In allen ${total} Fragen suchen` : `Search all ${total} questions`;
+---
+
+<div class="qs h-js-only" data-qs data-src={`/catalog-data/${catalog}-${lang}.json`} data-lang={lang} data-text={JSON.stringify(text)} data-names={JSON.stringify(topics)}>
+  <div class="pg-search">
+    <label class="sr-only" for="qs-input">{label}</label>
+    <Icon name="search" size={20} strokeWidth={2} />
+    <input type="search" id="qs-input" placeholder={example} autocomplete="off" enterkeyhint="search" data-qs-input />
+  </div>
+  <p class="qs-status" role="status" data-qs-status></p>
+  <ul class="qs-list" data-qs-list hidden></ul>
+  <button type="button" class="cq-toggle qs-more" data-qs-more hidden></button>
+  <template data-qs-icon><Icon name="chevronRight" size={16} strokeWidth={2.25} /></template>
+</div>
+
+<script>
+  import { norm, parse, score, type Lang as SearchLang, type Part } from '../../scripts/search-text';
+
+  type Q = { n: number; q: string; a: string[]; img: { src: string; w: number; h: number }[]; url: string };
+  const FIRST = 8;
+  const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''));
+  const el = <K extends keyof HTMLElementTagNameMap>(tag: K, cls: string) => { const e = document.createElement(tag); e.className = cls; return e; };
+
+  /** Einzahl und Wortstamm mitsuchen: „Tonnen“ findet Tonne, „Schleuse“ auch „geschleust“. */
+  const widen = (parts: Part[], lang: string): Part[] => parts.map((p) => {
+    const w = p.typed;
+    if (!/^\p{L}+$/u.test(w)) return p;
+    const forms = lang === 'de'
+      ? [w.replace(/n$/, ''), w.replace(/en?$/, '')].filter((f, i) => f.length >= (i ? 6 : 5))
+      : [w.replace(/s$/, '')].filter((f) => f.length >= 4);
+    // Kurze Wörter nur am Wortanfang: „Lee“ steckt sonst in „leer“, „lock“ in „clock“.
+    const any = p.any.map((x) => (x === w && w.length <= 4 ? ` ${w}` : x));
+    return { ...p, any: [...new Set([...any, ...forms])] };
+  });
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-qs]')) {
+    const lang = root.dataset.lang as SearchLang;
+    const t = JSON.parse(root.dataset.text!) as Record<string, string>;
+    const names = new Map(JSON.parse(root.dataset.names!) as [string, string][]);
+    const input = root.querySelector<HTMLInputElement>('[data-qs-input]')!;
+    const status = root.querySelector<HTMLElement>('[data-qs-status]')!;
+    const list = root.querySelector<HTMLElement>('[data-qs-list]')!;
+    const more = root.querySelector<HTMLButtonElement>('[data-qs-more]')!;
+    const icon = root.querySelector<HTMLTemplateElement>('[data-qs-icon]')!;
+    const topics = document.querySelector<HTMLElement>('[data-qs-topics]');
+
+    let data: Promise<Q[]> | undefined;
+    const load = () => (data ??= fetch(root.dataset.src!)
+      .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then((d: { questions: Q[] }) => d.questions)
+      .catch((e) => { data = undefined; throw e; }));
+
+    /** Text mit hervorgehobenen Fundstellen; weiche Trennzeichen stören dabei nur. */
+    const marked = (raw: string, words: string[]) => {
+      const text = raw.replace(/[\u00AD\u200B\u2060]/g, '');
+      const low = text.toLowerCase();
+      const out = document.createDocumentFragment();
+      let at = 0;
+      while (at < text.length) {
+        let hit = -1, len = 0;
+        for (const w of words) {
+          const i = low.indexOf(w, at);
+          if (i >= 0 && (hit < 0 || i < hit || (i === hit && w.length > len))) { hit = i; len = w.length; }
+        }
+        if (hit < 0) break;
+        const m = document.createElement('mark');
+        m.textContent = text.slice(hit, hit + len);
+        out.append(text.slice(at, hit), m);
+        at = hit + len;
+      }
+      out.append(text.slice(at));
+      return out;
+    };
+
+    const row = (q: Q, words: string[]) => {
+      const a = el('a', 'qs-hit');
+      a.href = q.url;
+      const body = el('span', 'qs-body');
+      const meta = el('span', 'qs-meta');
+      const topic = names.get(q.url.split('#')[0]);
+      meta.textContent = fill(t.question, { n: q.n }) + (topic ? ` · ${topic}` : '');
+      const title = el('span', 'qs-q');
+      title.append(marked(q.q, words));
+      body.append(meta, title);
+      // Steht das Wort nur in einer Antwort, zeigt der Treffer diese Antwort.
+      const has = (s: string) => words.some((w) => norm(s).includes(w));
+      const answer = words.length && !has(q.q) ? q.a.find(has) : undefined;
+      if (answer) {
+        const line = el('span', 'qs-a');
+        line.append(marked(answer, words));
+        body.append(line);
+      }
+      a.append(body);
+      // „Was bedeutet dieses Tafelzeichen?“ gibt es oft: Das Bild macht den Unterschied.
+      if (q.img[0]) {
+        const img = el('img', 'qs-img');
+        img.src = q.img[0].src; img.width = q.img[0].w; img.height = q.img[0].h;
+        img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+        a.append(img);
+      }
+      a.append(icon.content.cloneNode(true));
+      const li = document.createElement('li');
+      li.append(a);
+      return li;
+    };
+
+    let run = 0;
+    const search = async () => {
+      const query = input.value.trim();
+      const mine = ++run;
+      const url = new URL(location.href);
+      if (query) url.searchParams.set('q', query); else url.searchParams.delete('q');
+      history.replaceState(history.state, '', url);
+      if (!query) {
+        status.textContent = '';
+        list.hidden = more.hidden = true;
+        if (topics) topics.hidden = false;
+        return;
+      }
+      let all: Q[];
+      const slow = window.setTimeout(() => { if (mine === run) status.textContent = t.loading; }, 250);
+      try { all = await load(); } catch { if (mine === run) { status.textContent = t.error; list.hidden = more.hidden = true; if (topics) topics.hidden = false; } return; } finally { clearTimeout(slow); }
+      if (mine !== run) return; // Inzwischen weitergetippt.
+
+      const number = /^(?:(?:frage|question|nr\.?|no\.?)\s*)?(\d{1,3})$/i.exec(query)?.[1];
+      let hits: Q[], words: string[] = [];
+      if (number) hits = all.filter((q) => q.n === Number(number));
+      else {
+        const parts = widen(parse(query, lang), lang);
+        words = [...new Set(parts.flatMap((p) => p.any.map((w) => w.trim())))].filter((w) => w.length > 1);
+        // Frage vor richtiger Antwort vor falschen Antworten; sonst amtliche Reihenfolge.
+        hits = all.map((q) => ({ q, s: score([q.q, q.a[0], q.a.slice(1).join(' | ')], parts, lang) }))
+          .filter((x) => x.s > 0).sort((x, y) => Math.floor(y.s) - Math.floor(x.s) || x.q.n - y.q.n).map((x) => x.q);
+      }
+      status.textContent = fill(hits.length === 0 ? t.none : number ? t.number : hits.length === 1 ? t.one : t.many, { n: hits.length, q: number && hits.length ? number : query });
+      list.replaceChildren(...hits.slice(0, FIRST).map((q) => row(q, words)));
+      list.hidden = hits.length === 0;
+      if (topics) topics.hidden = hits.length > 0;
+      const rest = hits.slice(FIRST);
+      more.hidden = rest.length === 0;
+      more.textContent = fill(t.more, { n: rest.length });
+      more.onclick = () => {
+        const rows = rest.map((q) => row(q, words));
+        list.append(...rows);
+        more.hidden = true;
+        rows[0].querySelector('a')?.focus();
+      };
+    };
+
+    input.addEventListener('focus', () => { load().catch(() => { /* gemeldet wird erst beim Suchen */ }); });
+    input.addEventListener('input', search);
+    // Zurück von einem Treffer oder geteilter Link: Suche wieder zeigen.
+    const start = new URL(location.href).searchParams.get('q');
+    if (start) { input.value = start; search(); }
+  }
+</script>

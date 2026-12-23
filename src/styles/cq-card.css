@@ -1,0 +1,172 @@
+/* Fragekarte (QuestionCard.astro) im Lesemodus und im Selbsttest. Eigene Datei,
+   weil auch Artikel einzelne Fragen zeigen, ohne den Rest von catalog.css zu
+   brauchen. */
+
+/* ── Fragekarte ─────────────────────────────────────────────────────── */
+.cq-list { display: flex; flex-direction: column; gap: 16px; }
+.cq {
+  padding: 22px 22px 20px;
+  border: 1px solid var(--h-line);
+  border-radius: var(--h-r);
+  background: var(--h-card);
+  /* Kopfzeile 64 px plus klebende Umschaltleiste. */
+  scroll-margin-top: 156px;
+}
+.cq:target { border-color: var(--h-blue); box-shadow: 0 0 0 3px var(--h-blue-wash); }
+.cq-num {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 0 0 8px;
+  font: 600 var(--h-t2)/1.4 var(--h-sans);
+  color: var(--h-blue-ink);
+}
+.cq-num a { position: relative; color: inherit; text-decoration: none; }
+.cq-num a::after { content: ''; position: absolute; inset: -12px -6px; }
+.cq-num a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.cq-q { margin: 0 0 14px; font: 650 var(--h-t5)/1.45 var(--h-sans); color: var(--h-ink); text-wrap: pretty; }
+.cq-figs { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 16px; }
+/* Breite kommt aus dem width-Attribut (höchstens 320 px), so steht der Platz schon vor dem Laden fest. */
+.cq-figs img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--h-line);
+  border-radius: var(--h-r-sm);
+  background: #fff;
+}
+.cq-answers { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.cq-a {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--h-line-field);
+  border-radius: var(--h-r-sm);
+  font-size: var(--h-t3);
+  line-height: 1.5;
+  color: var(--h-text);
+}
+/* Amtliche Wortungetüme („Binnenschiffsuntersuchungsordnung“) brechen bei 320 px sonst aus. */
+.cq-a-text { flex: 1; min-width: 0; hyphens: auto; overflow-wrap: anywhere; }
+/* Nur lange Wörter trennen: „ei-nes“ und „wei-ßes“ lesen sich holprig. */
+:is(.cq-a-text, .pg-row-text, .cq-tbox-v) { hyphenate-limit-chars: 12 5 4; -webkit-hyphenate-limit-before: 5; -webkit-hyphenate-limit-after: 4; }
+.cq-key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--h-line);
+  border-radius: 50%;
+  font: 650 var(--h-t1)/1 var(--h-sans);
+  color: var(--h-muted);
+}
+.cq-tag {
+  flex-shrink: 0;
+  align-self: center;
+  padding: 2px 9px;
+  border-radius: var(--h-r-pill);
+  background: none;
+  font: 650 var(--h-t1)/1.5 var(--h-sans);
+  color: var(--h-stbd-ink);
+}
+.cq-a.is-correct { border-color: var(--h-stbd); background: var(--h-stbd-wash); color: var(--h-ink); }
+.cq-a.is-correct .cq-key { border-color: var(--h-stbd-fill); background: var(--h-stbd-fill); color: #fff; }
+/* Auf schmalen Screens stiehlt die rechts stehende „Richtig“-Marke der richtigen
+   Antwort rund 80px Textbreite: ihr Antworttext bricht dadurch eine Zeile früher
+   um und wirkt gequetscht, während die übrigen Antworten über die volle Breite
+   laufen – eine sichtbare, asymmetrische Zeile neben einer halbleeren Marke.
+   Unter 480px darf der Antworttext deshalb die volle Zeilenbreite nutzen (er
+   bricht dann wie alle anderen Antworten um), und die Marke rückt bündig unter
+   den Text in eine eigene Zeile (Einzug 38px = Schlüsselkreis 26px + 12px Lücke,
+   Reihenabstand über die bestehende 12px-Flex-Lücke, also auf dem 4px-Raster).
+   Reiner Layout-Feinschliff – Farben und Font-Weights des Corporate Designs
+   bleiben unverändert. */
+@media (max-width: 479px) {
+  .cq-a, .cq-pick { flex-wrap: wrap; }
+  .cq-a-text { flex-basis: calc(100% - 38px); }
+  .cq-a, .cq-pick { row-gap: 2px; }
+  .cq-tag { align-self: flex-start; margin-left: 38px; padding-inline: 0; }
+}
+/* Lesemodus: Die Antworten sind hier Text, keine Knöpfe. Nur die richtige
+   steht auf einer Fläche, die übrigen treten zurück. */
+.cq-list:not([data-mode='test']) .cq-answers { gap: 2px; }
+.cq-list:not([data-mode='test']) .cq-a { padding-block: 5px; border-color: transparent; color: var(--h-muted); }
+.cq-list:not([data-mode='test']) .cq-a:not(.is-correct) .cq-key { border-color: transparent; background: var(--h-paper); }
+.cq-list:not([data-mode='test']) .cq-a.is-correct { margin-bottom: 6px; padding-block: 10px; color: var(--h-ink); font-weight: 550; }
+/* Bild neben den Antworten nur, wenn die Karte breit genug ist. Maßstab ist
+   die Liste, nicht das Fenster: Ab 1024 px nimmt die Seitenspalte Platz weg,
+   die Antworten standen sonst Wort für Wort in einer schmalen Spalte. */
+.cq-list { container: cq-list / inline-size; }
+@container cq-list (min-width: 660px) {
+  .cq--fig { display: grid; grid-template-columns: minmax(0, auto) minmax(0, 1fr); column-gap: 24px; align-items: start; }
+  .cq--fig > * { grid-column: 1 / -1; }
+  .cq--fig > .cq-figs { grid-column: 1; max-width: 320px; margin-bottom: 0; }
+  .cq--fig > .cq-answers { grid-column: 2; }
+}
+.cq-x { margin: 16px 0 0; padding: 14px 0 0; border-top: 1px solid var(--h-line); }
+.cq-x-label { margin: 0 0 4px; font: 500 var(--h-t2)/1.4 var(--h-sans); color: var(--h-muted); }
+.cq-x-text { margin: 0; font-size: var(--h-t3); line-height: 1.6; color: var(--h-text); }
+
+/* Selbsttest: richtige Antwort und Erklärung verdeckt, bis eine Antwort gewählt ist. */
+.cq-list[data-mode='test'] .cq-a { padding: 0; }
+.cq-pick {
+  display: flex;
+  flex: 1;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: var(--h-r-sm);
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.cq-pick[aria-disabled='true'] { cursor: default; }
+.cq-pick:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 1px; }
+.cq-tag--mine { color: var(--h-port-ink); }
+.cq-list[data-mode='test'] .cq:not([data-answered]) .cq-a.is-correct { border-color: var(--h-line-field); background: none; color: var(--h-text); }
+.cq-list[data-mode='test'] .cq:not([data-answered]) .cq-a.is-correct .cq-key { border-color: var(--h-line); background: none; color: var(--h-muted); }
+.cq-list[data-mode='test'] .cq:not([data-answered]) .cq-tag,
+.cq-list[data-mode='test'] .cq:not([data-answered]) .cq-x { display: none; }
+.cq-list[data-mode='test'] .cq:not([data-answered]) .cq-a:hover { border-color: var(--h-blue); }
+.cq-a.is-chosen-wrong { border-color: var(--h-port); background: var(--h-port-wash); }
+.cq-a.is-chosen-wrong .cq-key { border-color: var(--h-port); background: var(--h-port); color: #fff; }
+.cq-verdict { margin: 12px 0 0; font: 650 var(--h-t2)/1.4 var(--h-sans); }
+.cq-verdict[data-state='right'] { color: var(--h-stbd-ink); }
+.cq-verdict[data-state='wrong'] { color: var(--h-port-ink); }
+.cq[hidden] { display: none !important; }
+.cq-q:focus { outline: none; }
+.cq-q:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 4px; border-radius: var(--h-r-xs); }
+/* „Nächste Frage“ erscheint nach der Antwort unter der Erklärung. */
+.cq-next {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 16px;
+  padding: 0 20px;
+  border: 1px solid var(--h-blue);
+  border-radius: var(--h-r-pill);
+  background: var(--h-card);
+  font: 600 var(--h-t3)/1.2 var(--h-sans);
+  color: var(--h-blue-ink);
+  cursor: pointer;
+}
+.cq-next svg { transform: rotate(90deg); }
+.cq-next:hover { background: var(--h-blue-wash); }
+.cq-next:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
+.cq--fig > .cq-next { justify-self: start; }
+
+/* Kontrastmodus: Richtig und falsch tragen sonst nur Flächenfarben. */
+@media (forced-colors: active) {
+  .cq-a.is-chosen-wrong, .cq-a.is-correct { outline: 3px solid Highlight; outline-offset: -1px; }
+  .cq-list[data-mode='test'] .cq:not([data-answered]) .cq-a.is-correct { outline: 0; }
+}

@@ -4,7 +4,9 @@
 // App. Ohne JavaScript bleibt die Liste eine lesbare Übersicht mit markierter
 // richtiger Antwort; der Umschalter erscheint erst mit Skript (.h-js-only).
 // Der gewählte Modus gilt für die Sitzung, damit man von Thema zu Thema im
-// Selbsttest bleibt.
+// Selbsttest bleibt. Die Antworten je Thema liegen ebenfalls in der Sitzung:
+// Umschalten und Neuladen kosten nichts mehr (Runde 4, Nr. 1).
+import Icon from '../Icon.astro';
 import QuestionCard from './QuestionCard.astro';
 import AppTeaser from './AppTeaser.astro';
 import type { CatalogKey, CatalogQuestion, Lang } from '../../data/catalog';
@@ -30,6 +32,27 @@ const de = lang === 'de';
 // Ein Hinweis nach der fünften Frage, danach alle 20.
 const teaserAt = (n: number) => n === 5 || (n > 5 && n % 20 === 5);
 let index = 0;
+const text = de
+  ? {
+      right: 'Richtig!', wrong: 'Leider falsch. Richtig ist Antwort {key}.', mine: 'Deine Antwort',
+      next: 'Nächste Frage', toEnd: 'Zum Ergebnis', again: 'Neu beginnen', undo: 'Rückgängig',
+      score: '{right} von {total} richtig', perfect: 'Alles richtig',
+      perfectText: 'Dieses Thema sitzt. Weiter geht es mit dem nächsten Thema oder einem Fragebogen.',
+      oneText: 'Eine Frage sitzt noch nicht. Wiederhole sie gleich, solange du die Erklärung im Kopf hast.',
+      manyText: '{n} Fragen sitzen noch nicht. Wiederhole sie gleich, solange du die Erklärung im Kopf hast.',
+      repeatOne: 'Falsche Frage wiederholen', repeat: '{n} falsche wiederholen', all: 'Alle {n} noch einmal',
+      cell: 'Frage {n}, {state}', stateRight: 'richtig', stateWrong: 'falsch',
+    }
+  : {
+      right: 'Correct!', wrong: 'Not quite. The correct answer is {key}.', mine: 'Your answer',
+      next: 'Next question', toEnd: 'See result', again: 'Start over', undo: 'Undo',
+      score: '{right} of {total} correct', perfect: 'All correct',
+      perfectText: 'You know this topic. Carry on with the next one or a practice test.',
+      oneText: 'One question is not there yet. Repeat it now while the explanation is fresh.',
+      manyText: '{n} questions are not there yet. Repeat them now while the explanations are fresh.',
+      repeatOne: 'Repeat the wrong one', repeat: 'Repeat {n} wrong ones', all: 'All {n} again',
+      cell: 'Question {n}, {state}', stateRight: 'correct', stateWrong: 'wrong',
+    };
 ---
 
 <section class="pg-section cq-section-list" id={de ? 'fragen' : 'questions'}>
@@ -50,7 +73,10 @@ let index = 0;
     </div>
   </div>
 
-  <div class="cq-list" data-cq-list data-right={de ? 'Richtig!' : 'Correct!'} data-catalog={catalog} data-mine={de ? 'Deine Antwort' : 'Your answer'} data-wrong={de ? 'Leider falsch. Richtig ist Antwort {key}.' : 'Not quite. The correct answer is {key}.'}>
+  {/* Steht nicht in der klebenden Leiste, damit die flach bleibt. */}
+  <button type="button" class="pt-link cq-again" data-cq-again hidden>{text.again}</button>
+
+  <div class="cq-list" data-cq-list data-catalog={catalog} data-text={JSON.stringify(text)}>
     {groups.map(g => (
       <>
         {g.title && (
@@ -71,130 +97,171 @@ let index = 0;
       </>
     ))}
   </div>
+
+  {/* Ergebnis nach der letzten Antwort, gleich gebaut wie beim Fragebogen. */}
+  <div class="pt-result cq-end" data-cq-end tabindex="-1" hidden>
+    <h3 class="pt-result-title" data-cq-end-title></h3>
+    <p class="pg-p" data-cq-end-text></p>
+    <ol class="pt-map pt-map--result h-num" data-cq-end-map aria-label={de ? 'Ergebnis je Frage' : 'Result per question'}></ol>
+    <div class="cq-end-actions">
+      <button type="button" class="h-btn h-btn--plain" data-cq-repeat hidden></button>
+      <button type="button" class="cq-toggle" data-cq-all></button>
+    </div>
+  </div>
+  <template data-cq-icon="right"><Icon name="check" size={14} strokeWidth={3} /></template>
+  <template data-cq-icon="wrong"><Icon name="xmark" size={14} strokeWidth={3} /></template>
+  <template data-cq-icon="next"><Icon name="chevronRight" size={16} strokeWidth={2.25} /></template>
 </section>
 
 <script>
-  const keys = ['A', 'B', 'C', 'D'];
-  const STORE = 'cq-mode';
+  import { arrange, mark, shuffle } from '../../scripts/cq-card';
 
-  function shuffle<T>(items: T[]): T[] {
-    const a = [...items];
-    for (let i = a.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [a[i], a[j]] = [a[j], a[i]];
-    }
-    return a;
-  }
-
-  // Im Selbsttest werden die Antworten im DOM umgestellt, nicht nur optisch per
-  // order: Sonst läse ein Screenreader die richtige Antwort immer zuerst vor
-  // und die Tab-Reihenfolge passte nicht zum Bild (WCAG 1.3.2, 2.4.3).
-  function setMode(list: HTMLElement, test: boolean) {
-    list.dataset.mode = test ? 'test' : 'read';
-    for (const card of list.querySelectorAll<HTMLElement>('[data-q]')) {
-      delete card.dataset.answered;
-      const verdict = card.querySelector<HTMLElement>('.cq-verdict');
-      if (verdict) { verdict.hidden = true; verdict.textContent = ''; delete verdict.dataset.state; }
-      const ol = card.querySelector<HTMLElement>('.cq-answers');
-      if (!ol) continue;
-      const answers = [...ol.querySelectorAll<HTMLElement>('.cq-a')];
-      answers.forEach((li, i) => { li.dataset.i ??= String(i); });
-      const official = [...answers].sort((a, b) => Number(a.dataset.i) - Number(b.dataset.i));
-      const order = test ? shuffle(official) : official;
-      order.forEach((li, i) => {
-        ol.append(li);
-        li.classList.remove('is-chosen-wrong');
-        const key = li.querySelector('.cq-key');
-        if (key) key.textContent = keys[i];
-        li.querySelector('.cq-tag--mine')?.remove();
-        // Echte Knöpfe im li: Die Liste bleibt eine Liste (Audit 2, Z1), und der
-        // Fokus bleibt nach der Wahl auf der Antwort (Audit 3, X1).
-        let btn = li.querySelector<HTMLButtonElement>('.cq-pick');
-        if (test) {
-          if (!btn) {
-            btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'cq-pick';
-            btn.append(...li.childNodes);
-            li.append(btn);
-          }
-          btn.removeAttribute('aria-disabled');
-        } else if (btn) btn.replaceWith(...btn.childNodes);
-      });
-    }
-  }
+  const MODE = 'cq-mode';
+  /** Stand eines Themas: Reihenfolge und gewählte amtliche Antwort je Karte; only = Wiederholungsrunde. */
+  interface State { order: Record<string, number[]>; pick: Record<string, number>; only: string[] | null }
+  const empty = (): State => ({ order: {}, pick: {}, only: null });
+  const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (m, k) => (k in v ? String(v[k]) : m));
+  const read = (key: string) => { try { return sessionStorage.getItem(key) ?? ''; } catch { return ''; /* privates Fenster */ } };
+  const write = (key: string, value: string) => { try { sessionStorage.setItem(key, value); } catch { /* privates Fenster */ } };
+  const scrollBehavior = (): ScrollBehavior => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
 
   for (const list of document.querySelectorAll<HTMLElement>('[data-cq-list]')) {
-    const section = list.closest<HTMLElement>('section');
-    const modes = [...(section?.querySelectorAll<HTMLButtonElement>('[data-cq-mode]') ?? [])];
-    const progress = section?.querySelector<HTMLElement>('[data-cq-progress]');
-    const text = section?.querySelector<HTMLElement>('[data-cq-progress-text]');
-    const total = list.querySelectorAll('[data-q]').length;
-    let done = 0;
-    let right = 0;
+    const section = list.closest<HTMLElement>('section')!;
+    const t = JSON.parse(list.dataset.text!) as Record<string, string> & { right: string; wrong: string; mine: string };
+    const find = <T extends HTMLElement>(name: string) => section.querySelector<T>(`[data-cq-${name}]`)!;
+    const icon = (name: string) => section.querySelector<HTMLTemplateElement>(`[data-cq-icon="${name}"]`)!.content.cloneNode(true);
+    const modes = [...section.querySelectorAll<HTMLButtonElement>('[data-cq-mode]')];
+    const progress = find('progress'), text = find('progress-text'), again = find<HTMLButtonElement>('again'), end = find('end');
+    const repeat = find<HTMLButtonElement>('repeat'), all = find<HTMLButtonElement>('all');
+    const cards = [...list.querySelectorAll<HTMLElement>('[data-q]')];
+    const STORE = `cq-test:${location.pathname}`;
+
+    let state = empty();
+    try { state = { ...state, ...(JSON.parse(read(STORE) || '{}') as Partial<State>) }; } catch { /* unlesbarer Stand: neu beginnen */ }
+    // Nach „Neu beginnen“ bis zur ersten neuen Antwort zurückholbar.
+    let undo: State | null = null;
+    let started = false;
+
+    const testing = () => list.dataset.mode === 'test';
+    const round = () => (state.only ? cards.filter((c) => state.only!.includes(c.id)) : cards);
+    const isOpen = (c: HTMLElement) => !(c.id in state.pick);
+    const save = () => write(STORE, JSON.stringify(state));
+
+    const goTo = (target: HTMLElement) => {
+      const focus = target.querySelector<HTMLElement>('.cq-q') ?? target;
+      focus.tabIndex = -1;
+      focus.focus({ preventScroll: true });
+      target.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+    };
+
+    const addNext = (card: HTMLElement) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'cq-next';
+      btn.append(document.createElement('span'), icon('next'));
+      card.append(btn);
+    };
 
     const paint = () => {
-      if (!progress || !text) return;
-      progress.hidden = list.dataset.mode !== 'test';
+      const now = round();
+      const done = now.filter((c) => !isOpen(c)).length;
+      const right = now.filter((c) => state.pick[c.id] === 0).length;
+      const total = now.length, wrong = done - right;
+      progress.hidden = !testing();
       progress.style.setProperty('--cq-done', total ? String(done / total) : '0');
-      text.textContent = (text.dataset.template ?? '')
-        .replace('{n}', String(done)).replace('{total}', String(total)).replace('{right}', String(right)).replace('{wrong}', String(done - right));
+      text.textContent = fill(text.dataset.template!, { n: done, total, right, wrong });
+      again.hidden = !testing() || !(done || state.only || undo);
+      again.textContent = undo ? t.undo : t.again;
+      const complete = testing() && done === total;
+      list.querySelectorAll('.cq-next > span').forEach((s) => { s.textContent = complete ? t.toEnd : t.next; });
+      end.hidden = !complete;
+      if (!complete) return;
+      find('end-title').textContent = wrong ? fill(t.score, { right, total }) : t.perfect;
+      find('end-text').textContent = wrong === 0 ? t.perfectText : wrong === 1 ? t.oneText : fill(t.manyText, { n: wrong });
+      find('end-map').replaceChildren(...now.map((card, i) => {
+        const ok = state.pick[card.id] === 0;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = ok ? 'is-right' : 'is-wrong';
+        // Vorgelesen wird die amtliche Nummer, sie steht auch auf der Karte.
+        btn.setAttribute('aria-label', fill(t.cell, { n: card.id.replace(/\D+/g, ''), state: ok ? t.stateRight : t.stateWrong }));
+        btn.append(String(i + 1), icon(ok ? 'right' : 'wrong'));
+        btn.addEventListener('click', () => goTo(card));
+        const li = document.createElement('li');
+        li.append(btn);
+        return li;
+      }));
+      repeat.hidden = wrong === 0;
+      repeat.textContent = wrong === 1 ? t.repeatOne : fill(t.repeat, { n: wrong });
+      all.textContent = fill(t.all, { n: cards.length });
     };
 
-    const apply = (mode: 'read' | 'test') => {
-      modes.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cqMode === mode)));
-      done = 0;
-      right = 0;
-      setMode(list, mode === 'test');
-      paint();
-      try { sessionStorage.setItem(STORE, mode); } catch { /* privates Fenster */ }
-    };
-
-    const answer = (li: HTMLElement) => {
-      if (list.dataset.mode !== 'test') return;
-      const card = li.closest<HTMLElement>('[data-q]');
-      if (!card || card.dataset.answered !== undefined) return;
-      card.dataset.answered = '';
-      const ok = li.hasAttribute('data-correct');
-      done += 1;
-      if (ok) right += 1;
-      if (!ok) li.classList.add('is-chosen-wrong');
-      card.querySelectorAll<HTMLElement>('.cq-pick').forEach(b => b.setAttribute('aria-disabled', 'true'));
-      if (!ok) {
-        const tag = document.createElement('span');
-        tag.className = 'cq-tag cq-tag--mine';
-        tag.textContent = list.dataset.mine ?? '';
-        (li.querySelector('.cq-pick') ?? li).append(tag);
+    const apply = (test: boolean) => {
+      // Die Karte, die gerade oben steht, bleibt beim Umschalten an ihrem Platz.
+      const line = modes[0].getBoundingClientRect().bottom + 24;
+      const held = section.getBoundingClientRect().top < 0 ? round().find((c) => c.getBoundingClientRect().bottom > line) : undefined;
+      const before = held?.getBoundingClientRect().top ?? 0;
+      list.dataset.mode = test ? 'test' : 'read';
+      modes.forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.cqMode === 'test') === test)));
+      const now = test ? round() : cards;
+      list.classList.toggle('is-repeat', test && Boolean(state.only));
+      let group: HTMLElement | null = null;
+      for (const el of list.children as HTMLCollectionOf<HTMLElement>) {
+        if (el.classList.contains('cq-group')) { group = el; el.hidden = true; }
+        if (!el.matches('[data-q]')) continue;
+        el.hidden = !now.includes(el);
+        if (group && !el.hidden) group.hidden = false;
+        arrange(el, test ? (state.order[el.id] ??= shuffle([0, 1, 2, 3])) : null);
+        if (test && !isOpen(el)) { mark(el, state.pick[el.id], t, true); addNext(el); }
       }
-      if (done === 1) window.plausible?.('selftest_start', { props: { catalog: list.dataset.catalog ?? '' } });
-      const verdict = card.querySelector<HTMLElement>('.cq-verdict');
-      if (verdict) {
-        verdict.hidden = false;
-        verdict.dataset.state = ok ? 'right' : 'wrong';
-        // Den Buchstaben nennen: Der Hinweis auf eine Farbe half weder im
-        // Kontrastmodus noch beim Vorlesen (WCAG 1.3.3).
-        const key = card.querySelector('.cq-a[data-correct] .cq-key')?.textContent?.trim() ?? '';
-        verdict.textContent = ((ok ? list.dataset.right : list.dataset.wrong) ?? '').replace('{key}', key);
-      }
       paint();
+      if (held && !held.hidden) window.scrollBy({ top: held.getBoundingClientRect().top - before, behavior: 'auto' });
     };
+    const setMode = (test: boolean) => { apply(test); write(MODE, test ? 'test' : 'read'); save(); };
+    /** Neue Runde: alle Fragen oder nur die genannten, frisch gemischt. */
+    const begin = (only: string[] | null) => { state = { ...empty(), only }; undo = null; setMode(true); goTo(round()[0]); };
 
-    modes.forEach(b => b.addEventListener('click', () => {
-      if (b.getAttribute('aria-pressed') !== 'true') apply(b.dataset.cqMode as 'read' | 'test');
+    modes.forEach((b) => b.addEventListener('click', () => {
+      if (b.getAttribute('aria-pressed') !== 'true') setMode(b.dataset.cqMode === 'test');
     }));
     // „Selbst testen" im Seitenkopf: Modus an, der Anker scrollt zur Liste.
-    document.querySelectorAll<HTMLElement>('[data-cq-start]').forEach(a => a.addEventListener('click', () => {
-      if (list.dataset.mode !== 'test') apply('test');
+    document.querySelectorAll<HTMLElement>('[data-cq-start]').forEach((a) => a.addEventListener('click', () => {
+      if (!testing()) setMode(true);
     }));
-    list.addEventListener('click', e => {
-      const li = (e.target as HTMLElement).closest<HTMLElement>('.cq-a');
-      if (li) answer(li);
+    again.addEventListener('click', () => {
+      const back = undo;
+      undo = back ? null : state;
+      state = back ?? empty();
+      setMode(true);
+    });
+    repeat.addEventListener('click', () => begin(round().filter((c) => state.pick[c.id] !== 0).map((c) => c.id)));
+    all.addEventListener('click', () => begin(null));
+
+    list.addEventListener('click', (e) => {
+      const target = e.target as HTMLElement;
+      const card = target.closest<HTMLElement>('[data-q]');
+      if (!testing() || !card) return;
+      if (target.closest('.cq-next')) {
+        const now = round(), i = now.indexOf(card);
+        goTo([...now.slice(i + 1), ...now.slice(0, i)].find(isOpen) ?? end);
+        return;
+      }
+      const li = target.closest<HTMLElement>('.cq-a');
+      if (!li || !isOpen(card)) return;
+      state.pick[card.id] = Number(li.dataset.i);
+      undo = null;
+      mark(card, state.pick[card.id], t);
+      addNext(card);
+      paint();
+      save();
+      if (!started && !state.only && Object.keys(state.pick).length === 1) {
+        started = true;
+        window.plausible?.('selftest_start', { props: { catalog: list.dataset.catalog ?? '' } });
+      }
     });
 
     // Aus der Vorseite übernommener Selbsttest. Deep-Links auf eine Frage
     // (#frage-12, z. B. aus dem Fragebogen) zeigen immer die Lösung.
-    let saved = '';
-    try { saved = sessionStorage.getItem(STORE) ?? ''; } catch { /* privates Fenster */ }
-    if (saved === 'test' && !/^#(frage|question)-/.test(location.hash)) apply('test');
+    if (read(MODE) === 'test' && !/^#(frage|question)-/.test(location.hash)) apply(true);
   }
 </script>

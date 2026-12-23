@@ -1,0 +1,74 @@
+---
+// „So wird das gefragt“: eine amtliche Prüfungsfrage mitten im Artikel, am Ende
+// des Abschnitts, der die Antwort erklärt (Zuordnung in data/article-questions.ts).
+// Wortlaut aus dem Katalog. Die Antworten sind schon im HTML gemischt; ohne
+// Skript bleibt die Lösung sichtbar.
+import '../../styles/cq-card.css';
+import '../../styles/article-question.css';
+import QuestionCard from './QuestionCard.astro';
+import { CATALOGS, TOPICS, question, questionUrl, topicUrl, type CatalogKey, type Lang } from '../../data/catalog';
+
+interface Props {
+  lang: Lang;
+  catalog: CatalogKey;
+  n: number;
+}
+
+const { lang, catalog, n } = Astro.props;
+const de = lang === 'de';
+const q = question(catalog, n);
+const topic = TOPICS[catalog].find((t) => t.numbers.includes(n))!;
+
+// Feste Mischung je Frage, damit jeder Build dasselbe HTML liefert.
+const order = q.a.map((_, i) => i);
+let seed = n * 7919 + catalog.length * 104729;
+for (let i = order.length - 1; i > 0; i--) {
+  seed = (seed * 48271) % 2147483647;
+  const j = seed % (i + 1);
+  [order[i], order[j]] = [order[j], order[i]];
+}
+
+const text = de
+  ? { right: 'Richtig!', wrong: 'Leider falsch. Richtig ist Antwort {key}.', mine: 'Deine Antwort' }
+  : { right: 'Correct!', wrong: 'Not quite. The correct answer is {key}.', mine: 'Your answer' };
+---
+
+<section class="aq" aria-labelledby="aq-title" data-aq data-text={JSON.stringify(text)} data-catalog={catalog}>
+  <p class="aq-title" id="aq-title">{de ? 'So wird das gefragt' : 'How the exam asks it'}</p>
+  <div class="cq-list" data-aq-list>
+    <QuestionCard
+      lang={lang}
+      catalog={catalog}
+      q={q}
+      article={{
+        order,
+        href: questionUrl(catalog, n, lang),
+        label: `${de ? 'Amtliche Frage' : 'Official question'} ${n}, ${CATALOGS[catalog].name[lang]}`,
+      }}
+    />
+  </div>
+  {/* Lösung vor dem ersten Bild verdecken, nicht erst nach dem Laden der Seite. */}
+  <script is:inline>document.querySelector('[data-aq-list]').dataset.mode = 'test';</script>
+  <p class="aq-more">
+    <a href={topicUrl(catalog, topic, lang)}>
+      {de ? `Alle ${topic.numbers.length} Fragen zu „${topic.title.de}“` : `All ${topic.numbers.length} questions on “${topic.title.en}”`}
+    </a>
+  </p>
+</section>
+
+<script>
+  import { arrange, mark, type CardText } from '../../scripts/cq-card';
+
+  const box = document.querySelector<HTMLElement>('[data-aq]');
+  const card = box?.querySelector<HTMLElement>('.cq');
+  if (box && card) {
+    const text = JSON.parse(box.dataset.text!) as CardText;
+    arrange(card, [...card.querySelectorAll<HTMLElement>('.cq-a')].map((li) => Number(li.dataset.i)));
+    card.addEventListener('click', (e) => {
+      const li = (e.target as Element).closest('.cq-pick')?.closest<HTMLElement>('.cq-a');
+      if (!li || 'answered' in card.dataset) return;
+      mark(card, Number(li.dataset.i), text);
+      window.plausible?.('article_question', { props: { catalog: box.dataset.catalog ?? '', right: String(li.dataset.i === '0') } });
+    });
+  }
+</script>

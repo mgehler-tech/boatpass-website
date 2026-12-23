@@ -1,4 +1,5 @@
-import { test, expect } from '@playwright/test';
+import { test, expect, type Page } from '@playwright/test';
+import { ARTICLE_QUESTIONS } from '../../src/data/article-questions';
 
 /**
  * Design-Runde 4 (23.12.2026): Lade- und Fehlerzustand im Fragebogen, Rückmeldung
@@ -75,4 +76,229 @@ test('Zugeklappte Menüzeilen sind gleich hoch', async ({ page }) => {
   const tops = await page.locator('#mobile-menu .mobile-nav-link').evaluateAll(els => els.map(e => e.getBoundingClientRect().top));
   const steps = tops.slice(1).map((t, i) => Math.round(t - tops[i]));
   expect(new Set(steps).size, steps.join(', ')).toBe(1);
+});
+
+const TOPIC = {
+  de: { path: '/sbf-binnen-pruefungsfragen/wetter-umwelt-sicherheit/', count: 12, again: 'Neu beginnen', undo: 'Rückgängig', next: 'Nächste Frage', toEnd: 'Zum Ergebnis', score: '10 von 12 richtig', repeat: '2 falsche wiederholen', all: 'Alle 12 noch einmal', perfect: 'Alles richtig', progress: '3 von 12: 2 richtig, 1 falsch' },
+  en: { path: '/en/sbf-inland-exam-questions/weather-environment-safety/', count: 12, again: 'Start over', undo: 'Undo', next: 'Next question', toEnd: 'See result', score: '10 of 12 correct', repeat: 'Repeat 2 wrong ones', all: 'All 12 again', perfect: 'All correct', progress: '3 of 12: 2 correct, 1 wrong' },
+} as const;
+
+/** Fragen der laufenden Runde beantworten; `wrong` nennt die Positionen mit falscher Antwort. */
+async function answer(page: Page, count: number, wrong: number[] = []) {
+  await page.evaluate(({ count, wrong }) => {
+    [...document.querySelectorAll<HTMLElement>('[data-q]:not([hidden])')].slice(0, count).forEach((card, i) => {
+      card.querySelector<HTMLElement>(wrong.includes(i) ? '.cq-a:not([data-correct]) .cq-pick' : '.cq-a[data-correct] .cq-pick')!.click();
+    });
+  }, { count, wrong });
+}
+
+for (const lang of ['de', 'en'] as const) {
+  const t = TOPIC[lang];
+  test.describe(`Selbsttest je Thema (${lang})`, () => {
+    test.beforeEach(async ({ page }) => {
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      await page.setViewportSize({ width: 390, height: 844 });
+      await page.goto(t.path);
+      await page.locator('[data-cq-mode="test"]').click();
+    });
+
+    test('Antworten überstehen Umschalten und Neuladen, „Neu beginnen“ ist umkehrbar', async ({ page }) => {
+      const progress = page.locator('[data-cq-progress-text]');
+      const again = page.locator('[data-cq-again]');
+      await expect(again).toBeHidden();
+      await answer(page, 3, [1]);
+      await expect(progress).toHaveText(t.progress);
+      const letters = () => page.locator('[data-q]').first().locator('.cq-a-text').allTextContents();
+      const order = await letters();
+
+      await page.locator('[data-cq-mode="read"]').click();
+      await expect(page.locator('.cq-verdict:visible')).toHaveCount(0);
+      await page.locator('[data-cq-mode="test"]').click();
+      await expect(progress).toHaveText(t.progress);
+      expect(await letters()).toEqual(order);
+      await page.reload();
+      await expect(progress).toHaveText(t.progress);
+      await expect(page.locator('[data-q][data-answered]')).toHaveCount(3);
+      await expect(page.locator('.cq-a.is-chosen-wrong')).toHaveCount(1);
+      expect(await letters()).toEqual(order);
+
+      await expect(again).toHaveText(t.again);
+      await again.click();
+      await expect(page.locator('[data-q][data-answered]')).toHaveCount(0);
+      await expect(again).toHaveText(t.undo);
+      await again.click();
+      await expect(progress).toHaveText(t.progress);
+      await expect(again).toHaveText(t.again);
+    });
+
+    test('„Nächste Frage“ springt zur nächsten offenen Frage, frei unter die Leiste', async ({ page }) => {
+      const cards = page.locator('[data-q]');
+      await cards.nth(1).locator('.cq-pick').first().click();
+      await cards.nth(0).locator('.cq-pick').first().click();
+      const next = cards.nth(0).locator('.cq-next');
+      await expect(next).toHaveText(t.next);
+      await next.click();
+      // Frage 2 ist schon beantwortet, also Frage 3.
+      await expect(cards.nth(2).locator('.cq-q')).toBeFocused();
+      const [card, bar] = [(await cards.nth(2).boundingBox())!, (await page.locator('[data-cq-bar]').boundingBox())!];
+      expect(card.y).toBeGreaterThanOrEqual(bar.y + bar.height);
+      expect(card.y).toBeLessThan(bar.y + bar.height + 40);
+    });
+
+    test('Ergebnis am Ende, nur die falschen wiederholen, dann alles neu', async ({ page }) => {
+      const end = page.locator('[data-cq-end]');
+      await answer(page, t.count - 1, [2, 5]);
+      await expect(end).toBeHidden();
+      await page.locator('[data-q]').last().locator('.cq-a[data-correct] .cq-pick').click();
+      await expect(end).toBeVisible();
+      await expect(end.locator('[data-cq-end-title]')).toHaveText(t.score);
+      await expect(end.locator('.is-wrong')).toHaveCount(2);
+      await expect(end.locator('.is-right')).toHaveCount(t.count - 2);
+      const last = page.locator('[data-q]').last().locator('.cq-next');
+      await expect(last).toHaveText(t.toEnd);
+      await last.click();
+      await expect(end).toBeFocused();
+      await expect(end).toBeInViewport();
+      await end.locator('.is-wrong').first().click();
+      await expect(page.locator('[data-q]').nth(2).locator('.cq-q')).toBeFocused();
+
+      const repeat = end.locator('[data-cq-repeat]');
+      await expect(repeat).toHaveText(t.repeat);
+      await repeat.click();
+      await expect(page.locator('[data-q]:visible')).toHaveCount(2);
+      await expect(page.locator('.cq-app:visible')).toHaveCount(0);
+      await expect(end).toBeHidden();
+      await page.reload();
+      await expect(page.locator('[data-q]:visible')).toHaveCount(2);
+      await answer(page, 2);
+      await expect(end.locator('[data-cq-end-title]')).toHaveText(t.perfect);
+      await expect(repeat).toBeHidden();
+
+      const all = end.locator('[data-cq-all]');
+      await expect(all).toHaveText(t.all);
+      await all.click();
+      await expect(page.locator('[data-q]:visible')).toHaveCount(t.count);
+      await expect(page.locator('[data-q][data-answered]')).toHaveCount(0);
+      await page.locator('[data-cq-mode="read"]').click();
+      await expect(end).toBeHidden();
+    });
+  });
+}
+
+test.describe('Suche in den Fragen', () => {
+  for (const s of [
+    { lang: 'de', path: '/sbf-binnen-pruefungsfragen/', word: 'Schleuse', meta: /^Frage \d+ · /, status: /^\d+ Fragen mit „Schleuse“$/, none: 'Keine Frage mit „Hubschrauberx“', number: 'Frage 157', hash: '#frage-157', more: /^Weitere \d+ anzeigen$/ },
+    { lang: 'en', path: '/en/sbf-coastal-exam-questions/', word: 'buoy', meta: /^Question \d+ · /, status: /^\d+ questions with “buoy”$/, none: 'No question with “Hubschrauberx”', number: 'Question 157', hash: '#question-157', more: /^Show \d+ more$/ },
+  ]) {
+    test(`${s.lang}: Wort, Nummer und kein Treffer`, async ({ page }) => {
+      await page.goto(s.path);
+      const input = page.locator('[data-qs-input]');
+      const hits = page.locator('.qs-hit');
+      const status = page.locator('[data-qs-status]');
+      const topics = page.locator('[data-qs-topics]');
+      await input.fill(s.word);
+      await expect(status).toHaveText(s.status);
+      await expect(topics).toBeHidden();
+      await expect(hits).toHaveCount(8);
+      await expect(hits.first().locator('.qs-meta')).toHaveText(s.meta);
+      await expect(hits.first().locator('mark').first()).toBeVisible();
+      const total = Number((await status.textContent())!.match(/\d+/)![0]);
+      const more = page.locator('[data-qs-more]');
+      await expect(more).toHaveText(s.more);
+      await more.click();
+      await expect(hits).toHaveCount(total);
+      await expect(hits.nth(8)).toBeFocused();
+
+      await input.fill('Hubschrauberx');
+      await expect(status).toContainText(s.none);
+      await expect(topics).toBeVisible();
+
+      await input.fill('157');
+      await expect(status).toHaveText(s.number);
+      await expect(hits).toHaveCount(1);
+      await hits.first().click();
+      await expect(page).toHaveURL(new RegExp(`${s.hash}$`));
+      await expect(page.locator(s.hash)).toBeInViewport();
+      // Zurück: Die Suche steht noch da.
+      await page.goBack();
+      await expect(input).toHaveValue('157');
+      await expect(hits).toHaveCount(1);
+      await input.fill('');
+      await expect(topics).toBeVisible();
+      await expect(hits.first()).toBeHidden();
+    });
+  }
+
+  test('findet Wortformen und zeigt die passende Antwort, wenn das Wort nur dort steht', async ({ page }) => {
+    await page.goto('/sbf-binnen-pruefungsfragen/');
+    await page.locator('[data-qs-input]').fill('Schleuse');
+    await page.locator('[data-qs-more]').click();
+    await expect(page.locator('.qs-hit mark', { hasText: /geschleust|schleus/i }).first()).toBeVisible();
+    await expect(page.locator('.qs-hit .qs-a mark').first()).toBeVisible();
+  });
+
+  test('Ladefehler: Hinweis statt leerer Liste, der nächste Versuch klappt', async ({ page }) => {
+    let fail = true;
+    await page.route(/\/catalog-data\//, r => (fail ? r.abort() : r.continue()));
+    await page.goto('/sbf-see-pruefungsfragen/');
+    const input = page.locator('[data-qs-input]');
+    await input.fill('Nebel');
+    await expect(page.locator('[data-qs-status]')).toContainText('konnten nicht geladen werden');
+    await expect(page.locator('[data-qs-topics]')).toBeVisible();
+    fail = false;
+    await input.fill('Nebe');
+    await expect(page.locator('.qs-hit').first()).toBeVisible();
+  });
+});
+
+test.describe('Amtliche Fragen in Artikeln', () => {
+  test('jede steht am Ende des Abschnitts, der sie erklärt (DE und EN)', async ({ page, request }) => {
+    test.setTimeout(120_000);
+    // Eine eigene Seite zum Zerlegen: 66 Artikel ganz zu laden dauerte zu lange.
+    await page.goto('about:blank');
+    for (const ref of ARTICLE_QUESTIONS) {
+      for (const [lang, prefix] of [['de', '/blog/'], ['en', '/en/blog/']] as const) {
+        const [slug, heading] = ref[lang];
+        const html = await (await request.get(`${prefix}${slug}/`)).text();
+        const found = await page.evaluate((h) => {
+          const body = new DOMParser().parseFromString(h, 'text/html').querySelector('.article-body');
+          const boxes = body?.querySelectorAll('.aq') ?? [];
+          let el = boxes[0]?.previousElementSibling;
+          while (el && !/^H[23]$/.test(el.tagName)) el = el.previousElementSibling;
+          return { count: boxes.length, heading: el?.id, num: boxes[0]?.querySelector('.cq-num')?.textContent?.trim() };
+        }, html);
+        expect(found, `${lang} ${slug}`).toEqual({ count: 1, heading, num: expect.stringContaining(` ${ref.n},`) });
+      }
+    }
+  });
+
+  for (const [path, title, wrong, more] of [
+    ['/blog/ausweichregeln-vorfahrt-wasser/', 'So wird das gefragt', 'Leider falsch. Richtig ist Antwort ', /Alle \d+ Fragen zu „/],
+    [`/en/blog/${ARTICLE_QUESTIONS.find(r => r.de[0] === 'ausweichregeln-vorfahrt-wasser')!.en[0]}/`, 'How the exam asks it', 'Not quite. The correct answer is ', /All \d+ questions on “/],
+  ] as const) {
+    test(`Antwort bleibt verdeckt, bis gewählt ist: ${path}`, async ({ page }) => {
+      await page.goto(path);
+      const box = page.locator('.aq');
+      await expect(box.locator('.aq-title')).toHaveText(title);
+      await expect(box.locator('.cq-x')).toBeHidden();
+      await expect(box.locator('.cq-tag')).toBeHidden();
+      await box.locator('.cq-a:not([data-correct]) .cq-pick').first().click();
+      const key = (await box.locator('.cq-a[data-correct] .cq-key').textContent())!.trim();
+      await expect(box.locator('.cq-verdict')).toHaveText(`${wrong}${key}.`);
+      await expect(box.locator('.cq-x')).toBeVisible();
+      const link = box.locator('.aq-more a');
+      await expect(link).toHaveText(more);
+      await link.click();
+      await expect(page.locator('.cq').first()).toBeVisible();
+    });
+  }
+
+  test('Ohne Skript steht die Lösung da', async ({ browser }) => {
+    const context = await browser.newContext({ javaScriptEnabled: false });
+    const page = await context.newPage();
+    await page.goto('/blog/ausweichregeln-vorfahrt-wasser/');
+    await expect(page.locator('.aq .cq-tag')).toBeVisible();
+    await expect(page.locator('.aq .cq-x')).toBeVisible();
+    await context.close();
+  });
 });

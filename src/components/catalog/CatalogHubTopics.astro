@@ -5,6 +5,7 @@
 import '../../styles/catalog.css';
 import Icon from '../Icon.astro';
 import TopicThumb from './TopicThumb.astro';
+import QuestionSearch from './QuestionSearch.astro';
 import { TOPICS, CATALOGS, topicUrl, practiceUrl, type Lang } from '../../data/catalog';
 
 interface Props {
@@ -29,7 +30,8 @@ const rows = [
       ? 'Jede Katalogfrage mit allen vier Antworten und markierter richtiger Antwort, im amtlichen Wortlaut. Mit „Selbst testen“ prüfst du dich direkt auf der Seite.'
       : 'Every catalogue question with all four answers and the correct one marked. Use “Test yourself” to check your knowledge right on the page.'}
   </p>
-  <div class="pg-rows">
+  <QuestionSearch lang={lang} catalog={catalog} total={total} topics={rows.map(r => [r.href, r.title])} />
+  <div class="pg-rows" data-qs-topics>
     {rows.map(r => (
       <a class="pg-row cq-hub-row" href={r.href}>
         <TopicThumb topic={r.thumb} />

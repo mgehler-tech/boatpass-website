@@ -1,0 +1,16 @@
+/* Prüfungsfrage im Artikel (ArticleQuestion). Der Artikeltext gibt Absätzen,
+   Listen und Links eigene Abstände; hier gelten wieder die der Fragekarte. */
+.aq { margin: 2em 0 2.2em; }
+.article-body .aq p { margin: 0; }
+.article-body .aq .aq-title { margin-bottom: 10px; font: 650 var(--h-t4)/1.4 var(--h-sans); color: var(--h-ink); }
+.article-body .aq .cq-num { margin-bottom: 8px; }
+.article-body .aq .cq-q { margin-bottom: 14px; }
+.article-body .aq .cq-verdict { margin-top: 12px; }
+.article-body .aq .cq-x-label { margin-bottom: 4px; }
+.article-body .aq .cq-answers { margin: 0; padding: 0; list-style: none; }
+.article-body .aq .cq-a { margin-bottom: 0; }
+.article-body .aq .cq-num a { color: inherit; text-decoration: none; }
+.article-body .aq .cq-num a:hover { text-decoration: underline; }
+.article-body .aq .cq-figs img { border-radius: var(--h-r-xs); }
+.article-body .aq .aq-more { margin-top: 6px; font-size: var(--h-t3); }
+.aq-more a { display: inline-block; padding-block: 11px; }

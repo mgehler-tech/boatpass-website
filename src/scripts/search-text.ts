@@ -82,7 +82,7 @@ const GROUPS: Record<Lang, Group[]> = {
   ],
 };
 
-interface Part { typed: string; any: string[]; label?: string }
+export interface Part { typed: string; any: string[]; label?: string }
 
 /** Zerlegt die Eingabe: jeder Teil muss vorkommen, je Teil genügt eines der Wörter. */
 export function parse(query: string, lang: Lang = 'de', more: Group[] = []): Part[] {

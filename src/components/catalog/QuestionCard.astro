@@ -15,20 +15,24 @@ interface Props {
   lang: Lang;
   catalog: CatalogKey;
   q: CatalogQuestion;
+  /** Karte in einem Artikel: Antworten gemischt, keine Überschrift, Verweis auf die Themenseite. */
+  article?: { order: number[]; href: string; label: string };
 }
 
-const { lang, q } = Astro.props;
+const { lang, q, article } = Astro.props;
 const de = lang === 'de';
 const images = import.meta.glob<{ default: ImageMetadata }>('/src/assets/catalog/**/*.webp', { eager: true });
 const keys = ['A', 'B', 'C', 'D'];
 const anchor = questionAnchor(q.n, lang);
+const order = article?.order ?? q.a.map((_, i) => i);
+const Title = article ? 'p' : 'h3';
 ---
 
-<article class:list={['cq', { 'cq--fig': q.img.length === 1 }]} id={anchor} data-q>
+<article class:list={['cq', { 'cq--fig': q.img.length === 1 }]} id={article ? undefined : anchor} data-q>
   <p class="cq-num">
-    <a href={`#${anchor}`}>{de ? 'Frage' : 'Question'} {q.n}</a>
+    <a href={article?.href ?? `#${anchor}`}>{article?.label ?? `${de ? 'Frage' : 'Question'} ${q.n}`}</a>
   </p>
-  <h3 class="cq-q">{q.q[lang]}</h3>
+  <Title class="cq-q">{q.q[lang]}</Title>
   {q.img.length > 0 && (
     <div class="cq-figs">
       {q.img.map((path, i) => {
@@ -43,10 +47,10 @@ const anchor = questionAnchor(q.n, lang);
     </div>
   )}
   <ol class="cq-answers" aria-label={de ? 'Antworten' : 'Answers'}>
-    {q.a.map((a, i) => (
-      <li class:list={['cq-a', { 'is-correct': i === 0 }]} data-correct={i === 0 ? '' : undefined}>
-        <span class="cq-key" aria-hidden="true">{keys[i]}</span>
-        <span class="cq-a-text">{a[lang]}</span>
+    {order.map((i, pos) => (
+      <li class:list={['cq-a', { 'is-correct': i === 0 }]} data-i={i} data-correct={i === 0 ? '' : undefined}>
+        <span class="cq-key" aria-hidden="true">{keys[pos]}</span>
+        <span class="cq-a-text">{q.a[i][lang]}</span>
         {i === 0 && <span class="cq-tag">{de ? 'Richtig' : 'Correct'}</span>}
       </li>
     ))}
