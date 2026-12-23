@@ -35,7 +35,7 @@ fundierter Artikel als dünner AI-Fülltext (Google straft Letzteres ab).
    „Qualitätssicherung" unten). Erst veröffentlichen, wenn die QA mit **BESTANDEN** abschließt.
 9. **Veröffentlichen** (nur nach bestandener QA):
    - Bevorzugt **direkt auf `main`**: `git commit -m "feat(blog): <Titel DE>"` → `git push origin main`.
-     Cloudflare/Netlify deployt automatisch beim Push – sofort live.
+     Cloudflare Pages deployt automatisch beim Push – sofort live.
    - Falls die Umgebung keinen Direkt-Push auf `main` erlaubt: Branch `blog/<slug-de>` pushen
      und einen **Pull Request** öffnen (Titel = Commit-Titel). Mit aktiviertem Auto-Merge geht
      der Post nach den Checks automatisch live.

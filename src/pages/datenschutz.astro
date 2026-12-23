@@ -20,7 +20,7 @@ import PageToc from '../components/page/PageToc.astro';
   <PageHead
     lang="de"
     eyebrow="Datenschutz"
-    lede="Diese Datenschutzerklärung gilt für die App BoatPass für Android (Google Play) und iPhone/iPad (App Store) sowie für die Website boatpass.de. Zuletzt aktualisiert: Oktober 2026."
+    lede="Diese Datenschutzerklärung gilt für die App BoatPass für Android (Google Play) und iPhone/iPad (App Store) sowie für die Website boatpass.de. Zuletzt aktualisiert: Dezember 2026."
   >
     Datenschutz&shy;erklärung
   </PageHead>
@@ -47,10 +47,7 @@ import PageToc from '../components/page/PageToc.astro';
       <p class="pg-card-label pg-card-label--muted">02</p>
       <h2 class="pg-h2 pg-h2--sm">Hosting</h2>
       <p class="pg-p pg-p--sm">
-        Diese Website wird über <strong>Netlify Inc.</strong> (2325 3rd Street, Suite 215, San Francisco, CA 94107, USA) gehostet. Beim Aufruf der Website werden technisch notwendige Daten (IP-Adresse, Zugriffszeit, Browser) in Netlify-Server-Logs gespeichert.
-      </p>
-      <p class="pg-p pg-p--sm">
-        Der Auslieferung ist ein Content-Delivery-Network von <strong>Cloudflare Inc.</strong> (101 Townsend Street, San Francisco, CA 94107, USA) vorgeschaltet. Cloudflare verarbeitet dabei technisch notwendige Verbindungsdaten (u.&nbsp;a. IP-Adresse) zur sicheren und performanten Auslieferung der Website und zum Schutz vor Angriffen.
+        Diese Website wird über <strong>Cloudflare Pages</strong> der Cloudflare Inc. (101 Townsend Street, San Francisco, CA 94107, USA) gehostet und ausgeliefert. Beim Aufruf verarbeitet Cloudflare technisch notwendige Verbindungsdaten (u.&nbsp;a. IP-Adresse, Zugriffszeit, Browser), um die Website sicher und schnell auszuliefern und vor Angriffen zu schützen.
       </p>
       <div class="pg-meta">
         <div><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren Betrieb)</div>
@@ -62,7 +59,7 @@ import PageToc from '../components/page/PageToc.astro';
       <p class="pg-card-label pg-card-label--muted">03</p>
       <h2 class="pg-h2 pg-h2--sm">Website-Analytics</h2>
       <p class="pg-p pg-p--sm">
-        Diese Website verwendet <strong>Plausible Analytics</strong> – ein datenschutzfreundliches Tool ohne Cookies und ohne Erhebung personenbezogener Daten. Es wird kein Consent-Banner benötigt. Gezählt werden Seitenaufrufe sowie Klicks auf Store-Links (Google Play, App Store), jeweils ohne Personenbezug.
+        Diese Website verwendet <strong>Plausible Analytics</strong> – ein datenschutzfreundliches Tool ohne Cookies und ohne Erhebung personenbezogener Daten. Es wird kein Consent-Banner benötigt. Gezählt werden Seitenaufrufe, Klicks auf Store-Links (Google Play, App Store) sowie die Nutzung der Übungen (z.&nbsp;B. Start und Ergebnis eines Fragebogens), jeweils ohne Personenbezug.
       </p>
       <PageLink lang="de" href="https://plausible.io/data-policy" external class="pg-link--spaced">plausible.io/data-policy</PageLink>
     </div>
@@ -79,12 +76,21 @@ import PageToc from '../components/page/PageToc.astro';
       </div>
     </div>
 
+    <!-- 05 Speicherung im Browser -->
+    <div class="pg-card pg-card--legal">
+      <p class="pg-card-label pg-card-label--muted">05</p>
+      <h2 class="pg-h2 pg-h2--sm">Speicherung in deinem Browser</h2>
+      <p class="pg-p pg-p--sm">
+        Ergebnisse der amtlichen Fragebögen und Haken in Checklisten speichert diese Website <strong>nur in deinem Browser</strong> (Local Storage), damit du später weitermachen kannst. Sie werden nicht übertragen und bleiben, bis du sie löschst: über „Löschen“ bzw. „Haken entfernen“ oder in den Einstellungen deines Browsers. Antworten im Selbsttest und ein angefangener Bogen bleiben nur, bis du den Tab schließt.
+      </p>
+    </div>
+
     <!-- Section divider: Apps -->
     <div class="pg-divider"><span class="pg-divider-label">Apps (Android &amp; iOS)</span></div>
 
-    <!-- 05 Lokale Datenspeicherung -->
+    <!-- 06 Lokale Datenspeicherung -->
     <div class="pg-card pg-card--legal">
-      <p class="pg-card-label pg-card-label--muted">05</p>
+      <p class="pg-card-label pg-card-label--muted">06</p>
       <h2 class="pg-h2 pg-h2--sm">Grundsatz: Lokale Datenspeicherung</h2>
       <p class="pg-p pg-p--sm">
         BoatPass speichert Lernfortschritt, Einstellungen und Kaufstatus <strong>ausschließlich lokal auf deinem Gerät</strong>. Es gibt kein Nutzerkonto und keine Synchronisation über unsere Server. Das gilt für die Android- und die iOS-App gleichermaßen.
@@ -104,9 +110,9 @@ import PageToc from '../components/page/PageToc.astro';
       </div>
     </div>
 
-    <!-- 06 Analyse- und Absturzdaten -->
+    <!-- 07 Analyse- und Absturzdaten -->
     <div class="pg-card pg-card--legal">
-      <p class="pg-card-label pg-card-label--muted">06</p>
+      <p class="pg-card-label pg-card-label--muted">07</p>
       <h2 class="pg-h2 pg-h2--sm">Analyse- und Absturzdaten (Firebase) – nur mit Einwilligung</h2>
       <p class="pg-p pg-p--sm">
         Wir nutzen <strong>Firebase Analytics</strong> und <strong>Firebase Crashlytics</strong>, um zu verstehen, wie die App genutzt wird, und um Abstürze zu beheben. Beides ist <strong>standardmäßig ausgeschaltet</strong> und wird erst aktiv, wenn du einwilligst. Ohne Einwilligung funktioniert die App vollständig.
@@ -127,9 +133,9 @@ import PageToc from '../components/page/PageToc.astro';
       </div>
     </div>
 
-    <!-- 07 Fragenkorrekturen -->
+    <!-- 08 Fragenkorrekturen -->
     <div class="pg-card pg-card--legal">
-      <p class="pg-card-label pg-card-label--muted">07</p>
+      <p class="pg-card-label pg-card-label--muted">08</p>
       <h2 class="pg-h2 pg-h2--sm">Abruf von Fragenkorrekturen</h2>
       <p class="pg-p pg-p--sm">
         Damit Korrekturen am Fragenkatalog ohne App-Update ankommen, lädt die App beim Start eine Korrekturdatei von <strong>cdn.boatpass.app</strong>. Dabei werden technisch zwangsläufig deine IP-Adresse und der Zeitpunkt des Abrufs an den ausliefernden Server übermittelt. Es wird keine Nutzer- oder Geräte-ID mitgeschickt, und wir werten diese Abrufe nicht personenbezogen aus.
@@ -139,9 +145,9 @@ import PageToc from '../components/page/PageToc.astro';
       </div>
     </div>
 
-    <!-- 08 Benachrichtigungen -->
+    <!-- 09 Benachrichtigungen -->
     <div class="pg-card pg-card--legal">
-      <p class="pg-card-label pg-card-label--muted">08</p>
+      <p class="pg-card-label pg-card-label--muted">09</p>
       <h2 class="pg-h2 pg-h2--sm">Benachrichtigungen</h2>
       <p class="pg-p pg-p--sm">
         Wenn du Lern-Erinnerungen aktivierst, werden <strong>lokale Benachrichtigungen</strong> auf deinem Gerät geplant. Es werden keine Push-Nachrichten über externe Server versendet. Du kannst die Berechtigung jederzeit in den Geräteeinstellungen widerrufen.
@@ -151,9 +157,9 @@ import PageToc from '../components/page/PageToc.astro';
     <!-- Section divider: Android -->
     <div class="pg-divider"><span class="pg-divider-label">Nur Android-App</span></div>
 
-    <!-- 09 Google Play Billing -->
+    <!-- 10 Google Play Billing -->
     <div class="pg-card pg-card--legal">
-      <p class="pg-card-label pg-card-label--muted">09</p>
+      <p class="pg-card-label pg-card-label--muted">10</p>
       <h2 class="pg-h2 pg-h2--sm">Käufe über Google Play</h2>
       <p class="pg-p pg-p--sm">
         Käufe in der Android-App werden über <strong>Google Play Billing</strong> abgewickelt. Dabei gelten die Datenschutzbestimmungen von Google (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="pg-inline-link">policies.google.com/privacy</a>). Wir erhalten keine Zahlungsdaten; Google teilt uns lediglich mit, ob ein gültiger Kauf vorliegt.
@@ -163,9 +169,9 @@ import PageToc from '../components/page/PageToc.astro';
       </div>
     </div>
 
-    <!-- 10 Firebase Remote Config -->
+    <!-- 11 Firebase Remote Config -->
     <div class="pg-card pg-card--legal">
-      <p class="pg-card-label pg-card-label--muted">10</p>
+      <p class="pg-card-label pg-card-label--muted">11</p>
       <h2 class="pg-h2 pg-h2--sm">Aktionscodes (Firebase Remote Config)</h2>
       <p class="pg-p pg-p--sm">
         Wenn du in der Android-App einen Aktionscode einlöst, prüft die App ihn über <strong>Firebase Remote Config</strong> (Google Ireland Limited). Dabei wird eine zufällige Installations-ID übermittelt, damit die Konfiguration ausgeliefert werden kann. Personenbezogene Daten wie Name oder E-Mail-Adresse werden nicht übertragen.
@@ -178,9 +184,9 @@ import PageToc from '../components/page/PageToc.astro';
     <!-- Section divider: iOS -->
     <div class="pg-divider"><span class="pg-divider-label">Nur iOS-App (iPhone &amp; iPad)</span></div>
 
-    <!-- 11 App Store -->
+    <!-- 12 App Store -->
     <div class="pg-card pg-card--legal">
-      <p class="pg-card-label pg-card-label--muted">11</p>
+      <p class="pg-card-label pg-card-label--muted">12</p>
       <h2 class="pg-h2 pg-h2--sm">Käufe über den App Store</h2>
       <p class="pg-p pg-p--sm">
         Download und Käufe in der iOS-App werden über den <strong>App Store</strong> abgewickelt. Vertragspartner für die Zahlung ist für Nutzer:innen in der EU die Apple Distribution International Ltd. (Hollyhill Industrial Estate, Hollyhill, Cork, Irland). Dabei gilt die Datenschutzrichtlinie von Apple (<a href="https://www.apple.com/de/legal/privacy/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">apple.com/de/legal/privacy</a>). Wir erhalten keine Zahlungsdaten und keine Apple-ID; die App erfährt über StoreKit lediglich, ob ein gültiger Kauf vorliegt.
@@ -190,9 +196,9 @@ import PageToc from '../components/page/PageToc.astro';
       </div>
     </div>
 
-    <!-- 12 Apple-Statistiken -->
+    <!-- 13 Apple-Statistiken -->
     <div class="pg-card pg-card--legal">
-      <p class="pg-card-label pg-card-label--muted">12</p>
+      <p class="pg-card-label pg-card-label--muted">13</p>
       <h2 class="pg-h2 pg-h2--sm">Statistiken von Apple</h2>
       <p class="pg-p pg-p--sm">
         Apple stellt uns in App Store Connect zusammengefasste Statistiken zur Verfügung, etwa Downloads, Seitenaufrufe im App Store und Absturzzahlen. Nutzungs- und Absturzdaten fließen dort nur ein, wenn du in den iOS-Einstellungen unter Datenschutz &amp; Sicherheit → Analyse &amp; Verbesserungen dem Teilen mit App-Entwickler:innen zugestimmt hast. Wir erhalten diese Daten ausschließlich aggregiert und können sie keiner Person zuordnen.
@@ -202,27 +208,27 @@ import PageToc from '../components/page/PageToc.astro';
     <!-- Section divider: Allgemein -->
     <div class="pg-divider"><span class="pg-divider-label">Allgemein</span></div>
 
-    <!-- 13 Datenweitergabe -->
+    <!-- 14 Datenweitergabe -->
     <div class="pg-card pg-card--legal">
-      <p class="pg-card-label pg-card-label--muted">13</p>
+      <p class="pg-card-label pg-card-label--muted">14</p>
       <h2 class="pg-h2 pg-h2--sm">Datenweitergabe an Dritte</h2>
       <p class="pg-p pg-p--sm">
-        Daten werden ausschließlich im Rahmen der oben beschriebenen Dienste weitergegeben: Google (Firebase Analytics und Crashlytics nach Einwilligung, Remote Config, Google Play Billing), Apple (App Store), der Server für Fragenkorrekturen, Netlify und Cloudflare für den Website-Betrieb sowie Formspree für das Kontaktformular. Eine darüber hinausgehende Weitergabe an Dritte findet nicht statt. Wir verkaufen keine Daten.
+        Daten werden ausschließlich im Rahmen der oben beschriebenen Dienste weitergegeben: Google (Firebase Analytics und Crashlytics nach Einwilligung, Remote Config, Google Play Billing), Apple (App Store), der Server für Fragenkorrekturen, Cloudflare für den Website-Betrieb sowie Formspree für das Kontaktformular. Eine darüber hinausgehende Weitergabe an Dritte findet nicht statt. Wir verkaufen keine Daten.
       </p>
     </div>
 
-    <!-- 14 Datenlöschung -->
+    <!-- 15 Datenlöschung -->
     <div class="pg-card pg-card--legal">
-      <p class="pg-card-label pg-card-label--muted">14</p>
+      <p class="pg-card-label pg-card-label--muted">15</p>
       <h2 class="pg-h2 pg-h2--sm">Datenlöschung</h2>
       <p class="pg-p pg-p--sm">
         Alle lokal in der App gespeicherten Daten werden gelöscht, wenn du die App deinstallierst. Den Lernfortschritt eines Katalogs kannst du jederzeit über <strong>Mehr → Fortschritt zurücksetzen</strong> löschen. Gekaufte Kataloge bleiben an dein Google- bzw. Apple-Konto gebunden und lassen sich nach einer Neuinstallation über „Käufe wiederherstellen" zurückholen. Analysedaten aus Firebase sind pseudonym und keinem Namen zugeordnet; mit dem Widerruf der Einwilligung endet die weitere Erfassung. Für sonstige Löschanfragen: <a href="mailto:support@boatpass.de" class="pg-inline-link">support@boatpass.de</a>
       </p>
     </div>
 
-    <!-- 15 Deine Rechte -->
+    <!-- 16 Deine Rechte -->
     <div class="pg-card pg-card--legal">
-      <p class="pg-card-label pg-card-label--muted">15</p>
+      <p class="pg-card-label pg-card-label--muted">16</p>
       <h2 class="pg-h2 pg-h2--sm">Deine Rechte (DSGVO)</h2>
       <p class="pg-p pg-p--sm">
         Du hast gemäß DSGVO das Recht auf:
