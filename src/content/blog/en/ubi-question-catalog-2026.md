@@ -15,7 +15,7 @@ faq:
   - question: "Which catalogue applies to my UBI exam?"
     answer: "For every exam since 1 October 2026, the complete catalogue 2026 applies. What counts is the exam date, not the date of registration."
   - question: "What has changed in terms of content?"
-    answer: "The catalogue still has 130 questions in five sections. According to our comparison of both versions, a good 100 questions have kept their exact wording, eleven were replaced by new ones, and the rest were reworded. A new radio procedure table applies to the practical exam."
+    answer: "The catalogue still has 130 questions in five sections. According to my comparison of both versions, a good 100 questions have kept their exact wording, eleven were replaced by new ones, and the rest were reworded. A new radio procedure table applies to the practical exam."
   - question: "Has the structure of the UBI exam changed?"
     answer: "No. The theory still consists of 22 multiple-choice questions in 60 minutes, passed from 17 correct answers, plus the practical part with taking down a message, transmitting a message and operating the equipment."
 ---
@@ -38,7 +38,7 @@ You don't have to start from scratch. The catalogue still comprises **130 questi
 - Radiotelephony (29 questions)
 - Operating procedures and priorities (22 questions)
 
-We compared both versions question by question: **a good 100 of the 130 questions** appear again in the same wording. So if you studied the old version, you already know most of it.
+I compared both versions question by question: **a good 100 of the 130 questions** appear again in the same wording. So if you studied the old version, you already know most of it.
 
 ## These Topics Are New
 
@@ -69,13 +69,13 @@ The **basic structure of the exam** has not changed. The theory exam still consi
 
 The general conditions remain as well: the **minimum age** for the UBI exam is **15**, a preparation course is not mandatory, and the official total fee for admission, examination and issuing of the certificate is still around **109 euros**. The exams are held by the DMYV and DSV boards.
 
-If you are wondering whether the UBI or rather the SRC is the right certificate for you, our comparison [UBI or SRC](/en/blog/ubi-vs-src-radio-license/) will help. You can also find basic information on our [UBI page](/en/ubi/).
+If you are wondering whether the UBI or rather the SRC is the right certificate for you, the comparison [UBI or SRC](/en/blog/ubi-vs-src-radio-license/) will help. You can also find basic information on the [UBI page](/en/ubi/).
 
 ## How to Prepare Now
 
 Work consistently with the **complete catalogue 2026** and pay particular attention to the new questions and the new radio procedure table. You can recognise older study material by the fact that it still asks about "MIB" or the "ATIS killer".
 
-It has proven useful to work through the sections one at a time, to repeat typical sources of error and not to neglect the practical part. If you are taking the [SBF Inland](/en/sbf-inland/) at the same time, you can combine your radio and licence preparation well, because topics such as distress signals and conduct in an emergency overlap. Our article on [distress signals at sea](/en/blog/distress-signals-at-sea/) fits in well here.
+It has proven useful to work through the sections one at a time, to repeat typical sources of error and not to neglect the practical part. If you are taking the [SBF Inland](/en/sbf-inland/) at the same time, you can combine your radio and licence preparation well, because topics such as distress signals and conduct in an emergency overlap. The article on [distress signals at sea](/en/blog/distress-signals-at-sea/) fits in well here.
 
 ## Conclusion
 

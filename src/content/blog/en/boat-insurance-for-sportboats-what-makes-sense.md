@@ -43,7 +43,7 @@ The short answer: there's no general legal requirement for third-party liability
 - **Marinas and harbours**, before assigning you a berth.
 - **Boating clubs**, as a condition of membership or for storing your boat.
 - **Charter companies**, if you [charter a boat](/en/blog/own-boat-or-charter-boat-sbf/) instead of buying one. Liability cover is usually already built into the charter contract or required separately.
-- **Foreign authorities and waters**, since some countries require proof of liability insurance on board. See our article on [SBF validity abroad](/en/blog/sbf-valid-abroad/) for more on this.
+- **Foreign authorities and waters**, since some countries require proof of liability insurance on board. See the article on [SBF validity abroad](/en/blog/sbf-valid-abroad/) for more on this.
 
 So rather than asking whether insurance is legally mandatory, it makes more sense to ask what's actually at stake if something goes wrong.
 
@@ -67,7 +67,7 @@ When comparing hull policies, look at:
 - **Replacement value vs. actual cash value**: in the event of a claim, does the policy pay out the original purchase price or only the boat's current market value? This can make a significant difference for older boats.
 - **Deductible**: a higher deductible usually lowers the premium, but increases your own exposure when a claim happens.
 - **Included equipment**: are outboard motors, navigation electronics, sails, or other accessories covered, or do they need to be added separately?
-- **Storage and usage periods**: some contracts distinguish between the boating season and winter storage, see also our article on [winterizing a boat](/en/blog/winterizing-a-boat-checklist-for-winter-storage/).
+- **Storage and usage periods**: some contracts distinguish between the boating season and winter storage, see also the article on [winterizing a boat](/en/blog/winterizing-a-boat-checklist-for-winter-storage/).
 
 Whether hull insurance is worth it depends heavily on the boat's value and your own risk tolerance. For a small, older boat with modest value, many owners deliberately skip hull cover and stick to liability insurance only.
 
@@ -87,7 +87,7 @@ If you don't own a boat but charter one, or use a [licence-free boat under 15 hp
 
 ## Motorboat or sailboat – do requirements differ?
 
-In principle, liability and hull insurance work the same way for [motorboats and sailboats](/en/blog/motorboat-or-sailboat-which-sbf/), but the details of the policies differ. For sailboats, the mast, rigging, and sails matter, and should be explicitly included in hull cover, since they can be expensive to replace after a claim, for example following a gust or a rigging failure. For motorboats, the outboard or inboard engine is usually the focus, valued differently depending on power and age. If you're still unsure which boat type and engine power fits your plans, our article on choosing between owning and chartering a boat has more background.
+In principle, liability and hull insurance work the same way for [motorboats and sailboats](/en/blog/motorboat-or-sailboat-which-sbf/), but the details of the policies differ. For sailboats, the mast, rigging, and sails matter, and should be explicitly included in hull cover, since they can be expensive to replace after a claim, for example following a gust or a rigging failure. For motorboats, the outboard or inboard engine is usually the focus, valued differently depending on power and age. If you're still unsure which boat type and engine power fits your plans, the article on choosing between owning and chartering a boat has more background.
 
 How you use the boat matters too: a boat that only ever operates on calm inland waters may be assessed differently by insurers than one that regularly heads out to sea. If you're still deciding between [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/), it's worth factoring in this later use case, since it also affects the insurance question down the line.
 

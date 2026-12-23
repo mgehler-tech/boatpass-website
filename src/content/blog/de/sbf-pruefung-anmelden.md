@@ -81,9 +81,9 @@ Welche Dokumente genau verlangt werden, hängt vom Verband und Prüfungsort ab. 
 
 Die Prüfung kannst du oft schon kurz **vor** Erreichen des Mindestalters ablegen – ausgehändigt wird der Führerschein dann zum Geburtstag.
 
-Wann Kinder und Jugendliche überhaupt selbst ans Steuer dürfen – und ab wann sie ohne Aufsicht fahren –, erklärt unser Beitrag zum [Mindestalter für Kinder und Jugendliche am Steuer](/blog/kinder-jugendliche-boot-fahren-mindestalter/).
+Wann Kinder und Jugendliche überhaupt selbst ans Steuer dürfen – und ab wann sie ohne Aufsicht fahren –, erklärt der Beitrag zum [Mindestalter für Kinder und Jugendliche am Steuer](/blog/kinder-jugendliche-boot-fahren-mindestalter/).
 
-Welche Unterlagen und formalen Voraussetzungen du für die Anmeldung sonst noch brauchst, fasst unser Überblick zu den [Voraussetzungen für den Sportbootführerschein](/blog/sportbootfuehrerschein-voraussetzungen/) zusammen.
+Welche Unterlagen und formalen Voraussetzungen du für die Anmeldung sonst noch brauchst, fasst der Überblick zu den [Voraussetzungen für den Sportbootführerschein](/blog/sportbootfuehrerschein-voraussetzungen/) zusammen.
 
 ## Theorie und Praxis: ein oder zwei Termine?
 
@@ -102,7 +102,7 @@ Die **Prüfungsgebühren** der Verbände sind bundesweit weitgehend einheitlich 
 - Gebühr für die Ausstellung des Führerscheins
 - Kosten für das ärztliche Zeugnis und Passbild
 
-Wenn du SBF Binnen und See kombinierst, sparst du, weil sich Teile der Prüfung und Gebühren überschneiden. Eine genaue Aufschlüsselung findest du in unserem Artikel zu den SBF-Kosten.
+Wenn du SBF Binnen und See kombinierst, sparst du, weil sich Teile der Prüfung und Gebühren überschneiden. Eine genaue Aufschlüsselung findest du im Artikel zu den SBF-Kosten.
 
 ## So gehst du vor – die Checkliste
 

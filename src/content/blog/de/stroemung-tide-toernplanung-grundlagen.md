@@ -55,7 +55,7 @@ Für die Törnplanung bedeutet das: Ein Kurs, der bei Stromstille problemlos zu 
 
 Die wichtigsten Hilfsmittel für die Planung sind der **Tidenkalender** (Gezeitentafel) für das jeweilige Revier und, wo verfügbar, ein **Stromatlas**. Der Tidenkalender liefert die Zeiten und Höhen von Hoch- und Niedrigwasser für einen Bezugsort, aus denen sich mit Korrekturwerten die Verhältnisse an anderen Stellen im Revier ableiten lassen. Ein Stromatlas zeigt darüber hinaus, wie sich Stromrichtung und -stärke über den Verlauf einer Tide in einem bestimmten Gebiet verändern, oft in stündlichen Stufen bezogen auf den Zeitpunkt von Hoch- oder Niedrigwasser an einem Bezugshafen.
 
-Wie sich der Wasserstand zwischen Hoch- und Niedrigwasser abschätzen lässt, erklärt unser Artikel zur [Zwölftelregel](/blog/gezeiten-zwoelftelregel/) im Detail. Für die Törnplanung selbst kommt neben dem Wasserstand noch die Stromrichtung als zweite wichtige Größe hinzu, denn beide hängen zwar zusammen, verlaufen aber nicht zeitgleich: Der Stromwechsel (Kentern des Stroms) fällt in vielen Revieren nicht exakt mit Hoch- oder Niedrigwasser zusammen, sondern kann davon zeitlich abweichen.
+Wie sich der Wasserstand zwischen Hoch- und Niedrigwasser abschätzen lässt, erklärt der Artikel zur [Zwölftelregel](/blog/gezeiten-zwoelftelregel/) im Detail. Für die Törnplanung selbst kommt neben dem Wasserstand noch die Stromrichtung als zweite wichtige Größe hinzu, denn beide hängen zwar zusammen, verlaufen aber nicht zeitgleich: Der Stromwechsel (Kentern des Stroms) fällt in vielen Revieren nicht exakt mit Hoch- oder Niedrigwasser zusammen, sondern kann davon zeitlich abweichen.
 
 ## Die Fahrt mit dem Strom timen
 

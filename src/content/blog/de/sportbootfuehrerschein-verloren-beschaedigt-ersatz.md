@@ -68,7 +68,7 @@ Damit dein Antrag zügig bearbeitet werden kann, solltest du Folgendes bereithal
 - **Bei Diebstahl:** eine Kopie der polizeilichen Anzeige.
 - **Bei Beschädigung:** nach Möglichkeit den beschädigten Führerschein selbst, da dieser zurückzugeben ist.
 
-Wenn du dir beim genauen Prüfungsdatum unsicher bist, hilft oft ein Blick in alte Unterlagen wie die damalige Anmeldebestätigung. Wie die ursprüngliche Anmeldung zur Prüfung überhaupt abläuft und welche Unterlagen dafür nötig sind, beschreibt unser Artikel zu den [Voraussetzungen für den Sportbootführerschein](/blog/sportbootfuehrerschein-voraussetzungen/) im Detail.
+Wenn du dir beim genauen Prüfungsdatum unsicher bist, hilft oft ein Blick in alte Unterlagen wie die damalige Anmeldebestätigung. Wie die ursprüngliche Anmeldung zur Prüfung überhaupt abläuft und welche Unterlagen dafür nötig sind, beschreibt der Artikel zu den [Voraussetzungen für den Sportbootführerschein](/blog/sportbootfuehrerschein-voraussetzungen/) im Detail.
 
 ## So läuft die Beantragung Schritt für Schritt ab
 

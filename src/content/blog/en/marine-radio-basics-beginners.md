@@ -30,7 +30,7 @@ It is worth knowing that VHF works **line of sight**, meaning roughly as far as 
 
 ## Marine Radio and Inland Radio: Two Separate Worlds
 
-Before we get to channels, a fundamental distinction: **marine (sea) radio** and **inland waterway radio** are two separate radio services with their own rules, channels, and certificates. For marine radio you usually need the [SRC](/en/src/), for inland radio the [UBI](/en/ubi/). Both are independent qualifications, separate from the Sportbootführerschein (the German recreational boating licence). Which certificate suits your area is covered in detail in our article [UBI or SRC](/en/blog/ubi-vs-src-radio-license/).
+Before we get to channels, a fundamental distinction: **marine (sea) radio** and **inland waterway radio** are two separate radio services with their own rules, channels, and certificates. For marine radio you usually need the [SRC](/en/src/), for inland radio the [UBI](/en/ubi/). Both are independent qualifications, separate from the Sportbootführerschein (the German recreational boating licence). Which certificate suits your area is covered in detail in the article [UBI or SRC](/en/blog/ubi-vs-src-radio-license/).
 
 This post focuses on the basics of **marine VHF**, because that is where DSC and the internationally standardized distress procedures matter most. Much of it will also help you make sense of inland radio.
 
@@ -59,7 +59,7 @@ In voice radio there are three fixed signal words that clearly mark the **urgenc
 - **PAN PAN** – the **urgency message**. It concerns the safety of a vessel or person without immediate danger to life, for example loss of manoeuvrability without acute danger.
 - **SECURITE** (pronounced "say-cure-e-tay") – the **safety message**. It announces important navigation or weather warnings, such as gale warnings or notices of hazards.
 
-This ranking ensures that everyone listening immediately knows how serious a message is. A MAYDAY always has **absolute priority** over any other radio traffic. For how to attract attention beyond the radio in an emergency, see our article on [distress signals at sea](/en/blog/distress-signals-at-sea/). What a complete radio exchange sounds like is shown in our [example dialogues for marine radio calls and replies](/en/blog/marine-radio-in-practice-example-dialogues/).
+This ranking ensures that everyone listening immediately knows how serious a message is. A MAYDAY always has **absolute priority** over any other radio traffic. For how to attract attention beyond the radio in an emergency, see the article on [distress signals at sea](/en/blog/distress-signals-at-sea/). What a complete radio exchange sounds like is shown in the [example dialogues for marine radio calls and replies](/en/blog/marine-radio-in-practice-example-dialogues/).
 
 ## How a Simple Call Works
 

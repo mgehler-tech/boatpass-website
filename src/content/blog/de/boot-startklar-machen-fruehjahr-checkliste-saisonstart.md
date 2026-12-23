@@ -53,7 +53,7 @@ Nach Monaten im Winterlager wollen die meisten Bootsbesitzer am liebsten sofort 
 
 ## Warum ein systematischer Frühjahrscheck sich lohnt
 
-Ein Boot, das monatelang stillstand, verändert sich in dieser Zeit, auch wenn es sorgfältig eingewintert wurde. Dichtungen können spröde werden, Feuchtigkeit kann sich unbemerkt in Hohlräumen sammeln und Kleintiere suchen im Winter gerne Unterschlupf in Polstern oder Leitungen. Ein strukturierter Check vor dem ersten Ablegen deckt solche Probleme auf, während du noch an Land bist und in Ruhe nachbessern kannst, statt sie erst auf dem Wasser zu bemerken. Wer im Herbst bereits sorgfältig nach unserer Checkliste zum [Einwintern](/blog/boot-einwintern-checkliste-winterlager/) vorgegangen ist, hat im Frühjahr in der Regel weniger zu tun, sollte aber trotzdem jeden Punkt einmal durchgehen.
+Ein Boot, das monatelang stillstand, verändert sich in dieser Zeit, auch wenn es sorgfältig eingewintert wurde. Dichtungen können spröde werden, Feuchtigkeit kann sich unbemerkt in Hohlräumen sammeln und Kleintiere suchen im Winter gerne Unterschlupf in Polstern oder Leitungen. Ein strukturierter Check vor dem ersten Ablegen deckt solche Probleme auf, während du noch an Land bist und in Ruhe nachbessern kannst, statt sie erst auf dem Wasser zu bemerken. Wer im Herbst bereits sorgfältig nach der Checkliste zum [Einwintern](/blog/boot-einwintern-checkliste-winterlager/) vorgegangen ist, hat im Frühjahr in der Regel weniger zu tun, sollte aber trotzdem jeden Punkt einmal durchgehen.
 
 ## Rumpf und Unterwasserschiff kontrollieren
 
@@ -62,7 +62,7 @@ Bevor das Boot wieder ins Wasser kommt, lohnt sich ein gründlicher Blick auf de
 - **Rumpf auf Risse, Blasen oder Beschädigungen prüfen.** Osmoseblasen, Risse im Gelcoat oder Beschädigungen am Unterwasserschiff sollten vor dem Zuwasserlassen erkannt und, falls nötig, fachgerecht ausgebessert werden.
 - **Antifouling kontrollieren und bei Bedarf auffrischen.** Ob eine Auffrischung oder ein kompletter Neuanstrich nötig ist, hängt vom Zustand der Beschichtung und der Standzeit seit dem letzten Anstrich ab. Im Zweifel gibt eine Fachwerkstatt oder der Hersteller des Antifoulings Auskunft.
 - **Seeventile, Durchlässe und Schläuche prüfen.** Alle Öffnungen unterhalb der Wasserlinie sowie die zugehörigen Schläuche und Schellen sollten auf Risse, Versprödung und festen Sitz kontrolliert werden, bevor das Boot ins Wasser kommt.
-- **Opferanoden am Rumpf kontrollieren.** Wie schon beim Außenborder gilt: Eine stark abgetragene Anode schützt nicht mehr zuverlässig vor Korrosion und sollte rechtzeitig ersetzt werden. Details dazu findest du auch in unserem Artikel zur [Außenborder-Basiswartung](/blog/aussenborder-basiswartung/).
+- **Opferanoden am Rumpf kontrollieren.** Wie schon beim Außenborder gilt: Eine stark abgetragene Anode schützt nicht mehr zuverlässig vor Korrosion und sollte rechtzeitig ersetzt werden. Details dazu findest du auch im Artikel zur [Außenborder-Basiswartung](/blog/aussenborder-basiswartung/).
 - **Propeller und Ruderanlage kontrollieren.** Ein Blick auf Propellerblätter, Wellenanlage und Ruder deckt Schäden auf, die während der Standzeit oder beim Transport entstanden sein könnten.
 
 ## Motor startklar machen
@@ -100,9 +100,9 @@ Nicht nur Motor und Rumpf, auch das Innenleben des Boots verdient nach der Winte
 
 Bevor es aufs Wasser geht, gehört die gesamte Sicherheitsausrüstung auf den Prüfstand:
 
-- **Rettungswesten kontrollieren.** Prüfe Zustand, Verschlüsse und bei aufblasbaren Westen die Auslösemechanismen sowie gegebenenfalls die CO2-Patrone. Mehr zu den unterschiedlichen Auftriebsklassen und der passenden Weste liest du in unserem Artikel zur [Rettungsweste](/blog/rettungsweste-auftriebsklassen/).
-- **Signalmittel auf Ablaufdatum prüfen.** Pyrotechnische Signalmittel haben ein Verfallsdatum und müssen rechtzeitig durch aktuelle ersetzt werden. Details dazu findest du in unserem Artikel zum [Fachkundenachweis für Pyrotechnik](/blog/fkn-pyrotechnik-seenotsignalmittel/).
-- **Erste-Hilfe-Ausrüstung kontrollieren.** Prüfe die Vollständigkeit und das Ablaufdatum von Verbandsmaterial und Medikamenten an Bord. Was an Bord grundsätzlich vorhanden sein sollte, beschreibt unser Artikel zur [Ersten Hilfe an Bord](/blog/erste-hilfe-an-bord/).
+- **Rettungswesten kontrollieren.** Prüfe Zustand, Verschlüsse und bei aufblasbaren Westen die Auslösemechanismen sowie gegebenenfalls die CO2-Patrone. Mehr zu den unterschiedlichen Auftriebsklassen und der passenden Weste liest du im Artikel zur [Rettungsweste](/blog/rettungsweste-auftriebsklassen/).
+- **Signalmittel auf Ablaufdatum prüfen.** Pyrotechnische Signalmittel haben ein Verfallsdatum und müssen rechtzeitig durch aktuelle ersetzt werden. Details dazu findest du im Artikel zum [Fachkundenachweis für Pyrotechnik](/blog/fkn-pyrotechnik-seenotsignalmittel/).
+- **Erste-Hilfe-Ausrüstung kontrollieren.** Prüfe die Vollständigkeit und das Ablaufdatum von Verbandsmaterial und Medikamenten an Bord. Was an Bord grundsätzlich vorhanden sein sollte, beschreibt der Artikel zur [Ersten Hilfe an Bord](/blog/erste-hilfe-an-bord/).
 - **Feuerlöscher, falls vorhanden, prüfen lassen.** Achte auf ein gültiges Prüfsiegel und den korrekten Fülldruck.
 - **Handlampe, Signalpfeife und weiteres Zubehör testen.** Auch kleine, oft übersehene Ausrüstungsgegenstände sollten funktionsfähig sein, bevor sie im Ernstfall gebraucht werden.
 
@@ -120,7 +120,7 @@ Moderne Boote sind zunehmend auf funktionierende Elektronik angewiesen, die nach
 Neben der Technik gehört auch die Verwaltung zum Saisonstart:
 
 - **Bootspapiere und Kennzeichen kontrollieren.** Prüfe, ob alle erforderlichen Dokumente an Bord und noch gültig sind. Welche Boote überhaupt ein Kennzeichen brauchen, steht im Beitrag [Bootskennzeichen und Registrierungspflicht](/blog/bootskennzeichen-registrierungspflicht-sportboot/).
-- **Versicherung überprüfen.** Ein Blick auf den bestehenden Versicherungsschutz lohnt sich besonders, wenn sich am Boot oder an der Nutzung etwas verändert hat. Was dabei generell zu beachten ist, beschreibt unser Artikel zur [Bootsversicherung](/blog/bootsversicherung-sportboote-sinnvoll/).
+- **Versicherung überprüfen.** Ein Blick auf den bestehenden Versicherungsschutz lohnt sich besonders, wenn sich am Boot oder an der Nutzung etwas verändert hat. Was dabei generell zu beachten ist, beschreibt der Artikel zur [Bootsversicherung](/blog/bootsversicherung-sportboote-sinnvoll/).
 - **Liegeplatz und Slip-Termin rechtzeitig klären.** Sprich frühzeitig mit deiner Marina oder deinem Verein ab, wann dein Platz wieder verfügbar ist und wann das Boot zu Wasser gelassen werden kann.
 
 ## Die erste Ausfahrt der Saison
@@ -130,7 +130,7 @@ Auch wenn alle Punkte der Checkliste abgehakt sind, sollte die erste Fahrt der S
 - **Ruhiges, vertrautes Revier wählen.** Eine kurze Probefahrt in bekanntem Gewässer ist besser geeignet als gleich eine anspruchsvolle Tour bei unsicheren Bedingungen.
 - **Motor unter Last testen.** Erst im Betrieb zeigt sich zuverlässig, ob Motor, Kühlung und Antrieb einwandfrei zusammenspielen.
 - **Alle Systeme unter realen Bedingungen prüfen.** Lenkung, Trimmung, Navigation und Sicherheitsausrüstung sollten während der Probefahrt einmal bewusst getestet werden, nicht erst, wenn sie tatsächlich gebraucht werden.
-- **Wetterbericht vorab prüfen.** Für die erste Ausfahrt der Saison eignet sich ruhiges, überschaubares Wetter besonders gut. Wie du dich dabei gezielt informierst, beschreibt unser Artikel zum [Seewetterbericht](/blog/seewetterbericht-wetterwarnungen-wetterdienste-skipper/).
+- **Wetterbericht vorab prüfen.** Für die erste Ausfahrt der Saison eignet sich ruhiges, überschaubares Wetter besonders gut. Wie du dich dabei gezielt informierst, beschreibt der Artikel zum [Seewetterbericht](/blog/seewetterbericht-wetterwarnungen-wetterdienste-skipper/).
 
 ## Häufige Fehler beim Saisonstart
 
@@ -144,7 +144,7 @@ Einige Fehler tauchen beim Frühjahrscheck immer wieder auf:
 
 ## Frühjahrscheck und die SBF-Vorbereitung
 
-Der technische Check des eigenen Boots ist kein Prüfungsstoff der theoretischen Sportbootführerschein-Prüfung, gehört für die meisten Eigner aber ebenso zum Bootsalltag wie das [Einwintern im Herbst](/blog/boot-einwintern-checkliste-winterlager/) oder das [Trailern und Slippen](/blog/boot-trailern-slippen/). Wer sich für ein eigenes Boot entscheidet, sollte die laufenden Kosten für Wartung, Liegeplatz und Ausrüstung von Anfang an realistisch einplanen, einen Überblick dazu findest du auf unserer Seite zu den [Kosten des Sportbootführerscheins](/sbf-kosten/).
+Der technische Check des eigenen Boots ist kein Prüfungsstoff der theoretischen Sportbootführerschein-Prüfung, gehört für die meisten Eigner aber ebenso zum Bootsalltag wie das [Einwintern im Herbst](/blog/boot-einwintern-checkliste-winterlager/) oder das [Trailern und Slippen](/blog/boot-trailern-slippen/). Wer sich für ein eigenes Boot entscheidet, sollte die laufenden Kosten für Wartung, Liegeplatz und Ausrüstung von Anfang an realistisch einplanen, einen Überblick dazu findest du auf der Seite zu den [Kosten des Sportbootführerscheins](/sbf-kosten/).
 
 Für die theoretische Prüfung bleibt das gezielte Lernen der amtlichen Fragen weiterhin der wichtigste Baustein. Mit der [BoatPass-App](/sbf-binnen-pruefungsfragen/) kannst du die Original-Prüfungsfragen zum [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/) üben und im Prüfungsmodus testen, wie sicher du schon bist, bevor du dich in Ruhe um die technische Vorbereitung deines Boots kümmerst.
 

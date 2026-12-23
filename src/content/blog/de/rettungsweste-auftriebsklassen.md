@@ -144,7 +144,7 @@ Rettungsmittel kommen im amtlichen Katalog für den [SBF See](/sbf-see/) und den
 
 Für die Praxis an Bord bleibt die Merkregel: Auf See ist die **150N-Klasse** nach EN ISO 12402 der übliche Standard, Schwimmhilfen (50N) sind dort kein Ersatz. Die Rettungsweste ist dabei nur ein Teil der Ausrüstung an Bord – welche weitere [Sicherheitsausrüstung fürs Sportboot](/blog/sicherheitsausruestung-sportboot-rettungsinsel-rettungsmittel/) von der Rettungsinsel bis zu den Signalmitteln sinnvoll ist, zeigt der eigene Beitrag dazu. Passende Fragen mit Antworten und Erklärungen übst du mit den [SBF-See-Prüfungsfragen zu Seemannschaft und Sicherheit](/sbf-see-pruefungsfragen/seemannschaft-sicherheit-notsignale/) und den [Sicherheitsfragen für den SBF Binnen](/sbf-binnen-pruefungsfragen/wetter-umwelt-sicherheit/).
 
-Mehr zu den typischen Fallstricken in der Prüfung findest du in unserem Artikel zu den [häufigsten Fehlern in der SBF-Prüfung](/blog/haeufigste-fehler-sbf/).
+Mehr zu den typischen Fallstricken in der Prüfung findest du im Artikel zu den [häufigsten Fehlern in der SBF-Prüfung](/blog/haeufigste-fehler-sbf/).
 
 ## Fazit
 

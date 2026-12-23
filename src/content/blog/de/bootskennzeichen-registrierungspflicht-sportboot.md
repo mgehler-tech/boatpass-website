@@ -45,7 +45,7 @@ Nach den Angaben der Behörden gilt die Pflicht grundsätzlich für Wasserfahrze
 - **reine Segelboote bis 5,50 Meter Länge**
 - **Motorboote** mit einer Antriebsleistung von höchstens etwa 2,21 kW (3 PS)
 
-Wichtig: Ein Segelboot ohne Motor ist nicht automatisch ausgenommen. Größere Segelboote, etwa ein Kielboot mit acht Metern Länge, sind nach unserem Kenntnisstand kennzeichnungspflichtig. Fahrgastschiffe und Fähren zählen nicht zu den Kleinfahrzeugen im Sinne der Verordnung.
+Wichtig: Ein Segelboot ohne Motor ist nicht automatisch ausgenommen. Größere Segelboote, etwa ein Kielboot mit acht Metern Länge, sind nach meinem Kenntnisstand kennzeichnungspflichtig. Fahrgastschiffe und Fähren zählen nicht zu den Kleinfahrzeugen im Sinne der Verordnung.
 
 Ob dein Boot unter eine Ausnahme fällt, solltest du nicht schätzen. Besonders bei **Segelbooten**, **Schlauchbooten** und **Booten mit kleinem Motor** lohnt ein Blick in die aktuelle Fassung der Verordnung, denn Längen- und Leistungsgrenzen entscheiden. Einige Länder haben die Kennzeichnungspflicht außerdem auf **Landeswasserstraßen** ausgeweitet, zum Beispiel für bestimmte Gewässer in Brandenburg. Wer in mehreren Revieren unterwegs ist, sollte das vorab klären.
 
@@ -66,7 +66,7 @@ Das Kennzeichen besteht aus einer Buchstaben-Zahlen-Kombination und muss **gut l
 
 ## Seeschifffahrtsstraßen: andere Vorgaben
 
-Die Kleinfahrzeug-Kennzeichnungsverordnung betrifft **Binnenschifffahrtsstraßen**. Auf **Seeschifffahrtsstraßen** (zum Beispiel Küstengewässer und Mündungsbereiche von Nord- und Ostsee) gelten andere Vorgaben, die nicht nach derselben Logik funktionieren. Nach Angaben des Wasserstraßen- und Schifffahrtsamts Elbe-Nordsee benötigen dort vor allem Wassermotorräder ein amtliches Kennzeichen. Weil wir die Rechtslage hier nicht abschließend im Wortlaut geprüft haben, gilt: Kläre sie für **dein konkretes Fahrgebiet** vor der Fahrt direkt beim zuständigen Wasserstraßen- und Schifffahrtsamt. Das gilt besonders, wenn du zwischen Binnen- und Seegebieten wechselst, zum Beispiel auf der Elbe oder im Übergang zur Ostsee. Welcher Schein wo gilt, erklärt der Artikel [SBF-Gültigkeit: Welcher Schein wo?](/blog/sbf-gueltigkeit-welcher-schein-wo/).
+Die Kleinfahrzeug-Kennzeichnungsverordnung betrifft **Binnenschifffahrtsstraßen**. Auf **Seeschifffahrtsstraßen** (zum Beispiel Küstengewässer und Mündungsbereiche von Nord- und Ostsee) gelten andere Vorgaben, die nicht nach derselben Logik funktionieren. Nach Angaben des Wasserstraßen- und Schifffahrtsamts Elbe-Nordsee benötigen dort vor allem Wassermotorräder ein amtliches Kennzeichen. Weil ich die Rechtslage hier nicht abschließend im Wortlaut geprüft habe, gilt: Kläre sie für **dein konkretes Fahrgebiet** vor der Fahrt direkt beim zuständigen Wasserstraßen- und Schifffahrtsamt. Das gilt besonders, wenn du zwischen Binnen- und Seegebieten wechselst, zum Beispiel auf der Elbe oder im Übergang zur Ostsee. Welcher Schein wo gilt, erklärt der Artikel [SBF-Gültigkeit: Welcher Schein wo?](/blog/sbf-gueltigkeit-welcher-schein-wo/).
 
 ## Bootsname und Heimathafen
 
@@ -74,7 +74,7 @@ Unabhängig von einem Kennzeichen ist es üblich und empfehlenswert, **Bootsname
 
 ## Das Flaggenzertifikat des BSH
 
-Wer mit seinem Sportboot die **Bundesflagge** führen will, kann beim **Bundesamt für Seeschifffahrt und Hydrographie (BSH)** ein **Flaggenzertifikat** beantragen. Es dient als Nachweis des Rechts zur Führung der Bundesflagge und wird für Sportboote bis 15 Meter Rumpflänge ausgestellt. Es ist gebührenpflichtig, zeitlich befristet und verlängerbar. Es setzt nach unserem Kenntnisstand einen Wohnsitz oder Sitz in Deutschland voraus.
+Wer mit seinem Sportboot die **Bundesflagge** führen will, kann beim **Bundesamt für Seeschifffahrt und Hydrographie (BSH)** ein **Flaggenzertifikat** beantragen. Es dient als Nachweis des Rechts zur Führung der Bundesflagge und wird für Sportboote bis 15 Meter Rumpflänge ausgestellt. Es ist gebührenpflichtig, zeitlich befristet und verlängerbar. Es setzt nach meinem Kenntnisstand einen Wohnsitz oder Sitz in Deutschland voraus.
 
 Ob du es brauchst, hängt von Fahrgebiet und Zielland ab. Im Ausland fragen Hafenbehörden manchmal nach Papieren zum Boot, und das Zertifikat kann Diskussionen abkürzen. Erkundige dich vor einem Auslandstörn beim BSH oder beim Zielland. Mehr zum Thema Ausland findest du im Artikel [SBF im Ausland gültig?](/blog/sbf-im-ausland-gueltig/).
 

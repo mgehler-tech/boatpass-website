@@ -103,7 +103,7 @@ A shortened example, as it might sound in a drill:
 
 > "MAYDAY, MAYDAY, MAYDAY. This is Blue Gull, Blue Gull, Blue Gull, MMSI (nine digits). MAYDAY Blue Gull, MMSI. Position: 2 nautical miles north of the lighthouse. Taking on water, sinking. Require immediate assistance. Four persons on board. Over."
 
-A distress call is not about elegance but about **completeness and calm**. The key points are where you are, what has happened and how many people are affected. Afterwards you **stay at the radio** and wait for the answer. If your call is not acknowledged, you repeat it. Which other signals make sense in an emergency is explained in our article [Distress signals at sea](/en/blog/distress-signals-at-sea/).
+A distress call is not about elegance but about **completeness and calm**. The key points are where you are, what has happened and how many people are affected. Afterwards you **stay at the radio** and wait for the answer. If your call is not acknowledged, you repeat it. Which other signals make sense in an emergency is explained in the article [Distress signals at sea](/en/blog/distress-signals-at-sea/).
 
 ## Typical mistakes in radio practice
 
@@ -120,7 +120,7 @@ Many mistakes keep coming back among beginners:
 
 You learn radio procedure best through **repeating it out loud**. Play the dialogues with a study partner, ideally back to back so that you can only hear each other. Write a small distress card with the order of the building blocks and learn it until you can recite it without notes. Also practice **spelling** your boat's name. The moment you have to read something out under time pressure throws many candidates, even though they know the material.
 
-Which radio exam fits your waters is shown on the pages for [SRC](/en/src/) and [UBI](/en/ubi/) and in our comparison [UBI vs. SRC](/en/blog/ubi-vs-src-radio-license/). The basics of channels, DSC and urgency levels are in our article [Marine radio basics for beginners](/en/blog/marine-radio-basics-beginners/).
+Which radio exam fits your waters is shown on the pages for [SRC](/en/src/) and [UBI](/en/ubi/) and in the comparison [UBI vs. SRC](/en/blog/ubi-vs-src-radio-license/). The basics of channels, DSC and urgency levels are in the article [Marine radio basics for beginners](/en/blog/marine-radio-basics-beginners/).
 
 ## Conclusion
 

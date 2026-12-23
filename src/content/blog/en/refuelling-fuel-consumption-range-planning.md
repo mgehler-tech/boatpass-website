@@ -97,7 +97,7 @@ Widely used among skippers is the **rule of thirds**: one third of the fuel for 
 - **a closed or empty fuel dock** at your planned destination,
 - **assisting others** or an unforeseen manoeuvre.
 
-At sea and in tidal waters in particular, the current can change your speed over ground considerably. Our article on [using currents and tides for trip planning](/en/blog/using-currents-and-tides-for-trip-planning/) explains how to factor them in.
+At sea and in tidal waters in particular, the current can change your speed over ground considerably. The article on [using currents and tides for trip planning](/en/blog/using-currents-and-tides-for-trip-planning/) explains how to factor them in.
 
 ### Setting a turnaround point
 
@@ -144,7 +144,7 @@ Small boats with an outboard often use a portable tank. Here the following also 
 
 - **Fill the portable tank ashore where possible**, not in the boat. That way any spilled fuel does not end up in the bilge or the water.
 - **Mind the vent screw:** it must be open while underway, otherwise a vacuum forms in the tank and the engine stops. That is exactly what [official question 57](/en/sbf-basic-questions/#question-57) asks about: if an outboard with a full tank stops, a closed vent screw or a blocked fuel line may be the cause.
-- **Two-strokes running on mix:** the engine manufacturer specifies the petrol-to-oil ratio. You will find more on care in our article on [outboard motor basic maintenance](/en/blog/outboard-motor-basic-maintenance/).
+- **Two-strokes running on mix:** the engine manufacturer specifies the petrol-to-oil ratio. You will find more on care in the article on [outboard motor basic maintenance](/en/blog/outboard-motor-basic-maintenance/).
 
 ## If something does go wrong
 
@@ -155,7 +155,7 @@ Despite every precaution, fuel can end up in the bilge or the water. For the bil
 - **Report pollution:** if fuel gets into the water, inform the harbour master or the relevant authorities, such as the water police.
 - **Dispose of the material ashore:** soaked pads and rags do not belong in household waste but at a suitable collection point, for example in the marina.
 
-Our article on [environmental protection when boating](/en/blog/environmental-protection-boating-water-conservation/) explains why even small amounts of fuel in the water are a problem.
+The article on [environmental protection when boating](/en/blog/environmental-protection-boating-water-conservation/) explains why even small amounts of fuel in the water are a problem.
 
 ## Fuel quality and storage
 

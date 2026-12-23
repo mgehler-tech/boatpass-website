@@ -59,11 +59,11 @@ The earlier you notice a building storm, the more time you have to react. Typica
 
 - **Towering clouds (cumulonimbus):** These tall clouds, often with an anvil-shaped top, are the clearest visual sign of a developing thunderstorm.
 - **A sky that darkens quickly**, especially when the cloud wall is approaching from a specific direction.
-- **A falling barometer:** A rapid drop in pressure points to deteriorating weather. The basics are covered in our article on [weather basics for the SBF See](/en/blog/weather-beaufort-scale/).
+- **A falling barometer:** A rapid drop in pressure points to deteriorating weather. The basics are covered in the article on [weather basics for the SBF See](/en/blog/weather-beaufort-scale/).
 - **Freshening, gusty, or suddenly shifting wind** shortly before the storm hits.
 - **Distant rumbles of thunder**, even before you can see any lightning.
 
-Alongside your own observations, keep an eye on official weather warnings before and during your trip. Our article on [marine weather reports and warnings](/en/blog/marine-weather-report-warnings-weather-services-for-skippers/) explains which official sources to use and how to read warning levels correctly. Questions on air pressure, the Beaufort scale and gale warnings, with answers, are in the [SBF Coastal weather exam questions](/en/sbf-coastal-exam-questions/weather/).
+Alongside your own observations, keep an eye on official weather warnings before and during your trip. The article on [marine weather reports and warnings](/en/blog/marine-weather-report-warnings-weather-services-for-skippers/) explains which official sources to use and how to read warning levels correctly. Questions on air pressure, the Beaufort scale and gale warnings, with answers, are in the [SBF Coastal weather exam questions](/en/sbf-coastal-exam-questions/weather/).
 
 ## The 30-30 Rule: Estimating Distance to a Storm
 
@@ -91,7 +91,7 @@ If a storm can no longer be avoided, staying calm and sensible on board matters 
 - **Don't go into the water.** Swimming during a thunderstorm is one of the most dangerous things you can do, since water conducts the current from a strike across a wide area.
 - **Avoid touching two conductive parts at once**, for example the rail with one hand and a metal fitting in the cockpit with the other.
 - **Keep portable electronics such as a phone or handheld radio ready** in case you need to call for help, but don't hold them exposed in your hand during nearby strikes.
-- **Stay calm and reduce speed** if heavy gusts and rain limit visibility. Our article on [behaviour in restricted visibility](/en/blog/how-to-behave-in-restricted-visibility-fog/) explains how to handle poor visibility more generally.
+- **Stay calm and reduce speed** if heavy gusts and rain limit visibility. The article on [behaviour in restricted visibility](/en/blog/how-to-behave-in-restricted-visibility-fog/) explains how to handle poor visibility more generally.
 
 ## When Thunderstorms Occur Most Often
 

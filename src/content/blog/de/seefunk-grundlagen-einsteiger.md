@@ -30,7 +30,7 @@ Wichtig zu wissen: UKW funkt **quasi-optisch**, also ungefähr so weit, wie die 
 
 ## Seefunk und Binnenfunk: zwei getrennte Welten
 
-Bevor es um Kanäle geht, ein grundlegender Unterschied: **Seefunk** und **Binnenfunk** sind zwei eigene Funkdienste mit eigenen Regeln, eigenen Kanälen und eigenen Zeugnissen. Für den Seefunk brauchst du in der Regel das [SRC](/src/), für den Binnenfunk das [UBI](/ubi/). Beide sind eigenständige Qualifikationen, unabhängig vom Sportbootführerschein. Welches Zeugnis zu deinem Revier passt, erklärt unser Artikel [UBI oder SRC](/blog/ubi-vs-src-funkschein/) im Detail.
+Bevor es um Kanäle geht, ein grundlegender Unterschied: **Seefunk** und **Binnenfunk** sind zwei eigene Funkdienste mit eigenen Regeln, eigenen Kanälen und eigenen Zeugnissen. Für den Seefunk brauchst du in der Regel das [SRC](/src/), für den Binnenfunk das [UBI](/ubi/). Beide sind eigenständige Qualifikationen, unabhängig vom Sportbootführerschein. Welches Zeugnis zu deinem Revier passt, erklärt der Artikel [UBI oder SRC](/blog/ubi-vs-src-funkschein/) im Detail.
 
 Dieser Beitrag konzentriert sich auf die Grundlagen des **UKW-Seefunks**, weil dort DSC und die international einheitlichen Notrufverfahren am wichtigsten sind. Vieles davon hilft dir aber auch, den Binnenfunk besser einzuordnen.
 
@@ -59,7 +59,7 @@ Im Sprechfunk gibt es drei feste Signalwörter, die die **Dringlichkeit** einer 
 - **PAN PAN** – die **Dringlichkeitsmeldung**. Sie betrifft die Sicherheit eines Fahrzeugs oder einer Person, ohne dass unmittelbare Lebensgefahr besteht, zum Beispiel bei Manövrierunfähigkeit ohne akute Gefahr.
 - **SECURITE** (gesprochen „sekürité") – die **Sicherheitsmeldung**. Sie kündigt wichtige Navigations- oder Wetterwarnungen an, etwa Sturmwarnungen oder Hinweise auf Hindernisse.
 
-Diese Rangfolge sorgt dafür, dass alle Mithörer sofort wissen, wie ernst eine Meldung ist. Ein MAYDAY hat immer **absoluten Vorrang** vor jedem anderen Funkverkehr. Wie du im Notfall über den Funk hinaus Aufmerksamkeit erregst, liest du ergänzend im Artikel [Notsignale auf See](/blog/notsignale-auf-see/). Wie ein vollständiger Funkspruch klingt, zeigen unsere [Beispieldialoge für Anruf und Antwort im Sprechfunk](/blog/sprechfunk-praxis-beispieldialoge-anruf-antwort/).
+Diese Rangfolge sorgt dafür, dass alle Mithörer sofort wissen, wie ernst eine Meldung ist. Ein MAYDAY hat immer **absoluten Vorrang** vor jedem anderen Funkverkehr. Wie du im Notfall über den Funk hinaus Aufmerksamkeit erregst, liest du ergänzend im Artikel [Notsignale auf See](/blog/notsignale-auf-see/). Wie ein vollständiger Funkspruch klingt, zeigen die [Beispieldialoge für Anruf und Antwort im Sprechfunk](/blog/sprechfunk-praxis-beispieldialoge-anruf-antwort/).
 
 ## So läuft ein einfacher Anruf ab
 

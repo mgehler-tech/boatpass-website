@@ -33,7 +33,7 @@ Germany offers a surprisingly wide range of boating regions, from calm lake dist
 
 ## SBF Inland or SBF Coastal – the basic distinction
 
-Before getting into individual regions, here's the basic rule: the **[SBF Inland](/en/sbf-inland/)** is valid on inland waterways, meaning the rivers, canals and lakes that are federal waterways. The **[SBF Coastal](/en/sbf-coastal/)** is valid on maritime waterways, meaning the coastal waters of the North Sea and Baltic Sea as well as the lower reaches of certain rivers that still count as maritime waterways. For the exact boundary between the two, for example on the Elbe or the Trave, see our article [SBF Validity: Which Licence Is Valid Where?](/en/blog/sbf-validity-which-license-where/). If you're unsure which licence fits your specific plans, our [licences overview](/en/licenses/) can help you narrow it down.
+Before getting into individual regions, here's the basic rule: the **[SBF Inland](/en/sbf-inland/)** is valid on inland waterways, meaning the rivers, canals and lakes that are federal waterways. The **[SBF Coastal](/en/sbf-coastal/)** is valid on maritime waterways, meaning the coastal waters of the North Sea and Baltic Sea as well as the lower reaches of certain rivers that still count as maritime waterways. For the exact boundary between the two, for example on the Elbe or the Trave, see the article [SBF Validity: Which Licence Is Valid Where?](/en/blog/sbf-validity-which-license-where/). If you're unsure which licence fits your specific plans, the [licences overview](/en/licenses/) can help you narrow it down.
 
 ## Popular inland regions
 
@@ -51,17 +51,17 @@ The major rivers Rhine, Mosel and Danube also count as inland waterways, but dif
 
 ### Lake Constance
 
-Lake Constance is a special case among Germany's inland waters: instead of the SBF, the **Lake Constance Boating Licence (Bodenseeschifferpatent, BSP)** applies here, governed by its own international agreement between the bordering states of Germany, Austria and Switzerland. Anyone planning to operate a motorboat on Lake Constance needs to be aware of this. Everything you need to know, including how the BSP relates to the SBF, is covered in our article [Lake Constance Boating Licence: When Do You Need It Instead of the SBF?](/en/blog/lake-constance-boat-license/).
+Lake Constance is a special case among Germany's inland waters: instead of the SBF, the **Lake Constance Boating Licence (Bodenseeschifferpatent, BSP)** applies here, governed by its own international agreement between the bordering states of Germany, Austria and Switzerland. Anyone planning to operate a motorboat on Lake Constance needs to be aware of this. Everything you need to know, including how the BSP relates to the SBF, is covered in the article [Lake Constance Boating Licence: When Do You Need It Instead of the SBF?](/en/blog/lake-constance-boat-license/).
 
 ## The coastal regions: North Sea and Baltic Sea
 
 ### The Baltic Sea
 
-The Baltic, with regions such as the Kiel Fjord, the Flensburg Fjord, the Schlei and the area around Fehmarn, is one of Germany's most popular charter destinations. Its comparatively small tidal range makes it more approachable for beginners than the North Sea, but it still counts as a maritime waterway, so the **SBF Coastal** is required. To get familiar with the buoyage in this region, see our article [Buoyage: North Sea vs. Baltic Sea](/en/blog/buoyage-north-sea-vs-baltic-sea/), which explains the differences in the lateral system between the two.
+The Baltic, with regions such as the Kiel Fjord, the Flensburg Fjord, the Schlei and the area around Fehmarn, is one of Germany's most popular charter destinations. Its comparatively small tidal range makes it more approachable for beginners than the North Sea, but it still counts as a maritime waterway, so the **SBF Coastal** is required. To get familiar with the buoyage in this region, see the article [Buoyage: North Sea vs. Baltic Sea](/en/blog/buoyage-north-sea-vs-baltic-sea/), which explains the differences in the lateral system between the two.
 
 ### The North Sea
 
-The North Sea, in particular the Wadden Sea and the East Frisian Islands, demands more careful planning than the Baltic. The pronounced tidal range means that water depths and channels change noticeably over the course of a day, making careful trip planning essential. The **SBF Coastal** applies here too. For how to estimate the water level between high and low tide, see our article on the [rule of twelfths](/en/blog/tides-rule-of-twelfths/), which is also relevant for the exam.
+The North Sea, in particular the Wadden Sea and the East Frisian Islands, demands more careful planning than the Baltic. The pronounced tidal range means that water depths and channels change noticeably over the course of a day, making careful trip planning essential. The **SBF Coastal** applies here too. For how to estimate the water level between high and low tide, see the article on the [rule of twelfths](/en/blog/tides-rule-of-twelfths/), which is also relevant for the exam.
 
 ### Connecting canals
 
@@ -83,7 +83,7 @@ Beyond the basic distinction between the SBF Inland, the SBF Coastal and the Lak
 
 ## Regions you can access without a licence
 
-Not every region strictly requires a boating licence. Up to 15 hp (11.03 kW) with a combustion engine or 7.5 kW continuous power with an electric motor, you're allowed to operate a boat in Germany without a licence under certain conditions, though there are important exceptions and regional particulars. If you're interested in a smaller, lower-powered boat, or you'd rather gain some experience before taking the exam, you'll find the details in our article [Boating Without a Licence – The 15 HP Rule](/en/blog/boating-without-license-15-hp/).
+Not every region strictly requires a boating licence. Up to 15 hp (11.03 kW) with a combustion engine or 7.5 kW continuous power with an electric motor, you're allowed to operate a boat in Germany without a licence under certain conditions, though there are important exceptions and regional particulars. If you're interested in a smaller, lower-powered boat, or you'd rather gain some experience before taking the exam, you'll find the details in the article [Boating Without a Licence – The 15 HP Rule](/en/blog/boating-without-license-15-hp/).
 
 ## Which region fits you?
 

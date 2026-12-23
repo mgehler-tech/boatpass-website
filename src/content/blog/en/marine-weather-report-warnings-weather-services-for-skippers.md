@@ -41,7 +41,7 @@ short:
     text: "A good addition, but no substitute for official warnings."
 ---
 
-Glancing out the window isn't enough to decide safely whether today is the right time for a trip. Just as important as understanding wind forces and weather signs is knowing **where** to get reliable, up-to-date weather information before and during your trip. This article introduces the key official weather services for recreational skippers: the German national weather service's marine weather report, NAVTEX, VHF marine radio, and apps, and shows how to correctly interpret warnings for your planning. The underlying meteorology, such as the Beaufort scale, is covered in our article on [weather basics for the SBF See](/en/blog/weather-beaufort-scale/); this article focuses on the practical side: finding and using the right sources.
+Glancing out the window isn't enough to decide safely whether today is the right time for a trip. Just as important as understanding wind forces and weather signs is knowing **where** to get reliable, up-to-date weather information before and during your trip. This article introduces the key official weather services for recreational skippers: the German national weather service's marine weather report, NAVTEX, VHF marine radio, and apps, and shows how to correctly interpret warnings for your planning. The underlying meteorology, such as the Beaufort scale, is covered in the article on [weather basics for the SBF See](/en/blog/weather-beaufort-scale/); this article focuses on the practical side: finding and using the right sources.
 
 ## The DWD Marine Weather Report
 
@@ -60,7 +60,7 @@ Warnings in the marine weather report are based on the Beaufort scale. Two thres
 - **Strong-wind warning:** from **Beaufort force 6**.
 - **Gale warning:** from **Beaufort force 8**.
 
-A strong-wind warning doesn't yet mean a gale, but it's already a clear signal to critically reconsider your planned trip, especially on open water or in a boat not well suited to rough conditions. A gale warning is a clear signal to postpone or abandon the trip. Our article on the [Beaufort scale](/en/blog/weather-beaufort-scale/) explains in detail how each Beaufort level actually affects the water surface.
+A strong-wind warning doesn't yet mean a gale, but it's already a clear signal to critically reconsider your planned trip, especially on open water or in a boat not well suited to rough conditions. A gale warning is a clear signal to postpone or abandon the trip. The article on the [Beaufort scale](/en/blog/weather-beaufort-scale/) explains in detail how each Beaufort level actually affects the water surface.
 
 One thing that matters in practice: a warning always applies to a specific **sea area** and a specific **time window**. So don't just read the warning level itself, but also which area and time period it covers, and whether your planned course actually passes through that area.
 
@@ -107,7 +107,7 @@ In practice, a combination of several sources works well:
 3. **Underway:** keep an eye on NAVTEX messages or VHF weather broadcasts, especially on longer passages or in unsettled weather, so you learn about changes early.
 4. **When conditions start to deteriorate:** take your own observations, such as a falling barometer or thickening cloud, seriously and cross-check them against the current warning situation, rather than relying solely on the last forecast you checked.
 
-This routine matters especially when visibility might deteriorate. Our article on [restricted visibility](/en/blog/how-to-behave-in-restricted-visibility-fog/) explains what to do in that case.
+This routine matters especially when visibility might deteriorate. The article on [restricted visibility](/en/blog/how-to-behave-in-restricted-visibility-fog/) explains what to do in that case.
 
 ## Reading a Warning Message Correctly
 

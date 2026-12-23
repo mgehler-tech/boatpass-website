@@ -43,7 +43,7 @@ Die kurze Antwort: Eine gesetzliche Pflicht zur Bootshaftpflichtversicherung gib
 - **Häfen und Marinas**, bevor sie dir einen Liegeplatz geben.
 - **Vereine**, als Bedingung für die Mitgliedschaft oder Bootslagerung.
 - **Vercharterer**, wenn du ein [Boot chartern](/blog/sbf-eigenes-boot-oder-charterboot/) statt kaufen möchtest, hier ist eine Haftpflichtdeckung über den Charter- oder Bootsvertrag ohnehin meist automatisch eingeschlossen oder wird separat verlangt.
-- **Ausländische Behörden und Gewässer**, in einigen Ländern ist der Nachweis einer Haftpflichtversicherung an Bord Pflicht. Details dazu findest du in unserem Artikel zu [SBF im Ausland](/blog/sbf-im-ausland-gueltig/).
+- **Ausländische Behörden und Gewässer**, in einigen Ländern ist der Nachweis einer Haftpflichtversicherung an Bord Pflicht. Details dazu findest du im Artikel zu [SBF im Ausland](/blog/sbf-im-ausland-gueltig/).
 
 Wer als Eigner unterwegs ist, sollte sich also weniger an der gesetzlichen Pflicht orientieren als an der Frage, was im Schadenfall auf dem Spiel steht.
 
@@ -67,7 +67,7 @@ Bei der Kaskoversicherung lohnt sich ein Blick auf folgende Punkte:
 - **Neuwert- oder Zeitwertversicherung**: Wird im Schadenfall der ursprüngliche Neuwert oder nur der aktuelle Zeitwert des Bootes erstattet? Das kann bei älteren Booten einen erheblichen Unterschied machen.
 - **Selbstbeteiligung**: Eine höhere Selbstbeteiligung senkt meist den Beitrag, erhöht aber dein eigenes Risiko im Schadenfall.
 - **Eingeschlossene Ausrüstung**: Sind Außenborder, Navigationsgeräte, Segel oder sonstiges Zubehör mitversichert, oder müssen diese separat aufgenommen werden?
-- **Lagerungs- und Nutzungszeit**: Manche Verträge unterscheiden zwischen der Saison auf dem Wasser und der Winterlagerung, siehe dazu auch unseren Artikel zum [Boot einwintern](/blog/boot-einwintern-checkliste-winterlager/).
+- **Lagerungs- und Nutzungszeit**: Manche Verträge unterscheiden zwischen der Saison auf dem Wasser und der Winterlagerung, siehe dazu auch den Artikel zum [Boot einwintern](/blog/boot-einwintern-checkliste-winterlager/).
 
 Ob sich eine Kaskoversicherung lohnt, hängt stark vom Wert des Bootes und deiner persönlichen Risikobereitschaft ab. Bei einem kleinen, gebrauchten Boot mit überschaubarem Wert entscheiden sich viele Eigner bewusst gegen die Kaskodeckung und beschränken sich auf die Haftpflicht.
 
@@ -87,7 +87,7 @@ Wer kein eigenes Boot hat, sondern chartert oder mit einem [15-PS-Boot ohne Füh
 
 ## Motorboot oder Segelboot – gelten unterschiedliche Anforderungen?
 
-Grundsätzlich funktionieren Haftpflicht und Kasko bei [Motorboot und Segelboot](/blog/motorboot-oder-segelboot-welcher-sbf/) nach demselben Prinzip, in den Details unterscheiden sich die Policen aber. Bei Segelbooten spielen zum Beispiel Mast, Rigg und Segel eine Rolle, die bei einem Kaskoschutz explizit mitversichert sein sollten, da sie im Schadenfall, etwa nach einer Bö oder einem Wanteneinbruch, teuer zu ersetzen sind. Bei Motorbooten steht dagegen häufig der Außenborder oder Innenbordmotor im Fokus, der je nach Leistung und Alter unterschiedlich bewertet wird. Wer sich unsicher ist, welcher Bootstyp und welche Motorisierung für die eigenen Pläne passt, findet dazu auch Hintergrund in unserem Artikel zur Wahl zwischen eigenem Boot und Charterboot.
+Grundsätzlich funktionieren Haftpflicht und Kasko bei [Motorboot und Segelboot](/blog/motorboot-oder-segelboot-welcher-sbf/) nach demselben Prinzip, in den Details unterscheiden sich die Policen aber. Bei Segelbooten spielen zum Beispiel Mast, Rigg und Segel eine Rolle, die bei einem Kaskoschutz explizit mitversichert sein sollten, da sie im Schadenfall, etwa nach einer Bö oder einem Wanteneinbruch, teuer zu ersetzen sind. Bei Motorbooten steht dagegen häufig der Außenborder oder Innenbordmotor im Fokus, der je nach Leistung und Alter unterschiedlich bewertet wird. Wer sich unsicher ist, welcher Bootstyp und welche Motorisierung für die eigenen Pläne passt, findet dazu auch Hintergrund im Artikel zur Wahl zwischen eigenem Boot und Charterboot.
 
 Auch die Nutzung spielt eine Rolle: Ein Boot, das ausschließlich auf ruhigen Binnengewässern unterwegs ist, wird von manchen Versicherern anders eingestuft als ein Boot, das regelmäßig auf See fährt. Wer zwischen [SBF Binnen](/sbf-binnen/) und [SBF See](/sbf-see/) noch unentschlossen ist, sollte diese spätere Nutzung schon bei der Wahl des Führerscheins mitdenken, da sie später auch die Versicherungsfrage beeinflusst.
 

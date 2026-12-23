@@ -120,7 +120,7 @@ Viele Fehler wiederholen sich bei Einsteigern immer wieder:
 
 Funkverfahren lernst du am besten durch **laute Wiederholung**. Spiele die Dialoge mit einem Lernpartner durch, am besten mit dem Rücken zueinander, sodass ihr euch nur hören könnt. Schreibe dir eine kleine Notruf-Karte mit der Reihenfolge der Bausteine und lerne sie so lange, bis du sie ohne Zettel aufsagen kannst. Übe auch das **Buchstabieren** deines Bootsnamens. Gerade der Moment, in dem du unter Zeitdruck etwas vorlesen sollst, wirft viele Prüflinge aus der Bahn, obwohl sie den Stoff beherrschen.
 
-Welche Funkprüfung für dein Revier infrage kommt, zeigen die Seiten zu [SRC](/src/) und [UBI](/ubi/) sowie unser Vergleich [UBI oder SRC](/blog/ubi-vs-src-funkschein/). Die Grundlagen zu Kanälen, DSC und Dringlichkeitsstufen findest du im Artikel [Seefunk für Einsteiger](/blog/seefunk-grundlagen-einsteiger/).
+Welche Funkprüfung für dein Revier infrage kommt, zeigen die Seiten zu [SRC](/src/) und [UBI](/ubi/) sowie der Vergleich [UBI oder SRC](/blog/ubi-vs-src-funkschein/). Die Grundlagen zu Kanälen, DSC und Dringlichkeitsstufen findest du im Artikel [Seefunk für Einsteiger](/blog/seefunk-grundlagen-einsteiger/).
 
 ## Fazit
 

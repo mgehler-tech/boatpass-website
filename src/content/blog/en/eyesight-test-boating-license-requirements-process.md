@@ -68,7 +68,7 @@ Important: if adequate visual acuity is only established **with** a visual aid, 
 
 ## Colour vision and red-green colour blindness
 
-Besides visual acuity, the eye test also checks your colour discrimination, usually with special test plates showing coloured patterns or numbers. This matters because on the water you need to reliably distinguish red and green lights, as well as the correspondingly coloured sea marks, as described in our articles on [navigation lights](/en/blog/navigation-lights-explained/) and the [lateral buoyage system](/en/blog/sea-marks-lateral-system-explained/).
+Besides visual acuity, the eye test also checks your colour discrimination, usually with special test plates showing coloured patterns or numbers. This matters because on the water you need to reliably distinguish red and green lights, as well as the correspondingly coloured sea marks, as described in the articles on [navigation lights](/en/blog/navigation-lights-explained/) and the [lateral buoyage system](/en/blog/sea-marks-lateral-system-explained/).
 
 **Red-green colour blindness doesn't automatically disqualify you** from getting the boating licence. The Sportbootführerscheinverordnung sets fixed criteria for this: your colour vision counts as sufficient if you pass the test with 24 Ishihara plates with no more than two errors, or a recognised alternative test. If in doubt, an anomaloscope test follows, and a green weakness (deuteranomaly) is permitted up to a set limit. Unlike visual acuity and hearing, insufficient colour vision cannot be compensated for by a restriction. If you're unsure whether a known colour vision deficiency might be relevant, it's worth discussing it openly with the examining doctor before the official test is carried out.
 

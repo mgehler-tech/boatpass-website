@@ -55,7 +55,7 @@ Wasserskifahren auf Binnenschifffahrtsstraßen ist grundsätzlich nur zwischen *
 
 ## Verhalten auf dem Wasser: Ausweichen und Kielwasser
 
-Auf Seeschifffahrtsstraßen gilt außerdem eine klare Rangordnung: Die Führer von Zugbooten für Wasserskiläufer und Wassersportanhänge müssen allen anderen Fahrzeugen ausweichen. Begegnen sich mehrere Zugboote untereinander, gelten die allgemeinen Kollisionsverhütungsregeln, wie sie auch sonst im Bootsverkehr angewendet werden (mehr dazu in unserem Artikel zu den [Ausweichregeln auf dem Wasser](/blog/ausweichregeln-vorfahrt-wasser/)). Wichtig für den Wasserskiläufer selbst: Bei der Begegnung mit anderen Fahrzeugen muss er sich im **Kielwasser** seines Zugboots halten, also unmittelbar in dessen Fahrspur bleiben, statt weit auszuschwenken. Dieselbe Pflicht gilt für Wassersportanhänge wie Schleppringe, die der Bootsführer bei Begegnungen ebenfalls im Kielwasser halten muss.
+Auf Seeschifffahrtsstraßen gilt außerdem eine klare Rangordnung: Die Führer von Zugbooten für Wasserskiläufer und Wassersportanhänge müssen allen anderen Fahrzeugen ausweichen. Begegnen sich mehrere Zugboote untereinander, gelten die allgemeinen Kollisionsverhütungsregeln, wie sie auch sonst im Bootsverkehr angewendet werden (mehr dazu im Artikel zu den [Ausweichregeln auf dem Wasser](/blog/ausweichregeln-vorfahrt-wasser/)). Wichtig für den Wasserskiläufer selbst: Bei der Begegnung mit anderen Fahrzeugen muss er sich im **Kielwasser** seines Zugboots halten, also unmittelbar in dessen Fahrspur bleiben, statt weit auszuschwenken. Dieselbe Pflicht gilt für Wassersportanhänge wie Schleppringe, die der Bootsführer bei Begegnungen ebenfalls im Kielwasser halten muss.
 
 ## Ausrüstung: Rettungsweste und verkehrssicheres Gerät
 
@@ -75,7 +75,7 @@ Für das Schleppen eines Wasserskiläufers gibt es keinen eigenen Führerschein.
 
 ## Verstöße und Bußgelder
 
-Wer ohne Beobachter schleppt, außerhalb freigegebener Strecken fährt oder die erlaubten Zeiten missachtet, begeht eine Ordnungswidrigkeit. Solche Verstöße werden nach dem Bußgeldkatalog für die Binnen- und Seeschifffahrt geahndet und können je nach Schwere spürbar zu Buche schlagen. Einen Überblick über typische Verstöße und ihre Folgen findest du in unserem Artikel zu [Bußgeldern und Verstößen auf dem Wasser](/blog/bussgelder-verstoesse-wasser/).
+Wer ohne Beobachter schleppt, außerhalb freigegebener Strecken fährt oder die erlaubten Zeiten missachtet, begeht eine Ordnungswidrigkeit. Solche Verstöße werden nach dem Bußgeldkatalog für die Binnen- und Seeschifffahrt geahndet und können je nach Schwere spürbar zu Buche schlagen. Einen Überblick über typische Verstöße und ihre Folgen findest du im Artikel zu [Bußgeldern und Verstößen auf dem Wasser](/blog/bussgelder-verstoesse-wasser/).
 
 ## So kommt das Thema in der SBF-Prüfung vor
 

@@ -99,7 +99,7 @@ So always remember first: **am I at sea or on inland waters?** Only then do you 
 
 Sound signals are pure memorisation with understanding. It's best to internalize the logic (one short blast = a course change to starboard, two short = to port) and then specifically practice the differences between Coastal and Inland. In the BoatPass app you can train exactly these questions repeatedly and focus your [mistake training](/en/sbf-coastal-exam-questions/) on the signals that aren't solid yet.
 
-Closely related are the visual counterparts – the lights and shapes of other vessels. How to tell them apart at night is covered in our article [Navigation lights explained](/en/blog/navigation-lights-explained/). And which sounds apply in an emergency is in our post on [distress signals at sea](/en/blog/distress-signals-at-sea/).
+Closely related are the visual counterparts – the lights and shapes of other vessels. How to tell them apart at night is covered in the article [Navigation lights explained](/en/blog/navigation-lights-explained/). And which sounds apply in an emergency is in the post on [distress signals at sea](/en/blog/distress-signals-at-sea/).
 
 ## Conclusion
 

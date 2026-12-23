@@ -68,7 +68,7 @@ To have your application processed smoothly, gather the following:
 - **If stolen:** a copy of the police report.
 - **If damaged:** the damaged certificate itself where possible, since it needs to be returned.
 
-If you are unsure about the exact exam date, old paperwork like your original registration confirmation can often help. For a detailed look at how the original registration works and what documents it requires, see our article on [boating licence requirements](/en/blog/boating-license-requirements/).
+If you are unsure about the exact exam date, old paperwork like your original registration confirmation can often help. For a detailed look at how the original registration works and what documents it requires, see the article on [boating licence requirements](/en/blog/boating-license-requirements/).
 
 ## The application process, step by step
 
@@ -92,11 +92,11 @@ If a boating trip or charter is coming up before your final replacement arrives,
 
 ## Why the requirement to carry your licence matters
 
-You are generally required to carry your Sportbootführerschein on board so you can present it during a check by the water police (Wasserschutzpolizei). If you cannot produce it during a check, that can lead to a complaint even though you legally hold the licence. This matters especially when chartering: charter companies usually ask to see proof before handing over the boat. While your replacement is on its way, the provisional certificate from the previous section is worth requesting as a safeguard. For more on the consequences of missing or unpresented documents, see our article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/).
+You are generally required to carry your Sportbootführerschein on board so you can present it during a check by the water police (Wasserschutzpolizei). If you cannot produce it during a check, that can lead to a complaint even though you legally hold the licence. This matters especially when chartering: charter companies usually ask to see proof before handing over the boat. While your replacement is on its way, the provisional certificate from the previous section is worth requesting as a safeguard. For more on the consequences of missing or unpresented documents, see the article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/).
 
 ## Will the planned reform change this process?
 
-A fundamental reform of the German boating licence system is planned for the coming years under a new Sportschifffahrtsverordnung, under which official Sportbootführerscheine are eventually meant to be replaced by association-issued certificates known as Verbandsscheine. No binding date for this to take effect has been set so far. Until then, the procedure under Section 11 SpFV described here remains unchanged. For the current status and timeline of the reform, see our article on the [German boating licence reform 2026](/en/blog/recreational-boating-license-reform-2026/).
+A fundamental reform of the German boating licence system is planned for the coming years under a new Sportschifffahrtsverordnung, under which official Sportbootführerscheine are eventually meant to be replaced by association-issued certificates known as Verbandsscheine. No binding date for this to take effect has been set so far. Until then, the procedure under Section 11 SpFV described here remains unchanged. For the current status and timeline of the reform, see the article on the [German boating licence reform 2026](/en/blog/recreational-boating-license-reform-2026/).
 
 ## Preparing in advance: how to make a future loss less stressful
 

@@ -38,7 +38,7 @@ Für **muskelbetriebene Boote** wie Ruderboote, Kanus, Kajaks oder Stand-up-Padd
 Trotzdem ist „erlaubt" nicht gleich „sinnvoll ohne Vorbereitung". Wichtige Voraussetzungen für einen sicheren Einstieg sind:
 
 - **Schwimmfähigkeit:** Kinder sollten sicher schwimmen können, bevor sie selbstständig mit einem kleinen Boot unterwegs sind.
-- **Passende Rettungsweste:** Für Kinder gibt es eigene Rettungswesten mit geringerem Auftrieb und kindgerechtem Schnitt, abgestimmt auf das Körpergewicht. Welche Auftriebsklasse wofür geeignet ist, erklärt unser Artikel zur [Rettungsweste und den Auftriebsklassen](/blog/rettungsweste-auftriebsklassen/).
+- **Passende Rettungsweste:** Für Kinder gibt es eigene Rettungswesten mit geringerem Auftrieb und kindgerechtem Schnitt, abgestimmt auf das Körpergewicht. Welche Auftriebsklasse wofür geeignet ist, erklärt der Artikel zur [Rettungsweste und den Auftriebsklassen](/blog/rettungsweste-auftriebsklassen/).
 - **Angemessene Aufsicht:** Auch ohne feste gesetzliche Quote gilt als Faustregel, dass ein Erwachsener pro Boot mit Kindern an Bord sein sollte, der im Ernstfall eingreifen und helfen kann.
 - **Passendes Revier:** Ruhige, überschaubare Gewässer ohne starken Schiffsverkehr eignen sich für den Einstieg deutlich besser als stark befahrene Fahrwasser oder offenes Meer.
 
@@ -64,7 +64,7 @@ Sobald ein Motor ins Spiel kommt, wird es strenger. Auf den **Binnenschifffahrts
 
 Eine Ausnahme gibt es auf den Strecken, die § 1.09 Nr. 5 BinSchStrO einzeln aufzählt (etwa Teile von Aller, Lahn, Fulda, Werra, Weser, Saale und Peene): Dort genügen **12 Jahre**, wenn das Boot höchstens 5 m lang ist, der Motor höchstens 3,68 kW (5 PS) leistet und der Rudergänger den Ausweis eines Vereins mitführt, der einem anerkannten Wassersport-Spitzenverband angeschlossen ist.
 
-Das betrifft auch die beliebte **15-PS-Regel**: Motorboote mit einer Nutzleistung bis einschließlich 15 PS (11,03 kW) dürfen zwar ohne amtlichen Sportbootführerschein gefahren werden, auf Binnengewässern aber bis auf diese Ausnahme erst ab 16 Jahren. Mehr zu dieser Regel und ihren Ausnahmen (Bodensee, regionale Sonderzonen) liest du in unserem Artikel [Boot fahren ohne Führerschein](/blog/boot-fahren-ohne-fuehrerschein-15-ps/). Ein zwölf- oder vierzehnjähriges Kind darf dort also abseits der genannten Strecken auch ein kleines, führerscheinfreies Motorboot nicht eigenständig führen.
+Das betrifft auch die beliebte **15-PS-Regel**: Motorboote mit einer Nutzleistung bis einschließlich 15 PS (11,03 kW) dürfen zwar ohne amtlichen Sportbootführerschein gefahren werden, auf Binnengewässern aber bis auf diese Ausnahme erst ab 16 Jahren. Mehr zu dieser Regel und ihren Ausnahmen (Bodensee, regionale Sonderzonen) liest du im Artikel [Boot fahren ohne Führerschein](/blog/boot-fahren-ohne-fuehrerschein-15-ps/). Ein zwölf- oder vierzehnjähriges Kind darf dort also abseits der genannten Strecken auch ein kleines, führerscheinfreies Motorboot nicht eigenständig führen.
 
 ### Auf See: keine gesetzliche Altersgrenze für führerscheinfreie Boote
 
@@ -84,7 +84,7 @@ Wer den Sportbootführerschein (SBF) machen möchte, muss dafür nicht erst das 
 - **SBF See:** ab 16 Jahren, Anmeldung ab 15 Jahren und 9 Monaten
 - **SBF Binnen unter Segel:** bereits ab 14 Jahren, Anmeldung ab 13 Jahren und 9 Monaten
 
-Alle Voraussetzungen für die Anmeldung, vom ärztlichen Zeugnis bis zur Einverständniserklärung, haben wir ausführlich in unserem Artikel zu den [Voraussetzungen für den Sportbootführerschein](/blog/sportbootfuehrerschein-voraussetzungen/) zusammengefasst. Wichtig für Familien: **Minderjährige** brauchen für die Anmeldung zusätzlich die schriftliche **Einverständniserklärung eines Erziehungsberechtigten**, einen eigenständigen Zuverlässigkeitsnachweis brauchen sie in der Regel nicht.
+Alle Voraussetzungen für die Anmeldung, vom ärztlichen Zeugnis bis zur Einverständniserklärung, habe ich ausführlich im Artikel zu den [Voraussetzungen für den Sportbootführerschein](/blog/sportbootfuehrerschein-voraussetzungen/) zusammengefasst. Wichtig für Familien: **Minderjährige** brauchen für die Anmeldung zusätzlich die schriftliche **Einverständniserklärung eines Erziehungsberechtigten**, einen eigenständigen Zuverlässigkeitsnachweis brauchen sie in der Regel nicht.
 
 Wer den [SBF Binnen](/sbf-binnen/) oder [SBF See](/sbf-see/) frühzeitig ins Auge fasst, kann die Wartezeit bis zum Mindestalter gut für die theoretische Vorbereitung nutzen, etwa mit dem offiziellen ELWIS-Fragenkatalog in der BoatPass-App.
 
@@ -104,14 +104,14 @@ Wie streng die Aufsicht im Einzelfall ausfallen muss, hängt immer vom Alter des
 
 ## Kinder am Ruder auf dem Charterboot
 
-Ein häufiger Fall in der Praxis: Die Familie ist mit einem gecharterten Boot unterwegs, ein Elternteil hat den SBF, und das Kind möchte unter Aufsicht auch mal selbst steuern. Auf Binnenschifffahrtsstraßen geht das erst ab 16 Jahren, denn dort muss das Ruder eines Motorboots immer mit einer mindestens 16 Jahre alten Person besetzt sein (§ 1.09 BinSchStrO, Ausnahme siehe oben). Auf Seeschifffahrtsstraßen gibt es diese Altersgrenze nicht. An der rechtlichen Verantwortung ändert das nichts: **Verantwortlicher Schiffsführer** bleibt immer die Person, die den Sportbootführerschein besitzt und als Skipper eingetragen ist. Sie muss jederzeit eingreifen können, wenn eine Situation zu anspruchsvoll wird, und trägt im Ernstfall die Verantwortung, auch wenn gerade das Kind am Ruder stand. Wie du generell abwägst, ob eigenes Boot oder Charterboot besser zu deiner Familie passt, beschreibt unser Artikel [Eigenes Boot oder Charterboot](/blog/sbf-eigenes-boot-oder-charterboot/).
+Ein häufiger Fall in der Praxis: Die Familie ist mit einem gecharterten Boot unterwegs, ein Elternteil hat den SBF, und das Kind möchte unter Aufsicht auch mal selbst steuern. Auf Binnenschifffahrtsstraßen geht das erst ab 16 Jahren, denn dort muss das Ruder eines Motorboots immer mit einer mindestens 16 Jahre alten Person besetzt sein (§ 1.09 BinSchStrO, Ausnahme siehe oben). Auf Seeschifffahrtsstraßen gibt es diese Altersgrenze nicht. An der rechtlichen Verantwortung ändert das nichts: **Verantwortlicher Schiffsführer** bleibt immer die Person, die den Sportbootführerschein besitzt und als Skipper eingetragen ist. Sie muss jederzeit eingreifen können, wenn eine Situation zu anspruchsvoll wird, und trägt im Ernstfall die Verantwortung, auch wenn gerade das Kind am Ruder stand. Wie du generell abwägst, ob eigenes Boot oder Charterboot besser zu deiner Familie passt, beschreibt der Artikel [Eigenes Boot oder Charterboot](/blog/sbf-eigenes-boot-oder-charterboot/).
 
 ## Praktische Tipps für den sicheren Einstieg
 
 Damit die ersten Bootserfahrungen positiv bleiben, haben sich ein paar einfache Grundsätze bewährt:
 
 - **Klein anfangen:** Ruhiges Gewässer, wenig Verkehr, kurze Strecken. Der Übergang von passivem Mitfahren zu aktivem Steuern sollte schrittweise erfolgen.
-- **Rettungsweste immer an, auch beim Üben im Hafenbecken.** Kinder sollten sich früh daran gewöhnen, dass die Weste zum Bootfahren dazugehört. Worauf es bei [Kindern und Hunden an Bord](/blog/hund-und-kinder-an-bord-sicherheit/) sonst noch ankommt, fasst unser Sicherheitsratgeber zusammen.
+- **Rettungsweste immer an, auch beim Üben im Hafenbecken.** Kinder sollten sich früh daran gewöhnen, dass die Weste zum Bootfahren dazugehört. Worauf es bei [Kindern und Hunden an Bord](/blog/hund-und-kinder-an-bord-sicherheit/) sonst noch ankommt, fasst der Sicherheitsratgeber zusammen.
 - **Verantwortung schrittweise übertragen:** Erst einfache Aufgaben wie das Halten eines Kurses in offener Sicht, später zunehmend komplexere Manöver wie Anlegen unter enger Anleitung.
 - **Regeln früh erklären:** Auch wenn Kinder noch nicht selbst fahren dürfen, hilft es, grundlegende Regeln wie Lichter, Vorfahrt oder Verhalten bei anderen Booten spielerisch zu vermitteln. Das erleichtert später den Einstieg in die eigene Theorieprüfung.
 - **Vereinsangebote nutzen:** Jugendsegelkurse mit qualifizierten Trainern bieten einen strukturierten, sicheren Rahmen, den Eltern allein oft nicht leisten können.

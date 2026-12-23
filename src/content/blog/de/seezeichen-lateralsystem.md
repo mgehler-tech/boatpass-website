@@ -20,7 +20,7 @@ faq:
     answer: "Eine Q-Kennung steht für eine schnelle Blitzfolge und ist typisch für Kardinalzeichen."
 ---
 
-Seezeichen sind die „Verkehrsschilder" auf dem Wasser – und ein fester Bestandteil der [SBF-See-Theorieprüfung](/sbf-see/). Wer das System einmal verstanden hat, kann fast jedes Zeichen aus der Logik ableiten. In diesem Artikel erklären wir das Lateralsystem, das Kardinalsystem und die wichtigsten Sonderzeichen so, dass du sie in der Prüfung sicher erkennst.
+Seezeichen sind die „Verkehrsschilder" auf dem Wasser – und ein fester Bestandteil der [SBF-See-Theorieprüfung](/sbf-see/). Wer das System einmal verstanden hat, kann fast jedes Zeichen aus der Logik ableiten. In diesem Artikel erkläre ich das Lateralsystem, das Kardinalsystem und die wichtigsten Sonderzeichen so, dass du sie in der Prüfung sicher erkennst.
 
 ## IALA-Region A: das deutsche System
 

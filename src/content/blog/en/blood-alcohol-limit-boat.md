@@ -57,7 +57,7 @@ The amount follows the [official fine catalogue for inland and sea waterways (BV
 - **Inland waterways:** **350 to 2,500 euros** (entry 22.210260)
 - **Sea shipping lanes:** **750 to 2,500 euros** (entry 33.103000)
 
-Within that range, the amount depends on the individual case, such as the BAC level and any prior offences. If the maximum is not sufficient, the catalogue allows it to be exceeded. For other costly violations on the water – from boating without a licence to leaving the scene of an accident – see our article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/).
+Within that range, the amount depends on the individual case, such as the BAC level and any prior offences. If the maximum is not sufficient, the catalogue allows it to be exceeded. For other costly violations on the water – from boating without a licence to leaving the scene of an accident – see the article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/).
 
 ## Relative and Absolute Incapacity to Operate a Vessel
 
@@ -127,7 +127,7 @@ The ELWIS question catalogue – the official question bank for the **[SBF Binne
 
 The core answer for the exam: the skipper is at all times responsible for the safe operation of the vessel. If impaired by alcohol, drugs, or illness, they must not take or retain the helm – regardless of whether a specific BAC number is reached. You can practise questions on the skipper's duties by topic with the [SBF Inland exam questions on law and water sports](/en/sbf-inland-exam-questions/law-licence-water-sports/) and the [SBF Coastal exam questions on law and basic rules](/en/sbf-coastal-exam-questions/law-and-basic-rules/).
 
-For a broader overview of the most demanding topics in the exam, see our article on [common mistakes in the SBF exam](/en/blog/most-common-sbf-mistakes/).
+For a broader overview of the most demanding topics in the exam, see the article on [common mistakes in the SBF exam](/en/blog/most-common-sbf-mistakes/).
 
 ## Conclusion
 

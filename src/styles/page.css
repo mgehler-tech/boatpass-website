@@ -333,6 +333,8 @@
   color: var(--h-muted);
   white-space: nowrap;
 }
+/* Anzahl in einer Zeile ist kein Knopf: ohne Rahmen, wie in den Themenlisten. */
+.pg-rows .pg-pill { padding: 0; border: 0; font-variant-numeric: tabular-nums; }
 
 /* ── Weiterführende Artikel ─────────────────────────────────────────── */
 .pg-section--related { padding-top: 32px; border-top: 1px solid var(--h-line); }
@@ -569,6 +571,7 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 .pg-main > .pg-divider + .pg-card--legal { margin-top: 0; }
 .pg-kvs { display: flex; flex-direction: column; }
 .pg-kvs + .pg-note { margin-top: 12px; }
+.pg-kvs + .pg-card { margin-top: 20px; }
 .pg-bullets { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; }
 .pg-bullets--before { margin: 0 0 20px; }
 .pg-bullet { display: flex; align-items: flex-start; gap: 10px; font-size: var(--h-t2); line-height: 1.6; color: var(--h-text); }

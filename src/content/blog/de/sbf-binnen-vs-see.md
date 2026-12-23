@@ -47,7 +47,7 @@ Der [SBF See](/sbf-see/) gilt auf den deutschen **Seeschifffahrtsstraßen** – 
 
 > **Wichtig:** Die beiden Scheine gelten **nicht füreinander**. Wer nur den SBF Binnen hat, darf nicht auf Seeschifffahrtsstraßen fahren – und umgekehrt.
 
-Wo genau die Grenze zwischen beiden verläuft – etwa an der Elbe, der Trave oder im Nord-Ostsee-Kanal –, erklärt unser Beitrag zur [SBF-Gültigkeit: Welcher Schein gilt wo?](/blog/sbf-gueltigkeit-welcher-schein-wo/)
+Wo genau die Grenze zwischen beiden verläuft – etwa an der Elbe, der Trave oder im Nord-Ostsee-Kanal –, erklärt der Beitrag zur [SBF-Gültigkeit: Welcher Schein gilt wo?](/blog/sbf-gueltigkeit-welcher-schein-wo/)
 
 ## Unterschiede in der Prüfung
 
@@ -89,7 +89,7 @@ Empfehlung der meisten Bootsschulen: Beginne mit dem **SBF See** (schwieriger), 
 
 Wer über das Küstenrevier hinaus will, kann auf dem SBF See aufbauen: Der [Sportküstenschifferschein (SKS)](/blog/sportkuestenschifferschein-sks/) ist der nächste Schritt für Törns weiter vor der Küste und bei vielen Vercharterern im Ausland Pflicht.
 
-Wenn du dir trotzdem unsicher bist, beantwortet unser [Bootsführerschein-Finder](/tools/welcher-bootsfuehrerschein/) mit drei kurzen Fragen, welcher Schein zu deinem Vorhaben passt.
+Wenn du dir trotzdem unsicher bist, beantwortet der [Bootsführerschein-Finder](/tools/welcher-bootsfuehrerschein/) mit drei kurzen Fragen, welcher Schein zu deinem Vorhaben passt.
 
 ## Fazit
 

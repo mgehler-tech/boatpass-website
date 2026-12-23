@@ -55,7 +55,7 @@ Water skiing on federal inland waterways is generally only allowed between **sun
 
 ## Behaviour on the Water: Giving Way and Staying in the Wake
 
-On coastal waterways, a clear order of priority applies as well. Skippers of boats towing water skiers or water sports attachments must give way to all other vessels. When multiple towing boats meet each other, the general collision regulations apply, the same ones used elsewhere in boat traffic (our article on [right-of-way and collision rules](/en/blog/right-of-way-collision-rules/) covers these in detail). Just as important for the water skier: when meeting other vessels, they must stay in the **wake** of their towing boat, in other words, right in its track rather than swinging out wide. The same duty applies to towed attachments like inflatable rings, which the skipper must keep in the boat's wake during encounters with other traffic.
+On coastal waterways, a clear order of priority applies as well. Skippers of boats towing water skiers or water sports attachments must give way to all other vessels. When multiple towing boats meet each other, the general collision regulations apply, the same ones used elsewhere in boat traffic (the article on [right-of-way and collision rules](/en/blog/right-of-way-collision-rules/) covers these in detail). Just as important for the water skier: when meeting other vessels, they must stay in the **wake** of their towing boat, in other words, right in its track rather than swinging out wide. The same duty applies to towed attachments like inflatable rings, which the skipper must keep in the boat's wake during encounters with other traffic.
 
 ## Equipment: Life Jackets and Roadworthy Gear
 
@@ -75,7 +75,7 @@ There's no separate licence for towing a water skier. The same boating licence y
 
 ## Violations and Fines
 
-Towing without an observer, operating outside approved areas, or ignoring the permitted times counts as an administrative offence (Ordnungswidrigkeit) in Germany. Violations like these are penalized under the fine schedule for inland and coastal shipping and can add up to a noticeable amount depending on severity. Our article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/) gives an overview of common violations and their consequences.
+Towing without an observer, operating outside approved areas, or ignoring the permitted times counts as an administrative offence (Ordnungswidrigkeit) in Germany. Violations like these are penalized under the fine schedule for inland and coastal shipping and can add up to a noticeable amount depending on severity. The article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/) gives an overview of common violations and their consequences.
 
 ## How This Topic Shows Up in the SBF Exam
 

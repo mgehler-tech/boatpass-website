@@ -33,7 +33,7 @@ howTo:
       text: "Learn the most important symbols of Chart 1 / INT 1 – lighthouses, buoys, depth contours, wrecks and restricted areas."
 ---
 
-For many candidates, the navigation task is the biggest hurdle of the [SBF Coastal licence](/en/sbf-coastal/). It's what sets the SBF Coastal apart from the SBF Inland – and it requires a basic understanding of [working with a nautical chart](/en/blog/how-to-read-a-nautical-chart/). In this article we explain the exact structure, the task types and give tips for preparation. The solution for each task type, step by step and with worked examples, is on the page [SBF Coastal navigation tasks](/en/sbf-coastal-navigation-tasks/).
+For many candidates, the navigation task is the biggest hurdle of the [SBF Coastal licence](/en/sbf-coastal/). It's what sets the SBF Coastal apart from the SBF Inland – and it requires a basic understanding of [working with a nautical chart](/en/blog/how-to-read-a-nautical-chart/). In this article I explain the exact structure, the task types and give tips for preparation. The solution for each task type, step by step and with worked examples, is on the page [SBF Coastal navigation tasks](/en/sbf-coastal-navigation-tasks/).
 
 ## What is the navigation task?
 
@@ -123,7 +123,7 @@ There are exactly 15 navigation tasks – no more. Anyone who has worked through
 
 ### Know the conversions by heart
 
-The formula rwK → mwK → MgK (and back) has to be solid. Practise the conversion until you can do it in your sleep. The most common mistakes happen with the signs – variation and deviation can be positive (East) or negative (West). You'll find a step-by-step guide with worked examples in our article [Course conversion for the SBF Coastal: rwK, mwK & MgK explained simply](/en/blog/course-conversion-sbf-coastal/). The multiple-choice questions on the compass, bearings and current set are collected under [exam questions on charts, navigation and tides](/en/sbf-coastal-exam-questions/charts-navigation-tides/).
+The formula rwK → mwK → MgK (and back) has to be solid. Practise the conversion until you can do it in your sleep. The most common mistakes happen with the signs – variation and deviation can be positive (East) or negative (West). You'll find a step-by-step guide with worked examples in the article [Course conversion for the SBF Coastal: rwK, mwK & MgK explained simply](/en/blog/course-conversion-sbf-coastal/). The multiple-choice questions on the compass, bearings and current set are collected under [exam questions on charts, navigation and tides](/en/sbf-coastal-exam-questions/charts-navigation-tides/).
 
 ### Practise with the real chart
 

@@ -20,7 +20,7 @@ faq:
     answer: "Der Charterschein gilt nicht für eigene Boote, außerhalb der ausgewiesenen Binnengewässer, auf dem Meer, im Ausland oder für Boote über 15 m Länge bzw. 12 km/h. Wer regelmäßig fährt oder ins Ausland chartern will, braucht den regulären SBF Binnen oder SBF See."
 ---
 
-Du willst einen Bootsurlaub auf der Müritz oder der Mecklenburgischen Seenplatte machen – aber ohne vorher den Sportbootführerschein zu machen? Das geht: mit dem **Charterschein**. Hier erfährst du, was die Charterbescheinigung erlaubt, welche Voraussetzungen gelten und wo ihre Grenzen liegen. Unsicher, ob du überhaupt einen Schein brauchst? Unser [Bootsführerschein-Finder](/tools/welcher-bootsfuehrerschein/) zeigt es dir in 30 Sekunden.
+Du willst einen Bootsurlaub auf der Müritz oder der Mecklenburgischen Seenplatte machen – aber ohne vorher den Sportbootführerschein zu machen? Das geht: mit dem **Charterschein**. Hier erfährst du, was die Charterbescheinigung erlaubt, welche Voraussetzungen gelten und wo ihre Grenzen liegen. Unsicher, ob du überhaupt einen Schein brauchst? Der [Bootsführerschein-Finder](/tools/welcher-bootsfuehrerschein/) zeigt es dir in 30 Sekunden.
 
 ## Was ist der Charterschein?
 
@@ -68,7 +68,7 @@ So praktisch die Charterbescheinigung ist – sie ist **kein Ersatz** für den S
 - im **Ausland** (z. B. für einen Charter in Kroatien)
 - für Boote, die **schneller als 12 km/h** oder **länger als 15 m** sind
 
-Sobald du regelmäßig fährst, ein eigenes Boot hast, aufs Meer willst oder im Ausland chartern möchtest, brauchst du den richtigen Sportbootführerschein. Ganz ohne jeden Schein darfst du dagegen nur Boote bis 15 PS führen – wie diese [15-PS-Regel](/blog/boot-fahren-ohne-fuehrerschein-15-ps/) genau funktioniert, erklären wir separat.
+Sobald du regelmäßig fährst, ein eigenes Boot hast, aufs Meer willst oder im Ausland chartern möchtest, brauchst du den richtigen Sportbootführerschein. Ganz ohne jeden Schein darfst du dagegen nur Boote bis 15 PS führen – wie diese [15-PS-Regel](/blog/boot-fahren-ohne-fuehrerschein-15-ps/) genau funktioniert, erkläre ich separat.
 
 ## Charterschein oder doch der SBF?
 

@@ -59,11 +59,11 @@ Je früher du ein aufziehendes Gewitter bemerkst, desto mehr Zeit bleibt dir, re
 
 - **Turmartig aufragende Wolken (Cumulonimbus):** Diese hoch aufragenden, oben oft ambossförmig ausfransenden Wolken sind das sichtbarste Zeichen für ein sich entwickelndes Gewitter.
 - **Schnell dunkler werdender Himmel**, besonders wenn sich die Wolkenwand von einer bestimmten Richtung nähert.
-- **Fallendes Barometer:** Ein rascher Druckabfall deutet auf eine Wetterverschlechterung hin. Die Grundlagen dazu erklärt unser Artikel zur [Wetterkunde für den SBF See](/blog/wetterkunde-beaufort/).
+- **Fallendes Barometer:** Ein rascher Druckabfall deutet auf eine Wetterverschlechterung hin. Die Grundlagen dazu erklärt der Artikel zur [Wetterkunde für den SBF See](/blog/wetterkunde-beaufort/).
 - **Auffrischender, böiger oder plötzlich drehender Wind** kurz vor Einsetzen des Gewitters.
 - **Fernes Donnergrollen**, auch wenn noch keine Blitze sichtbar sind.
 
-Zusätzlich zur eigenen Beobachtung solltest du vor und während der Fahrt Wetterwarnungen im Blick behalten. Welche offiziellen Quellen dafür infrage kommen und wie du Warnstufen richtig einordnest, erklärt unser Artikel zum [Seewetterbericht und den Wetterwarnungen](/blog/seewetterbericht-wetterwarnungen-wetterdienste-skipper/) ausführlich. Fragen zu Luftdruck, Beaufort-Skala und Sturmwarnung mit Antworten findest du in den [Wetter-Prüfungsfragen für den SBF See](/sbf-see-pruefungsfragen/wetter/).
+Zusätzlich zur eigenen Beobachtung solltest du vor und während der Fahrt Wetterwarnungen im Blick behalten. Welche offiziellen Quellen dafür infrage kommen und wie du Warnstufen richtig einordnest, erklärt der Artikel zum [Seewetterbericht und den Wetterwarnungen](/blog/seewetterbericht-wetterwarnungen-wetterdienste-skipper/) ausführlich. Fragen zu Luftdruck, Beaufort-Skala und Sturmwarnung mit Antworten findest du in den [Wetter-Prüfungsfragen für den SBF See](/sbf-see-pruefungsfragen/wetter/).
 
 ## Die 30-30-Regel: Entfernung zum Gewitter abschätzen
 
@@ -91,7 +91,7 @@ Lässt sich ein Gewitter nicht mehr rechtzeitig umgehen, kommt es auf besonnenes
 - **Geh nicht ins Wasser.** Schwimmen während eines Gewitters ist eines der gefährlichsten Verhaltensweisen überhaupt, da Wasser den Strom eines Einschlags über eine große Fläche weiterleitet.
 - **Vermeide es, gleichzeitig zwei leitfähige Bauteile zu berühren**, etwa mit einer Hand die Reling und mit der anderen ein Metallteil im Cockpit.
 - **Halte, wenn an Bord vorhanden, tragbare Elektronik wie Handy oder Handfunkgerät bereit**, um im Ernstfall Hilfe rufen zu können, aber ohne sie während naher Blitzeinschläge in der Hand exponiert zu halten.
-- **Bleib ruhig und reduziere Fahrt**, wenn starke Böen und Regen die Sicht einschränken. Wie du dich bei stark eingeschränkter Sicht generell verhältst, erklärt unser Artikel zum [Verhalten bei verminderter Sicht](/blog/verhalten-bei-verminderter-sicht-nebel/).
+- **Bleib ruhig und reduziere Fahrt**, wenn starke Böen und Regen die Sicht einschränken. Wie du dich bei stark eingeschränkter Sicht generell verhältst, erklärt der Artikel zum [Verhalten bei verminderter Sicht](/blog/verhalten-bei-verminderter-sicht-nebel/).
 
 ## Wann Gewitter am häufigsten auftreten
 

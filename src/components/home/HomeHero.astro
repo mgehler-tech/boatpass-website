@@ -234,6 +234,10 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   @media (min-width: 1024px) {
     .hh-title { font-size: min(clamp(2.8rem, 14cqi, 6.6rem), 11.5vh); }
   }
+  /* Sehr schmal (Android mit 200 % Seitenzoom): ohne Untergrenze, sonst fehlt das Ende von „führerschein.“ */
+  @media (max-width: 259.98px) {
+    .hh-title { font-size: 14cqi; }
+  }
   .hh-accent { color: var(--h-blue-ink); }
 
   .hh-sub {
@@ -354,6 +358,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   }
   .hh-chip:hover { background: rgba(11, 21, 48, 0.06); }
   .hh-chip[aria-selected='true'] { background: #0B1530; color: #fff; }
+  @media (forced-colors: active) { .hh-chip[aria-selected='true'] { background: Highlight; color: HighlightText; forced-color-adjust: none; } }
   .hh-chip:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 1px; }
   html.dark .hh-chips {
     background: rgba(11, 16, 36, 0.82);

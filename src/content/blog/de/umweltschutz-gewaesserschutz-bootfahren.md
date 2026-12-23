@@ -41,7 +41,7 @@ Anders als bei technischen Manövern oder Navigationsaufgaben geht es beim Gewä
 
 Öl und Kraftstoff zählen zu den größten Risiken für Gewässer, weil bereits kleine Mengen einen sichtbaren Film auf der Wasseroberfläche bilden und für Wasserlebewesen schädlich sind. Für den Bootsalltag bedeutet das konkret:
 
-- **Ölwechsel und Wartung am Motor** solltest du wenn möglich an Land oder in dafür vorgesehenen Bereichen mit entsprechender Auffangvorrichtung durchführen, nicht auf dem Wasser. Mehr zur regelmäßigen Pflege findest du in unserem Artikel zur [Außenborder-Basiswartung](/blog/aussenborder-basiswartung/).
+- **Ölwechsel und Wartung am Motor** solltest du wenn möglich an Land oder in dafür vorgesehenen Bereichen mit entsprechender Auffangvorrichtung durchführen, nicht auf dem Wasser. Mehr zur regelmäßigen Pflege findest du im Artikel zur [Außenborder-Basiswartung](/blog/aussenborder-basiswartung/).
 - **Altöl und ölhaltige Filter** gehören in den Sondermüll beziehungsweise an eine Altölsammelstelle im Hafen, nicht in den normalen Müll und schon gar nicht ins Wasser.
 - **Bilgenwasser** darf nur dann über Bord gepumpt werden, wenn es tatsächlich frei von Öl- und Kraftstoffresten ist. Zeigt sich ein Ölfilm in der Bilge, muss das Wasser fachgerecht entsorgt werden, etwa über eine Bilgenentwässerungsstation im Hafen. Ein Ölbindemittel an Bord hilft, kleinere Verschmutzungen in der Bilge direkt aufzunehmen, bevor sie sich ausbreiten.
 - **Betanken** solltest du so, dass kein Kraftstoff überläuft. Ein Lappen oder Saugvlies unter dem Einfüllstutzen fängt Tropfen auf, bevor sie ins Wasser gelangen.
@@ -62,11 +62,11 @@ Der Grundsatz ist einfach: Kein Müll über Bord, egal ob Verpackung, Zigaretten
 
 ## Naturschutzgebiete und Befahrensregelungen
 
-Viele Gewässerabschnitte in Deutschland, insbesondere im Wattenmeer, in Vogelschutzgebieten sowie in Flachwasser- und Schilfzonen an Binnenseen, unterliegen besonderen Befahrensregelungen. Dort können zeitweise oder dauerhaft Fahrverbote, Geschwindigkeitsbegrenzungen oder Mindestabstände zum Ufer gelten, um brütende Vögel, Laichgebiete oder empfindliche Pflanzenbestände wie Seegraswiesen zu schützen. Einen Überblick über verschiedene Reviere und ihre Besonderheiten findest du in unserem Artikel zu [Wassersport-Revieren in Deutschland](/blog/wassersport-reviere-deutschland/).
+Viele Gewässerabschnitte in Deutschland, insbesondere im Wattenmeer, in Vogelschutzgebieten sowie in Flachwasser- und Schilfzonen an Binnenseen, unterliegen besonderen Befahrensregelungen. Dort können zeitweise oder dauerhaft Fahrverbote, Geschwindigkeitsbegrenzungen oder Mindestabstände zum Ufer gelten, um brütende Vögel, Laichgebiete oder empfindliche Pflanzenbestände wie Seegraswiesen zu schützen. Einen Überblick über verschiedene Reviere und ihre Besonderheiten findest du im Artikel zu [Wassersport-Revieren in Deutschland](/blog/wassersport-reviere-deutschland/).
 
 Solche Regelungen sind in der Regel vor Ort ausgeschildert und in amtlichen Sportbootkarten oder Befahrensverordnungen der jeweiligen Region verzeichnet. Informiere dich vor einer Tour durch ein dir unbekanntes Revier, ob und wo Schutzgebiete auf der Strecke liegen, und plane deine Route entsprechend, statt dich auf Sicht durch ausgeschilderte Bereiche zu bewegen.
 
-Auch abseits ausgewiesener Schutzgebiete gilt: Halte beim Ankern und Fahren in Flachwasserzonen Abstand zu Schilfgürteln und Pflanzenbeständen, sowohl um die Vegetation zu schonen als auch um dein eigenes Boot vor Grundberührung zu schützen. Grundlagen zum richtigen Ankern findest du in unserem Artikel [Richtig ankern](/blog/richtig-ankern-grundlagen-ankerarten-fehler/).
+Auch abseits ausgewiesener Schutzgebiete gilt: Halte beim Ankern und Fahren in Flachwasserzonen Abstand zu Schilfgürteln und Pflanzenbeständen, sowohl um die Vegetation zu schonen als auch um dein eigenes Boot vor Grundberührung zu schützen. Grundlagen zum richtigen Ankern findest du im Artikel [Richtig ankern](/blog/richtig-ankern-grundlagen-ankerarten-fehler/).
 
 ## Lärm und Wellenschlag
 
@@ -82,11 +82,11 @@ Auch das Füttern von Wasservögeln am Boot oder im Hafen solltest du vermeiden,
 
 Antifouling-Beschichtungen verhindern den Bewuchs des Unterwasserschiffs mit Algen und Muscheln, enthalten aber häufig Wirkstoffe, die für Wasserorganismen giftig sind. Achte bei der Auswahl auf zugelassene, möglichst umweltverträgliche Produkte und befolge die Herstellerangaben zur Anwendung. Beim Reinigen des Unterwasserschiffs, etwa vor dem Slippen oder im Winterlager, sollte abgetragenes Antifouling-Material nicht ungefiltert ins Gewässer gelangen, sondern fachgerecht aufgefangen und entsorgt werden.
 
-Viele Häfen und Slipanlagen stellen dafür spezielle Reinigungsplätze mit Auffangwannen oder -becken zur Verfügung, an denen abgespültes Material nicht direkt ins Wasser oder in die Kanalisation gelangt, sondern gesammelt und fachgerecht entsorgt wird. Nutze wenn möglich diese Einrichtungen anstelle einer improvisierten Reinigung am Steg oder direkt im Wasser, und wende dich bei Unklarheiten an den Hafenmeister, welche Stellen für die Unterwasserreinigung vorgesehen sind. Mehr zum Thema Winterlager und Bootspflege findest du in unserem Artikel [Boot einwintern](/blog/boot-einwintern-checkliste-winterlager/).
+Viele Häfen und Slipanlagen stellen dafür spezielle Reinigungsplätze mit Auffangwannen oder -becken zur Verfügung, an denen abgespültes Material nicht direkt ins Wasser oder in die Kanalisation gelangt, sondern gesammelt und fachgerecht entsorgt wird. Nutze wenn möglich diese Einrichtungen anstelle einer improvisierten Reinigung am Steg oder direkt im Wasser, und wende dich bei Unklarheiten an den Hafenmeister, welche Stellen für die Unterwasserreinigung vorgesehen sind. Mehr zum Thema Winterlager und Bootspflege findest du im Artikel [Boot einwintern](/blog/boot-einwintern-checkliste-winterlager/).
 
 ## Konsequenzen bei Verstößen
 
-Verstöße gegen Regelungen zum Gewässerschutz, etwa das Einleiten von Öl oder Fäkalien oder das unerlaubte Befahren von Schutzgebieten, können mit Bußgeldern geahndet werden. Wie hoch diese ausfallen und welche weiteren Konsequenzen möglich sind, hängt vom Einzelfall und der zuständigen Behörde ab. Einen Überblick über typische Verstöße auf dem Wasser gibt unser Artikel zu [Bußgeldern und Verstößen auf dem Wasser](/blog/bussgelder-verstoesse-wasser/).
+Verstöße gegen Regelungen zum Gewässerschutz, etwa das Einleiten von Öl oder Fäkalien oder das unerlaubte Befahren von Schutzgebieten, können mit Bußgeldern geahndet werden. Wie hoch diese ausfallen und welche weiteren Konsequenzen möglich sind, hängt vom Einzelfall und der zuständigen Behörde ab. Einen Überblick über typische Verstöße auf dem Wasser gibt der Artikel zu [Bußgeldern und Verstößen auf dem Wasser](/blog/bussgelder-verstoesse-wasser/).
 
 ## Nachhaltiges Fahrverhalten im Alltag
 

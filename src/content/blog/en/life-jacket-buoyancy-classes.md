@@ -122,7 +122,7 @@ Rescue equipment only plays a minor role in the official catalogue for the [SBF 
 
 For practice on board, the rule of thumb remains: at sea, the **150N class** according to EN ISO 12402 is the established standard, and a 50N buoyancy aid is no substitute there. The life jacket is only one part of the gear on board – which further [boat safety equipment](/en/blog/boat-safety-equipment-liferaft-rescue-gear/), from the liferaft to the signalling devices, makes sense is shown in the dedicated article. You can practise matching questions with answers and explanations using the [SBF Coastal exam questions on seamanship and safety](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/) and the [safety questions for the SBF Inland](/en/sbf-inland-exam-questions/weather-environment-safety/).
 
-If you are preparing for the SBF exam and want to avoid the most common mistakes candidates make, take a look at our article on the [most common SBF exam errors](/en/blog/most-common-sbf-mistakes/).
+If you are preparing for the SBF exam and want to avoid the most common mistakes candidates make, take a look at the article on the [most common SBF exam errors](/en/blog/most-common-sbf-mistakes/).
 
 ## Colour, Fit, and Additional Features
 

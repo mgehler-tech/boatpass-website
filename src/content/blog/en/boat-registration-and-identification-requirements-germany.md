@@ -45,11 +45,11 @@ According to the authorities, the duty applies in principle to watercraft of all
 - **pure sailboats up to 5.50 metres in length**
 - **motorboats** with an engine output of up to about 2.21 kW (3 hp)
 
-Important: a sailboat without an engine is not automatically exempt. To our knowledge, larger sailboats, for example an eight-metre keelboat, are subject to the marking duty. Passenger vessels and ferries are not small craft in the sense of the regulation.
+Important: a sailboat without an engine is not automatically exempt. To my knowledge, larger sailboats, for example an eight-metre keelboat, are subject to the marking duty. Passenger vessels and ferries are not small craft in the sense of the regulation.
 
 Do not guess whether your boat falls under an exception. For **sailboats**, **inflatables** and **boats with small engines** in particular, it pays to read the current version of the regulation, because length and power limits decide. Some states have also extended the marking duty to **state waterways**, for example for certain waters in Brandenburg. If you boat in several regions, clarify this beforehand.
 
-If you are not sure which licence rules apply on inland waterways, our overview of the [SBF Inland](/en/sbf-inland/) helps. Registration number and licence are two separate duties. Questions on both duties, with answers and explanations, are collected in the [SBF Inland exam questions on law and licensing](/en/sbf-inland-exam-questions/law-licence-water-sports/).
+If you are not sure which licence rules apply on inland waterways, the overview of the [SBF Inland](/en/sbf-inland/) helps. Registration number and licence are two separate duties. Questions on both duties, with answers and explanations, are collected in the [SBF Inland exam questions on law and licensing](/en/sbf-inland-exam-questions/law-licence-water-sports/).
 
 ### Official or officially recognised
 
@@ -66,7 +66,7 @@ The number consists of a combination of letters and digits and has to be attache
 
 ## Sea waterways: different requirements
 
-The small craft marking regulation concerns **inland waterways**. On **sea waterways** (for example coastal waters and estuary areas of the North Sea and Baltic Sea), different requirements apply that do not follow the same logic. According to the Wasser- und Schifffahrtsamt Elbe-Nordsee, mainly personal watercraft need an official registration number there. Since we have not verified the legal position on sea waterways against the full text, the advice is: clarify it for **your specific cruising area** before the trip, directly with the responsible Wasserstraßen- und Schifffahrtsamt. This applies especially if you move between inland and sea areas, for example on the Elbe or in the transition to the Baltic Sea. Which licence counts where is explained in [SBF Validity: Which Licence Where?](/en/blog/sbf-validity-which-license-where/).
+The small craft marking regulation concerns **inland waterways**. On **sea waterways** (for example coastal waters and estuary areas of the North Sea and Baltic Sea), different requirements apply that do not follow the same logic. According to the Wasser- und Schifffahrtsamt Elbe-Nordsee, mainly personal watercraft need an official registration number there. Since I have not verified the legal position on sea waterways against the full text, the advice is: clarify it for **your specific cruising area** before the trip, directly with the responsible Wasserstraßen- und Schifffahrtsamt. This applies especially if you move between inland and sea areas, for example on the Elbe or in the transition to the Baltic Sea. Which licence counts where is explained in [SBF Validity: Which Licence Where?](/en/blog/sbf-validity-which-license-where/).
 
 ## Boat name and home port
 
@@ -74,7 +74,7 @@ Independent of any registration number, it is common practice and recommended to
 
 ## The BSH flag certificate
 
-If you want to fly the **German federal flag** on your recreational boat, you can apply to the **Federal Maritime and Hydrographic Agency (BSH)** for a **flag certificate**. It serves as proof of the right to fly the federal flag and is issued for recreational boats up to 15 metres hull length. It costs a fee, is limited in time and can be renewed. To our knowledge it requires residence or a registered seat in Germany.
+If you want to fly the **German federal flag** on your recreational boat, you can apply to the **Federal Maritime and Hydrographic Agency (BSH)** for a **flag certificate**. It serves as proof of the right to fly the federal flag and is issued for recreational boats up to 15 metres hull length. It costs a fee, is limited in time and can be renewed. To my knowledge it requires residence or a registered seat in Germany.
 
 Whether you need it depends on your cruising area and destination country. Abroad, harbour authorities sometimes ask for boat papers, and the certificate can shorten discussions. Before a trip abroad, ask the BSH or the destination country. More on cruising abroad in [Is the SBF Valid Abroad?](/en/blog/sbf-valid-abroad/).
 

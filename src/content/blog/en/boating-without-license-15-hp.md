@@ -34,7 +34,7 @@ This covers the vast majority of German waters. Only **above 15 HP** does the Sp
 
 Licence-free does not mean rule-free: anyone operating a motorboat on inland waterways must be **at least 16 years old** (section 1.09 BinSchStrO), even in licence-free boats. The only exception: on the stretches listed in section 1.09 no. 5, age 12 is enough if the boat is no longer than 5 m, the engine has at most 3.68 kW (5 HP) and a club membership card is carried. On coastal waterways there is no statutory minimum age for licence-free boats; parents remain responsible there. For the licence-required Sportbootführerschein with an engine (motor), the minimum age is **16** – this applies to both the SBF Binnen (inland) and SBF See (coastal). Only for the **sailing** endorsement (SBF Binnen under sail) is the minimum age **14**.
 
-What other age limits apply to children and teenagers – from riding along to taking the helm themselves – is covered in our guide to the [minimum age for children and teenagers at the helm](/en/blog/minimum-age-children-boat-germany/).
+What other age limits apply to children and teenagers – from riding along to taking the helm themselves – is covered in the guide to the [minimum age for children and teenagers at the helm](/en/blog/minimum-age-children-boat-germany/).
 
 ## The Most Important Exceptions
 
@@ -61,7 +61,7 @@ Individual stretches have their own rules. A well-known example is the **Spree-O
 
 The 15-HP rule historically applies to combustion engines. **Electric drives** have had a lower threshold since 2023: a licence is required once continuous output exceeds **7.5 kW (about 10 HP)**, independent of the 15-HP rule for combustion engines. So an electric boat above 7.5 kW needs a licence today even though a combustion-powered boat of comparable output would still be licence-free.
 
-A planned reform is set to change this: under the new Sportschifffahrtsverordnung, a uniform 15-HP (11.03 kW) limit is meant to apply to all propulsion types, so more powerful electric boats would become licence-free too. No binding date for this has been set yet – see our article on the [German boating licence reform 2026](/en/blog/recreational-boating-license-reform-2026/) for the current status.
+A planned reform is set to change this: under the new Sportschifffahrtsverordnung, a uniform 15-HP (11.03 kW) limit is meant to apply to all propulsion types, so more powerful electric boats would become licence-free too. No binding date for this has been set yet – see the article on the [German boating licence reform 2026](/en/blog/recreational-boating-license-reform-2026/) for the current status.
 
 ## The Charter Certificate: Exception for Rental Boats
 
@@ -90,7 +90,7 @@ If you need the licence, the choice depends on your waters:
 - **SBF Binnen** – for rivers, canals and lakes inland.
 - **[SBF See](/en/sbf-coastal/)** – for coastal waters and the sea.
 
-Many people take both in combination, because the theory overlaps and the second exam is then considerably cheaper. You can read more in our [comparison of SBF Binnen and SBF See](/en/blog/sbf-inland-vs-coastal/).
+Many people take both in combination, because the theory overlaps and the second exam is then considerably cheaper. You can read more in the [comparison of SBF Binnen and SBF See](/en/blog/sbf-inland-vs-coastal/).
 
 ## Conclusion
 

@@ -107,7 +107,7 @@ Wer den Bodensee kennt, weiß: Das Wetter hier kann sich schnell und dramatisch 
 
 Dass die Wetterkunde ein fester Bestandteil der BSP-Theorie ist, ist kein Zufall. Auf dem Bodensee – einem großen offenen Gewässer ohne Tidenschutz – ist das Lesen von Wetterlagen kein theoretisches Wissen, sondern eine direkte Sicherheitsfrage. Prüfungsrelevant und praxisrelevant sind hier dasselbe.
 
-Zum Thema Wetterkunde und dem **Beaufort-System** haben wir einen eigenen Artikel: [Windstärken und Beaufort-Skala für den SBF](/blog/wetterkunde-beaufort/).
+Zum Thema Wetterkunde und dem **Beaufort-System** gibt es einen eigenen Artikel: [Windstärken und Beaufort-Skala für den SBF](/blog/wetterkunde-beaufort/).
 
 ## Für Bodensee-Anrainer, Urlauber und Charterfahrer
 

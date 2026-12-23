@@ -71,6 +71,7 @@
   --h-stbd: #1E8E57;
   --h-stbd-ink: #17744A;
   --h-stbd-wash: #E5F4EB;
+  --h-stbd-fill: #1A7D4E; /* Fläche hinter weißer Schrift: 5,1:1, hell wie dunkel */
   --h-deep: #0B1530;
   --h-on-deep: #EEF2FC;
   --h-on-deep-muted: #A8B4D4;

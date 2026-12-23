@@ -83,7 +83,7 @@ Resuscitation is physically demanding, and it's even harder on board due to the 
 
 ### Man overboard and drowning
 
-After a fall into the water, getting the person back on board safely comes first, we've described that manoeuvre itself in the article [Man Overboard Manoeuvre](/en/blog/man-overboard-maneuver/). Once the person is back on board, check responsiveness and breathing as described above. **If a drowned person isn't breathing normally, start with five rescue breaths** and then continue with 30 compressions and 2 breaths (ERC Guidelines 2025), because in drowning it is oxygen that is lacking first. Important: even if the person initially seems responsive, their condition can still worsen after a fall into cold water, so they should be monitored closely and, if in doubt, seen by a doctor.
+After a fall into the water, getting the person back on board safely comes first, I've described that manoeuvre itself in the article [Man Overboard Manoeuvre](/en/blog/man-overboard-maneuver/). Once the person is back on board, check responsiveness and breathing as described above. **If a drowned person isn't breathing normally, start with five rescue breaths** and then continue with 30 compressions and 2 breaths (ERC Guidelines 2025), because in drowning it is oxygen that is lacking first. Important: even if the person initially seems responsive, their condition can still worsen after a fall into cold water, so they should be monitored closely and, if in doubt, seen by a doctor.
 
 ### Hypothermia
 

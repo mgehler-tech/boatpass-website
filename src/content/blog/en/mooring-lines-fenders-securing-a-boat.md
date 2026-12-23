@@ -84,7 +84,7 @@ Check your lines regularly. Frayed sections, hard and glazed areas or badly fade
 
 ## Making fast: cleat, bollard and ring
 
-A line is only as secure as the way it is made fast. The relevant knots are part of the syllabus and are tested in the practical exam. You will find an overview with drawings in our article on the [most important knots for the SBF](/en/blog/most-important-knots-sbf/).
+A line is only as secure as the way it is made fast. The relevant knots are part of the syllabus and are tested in the practical exam. You will find an overview with drawings in the article on the [most important knots for the SBF](/en/blog/most-important-knots-sbf/).
 
 - **Cleat:** Take the line once around the base of the cleat, then lay it in figure-of-eight turns over the horns and finish with a **locking hitch**. Belayed correctly, it can still be released under load. Adding more turns only makes it harder to release, not more secure.
 - **Bollard:** An **eye** in the line, either a spliced eye or a **bowline**, goes over the bollard. If another boat's line is already there, pass your eye up through theirs from below before dropping it over the bollard. That way each boat can later remove its line without lifting the other.
@@ -127,7 +127,7 @@ When the harbour is full, boats often **raft up**, lying alongside another boat.
 
 ## Tide, current and swell
 
-At berths with a tide, the water level changes over the course of the day. At **floating pontoons**, which rise and fall with the water, this is no problem. At a **fixed quay wall**, however, the lines must be long enough and led so that the boat can rise and fall without the lines becoming too tight or the boat hanging in its lines at low water. Long springs help here, because their length changes relatively little as the water level changes. The tide tables tell you how much range to expect. Our article on the [rule of twelfths](/en/blog/tides-rule-of-twelfths/) covers the basics.
+At berths with a tide, the water level changes over the course of the day. At **floating pontoons**, which rise and fall with the water, this is no problem. At a **fixed quay wall**, however, the lines must be long enough and led so that the boat can rise and fall without the lines becoming too tight or the boat hanging in its lines at low water. Long springs help here, because their length changes relatively little as the water level changes. The tide tables tell you how much range to expect. The article on the [rule of twelfths](/en/blog/tides-rule-of-twelfths/) covers the basics.
 
 On rivers, it is mainly the line leading against the current that holds the boat. And in harbours with a lot of swell, snubbers and well-tensioned springs make the difference between a calm night and a restless one.
 

@@ -97,7 +97,7 @@ Unter Skippern verbreitet ist die **Drittelregel**: ein Drittel des Kraftstoffs 
 - **eine geschlossene oder leere Tankstelle** am geplanten Ziel,
 - **Hilfeleistung** für andere oder ein unvorhergesehenes Manöver.
 
-Gerade auf See und in Tidengewässern kann der Strom deine Fahrt über Grund erheblich verändern. Wie du Strömung und Tide in die Planung einbeziehst, erklärt unser Artikel zur [Törnplanung mit Strömung und Tide](/blog/stroemung-tide-toernplanung-grundlagen/).
+Gerade auf See und in Tidengewässern kann der Strom deine Fahrt über Grund erheblich verändern. Wie du Strömung und Tide in die Planung einbeziehst, erklärt der Artikel zur [Törnplanung mit Strömung und Tide](/blog/stroemung-tide-toernplanung-grundlagen/).
 
 ### Den Umkehrpunkt festlegen
 
@@ -144,7 +144,7 @@ Bei kleinen Booten mit Außenborder wird oft ein mobiler Tank verwendet. Hier gi
 
 - **Tragetank möglichst an Land befüllen**, nicht im Boot. Verschütteter Kraftstoff landet so nicht in der Bilge oder im Wasser.
 - **Belüftungsschraube beachten:** Für die Fahrt muss sie geöffnet sein, sonst entsteht im Tank ein Unterdruck und der Motor geht aus. Genau das fragt die [amtliche Frage 57](/sbf-basisfragen/#frage-57) ab: Bleibt ein Außenborder mit gefülltem Tank stehen, können eine geschlossene Belüftungsschraube oder eine verstopfte Kraftstoffleitung die Ursache sein.
-- **Zweitakter mit Gemisch:** Das Mischungsverhältnis von Benzin und Öl gibt der Motorhersteller vor. Mehr zur Pflege findest du in unserem Artikel zur [Außenborder-Basiswartung](/blog/aussenborder-basiswartung/).
+- **Zweitakter mit Gemisch:** Das Mischungsverhältnis von Benzin und Öl gibt der Motorhersteller vor. Mehr zur Pflege findest du im Artikel zur [Außenborder-Basiswartung](/blog/aussenborder-basiswartung/).
 
 ## Wenn doch etwas danebengeht
 
@@ -155,7 +155,7 @@ Trotz aller Vorsicht kann Kraftstoff in die Bilge oder ins Wasser gelangen. Für
 - **Verschmutzung melden:** Gelangt Kraftstoff ins Gewässer, informierst du den Hafenmeister oder die zuständigen Behörden, etwa die Wasserschutzpolizei.
 - **Material an Land entsorgen:** Getränkte Tücher und Lappen gehören nicht in den Hausmüll, sondern zu einer geeigneten Sammelstelle, zum Beispiel im Hafen.
 
-Warum schon kleine Mengen Kraftstoff im Wasser ein Problem sind, liest du in unserem Artikel zum [Gewässerschutz beim Bootfahren](/blog/umweltschutz-gewaesserschutz-bootfahren/).
+Warum schon kleine Mengen Kraftstoff im Wasser ein Problem sind, liest du im Artikel zum [Gewässerschutz beim Bootfahren](/blog/umweltschutz-gewaesserschutz-bootfahren/).
 
 ## Kraftstoffqualität und Lagerung
 

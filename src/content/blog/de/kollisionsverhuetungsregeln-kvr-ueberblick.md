@@ -32,7 +32,7 @@ howTo:
       text: "Kurze und lange Töne prägen sich über das Hören besser ein."
 ---
 
-Wer den Sportbootführerschein See macht, stößt früher oder später auf drei Buchstaben: **KVR**. Die Kollisionsverhütungsregeln sind das Regelwerk, das auf See festlegt, wer ausweicht, welche Lichter ein Fahrzeug führt und was ein bestimmtes Schallsignal bedeutet. Viele Einzelthemen der Theorieprüfung stammen direkt daraus. Dieser Überblick zeigt dir, wie die KVR aufgebaut sind, wo sie gelten und welche Regeln du wirklich kennen musst, mit Verweisen auf unsere ausführlichen Artikel zu den einzelnen Bereichen.
+Wer den Sportbootführerschein See macht, stößt früher oder später auf drei Buchstaben: **KVR**. Die Kollisionsverhütungsregeln sind das Regelwerk, das auf See festlegt, wer ausweicht, welche Lichter ein Fahrzeug führt und was ein bestimmtes Schallsignal bedeutet. Viele Einzelthemen der Theorieprüfung stammen direkt daraus. Dieser Überblick zeigt dir, wie die KVR aufgebaut sind, wo sie gelten und welche Regeln du wirklich kennen musst, mit Verweisen auf die ausführlichen Artikel zu den einzelnen Bereichen.
 
 ## Was sind die KVR?
 
@@ -44,7 +44,7 @@ Ziel der KVR ist einfach: **Zusammenstöße verhindern**. Dafür regeln sie, wie
 
 Nach **Regel 1** gelten die KVR für alle Fahrzeuge auf der **Hohen See** und auf den damit zusammenhängenden, **von Seeschiffen befahrbaren Gewässern**. Sondervorschriften der zuständigen Behörden für Reeden, Häfen, Flüsse, Seen oder Binnengewässer, die mit der Hohen See zusammenhängen, bleiben davon unberührt.
 
-Für Deutschland ist ein Punkt besonders wichtig: Auf den **Seeschifffahrtsstraßen** gelten die KVR ebenfalls, allerdings nur, **soweit die Seeschifffahrtsstraßen-Ordnung (SeeSchStrO) nichts anderes bestimmt**. Die SeeSchStrO kann also für Revierabschnitte eigene, vorrangige Regeln enthalten. Auf den **Binnenschifffahrtsstraßen** gelten die KVR dagegen nicht, dort ist die Binnenschifffahrtsstraßen-Ordnung (BinSchStrO) maßgeblich. Wo du mit welchem Schein unterwegs sein darfst, erklärt unsere Seite zum [SBF See](/sbf-see/).
+Für Deutschland ist ein Punkt besonders wichtig: Auf den **Seeschifffahrtsstraßen** gelten die KVR ebenfalls, allerdings nur, **soweit die Seeschifffahrtsstraßen-Ordnung (SeeSchStrO) nichts anderes bestimmt**. Die SeeSchStrO kann also für Revierabschnitte eigene, vorrangige Regeln enthalten. Auf den **Binnenschifffahrtsstraßen** gelten die KVR dagegen nicht, dort ist die Binnenschifffahrtsstraßen-Ordnung (BinSchStrO) maßgeblich. Wo du mit welchem Schein unterwegs sein darfst, erklärt die Seite zum [SBF See](/sbf-see/).
 
 ## Der Aufbau der KVR
 
@@ -69,7 +69,7 @@ Diese Regeln gelten immer, egal ob klare Sicht oder Nebel:
 
 - **Regel 5 – Ausguck:** Jedes Fahrzeug muss jederzeit gehörigen Ausguck halten, durch Sehen und Hören und mit allen verfügbaren Mitteln.
 - **Regel 6 – Sichere Geschwindigkeit:** Fahr immer so schnell, dass du rechtzeitig ausweichen oder innerhalb einer den Umständen angemessenen Entfernung anhalten kannst.
-- **Regel 7 – Möglichkeit der Gefahr eines Zusammenstoßes:** Ein klassisches Warnzeichen ist eine **stehende Peilung** bei abnehmender Entfernung. Wie du das erkennst, zeigt unser Artikel [Peilung und Kollisionskurs](/blog/peilung-kollisionskurs-cpa-erklaert/).
+- **Regel 7 – Möglichkeit der Gefahr eines Zusammenstoßes:** Ein klassisches Warnzeichen ist eine **stehende Peilung** bei abnehmender Entfernung. Wie du das erkennst, zeigt der Artikel [Peilung und Kollisionskurs](/blog/peilung-kollisionskurs-cpa-erklaert/).
 - **Regel 8 – Manöver zur Vermeidung von Zusammenstößen:** Ausweichmanöver müssen **rechtzeitig**, **deutlich** und **ausreichend groß** sein, damit der andere sie erkennt.
 - **Regel 9 – Enge Fahrwasser:** Halte dich so weit rechts wie möglich. Fahrzeuge unter 20 Meter Länge und Segelfahrzeuge dürfen Fahrzeuge, die nur innerhalb des Fahrwassers sicher fahren können, nicht behindern.
 - **Regel 10 – Verkehrstrennungsgebiete:** die „Autobahnen auf See", ausführlich erklärt in [Verkehrstrennungsgebiete auf See](/blog/verkehrstrennungsgebiete-see/).
@@ -85,7 +85,7 @@ Die Regeln 11 bis 18 gelten nur, wenn sich die Fahrzeuge **gegenseitig sehen**. 
 - **Regeln 16 und 17:** Der **Ausweichpflichtige** handelt frühzeitig und durchgreifend. Der **Kurshalter** behält Kurs und Geschwindigkeit bei. Er darf aber selbst handeln, sobald klar wird, dass der Ausweichpflichtige nicht angemessen nach den Regeln handelt, und er muss handeln, wenn ein Zusammenstoß durch Manöver des Ausweichpflichtigen allein nicht mehr vermieden werden kann.
 - **Regel 18 – Verantwortlichkeiten untereinander:** Die Rangfolge, wer wem ausweicht. Ein Maschinenfahrzeug weicht unter anderem manövrierunfähigen und manövrierbehinderten Fahrzeugen, fischenden Fahrzeugen und Segelfahrzeugen aus. Außerdem muss jedes Fahrzeug außer manövrierunfähigen und manövrierbehinderten Fahrzeugen, wenn die Umstände es zulassen, vermeiden, die sichere Durchfahrt eines **tiefgangbehinderten Fahrzeugs**, das Signale nach Regel 28 zeigt, zu behindern.
 
-Die Details mit Beispielen findest du in unserem Artikel [Ausweichregeln auf dem Wasser](/blog/ausweichregeln-vorfahrt-wasser/).
+Die Details mit Beispielen findest du im Artikel [Ausweichregeln auf dem Wasser](/blog/ausweichregeln-vorfahrt-wasser/).
 
 ## Teil B, Abschnitt III: Verminderte Sicht
 

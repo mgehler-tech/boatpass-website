@@ -62,7 +62,7 @@ Auch die **Betonnung** hilft weiter: Wichtige Tonnen sind befeuert und zeigen Fa
 
 Nachts giltst du für andere nur über deine **Lichterführung** als erkennbar. Die vorgeschriebenen Positionslichter müssen von **Sonnenuntergang bis Sonnenaufgang** gesetzt sein, ebenso bei verminderter Sicht (KVR Regel 20). Ohne Lichter bist du für andere Fahrzeuge praktisch unsichtbar, und du kannst umgekehrt nicht signalisieren, wohin du fährst.
 
-Genauso wichtig ist, dass du die Lichter der anderen **richtig deutest**: Zeigt ein Fahrzeug beide Seitenlichter und ein Topplicht, kommt es auf dich zu. Siehst du nur ein weißes Hecklicht, fährt es von dir weg. Welche Lichter welches Fahrzeug führt und wie du Motor- von Segelfahrzeugen unterscheidest, erklärt ausführlich unser Artikel zur [Lichterführung](/blog/lichterfuehrung-erklaert/). Dieses Wissen ist nachts kein Prüfungsthema mehr, sondern unmittelbar praktisch: Aus der Lichterkombination leitest du ab, wer Vorfahrt hat und wer ausweichen muss.
+Genauso wichtig ist, dass du die Lichter der anderen **richtig deutest**: Zeigt ein Fahrzeug beide Seitenlichter und ein Topplicht, kommt es auf dich zu. Siehst du nur ein weißes Hecklicht, fährt es von dir weg. Welche Lichter welches Fahrzeug führt und wie du Motor- von Segelfahrzeugen unterscheidest, erklärt ausführlich der Artikel zur [Lichterführung](/blog/lichterfuehrung-erklaert/). Dieses Wissen ist nachts kein Prüfungsthema mehr, sondern unmittelbar praktisch: Aus der Lichterkombination leitest du ab, wer Vorfahrt hat und wer ausweichen muss.
 
 ## Sichere Geschwindigkeit und Ausguck
 
@@ -74,7 +74,7 @@ Zweitens die **sichere Geschwindigkeit** (KVR Regel 6): Fahr immer nur so schnel
 
 Ein generelles Nachtfahrverbot für Sportboote gibt es nicht. Du darfst also grundsätzlich auch nach Sonnenuntergang fahren, musst dich dabei aber an die geltenden Regeln halten. Dazu gehören vor allem die vorgeschriebene **Lichterführung**, die **sichere Geschwindigkeit**, der **Ausguck** und der Grundsatz der **guten Seemannschaft**, also vorausschauendes, rücksichtsvolles Verhalten.
 
-Wichtig: Auf einzelnen Revieren können **örtliche Einschränkungen** gelten, etwa auf bestimmten Binnengewässern, in Naturschutzgebieten oder in Hafenbereichen. Informiere dich deshalb vor einer Nachtfahrt über die Regeln deines konkreten Reviers. Grundlagen dazu, wo du mit deinem Schein überhaupt fahren darfst, findest du auf unserer Seite zum [SBF See](/sbf-see/). Wer die Ausweichregeln sicher beherrscht, ist auch nachts klar im Vorteil, mehr dazu im Artikel [Ausweichregeln und Vorfahrt auf dem Wasser](/blog/ausweichregeln-vorfahrt-wasser/).
+Wichtig: Auf einzelnen Revieren können **örtliche Einschränkungen** gelten, etwa auf bestimmten Binnengewässern, in Naturschutzgebieten oder in Hafenbereichen. Informiere dich deshalb vor einer Nachtfahrt über die Regeln deines konkreten Reviers. Grundlagen dazu, wo du mit deinem Schein überhaupt fahren darfst, findest du auf der Seite zum [SBF See](/sbf-see/). Wer die Ausweichregeln sicher beherrscht, ist auch nachts klar im Vorteil, mehr dazu im Artikel [Ausweichregeln und Vorfahrt auf dem Wasser](/blog/ausweichregeln-vorfahrt-wasser/).
 
 ## Tipps für deine erste Nachtfahrt
 

@@ -15,7 +15,7 @@ faq:
   - question: "Welcher Katalog gilt für meine UBI-Prüfung?"
     answer: "Für jede Prüfung seit dem 1. Oktober 2026 gilt der Gesamtfragenkatalog 2026. Entscheidend ist das Prüfungsdatum, nicht das Datum der Anmeldung."
   - question: "Was hat sich inhaltlich geändert?"
-    answer: "Der Katalog hat weiterhin 130 Fragen in fünf Abschnitten. Nach unserem Abgleich beider Fassungen sind gut 100 Fragen im Wortlaut gleich geblieben, elf wurden durch neue ersetzt, der Rest wurde umformuliert. Für die Praxis gilt eine neue Sprechfunktafel."
+    answer: "Der Katalog hat weiterhin 130 Fragen in fünf Abschnitten. Nach meinem Abgleich beider Fassungen sind gut 100 Fragen im Wortlaut gleich geblieben, elf wurden durch neue ersetzt, der Rest wurde umformuliert. Für die Praxis gilt eine neue Sprechfunktafel."
   - question: "Hat sich der Prüfungsaufbau des UBI geändert?"
     answer: "Nein. Die Theorie umfasst weiterhin 22 Multiple-Choice-Fragen in 60 Minuten, bestanden ab 17 richtigen Antworten, dazu der praktische Teil mit Textaufnahme, Textabgabe und Gerätebedienung."
 ---
@@ -38,7 +38,7 @@ Du musst nicht bei null anfangen. Der Katalog umfasst weiterhin **130 Fragen** i
 - Sprechfunk (29 Fragen)
 - Betriebsverfahren und Rangfolgen (22 Fragen)
 
-Wir haben beide Fassungen Frage für Frage verglichen: **Gut 100 der 130 Fragen** stehen im selben Wortlaut wieder drin. Wer die alte Fassung gelernt hat, kennt also den größten Teil.
+Ich habe beide Fassungen Frage für Frage verglichen: **Gut 100 der 130 Fragen** stehen im selben Wortlaut wieder drin. Wer die alte Fassung gelernt hat, kennt also den größten Teil.
 
 ## Diese Themen sind neu
 
@@ -69,13 +69,13 @@ Der **grundsätzliche Prüfungsaufbau** hat sich nicht geändert. Die theoretisc
 
 Auch die Rahmenbedingungen bleiben bestehen: Das **Mindestalter** für die UBI-Prüfung liegt bei **15 Jahren**, ein Vorbereitungskurs ist nicht vorgeschrieben, und die amtliche Gesamtgebühr für Zulassung, Prüfung und Erteilung des Zeugnisses liegt weiterhin bei rund **109 Euro**. Die Prüfung nehmen die Ausschüsse von DMYV und DSV ab.
 
-Wenn du dich fragst, ob überhaupt das UBI oder eher das SRC für dich das richtige Zeugnis ist, hilft dir unser Vergleich [UBI oder SRC](/blog/ubi-vs-src-funkschein/) bei der Einordnung. Grundsätzliche Infos zum Zeugnis findest du außerdem auf unserer Seite zum [UBI](/ubi/).
+Wenn du dich fragst, ob überhaupt das UBI oder eher das SRC für dich das richtige Zeugnis ist, hilft dir der Vergleich [UBI oder SRC](/blog/ubi-vs-src-funkschein/) bei der Einordnung. Grundsätzliche Infos zum Zeugnis findest du außerdem auf der Seite zum [UBI](/ubi/).
 
 ## Wie du dich jetzt am besten vorbereitest
 
 Arbeite konsequent mit dem **Gesamtfragenkatalog 2026** und achte besonders auf die neuen Fragen und die neue Sprechfunktafel. Älteres Lernmaterial erkennst du daran, dass es noch nach „MIB“ oder dem „ATIS-Killer“ fragt.
 
-Bewährt hat sich, die Abschnitte einzeln durchzuarbeiten, typische Fehlerquellen gezielt zu wiederholen und den praktischen Teil nicht zu kurz kommen zu lassen. Wenn du parallel den [SBF Binnen](/sbf-binnen/) machst, kannst du Funk- und Führerscheinvorbereitung gut bündeln, weil sich Themen wie Notsignale und Verhalten im Notfall berühren. Passend dazu ist unser Artikel zu den [Notsignalen auf See](/blog/notsignale-auf-see/).
+Bewährt hat sich, die Abschnitte einzeln durchzuarbeiten, typische Fehlerquellen gezielt zu wiederholen und den praktischen Teil nicht zu kurz kommen zu lassen. Wenn du parallel den [SBF Binnen](/sbf-binnen/) machst, kannst du Funk- und Führerscheinvorbereitung gut bündeln, weil sich Themen wie Notsignale und Verhalten im Notfall berühren. Passend dazu ist der Artikel zu den [Notsignalen auf See](/blog/notsignale-auf-see/).
 
 ## Fazit
 

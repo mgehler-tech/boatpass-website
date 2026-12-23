@@ -41,7 +41,7 @@ Unlike technical manoeuvres or navigation tasks, water conservation rarely invol
 
 Oil and fuel are among the biggest risks to waterways, since even small amounts create a visible film on the surface and are harmful to aquatic life. In practice, that means:
 
-- **Oil changes and engine maintenance** should be done on land or in designated areas with proper containment whenever possible, not on the water. For more on regular upkeep, see our article on [basic outboard motor maintenance](/en/blog/outboard-motor-basic-maintenance/).
+- **Oil changes and engine maintenance** should be done on land or in designated areas with proper containment whenever possible, not on the water. For more on regular upkeep, see the article on [basic outboard motor maintenance](/en/blog/outboard-motor-basic-maintenance/).
 - **Used oil and oil-soaked filters** belong in hazardous waste or at a used-oil collection point in the harbour, never in regular trash and definitely never in the water.
 - **Bilge water** may only be pumped overboard if it's genuinely free of oil and fuel residue. If an oil sheen shows up in the bilge, the water needs to be disposed of properly, for example via a bilge water disposal station in the harbour. Keeping oil-absorbent material on board helps soak up small spills in the bilge before they spread.
 - **Refueling** should be done carefully so fuel doesn't overflow. A rag or absorbent pad under the fill spout catches drips before they reach the water.
@@ -62,11 +62,11 @@ The principle is simple: nothing goes overboard, whether it's packaging, a cigar
 
 ## Nature Reserves and Navigation Restrictions
 
-Many stretches of water in Germany, particularly the Wadden Sea, bird sanctuaries, and shallow, reed-lined zones on inland lakes, are subject to special navigation restrictions. These can include temporary or permanent no-go zones, speed limits, or minimum distances from shore to protect nesting birds, spawning grounds, or sensitive plant life such as seagrass meadows. For an overview of different boating regions and their specifics, see our article on [boating regions in Germany](/en/blog/boating-regions-in-germany/).
+Many stretches of water in Germany, particularly the Wadden Sea, bird sanctuaries, and shallow, reed-lined zones on inland lakes, are subject to special navigation restrictions. These can include temporary or permanent no-go zones, speed limits, or minimum distances from shore to protect nesting birds, spawning grounds, or sensitive plant life such as seagrass meadows. For an overview of different boating regions and their specifics, see the article on [boating regions in Germany](/en/blog/boating-regions-in-germany/).
 
 Such rules are usually signposted locally and listed on official recreational boating charts or regional navigation regulations. Before heading into an unfamiliar area, check whether and where protected zones lie along your route, and plan accordingly rather than navigating by sight through marked areas.
 
-Even outside designated protected zones, keep a good distance from reed beds and plant growth when anchoring or navigating shallow water, both to protect the vegetation and to keep your own boat from running aground. For the basics of anchoring correctly, see our article [Anchoring Basics](/en/blog/anchoring-basics-anchor-types-mistakes/).
+Even outside designated protected zones, keep a good distance from reed beds and plant growth when anchoring or navigating shallow water, both to protect the vegetation and to keep your own boat from running aground. For the basics of anchoring correctly, see the article [Anchoring Basics](/en/blog/anchoring-basics-anchor-types-mistakes/).
 
 ## Noise and Wash
 
@@ -82,11 +82,11 @@ Avoid feeding water birds from your boat or in the harbour too, since it gets wi
 
 Antifouling coatings prevent algae and barnacle growth on the hull below the waterline, but many contain active ingredients that are toxic to aquatic organisms. Choose approved, environmentally friendly products where possible and follow the manufacturer's application instructions. When cleaning the hull below the waterline, for example before launching or during winter storage, removed antifouling material shouldn't be allowed to enter the water unfiltered; it needs to be caught and disposed of properly.
 
-Many harbours and boat ramps provide dedicated cleaning areas with collection basins or trays, so that material washed off the hull doesn't go straight into the water or the drainage system but is collected and disposed of properly instead. Use these facilities where available rather than improvising a cleaning job on the dock or directly in the water, and check with the harbour master if you're unsure which spots are designated for underwater cleaning. For more on winter storage and boat care, see our article on [winterizing a boat](/en/blog/winterizing-a-boat-checklist-for-winter-storage/).
+Many harbours and boat ramps provide dedicated cleaning areas with collection basins or trays, so that material washed off the hull doesn't go straight into the water or the drainage system but is collected and disposed of properly instead. Use these facilities where available rather than improvising a cleaning job on the dock or directly in the water, and check with the harbour master if you're unsure which spots are designated for underwater cleaning. For more on winter storage and boat care, see the article on [winterizing a boat](/en/blog/winterizing-a-boat-checklist-for-winter-storage/).
 
 ## Consequences of Violations
 
-Violations of water conservation rules, such as discharging oil or blackwater or entering a protected area without authorisation, can result in fines. The exact amount and any further consequences depend on the individual case and the responsible authority. For an overview of common violations on the water, see our article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/).
+Violations of water conservation rules, such as discharging oil or blackwater or entering a protected area without authorisation, can result in fines. The exact amount and any further consequences depend on the individual case and the responsible authority. For an overview of common violations on the water, see the article on [fines and violations on the water](/en/blog/fines-violations-on-the-water/).
 
 ## Sustainable Habits for Everyday Boating
 

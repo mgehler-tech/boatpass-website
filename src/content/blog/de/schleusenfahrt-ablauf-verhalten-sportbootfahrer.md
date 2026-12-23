@@ -50,7 +50,7 @@ Für dich als Bootsführer ist dieser technische Ablauf im Hintergrund weniger w
 ![Zwei grüne Lichter nebeneinander](../../../assets/catalog/binnen/30.webp)
 *Einfahrt frei, Gegenverkehr gesperrt. [Amtliche Frage 30](/sbf-basisfragen/#frage-30)*
 
-An jeder Schleuse regeln Lichtsignale, wann Einfahrt und Ausfahrt erlaubt sind. Das System ist bundesweit einheitlich und folgt der Binnenschifffahrtsstraßen-Ordnung (ähnlich geregelte Sichtzeichen kennst du vielleicht schon von beweglichen Brücken, mehr dazu in unserem Artikel zu [Brücken- und Durchfahrtshöhen](/blog/bruecken-durchfahrtshoehen-binnengewaesser/)):
+An jeder Schleuse regeln Lichtsignale, wann Einfahrt und Ausfahrt erlaubt sind. Das System ist bundesweit einheitlich und folgt der Binnenschifffahrtsstraßen-Ordnung (ähnlich geregelte Sichtzeichen kennst du vielleicht schon von beweglichen Brücken, mehr dazu im Artikel zu [Brücken- und Durchfahrtshöhen](/blog/bruecken-durchfahrtshoehen-binnengewaesser/)):
 
 - **Ein oder zwei rote Lichter:** Einfahrt verboten. Bleib auf Abstand und warte.
 - **Rot und Grün gleichzeitig:** Die Schleusung wird vorbereitet, die Einfahrt ist aber noch nicht freigegeben. Halte dich bereit, aber fahre noch nicht ein.
@@ -76,7 +76,7 @@ Sobald du deine Position erreicht hast, machst du fest, dazu mehr im nächsten A
 
 In der Kammer ändert sich der Wasserstand während der Schleusung um teils erhebliche Höhen, dein Boot muss diese Bewegung sicher mitmachen können. Deshalb gilt die wichtigste Grundregel für Leinen in der Schleuse: Niemals fest an Pollern, Haltekreuzen, Ringen oder Leitern belegen. Die Leine muss frei durchlaufen und mit der Hand nachgeführt werden können, sonst besteht die Gefahr, dass sich das Boot beim Steigen oder Sinken des Wassers an der Kammerwand verhakt und im schlimmsten Fall kentert oder unter Wasser gerät.
 
-Halte die Leinen während der gesamten Schleusung locker in der Hand und führe sie kontinuierlich nach, denn durch einströmendes oder ablaufendes Wasser können kurzzeitig spürbare Strömungen und Verwirbelungen in der Kammer entstehen. Achte darauf, dass dein Boot dabei nicht mit der Kammerwand, den Toren, Sicherungseinrichtungen oder Nachbarbooten kollidiert, hierfür sind gut positionierte Fender an beiden Bordseiten hilfreich (Details zu Fendereinsatz und Leinenführung findest du auch in unserem Artikel zum [An- und Ablegen](/blog/anlegen-ablegen-hafenmanoever/)).
+Halte die Leinen während der gesamten Schleusung locker in der Hand und führe sie kontinuierlich nach, denn durch einströmendes oder ablaufendes Wasser können kurzzeitig spürbare Strömungen und Verwirbelungen in der Kammer entstehen. Achte darauf, dass dein Boot dabei nicht mit der Kammerwand, den Toren, Sicherungseinrichtungen oder Nachbarbooten kollidiert, hierfür sind gut positionierte Fender an beiden Bordseiten hilfreich (Details zu Fendereinsatz und Leinenführung findest du auch im Artikel zum [An- und Ablegen](/blog/anlegen-ablegen-hafenmanoever/)).
 
 Stelle den Motor ab, sobald du festgemacht hast, und starte ihn erst wieder, wenn die Ausfahrt durch das grüne Signal freigegeben ist. Das reduziert Abgase in der geschlossenen Kammer und verhindert, dass Schraubenstrom benachbarte Boote oder Leinen anderer Besatzungen beeinträchtigt. Rauchen ist innerhalb der Kammer aus Sicherheitsgründen ebenfalls tabu.
 

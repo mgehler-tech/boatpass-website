@@ -236,7 +236,7 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
   color: var(--h-stbd-ink);
 }
 .cq-a.is-correct { border-color: var(--h-stbd); background: var(--h-stbd-wash); color: var(--h-ink); }
-.cq-a.is-correct .cq-key { border-color: var(--h-stbd); background: var(--h-stbd); color: #fff; }
+.cq-a.is-correct .cq-key { border-color: var(--h-stbd-fill); background: var(--h-stbd-fill); color: #fff; }
 /* Auf schmalen Screens stiehlt die rechts stehende „Richtig“-Marke der richtigen
    Antwort rund 80px Textbreite: ihr Antworttext bricht dadurch eine Zeile früher
    um und wirkt gequetscht, während die übrigen Antworten über die volle Breite
@@ -358,6 +358,7 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
 @media (forced-colors: active) { .pt-sheet input:checked + .pt-sheet-face { outline: 3px solid Highlight; outline-offset: -3px; } }
 @media (prefers-reduced-motion: reduce) { .pt-sheet-face { transition: none; } }
 .pt-start, .pt-submit { cursor: pointer; border: 0; }
+.pt-start[aria-busy='true'] { cursor: progress; }
 /* Klebende Leiste während des Bogens (top 72px = Kopfzeile 64px + Rand + Luft).
    Zähler und Zeit links, Knöpfe rechts, darunter ein schmaler Fortschrittsbalken.
    Passt die Zeile nicht (375 px), rutschen die Knöpfe in eine zweite Zeile und
@@ -401,6 +402,8 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
 @media (max-width: 559px) {
   .pt-bar-actions { flex-basis: 100%; }
   .pt-bar-btn { flex: 1 1 0; }
+  /* Drei gleich breite Knöpfe unter dem Ergebnis statt zwei breiten und einem schmalen. */
+  .pt-result-actions .cq-toggle { flex: 1 1 100%; justify-content: center; }
 }
 /* Fortschritt als Fläche statt Linie: Spur in --h-line, Füllung in Markenblau.
    Die Zahl steht daneben als Text, der Balken ist nur die schnelle Orientierung. */

@@ -38,7 +38,7 @@ For **muscle-powered boats** such as rowing boats, canoes, kayaks, or stand-up p
 That said, "allowed" doesn't automatically mean "safe without preparation." A few things matter for a safe start:
 
 - **Swimming ability:** children should be confident swimmers before heading out independently in a small boat.
-- **A properly fitted life jacket:** children's life jackets come with lower buoyancy and a child-friendly cut, matched to body weight. Our article on [life jackets and buoyancy classes](/en/blog/life-jacket-buoyancy-classes/) explains which class fits which situation.
+- **A properly fitted life jacket:** children's life jackets come with lower buoyancy and a child-friendly cut, matched to body weight. The article on [life jackets and buoyancy classes](/en/blog/life-jacket-buoyancy-classes/) explains which class fits which situation.
 - **Reasonable supervision:** even without a fixed legal ratio, a good rule of thumb is having at least one adult on board per boat carrying children who can step in and help if needed.
 - **A suitable stretch of water:** calm, manageable waters without heavy boat traffic are far better for getting started than busy fairways or the open sea.
 
@@ -64,7 +64,7 @@ Once a motor is involved, the rules get stricter. On Germany's **inland waterway
 
 There is one exception on the stretches individually listed in section 1.09 no. 5 BinSchStrO (including parts of the Aller, Lahn, Fulda, Werra, Weser, Saale and Peene): age **12** is enough there if the boat is no longer than 5 m, the engine has at most 3.68 kW (5 hp) and the helmsperson carries the membership card of a club belonging to a recognised national water sports federation.
 
-That includes the popular **15-hp rule**: motorboats with a rated output up to and including 15 hp (11.03 kW) can be operated without an official recreational boating licence, but on inland waters, apart from this exception, only from age 16 onward. You can read more about this rule and its exceptions (Lake Constance, regional special zones) in our article [boating without a licence](/en/blog/boating-without-license-15-hp/). So outside the listed stretches, a twelve- or fourteen-year-old is not allowed to independently operate even a small, licence-free motorboat on inland waters.
+That includes the popular **15-hp rule**: motorboats with a rated output up to and including 15 hp (11.03 kW) can be operated without an official recreational boating licence, but on inland waters, apart from this exception, only from age 16 onward. You can read more about this rule and its exceptions (Lake Constance, regional special zones) in the article [boating without a licence](/en/blog/boating-without-license-15-hp/). So outside the listed stretches, a twelve- or fourteen-year-old is not allowed to independently operate even a small, licence-free motorboat on inland waters.
 
 ### At Sea: No Statutory Minimum Age for Licence-Free Boats
 
@@ -84,7 +84,7 @@ You don't need to have reached the full minimum age before working toward the re
 - **SBF Coastal:** from age 16, register from 15 years and 9 months
 - **SBF Inland under sail:** already from age 14, register from 13 years and 9 months
 
-We've covered all the registration requirements in detail, from the medical certificate to parental consent, in our article on [requirements for the recreational boating licence](/en/blog/boating-license-requirements/). Important for families: **minors** need the written **consent of a parent or legal guardian** to register, and generally don't need a separate background check of their own.
+I've covered all the registration requirements in detail, from the medical certificate to parental consent, in the article on [requirements for the recreational boating licence](/en/blog/boating-license-requirements/). Important for families: **minors** need the written **consent of a parent or legal guardian** to register, and generally don't need a separate background check of their own.
 
 Anyone eyeing the [SBF Inland](/en/sbf-inland/) or [SBF Coastal](/en/sbf-coastal/) ahead of time can put the waiting period before reaching the minimum age to good use by studying the theory, for example with the official question catalogue in the BoatPass app.
 
@@ -104,14 +104,14 @@ How closely supervision needs to be handled always depends on the child's age, e
 
 ## Kids at the Helm on a Charter Boat
 
-A common scenario in practice: the family is out on a chartered boat, one parent holds the SBF, and the child would like to steer for a while under supervision. On inland waterways that is only possible from age 16, because the helm of a motorboat must always be manned by someone aged at least 16 there (section 1.09 BinSchStrO, see the exception above). On sea shipping lanes there is no such age limit. It doesn't change the legal responsibility: the person registered as skipper and holding the recreational boating licence remains the **responsible operator** at all times. They must be able to step in the moment a situation gets too demanding, and they carry the responsibility in an emergency, even if the child happened to be at the helm. For more on weighing whether owning a boat or chartering fits your family better, see our article on [owning versus chartering a boat](/en/blog/own-boat-or-charter-boat-sbf/).
+A common scenario in practice: the family is out on a chartered boat, one parent holds the SBF, and the child would like to steer for a while under supervision. On inland waterways that is only possible from age 16, because the helm of a motorboat must always be manned by someone aged at least 16 there (section 1.09 BinSchStrO, see the exception above). On sea shipping lanes there is no such age limit. It doesn't change the legal responsibility: the person registered as skipper and holding the recreational boating licence remains the **responsible operator** at all times. They must be able to step in the moment a situation gets too demanding, and they carry the responsibility in an emergency, even if the child happened to be at the helm. For more on weighing whether owning a boat or chartering fits your family better, see the article on [owning versus chartering a boat](/en/blog/own-boat-or-charter-boat-sbf/).
 
 ## Practical Tips for a Safe Start
 
 A few simple principles tend to make a child's first boating experiences positive ones:
 
 - **Start small:** calm water, light traffic, short distances. The move from riding along to actively steering should happen gradually.
-- **Life jacket on, always, even practising in the marina basin.** Children should get used early to the idea that the jacket is simply part of boating. What else matters with [children and dogs on board](/en/blog/dogs-and-children-on-board-safety/) is summed up in our safety guide.
+- **Life jacket on, always, even practising in the marina basin.** Children should get used early to the idea that the jacket is simply part of boating. What else matters with [children and dogs on board](/en/blog/dogs-and-children-on-board-safety/) is summed up in the safety guide.
 - **Hand over responsibility step by step:** start with simple tasks like holding a course in open, clear conditions, and only later work up to more complex manoeuvres like docking under close guidance.
 - **Explain the rules early:** even before children are allowed to steer themselves, it helps to introduce basic rules, like navigation lights, right of way, or how to behave around other boats, in a playful way. That makes the later step into studying for their own theory exam much easier.
 - **Use club programs:** youth sailing courses with qualified instructors offer a structured, safe framework that parents alone often can't provide.

@@ -702,6 +702,11 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
     .logo-link { gap: 5px; font-size: var(--h-t5); }
     .logo-link :global(img) { width: 24px; height: 24px; }
   }
+  /* Außendisplay eines Falthandys (280 px) oder Android mit 150 bis 200 %
+     Seitenzoom: Der Menüknopf muss im Bild bleiben. „App laden“ steht auch im
+     Menü, der Schriftzug weicht zuletzt. */
+  @media (max-width: 299.98px) { .site-cta.h-btn--sm { display: none; } }
+  @media (max-width: 229.98px) { .logo-word { display: none; } }
   /* Fünf Menüpunkte: Zwischen 1024 und 1160 px rücken sie enger zusammen,
      statt dass „So lernst du“ in drei Zeilen bricht. */
   .site-nav :is(.nav-link, .nav-split) { white-space: nowrap; }
@@ -901,11 +906,12 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
     overflow: hidden;
     transition: grid-template-rows 0.3s var(--h-ease);
   }
-  .mobile-subnav { display: flex; flex-direction: column; gap: 1px; overflow: hidden; padding: 2px 0 8px; }
+  .mobile-subnav { display: flex; flex-direction: column; gap: 1px; overflow: hidden; }
   .accordion-open .mobile-accordion-body { grid-template-rows: 1fr; }
   /* Zugeklappt nicht per Tab erreichbar (Audit 2, Z2; WCAG 2.4.7). */
-  .mobile-subnav { visibility: hidden; transition: visibility 0.3s; }
-  .accordion-open .mobile-subnav { visibility: visible; }
+  .mobile-subnav { visibility: hidden; transition: visibility 0.3s, padding 0.3s var(--h-ease); }
+  /* Innenabstand erst offen, sonst wären zugeklappte Zeilen 10 px höher als die übrigen. */
+  .accordion-open .mobile-subnav { visibility: visible; padding: 2px 0 8px; }
   .accordion-open .accordion-chevron { transform: rotate(180deg); border-color: var(--h-blue); }
 
   .mobile-nav-sublink {

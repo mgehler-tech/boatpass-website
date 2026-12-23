@@ -1,7 +1,7 @@
 ---
 title: "UBI or SRC – Which German Radio Licence Do You Need?"
 seoTitle: "UBI or SRC: Which Radio Licence Do You Need?"
-description: "UBI or SRC? We explain the difference between inland and coastal VHF radio licences in Germany, exam structure, costs, and which one you need."
+description: "UBI or SRC? I explain the difference between inland and coastal VHF radio licences in Germany, exam structure, costs, and which one you need."
 date: 2026-07-02
 updated: 2026-11-30
 tags: ["Exam Knowledge"]
@@ -115,13 +115,13 @@ In that case, it makes sense to get the SRC first, since its content is more ext
 
 ## What About Offshore? The LRC
 
-If you want to communicate beyond VHF range, for example on longer offshore passages, the SRC alone is not sufficient. Exactly when that point is reached is covered in our article [LRC radio certificate: when the SRC is no longer enough](/en/blog/lrc-radio-certificate-when-src-is-not-enough/). That is where the [**Long Range Certificate (LRC)**](/en/lrc/) comes in, which additionally covers medium and short wave radio as well as satellite communication under GMDSS, and applies to sea areas A1 through A4. For most coastal areas of the North Sea and Baltic Sea, however, the SRC is entirely sufficient.
+If you want to communicate beyond VHF range, for example on longer offshore passages, the SRC alone is not sufficient. Exactly when that point is reached is covered in the article [LRC radio certificate: when the SRC is no longer enough](/en/blog/lrc-radio-certificate-when-src-is-not-enough/). That is where the [**Long Range Certificate (LRC)**](/en/lrc/) comes in, which additionally covers medium and short wave radio as well as satellite communication under GMDSS, and applies to sea areas A1 through A4. For most coastal areas of the North Sea and Baltic Sea, however, the SRC is entirely sufficient.
 
 ## How to Prepare
 
 Neither exam requires a mandatory course, and the official question catalogues are freely accessible and can be studied independently. Still, it helps to bring some structure to your preparation: work through the topic blocks one at a time, repeatedly practice the questions you tend to get wrong, and don't neglect the practical component (operating the equipment, transmitting a distress call), since it is graded just as rigorously as the theory. A revised question catalogue takes effect for the UBI on October 1, 2026 – see what's changing in the [UBI question catalogue 2026](/en/blog/ubi-question-catalog-2026/) article.
 
-If you're also preparing for the [SBF Binnen](/en/sbf-inland/) or the [SBF See](/en/sbf-coastal/), it's worth bundling your radio and boating licence preparation, since some topics such as distress signals and emergency conduct overlap. You can read more in our article on [distress signals at sea](/en/blog/distress-signals-at-sea/).
+If you're also preparing for the [SBF Binnen](/en/sbf-inland/) or the [SBF See](/en/sbf-coastal/), it's worth bundling your radio and boating licence preparation, since some topics such as distress signals and emergency conduct overlap. You can read more in the article on [distress signals at sea](/en/blog/distress-signals-at-sea/).
 
 ## Conclusion
 

@@ -81,7 +81,7 @@ Exactly [which documents are required](/en/blog/boating-license-requirements/) d
 
 You can often take the exam shortly **before** reaching the minimum age – the licence is then issued on your birthday.
 
-When children and teenagers may take the helm themselves – and when they can do so without supervision – is explained in our guide to the [minimum age for children and teenagers at the helm](/en/blog/minimum-age-children-boat-germany/).
+When children and teenagers may take the helm themselves – and when they can do so without supervision – is explained in the guide to the [minimum age for children and teenagers at the helm](/en/blog/minimum-age-children-boat-germany/).
 
 ## Theory and Practical: One Date or Two?
 
@@ -100,7 +100,7 @@ The associations' **exam fees** are largely standardized nationwide and are char
 - Fee for issuing the licence
 - Costs for the medical certificate and passport photo
 
-If you combine SBF Binnen and See, you save, because parts of the exam and fees overlap. You'll find a detailed breakdown in our article on SBF costs.
+If you combine SBF Binnen and See, you save, because parts of the exam and fees overlap. You'll find a detailed breakdown in the article on SBF costs.
 
 ## Here's How to Proceed – The Checklist
 

@@ -33,7 +33,7 @@ Deutschland bietet eine überraschend große Bandbreite an Wassersport-Revieren,
 
 ## SBF Binnen oder SBF See – die Grundunterscheidung
 
-Bevor es um einzelne Reviere geht, kurz zur Grundregel: Der **[SBF Binnen](/sbf-binnen/)** gilt auf Binnenschifffahrtsstraßen, also auf den Flüssen, Kanälen und Seen, die Bundeswasserstraßen sind. Der **[SBF See](/sbf-see/)** gilt auf Seeschifffahrtsstraßen, also an der Küste von Nord- und Ostsee sowie auf den Unterläufen einzelner Flüsse, die noch zu den Seeschifffahrtsstraßen zählen. Wo genau die Grenze zwischen beiden verläuft, zum Beispiel auf der Elbe oder der Trave, erklärt unser Artikel [SBF-Gültigkeit: Welcher Schein gilt wo?](/blog/sbf-gueltigkeit-welcher-schein-wo/) im Detail. Wenn du dir bei deinem konkreten Vorhaben unsicher bist, hilft dir unser [Bootsführerschein-Finder](/tools/welcher-bootsfuehrerschein/) mit wenigen Fragen weiter.
+Bevor es um einzelne Reviere geht, kurz zur Grundregel: Der **[SBF Binnen](/sbf-binnen/)** gilt auf Binnenschifffahrtsstraßen, also auf den Flüssen, Kanälen und Seen, die Bundeswasserstraßen sind. Der **[SBF See](/sbf-see/)** gilt auf Seeschifffahrtsstraßen, also an der Küste von Nord- und Ostsee sowie auf den Unterläufen einzelner Flüsse, die noch zu den Seeschifffahrtsstraßen zählen. Wo genau die Grenze zwischen beiden verläuft, zum Beispiel auf der Elbe oder der Trave, erklärt der Artikel [SBF-Gültigkeit: Welcher Schein gilt wo?](/blog/sbf-gueltigkeit-welcher-schein-wo/) im Detail. Wenn du dir bei deinem konkreten Vorhaben unsicher bist, hilft dir der [Bootsführerschein-Finder](/tools/welcher-bootsfuehrerschein/) mit wenigen Fragen weiter.
 
 ## Beliebte Binnenreviere
 
@@ -51,17 +51,17 @@ Die großen Flüsse Rhein, Mosel und Donau zählen ebenfalls zu den Binnenschiff
 
 ### Bodensee
 
-Der Bodensee ist ein Sonderfall unter den deutschen Binnengewässern: Statt des SBF gilt hier das **Bodensee-Schifferpatent (BSP)**, das nach einer eigenen internationalen Vereinbarung der Anliegerstaaten Deutschland, Österreich und Schweiz geregelt ist. Wer mit dem Motorboot auf dem Bodensee unterwegs sein möchte, kommt an dieser Besonderheit nicht vorbei. Alles Wichtige dazu, auch zum Verhältnis zwischen BSP und SBF, erklärt unser Artikel [Bodensee-Schifferpatent: Wann brauchst du es statt des SBF?](/blog/bodensee-schifferpatent/).
+Der Bodensee ist ein Sonderfall unter den deutschen Binnengewässern: Statt des SBF gilt hier das **Bodensee-Schifferpatent (BSP)**, das nach einer eigenen internationalen Vereinbarung der Anliegerstaaten Deutschland, Österreich und Schweiz geregelt ist. Wer mit dem Motorboot auf dem Bodensee unterwegs sein möchte, kommt an dieser Besonderheit nicht vorbei. Alles Wichtige dazu, auch zum Verhältnis zwischen BSP und SBF, erklärt der Artikel [Bodensee-Schifferpatent: Wann brauchst du es statt des SBF?](/blog/bodensee-schifferpatent/).
 
 ## Die Küstenreviere: Nordsee und Ostsee
 
 ### Ostsee
 
-Die Ostsee mit Revieren wie der Kieler Förde, der Flensburger Förde, der Schlei oder dem Gebiet um Fehmarn gehört zu den beliebtesten Charterrevieren Deutschlands. Der geringere Tidenhub im Vergleich zur Nordsee macht die Ostsee für viele Einsteiger zugänglicher, dennoch handelt es sich um Seeschifffahrtsstraßen, für die der **SBF See** erforderlich ist. Wer sich mit der Betonnung in diesem Revier vertraut machen möchte, findet dazu Hintergrund in unserem Artikel [Betonnung Nordsee vs. Ostsee](/blog/betonnung-nordsee-ostsee-unterschiede/), der die Unterschiede im Lateralsystem beider Reviere erklärt.
+Die Ostsee mit Revieren wie der Kieler Förde, der Flensburger Förde, der Schlei oder dem Gebiet um Fehmarn gehört zu den beliebtesten Charterrevieren Deutschlands. Der geringere Tidenhub im Vergleich zur Nordsee macht die Ostsee für viele Einsteiger zugänglicher, dennoch handelt es sich um Seeschifffahrtsstraßen, für die der **SBF See** erforderlich ist. Wer sich mit der Betonnung in diesem Revier vertraut machen möchte, findet dazu Hintergrund im Artikel [Betonnung Nordsee vs. Ostsee](/blog/betonnung-nordsee-ostsee-unterschiede/), der die Unterschiede im Lateralsystem beider Reviere erklärt.
 
 ### Nordsee
 
-Die Nordsee, insbesondere das Wattenmeer und die Ostfriesischen Inseln, stellt höhere Anforderungen an die Planung als die Ostsee. Der ausgeprägte Tidenhub bedeutet, dass Wassertiefen und Fahrrinnen sich im Tagesverlauf spürbar verändern, sodass eine sorgfältige Törnplanung unverzichtbar ist. Auch hier gilt der **SBF See**. Wie du den Wasserstand zwischen Hoch- und Niedrigwasser abschätzt, erklärt unser Artikel zur [Zwölftelregel](/blog/gezeiten-zwoelftelregel/), der auch als Grundlage für die Prüfung dient.
+Die Nordsee, insbesondere das Wattenmeer und die Ostfriesischen Inseln, stellt höhere Anforderungen an die Planung als die Ostsee. Der ausgeprägte Tidenhub bedeutet, dass Wassertiefen und Fahrrinnen sich im Tagesverlauf spürbar verändern, sodass eine sorgfältige Törnplanung unverzichtbar ist. Auch hier gilt der **SBF See**. Wie du den Wasserstand zwischen Hoch- und Niedrigwasser abschätzt, erklärt der Artikel zur [Zwölftelregel](/blog/gezeiten-zwoelftelregel/), der auch als Grundlage für die Prüfung dient.
 
 ### Verbindende Kanäle
 
@@ -83,7 +83,7 @@ Neben der grundsätzlichen Unterscheidung zwischen SBF Binnen, SBF See und dem B
 
 ## Reviere ganz ohne Führerschein
 
-Nicht jedes Revier erfordert zwingend einen Sportbootführerschein. Bis 15 PS (11,03 kW) mit Verbrennungsmotor oder 7,5 kW Dauerleistung mit Elektromotor darfst du in Deutschland unter bestimmten Voraussetzungen führerscheinfrei fahren, allerdings gibt es dabei wichtige Ausnahmen und regionale Besonderheiten. Wer sich für ein kleineres, leistungsschwächeres Boot interessiert oder erst einmal ohne Prüfung Erfahrung sammeln möchte, findet die Details dazu in unserem Artikel [Boot fahren ohne Führerschein – die 15-PS-Regel](/blog/boot-fahren-ohne-fuehrerschein-15-ps/).
+Nicht jedes Revier erfordert zwingend einen Sportbootführerschein. Bis 15 PS (11,03 kW) mit Verbrennungsmotor oder 7,5 kW Dauerleistung mit Elektromotor darfst du in Deutschland unter bestimmten Voraussetzungen führerscheinfrei fahren, allerdings gibt es dabei wichtige Ausnahmen und regionale Besonderheiten. Wer sich für ein kleineres, leistungsschwächeres Boot interessiert oder erst einmal ohne Prüfung Erfahrung sammeln möchte, findet die Details dazu im Artikel [Boot fahren ohne Führerschein – die 15-PS-Regel](/blog/boot-fahren-ohne-fuehrerschein-15-ps/).
 
 ## Welches Revier passt zu dir?
 

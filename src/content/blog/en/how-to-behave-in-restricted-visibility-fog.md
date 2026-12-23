@@ -58,13 +58,13 @@ This radar-specific rule mainly concerns larger vessels equipped with radar. For
 
 ## Sound signals in restricted visibility
 
-So that other vessels can detect you even without visual contact, **sound signals are mandatory** in restricted visibility. Vessels underway (a power-driven vessel making way or stopped and making no way, or a sailing vessel) sound their signal at sea at intervals of not more than two minutes. A vessel at anchor, by contrast, draws attention to herself by ringing her bell, at shorter intervals of not more than one minute. The exact tone sequences for sea and inland waters, including the most common mix-ups between the two, are covered in detail in our article [Sound signals for the SBF exam](/en/blog/sound-signals-sbf-explained/).
+So that other vessels can detect you even without visual contact, **sound signals are mandatory** in restricted visibility. Vessels underway (a power-driven vessel making way or stopped and making no way, or a sailing vessel) sound their signal at sea at intervals of not more than two minutes. A vessel at anchor, by contrast, draws attention to herself by ringing her bell, at shorter intervals of not more than one minute. The exact tone sequences for sea and inland waters, including the most common mix-ups between the two, are covered in detail in the article [Sound signals for the SBF exam](/en/blog/sound-signals-sbf-explained/).
 
 Practically speaking: even small recreational boats should carry a working **horn or fog horn** loud enough to be heard, kept within easy reach so it is ready to use the moment fog rolls in unexpectedly.
 
 ## Navigation lights, even during the day
 
-One detail that is often overlooked in practice: in restricted visibility you must show your **navigation lights, even during daylight hours**. Navigation lights are not only meant for darkness; they are mandatory whenever visibility is reduced, whether that means dense fog at ten in the morning or a snow squall in the afternoon. Which lights apply to which type of vessel is explained in detail in our article [Navigation lights explained](/en/blog/navigation-lights-explained/).
+One detail that is often overlooked in practice: in restricted visibility you must show your **navigation lights, even during daylight hours**. Navigation lights are not only meant for darkness; they are mandatory whenever visibility is reduced, whether that means dense fog at ten in the morning or a snow squall in the afternoon. Which lights apply to which type of vessel is explained in detail in the article [Navigation lights explained](/en/blog/navigation-lights-explained/).
 
 ## Restricted visibility on inland waterways
 
@@ -81,7 +81,7 @@ A typical example from practice: you are cruising a canal when a fog bank sudden
 Beyond the formal rules, a few simple habits help make sure a trip in restricted visibility does not turn into a real risk:
 
 - **Reconsider the trip early:** if the forecast calls for fog, plan your route so you can wait it out in a harbour or a sheltered mooring if needed.
-- **Log your position:** regularly record your position, course, and speed, whether on a chartplotter or through dead reckoning, so you always know where you are even without visibility. Our article on [modern navigation](/en/blog/gps-chartplotter-vhf-modern-navigation/) explains how GPS, chartplotters, and VHF radios work together.
+- **Log your position:** regularly record your position, course, and speed, whether on a chartplotter or through dead reckoning, so you always know where you are even without visibility. The article on [modern navigation](/en/blog/gps-chartplotter-vhf-modern-navigation/) explains how GPS, chartplotters, and VHF radios work together.
 - **Throttle back to listen:** sound signals and the wash of other vessels are hard to hear over a wide-open throttle.
 - **Do not push on hoping for the best:** if visibility gets so poor that you can no longer navigate safely, anchoring or mooring is the better choice than continuing an uncertain passage.
 - **Use known landmarks and buoyage:** buoys, beacons, and distinctive shoreline features help you orient yourself if you already know the waters. Understanding the [lateral buoyage system](/en/blog/sea-marks-lateral-system-explained/) is useful background knowledge here.

@@ -30,7 +30,7 @@ A **traffic separation scheme (TSS)** guides opposing traffic flows into separat
 - **Separation zone or line:** the area in the middle that separates the opposing lanes. It should generally be kept clear.
 - **Inshore traffic zone:** the area between the landward boundary of the TSS and the coast, intended for small craft and local traffic.
 
-Traffic separation schemes are marked on the **nautical chart** and, in busy areas, are often monitored from shore stations. For how to read such chart symbols, see our article on [reading a nautical chart](/en/blog/how-to-read-a-nautical-chart/).
+Traffic separation schemes are marked on the **nautical chart** and, in busy areas, are often monitored from shore stations. For how to read such chart symbols, see the article on [reading a nautical chart](/en/blog/how-to-read-a-nautical-chart/).
 
 ## Why This Matters for Recreational Boaters
 

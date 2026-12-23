@@ -256,7 +256,7 @@ export const en: Translations = {
     cta: 'Start for free',
   },
   blogInlineCta: {
-    title: 'Prefer studying on your phone?',
+    title: 'Prefer studying in the app?',
     subtitle: 'The official question catalogue with an explanation for every answer, free to try.',
     cta: 'Start for free',
     navChart: {

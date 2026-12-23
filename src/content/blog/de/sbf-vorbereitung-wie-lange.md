@@ -89,7 +89,7 @@ Erfahrungsgemäß sind das die drei zeitintensivsten Bereiche. Die Prozentangabe
 
 ### 1. Lichterführung (ca. 30–40% der Lernzeit)
 
-Welches Boot zeigt welches Licht, in welcher Situation? Das klingt einfach, aber die Variationen sind zahlreich: Motorboote in Fahrt, ankernde Boote, Segelboote, Schlepper, Fischereifahrzeuge – jedes hat andere Vorschriften. Dazu kommen Nacht- und Nebelsituationen. Einen kompletten Überblick gibt unser Beitrag [Lichterführung erklärt](/blog/lichterfuehrung-erklaert/).
+Welches Boot zeigt welches Licht, in welcher Situation? Das klingt einfach, aber die Variationen sind zahlreich: Motorboote in Fahrt, ankernde Boote, Segelboote, Schlepper, Fischereifahrzeuge – jedes hat andere Vorschriften. Dazu kommen Nacht- und Nebelsituationen. Einen kompletten Überblick gibt der Beitrag [Lichterführung erklärt](/blog/lichterfuehrung-erklaert/).
 
 **Tipp:** Lerne Lichterführung mit Bildern, nicht mit Text. Die Abbildungen im amtlichen Fragenkatalog sind eindeutig – visualisiere jede Situation. Die passenden Fragen für den Binnenschein gehst du unter [Lichter und Sichtzeichen im SBF Binnen](/sbf-binnen-pruefungsfragen/lichter-und-sichtzeichen/) durch.
 

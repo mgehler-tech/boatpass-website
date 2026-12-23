@@ -68,7 +68,8 @@ const strings = {
   wrong: de ? 'Falsch' : 'Wrong',
   open: de ? 'Nicht beantwortet' : 'Not answered',
   more: de ? 'Frage mit Erklärung ansehen' : 'See question with explanation',
-  error: de ? 'Die Fragen konnten nicht geladen werden. Bitte lade die Seite neu.' : 'The questions could not be loaded. Please reload the page.',
+  error: de ? 'Die Fragen konnten nicht geladen werden. Prüfe deine Verbindung und versuch es noch einmal.' : 'The questions could not be loaded. Check your connection and try again.',
+  loading: de ? 'Fragen werden geladen …' : 'Loading questions …',
   // Restzeit statt Stoppuhr (Audit 2, U2). Nach Ablauf nur ein Hinweis, der Bogen bleibt offen.
   left: de ? 'noch {t} min' : '{t} min left',
   over: de ? 'Zeit abgelaufen' : 'Time is up',
@@ -146,6 +147,8 @@ const maxMinutes = { plain: 45, segel: 60 };
       </label>
     )}
     <button type="submit" class="h-btn h-btn--plain pt-start" data-pt-start>{strings.startRandom}</button>
+    {/* Ladefehler: Die Auswahl bleibt stehen, derselbe Knopf versucht es noch einmal. */}
+    <p class="pg-notice pg-notice--error" role="alert" data-pt-error hidden></p>
   </form>
   </div>
 
@@ -352,7 +355,7 @@ const maxMinutes = { plain: 45, segel: 60 };
       // Alles beantwortet: Der Sprung hat kein Ziel mehr, übrig bleibt Abgeben.
       nextBtn.hidden = n === total;
       barSubmit.hidden = total === 0;
-      // Beim Ladefehler (total 0) keinen leeren Fortschrittsbalken mit "0 von 0" ansagen.
+      // Vor dem ersten Bogen (total 0) keinen leeren Balken mit "0 von 0" ansagen.
       meter.hidden = total === 0;
     };
     const showBar = (on: boolean) => {
@@ -430,6 +433,7 @@ const maxMinutes = { plain: 45, segel: 60 };
     }
 
     const startBtn = setup.querySelector<HTMLButtonElement>('[data-pt-start]')!;
+    const loadError = setup.querySelector<HTMLElement>('[data-pt-error]')!;
     const labelStart = () => {
       const id = String(new FormData(setup).get('sheet'));
       startBtn.textContent = id === 'random' ? s.startRandom : fill(s.startSheet, { n: id });
@@ -441,18 +445,25 @@ const maxMinutes = { plain: 45, segel: 60 };
 
     setup.addEventListener('submit', async e => {
       e.preventDefault();
+      if (startBtn.getAttribute('aria-busy') === 'true') return;
       const fd = new FormData(setup);
       withSegel = fd.get('segel') === 'on';
+      loadError.hidden = true;
+      startBtn.setAttribute('aria-busy', 'true');
+      // Bei schneller Verbindung kein Aufblitzen des Ladetextes.
+      const slow = window.setTimeout(() => { startBtn.textContent = s.loading; }, 200);
       try {
         const d = await load();
         render(pick(d, String(fd.get('sheet'))));
       } catch {
-        // Keine alten Fragen eines vorigen Bogens stehen lassen; die Leiste
-        // zeigt dann nur den Fehler, ohne Sprung- und Abgeben-Knopf.
-        current = [];
-        list.replaceChildren();
-        updateCount();
-        count.textContent = s.error;
+        // Auswahl stehen lassen: Der Startknopf ist zugleich „noch einmal“.
+        loadError.textContent = s.error;
+        loadError.hidden = false;
+        return;
+      } finally {
+        clearTimeout(slow);
+        startBtn.removeAttribute('aria-busy');
+        labelStart();
       }
       sheetId = String(fd.get('sheet'));
       drop();

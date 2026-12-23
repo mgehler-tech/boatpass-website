@@ -53,7 +53,7 @@ After months in winter storage, most boat owners want to cast off the moment the
 
 ## Why a systematic spring check pays off
 
-A boat that's sat idle for months changes during that time, even if it was carefully winterized. Seals can become brittle, moisture can build up unnoticed in enclosed spaces, and small animals often look for shelter in cushions or wiring over winter. A structured check before the first launch catches these problems while you're still ashore and have time to fix them, instead of discovering them out on the water. If you followed our [winterizing checklist](/en/blog/winterizing-a-boat-checklist-for-winter-storage/) carefully in autumn, spring usually means less work, but it's still worth going through every point.
+A boat that's sat idle for months changes during that time, even if it was carefully winterized. Seals can become brittle, moisture can build up unnoticed in enclosed spaces, and small animals often look for shelter in cushions or wiring over winter. A structured check before the first launch catches these problems while you're still ashore and have time to fix them, instead of discovering them out on the water. If you followed the [winterizing checklist](/en/blog/winterizing-a-boat-checklist-for-winter-storage/) carefully in autumn, spring usually means less work, but it's still worth going through every point.
 
 ## Checking the hull and underwater areas
 
@@ -62,7 +62,7 @@ Before the boat goes back in the water, it's worth giving the hull a thorough lo
 - **Check the hull for cracks, blisters, or damage.** Osmosis blisters, cracks in the gelcoat, or damage to the underwater hull should be identified, and repaired professionally if needed, before launching.
 - **Check the antifouling and refresh it if necessary.** Whether a touch-up or a full repaint is needed depends on the condition of the coating and how long it's been since the last application. When in doubt, a workshop or the antifouling manufacturer can advise.
 - **Check seacocks, through-hulls, and hoses.** Every opening below the waterline, along with its hoses and clamps, should be checked for cracks, brittleness, and a secure fit before the boat goes back in the water.
-- **Check sacrificial anodes on the hull.** As with an outboard, a heavily worn anode no longer protects reliably against corrosion and should be replaced in time. You'll find more on this in our article on [outboard motor basic maintenance](/en/blog/outboard-motor-basic-maintenance/).
+- **Check sacrificial anodes on the hull.** As with an outboard, a heavily worn anode no longer protects reliably against corrosion and should be replaced in time. You'll find more on this in the article on [outboard motor basic maintenance](/en/blog/outboard-motor-basic-maintenance/).
 - **Check the propeller and rudder assembly.** A look at the propeller blades, shaft, and rudder reveals any damage that may have occurred during storage or transport.
 
 ## Getting the engine ready
@@ -70,7 +70,7 @@ Before the boat goes back in the water, it's worth giving the hull a thorough lo
 The engine needs particular attention after winter storage before it's ready for regular use again:
 
 - **Check the oil level and condition.** If an oil change was done before storage, a visual check is usually enough. If the oil looks milky or the level is low, resolve that before the first start.
-- **Check the spark plugs.** If the cylinders were treated with fogging oil in autumn, refit the spark plugs and check their condition before the first start, as described in our article on [outboard motor basic maintenance](/en/blog/outboard-motor-basic-maintenance/).
+- **Check the spark plugs.** If the cylinders were treated with fogging oil in autumn, refit the spark plugs and check their condition before the first start, as described in the article on [outboard motor basic maintenance](/en/blog/outboard-motor-basic-maintenance/).
 - **Check the fuel system.** Fuel that sat in the tank over winter can lose quality. Filters and lines should be checked and replaced if needed, especially if no stabiliser was used.
 - **Get the cooling system ready again.** If the cooling system was filled with antifreeze, it needs to be removed or flushed according to the manufacturer's instructions before the first trip. When starting the engine, check that the cooling water stream is visibly flowing.
 - **Take the first start-up carefully.** After a long idle period, start the engine with an external water supply or with the boat already in the water, never dry, and pay attention to unusual noises or smells.
@@ -100,9 +100,9 @@ It's not just the engine and hull, the inside of the boat deserves a check after
 
 Before heading out on the water, all safety equipment belongs on the checklist:
 
-- **Check life jackets.** Check condition, buckles, and, for inflatable models, the trigger mechanism and CO2 cartridge if applicable. You'll find more on buoyancy classes and choosing the right life jacket in our article on [life jacket buoyancy classes](/en/blog/life-jacket-buoyancy-classes/).
-- **Check distress signals for expiration dates.** Pyrotechnic distress signals have an expiration date and need to be replaced with current ones in time. More details are in our article on the [pyrotechnics certificate (FKN)](/en/blog/fkn-pyrotechnic-distress-signals/).
-- **Check the first aid kit.** Check that bandages and any medication on board are complete and within their shelf life. What belongs on board is described in our article on [first aid on board](/en/blog/first-aid-on-board/).
+- **Check life jackets.** Check condition, buckles, and, for inflatable models, the trigger mechanism and CO2 cartridge if applicable. You'll find more on buoyancy classes and choosing the right life jacket in the article on [life jacket buoyancy classes](/en/blog/life-jacket-buoyancy-classes/).
+- **Check distress signals for expiration dates.** Pyrotechnic distress signals have an expiration date and need to be replaced with current ones in time. More details are in the article on the [pyrotechnics certificate (FKN)](/en/blog/fkn-pyrotechnic-distress-signals/).
+- **Check the first aid kit.** Check that bandages and any medication on board are complete and within their shelf life. What belongs on board is described in the article on [first aid on board](/en/blog/first-aid-on-board/).
 - **Have a fire extinguisher checked, if you carry one.** Look for a valid inspection seal and correct fill pressure.
 - **Test the flashlight, signal whistle, and other small gear.** Even small, often-overlooked items should be in working order before they're needed in an emergency.
 
@@ -120,7 +120,7 @@ Modern boats increasingly rely on electronics that should be tested after winter
 Alongside the technical checks, a few administrative points belong to the season start:
 
 - **Check boat papers and registration.** Confirm all required documents are on board and still valid. Which boats need a registration mark in the first place is explained in [boat registration and ID marking rules in Germany](/en/blog/boat-registration-and-identification-requirements-germany/).
-- **Review your insurance.** It's worth a look at your existing coverage, especially if anything about the boat or how you use it has changed. Our article on [boat insurance](/en/blog/boat-insurance-for-sportboats-what-makes-sense/) covers what generally matters here.
+- **Review your insurance.** It's worth a look at your existing coverage, especially if anything about the boat or how you use it has changed. The article on [boat insurance](/en/blog/boat-insurance-for-sportboats-what-makes-sense/) covers what generally matters here.
 - **Sort out your slip and launch date early.** Check early with your marina or club about when your spot is available again and when the boat can be launched.
 
 ## The first outing of the season
@@ -130,7 +130,7 @@ Even once every point on the checklist is done, approach the first trip of the s
 - **Choose calm, familiar waters.** A short test run in known waters is better suited than heading straight into a demanding trip in uncertain conditions.
 - **Test the engine under load.** Only actual operation reliably shows whether the engine, cooling, and drive work together properly.
 - **Check all systems under real conditions.** Steering, trim, navigation, and safety gear should be deliberately tested during the shakedown run, not for the first time when they're actually needed.
-- **Check the forecast beforehand.** Calm, predictable weather suits the first outing of the season particularly well. Our article on the [marine weather report](/en/blog/marine-weather-report-warnings-weather-services-for-skippers/) explains how to check it properly.
+- **Check the forecast beforehand.** Calm, predictable weather suits the first outing of the season particularly well. The article on the [marine weather report](/en/blog/marine-weather-report-warnings-weather-services-for-skippers/) explains how to check it properly.
 
 ## Common mistakes at the start of the season
 
@@ -144,7 +144,7 @@ A few mistakes show up again and again during the spring check:
 
 ## The spring check and your SBF preparation
 
-Checking over your own boat isn't part of the theoretical Sportbootführerschein (SBF) exam, but for most owners it's just as much a part of everyday boating life as [winterizing in autumn](/en/blog/winterizing-a-boat-checklist-for-winter-storage/) or [trailering and launching](/en/blog/trailering-and-launching-a-boat/). If you own a boat, it pays to plan realistically for the ongoing costs of maintenance, mooring, and gear from the start, our [full cost overview for the Sportbootführerschein](/en/sbf-costs/) gives you a starting point.
+Checking over your own boat isn't part of the theoretical Sportbootführerschein (SBF) exam, but for most owners it's just as much a part of everyday boating life as [winterizing in autumn](/en/blog/winterizing-a-boat-checklist-for-winter-storage/) or [trailering and launching](/en/blog/trailering-and-launching-a-boat/). If you own a boat, it pays to plan realistically for the ongoing costs of maintenance, mooring, and gear from the start, the [full cost overview for the Sportbootführerschein](/en/sbf-costs/) gives you a starting point.
 
 For the theoretical exam itself, targeted practice with the official question catalogue remains the most important building block. With the [BoatPass app](/en/sbf-inland-exam-questions/) you can study the original [SBF Inland](/en/sbf-inland/) and [SBF Coastal](/en/sbf-coastal/) exam questions and test yourself in exam mode to see how ready you are, before turning your attention to getting your own boat ready for the season.
 

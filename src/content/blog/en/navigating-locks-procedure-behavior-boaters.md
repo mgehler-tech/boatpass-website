@@ -50,7 +50,7 @@ As a skipper, the technical process happening in the background matters less tha
 ![Two green lights side by side](../../../assets/catalog/binnen/30.webp)
 *Entry clear, oncoming traffic stopped. [Official question 30](/en/sbf-basic-questions/#question-30)*
 
-Light signals at every lock govern when entry and exit are allowed. The system is standardized nationwide under the Binnenschifffahrtsstraßen-Ordnung, the German inland waterways regulation (you may already know similarly regulated signals from movable bridges, more on that in our article on [bridge clearance heights](/en/blog/bridge-clearance-heights-inland-waterways/)):
+Light signals at every lock govern when entry and exit are allowed. The system is standardized nationwide under the Binnenschifffahrtsstraßen-Ordnung, the German inland waterways regulation (you may already know similarly regulated signals from movable bridges, more on that in the article on [bridge clearance heights](/en/blog/bridge-clearance-heights-inland-waterways/)):
 
 - **One or two red lights:** Entry forbidden. Keep your distance and wait.
 - **Red and green shown together:** The lock is being prepared, but entry isn't cleared yet. Get ready, but don't move in.
@@ -76,7 +76,7 @@ Once you've reached your position, moor up, covered in detail in the next sectio
 
 Inside the chamber, the water level changes by sometimes considerable amounts during the locking process, and your boat needs to move with it safely. That's why the most important rule for lines in a lock is this: never make a line fast around a bollard, holding cross, ring, or ladder. The line has to run freely and be paid out or taken in by hand, otherwise your boat risks snagging on the chamber wall as the water rises or falls, which in the worst case can capsize the boat or pull it underwater.
 
-Hold the lines loosely throughout the entire transit and keep adjusting them continuously, since incoming or outgoing water can create noticeable currents and turbulence inside the chamber for short periods. Make sure your boat doesn't collide with the chamber wall, the gates, protective fittings, or neighbouring boats; well-placed fenders on both sides of your hull help here (you'll find more on fender placement and handling lines in our article on [docking and undocking](/en/blog/docking-undocking-harbor-maneuvers/)).
+Hold the lines loosely throughout the entire transit and keep adjusting them continuously, since incoming or outgoing water can create noticeable currents and turbulence inside the chamber for short periods. Make sure your boat doesn't collide with the chamber wall, the gates, protective fittings, or neighbouring boats; well-placed fenders on both sides of your hull help here (you'll find more on fender placement and handling lines in the article on [docking and undocking](/en/blog/docking-undocking-harbor-maneuvers/)).
 
 Switch off the engine as soon as you've moored, and only restart it once the exit is cleared by the green signal. This cuts down on exhaust fumes in the enclosed chamber and keeps prop wash from disturbing neighbouring boats or their lines. Smoking is off-limits inside the chamber for safety reasons too.
 

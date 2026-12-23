@@ -38,7 +38,7 @@ BoatPass enthält den vollständigen amtlichen Fragenkatalog in der aktuell gül
 - **SRC**: 180 Fragen
 - **LRC**: 76 Fragen
 
-Welche Fragen genau in der Prüfung drankommen, kannst du auf unseren Seiten zu den [Prüfungsfragen SBF Binnen](/sbf-binnen-pruefungsfragen/) und [SBF See](/sbf-see-pruefungsfragen/) nachlesen. Einen vollständigen Überblick zu Voraussetzungen, Geltungsbereich und Vorbereitung bieten unsere Hauptseiten zum [SBF Binnen](/sbf-binnen/) und zum [SBF See](/sbf-see/).
+Welche Fragen genau in der Prüfung drankommen, kannst du auf den Seiten zu den [Prüfungsfragen SBF Binnen](/sbf-binnen-pruefungsfragen/) und [SBF See](/sbf-see-pruefungsfragen/) nachlesen. Einen vollständigen Überblick zu Voraussetzungen, Geltungsbereich und Vorbereitung bieten die Hauptseiten zum [SBF Binnen](/sbf-binnen/) und zum [SBF See](/sbf-see/).
 
 ### Jede Frage erklärt
 
@@ -46,7 +46,7 @@ Zu jeder Frage gibt es eine kurze **Erklärung** und eine **Merkhilfe**. Du lern
 
 ### Prüfung unter echten Bedingungen
 
-Im Prüfungsmodus übst du mit den **amtlichen Prüfungsbögen** oder mit zufällig gemischten Bögen. Fragenzahl, Zeit und Bestehensgrenze entsprechen der echten Prüfung. Danach siehst du sofort, welche Themen noch wackeln. Wie die Prüfung selbst abläuft, liest du in unserem Überblick zum [Prüfungsablauf](/sbf-pruefung-ablauf/).
+Im Prüfungsmodus übst du mit den **amtlichen Prüfungsbögen** oder mit zufällig gemischten Bögen. Fragenzahl, Zeit und Bestehensgrenze entsprechen der echten Prüfung. Danach siehst du sofort, welche Themen noch wackeln. Wie die Prüfung selbst abläuft, liest du im Überblick zum [Prüfungsablauf](/sbf-pruefung-ablauf/).
 
 ### Lernplan und Prüfungsreife
 
@@ -74,17 +74,17 @@ Den Vollzugang kaufst du **einmalig pro Schein**, es gibt kein Abo. Im App Store
 - **SBF-Kombi-Paket** (Binnen und See): 16,99 €
 - **Funk-Paket** (UBI, SRC und LRC): 17,99 €
 
-Einzelne Preise weichen leicht von Google Play ab, weil Apple nur feste Preisstufen erlaubt. Die aktuellen Preise beider Stores findest du auf unserer [Startseite](/#pricing). Was der Sportbootführerschein insgesamt kostet, inklusive Prüfungsgebühren, steht in unserem Überblick zu den [SBF-Kosten](/sbf-kosten/).
+Einzelne Preise weichen leicht von Google Play ab, weil Apple nur feste Preisstufen erlaubt. Die aktuellen Preise beider Stores findest du auf der [Startseite](/#pricing). Was der Sportbootführerschein insgesamt kostet, inklusive Prüfungsgebühren, steht im Überblick zu den [SBF-Kosten](/sbf-kosten/).
 
 ## Wichtig: Käufe gelten nur im jeweiligen Store
 
-Wenn du BoatPass bisher auf Android genutzt hast, solltest du eines wissen: **Ein Kauf bei Google Play schaltet auf dem iPhone nichts frei**, und umgekehrt. Google und Apple wickeln Käufe vollständig getrennt ab, und BoatPass verzichtet bewusst auf ein eigenes Nutzerkonto. Dein Lernfortschritt bleibt lokal auf deinem Gerät und wird nicht über unsere Server synchronisiert.
+Wenn du BoatPass bisher auf Android genutzt hast, solltest du eines wissen: **Ein Kauf bei Google Play schaltet auf dem iPhone nichts frei**, und umgekehrt. Google und Apple wickeln Käufe vollständig getrennt ab, und BoatPass verzichtet bewusst auf ein eigenes Nutzerkonto. Dein Lernfortschritt bleibt lokal auf deinem Gerät und wird nicht über einen Server synchronisiert.
 
 Innerhalb einer Plattform ist das kein Problem: Auf einem neuen iPhone oder einem iPad holst du deine Käufe mit derselben Apple-ID über **„Käufe wiederherstellen"** in den Einstellungen zurück.
 
 ## So findest du die richtige App
 
-Im App Store gibt es eine **gleichnamige App eines US-Bootsverleihs** aus Florida, die mit uns nichts zu tun hat. Unsere Lern-App erkennst du am Anbieter **Marius Gehler** und an der Kategorie **Bildung**.
+Im App Store gibt es eine **gleichnamige App eines US-Bootsverleihs** aus Florida, die mit mir nichts zu tun hat. Meine Lern-App erkennst du am Anbieter **Marius Gehler** und an der Kategorie **Bildung**.
 
 Am einfachsten geht es über [boatpass.de/app](/app/): Die Seite erkennt dein Gerät und schickt dich direkt in den richtigen Store, auf dem iPhone also in den App Store, auf Android zu Google Play.
 

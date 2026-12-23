@@ -12,7 +12,7 @@ faq:
   - question: "Where is SBF Inland valid, and where is SBF Coastal valid?"
     answer: "SBF Inland is valid on inland waterways (federal waterways inland), while SBF Coastal is valid on maritime waterways (coastal waters on the North and Baltic Sea, plus the lower reaches of certain rivers). The exact boundary is set by section 1 of the Maritime Traffic Regulations (Seeschifffahrtsstraßen-Ordnung, SeeSchStrO)."
   - question: "Up to where on the Elbe do I need the SBF Coastal?"
-    answer: "From the mouth of the Elbe up to the Port of Hamburg, you need the SBF Coastal (the boundary is at Elbe km 638.98 on the right bank and km 633.35 on the left bank). The Port of Hamburg has a special legal status: under the boating licence regulation it counts as neither a maritime nor an inland waterway. In practice both the SBF Coastal and the SBF Inland are considered sufficient there, but we have not found an explicit regulation on this. Above the port, the SBF Inland applies."
+    answer: "From the mouth of the Elbe up to the Port of Hamburg, you need the SBF Coastal (the boundary is at Elbe km 638.98 on the right bank and km 633.35 on the left bank). The Port of Hamburg has a special legal status: under the boating licence regulation it counts as neither a maritime nor an inland waterway. In practice both the SBF Coastal and the SBF Inland are considered sufficient there, but I have not found an explicit regulation on this. Above the port, the SBF Inland applies."
   - question: "Is the German boating licence valid abroad?"
     answer: "Yes. Since 2018 the SBF has been issued in credit-card format with the ICC (International Certificate of Competence) under UN Resolution No. 40 on the back. It is formally recognised by the 20-odd states that apply the resolution, including Croatia and the Netherlands; many other countries such as Greece, Italy, France and Spain accept it in practice."
   - question: "How long is the SBF valid?"
@@ -21,7 +21,7 @@ faq:
     answer: "When you want to navigate both coastal and inland waters. The combined exam saves around €53 to €100 in exam fees, depending on the order, and the 72 basic questions are identical for both licences."
 ---
 
-One of the most common questions around the German boating licence: where exactly is my licence valid? The answer isn't always intuitive – especially in the river estuaries on the coast and abroad there are pitfalls. Here's the complete overview. If you just want to quickly find out which licence you need for your plans, see our [licences overview](/en/licenses/).
+One of the most common questions around the German boating licence: where exactly is my licence valid? The answer isn't always intuitive – especially in the river estuaries on the coast and abroad there are pitfalls. Here's the complete overview. If you just want to quickly find out which licence you need for your plans, see the [licences overview](/en/licenses/).
 
 ## The basic rule
 
@@ -36,7 +36,7 @@ The exact boundary is set by the **Maritime Traffic Regulations (Seeschifffahrts
 
 From the mouth to the **Port of Hamburg** you need the SBF Coastal. The boundary is at Elbe km 638.98 (right bank, Tinsdal) or km 633.35 (left bank, Finkenwerder). This also applies to the side arms of the Elbe (Wischhafener Süderelbe, Ruthenstrom, Bützflether Süderelbe) and the rivers flowing into the Elbe such as the Krückau, Schwinge and Lühe.
 
-**Special case Port of Hamburg:** The maritime waterway ends at the lower port boundary, and the boating licence regulation expressly excludes the Elbe in the Port of Hamburg from the inland waterways (§ 2 No. 1 SpFV). Legally, the port is therefore neither one nor the other. Hamburg's port traffic and shipping act applies the SpFV to recreational craft in the port, but does not say which scope is meant. Boating schools and rental companies assume that **either the SBF Coastal or the SBF Inland** is enough there; we have not found an explicit regulation on this. If you want to be sure, ask the Hamburg water police. Above the Port of Hamburg, the SBF Inland applies.
+**Special case Port of Hamburg:** The maritime waterway ends at the lower port boundary, and the boating licence regulation expressly excludes the Elbe in the Port of Hamburg from the inland waterways (§ 2 No. 1 SpFV). Legally, the port is therefore neither one nor the other. Hamburg's port traffic and shipping act applies the SpFV to recreational craft in the port, but does not say which scope is meant. Boating schools and rental companies assume that **either the SBF Coastal or the SBF Inland** is enough there; I have not found an explicit regulation on this. If you want to be sure, ask the Hamburg water police. Above the Port of Hamburg, the SBF Inland applies.
 
 ### Trave (Lübeck)
 

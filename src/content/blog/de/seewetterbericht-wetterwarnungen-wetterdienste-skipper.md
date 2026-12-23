@@ -41,7 +41,7 @@ short:
     text: "Gute Ergänzung, ersetzt aber die amtliche Warnung nicht."
 ---
 
-Ein Blick aus dem Fenster reicht nicht, um sicher zu entscheiden, ob heute die richtige Zeit für einen Törn ist. Genauso wichtig wie das Verständnis von Windstärken und Wetterzeichen ist die Frage, **wo** du verlässliche, aktuelle Wetterinformationen herbekommst, bevor und während du unterwegs bist. Dieser Artikel stellt die wichtigsten offiziellen Wetterdienste für Sportbootfahrer vor: den Seewetterbericht des Deutschen Wetterdienstes, NAVTEX, UKW-Seefunk und Apps, und zeigt, wie du Warnungen für deine Planung richtig einordnest. Die meteorologischen Grundlagen wie die Beaufort-Skala erklärt unser Artikel zur [Wetterkunde für den SBF See](/blog/wetterkunde-beaufort/); hier geht es um die praktische Seite: die passenden Quellen finden und nutzen.
+Ein Blick aus dem Fenster reicht nicht, um sicher zu entscheiden, ob heute die richtige Zeit für einen Törn ist. Genauso wichtig wie das Verständnis von Windstärken und Wetterzeichen ist die Frage, **wo** du verlässliche, aktuelle Wetterinformationen herbekommst, bevor und während du unterwegs bist. Dieser Artikel stellt die wichtigsten offiziellen Wetterdienste für Sportbootfahrer vor: den Seewetterbericht des Deutschen Wetterdienstes, NAVTEX, UKW-Seefunk und Apps, und zeigt, wie du Warnungen für deine Planung richtig einordnest. Die meteorologischen Grundlagen wie die Beaufort-Skala erklärt der Artikel zur [Wetterkunde für den SBF See](/blog/wetterkunde-beaufort/); hier geht es um die praktische Seite: die passenden Quellen finden und nutzen.
 
 ## Der Seewetterbericht des Deutschen Wetterdienstes
 
@@ -60,7 +60,7 @@ Warnungen im Seewetterbericht orientieren sich an der Beaufort-Skala. Zwei Schwe
 - **Starkwindwarnung:** ab **6 Beaufort**.
 - **Sturmwarnung:** ab **8 Beaufort**.
 
-Eine Starkwindwarnung bedeutet also noch keinen Sturm, ist aber bereits ein klares Signal, die geplante Fahrt kritisch zu hinterfragen, besonders auf offenen Gewässern oder mit einem für raue Bedingungen wenig geeigneten Boot. Eine Sturmwarnung ist ein deutliches Signal, die Fahrt zu verschieben oder abzubrechen. Wie sich die einzelnen Beaufort-Stufen konkret auf die Wasseroberfläche auswirken, erklärt unser Artikel zur [Beaufort-Skala](/blog/wetterkunde-beaufort/) im Detail.
+Eine Starkwindwarnung bedeutet also noch keinen Sturm, ist aber bereits ein klares Signal, die geplante Fahrt kritisch zu hinterfragen, besonders auf offenen Gewässern oder mit einem für raue Bedingungen wenig geeigneten Boot. Eine Sturmwarnung ist ein deutliches Signal, die Fahrt zu verschieben oder abzubrechen. Wie sich die einzelnen Beaufort-Stufen konkret auf die Wasseroberfläche auswirken, erklärt der Artikel zur [Beaufort-Skala](/blog/wetterkunde-beaufort/) im Detail.
 
 Wichtig für die Praxis: Eine Warnung bezieht sich immer auf ein bestimmtes **Seegebiet** und einen bestimmten **Zeitraum**. Lies deshalb nicht nur die Warnstufe, sondern auch, für welches Gebiet und welchen Zeitpunkt sie gilt, und ob dein geplanter Kurs dieses Gebiet überhaupt berührt.
 
@@ -107,7 +107,7 @@ In der Praxis hat sich eine Kombination mehrerer Quellen bewährt:
 3. **Unterwegs:** NAVTEX-Meldungen oder UKW-Wetteransagen im Blick behalten, besonders auf längeren Törns oder bei unsicherer Wetterlage, um von Änderungen frühzeitig zu erfahren.
 4. **Bei aufziehender Verschlechterung:** Eigene Beobachtungen wie fallenden Luftdruck oder aufziehende Bewölkung ernst nehmen und mit der aktuellen Warnlage abgleichen, statt sich allein auf die zuletzt abgerufene Vorhersage zu verlassen.
 
-Diese Routine gilt besonders, wenn sich die Sichtverhältnisse verschlechtern könnten. Was dann zu tun ist, erklärt unser Artikel zum [Verhalten bei verminderter Sicht](/blog/verhalten-bei-verminderter-sicht-nebel/).
+Diese Routine gilt besonders, wenn sich die Sichtverhältnisse verschlechtern könnten. Was dann zu tun ist, erklärt der Artikel zum [Verhalten bei verminderter Sicht](/blog/verhalten-bei-verminderter-sicht-nebel/).
 
 ## Eine Warnmeldung richtig lesen
 

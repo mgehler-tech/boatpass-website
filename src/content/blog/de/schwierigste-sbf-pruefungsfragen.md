@@ -20,7 +20,7 @@ faq:
     answer: "Es gibt drei Hauptgründe: Verwechslungsgefahr bei ähnlichen Antwortmöglichkeiten (etwa bei Lichterführung und Schallsignalen), das Vermischen von Binnen- und See-Regeln beim gleichzeitigen Lernen beider Scheine sowie selten geübte Randfragen. Gezieltes Fehlertraining hilft, diese Fehler zu vermeiden."
 ---
 
-Nicht alle Prüfungsfragen beim Sportbootführerschein sind gleich schwer. Einige Fragen werden von fast der Hälfte aller Prüflinge falsch beantwortet – obwohl sie mit der richtigen Vorbereitung machbar sind. Wir schauen uns an, welche Fragen die höchsten Fehlerquoten haben und wie du sie knacken kannst.
+Nicht alle Prüfungsfragen beim Sportbootführerschein sind gleich schwer. Einige Fragen werden von fast der Hälfte aller Prüflinge falsch beantwortet – obwohl sie mit der richtigen Vorbereitung machbar sind. Hier siehst du, welche Fragen die höchsten Fehlerquoten haben und wie du sie knacken kannst.
 
 ## Wie schwer ist die SBF-Prüfung wirklich?
 
@@ -42,7 +42,7 @@ Zum Vergleich: Beim Auto-Führerschein fallen aktuell über **40 %** durch die T
 - **Starkwindwarnung:** Windstärke 6–7 Bft
 - **Sturmwarnung:** ab Windstärke 8 Bft
 
-**Tipp:** Merksatz: „Sechs und sieben – stark geblieben, acht und mehr – Sturm kommt her." Die komplette [Beaufort-Skala und Wetterkunde für den SBF See](/blog/wetterkunde-beaufort/) erklären wir in einem eigenen Beitrag. Die übrigen Wetterfragen übst du mit Antworten und Erklärungen bei den [SBF-See-Prüfungsfragen zum Wetter](/sbf-see-pruefungsfragen/wetter/).
+**Tipp:** Merksatz: „Sechs und sieben – stark geblieben, acht und mehr – Sturm kommt her." Die komplette [Beaufort-Skala und Wetterkunde für den SBF See](/blog/wetterkunde-beaufort/) erkläre ich in einem eigenen Beitrag. Die übrigen Wetterfragen übst du mit Antworten und Erklärungen bei den [SBF-See-Prüfungsfragen zum Wetter](/sbf-see-pruefungsfragen/wetter/).
 
 ### Schwerpunkt: Spezifische See-Fragen
 

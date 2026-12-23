@@ -48,7 +48,7 @@ This applies to **SBF Inland (Binnen) for motor vessels** – the most common li
 
 The time estimate makes more sense once you know the scope. The official question catalogue for SBF Inland for motor vessels contains **253 questions**: 72 basic questions (Basisfragen) and 181 inland-specific questions. In the exam you get a sheet with **30 questions** (7 basic and 23 specific), and you have **45 minutes** to complete it.
 
-You pass with at least **5 of 7** basic questions and at least **18 of 23** specific questions correct. The two blocks are scored separately, so you cannot make up for gaps in one part with the other. The full exam-day procedure is described on our [SBF exam](/en/sbf-exam/) page.
+You pass with at least **5 of 7** basic questions and at least **18 of 23** specific questions correct. The two blocks are scored separately, so you cannot make up for gaps in one part with the other. The full exam-day procedure is described on the [SBF exam](/en/sbf-exam/) page.
 
 For your planning this means: every question is known in advance, there are no surprises. With around 15 hours of study time you have a good three and a half minutes per question on average, repetition included. That is enough if you do not spread the time evenly but put it into the questions you get wrong.
 
@@ -96,7 +96,7 @@ Which vessel shows which light, in which situation? The combinations are numerou
 
 ### 2. Right-of-way rules (~20–30% of study time)
 
-Who gives way to whom? When do you have right of way? The rules seem logical but exam questions specifically target edge cases: narrow channels, overtaking situations, encountering commercial shipping. Our article on [right-of-way and collision rules](/en/blog/right-of-way-collision-rules/) gives an overview with memory aids.
+Who gives way to whom? When do you have right of way? The rules seem logical but exam questions specifically target edge cases: narrow channels, overtaking situations, encountering commercial shipping. The article on [right-of-way and collision rules](/en/blog/right-of-way-collision-rules/) gives an overview with memory aids.
 
 ### 3. Seamanship and knots (practical)
 
@@ -117,7 +117,7 @@ The weekly plans above apply to SBF Inland. For [SBF Coastal (See)](/en/sbf-coas
 
 As a rule of thumb, plan **one to two extra weeks** for the navigation tasks and solve every chart task completely at least once. How the tasks are structured is covered in [SBF Coastal navigation tasks explained](/en/blog/sbf-coastal-navigation-tasks-explained/).
 
-If you take **both licences**, you save study time: the 72 basic questions are identical, so you only learn them once. If you already hold one of the two licences, you do not have to answer the basic questions again in the second exam. Which order makes sense for you is explained in our comparison [SBF Inland vs. Coastal](/en/blog/sbf-inland-vs-coastal/).
+If you take **both licences**, you save study time: the 72 basic questions are identical, so you only learn them once. If you already hold one of the two licences, you do not have to answer the basic questions again in the second exam. Which order makes sense for you is explained in the comparison [SBF Inland vs. Coastal](/en/blog/sbf-inland-vs-coastal/).
 
 ## How to tell you are exam-ready
 

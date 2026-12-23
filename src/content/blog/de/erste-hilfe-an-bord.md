@@ -83,7 +83,7 @@ Wiederbelebung ist körperlich anstrengend, an Bord zusätzlich erschwert durch 
 
 ### Mann über Bord und Ertrinken
 
-Nach einem Sturz ins Wasser steht zunächst die Rettung an Bord im Vordergrund, das eigentliche Manöver dazu haben wir im Beitrag [Mann-über-Bord-Manöver](/blog/mann-ueber-bord-manoever/) beschrieben. Ist die Person an Bord, prüfe Bewusstsein und Atmung wie oben beschrieben. **Atmet eine ertrunkene Person nicht normal, beginnst du mit fünf Beatmungen** und machst dann mit 30 Kompressionen und 2 Beatmungen weiter (ERC-Leitlinien 2025), denn beim Ertrinken fehlt zuerst der Sauerstoff. Wichtig: Auch wenn die Person zunächst ansprechbar wirkt, kann sich nach einem Sturz ins kalte Wasser der Zustand noch verschlechtern, deshalb sollte sie in jedem Fall beobachtet und bei Unsicherheit ärztlich untersucht werden.
+Nach einem Sturz ins Wasser steht zunächst die Rettung an Bord im Vordergrund, das eigentliche Manöver dazu habe ich im Beitrag [Mann-über-Bord-Manöver](/blog/mann-ueber-bord-manoever/) beschrieben. Ist die Person an Bord, prüfe Bewusstsein und Atmung wie oben beschrieben. **Atmet eine ertrunkene Person nicht normal, beginnst du mit fünf Beatmungen** und machst dann mit 30 Kompressionen und 2 Beatmungen weiter (ERC-Leitlinien 2025), denn beim Ertrinken fehlt zuerst der Sauerstoff. Wichtig: Auch wenn die Person zunächst ansprechbar wirkt, kann sich nach einem Sturz ins kalte Wasser der Zustand noch verschlechtern, deshalb sollte sie in jedem Fall beobachtet und bei Unsicherheit ärztlich untersucht werden.
 
 ### Unterkühlung (Hypothermie)
 

@@ -38,7 +38,7 @@ BoatPass contains the complete official question catalogue, valid for 2026 exams
 - **SRC** (Short Range Certificate): 180 questions
 - **LRC** (Long Range Certificate): 76 questions
 
-You can see exactly which questions come up in the exam on our pages for the [SBF Binnen exam questions](/en/sbf-inland-exam-questions/) and the [SBF See exam questions](/en/sbf-coastal-exam-questions/). For a complete overview of requirements, scope and preparation, see our main pages on the [SBF Binnen](/en/sbf-inland/) and the [SBF See](/en/sbf-coastal/).
+You can see exactly which questions come up in the exam on the pages for the [SBF Binnen exam questions](/en/sbf-inland-exam-questions/) and the [SBF See exam questions](/en/sbf-coastal-exam-questions/). For a complete overview of requirements, scope and preparation, see the main pages on the [SBF Binnen](/en/sbf-inland/) and the [SBF See](/en/sbf-coastal/).
 
 ### Every question explained
 
@@ -46,7 +46,7 @@ Each question comes with a short **explanation** and a **memory aid**. So you le
 
 ### Exams under real conditions
 
-In exam mode you practise with the **official exam papers** or with randomly mixed papers. The number of questions, the time limit and the pass mark match the real exam. Afterwards you see straight away which topics are still shaky. How the exam itself works is covered in our overview of the [exam process](/en/sbf-exam/).
+In exam mode you practise with the **official exam papers** or with randomly mixed papers. The number of questions, the time limit and the pass mark match the real exam. Afterwards you see straight away which topics are still shaky. How the exam itself works is covered in the overview of the [exam process](/en/sbf-exam/).
 
 ### Study plan and exam readiness
 
@@ -74,17 +74,17 @@ Full access is a **one-off purchase per licence**; there is no subscription. The
 - **SBF combo bundle** (Binnen and See): €16.99
 - **Radio bundle** (UBI, SRC and LRC): €17.99
 
-Some prices differ slightly from Google Play, because Apple only allows fixed price tiers. You can find the current prices for both stores on our [homepage](/en/#pricing). What the boating licence costs overall, including exam fees, is covered in our overview of [SBF costs](/en/sbf-costs/).
+Some prices differ slightly from Google Play, because Apple only allows fixed price tiers. You can find the current prices for both stores on the [homepage](/en/#pricing). What the boating licence costs overall, including exam fees, is covered in the overview of [SBF costs](/en/sbf-costs/).
 
 ## Important: purchases apply per store
 
-If you have used BoatPass on Android so far, there is one thing you should know: **a Google Play purchase does not unlock anything on iPhone**, and vice versa. Google and Apple process purchases completely separately, and BoatPass deliberately has no user account of its own. Your learning progress stays locally on your device and is not synced via our servers.
+If you have used BoatPass on Android so far, there is one thing you should know: **a Google Play purchase does not unlock anything on iPhone**, and vice versa. Google and Apple process purchases completely separately, and BoatPass deliberately has no user account of its own. Your learning progress stays locally on your device and is not synced via any server.
 
 Within one platform this is no problem: on a new iPhone or an iPad you recover your purchases with the same Apple ID via **"Restore purchases"** in the settings.
 
 ## How to find the right app
 
-The App Store also lists an **app with the same name from a US boat rental service** in Florida, which has nothing to do with us. Our study app is the one by **Marius Gehler** in the **Education** category.
+The App Store also lists an **app with the same name from a US boat rental service** in Florida, which has nothing to do with me. My study app is the one by **Marius Gehler** in the **Education** category.
 
 The easiest way is [boatpass.de/en/app](/en/app/): the page recognises your device and sends you straight to the right store, so the App Store on iPhone and Google Play on Android.
 

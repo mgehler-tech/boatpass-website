@@ -58,13 +58,13 @@ Diese Radar-Regel betrifft in erster Linie größere Fahrzeuge mit Radar an Bord
 
 ## Schallsignale bei verminderter Sicht
 
-Damit andere Fahrzeuge dich auch ohne Sichtkontakt wahrnehmen können, sind bei verminderter Sicht **Schallsignale Pflicht**. Fahrzeuge in Fahrt (etwa Maschinenfahrzeug mit oder ohne Fahrt durchs Wasser, Segelfahrzeug) geben ihr Signal auf See mindestens alle zwei Minuten ab. Ein Fahrzeug vor Anker macht dagegen mit dem Läuten der Glocke auf sich aufmerksam, und zwar in kürzeren Abständen von höchstens einer Minute. Die genauen Tonfolgen für See und für Binnen, inklusive der wichtigsten Verwechslungsfallen zwischen beiden Bereichen, erklärt ausführlich unser Artikel [Schallsignale beim Sportbootführerschein](/blog/schallsignale-sbf-erklaert/).
+Damit andere Fahrzeuge dich auch ohne Sichtkontakt wahrnehmen können, sind bei verminderter Sicht **Schallsignale Pflicht**. Fahrzeuge in Fahrt (etwa Maschinenfahrzeug mit oder ohne Fahrt durchs Wasser, Segelfahrzeug) geben ihr Signal auf See mindestens alle zwei Minuten ab. Ein Fahrzeug vor Anker macht dagegen mit dem Läuten der Glocke auf sich aufmerksam, und zwar in kürzeren Abständen von höchstens einer Minute. Die genauen Tonfolgen für See und für Binnen, inklusive der wichtigsten Verwechslungsfallen zwischen beiden Bereichen, erklärt ausführlich der Artikel [Schallsignale beim Sportbootführerschein](/blog/schallsignale-sbf-erklaert/).
 
 Für die Praxis wichtig: Auch kleine Sportboote sollten ein funktionierendes **Signalhorn oder Nebelhorn** an Bord haben, das laut genug ist, um gehört zu werden, und griffbereit liegen, damit es bei plötzlich aufkommendem Nebel sofort einsatzbereit ist.
 
 ## Lichterführung auch tagsüber
 
-Ein Detail, das in der Praxis häufig übersehen wird: Bei verminderter Sicht musst du deine **Navigationslichter setzen, auch tagsüber**. Die Positionslichter sind nicht nur für die Dunkelheit gedacht, sondern immer dann Pflicht, wenn die Sicht eingeschränkt ist, egal ob es sich um dichten Nebel am helllichten Vormittag oder eine Schneeböe am Nachmittag handelt. Welche Lichter für welchen Fahrzeugtyp gelten, erklärt unser Artikel [Lichterführung erklärt](/blog/lichterfuehrung-erklaert/) im Detail.
+Ein Detail, das in der Praxis häufig übersehen wird: Bei verminderter Sicht musst du deine **Navigationslichter setzen, auch tagsüber**. Die Positionslichter sind nicht nur für die Dunkelheit gedacht, sondern immer dann Pflicht, wenn die Sicht eingeschränkt ist, egal ob es sich um dichten Nebel am helllichten Vormittag oder eine Schneeböe am Nachmittag handelt. Welche Lichter für welchen Fahrzeugtyp gelten, erklärt der Artikel [Lichterführung erklärt](/blog/lichterfuehrung-erklaert/) im Detail.
 
 ## Verminderte Sicht auf Binnenschifffahrtsstraßen
 
@@ -81,7 +81,7 @@ Ein typisches Beispiel aus der Praxis: Du bist auf einem Kanal unterwegs, als si
 Neben den formalen Regeln helfen ein paar einfache Verhaltensweisen, damit eine Fahrt bei verminderter Sicht nicht zum Risiko wird:
 
 - **Fahrt frühzeitig überdenken:** Kündigt der Wetterbericht Nebel an, plane die Route so, dass du notfalls in einem Hafen oder an einem geschützten Liegeplatz warten kannst.
-- **Position dokumentieren:** Trage deine Position, deinen Kurs und deine Geschwindigkeit regelmäßig ein, etwa im Kartenplotter oder per Koppelnavigation, damit du auch ohne Sicht weißt, wo du dich befindest. Wie GPS, Kartenplotter und Funkgerät zusammenspielen, erklärt unser Artikel zur [modernen Navigation](/blog/gps-kartenplotter-funkgeraet-moderne-navigation/).
+- **Position dokumentieren:** Trage deine Position, deinen Kurs und deine Geschwindigkeit regelmäßig ein, etwa im Kartenplotter oder per Koppelnavigation, damit du auch ohne Sicht weißt, wo du dich befindest. Wie GPS, Kartenplotter und Funkgerät zusammenspielen, erklärt der Artikel zur [modernen Navigation](/blog/gps-kartenplotter-funkgeraet-moderne-navigation/).
 - **Motor drosseln, um zu hören:** Schallsignale und Wellenschlag anderer Fahrzeuge lassen sich bei laufendem Vollgas kaum wahrnehmen.
 - **Nicht auf gut Glück weiterfahren:** Wird die Sicht so schlecht, dass du dich nicht mehr sicher orientieren kannst, ist Ankern oder Anlegen die bessere Wahl als eine unsichere Weiterfahrt.
 - **Bekannte Landmarken und Betonnung nutzen:** Tonnen, Baken und markante Uferpunkte helfen bei der Orientierung, wenn du das Revier bereits kennst. Wie das [Lateralsystem](/blog/seezeichen-lateralsystem/) aufgebaut ist, ist hierfür hilfreiches Grundwissen.

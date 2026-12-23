@@ -107,7 +107,7 @@ Anyone who knows Lake Constance knows this: the weather here can change fast and
 
 Weather knowledge is a mandatory part of the BSP theory for good reason. Lake Constance is a large, open body of water with no tidal protection, and reading weather patterns correctly is not an academic exercise – it is a direct safety matter. What's tested in the exam is what you genuinely need on the water.
 
-For a broader introduction to wind scales and meteorology relevant to the SBF exams, see our article on the [Beaufort Scale and Weather Knowledge](/en/blog/weather-beaufort-scale/).
+For a broader introduction to wind scales and meteorology relevant to the SBF exams, see the article on the [Beaufort Scale and Weather Knowledge](/en/blog/weather-beaufort-scale/).
 
 ## For Residents, Visitors, and Charter Sailors
 

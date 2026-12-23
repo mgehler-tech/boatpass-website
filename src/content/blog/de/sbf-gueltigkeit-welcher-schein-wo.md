@@ -12,7 +12,7 @@ faq:
   - question: "Wo gilt der SBF Binnen und wo der SBF See?"
     answer: "Der SBF Binnen gilt auf Binnenschifffahrtsstraßen (Bundeswasserstraßen im Landesinneren), der SBF See auf Seeschifffahrtsstraßen (Küstengewässer an Nord- und Ostsee sowie den Unterläufen bestimmter Flüsse). Die genaue Abgrenzung regelt § 1 der Seeschifffahrtsstraßen-Ordnung (SeeSchStrO)."
   - question: "Bis wohin brauche ich auf der Elbe den SBF See?"
-    answer: "Von der Mündung bis zum Hamburger Hafen gilt der SBF See (Grenze bei Elbe-km 638,98 am rechten bzw. 633,35 am linken Ufer). Der Hamburger Hafen hat eine rechtliche Sonderstellung: Er zählt nach der Sportbootführerscheinverordnung weder zu den See- noch zu den Binnenschifffahrtsstraßen. In der Praxis gelten dort SBF See und SBF Binnen als ausreichend, eine ausdrückliche Vorschrift dazu haben wir aber nicht gefunden. Oberhalb des Hafens gilt der SBF Binnen."
+    answer: "Von der Mündung bis zum Hamburger Hafen gilt der SBF See (Grenze bei Elbe-km 638,98 am rechten bzw. 633,35 am linken Ufer). Der Hamburger Hafen hat eine rechtliche Sonderstellung: Er zählt nach der Sportbootführerscheinverordnung weder zu den See- noch zu den Binnenschifffahrtsstraßen. In der Praxis gelten dort SBF See und SBF Binnen als ausreichend, eine ausdrückliche Vorschrift dazu habe ich aber nicht gefunden. Oberhalb des Hafens gilt der SBF Binnen."
   - question: "Gilt der deutsche Sportbootführerschein im Ausland?"
     answer: "Ja. Seit 2018 wird der SBF im Scheckkartenformat mit dem ICC (International Certificate of Competence) gemäß UN-Resolution Nr. 40 ausgestellt. Formell anerkannt wird der ICC von den gut 20 Staaten, die die Resolution anwenden, darunter Kroatien und die Niederlande; viele weitere Länder wie Griechenland, Italien, Frankreich und Spanien akzeptieren ihn in der Praxis."
   - question: "Wie lange ist der SBF gültig?"
@@ -21,7 +21,7 @@ faq:
     answer: "Wenn du sowohl auf Küstengewässern als auch auf Binnengewässern fahren willst. Die Kombiprüfung spart dabei je nach Reihenfolge rund 53 bis 100 € an Prüfungsgebühren, und die 72 Basisfragen sind bei beiden Scheinen identisch."
 ---
 
-Eine der häufigsten Fragen rund um den Sportbootführerschein: Wo genau gilt mein Schein? Die Antwort ist nicht immer intuitiv – vor allem in den Flussmündungen an der Küste und im Ausland gibt es Stolperfallen. Hier ist die vollständige Übersicht. Wenn du nur schnell wissen willst, welchen Schein du für dein Vorhaben brauchst, nutze unseren [Bootsführerschein-Finder](/tools/welcher-bootsfuehrerschein/).
+Eine der häufigsten Fragen rund um den Sportbootführerschein: Wo genau gilt mein Schein? Die Antwort ist nicht immer intuitiv – vor allem in den Flussmündungen an der Küste und im Ausland gibt es Stolperfallen. Hier ist die vollständige Übersicht. Wenn du nur schnell wissen willst, welchen Schein du für dein Vorhaben brauchst, nutze den [Bootsführerschein-Finder](/tools/welcher-bootsfuehrerschein/).
 
 ## Die Grundregel
 
@@ -36,7 +36,7 @@ Die genaue Abgrenzung regelt die **Seeschifffahrtsstraßen-Ordnung (SeeSchStrO),
 
 Von der Mündung bis zum **Hamburger Hafen** brauchst du den SBF See. Die Grenze liegt bei Elbe-km 638,98 (rechtes Ufer, Tinsdal) bzw. km 633,35 (linkes Ufer, Finkenwerder). Das gilt auch für die Nebenarme der Elbe (Wischhafener Süderelbe, Ruthenstrom, Bützflether Süderelbe) und die in die Elbe mündenden Flüsse wie Krückau, Schwinge und Lühe.
 
-**Sonderfall Hamburger Hafen:** Die Seeschifffahrtsstraße endet an der unteren Hafengrenze, und die Sportbootführerscheinverordnung nimmt die Elbe im Hamburger Hafen ausdrücklich von den Binnenschifffahrtsstraßen aus (§ 2 Nr. 1 SpFV). Rechtlich ist der Hafen damit weder das eine noch das andere. Das Hamburger Hafenverkehrs- und Schifffahrtsgesetz erklärt die SpFV für Sportfahrzeuge im Hafen für anwendbar, sagt aber nicht, welcher Geltungsbereich gemeint ist. Bootsschulen und Vermieter gehen davon aus, dass dort **SBF See und SBF Binnen** gleichermaßen reichen; eine ausdrückliche Vorschrift dazu haben wir nicht gefunden. Wer sichergehen will, fragt bei der Wasserschutzpolizei Hamburg nach. Oberhalb des Hamburger Hafens gilt dann der SBF Binnen.
+**Sonderfall Hamburger Hafen:** Die Seeschifffahrtsstraße endet an der unteren Hafengrenze, und die Sportbootführerscheinverordnung nimmt die Elbe im Hamburger Hafen ausdrücklich von den Binnenschifffahrtsstraßen aus (§ 2 Nr. 1 SpFV). Rechtlich ist der Hafen damit weder das eine noch das andere. Das Hamburger Hafenverkehrs- und Schifffahrtsgesetz erklärt die SpFV für Sportfahrzeuge im Hafen für anwendbar, sagt aber nicht, welcher Geltungsbereich gemeint ist. Bootsschulen und Vermieter gehen davon aus, dass dort **SBF See und SBF Binnen** gleichermaßen reichen; eine ausdrückliche Vorschrift dazu habe ich nicht gefunden. Wer sichergehen will, fragt bei der Wasserschutzpolizei Hamburg nach. Oberhalb des Hamburger Hafens gilt dann der SBF Binnen.
 
 ### Trave (Lübeck)
 

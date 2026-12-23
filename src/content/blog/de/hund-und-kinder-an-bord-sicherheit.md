@@ -43,7 +43,7 @@ Die Binnenschifffahrtsstraßen-Ordnung enthält keine eigene Tragepflicht für K
 Worauf du bei der Auswahl achten solltest:
 
 - **Gewichtsklasse:** Kinderwesten sind nach Körpergewicht eingeteilt. Eine zu große Erwachsenenweste rutscht im Wasser über den Kopf und bietet keinen sicheren Halt.
-- **CE-Kennzeichnung und Norm:** Achte auf eine Weste nach **EN ISO 12402**. Welche Auftriebsklasse für welches Revier passt, erklären wir ausführlich in unserem Artikel zu den [Auftriebsklassen von Rettungswesten](/blog/rettungsweste-auftriebsklassen/).
+- **CE-Kennzeichnung und Norm:** Achte auf eine Weste nach **EN ISO 12402**. Welche Auftriebsklasse für welches Revier passt, erkläre ich ausführlich im Artikel zu den [Auftriebsklassen von Rettungswesten](/blog/rettungsweste-auftriebsklassen/).
 - **Schrittgurt:** Viele Kinderwesten haben einen Gurt zwischen den Beinen. Er verhindert, dass die Weste im Wasser nach oben rutscht. Leg ihn immer an.
 - **Kragen und Kopfstütze:** Gerade bei kleinen Kindern ist ein Kragen hilfreich, der den Kopf über Wasser hält. Für Babys gibt es eigens genormte Modelle mit automatischer Kopfdrehung.
 - **Feststoff oder automatisch:** Für Kinder sind Feststoffwesten oft die einfachere Wahl, weil sie keine Auslösemechanik brauchen und Spielen, Klettern und Hinfallen gut aushalten.
@@ -132,7 +132,7 @@ Wenn der Hund über Bord geht, ist der Reflex groß, hinterherzuspringen. Genau 
 
 ### Besonderheit Kind: kalt, erschöpft, verängstigt
 
-Ein Kind, das über Bord gegangen ist, ist meist erschrocken und kühlt schnell aus. Nach der Rettung zählt Wärme: nasse Kleidung aus, abtrocknen, in Decken wickeln und beruhigen. Bei Bewusstseinsstörungen, Atemproblemen oder wenn das Kind Wasser eingeatmet hat, gehört es ärztlich untersucht, auch wenn es sich scheinbar schnell erholt. Die wichtigsten Maßnahmen bis dahin findest du in unserem Artikel zur [Ersten Hilfe an Bord](/blog/erste-hilfe-an-bord/).
+Ein Kind, das über Bord gegangen ist, ist meist erschrocken und kühlt schnell aus. Nach der Rettung zählt Wärme: nasse Kleidung aus, abtrocknen, in Decken wickeln und beruhigen. Bei Bewusstseinsstörungen, Atemproblemen oder wenn das Kind Wasser eingeatmet hat, gehört es ärztlich untersucht, auch wenn es sich scheinbar schnell erholt. Die wichtigsten Maßnahmen bis dahin findest du im Artikel zur [Ersten Hilfe an Bord](/blog/erste-hilfe-an-bord/).
 
 ## Mit dem Hund ins Ausland und aufs Charterboot
 
@@ -154,7 +154,7 @@ Wer mit dem Hund im Urlaub chartern möchte, sollte zwei Dinge früh klären:
 
 ## Fazit
 
-Kinder und Hunde an Bord sind kein Grund, auf das Bootfahren zu verzichten, sie verlangen aber mehr Vorbereitung. Die wichtigsten Bausteine sind **gut sitzende Rettungswesten**, wenige und klare Bordregeln, ein Motor, der beim Baden aus ist, und ein Plan für den Fall, dass doch jemand ins Wasser fällt. Wer zusätzlich auf Sonne, Kälte und ausreichend Trinkwasser achtet, sorgt dafür, dass der Tag auf dem Wasser für alle eine schöne Erinnerung wird. Wie früh Kinder selbst ans Steuer dürfen, erklären wir übrigens in unserem Artikel [Kinder und Jugendliche am Steuer](/blog/kinder-jugendliche-boot-fahren-mindestalter/).
+Kinder und Hunde an Bord sind kein Grund, auf das Bootfahren zu verzichten, sie verlangen aber mehr Vorbereitung. Die wichtigsten Bausteine sind **gut sitzende Rettungswesten**, wenige und klare Bordregeln, ein Motor, der beim Baden aus ist, und ein Plan für den Fall, dass doch jemand ins Wasser fällt. Wer zusätzlich auf Sonne, Kälte und ausreichend Trinkwasser achtet, sorgt dafür, dass der Tag auf dem Wasser für alle eine schöne Erinnerung wird. Wie früh Kinder selbst ans Steuer dürfen, erkläre ich übrigens im Artikel [Kinder und Jugendliche am Steuer](/blog/kinder-jugendliche-boot-fahren-mindestalter/).
 
 Viele der Grundlagen aus diesem Artikel, von Rettungsmitteln über das Mann-über-Bord-Manöver bis zu den Pflichten des Schiffsführers, sind auch Teil der SBF-Prüfung. Du findest sie bei den [Fragen zu Wetter, Umwelt und Sicherheit im SBF Binnen](/sbf-binnen-pruefungsfragen/wetter-umwelt-sicherheit/) und bei den [Prüfungsfragen zu Seemannschaft, Sicherheit und Notsignalen (SBF See)](/sbf-see-pruefungsfragen/seemannschaft-sicherheit-notsignale/). Mit der **BoatPass-App** übst du alle Fragen aus dem offiziellen ELWIS-Fragenkatalog und kannst die Prüfung im Prüfungsmodus realistisch simulieren.
 

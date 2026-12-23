@@ -32,7 +32,7 @@ howTo:
       text: "Short and long blasts stick better when you hear them."
 ---
 
-Anyone taking the Sportbootführerschein See (the German coastal recreational boating licence, SBF Coastal) will sooner or later run into three letters: **KVR**. The Kollisionsverhütungsregeln, known internationally as the **COLREGs**, are the rulebook that decides at sea who gives way, which lights a vessel shows, and what a particular sound signal means. Many individual topics of the theory exam come straight from them. This overview shows you how the COLREGs are structured, where they apply, and which rules you really need to know, with links to our detailed articles on each area.
+Anyone taking the Sportbootführerschein See (the German coastal recreational boating licence, SBF Coastal) will sooner or later run into three letters: **KVR**. The Kollisionsverhütungsregeln, known internationally as the **COLREGs**, are the rulebook that decides at sea who gives way, which lights a vessel shows, and what a particular sound signal means. Many individual topics of the theory exam come straight from them. This overview shows you how the COLREGs are structured, where they apply, and which rules you really need to know, with links to the detailed articles on each area.
 
 ## What Are the COLREGs?
 
@@ -44,7 +44,7 @@ The goal of the COLREGs is simple: **prevent collisions**. To do this, they set 
 
 Under **Rule 1**, the COLREGs apply to all vessels on the **high seas** and in all waters connected to them that are **navigable by seagoing vessels**. Special rules made by the competent authorities for roadsteads, harbours, rivers, lakes, or inland waterways connected to the high seas remain unaffected.
 
-For Germany, one point is particularly important: on the **maritime waterways** (Seeschifffahrtsstraßen), the COLREGs also apply, but only **insofar as the German maritime waterways regulations (SeeSchStrO) do not specify otherwise**. The SeeSchStrO can therefore contain its own, overriding rules for particular stretches. On **inland waterways**, by contrast, the COLREGs do not apply; there the inland waterways regulations (BinSchStrO) are decisive. For where you are allowed to go with which licence, see our page on the [SBF Coastal](/en/sbf-coastal/).
+For Germany, one point is particularly important: on the **maritime waterways** (Seeschifffahrtsstraßen), the COLREGs also apply, but only **insofar as the German maritime waterways regulations (SeeSchStrO) do not specify otherwise**. The SeeSchStrO can therefore contain its own, overriding rules for particular stretches. On **inland waterways**, by contrast, the COLREGs do not apply; there the inland waterways regulations (BinSchStrO) are decisive. For where you are allowed to go with which licence, see the page on the [SBF Coastal](/en/sbf-coastal/).
 
 ## How the COLREGs Are Structured
 
@@ -69,7 +69,7 @@ These rules always apply, whether in clear visibility or fog:
 
 - **Rule 5 – Lookout:** every vessel must maintain a proper lookout at all times, by sight and hearing and by all available means.
 - **Rule 6 – Safe speed:** always proceed at a speed that lets you take proper avoiding action or stop within a distance appropriate to the prevailing circumstances.
-- **Rule 7 – Risk of collision:** a classic warning sign is a **steady bearing** with decreasing range. How to recognise it is shown in our article on [bearing and collision course](/en/blog/bearing-collision-course-cpa-explained/).
+- **Rule 7 – Risk of collision:** a classic warning sign is a **steady bearing** with decreasing range. How to recognise it is shown in the article on [bearing and collision course](/en/blog/bearing-collision-course-cpa-explained/).
 - **Rule 8 – Action to avoid collision:** avoiding action must be taken **in good time**, be **clearly recognisable**, and be **large enough** for the other vessel to notice.
 - **Rule 9 – Narrow channels:** keep as far to the starboard side as practicable. Vessels under 20 metres in length and sailing vessels must not impede vessels that can navigate safely only within the channel.
 - **Rule 10 – Traffic separation schemes:** the "highways at sea," explained in detail in [traffic separation schemes at sea](/en/blog/traffic-separation-schemes-at-sea/).
@@ -85,7 +85,7 @@ Rules 11 to 18 apply only when vessels are **in sight of one another**. They com
 - **Rules 16 and 17:** the **give-way vessel** acts early and substantially. The **stand-on vessel** keeps its course and speed. It may, however, act itself as soon as it becomes apparent that the give-way vessel is not taking appropriate action under the rules, and it must act when a collision cannot be avoided by the action of the give-way vessel alone.
 - **Rule 18 – Responsibilities between vessels:** the order of who gives way to whom. A power-driven vessel keeps out of the way of, among others, vessels not under command, vessels restricted in their ability to manoeuvre, vessels engaged in fishing, and sailing vessels. In addition, any vessel other than one not under command or restricted in its ability to manoeuvre must, if the circumstances permit, avoid impeding the safe passage of a **vessel constrained by her draft** showing the signals in Rule 28.
 
-Details with examples are in our article on [right of way and collision rules](/en/blog/right-of-way-collision-rules/).
+Details with examples are in the article on [right of way and collision rules](/en/blog/right-of-way-collision-rules/).
 
 ## Part B, Section III: Restricted Visibility
 

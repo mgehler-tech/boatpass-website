@@ -1,7 +1,7 @@
 ---
 title: "UBI oder SRC – welcher Funkschein passt zu deinem Boot?"
 seoTitle: "UBI oder SRC: Welcher Funkschein passt?"
-description: "UBI oder SRC? Wir erklären den Unterschied zwischen Binnenfunk und Seefunk, Prüfungsaufbau, Kosten und welches Sprechfunkzeugnis du wirklich brauchst."
+description: "UBI oder SRC? Ich erkläre den Unterschied zwischen Binnenfunk und Seefunk, Prüfungsaufbau, Kosten und welches Sprechfunkzeugnis du wirklich brauchst."
 date: 2026-07-02
 updated: 2026-11-30
 tags: ["Prüfungswissen"]
@@ -115,13 +115,13 @@ In diesem Fall bietet es sich an, zuerst das SRC zu machen, da dessen Inhalte um
 
 ## Und wenn ich aufs offene Meer will? Das LRC
 
-Wer außerhalb der UKW-Reichweite funken will, etwa bei längeren Offshore-Passagen, kommt mit dem SRC allein nicht aus. Ab wann genau das der Fall ist, erklärt unser Beitrag [Funkzeugnis LRC: Wann das SRC nicht mehr ausreicht](/blog/funkzeugnis-lrc-wann-src-nicht-ausreicht/). Dafür gibt es das [**Long Range Certificate (LRC)**](/lrc/), das zusätzlich Grenz- und Kurzwellenfunk sowie Satellitenfunk im Rahmen des GMDSS abdeckt und für die Seegebiete A1 bis A4 gilt. Für die meisten Küstenreviere in Nord- und Ostsee reicht das SRC jedoch völlig aus.
+Wer außerhalb der UKW-Reichweite funken will, etwa bei längeren Offshore-Passagen, kommt mit dem SRC allein nicht aus. Ab wann genau das der Fall ist, erklärt der Beitrag [Funkzeugnis LRC: Wann das SRC nicht mehr ausreicht](/blog/funkzeugnis-lrc-wann-src-nicht-ausreicht/). Dafür gibt es das [**Long Range Certificate (LRC)**](/lrc/), das zusätzlich Grenz- und Kurzwellenfunk sowie Satellitenfunk im Rahmen des GMDSS abdeckt und für die Seegebiete A1 bis A4 gilt. Für die meisten Küstenreviere in Nord- und Ostsee reicht das SRC jedoch völlig aus.
 
 ## Wie du dich am besten vorbereitest
 
 Für beide Prüfungen ist kein verpflichtender Kurs vorgeschrieben, die offiziellen Fragenkataloge sind frei zugänglich und lassen sich eigenständig lernen. Sinnvoll ist trotzdem, sich Struktur zu geben: die Themenblöcke einzeln durcharbeiten, typische Fehler wiederholt üben und den praktischen Teil (Gerätebedienung, Notrufabsetzung) nicht zu kurz kommen zu lassen, denn der wird in der Prüfung genauso bewertet wie die Theorie. Für das UBI gilt ab dem 1. Oktober 2026 ein überarbeiteter Fragenkatalog – was sich darin ändert, liest du im Artikel zum [UBI-Fragenkatalog 2026](/blog/ubi-fragenkatalog-2026/).
 
-Wenn du dich zusätzlich auf den [SBF Binnen](https://boatpass.de/sbf-binnen/) oder den [SBF See](https://boatpass.de/sbf-see/) vorbereitest, lohnt es sich, Funk- und Führerscheinprüfung zeitlich zu bündeln, da sich einige Themen wie Notsignale und Verhalten im Seenotfall inhaltlich berühren. Mehr dazu findest du auch in unserem Artikel zu den [Notsignalen auf See](/blog/notsignale-auf-see/).
+Wenn du dich zusätzlich auf den [SBF Binnen](https://boatpass.de/sbf-binnen/) oder den [SBF See](https://boatpass.de/sbf-see/) vorbereitest, lohnt es sich, Funk- und Führerscheinprüfung zeitlich zu bündeln, da sich einige Themen wie Notsignale und Verhalten im Seenotfall inhaltlich berühren. Mehr dazu findest du auch im Artikel zu den [Notsignalen auf See](/blog/notsignale-auf-see/).
 
 ## Fazit
 

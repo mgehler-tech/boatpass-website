@@ -55,7 +55,7 @@ For trip planning, that means a course that would be easy to run in slack water 
 
 The key planning tools are the **tide table** for your cruising area and, where available, a **current atlas** (tidal stream atlas). The tide table gives times and heights of high and low water for a reference port, from which you can derive conditions at other locations in the area using correction values. A current atlas additionally shows how current direction and strength change over the course of a tide in a given area, often in hourly steps relative to high or low water at a reference port.
 
-Our article on the [rule of twelfths](/en/blog/tides-rule-of-twelfths/) explains in detail how to estimate the water level between high and low water. For trip planning itself, current direction is a second important factor alongside water level, since the two are related but do not run exactly in step: **slack water** (when the current turns) does not necessarily coincide with high or low water in every area, and can be offset from it by a noticeable margin.
+The article on the [rule of twelfths](/en/blog/tides-rule-of-twelfths/) explains in detail how to estimate the water level between high and low water. For trip planning itself, current direction is a second important factor alongside water level, since the two are related but do not run exactly in step: **slack water** (when the current turns) does not necessarily coincide with high or low water in every area, and can be offset from it by a noticeable margin.
 
 ## Timing your passage with the current
 

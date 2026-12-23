@@ -30,7 +30,7 @@ Ein **Verkehrstrennungsgebiet (VTG)**, international *Traffic Separation Scheme 
 - **Trennzone oder Trennlinie:** der Bereich in der Mitte, der die gegenläufigen Einbahnen voneinander trennt. Er soll grundsätzlich freigehalten werden.
 - **Küstenverkehrszone:** der Bereich zwischen dem landseitigen Rand des VTG und der Küste, gedacht für kleine Fahrzeuge und örtlichen Verkehr.
 
-Verkehrstrennungsgebiete sind in der **Seekarte** eingezeichnet und werden in stark befahrenen Revieren oft von Landzentralen überwacht. Wie du solche Symbole in der Karte liest, zeigt unser Artikel [Seekarte lesen lernen](/blog/seekarte-lesen-lernen/).
+Verkehrstrennungsgebiete sind in der **Seekarte** eingezeichnet und werden in stark befahrenen Revieren oft von Landzentralen überwacht. Wie du solche Symbole in der Karte liest, zeigt der Artikel [Seekarte lesen lernen](/blog/seekarte-lesen-lernen/).
 
 ## Warum das Thema Sportbootfahrer betrifft
 

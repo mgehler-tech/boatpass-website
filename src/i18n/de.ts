@@ -274,7 +274,7 @@ export const de = {
     cta: 'Kostenlos starten',
   },
   blogInlineCta: {
-    title: 'Lieber am Handy lernen?',
+    title: 'Lieber in der App lernen?',
     subtitle: 'Der amtliche Fragenkatalog mit Erklärung zu jeder Antwort, kostenlos zum Testen.',
     cta: 'Kostenlos starten',
     navChart: {

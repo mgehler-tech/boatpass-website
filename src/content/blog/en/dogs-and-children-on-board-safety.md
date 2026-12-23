@@ -43,7 +43,7 @@ The German Inland Waterways Traffic Regulations (BinSchStrO) have no specific re
 What to look for when choosing one:
 
 - **Weight range:** Children's life jackets are sized by body weight. An adult jacket that is too big slides up over the head in the water and does not hold the child securely.
-- **CE marking and standard:** Look for a jacket to **EN ISO 12402**. Which buoyancy class suits which waters is explained in detail in our article on [life jacket buoyancy classes](/en/blog/life-jacket-buoyancy-classes/).
+- **CE marking and standard:** Look for a jacket to **EN ISO 12402**. Which buoyancy class suits which waters is explained in detail in the article on [life jacket buoyancy classes](/en/blog/life-jacket-buoyancy-classes/).
 - **Crotch strap:** Many children's life jackets have a strap between the legs. It stops the jacket from riding up in the water. Always fasten it.
 - **Collar and head support:** Especially for small children, a collar that keeps the head above water is helpful. For babies there are specially standardised models that turn the head into the right position automatically.
 - **Foam or inflatable:** Foam jackets are often the simpler choice for children, because they need no inflation mechanism and cope well with playing, climbing and falling over.
@@ -132,7 +132,7 @@ When the dog goes overboard, the urge to jump in after it is strong. That is exa
 
 ### Children: cold, exhausted, frightened
 
-A child who has gone overboard is usually shocked and cools down quickly. After the rescue, warmth is what counts: wet clothes off, dry off, wrap in blankets and reassure. If the child shows reduced consciousness or breathing problems, or has inhaled water, they need to see a doctor, even if they seem to recover quickly. The most important measures until then are covered in our article on [first aid on board](/en/blog/first-aid-on-board/).
+A child who has gone overboard is usually shocked and cools down quickly. After the rescue, warmth is what counts: wet clothes off, dry off, wrap in blankets and reassure. If the child shows reduced consciousness or breathing problems, or has inhaled water, they need to see a doctor, even if they seem to recover quickly. The most important measures until then are covered in the article on [first aid on board](/en/blog/first-aid-on-board/).
 
 ## Travelling abroad with your dog and chartering
 
@@ -154,7 +154,7 @@ If you want to charter on holiday with your dog, clarify two things early:
 
 ## Conclusion
 
-Children and dogs on board are no reason to give up boating, but they do call for more preparation. The key elements are **well-fitting life jackets**, a few clear rules on board, an engine that is off while people swim, and a plan for the case that someone does end up in the water. If you also keep an eye on sun, cold and enough drinking water, the day on the water will be a good memory for everyone. How early children may take the helm themselves is explained in our article on the [minimum age for children on a boat in Germany](/en/blog/minimum-age-children-boat-germany/).
+Children and dogs on board are no reason to give up boating, but they do call for more preparation. The key elements are **well-fitting life jackets**, a few clear rules on board, an engine that is off while people swim, and a plan for the case that someone does end up in the water. If you also keep an eye on sun, cold and enough drinking water, the day on the water will be a good memory for everyone. How early children may take the helm themselves is explained in the article on the [minimum age for children on a boat in Germany](/en/blog/minimum-age-children-boat-germany/).
 
 Many of the basics in this article, from rescue equipment and the man overboard manoeuvre to the skipper's duties, are also part of the SBF exam. You will find them among the [SBF Inland questions on weather, environment and safety](/en/sbf-inland-exam-questions/weather-environment-safety/) and the [SBF Coastal exam questions on seamanship, safety and distress signals](/en/sbf-coastal-exam-questions/seamanship-safety-distress-signals/). With the **BoatPass app** you can practise every question from the official ELWIS question catalogue and simulate the exam realistically in exam mode.
 
