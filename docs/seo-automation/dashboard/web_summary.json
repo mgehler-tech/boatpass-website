@@ -1,25 +1,25 @@
 {
-  "generated": "2026-12-17T11:52:11.634Z",
+  "generated": "2026-12-24T12:44:18.326Z",
   "period": {
-    "startDate": "2026-11-17",
-    "endDate": "2026-12-14"
+    "startDate": "2026-11-24",
+    "endDate": "2026-12-21"
   },
   "previousPeriod": {
-    "startDate": "2026-10-20",
-    "endDate": "2026-11-16"
+    "startDate": "2026-10-27",
+    "endDate": "2026-11-23"
   },
   "current": {
-    "clicks": 203,
-    "impressions": 23297,
-    "ctr": 0.87,
-    "position": 14.5,
-    "pages": 234
+    "clicks": 206,
+    "impressions": 24686,
+    "ctr": 0.83,
+    "position": 13.7,
+    "pages": 250
   },
   "previous": {
-    "clicks": 209,
-    "impressions": 19158,
-    "ctr": 1.09,
-    "position": 12.7,
-    "pages": 204
+    "clicks": 214,
+    "impressions": 20279,
+    "ctr": 1.06,
+    "position": 13.4,
+    "pages": 209
   }
 }

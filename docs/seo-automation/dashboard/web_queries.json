@@ -1,61 +1,53 @@
 {
-  "generated": "2026-12-17T11:52:11.634Z",
+  "generated": "2026-12-24T12:44:18.326Z",
   "rows": [
     {
       "query": "bootsführerschein kosten",
       "clicks": 0,
-      "impressions": 229,
+      "impressions": 211,
       "ctr": 0,
-      "position": 42,
-      "previousPosition": 52.4
+      "position": 39.9,
+      "previousPosition": 54.8
     },
     {
       "query": "bootsführerschein app",
       "clicks": 0,
-      "impressions": 143,
+      "impressions": 182,
       "ctr": 0,
-      "position": 14.8,
-      "previousPosition": 11.9
+      "position": 19.3,
+      "previousPosition": 12.3
+    },
+    {
+      "query": "bootsführerschein binnen und see",
+      "clicks": 0,
+      "impressions": 104,
+      "ctr": 0,
+      "position": 50.5,
+      "previousPosition": 61.6
     },
     {
       "query": "sbf binnen app",
       "clicks": 1,
       "impressions": 89,
       "ctr": 1.12,
-      "position": 17.6,
+      "position": 17.9,
       "previousPosition": null
-    },
-    {
-      "query": "bootsführerschein binnen und see",
-      "clicks": 0,
-      "impressions": 80,
-      "ctr": 0,
-      "position": 54.8,
-      "previousPosition": 66.9
-    },
-    {
-      "query": "ankern",
-      "clicks": 0,
-      "impressions": 74,
-      "ctr": 0,
-      "position": 38.3,
-      "previousPosition": 55.7
-    },
-    {
-      "query": "bootsführerschein-app",
-      "clicks": 0,
-      "impressions": 73,
-      "ctr": 0,
-      "position": 18.8,
-      "previousPosition": 5.4
     },
     {
       "query": "bodenseeschifferpatent",
       "clicks": 0,
-      "impressions": 70,
+      "impressions": 68,
       "ctr": 0,
-      "position": 12.3,
-      "previousPosition": 41.6
+      "position": 11.9,
+      "previousPosition": 32.3
+    },
+    {
+      "query": "ankern",
+      "clicks": 0,
+      "impressions": 67,
+      "ctr": 0,
+      "position": 41.3,
+      "previousPosition": 50.2
     },
     {
       "query": "beaufort scale",
@@ -66,28 +58,28 @@
       "previousPosition": null
     },
     {
-      "query": "boot beleuchtung vorschrift",
-      "clicks": 0,
-      "impressions": 53,
-      "ctr": 0,
-      "position": 44.4,
-      "previousPosition": 37.5
-    },
-    {
       "query": "beleuchtung boot vorschriften",
       "clicks": 0,
-      "impressions": 50,
+      "impressions": 59,
       "ctr": 0,
-      "position": 50.6,
-      "previousPosition": 33.7
+      "position": 49.5,
+      "previousPosition": 40
     },
     {
-      "query": "beleuchtung schiff",
+      "query": "boot beleuchtung vorschrift",
       "clicks": 0,
-      "impressions": 45,
+      "impressions": 55,
       "ctr": 0,
-      "position": 26.7,
-      "previousPosition": 20.1
+      "position": 46,
+      "previousPosition": 40.3
+    },
+    {
+      "query": "boat registration",
+      "clicks": 0,
+      "impressions": 52,
+      "ctr": 0,
+      "position": 16.7,
+      "previousPosition": 21.1
     },
     {
       "query": "beaufort wind scale",
@@ -98,100 +90,84 @@
       "previousPosition": null
     },
     {
-      "query": "bootsführerschein prüfungsfragen",
+      "query": "beleuchtung schiff",
       "clicks": 0,
       "impressions": 42,
       "ctr": 0,
-      "position": 39,
-      "previousPosition": 53
+      "position": 28.2,
+      "previousPosition": 19.5
     },
     {
-      "query": "boat registration",
+      "query": "bootsführerschein prüfungsfragen",
       "clicks": 0,
-      "impressions": 40,
+      "impressions": 39,
       "ctr": 0,
-      "position": 18.5,
-      "previousPosition": 12
+      "position": 37.3,
+      "previousPosition": 58.2
     },
     {
       "query": "betonnung",
       "clicks": 0,
-      "impressions": 32,
-      "ctr": 0,
-      "position": 13.2,
-      "previousPosition": 16.7
-    },
-    {
-      "query": "boatpass",
-      "clicks": 7,
-      "impressions": 30,
-      "ctr": 23.33,
-      "position": 2.8,
-      "previousPosition": 3.7
-    },
-    {
-      "query": "bootsführerschein binnen",
-      "clicks": 0,
-      "impressions": 28,
-      "ctr": 0,
-      "position": 68.1,
-      "previousPosition": 80
-    },
-    {
-      "query": "bootsführerschein preise",
-      "clicks": 0,
-      "impressions": 28,
-      "ctr": 0,
-      "position": 28.2,
-      "previousPosition": 61
-    },
-    {
-      "query": "anchoring",
-      "clicks": 0,
-      "impressions": 26,
-      "ctr": 0,
-      "position": 31.4,
-      "previousPosition": 23
-    },
-    {
-      "query": "bootsführerschein preis",
-      "clicks": 0,
       "impressions": 25,
       "ctr": 0,
-      "position": 22.9,
-      "previousPosition": 37
+      "position": 12.4,
+      "previousPosition": 17
     },
     {
       "query": "beleuchtung von schiffen",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 24,
       "ctr": 0,
-      "position": 15.3,
-      "previousPosition": 20
+      "position": 15.1,
+      "previousPosition": 22
     },
     {
-      "query": "bootsführerschein stuttgart",
+      "query": "boatpass",
+      "clicks": 6,
+      "impressions": 24,
+      "ctr": 25,
+      "position": 2.7,
+      "previousPosition": 3.7
+    },
+    {
+      "query": "bodensee schifferpatent",
       "clicks": 0,
       "impressions": 23,
       "ctr": 0,
-      "position": 42.7,
-      "previousPosition": 48.3
+      "position": 20.8,
+      "previousPosition": 19.2
     },
     {
-      "query": "boat license price",
+      "query": "bootsführerschein binnen",
       "clicks": 0,
       "impressions": 22,
       "ctr": 0,
-      "position": 21.3,
-      "previousPosition": 15.3
+      "position": 64.5,
+      "previousPosition": 77.9
     },
     {
-      "query": "bodenseepatent",
+      "query": "anchorages",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 21,
       "ctr": 0,
-      "position": 18.9,
-      "previousPosition": 70
+      "position": 17.1,
+      "previousPosition": 50.2
+    },
+    {
+      "query": "anchoring",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 32.4,
+      "previousPosition": 22.9
+    },
+    {
+      "query": "sbf see navigationsaufgaben erklärung",
+      "clicks": 1,
+      "impressions": 20,
+      "ctr": 5,
+      "position": 7.7,
+      "previousPosition": null
     },
     {
       "query": "achtermanöver boot",
@@ -204,42 +180,66 @@
     {
       "query": "app bootsführerschein",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 18,
       "ctr": 0,
-      "position": 20.1,
-      "previousPosition": 10
+      "position": 21.1,
+      "previousPosition": 5.5
     },
     {
-      "query": "ankertest",
+      "query": "boat license",
       "clicks": 0,
       "impressions": 18,
       "ctr": 0,
-      "position": 52.2,
-      "previousPosition": 72.8
-    },
-    {
-      "query": "beleuchtung schiffe",
-      "clicks": 0,
-      "impressions": 18,
-      "ctr": 0,
-      "position": 13.1,
-      "previousPosition": 32.7
+      "position": 5.6,
+      "previousPosition": 5.7
     },
     {
       "query": "beleuchtung schifffahrt",
       "clicks": 0,
       "impressions": 17,
       "ctr": 0,
-      "position": 17.2,
-      "previousPosition": 20
+      "position": 14.9,
+      "previousPosition": 39.5
+    },
+    {
+      "query": "bootsführerschein preis",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 22.8,
+      "previousPosition": 32.8
+    },
+    {
+      "query": "beaufort wind speed scale",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 5.6,
+      "previousPosition": null
+    },
+    {
+      "query": "beleuchtung schiffe",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 11.9,
+      "previousPosition": 25.7
     },
     {
       "query": "binnen see",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 15,
       "ctr": 0,
-      "position": 7.7,
-      "previousPosition": 2
+      "position": 7.9,
+      "previousPosition": 4.7
+    },
+    {
+      "query": "bodenseepatent",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 13.2,
+      "previousPosition": 36.5
     }
   ]
 }

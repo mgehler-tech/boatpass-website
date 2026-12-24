@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:52:11.634Z",
+  "generated": "2026-12-24T12:44:18.326Z",
   "rows": [
     {
       "date": "2026-12-03",
@@ -13,9 +13,9 @@
       },
       "pr": "https://github.com/mgehler-tech/boatpass-website/pull/496",
       "now": {
-        "position": 7.6,
-        "impressions": 1163,
-        "ctr": 0.69
+        "position": 7.5,
+        "impressions": 1234,
+        "ctr": 0.73
       }
     },
     {
@@ -30,9 +30,9 @@
       },
       "pr": "https://github.com/mgehler-tech/boatpass-website/pull/507",
       "now": {
-        "position": 7.1,
-        "impressions": 1068,
-        "ctr": 1.4
+        "position": 6.5,
+        "impressions": 989,
+        "ctr": 1.21
       }
     },
     {
@@ -47,9 +47,26 @@
       },
       "pr": "https://github.com/mgehler-tech/boatpass-website/commit/6b754e62f2e3199612595b85177af04885bdaae4",
       "now": {
-        "position": 8.3,
-        "impressions": 987,
-        "ctr": 1.01
+        "position": 8.2,
+        "impressions": 1014,
+        "ctr": 0.89
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "page": "/blog/lichterfuehrung-erklaert/",
+      "action": "Title, Description, Abschnitt zur Beleuchtungsvorschrift",
+      "query": "boot beleuchtung vorschrift",
+      "before": {
+        "position": 14.4,
+        "impressions": 1088,
+        "ctr": 0.09
+      },
+      "pr": "https://github.com/mgehler-tech/boatpass-website/commit/8097407797a70b91d84816840f832fb36d74aa0a",
+      "now": {
+        "position": 14.4,
+        "impressions": 1147,
+        "ctr": 0.17
       }
     }
   ]
