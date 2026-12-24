@@ -3,7 +3,7 @@ title: "Navigation Lights Explained – Which Lights Does a Boat Show at Night?"
 seoTitle: "Navigation Lights Explained for the SBF"
 description: "Masthead light, sidelights, sternlight: how do you tell at night what vessel is ahead? Navigation lights for the SBF made simple, with memory aids."
 date: 2026-05-26
-updated: 2026-11-30
+updated: 2026-12-24
 tags: ["Exam Knowledge"]
 readingTime: 9
 lang: en
@@ -37,6 +37,20 @@ faq:
 ---
 
 At night or in poor visibility you can only recognise other vessels by their lights – and you have to read from the light configuration what kind of vessel it is, where it's heading, and whether it might be restricted in manoeuvring. Navigation lights are a core topic of the [SBF See](/en/sbf-coastal/) theory, and picture questions on this topic regularly trip up candidates in the exam. Here's the overview, including the famous memory rhymes.
+
+## Which Lights Are Required on a Boat?
+
+The lighting a boat is required to carry is set out in the collision regulations (COLREGs, in German: KVR) as its **navigation lights**. You must show them from sunset to sunrise – and during the day in restricted visibility, for example in fog ([KVR Rule 20](https://www.gesetze-im-internet.de/seestro_1972/regel_20.html)). Which lights are required depends on how your boat is propelled and how long it is:
+
+| Boat | Required lights |
+|---|---|
+| Motorboat under 12 m | masthead light, sidelights and sternlight – or a white all-round light plus sidelights |
+| Motorboat under 7 m, 7 kn at most | at least a white all-round light, ideally sidelights too |
+| Sailing boat under sail | sidelights and sternlight, no masthead light |
+| Sailing boat under 7 m, rowing boat | sidelights and sternlight where practicable, otherwise at least a white lamp, shown in good time |
+| At anchor (under 50 m) | one white all-round light |
+
+The sections below explain each row in detail – with arcs, visibility ranges and the pictures from the official question catalogue.
 
 ## The Basic Lights and Their Arcs
 
@@ -94,7 +108,7 @@ The missing masthead light is the decisive feature: if at night you see sideligh
 ## Small Vessels and Rowing Boats
 
 - **Power-driven vessels under 7 m** with a maximum of 7 kn: at least a **white all-round light** (ideally sidelights too).
-- **Rowing and sailing boats under 7 m:** at least a **white lamp** (e.g. a torch) shown in time to avoid a collision.
+- **Rowing and sailing boats under 7 m:** sidelights and sternlight where practicable, otherwise at least a **white lamp** (e.g. a torch) shown in time to avoid a collision.
 
 ## Special Lights – The Memory Rhymes
 
@@ -139,6 +153,7 @@ The BoatPass app gives you the typical exam images straight from the official EL
 
 ## Sources
 
+- [KVR Rule 20](https://www.gesetze-im-internet.de/seestro_1972/regel_20.html) – when lights must be shown: from sunset to sunrise and in restricted visibility
 - [German Collision Regulations (KVR), Rule 21](https://www.gesetze-im-internet.de/seestro_1972/regel_21.html) – definitions and arcs of masthead light, sidelights, sternlight and all-round light
 - [KVR Rule 22](https://www.gesetze-im-internet.de/seestro_1972/regel_22.html) – minimum visibility ranges of lights by vessel length
 - [KVR Rule 23](https://www.gesetze-im-internet.de/seestro_1972/regel_23.html) and [Rule 25](https://www.gesetze-im-internet.de/seestro_1972/regel_25.html) – lights for power-driven vessels (including under 12 m and 7 m) and sailing vessels

@@ -1,9 +1,9 @@
 ---
 title: "Lichterführung erklärt – welche Lichter führt ein Boot nachts?"
-seoTitle: "Lichterführung: Bootslichter nachts"
-description: "Topplicht, Seitenlichter, Hecklicht: Wie erkennst du nachts, was für ein Fahrzeug vor dir liegt? Die Lichterführung für den SBF See mit Merksätzen."
+seoTitle: "Boot-Beleuchtung: Vorschriften & Lichterführung"
+description: "Welche Beleuchtung ist am Boot vorgeschrieben? Die Lichterführung nach KVR: Topplicht, Seitenlichter, Hecklicht – mit Übersicht nach Bootstyp und Merksätzen."
 date: 2026-05-26
-updated: 2026-11-30
+updated: 2026-12-24
 tags: ["Prüfungswissen"]
 readingTime: 9
 lang: de
@@ -37,6 +37,20 @@ faq:
 ---
 
 Bei Nacht oder schlechter Sicht erkennst du andere Fahrzeuge nur an ihren Lichtern – und musst aus der Lichterführung ablesen, um was für ein Fahrzeug es sich handelt, wohin es fährt und ob es vielleicht manövrierbehindert ist. Die Lichterführung ist ein Kernthema der [SBF-See-Theorie](/sbf-see/) und liefert in der Prüfung regelmäßig Bildfragen, an denen viele Kandidaten hängen bleiben. Hier bekommst du den Überblick, inklusive der berühmten Merksprüche.
+
+## Welche Beleuchtung ist am Boot vorgeschrieben?
+
+Die vorgeschriebene Beleuchtung eines Boots ist in den Kollisionsverhütungsregeln (KVR) geregelt und heißt in der Fachsprache **Lichterführung**; die einzelnen Lampen nennt man meist **Positionslichter**. Du musst sie von Sonnenuntergang bis Sonnenaufgang führen – und tagsüber bei verminderter Sicht, zum Beispiel im Nebel ([KVR Regel 20](https://www.gesetze-im-internet.de/seestro_1972/regel_20.html)). Welche Lichter Vorschrift sind, hängt von Antrieb und Länge deines Boots ab:
+
+| Boot | Vorgeschriebene Beleuchtung |
+|---|---|
+| Motorboot unter 12 m | Topplicht, Seitenlichter und Hecklicht – oder weißes Rundumlicht plus Seitenlichter |
+| Motorboot unter 7 m, höchstens 7 kn | mindestens ein weißes Rundumlicht, möglichst auch Seitenlichter |
+| Segelboot unter Segeln | Seitenlichter und Hecklicht, kein Topplicht |
+| Segelboot unter 7 m, Ruderboot | möglichst Seitenlichter und Hecklicht, sonst mindestens eine weiße Lampe, rechtzeitig gezeigt |
+| Vor Anker (unter 50 m) | ein weißes Rundumlicht |
+
+Die Abschnitte unten erklären jede Zeile im Detail – mit Sektoren, Sichtweiten und den Bildern aus dem amtlichen Fragenkatalog.
 
 ## Die Grundlichter und ihre Sektoren
 
@@ -94,7 +108,7 @@ Das fehlende Topplicht ist das entscheidende Merkmal: Wer nachts Seitenlichter, 
 ## Kleine Fahrzeuge und Ruderboote
 
 - **Maschinenfahrzeuge unter 7 m** mit höchstens 7 kn: mindestens ein **weißes Rundumlicht** (möglichst auch Seitenlichter).
-- **Ruderboote und Segelboote unter 7 m:** mindestens eine **weiße Lampe** (z. B. Taschenlampe), die rechtzeitig gezeigt wird, um eine Kollision zu vermeiden.
+- **Ruderboote und Segelboote unter 7 m:** möglichst Seitenlichter und Hecklicht, sonst mindestens eine **weiße Lampe** (z. B. Taschenlampe), die rechtzeitig gezeigt wird, um eine Kollision zu vermeiden.
 
 ## Besondere Lichter – die Merksprüche
 
@@ -141,6 +155,7 @@ In der BoatPass-App findest du die typischen Prüfungsbilder direkt aus dem offi
 
 ## Quellen
 
+- [KVR Regel 20](https://www.gesetze-im-internet.de/seestro_1972/regel_20.html) – wann Lichter geführt werden müssen: von Sonnenuntergang bis Sonnenaufgang und bei verminderter Sicht
 - [Kollisionsverhütungsregeln (KVR), Regel 21](https://www.gesetze-im-internet.de/seestro_1972/regel_21.html) – Begriffe und Horizontbögen von Topplicht, Seitenlichtern, Hecklicht und Rundumlicht
 - [KVR Regel 22](https://www.gesetze-im-internet.de/seestro_1972/regel_22.html) – Mindesttragweiten der Lichter nach Fahrzeuglänge
 - [KVR Regel 23](https://www.gesetze-im-internet.de/seestro_1972/regel_23.html) und [Regel 25](https://www.gesetze-im-internet.de/seestro_1972/regel_25.html) – Lichter von Maschinenfahrzeugen (inkl. unter 12 m und 7 m) und Segelfahrzeugen
