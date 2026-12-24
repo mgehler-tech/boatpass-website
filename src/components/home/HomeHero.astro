@@ -219,9 +219,11 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     font-stretch: 80%;
     font-weight: 760;
     /* Größe folgt der Spaltenbreite (cqi): „führerschein." bricht nie mitten
-       im Wort. Einzige erlaubte Trennstelle ist das weiche Trennzeichen. */
+       im Wort. Einzige erlaubte Trennstelle ist das weiche Trennzeichen.
+       Auch die Untergrenze ist an die Spalte gedeckelt, sonst wird das Wort bei
+       großer Browser-Schrift rechts abgeschnitten (Runde 5). */
     font-size: clamp(2.8rem, 7vw, 5.4rem);
-    font-size: clamp(2.8rem, 14cqi, 6.6rem);
+    font-size: clamp(min(2.8rem, 15.6cqi), 14cqi, 6.6rem);
     line-height: 0.9;
     letter-spacing: -0.02em;
     color: var(--h-ink);
@@ -232,7 +234,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
      Überschrift richtet sich zusätzlich nach der Höhe, damit Button und
      Bewertung ohne Scrollen sichtbar bleiben. Nur kleiner, nie größer. */
   @media (min-width: 1024px) {
-    .hh-title { font-size: min(clamp(2.8rem, 14cqi, 6.6rem), 11.5vh); }
+    .hh-title { font-size: min(clamp(min(2.8rem, 15.6cqi), 14cqi, 6.6rem), 11.5vh); }
   }
   /* Sehr schmal (Android mit 200 % Seitenzoom): ohne Untergrenze, sonst fehlt das Ende von „führerschein.“ */
   @media (max-width: 259.98px) {

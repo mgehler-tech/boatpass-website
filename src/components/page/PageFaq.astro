@@ -55,12 +55,12 @@ const H = `h${level}` as 'h2' | 'h3';
     color: var(--h-ink);
   }
   .pg-faq-q::-webkit-details-marker { display: none; }
-  .pg-faq-q > :is(h2, h3) { margin: 0; font: inherit; letter-spacing: 0; word-spacing: normal; color: inherit; }
+  .pg-faq-q > :is(h2, h3) { min-width: 0; overflow-wrap: break-word; margin: 0; font: inherit; letter-spacing: 0; word-spacing: normal; color: inherit; }
   .pg-faq-q:hover > :is(h2, h3) { color: var(--h-blue-ink); }
   .pg-faq-q:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -3px; border-radius: var(--h-r); }
   .pg-faq-q svg { flex: none; color: var(--h-blue-ink); transition: transform 0.25s var(--h-ease); }
   .pg-faq-item[open] > .pg-faq-q svg { transform: rotate(90deg); }
-  .pg-faq-a { max-width: calc(68ch + 44px); padding: 0 22px 20px; font-size: var(--h-t4); line-height: 1.65; color: var(--h-text); }
+  .pg-faq-a { max-width: calc(68ch + 44px); padding: 0 22px 20px; font-size: var(--h-t4); line-height: 1.65; color: var(--h-text); overflow-wrap: anywhere; }
   .pg-faq-a p { margin: 0; }
   .pg-faq-a p + p, .pg-faq-a ul, .pg-faq-a ol { margin-top: 10px; }
   .pg-faq-a a { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }

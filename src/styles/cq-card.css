@@ -49,7 +49,10 @@
   color: var(--h-text);
 }
 /* Amtliche Wortungetüme („Binnenschiffsuntersuchungsordnung“) brechen bei 320 px sonst aus. */
-.cq-a-text { flex: 1; min-width: 0; hyphens: auto; overflow-wrap: anywhere; }
+/* Basis in em: Bei großer Browser-Schrift rutscht „Richtig“ unter den Text,
+   statt darauf zu liegen (Runde 5). */
+.cq-a { flex-wrap: wrap; }
+.cq-a-text { flex: 1 1 min(12em, calc(100% - 38px)); min-width: 0; hyphens: auto; overflow-wrap: anywhere; }
 /* Nur lange Wörter trennen: „ei-nes“ und „wei-ßes“ lesen sich holprig. */
 :is(.cq-a-text, .pg-row-text, .cq-tbox-v) { hyphenate-limit-chars: 12 5 4; -webkit-hyphenate-limit-before: 5; -webkit-hyphenate-limit-after: 4; }
 .cq-key {

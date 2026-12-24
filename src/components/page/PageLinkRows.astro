@@ -58,7 +58,9 @@ const wide = rows.some((r) => r.extra || r.product);
      auf den Scheinkarten darüber und in den Preisen ebenso am Handy (Prinzip 5
      „erst mobil“). Eigene, ruhige Zeile unter dem Text; der Pfeil zentriert
      über alle drei Zeilen. Nur die breite Variante, Maße auf dem 4/8px-Raster. */
-  @media (max-width: 759.98px) {
+  /* In em (760 px bei Standardschrift), damit die festen Spalten auch bei
+     großer Browser-Schrift nicht in den Text daneben laufen (Runde 5). */
+  @media (max-width: 47.499em) {
     .pg-lrows--wide .pg-lrow-extra {
       display: block;
       grid-column: 1 / 3;
@@ -69,11 +71,11 @@ const wide = rows.some((r) => r.extra || r.product);
     }
     .pg-lrows--wide .pg-lrow-go { grid-row: 1 / 4; }
   }
-  @media (min-width: 760px) {
-    .pg-lrows a { grid-template-columns: 150px minmax(0, 1fr) 18px; padding: 12px 22px; }
+  @media (min-width: 47.5em) {
+    .pg-lrows a { grid-template-columns: 10em minmax(0, 1fr) 18px; padding: 12px 22px; }
     .pg-lrow-text { grid-column: 2; grid-row: 1; }
     .pg-lrow-go { grid-row: 1; }
-    .pg-lrows--wide a { grid-template-columns: 110px minmax(0, 1fr) 120px 90px 18px; padding: 18px 26px; font-size: var(--h-t4); }
+    .pg-lrows--wide a { grid-template-columns: 6.875em minmax(0, 1fr) 7.5em 5.625em 18px; padding: 18px 26px; font-size: var(--h-t4); }
     .pg-lrows--wide .pg-lrow-extra { display: block; grid-column: 3; font-size: var(--h-t3); }
     .pg-lrows--wide .pg-lrow-price { grid-column: 4; }
     .pg-lrows--wide .pg-lrow-go { grid-column: 5; }

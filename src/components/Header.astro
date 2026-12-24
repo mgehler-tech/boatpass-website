@@ -439,7 +439,7 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
 
   // iPad gedreht (Audit 3, J2): Ab 1024 px gibt es kein mobiles Menü mehr. Offen
   // bliebe die Seite abgedunkelt und gesperrt, ohne sichtbaren Schließknopf.
-  window.matchMedia('(min-width: 1024px)').addEventListener?.('change', (e) => {
+  window.matchMedia('(min-width: 64em)').addEventListener?.('change', (e) => {
     if (!e.matches || !menu?.classList.contains('open')) return;
     closeMenu();
     (document.querySelector('.logo-link') as HTMLElement | null)?.focus({ preventScroll: true });
@@ -667,8 +667,11 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
   .site-burger:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
 
   /* Unter 1024 px: Hell|Dunkel sitzt im mobilen Menü, die Leiste trägt
-     stattdessen den Store-CTA (siehe Kopfkommentar). */
-  @media (max-width: 1023.98px) {
+     stattdessen den Store-CTA (siehe Kopfkommentar).
+     Der Umbruch steht in em (64em = 1024 px bei Standardschrift): Wer im Browser
+     eine größere Schrift einstellt, bekommt das Menü früher, statt dass „App
+     laden“, Hell|Dunkel und DE|EN rechts aus dem Bild laufen (Runde 5). */
+  @media (max-width: 63.999em) {
     .site-actions :global(.theme-toggle) { display: none; }
   }
   /* Schmale Handys: Logo · DE|EN · CTA · Menü müssen in eine Zeile passen.
@@ -711,11 +714,11 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
   /* Fünf Menüpunkte: Zwischen 1024 und 1160 px rücken sie enger zusammen,
      statt dass „So lernst du“ in drei Zeilen bricht. */
   .site-nav :is(.nav-link, .nav-split) { white-space: nowrap; }
-  @media (max-width: 1159.98px) {
+  @media (max-width: 72.499em) {
     .site-nav { gap: 16px; }
     .site-nav .nav-link { font-size: var(--h-t2); }
   }
-  @media (min-width: 1024px) {
+  @media (min-width: 64em) {
     .site-nav { display: flex; }
     .site-actions { gap: 12px; }
     .site-cta { margin-left: 8px; }
@@ -861,7 +864,7 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
     background: rgba(11, 21, 48, 0.28);
   }
   .mobile-backdrop.open { display: block; }
-  @media (min-width: 1024px) {
+  @media (min-width: 64em) {
     .mobile-menu-panel, .mobile-backdrop { display: none; }
   }
 

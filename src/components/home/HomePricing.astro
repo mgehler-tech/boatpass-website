@@ -305,8 +305,10 @@ const lastGroup = groups[groups.length - 1].key;
   .hp-row--bundle .hp-go { display: grid; grid-column: 1 / -1; justify-self: stretch; margin-top: 10px; }
   .hp-buy { justify-content: center; padding-inline: 20px; }
   .hp-row--bundle:hover .hp-buy { background: var(--h-btn-hover); }
-  @media (min-width: 760px) {
-    .hp-row { grid-template-columns: minmax(0, 1fr) 260px 130px 150px; gap: 24px; align-items: center; padding: 16px 28px; }
+  /* Spalten und Umbrüche in em (760/960 px bei Standardschrift): Bei großer
+     Browser-Schrift lag sonst „Paket holen“ über dem Preis (Runde 5). */
+  @media (min-width: 47.5em) {
+    .hp-row { grid-template-columns: minmax(0, 1fr) 16.25em 8.125em 9.375em; gap: 24px; align-items: center; padding: 16px 28px; }
     .hp-name-sub, .hp-cell { font-size: var(--h-t3); }
     .hp-cell { grid-row: 1; grid-column: 2; }
     .hp-extra { display: block; margin-left: 0; font-size: var(--h-t2); }
@@ -315,8 +317,8 @@ const lastGroup = groups[groups.length - 1].key;
   }
   /* Tablet: Die festen Spalten oben ließen der Namensspalte nur rund 50 px,
      „Der Einstiegsschein für Binnengewässer“ lief Wort für Wort untereinander. */
-  @media (min-width: 760px) and (max-width: 959.98px) {
-    .hp-row { grid-template-columns: minmax(0, 1fr) 180px 100px 136px; gap: 16px; padding: 16px 20px; }
+  @media (min-width: 47.5em) and (max-width: 59.999em) {
+    .hp-row { grid-template-columns: minmax(0, 1fr) 11.25em 6.25em 8.5em; gap: 16px; padding: 16px 20px; }
   }
   /* Preishinweis: mindestens 13 px in --h-muted (6:1 auf Papier), weil
      Ehrlichkeit bei Preisen ein Grundsatz ist (PRODUCT.md) und kein

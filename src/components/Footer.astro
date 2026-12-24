@@ -180,7 +180,7 @@ const columns: { heading: string; links: FooterLink[] }[] = [
     gap: 24px 20px;
     margin-bottom: 40px;
   }
-  @media (min-width: 900px) {
+  @media (min-width: 56.25em) {
     .footer-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
   }
   .footer-col-title { margin: 0 0 6px; font: 600 var(--h-t2)/1.4 var(--h-sans); color: var(--h-ink); }
@@ -193,6 +193,8 @@ const columns: { heading: string; links: FooterLink[] }[] = [
     font: 400 var(--h-t3)/1.4 var(--h-sans);
     color: var(--h-text);
     text-decoration: none;
+    /* „Navigationsaufgaben“ lief bei großer Schrift in die Nachbarspalte. */
+    overflow-wrap: anywhere;
     transition: color 0.15s ease;
   }
   .footer-links a:hover { color: var(--h-ink); text-decoration: underline; text-underline-offset: 4px; }

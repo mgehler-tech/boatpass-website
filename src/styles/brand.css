@@ -302,3 +302,10 @@ html[data-platform='desktop'] .h-off-desktop { display: none; }
   .hamburger-line { background: ButtonText !important; forced-color-adjust: none; }
   .h-seg-opt[aria-current], .h-seg-opt[aria-pressed='true'] { background: Highlight; color: HighlightText; forced-color-adjust: none; }
 }
+
+/* Große Browser-Schrift (oder Fenster unter 320 px): lange deutsche Wörter mit
+   Trennstrich umbrechen. In em, damit bei Standardschrift nichts getrennt wird
+   (Runde 5). */
+@media (max-width: 19.999em) {
+  :is(.pg-faq-q, .pg-faq-a, .footer-links a, .ckl-item span, .cmp-summary, .hg-post-title, .pg-kv-k) { hyphens: auto; }
+}
