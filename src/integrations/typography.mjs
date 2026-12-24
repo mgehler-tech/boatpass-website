@@ -41,7 +41,7 @@ const STEMS = [
   'Bootshaft|pflicht|versicherung', 'Boots|versicherung', 'Kasko|versicherung', 'Versicherungs|risiko',
   'Geschwindigkeits|berechnung', 'Geschwindigkeits|begriff', 'Höchst|geschwindigkeit', 'Geschwindig|keit',
   'Sicherheits|ausrüstung', 'Sicherheits|information', 'Sicherheits|maßnahme', 'Sicht|beeinträchtigung', 'Grund|ausrüstung',
-  'Registrierungs|pflicht', 'Feststellungs|pflicht', 'Fahrerlaubnis|pflicht', 'Führerschein|pflicht', 'Beobachter|pflicht', 'Aufsichts|pflicht', 'Sorgfalts|pflicht', 'Ausweich|pflicht', 'ausweich|pflichtig', 'kurshalte|pflichtig', 'Kurshalte|pflichtig',
+  'Verbraucher|batterie', 'Registrierungs|pflicht', 'Feststellungs|pflicht', 'Fahrerlaubnis|pflicht', 'Führerschein|pflicht', 'Beobachter|pflicht', 'Aufsichts|pflicht', 'Sorgfalts|pflicht', 'Ausweich|pflicht', 'ausweich|pflichtig', 'kurshalte|pflichtig', 'Kurshalte|pflichtig',
   'Nutzungs|bedingung', 'Nutzungs|voraussetzung', 'Datenschutz|erklärung', 'Prüfungs|bedingung', 'Prüfungs|simulation', 'Prüfungs|anmeldung', 'Prüfungs|gebühr', 'Prüfungs|ordnung', 'Prüfungs|relevanz', 'prüfungs|relevant', 'Wiederholungs|prüfung', 'Prüfungs|frage',
   'Navigations|aufgabe', 'Navigations|besteck', 'Navigations|licht', 'Navigations|frage', 'Satelliten|navigation', 'Koppel|navigation', 'Identifikations|system',
   'Magnetkompass|ablenkung', 'Magnet|kompass', 'Besteck|versetzung', 'Deviations|tabelle', 'Strom|versetzung',
