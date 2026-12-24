@@ -13,6 +13,7 @@ export interface ArticleQuestionRef {
 
 export const ARTICLE_QUESTIONS: ArticleQuestionRef[] = [
   { catalog: 'basis', n: 40, de: ['anlegen-ablegen-hafenmanoever', 'anlegen-schritt-für-schritt'], en: ['docking-undocking-harbor-maneuvers', 'docking-step-by-step'] },
+  { catalog: 'basis', n: 54, de: ['bootsbatterie-bordelektrik-starterbatterie-verbraucherbatterie-landstrom', 'die-lichtmaschine-und-die-ladekontrolle'], en: ['boat-battery-and-electrics-starter-house-battery-shore-power', 'the-alternator-and-the-charge-warning-light'] },
   { catalog: 'basis', n: 53, de: ['aussenborder-basiswartung', 'impeller-das-unterschätzte-verschleißteil'], en: ['outboard-motor-basic-maintenance', 'impeller-the-underrated-wear-part'] },
   { catalog: 'basis', n: 14, de: ['ausweichregeln-vorfahrt-wasser', 'entgegengesetzte-kurse-von-vorn'], en: ['right-of-way-collision-rules', 'head-on'] },
   { catalog: 'binnen', n: 73, de: ['boot-fahren-ohne-fuehrerschein-15-ps', 'ab-wann-brauchst-du-den-sportbootführerschein'], en: ['boating-without-license-15-hp', 'when-do-you-need-the-sportbootführerschein'] },
