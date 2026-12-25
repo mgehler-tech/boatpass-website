@@ -170,29 +170,6 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </p>
     </section>
 
-    <!-- So hilft BoatPass beim SRC: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
-    <section class="pg-section">
-      <h2 class="pg-h2">So hilft BoatPass beim SRC</h2>
-      <div class="pg-rows">
-        {([
-          { icon: 'book', title: 'Vollständiger SRC-Fragenkatalog', desc: 'Alle offiziellen SRC-Fragen für den Küstenbereich – vollständig abgedeckt, immer aktuell.' },
-          { icon: 'target', title: 'Prüfungssimulation', desc: 'Übe unter echten Prüfungsbedingungen mit Zeitdruck und Bestehensgrenze.' },
-          { icon: 'refresh', title: 'Fehlertraining', desc: 'Fokussiere dich auf die Fragen, die du noch nicht sicher beherrschst.' },
-          { icon: 'chart', title: 'Fortschritt nach Kategorie', desc: 'Behalte den Überblick – welche Themen sind schon sicher, wo wird noch geübt?' },
-        ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={f.icon} size={21} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{f.title}</p>
-              <p class="pg-row-text">{f.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
     <CatalogSources lang="de" only="src" />
 

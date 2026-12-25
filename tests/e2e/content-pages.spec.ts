@@ -14,12 +14,13 @@ test.beforeEach(async ({ page }) => {
 });
 
 test.describe('SBF-Kosten', () => {
-  test('DE: Kopf, Leiste mit Gebühren, Tabelle mit Zeilenköpfen', async ({ page }) => {
-    await expectMigrated(page, '/sbf-kosten/', { h1: /kostet/i, facts: 5 });
-    await expect(page.locator('.pg-aside dl.pg-facts')).toContainText('178,61 €');
-    await expect(page.locator('.pg-aside dl.pg-facts')).toContainText('500–650');
-    await expect(page.locator('.pg-aside .pg-aside-price')).toContainText(/ab/);
+  test('DE: Vergleich, Tabelle mit Zeilenköpfen und ärztlichem Zeugnis', async ({ page }) => {
+    // Runde 5: ohne „Auf einen Blick“, jede Zahl steht nur einmal im Kopfbereich.
+    await expectMigrated(page, '/sbf-kosten/', { h1: /kostet/i, facts: 0, variant: 'read' });
     const table = page.locator('.pg-table table').first();
+    await expect(table).toContainText('Ärztliches Zeugnis');
+    await expect(table).toContainText('30–65 €');
+    await expect(page.locator('.cb-key').first()).toContainText('ärztliches Zeugnis');
     expect(await table.locator('tbody th[scope="row"]').count()).toBeGreaterThanOrEqual(3);
     await page.setViewportSize({ width: 360, height: 780 });
     // Am Handy stapeln die Zeilen: kein seitliches Wischen, Spaltenname vor dem Wert (M3).
@@ -29,9 +30,9 @@ test.describe('SBF-Kosten', () => {
     await expect(page.locator('.cb-bar').filter({ visible: true })).toHaveCount(2);
   });
   test('EN parity', async ({ page }) => {
-    await expectMigrated(page, '/en/sbf-costs/', { h1: /cost/i, facts: 5 });
-    await expect(page.locator('.pg-aside dl.pg-facts')).toContainText('€178.61');
-    await expect(page.locator('.pg-aside .pg-aside-price')).toContainText(/from/);
+    await expectMigrated(page, '/en/sbf-costs/', { h1: /cost/i, facts: 0, variant: 'read' });
+    await expect(page.locator('.pg-table table').first()).toContainText('Medical certificate');
+    await expect(page.locator('.cb-key').first()).toContainText('medical certificate');
   });
 });
 
@@ -202,7 +203,7 @@ test.describe('Fahrschulen', () => {
     await expect(page.locator('.pg-school-tags li')).toHaveCount(berlin.schools.reduce((n, s) => n + s.licenses.length, 0));
     await expect(page.locator('a.pg-banner[href*="google"]')).toHaveCount(1);
     // Fahrschulen zuerst, der Kopf führt hin (Audit 2, U10). Danach „Gewässer“ mit Schein-Link
-    // (ohne die doppelten Info-Karten), zwei Kennzahlen zur Prüfung, drei Lernzeilen.
+    // (ohne die doppelten Info-Karten), zwei Kennzahlen zur Prüfung, ohne App-Liste (Runde 5).
     await expect(page.locator('.pg-section').first()).toHaveAttribute('id', 'fahrschulen');
     await expect(page.locator('.pg-actions a[href="#fahrschulen"]')).toBeVisible();
     const waterways = page.locator('.pg-section').nth(1);
@@ -211,8 +212,8 @@ test.describe('Fahrschulen', () => {
     await expect(page.locator('.pg-kpi')).toHaveCount(2);
     await expect(page.locator('.pg-kpi').first()).toContainText('130,78');
     await expect(page.locator('.pg-kpi--accent')).toContainText(/ab 9,99/);
-    await expect(page.locator('.pg-rows .pg-row')).toHaveCount(3);
-    await expect(page.locator('.pg-rows .pg-row .pg-row-icon svg')).toHaveCount(3);
+    await expect(page.locator('.pg-rows .pg-row')).toHaveCount(0);
+    await expect(page.locator('.pg-city-cta')).toHaveCount(1);
     // Schulkarten-Links bleiben 44 px hohe Tap-Flächen (WCAG 2.5.5, frühere Korrektur).
     const link = (await page.locator('.pg-school-link').first().boundingBox())!;
     expect(link.height).toBeGreaterThanOrEqual(44);
@@ -231,7 +232,7 @@ test.describe('Fahrschulen', () => {
     await expect(page.locator('.pg-school')).toHaveCount(hamburg.schools.length);
     await expect(page.locator('a.pg-banner[href*="google"]')).toHaveCount(1);
     // Abschnittsstruktur wie DE: Fahrschulen zuerst, dann Gewässer mit Schein-Links (Hamburg: beide Scheine),
-    // zwei Kennzahlen (Kombi-Gebühr, „from €9.99“), drei Lernzeilen mit Icons.
+    // zwei Kennzahlen (Kombi-Gebühr, „from €9.99“), ohne App-Liste.
     await expect(page.locator('.pg-section').first()).toHaveAttribute('id', 'schools');
     const waterways = page.locator('.pg-section').nth(1);
     await expect(waterways.locator('.pg-card')).toHaveCount(0);
@@ -239,7 +240,7 @@ test.describe('Fahrschulen', () => {
     await expect(page.locator('.pg-kpi')).toHaveCount(2);
     await expect(page.locator('.pg-kpi').first()).toContainText('178.61');
     await expect(page.locator('.pg-kpi--accent')).toContainText(/from €9\.99/);
-    await expect(page.locator('.pg-rows .pg-row')).toHaveCount(3);
-    await expect(page.locator('.pg-rows .pg-row .pg-row-icon svg')).toHaveCount(3);
+    await expect(page.locator('.pg-rows .pg-row')).toHaveCount(0);
+    await expect(page.locator('.pg-city-cta')).toHaveCount(1);
   });
 });

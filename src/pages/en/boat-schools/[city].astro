@@ -195,23 +195,6 @@ const faqSchema = city.faq.length > 0 ? {
         ELWIS question catalogue, exam simulation and targeted mistake training – then book only the
         practical lessons at a boat school in {city.name} and learn flexibly at your own pace.
       </p>
-      <div class="pg-rows">
-        {([
-          { icon: 'book' as const, title: 'Official ELWIS question catalogue', desc: `All official exam questions for the ${licenceLabel} – always up to date.` },
-          { icon: 'target' as const, title: 'Exam simulation', desc: 'Real exam conditions with a timer and a separate pass mark.' },
-          { icon: 'refresh' as const, title: 'Mistake training', desc: 'Practise only the questions you are not yet sure about.' },
-        ]).map(f => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={f.icon} size={21} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{f.title}</p>
-              <p class="pg-row-text">{f.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
       <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" class="h-btn h-btn--sm pg-city-cta" data-cta-position="city">Start for free<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
     </section>
 

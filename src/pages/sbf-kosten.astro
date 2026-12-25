@@ -5,7 +5,6 @@ import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
 import PageTable from '../components/page/PageTable.astro';
-import PageFacts from '../components/page/PageFacts.astro';
 import Icon from '../components/Icon.astro';
 import type { IconName } from '../icons';
 import { priceText } from '../data/stores';
@@ -23,7 +22,7 @@ const breadcrumbSchema = {
 const faqs = [
   {
     q: 'Was kostet der Sportbootführerschein insgesamt?',
-    a: 'Mit komplettem Kurs (Theorie + Praxis) solltest du 2026 je nach Anbieter und Region mit rund 500–650 € pro Schein insgesamt rechnen, Prüfung inklusive. Online-Kurse inklusive Praxisausbildung gibt es ab etwa 340–400 €. Wer die Theorie selbstständig mit einer App lernt und nur die praktische Übung extern bucht, spart die teure Kursgebühr und kommt deutlich günstiger weg.',
+    a: 'Mit komplettem Kurs (Theorie + Praxis) solltest du 2026 je nach Anbieter und Region mit rund 500–650 € pro Schein insgesamt rechnen, Prüfung inklusive. Online-Kurse inklusive Praxisausbildung gibt es ab etwa 340–400 €. Wer die Theorie selbstständig mit einer App lernt und nur die praktische Übung extern bucht, spart die teure Kursgebühr und kommt deutlich günstiger weg. Das ärztliche Zeugnis (ca. 30–65 €) brauchst du auf jedem Weg.',
   },
   {
     q: 'Wie hoch sind die reinen Prüfungsgebühren?',
@@ -71,29 +70,11 @@ const faqSchema = {
   </PageHead>
 
   <PageLayout>
-    <PageFacts
-      slot="aside"
-      lang="de"
-      title="Auf einen Blick"
-      product="sbfBinnen"
-      from
-      items={[
-        { k: 'Prüfungsgebühr Binnen', v: '130,78 €' },
-        { k: 'Prüfungsgebühr See', v: '148,38 €' },
-        { k: 'Kombi-Prüfung', v: '178,61 €' },
-        { k: 'Mit Kurs insgesamt', v: 'rund 500–650 €, Prüfung inklusive' },
-        { k: 'Theorie mit BoatPass', v: 'ab 9,99 €' },
-      ]}
-    />
-
     <!-- Überblick -->
     <section class="pg-section">
       <h2 class="pg-h2">SBF Kosten im Überblick</h2>
       <p class="pg-p">
-        Die Gesamtkosten für den <strong>Sportbootführerschein</strong> hängen vor allem davon ab, ob du einen Vorbereitungskurs besuchst oder die Theorie selbstständig lernst. Fest sind nur die <strong>amtlichen Prüfungsgebühren</strong> (130,78 € Binnen, 148,38 € See) – alles andere lässt sich beeinflussen.
-      </p>
-      <p class="pg-p">
-        Mit komplettem Kurs liegst du 2026 pro Schein bei rund <strong>500–650 € insgesamt</strong>, Prüfung inklusive. Wer die Theorie selbst lernt und nur die Praxis extern übt, kommt mit <strong>Prüfungsgebühr + App ab ca. 141 €</strong> plus Übungskosten deutlich günstiger weg.
+        Fest ist nur die amtliche Prüfungsgebühr. Den größten Unterschied macht, ob du die Theorie selbst lernst oder einen Kurs buchst.
       </p>
       <CostBars lang="de" />
     </section>
@@ -107,6 +88,7 @@ const faqSchema = {
           { label: 'Prüfungsgebühr Binnen (Theorie + Praxis)', cells: ['130,78 €', 'Ja'] },
           { label: 'Prüfungsgebühr See (Theorie + Praxis)', cells: ['148,38 €', 'Ja'] },
           { label: 'Kombi-Prüfung Binnen + See', cells: ['178,61 € (statt 279,16 €)', 'Ja'] },
+          { label: 'Ärztliches Zeugnis (Seh- und Hörtest)', cells: ['ca. 30–65 €', 'Ja'] },
           { label: 'Vorbereitungskurs (online/Fahrschule)', cells: ['ab ca. 340–400 €, ohne Prüfung', 'Optional'] },
           { label: 'Lern-App / Fragenkatalog (BoatPass)', cells: [`9,99 € pro Katalog · ${priceText('bundleSbf', 'de')} Paket`, 'Optional'] },
           { label: 'Praktische Übungsstunden', cells: ['variabel (je nach Anbieter)', 'Empfohlen'] },

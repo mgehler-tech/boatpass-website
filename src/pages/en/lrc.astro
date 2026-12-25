@@ -170,29 +170,6 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </p>
     </section>
 
-    <!-- How BoatPass helps with the LRC: placed right after the intro because visitors first want to know whether the app has the real questions (design audit 2026-11-28) -->
-    <section class="pg-section">
-      <h2 class="pg-h2">How BoatPass helps with the LRC</h2>
-      <div class="pg-rows">
-        {([
-          { icon: 'book', title: 'Complete LRC question catalogue', desc: 'All 76 official LRC questions, always up to date. You practise the SRC catalogue in the SRC module.' },
-          { icon: 'target', title: 'Exam simulation', desc: 'Practise under real conditions: written theory exam with a passing threshold and time pressure.' },
-          { icon: 'refresh', title: 'Mistake training', desc: 'Only practise your weak spots – no time lost on content you\'ve already learned.' },
-          { icon: 'chart', title: 'Progress by category', desc: 'See which LRC topics you have a firm grasp of and where there are still gaps.' },
-        ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={f.icon} size={21} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{f.title}</p>
-              <p class="pg-row-text">{f.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-
     <!-- Source transparency: official question catalogue -->
     <CatalogSources lang="en" only="lrc" />
 

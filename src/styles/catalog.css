@@ -306,8 +306,8 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
 @media (max-width: 559px) {
   .pt-bar-actions { flex-basis: 100%; }
   .pt-bar-btn { flex: 1 1 0; }
-  /* Drei gleich breite Knöpfe unter dem Ergebnis statt zwei breiten und einem schmalen. */
-  .pt-result-actions .cq-toggle { flex: 1 1 100%; justify-content: center; }
+  /* Unter dem Ergebnis alles über die volle Breite, zuerst „falsche wiederholen“. */
+  .pt-result-actions > * { flex: 1 1 100%; justify-content: center; text-align: center; }
 }
 /* Fortschritt als Fläche statt Linie: Spur in --h-line, Füllung in Markenblau.
    Die Zahl steht daneben als Text, der Balken ist nur die schnelle Orientierung. */
@@ -463,6 +463,9 @@ fieldset.pt-q .cq-num { display: block; }
 .pt-result { margin-bottom: 24px; scroll-margin-top: 96px; }
 .pt-result:focus { outline: none; }
 .pt-result-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: 0 0 20px; }
+/* .h-btn setzt display und hebt sonst das hidden-Attribut auf. */
+.pt-redo { justify-content: center; }
+.pt-redo[hidden] { display: none; }
 .pt-app { margin-top: 4px; padding: 20px; }
 .pt-run { scroll-margin-top: 80px; }
 .h-js .pt-setup.h-js-only { display: grid; }

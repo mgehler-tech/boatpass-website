@@ -169,29 +169,6 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       </p>
     </section>
 
-    <!-- So hilft BoatPass beim LRC: steht direkt nach dem Intro, weil Besucher zuerst wissen wollen, ob die App die echten Fragen hat (Design-Audit 28.11.2026) -->
-    <section class="pg-section">
-      <h2 class="pg-h2">So hilft BoatPass beim LRC</h2>
-      <div class="pg-rows">
-        {([
-          { icon: 'book', title: 'Vollständiger LRC-Fragenkatalog', desc: 'Alle 76 amtlichen LRC-Fragen, immer aktuell. Den SRC-Katalog übst du im SRC-Modul.' },
-          { icon: 'target', title: 'Prüfungssimulation', desc: 'Übe unter echten Bedingungen: schriftliche Theorieprüfung mit Bestehensgrenze und Zeitdruck.' },
-          { icon: 'refresh', title: 'Fehlertraining', desc: 'Nur deine Schwachstellen üben – kein Zeitverlust mit bereits Gelerntem.' },
-          { icon: 'chart', title: 'Fortschritt nach Kategorie', desc: 'Sieh, welche LRC-Themen du sicher beherrschst und wo noch Lücken sind.' },
-        ] satisfies { icon: IconName; title: string; desc: string }[]).map(f => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={f.icon} size={21} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{f.title}</p>
-              <p class="pg-row-text">{f.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-
     <!-- Quellen-Transparenz: amtlicher Fragenkatalog -->
     <CatalogSources lang="de" only="lrc" />
 

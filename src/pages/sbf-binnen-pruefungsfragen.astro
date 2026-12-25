@@ -9,7 +9,6 @@ import { practiceUrl } from '../data/catalog';
 import ExamParts from '../components/ExamParts.astro';
 import CatalogHubTopics from '../components/catalog/CatalogHubTopics.astro';
 import Icon from '../components/Icon.astro';
-import type { IconName } from '../icons';
 import PageFaq from '../components/page/PageFaq.astro';
 
 const breadcrumbSchema = {
@@ -120,29 +119,6 @@ const faqSchema = {
       <p class="pg-note pg-note--sm pg-note--after">
         Quelle: amtlicher Fragenkatalog des Bundesverkehrsministeriums, gültig seit 01.08.2023, kostenlos veröffentlicht über <a href="https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
       </p>
-    </section>
-
-    <!-- Effektiv üben -->
-    <section class="pg-section">
-      <h2 class="pg-h2">SBF-Binnen-Fragen effektiv üben</h2>
-      <div class="pg-rows">
-        {[
-          { icon: 'book', title: 'Lernmodus: Kategorie für Kategorie', desc: 'Arbeite den kompletten Katalog strukturiert nach Themengebieten durch, in deinem Tempo. So bleibt kein Thema offen.' },
-          { icon: 'target', title: 'Prüfungssimulation: 30 Fragen, 45 Minuten', desc: 'Übe unter echten Prüfungsbedingungen mit zufälligem Bogen und Bestehensgrenze – genau wie am Prüfungstag.' },
-          { icon: 'refresh', title: 'Fehlertraining: nur deine Schwachstellen', desc: 'Wiederhole gezielt die Fragen, die du noch nicht sicher kannst, statt Zeit mit bereits Gelerntem zu verlieren.' },
-          { icon: 'chart', title: 'Fortschritt im Blick', desc: 'Sieh nach Kategorie aufgeschlüsselt, wo du stehst und wann du prüfungsreif bist.' },
-        ].map(f => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={f.icon as IconName} size={21} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{f.title}</p>
-              <p class="pg-row-text">{f.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
     </section>
 
     <!-- FAQ -->

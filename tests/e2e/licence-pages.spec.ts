@@ -131,12 +131,14 @@ test.describe('SBF Binnen vollständig', () => {
     await expect(page.locator('.pg-main > .pg-section').first().locator('.pg-answer')).toHaveCount(1);
     // Die Prüfungszahlen stehen nur noch in der Faktenleiste (L2).
     await expect(page.locator('.pg-cards--4')).toHaveCount(0);
-    await expect(page.locator('.pg-table table')).toHaveCount(1);
-    await expect(page.locator('.pg-table thead th').first()).toHaveText('Merkmal');
+    // Runde 5: Binnen oder See in zwei Sätzen statt Tabelle, keine App-Liste.
+    await expect(page.locator('.pg-table table')).toHaveCount(0);
+    await expect(page.locator('.pg-main')).toContainText('Wer beide in einer Prüfung ablegt, zahlt 178,61 €.');
+    await expect(page.locator('.pg-main')).toContainText('das ärztliche Zeugnis');
     await expect(page.locator('.pg-faq .pg-faq-item')).toHaveCount(5);
-    // Runde 3: erst die Themen (Basisfragen + 8, verlinkt: Audit 2, U11), dann „So hilft BoatPass" (4).
-    await expect(page.locator('.pg-rows').nth(0).locator('a.pg-row')).toHaveCount(9);
-    await expect(page.locator('.pg-rows').nth(1).locator('.pg-row')).toHaveCount(4);
+    // Runde 3: erst die Themen (Basisfragen + 8, verlinkt: Audit 2, U11).
+    await expect(page.locator('.pg-rows')).toHaveCount(1);
+    await expect(page.locator('.pg-rows a.pg-row')).toHaveCount(9);
     await expect(page.locator('.pg-section', { has: page.locator('h2', { hasText: 'Lernen nach Kategorie' }) }).locator('a.pg-row')).toHaveCount(9);
     // 6 statt 30: die lange Linkliste hat erschlagen, der Rest steht im Ratgeber (Design-Audit 28.11.2026).
     await expect(page.locator('.pg-section--related ul.pg-related a')).toHaveCount(6);
@@ -161,21 +163,20 @@ test.describe('SBF Binnen vollständig', () => {
   });
 });
 
-test.describe('Lizenzseiten: Produktabschnitt oben, kurze Linkliste', () => {
-  // Design-Audit 28.11.2026: Besucher wollen zuerst wissen, ob die App die echten Fragen hat
-  // und was sie kostet. Der Produktabschnitt folgt deshalb direkt auf „Auf den Punkt" und
-  // „Was ist …"; die Linkliste am Ende bleibt bei höchstens sechs Einträgen plus Ratgeber-Link.
-  for (const [path, blog, product] of [
-    ['/sbf-binnen/', '/blog/', 'So hilft BoatPass beim SBF Binnen'],
-    ['/sbf-see/', '/blog/', 'So hilft BoatPass beim SBF See'],
-    ['/ubi/', '/blog/', 'So hilft BoatPass beim UBI'],
-    ['/src/', '/blog/', 'So hilft BoatPass beim SRC'],
-    ['/lrc/', '/blog/', 'So hilft BoatPass beim LRC'],
-    ['/en/sbf-inland/', '/en/blog/', 'How BoatPass helps with the SBF Inland'],
-    ['/en/sbf-coastal/', '/en/blog/', 'How BoatPass helps with the SBF Coastal'],
-    ['/en/ubi/', '/en/blog/', 'How BoatPass helps with the UBI'],
-    ['/en/src/', '/en/blog/', 'How BoatPass helps with the SRC'],
-    ['/en/lrc/', '/en/blog/', 'How BoatPass helps with the LRC'],
+test.describe('Lizenzseiten: Erklärung zuerst, kurze Linkliste', () => {
+  // Design-Runde 5: Die App-Liste „So hilft BoatPass“ ist gestrichen (Knopf oben und
+  // Abschlusskarte genügen). Die Linkliste am Ende bleibt bei sechs Einträgen plus Ratgeber-Link.
+  for (const [path, blog] of [
+    ['/sbf-binnen/', '/blog/'],
+    ['/sbf-see/', '/blog/'],
+    ['/ubi/', '/blog/'],
+    ['/src/', '/blog/'],
+    ['/lrc/', '/blog/'],
+    ['/en/sbf-inland/', '/en/blog/'],
+    ['/en/sbf-coastal/', '/en/blog/'],
+    ['/en/ubi/', '/en/blog/'],
+    ['/en/src/', '/en/blog/'],
+    ['/en/lrc/', '/en/blog/'],
   ] as const) {
     test(path, async ({ page }) => {
       await page.goto(path);
@@ -183,10 +184,9 @@ test.describe('Lizenzseiten: Produktabschnitt oben, kurze Linkliste', () => {
       // „Auf den Punkt" steht im ersten Abschnitt statt in einem eigenen (Audit 2, R6).
       await expect(sections.nth(0).locator('.pg-answer')).toHaveCount(1);
       await expect(sections.nth(0).locator('h2.pg-h2')).toHaveText(/^(Was ist|What is)/);
-      // SBF-Seiten: dazwischen die Themen des Katalogs (Runde 3).
-      const topics = /sbf-/.test(path);
-      if (topics) await expect(sections.nth(1).locator('h2.pg-h2')).toHaveText(/^(Lernen nach Kategorie|Learn by category)$/);
-      await expect(sections.nth(topics ? 2 : 1).locator('h2.pg-h2')).toHaveText(product);
+      // SBF-Seiten: dahinter die Themen des Katalogs (Runde 3).
+      if (/sbf-/.test(path)) await expect(sections.nth(1).locator('h2.pg-h2')).toHaveText(/^(Lernen nach Kategorie|Learn by category)$/);
+      await expect(page.locator('.pg-main h2', { hasText: /So hilft BoatPass|How BoatPass helps/ })).toHaveCount(0);
       const related = page.locator('.pg-section--related');
       await expect(related.locator('ul.pg-related a')).toHaveCount(6);
       await expect(related.locator(`a.pg-link[href="${blog}"]`)).toHaveCount(1);

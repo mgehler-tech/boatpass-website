@@ -85,7 +85,14 @@ const strings = {
   resume: de ? '{title}: {n} von {total} beantwortet' : '{title}: {n} of {total} answered',
   dropMany: de ? 'Deine {n} Antworten gehen dabei verloren.' : 'Your {n} answers will be lost.',
   dropOne: de ? 'Deine Antwort geht dabei verloren.' : 'Your answer will be lost.',
-  firstWrong: de ? 'Zur ersten falschen Antwort' : 'Go to the first wrong answer',
+  // Nur die falschen noch einmal (Runde 5, Nr. 7): ohne Bestanden-Wertung und
+  // ohne Uhr. Wortlaut wie im Selbsttest (QuestionList).
+  redo: de ? '{n} falsche wiederholen' : 'Repeat {n} wrong ones',
+  redoOne: de ? 'Falsche Frage wiederholen' : 'Repeat the wrong one',
+  redoTitle: de ? 'Falsche wiederholen' : 'Wrong answers again',
+  redoScore: de ? '{score} von {total} richtig' : '{score} of {total} correct',
+  redoMore: de ? 'Die richtige Antwort steht unter jeder falschen. Wiederhole, bis alle sitzen.' : 'The correct answer is below every wrong one. Repeat until they all stick.',
+  redoDone: de ? 'Alle sitzen. Probier als Nächstes einen neuen Bogen.' : 'All correct. Try a new paper next.',
   // Ergebnisse der amtlichen Bögen, gespeichert im Browser (Runde 4, Nr. 6).
   best: de ? 'beste Punktzahl {score} von {total}' : 'best score {score} of {total}',
   bestPassed: de ? 'bestanden' : 'passed',
@@ -235,10 +242,10 @@ const maxMinutes = { plain: 45, segel: 60 };
     <ol class="pt-map pt-map--result h-num" data-pt-result-map aria-label={de ? 'Ergebnis je Frage' : 'Result per question'}></ol>
     <p class="pt-legend pt-legend--result" aria-hidden="true"><span class="is-right"><Icon name="check" size={12} strokeWidth={3} />{strings.stateRight}</span><span class="is-wrong"><Icon name="xmark" size={12} strokeWidth={3} />{strings.stateWrong}</span></p>
     <div class="pt-result-actions">
+      <button type="button" class="h-btn h-btn--plain pt-redo" data-pt-redo hidden></button>
       <button type="button" class="pt-bar-btn" aria-pressed="false" data-pt-only-wrong hidden></button>
-      <button type="button" class="pt-bar-btn" data-pt-repeat>{de ? 'Diesen Bogen wiederholen' : 'Repeat this paper'}</button>
-      <button type="button" class="cq-toggle pt-again" data-pt-again>{de ? 'Neuen Bogen wählen' : 'Choose a new paper'}</button>
-      <a class="pg-inline-link" href="#" data-pt-first-wrong hidden>{strings.firstWrong}</a>
+      <button type="button" class="pt-link" data-pt-repeat>{de ? 'Diesen Bogen wiederholen' : 'Repeat this paper'}</button>
+      <button type="button" class="pt-link pt-again" data-pt-again>{de ? 'Neuen Bogen wählen' : 'Choose a new paper'}</button>
     </div>
     <div class="cq-app pt-app">
       <div>
@@ -307,7 +314,8 @@ const maxMinutes = { plain: 45, segel: 60 };
     const resume = root.querySelector<HTMLElement>('[data-pt-resume]')!;
     const onlyWrong = root.querySelector<HTMLButtonElement>('[data-pt-only-wrong]')!;
     const icon = (k: 'right' | 'wrong' | 'next') => root.querySelector<HTMLTemplateElement>(`[data-pt-icon="${k}"]`)!.content.cloneNode(true);
-    const sheetTitle = (id: string) => (id === 'random' ? s.randomTitle : fill(s.sheetTitle, { n: id }));
+    const sheetTitle = (id: string) => (id === 'random' ? s.randomTitle : id === 'redo' ? s.redoTitle : fill(s.sheetTitle, { n: id }));
+    const redoBtn = root.querySelector<HTMLButtonElement>('[data-pt-redo]')!;
     type Saved = { sheet: string; segel: boolean; sec: number; items: [number, number[], string | null][] };
     let jumping = false;
 
@@ -315,6 +323,7 @@ const maxMinutes = { plain: 45, segel: 60 };
     const mmss = (sec: number) => `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
     const elapsed = () => mmss(seconds());
     const tick = () => {
+      if (sheetId === 'redo') { clock.textContent = ''; return; }
       const left = (withSegel ? max.segel : max.plain) * 60 - seconds();
       clock.textContent = left > 0 ? fill(s.left, { t: mmss(left) }) : s.over;
       clock.classList.toggle('is-over', left <= 0);
@@ -498,7 +507,7 @@ const maxMinutes = { plain: 45, segel: 60 };
       // Der Start wird angesagt: Fokus auf die Überschrift des Bogens (Audit 3, X1).
       title.focus({ preventScroll: true });
       run.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
-      if (active) window.plausible?.('paper_start', { props: { catalog: root.dataset.catalog!, paper: sheetId === 'random' ? 'random' : 'official' } });
+      if (active && sheetId !== 'redo') window.plausible?.('paper_start', { props: { catalog: root.dataset.catalog!, paper: sheetId === 'random' ? 'random' : 'official' } });
     }
 
     // Ergebnisse der 15 amtlichen Bögen: der beste Versuch je Bogen, nur im
@@ -541,7 +550,7 @@ const maxMinutes = { plain: 45, segel: 60 };
       keptBtn.textContent = any ? s.keptClear : s.keptUndo;
     };
     const keepBest = (score: number, total: number, pass: boolean) => {
-      if (sheetId === 'random') return;
+      if (sheetId === 'random' || sheetId === 'redo') return;
       const best = readBest();
       const old = best[sheetId];
       if (old && (old.pass !== pass ? old.pass : old.score >= score)) return;
@@ -681,7 +690,6 @@ const maxMinutes = { plain: 45, segel: 60 };
       clearInterval(timer);
       const score = { basis: 0, spec: 0, segeln: 0 };
       const total = { basis: 0, spec: 0, segeln: 0 };
-      let firstWrong: HTMLElement | null = null;
       let wrongCount = 0;
       const cells: HTMLElement[] = [];
       active = false;
@@ -726,8 +734,6 @@ const maxMinutes = { plain: 45, segel: 60 };
         fs.append(verdict);
         if (!ok) {
           wrongCount++;
-          fs.id = `pt-wrong-${q.n}`;
-          firstWrong ??= fs;
           const more = el('p', 'cq-more');
           const a = el('a', undefined, s.more);
           a.href = q.url;
@@ -740,21 +746,32 @@ const maxMinutes = { plain: 45, segel: 60 };
       onlyWrong.dataset.n = String(wrongCount);
       onlyWrong.hidden = wrongCount === 0 || wrongCount === current.length;
       setOnlyWrong(false);
-      const parts = (['basis', 'spec', 'segeln'] as const).filter(p => total[p] > 0);
-      const pass = parts.every(p => score[p] >= MIN[p]);
-      result.dataset.pass = String(pass);
-      keepBest(score.basis + score.spec, total.basis + total.spec, score.basis >= MIN.basis && score.spec >= MIN.spec);
-      window.plausible?.('paper_submit', { props: { catalog: root.dataset.catalog!, pass: String(pass), right: score.basis + score.spec + score.segeln } });
-      result.querySelector('[data-pt-verdict]')!.textContent = pass ? s.pass : s.fail;
+      redoBtn.hidden = wrongCount === 0;
+      redoBtn.textContent = wrongCount === 1 ? s.redoOne : fill(s.redo, { n: wrongCount });
       const lines = result.querySelector<HTMLElement>('[data-pt-lines]')!;
-      lines.replaceChildren(
-        ...parts.map(p => el('li', undefined, fill(s.line, { part: s[p], score: score[p], total: total[p], min: MIN[p] }))),
-        el('li', undefined, fill(s.time, { t: elapsed(), max: withSegel ? max.segel : max.plain })),
-      );
-      result.querySelector('[data-pt-text]')!.textContent = pass ? s.passText : s.failText;
-      const jump = result.querySelector<HTMLAnchorElement>('[data-pt-first-wrong]')!;
-      jump.hidden = !firstWrong;
-      if (firstWrong) jump.href = `#${firstWrong.id}`;
+      const verdict = result.querySelector('[data-pt-verdict]')!;
+      const text = result.querySelector('[data-pt-text]')!;
+      // Eine Wiederholung ist kein Bogen: weder bestanden noch nicht, keine Zeit.
+      const redo = sheetId === 'redo';
+      result.querySelector<HTMLElement>('[data-pt-repeat]')!.hidden = redo;
+      if (redo) {
+        delete result.dataset.pass;
+        verdict.textContent = fill(s.redoScore, { score: current.length - wrongCount, total: current.length });
+        lines.replaceChildren();
+        text.textContent = wrongCount ? s.redoMore : s.redoDone;
+      } else {
+        const parts = (['basis', 'spec', 'segeln'] as const).filter(p => total[p] > 0);
+        const pass = parts.every(p => score[p] >= MIN[p]);
+        result.dataset.pass = String(pass);
+        keepBest(score.basis + score.spec, total.basis + total.spec, score.basis >= MIN.basis && score.spec >= MIN.spec);
+        window.plausible?.('paper_submit', { props: { catalog: root.dataset.catalog!, pass: String(pass), right: score.basis + score.spec + score.segeln } });
+        verdict.textContent = pass ? s.pass : s.fail;
+        lines.replaceChildren(
+          ...parts.map(p => el('li', undefined, fill(s.line, { part: s[p], score: score[p], total: total[p], min: MIN[p] }))),
+          el('li', undefined, fill(s.time, { t: elapsed(), max: withSegel ? max.segel : max.plain })),
+        );
+        text.textContent = pass ? s.passText : s.failText;
+      }
       form.querySelector<HTMLButtonElement>('.pt-submit')!.hidden = true;
       // Nach der Abgabe gibt es nichts mehr zu zählen oder abzugeben.
       showBar(false);
@@ -800,6 +817,13 @@ const maxMinutes = { plain: 45, segel: 60 };
       }
     }
     onlyWrong.addEventListener('click', () => setOnlyWrong(onlyWrong.getAttribute('aria-pressed') !== 'true'));
+    redoBtn.addEventListener('click', () => {
+      const wrong = current.filter(c => list.querySelector<HTMLElement>(`fieldset[data-n="${c.q.n}"]`)?.dataset.ok !== 'true').map(c => c.q);
+      sheetId = 'redo';
+      render(wrong);
+      drop();
+      begin(0);
+    });
     // Derselbe Bogen noch einmal, Antworten neu gemischt (auch beim Zufallsbogen).
     result.querySelector('[data-pt-repeat]')!.addEventListener('click', () => {
       render(current.map(c => c.q));

@@ -320,6 +320,11 @@ const config = {
     box-shadow:0 10px 26px rgba(51,102,255,0.14); transform:translateY(-2px);
   }
   .cfg-opt:active { transform:translateY(0) scale(0.995); }
+  /* Am Handy flacher: Alle Antworten stehen im ersten Bildschirm (Runde 5, Nr. 8). */
+  @media (max-width: 639.98px) {
+    .cfg-options { gap:8px; }
+    .cfg-opt { padding-block:12px; }
+  }
   .cfg-opt-text { min-width:0; display:flex; flex-direction:column; }
   .cfg-opt:focus-visible, .cfg-question:focus-visible, #cfg-result:focus-visible, .cfg-restart-btn:focus-visible, .cfg-back-btn:focus-visible, .res-card:focus-visible { outline:3px solid var(--h-blue); outline-offset:3px; }
   .cfg-question:focus:not(:focus-visible), #cfg-result:focus:not(:focus-visible) { outline:none; }

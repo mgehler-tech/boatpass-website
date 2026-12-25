@@ -197,23 +197,6 @@ function licenceLinks(variant: 'coastal' | 'inland' | 'both'): { href: string; l
         Prüfungssimulation und gezieltem Fehlertraining. So sparst du den Theorie-Teil der Fahrschule
         und lernst flexibel in deinem eigenen Tempo.
       </p>
-      <div class="pg-rows">
-        {([
-          { icon: 'book' as const, title: 'Offizieller ELWIS-Fragenkatalog', desc: `Alle amtlichen Prüfungsfragen für den ${licenceLabel(city.variant)} – immer aktuell.` },
-          { icon: 'target' as const, title: 'Prüfungssimulation', desc: 'Echte Prüfungsbedingungen mit Timer und separater Bestehensgrenze.' },
-          { icon: 'refresh' as const, title: 'Fehlertraining', desc: 'Nur die Fragen üben, die du noch nicht sicher kannst.' },
-        ]).map(f => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={f.icon} size={21} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{f.title}</p>
-              <p class="pg-row-text">{f.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
       <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" class="h-btn h-btn--sm pg-city-cta" data-cta-position="city">Kostenlos starten<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
     </section>
 

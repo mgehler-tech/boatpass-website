@@ -9,7 +9,6 @@ import { practiceUrl } from '../data/catalog';
 import ExamParts from '../components/ExamParts.astro';
 import CatalogHubTopics from '../components/catalog/CatalogHubTopics.astro';
 import Icon from '../components/Icon.astro';
-import type { IconName } from '../icons';
 import PageFaq from '../components/page/PageFaq.astro';
 
 const breadcrumbSchema = {
@@ -135,29 +134,6 @@ const faqSchema = {
       <p class="pg-p">
         Den Lösungsweg für jeden Aufgabentyp, typische Fehler und das erlaubte Material findest du auf der Seite <a href="/sbf-see-navigationsaufgaben/" class="pg-inline-link">SBF See Navigationsaufgaben Schritt für Schritt</a>.
       </p>
-    </section>
-
-    <!-- Effektiv üben -->
-    <section class="pg-section">
-      <h2 class="pg-h2">SBF-See-Fragen effektiv üben</h2>
-      <div class="pg-rows">
-        {[
-          { icon: 'book', title: 'Kompletter ELWIS-Katalog See', desc: 'Alle Fragen zu Küste und Seeschifffahrtsstraßen – vollständig abgedeckt, immer aktuell.' },
-          { icon: 'compass', title: 'Navigation mit realem Navigationsteil', desc: 'Übe die Navigationsaufgabe so, wie sie in der echten Prüfung gestellt wird – Kurse, Peilungen, Positionen.' },
-          { icon: 'target', title: 'Prüfungssimulation: 39 Fragen, 60 Minuten', desc: 'Echte Prüfungsbedingungen inklusive Navigationsteil und Bestehensgrenze.' },
-          { icon: 'refresh', title: 'Fehlertraining', desc: 'Wiederhole gezielt deine Schwachstellen, statt alles von vorne zu lernen.' },
-        ].map(f => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={f.icon as IconName} size={21} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{f.title}</p>
-              <p class="pg-row-text">{f.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
     </section>
 
     <!-- FAQ -->

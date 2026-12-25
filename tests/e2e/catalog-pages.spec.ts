@@ -169,7 +169,8 @@ test.describe('Fragebogen', () => {
     const nums = (await qs.evaluateAll(els => els.map(e => Number((e as HTMLElement).dataset.n))));
     expect(nums).toEqual([...SHEETS.binnenMotor[0]].sort((a, b) => a - b));
     await expect(page.locator('[data-pt-count]')).toHaveText('0 von 30 beantwortet');
-    for (const n of nums) await page.locator(`input[name="q${n}"][value="0"]`).check({ force: true });
+    // Auf die Antwort tippen wie ein Mensch: Das 1-px-Radiofeld kann unter der klebenden Leiste liegen.
+    for (const n of nums) await page.locator(`label.pt-opt:has(input[name="q${n}"][value="0"])`).click();
     await expect(page.locator('[data-pt-count]')).toHaveText('30 von 30 beantwortet');
     await page.locator('.pt-submit').click();
     const result = page.locator('[data-pt-result]');

@@ -2,7 +2,8 @@
 // Städte der Fahrschul-Übersicht nach Revier: Küste (SBF See und Binnen lohnen
 // sich zusammen) und Flüsse und Seen (meist reicht der SBF Binnen).
 import PageLinkRows from './page/PageLinkRows.astro';
-import { cities } from '../data/boat-schools';
+import Icon from './Icon.astro';
+import { cities, mapsSearchUrl } from '../data/boat-schools';
 
 interface Props { lang: 'de' | 'en' }
 const { lang } = Astro.props;
@@ -26,9 +27,19 @@ const rows = (coast: boolean) => cities
   </div>
 </div>
 
+{/* Wer in keiner der Städte wohnt, kommt sonst nicht weiter (Runde 5, Nr. 9). */}
+<div class="cl-more">
+  <p class="cl-more-title">{de ? 'Deine Stadt ist nicht dabei?' : 'Your city is not listed?'}</p>
+  <p class="cl-more-text">{de ? 'Suche Bootsfahrschulen in deiner Nähe direkt auf Google Maps.' : 'Search for boat schools near you directly on Google Maps.'}</p>
+  <a class="h-btn h-btn--sm" href={mapsSearchUrl('Bootsfahrschule')} target="_blank" rel="noopener noreferrer">{de ? 'Auf Google Maps suchen' : 'Search on Google Maps'}<Icon name="external" size={15} strokeWidth={2} /><span class="sr-only"> {de ? '(öffnet in neuem Tab)' : '(opens in a new tab)'}</span></a>
+</div>
+
 <style>
   .cl { display: grid; gap: 32px; align-items: start; margin-top: 20px; }
   .cl .pg-h3 { font-size: var(--h-t5); }
   .cl .pg-note { margin-bottom: 14px; }
   @media (min-width: 900px) { .cl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .cl-more { margin-top: 24px; padding: 20px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
+  .cl-more-title { margin: 0; font: 700 var(--h-t5)/1.3 var(--h-sans); color: var(--h-ink); }
+  .cl-more-text { margin: 6px 0 14px; font-size: var(--h-t3); line-height: 1.5; color: var(--h-muted); }
 </style>

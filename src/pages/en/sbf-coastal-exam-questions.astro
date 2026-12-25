@@ -9,7 +9,6 @@ import { practiceUrl } from '../../data/catalog';
 import ExamParts from '../../components/ExamParts.astro';
 import CatalogHubTopics from '../../components/catalog/CatalogHubTopics.astro';
 import Icon from '../../components/Icon.astro';
-import type { IconName } from '../../icons';
 import PageFaq from '../../components/page/PageFaq.astro';
 
 const breadcrumbSchema = {
@@ -135,29 +134,6 @@ const faqSchema = {
       <p class="pg-p">
         The solution for each task type, common mistakes and the permitted equipment are on the page <a href="/en/sbf-coastal-navigation-tasks/" class="pg-inline-link">SBF Coastal navigation tasks step by step</a>.
       </p>
-    </section>
-
-    <!-- Practice effectively -->
-    <section class="pg-section">
-      <h2 class="pg-h2">Practise SBF Coastal questions effectively</h2>
-      <div class="pg-rows">
-        {[
-          { icon: 'book', title: 'Complete ELWIS coastal catalogue', desc: 'All questions on the coast and maritime waterways – fully covered, always up to date.' },
-          { icon: 'compass', title: 'Navigation with a real navigation section', desc: 'Practise the navigation task the way it is set in the real exam – courses, bearings, positions.' },
-          { icon: 'target', title: 'Exam simulation: 39 questions, 60 minutes', desc: 'Real exam conditions including the navigation section and passing threshold.' },
-          { icon: 'refresh', title: 'Mistake training', desc: 'Specifically repeat your weak spots instead of learning everything from scratch.' },
-        ].map(f => (
-          <div class="pg-row">
-            <span class="pg-row-icon">
-              <Icon name={f.icon as IconName} size={21} strokeWidth={1.75} />
-            </span>
-            <div class="pg-row-body">
-              <p class="pg-row-title">{f.title}</p>
-              <p class="pg-row-text">{f.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
     </section>
 
     <!-- FAQ -->
