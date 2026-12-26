@@ -344,6 +344,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   }
   .hh-chips::-webkit-scrollbar { display: none; }
   .hh-chip {
+    position: relative;
     flex: none;
     min-height: 40px;
     padding: 0 14px;
@@ -357,6 +358,15 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     white-space: nowrap;
     cursor: pointer;
     transition: background-color 0.25s var(--h-ease), color 0.25s var(--h-ease);
+  }
+  /* Tastbare Fläche auf 44 px Höhe (WCAG 2.5.5), wie beim Segment-Umschalter
+     (.h-seg-opt). Die sichtbare Pille bleibt 40 px: Der Picker ist das erste
+     Bedienelement der Seite und wird am Handy getippt. Nur vertikal (inset
+     0 seitlich), damit sich die 2 px-Lücke zwischen den Tabs nicht überlappt. */
+  .hh-chip::after {
+    content: '';
+    position: absolute;
+    inset: -2px 0;
   }
   .hh-chip:hover { background: rgba(11, 21, 48, 0.06); }
   .hh-chip[aria-selected='true'] { background: #0B1530; color: #fff; }
