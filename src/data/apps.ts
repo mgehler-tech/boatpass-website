@@ -66,6 +66,9 @@ export interface LearningApp {
   pricingModel: PricingModel;
   /** Kurzform für die Tabellenspalte „Preis" */
   price: { de: string; en: string };
+  /** Einstiegspreis in Euro für die strukturierten Daten, nur wenn „Preis" keinen
+   *  Gratis-Umfang nennt. Muss zum sichtbaren „ab"-Preis in `price` passen. */
+  priceFrom?: string;
   /** true = alle Scheine in einer App, false = pro Schein eine eigene App */
   singleApp: boolean;
   offline: boolean | 'partial' | null;
@@ -176,6 +179,7 @@ export const LEARNING_APPS: LearningApp[] = [
     licenses: ['sbf-see', 'sbf-binnen', 'bsp', 'ubi', 'src', 'lrc', 'fkn'],
     pricingModel: 'freemium-onetime',
     price: { de: 'ab 15,99 € einmalig', en: 'from €15.99 one-off' },
+    priceFrom: '15.99',
     singleApp: true,
     offline: true,
     examSimulation: true,
@@ -204,6 +208,7 @@ export const LEARNING_APPS: LearningApp[] = [
     licenses: ['sbf-see', 'sbf-binnen', 'sks', 'bsp', 'ubi', 'src', 'fkn'],
     pricingModel: 'course',
     price: { de: 'Teil des Onlinekurses inkl. Praxis, ab 280 € (Aktionspreis 10/2026)', en: 'Part of the online course incl. practice, from €280 (promo price 10/2026)' },
+    priceFrom: '280',
     singleApp: true,
     offline: null,
     examSimulation: null,
@@ -489,11 +494,20 @@ export function softwareApplicationSchema(app: LearningApp, lang: 'de' | 'en') {
     ...(app.website ? { url: app.website } : {}),
     author: { '@type': 'Organization', name: app.vendor },
     description: app.summary[lang],
-    offers: {
-      '@type': 'Offer',
-      priceCurrency: 'EUR',
-      price: app.pricingModel === 'free' ? '0' : '0',
-      description: app.price[lang],
-    },
+    // Apps mit Gratis-Umfang: 0 €. Sonst der „ab"-Preis als AggregateOffer, damit das
+    // Markup keinen Nullpreis behauptet, wo die Seite einen Kaufpreis nennt.
+    offers: app.priceFrom
+      ? {
+          '@type': 'AggregateOffer',
+          priceCurrency: 'EUR',
+          lowPrice: app.priceFrom,
+          description: app.price[lang],
+        }
+      : {
+          '@type': 'Offer',
+          priceCurrency: 'EUR',
+          price: '0',
+          description: app.price[lang],
+        },
   };
 }
