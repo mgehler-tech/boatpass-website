@@ -84,7 +84,7 @@ Wer die Batterie über den Winter ausgebaut oder abgeklemmt hat, sollte vor dem 
 - **Ladezustand kontrollieren.** Auch bei einem Erhaltungsladegerät lohnt sich eine Prüfung, ob die Batterie tatsächlich voll geladen ist, bevor sie wieder ans Bordnetz angeschlossen wird.
 - **Pole und Anschlüsse reinigen.** Korrosion an den Polen führt zu schlechtem Kontakt und kann Startprobleme oder Ausfälle der Elektronik verursachen.
 - **Festen Sitz und sichere Befestigung prüfen.** Eine lose Batterie kann bei Seegang verrutschen und beschädigt werden oder Kurzschlüsse verursachen.
-- **Bei mehreren Batterien die Verkabelung kontrollieren.** Nach längerer Standzeit sollten auch Hauptschalter und Sicherungen einmal auf korrekte Funktion geprüft werden.
+- **Bei mehreren Batterien die Verkabelung kontrollieren.** Nach längerer Standzeit sollten auch Hauptschalter und Sicherungen einmal auf korrekte Funktion geprüft werden. Wie [Starterbatterie und Verbraucherbatterie](/blog/bootsbatterie-bordelektrik-starterbatterie-verbraucherbatterie-landstrom/) zusammenarbeiten, liest du im eigenen Beitrag.
 
 ## Wassersystem, Bilge und Innenausstattung
 

@@ -84,7 +84,7 @@ If you removed or disconnected the battery over winter, keep a few points in min
 - **Check the charge level.** Even with a trickle charger connected, it's worth confirming the battery is actually fully charged before reconnecting it to the boat's electrical system.
 - **Clean the terminals and connections.** Corrosion on the terminals leads to poor contact and can cause starting problems or electronics failures.
 - **Check that it's securely mounted.** A loose battery can shift in rough water, get damaged, or cause a short circuit.
-- **Check the wiring if you have multiple batteries.** After a long period of storage, it's also worth checking that the main switch and fuses are working correctly.
+- **Check the wiring if you have multiple batteries.** After a long period of storage, it's also worth checking that the main switch and fuses are working correctly. A separate article explains how the [starter battery and house battery](/en/blog/boat-battery-and-electrics-starter-house-battery-shore-power/) work together.
 
 ## Water system, bilge, and interior
 

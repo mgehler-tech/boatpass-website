@@ -30,6 +30,21 @@ test.describe('Themenseiten', () => {
     }
   });
 
+  test('jede Themenseite und die Basisfragen verlinken passende Ratgeber, höchstens sechs Links', async ({ request }) => {
+    const urls = (['binnen', 'see'] as const).flatMap(c => TOPICS[c].flatMap(t => (['de', 'en'] as const).map(l => topicUrl(c, t, l))));
+    const guides = new Set<string>();
+    for (const url of [...urls, '/sbf-basisfragen/', '/en/sbf-basic-questions/']) {
+      const html = await (await request.get(url)).text();
+      const list = html.match(/<ul class="pg-related"[^>]*>([\s\S]*?)<\/ul>/)![1];
+      const hrefs = [...list.matchAll(/href="([^"]+)"/g)].map(m => m[1]);
+      expect(hrefs.length, url).toBeLessThanOrEqual(6);
+      const blog = hrefs.filter(h => h.startsWith(url.startsWith('/en/') ? '/en/blog/' : '/blog/'));
+      expect(blog.length, url).toBeGreaterThan(0);
+      blog.forEach(h => guides.add(h));
+    }
+    for (const href of guides) expect((await request.get(href)).status(), href).toBe(200);
+  });
+
   test('DE: Kopf, Fakten, Fragen mit markierter Antwort A und Anriss der Erklärung', async ({ page }) => {
     await expectMigrated(page, topicUrl('binnen', lichter, 'de'), { h1: /Lichter & Sichtzeichen/, facts: 4 });
     await page.setViewportSize({ width: 1440, height: 900 });

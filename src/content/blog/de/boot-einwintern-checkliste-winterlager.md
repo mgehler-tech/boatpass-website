@@ -87,7 +87,7 @@ Batterien leiden bei falscher Lagerung besonders stark:
 - **Kühl, trocken und frostfrei lagern.** Ein unbeheizter, aber frostfreier Raum ist meist besser geeignet als eine durchgehend kalte Bootshalle, in der Temperaturen weit unter den Gefrierpunkt fallen können.
 - **Bleibatterien vollgeladen einlagern.** Der Ladezustand entscheidet darüber, wie frostfest eine Bleibatterie ist: Vollgeladen übersteht sie auch strengen Frost, tiefentladen kann ihr Elektrolyt dagegen schon bei wenigen Grad unter null gefrieren und das Gehäuse beschädigen. Auch AGM- und Gel-Batterien sollten vollgeladen überwintern.
 - **Ladezustand regelmäßig prüfen.** Eine Batterie, die über Monate tiefentladen bleibt, verliert deutlich an Kapazität. Klassische Nassbatterien entladen sich dabei spürbar schneller von selbst als AGM-Batterien. Ein Erhaltungsladegerät, das automatisch nachlädt, ist hier oft die komfortabelste Lösung.
-- **Lithium-Batterien nach Herstellerangabe lagern.** Für LiFePO4-Batterien gelten andere Regeln als für Blei: Viele Hersteller empfehlen die Lagerung im teilgeladenen Zustand, und bei Temperaturen unter dem Gefrierpunkt dürfen sie in der Regel nicht geladen werden. Maßgeblich ist das Datenblatt deiner Batterie.
+- **Lithium-Batterien nach Herstellerangabe lagern.** Für LiFePO4-Batterien gelten andere Regeln als für Blei: Viele Hersteller empfehlen die Lagerung im teilgeladenen Zustand, und bei Temperaturen unter dem Gefrierpunkt dürfen sie in der Regel nicht geladen werden. Maßgeblich ist das Datenblatt deiner Batterie. Mehr zu Batterien an Bord steht im Beitrag [Bootsbatterie und Bordelektrik](/blog/bootsbatterie-bordelektrik-starterbatterie-verbraucherbatterie-landstrom/).
 
 ## Rumpf, Deck und Ausrüstung
 

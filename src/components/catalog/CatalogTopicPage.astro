@@ -15,6 +15,7 @@ import TopicNav from './TopicNav.astro';
 import CatalogSourcesNote from './CatalogSourcesNote.astro';
 import { PLAY_STORE_URL } from '../../data/stores';
 import PageFaq from '../page/PageFaq.astro';
+import { topicGuides } from '../../data/topic-guides';
 import {
   CATALOGS, TOPICS, CATALOG_VALID_FROM, topicQuestions, topicUrl, practiceUrl,
   type Lang, type Topic,
@@ -169,6 +170,9 @@ const faqSchema = {
   mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
 };
 
+// Ratgeber zum Thema: erklären, was die Fragen nur abfragen.
+const guides = topicGuides(catalog, topic?.key, lang);
+
 const listTitle = isBasis
   ? (de ? `Alle ${count} Basisfragen` : `All ${count} basic questions`)
   : (de ? `Alle ${count} Fragen zum Thema` : `All ${count} questions in this topic`);
@@ -293,6 +297,9 @@ const topicsTitle = isBasis
           <li><a href={licencePage[catalog as 'binnen' | 'see'][lang]}>{de ? `${name} lernen: Überblick & App` : `Learn ${name}: overview & app`}<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         )}
         <li><a href={de ? '/sbf-pruefung-ablauf/' : '/en/sbf-exam/'}>{de ? 'SBF Prüfung: Ablauf von Theorie & Praxis' : 'SBF exam: theory & practical step by step'}<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        {guides.map(x => (
+          <li><a href={x.href}>{x.label}<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        ))}
       </ul>
     </section>
   </PageLayout>

@@ -88,7 +88,7 @@ Batteries suffer badly from improper storage:
 - **Store it cool, dry, and frost-free.** An unheated but frost-free space is usually better than a boat shed where temperatures can drop well below freezing.
 - **Store lead-acid batteries fully charged.** The state of charge determines how frost-resistant a lead-acid battery is: fully charged, it withstands even severe frost, while the electrolyte of a deeply discharged one can freeze at just a few degrees below zero and damage the case. AGM and gel batteries should spend the winter fully charged too.
 - **Check the charge level regularly.** A battery left deeply discharged for months loses significant capacity. Conventional flooded batteries self-discharge noticeably faster than AGM batteries. A battery maintainer that tops it up automatically is often the most convenient solution.
-- **Store lithium batteries as the manufacturer specifies.** LiFePO4 batteries follow different rules than lead-acid: many manufacturers recommend storing them partially charged, and they generally must not be charged at temperatures below freezing. Your battery's data sheet is what counts.
+- **Store lithium batteries as the manufacturer specifies.** LiFePO4 batteries follow different rules than lead-acid: many manufacturers recommend storing them partially charged, and they generally must not be charged at temperatures below freezing. Your battery's data sheet is what counts. For more on batteries on board, see [boat battery and electrics](/en/blog/boat-battery-and-electrics-starter-house-battery-shore-power/).
 
 ## Hull, deck, and gear
 
