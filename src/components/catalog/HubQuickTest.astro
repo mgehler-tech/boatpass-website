@@ -1,0 +1,126 @@
+---
+// Schnelltest oben auf den Prüfungsfragen-Übersichten: fünf amtliche Fragen,
+// direkt auf der Seite beantwortbar, danach weiter zum Fragebogen
+// (SEO-Audit 27.12.2026, Befund 4). Auswahl in data/catalog (HUB_QUESTIONS).
+// Alle fünf stehen im HTML; das Skript zeigt jeweils eine. Ohne JavaScript
+// sind sie eine lesbare Liste mit markierter Lösung.
+import Icon from '../Icon.astro';
+import QuestionCard from './QuestionCard.astro';
+import { CARD_TEXT } from '../../scripts/cq-card';
+import { CATALOGS, HUB_QUESTIONS, fixedOrder, practiceUrl, question, questionUrl, type Lang } from '../../data/catalog';
+
+interface Props {
+  lang: Lang;
+  catalog: 'binnen' | 'see';
+}
+
+const { lang, catalog } = Astro.props;
+const de = lang === 'de';
+const name = CATALOGS[catalog].name[lang];
+const items = HUB_QUESTIONS[catalog];
+const text = {
+  ...CARD_TEXT[lang],
+  counter: de ? 'Frage {n} von {total}' : 'Question {n} of {total}',
+  score: de ? '{right} von {total} richtig' : '{right} of {total} correct',
+};
+---
+
+<section class="pg-section hqt" id={de ? 'testen' : 'try'} data-hqt data-catalog={catalog} data-text={JSON.stringify(text)}>
+  <h2 class="pg-h2">{de ? `Teste dich: fünf ${name.replace(' ', '-')}-Prüfungsfragen` : `Test yourself: five ${name} exam questions`}</h2>
+  <p class="pg-p">
+    {de
+      ? 'Amtlicher Wortlaut, Antworten gemischt. Tipp eine Antwort an, die Lösung kommt sofort.'
+      : 'Questions from the official catalogue, answers shuffled. Tap an answer to see the solution right away.'}
+  </p>
+  <p class="hqt-count h-num h-js-only" data-hqt-count>{text.counter.replace('{n}', '1').replace('{total}', String(items.length))}</p>
+  <div class="cq-list" data-hqt-list>
+    {items.map(([key, n], i) => (
+      <div class="hqt-item" data-hqt-item data-current={i === 0 ? '' : undefined}>
+        <QuestionCard
+          lang={lang}
+          catalog={key}
+          q={question(key, n)}
+          article={{
+            order: fixedOrder(key, n),
+            href: questionUrl(key, n, lang),
+            label: `${de ? 'Amtliche Frage' : 'Official question'} ${n}, ${CATALOGS[key].name[lang]}`,
+          }}
+        />
+      </div>
+    ))}
+  </div>
+  {/* Lösungen vor dem ersten Bild verdecken, nicht erst nach dem Laden der Seite. */}
+  <script is:inline>document.querySelector('[data-hqt-list]').dataset.mode = 'test';</script>
+
+  <div class="pt-result hqt-end" data-hqt-end data-label={de ? 'Zum Ergebnis' : 'See result'} tabindex="-1" hidden>
+    <h3 class="pt-result-title" data-hqt-score></h3>
+    <p class="pg-p">
+      {de
+        ? 'Im Fragebogen warten 30 Fragen, ausgewertet nach der echten Bestehensgrenze.'
+        : 'The practice test has 30 questions, marked against the real pass mark.'}
+    </p>
+    <div class="hqt-next">
+      <a class="h-btn h-btn--plain" href={practiceUrl(catalog, lang)}>
+        {de ? 'Fragebogen starten' : 'Start practice test'}
+        <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
+      </a>
+      <a class="h-btn2" href={de ? '#themen' : '#topics'}>{de ? 'Nach Themen üben' : 'Practise by topic'}</a>
+    </div>
+  </div>
+  <template data-hqt-next>
+    <button type="button" class="cq-next"><span>{de ? 'Nächste Frage' : 'Next question'}</span><Icon name="chevronRight" size={16} strokeWidth={2.25} /></button>
+  </template>
+</section>
+
+<script>
+  import { arrange, mark, type CardText } from '../../scripts/cq-card';
+
+  const box = document.querySelector<HTMLElement>('[data-hqt]');
+  if (box) {
+    const text = JSON.parse(box.dataset.text!) as CardText & { counter: string; score: string };
+    const find = <T extends Element = HTMLElement>(name: string) => box.querySelector<T>(`[data-hqt-${name}]`)!;
+    const items = [...box.querySelectorAll<HTMLElement>('[data-hqt-item]')];
+    const count = find('count'), end = find('end');
+    const total = String(items.length);
+    let right = 0, answered = 0;
+
+    /** Neuer Inhalt an derselben Stelle: Fokus mitnehmen, nur scrollen, wenn sein Anfang nicht zu sehen ist. */
+    const goTo = (target: HTMLElement, focus: HTMLElement) => {
+      focus.tabIndex = -1;
+      focus.focus({ preventScroll: true });
+      const { top } = target.getBoundingClientRect();
+      if (top < 80 || top > window.innerHeight * 0.7) target.scrollIntoView({ block: 'start', behavior: 'auto' });
+    };
+
+    items.forEach((item, i) => {
+      const card = item.querySelector<HTMLElement>('.cq')!;
+      arrange(card, [...card.querySelectorAll<HTMLElement>('.cq-a')].map((li) => Number(li.dataset.i)));
+      card.addEventListener('click', (e) => {
+        const target = e.target as Element;
+        if (target.closest('.cq-next')) {
+          delete item.dataset.current;
+          const next = items[i + 1];
+          if (next) {
+            next.dataset.current = '';
+            count.textContent = text.counter.replace('{n}', String(i + 2)).replace('{total}', total);
+            goTo(count, next.querySelector<HTMLElement>('.cq-q')!);
+          } else {
+            count.hidden = true;
+            find('score').textContent = text.score.replace('{right}', String(right)).replace('{total}', total);
+            end.hidden = false;
+            goTo(end, end);
+          }
+          return;
+        }
+        const li = target.closest('.cq-pick')?.closest<HTMLElement>('.cq-a');
+        if (!li || 'answered' in card.dataset) return;
+        const pick = Number(li.dataset.i);
+        if (pick === 0) right++;
+        mark(card, pick, text);
+        card.append(find<HTMLTemplateElement>('next').content.cloneNode(true));
+        if (i === items.length - 1) card.querySelector('.cq-next span')!.textContent = end.dataset.label!;
+        if (answered++ === 0) window.plausible?.('selftest_start', { props: { catalog: box.dataset.catalog ?? '' } });
+      });
+    });
+  }
+</script>

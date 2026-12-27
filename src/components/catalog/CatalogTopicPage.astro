@@ -63,7 +63,7 @@ function topicTitle() {
   const base = `${name}: ${topic!.title[lang]}`;
   return fit(de
     ? [`${base} – Prüfungsfragen`, `${base} – Prüfungsfragen & Antworten`, `${base} – Fragen`, base]
-    : [`${base} – exam questions`, `${base} – exam questions & answers`, `${base} – questions`, base], 50, 60, TITLE_SUFFIX);
+    : [`${base} – exam questions`, `${base} – exam questions & answers`, `${base} – questions`, base, base.replace(' & ', ', ')], 50, 60, TITLE_SUFFIX);
 }
 
 function topicDescription() {

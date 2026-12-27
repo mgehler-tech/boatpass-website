@@ -1,7 +1,7 @@
 ---
 title: "Fairway, Channel and Mid-Channel – Where Recreational Boats Belong"
 seoTitle: "Fairway and Channel Explained for Boaters"
-description: "Fairway, navigable channel and mid-channel explained: what the German terms mean, where to take a recreational boat, where not to, and the related SBF questions."
+description: "Fairway, navigable channel and mid-channel explained: what the German terms mean, where to take your boat and where not to. With related SBF questions."
 date: 2026-12-17
 tags: ["Exam Knowledge"]
 readingTime: 9

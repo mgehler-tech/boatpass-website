@@ -114,7 +114,7 @@ Die Wochenpläne oben gelten für den SBF Binnen. Für den [SBF See](/sbf-see/) 
 - **Mehr Fragen:** Der amtliche Katalog umfasst 285 Fragen (dieselben 72 Basisfragen plus 213 spezifische Seefragen).
 - **Kartenarbeit:** Zusätzlich zum Fragebogen löst du eine Navigationsaufgabe mit 9 Fragen, von denen mindestens 7 richtig sein müssen. Im Katalog stehen dafür 15 Kartenaufgaben. Kurse umrechnen, Peilungen eintragen und Distanzen abgreifen lernst du nur durch Üben mit Karte, Kursdreieck und Zirkel, nicht durch Lesen.
 
-Als Faustregel hat es sich bewährt, für die Navigationsaufgaben **ein bis zwei zusätzliche Wochen** einzuplanen und jede Kartenaufgabe mindestens einmal vollständig zu lösen. Wie die Aufgaben aufgebaut sind, zeigt der Beitrag [SBF-See-Navigationsaufgaben erklärt](/blog/sbf-see-navigationsaufgaben-erklaert/).
+Als Faustregel hat es sich bewährt, für die Navigationsaufgaben **ein bis zwei zusätzliche Wochen** einzuplanen und jede Kartenaufgabe mindestens einmal vollständig zu lösen. Womit du anfängst, zeigt der [Lernplan für die Navigationsaufgabe](/blog/sbf-see-navigationsaufgaben-erklaert/).
 
 Wer **beide Scheine** macht, spart Lernzeit: Die 72 Basisfragen sind identisch, du lernst sie nur einmal. Besitzt du bereits einen der beiden Scheine, musst du die Basisfragen in der zweiten Prüfung nicht noch einmal beantworten. Welche Reihenfolge für dich sinnvoll ist, erklärt der Vergleich [SBF Binnen vs. SBF See](/blog/sbf-binnen-vs-see/).
 

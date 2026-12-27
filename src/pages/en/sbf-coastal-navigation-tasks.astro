@@ -5,6 +5,8 @@ import PageLayout from '../../components/page/PageLayout.astro';
 import PageToc from '../../components/page/PageToc.astro';
 import PageStage from '../../components/page/PageStage.astro';
 import NavFigure from '../../components/NavFigure.astro';
+import PageTable from '../../components/page/PageTable.astro';
+import { navTaskRows } from '../../data/navigation-tasks';
 import PageFacts from '../../components/page/PageFacts.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import Icon from '../../components/Icon.astro';
@@ -153,7 +155,7 @@ const taskTypes: TaskType[] = [
       '<strong>Dead reckoning:</strong> work out distance = speed × time, take that distance off the latitude scale with the dividers and mark it along the course line from the starting point. The result is the dead-reckoning position.',
       '<strong>Dead-reckoning error:</strong> draw a line from the dead-reckoning position to the observed position and give its direction (true) and length in nautical miles.',
     ],
-    links: [{ href: '/en/blog/sbf-coastal-navigation-tasks-explained/', label: 'Structure of the navigation task' }],
+    links: [{ href: '/en/blog/how-to-read-a-nautical-chart/', label: 'Fixing your position on the chart' }],
   },
   {
     id: 'distance-time',
@@ -204,8 +206,8 @@ const mistakes = [
 ---
 
 <BaseLayout
-  title="SBF Coastal Navigation Task: Chart Work Explained"
-  description="SBF Coastal (SBF See) navigation task: 15 tasks, 9 sub-questions, 7 points to pass. Course, bearing, position and course conversion explained step by step."
+  title="SBF Coastal Navigation Tasks Solved Step by Step"
+  description="All 15 SBF Coastal (SBF See) navigation tasks at a glance: which sub-questions come up and how to solve course, bearing and position step by step."
   lang="en"
   altUrl="https://boatpass.de/sbf-see-navigationsaufgaben/"
 >
@@ -220,7 +222,7 @@ const mistakes = [
     lede="The chart task is the part of the SBF Coastal exam that the inland licence does not have. Here is how it is marked, which task types come up and how to solve each of them step by step."
     cta
   >
-    SBF Coastal navigation task –<br />step by step
+    SBF Coastal navigation tasks –<br />step by step
     <PageStage slot="media" lang="en" photo="see" screen="nav" />
   </PageHead>
 
@@ -271,6 +273,18 @@ const mistakes = [
       </p>
       <p class="pg-p">
         All tasks are based on <strong>training chart D49</strong>, covering the estuaries of the Jade, Weser and Elbe. The boat’s deviation is given as a number in the task text; you take the variation from the chart.
+      </p>
+    </section>
+
+    <!-- Alle 15 Aufgaben (Daten: src/data/navigation-tasks.ts) -->
+    <section class="pg-section" id="tasks">
+      <h2 class="pg-h2">All 15 navigation tasks at a glance</h2>
+      <p class="pg-p">
+        Course, bearings, reading off a position and describing a navigation mark come up in almost every task. The table shows where the boat starts and what else is asked.
+      </p>
+      <PageTable cols={['Navigation task', 'Starting point', 'Also asked']} rows={navTaskRows('en')} />
+      <p class="pg-note pg-note--sm pg-note--after">
+        My own count, catalogue of 1 August 2023. The official wording with a model solution for each task is on <a href={ELWIS_NAV} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS</a> (in German).
       </p>
     </section>
 
@@ -360,15 +374,9 @@ const mistakes = [
     </section>
 
     <section class="pg-section">
-      <h2 class="pg-h2">How to prepare</h2>
-      <ol class="pg-steps">
-        <li><span><strong>Learn the tools:</strong> practise reading a course, plotting a course and measuring distance until the movements are second nature.</span></li>
-        <li><span><strong>Automate the sums:</strong> work through course and bearing conversions with changing signs, always with a check.</span></li>
-        <li><span><strong>Solve all 15 tasks:</strong> work through every official task once in full on the paper chart and compare it with the model solution.</span></li>
-        <li><span><strong>Under exam conditions:</strong> question paper and navigation task together in 60 minutes. In the <a href="/en/sbf-coastal-exam-questions/" class="pg-inline-link">BoatPass app</a> you practise the full ELWIS catalogue and every navigation task in its nine sub-questions.</span></li>
-      </ol>
-      <p class="pg-note pg-note--after">
-        How the whole exam works, from registration to the practical test, is explained on the page <a href="/en/sbf-exam/" class="pg-inline-link">SBF exam: how it works</a>.
+      <h2 class="pg-h2">How to practise the navigation task</h2>
+      <p class="pg-p">
+        Learn the tools first, then the conversions, then solve all 15 tasks on the paper chart. Which sub-questions to start with and how to split the 60 minutes is covered in the guide <a href="/en/blog/sbf-coastal-navigation-tasks-explained/" class="pg-inline-link">Practising the navigation task: study plan and timing</a>. How the whole exam works is explained on the page <a href="/en/sbf-exam/" class="pg-inline-link">SBF exam: how it works</a>.
       </p>
     </section>
 
@@ -376,14 +384,14 @@ const mistakes = [
       <h2 class="pg-h2">Frequently asked questions about the navigation task</h2>
       <PageFaq items={faqs} />
       <p class="pg-note pg-note--sm pg-note--after">
-        Sources (in German): <a href={ELWIS_NAV} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – navigation tasks</a>, <a href={ELWIS_SCORE} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – marking scheme</a>, <a href={ELWIS_SEE} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – specific coastal questions</a> (tides: questions 249 to 255), <a href={SPFV_ANLAGE_3} target="_blank" rel="noopener noreferrer" class="pg-inline-link">SpFV, Annex 3</a> (marking and aids). As of October 2026.
+        Sources (in German): <a href={ELWIS_NAV} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – navigation tasks</a>, <a href={ELWIS_SCORE} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – marking scheme</a>, <a href={ELWIS_SEE} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – specific coastal questions</a> (tides: questions 249 to 255), <a href={SPFV_ANLAGE_3} target="_blank" rel="noopener noreferrer" class="pg-inline-link">SpFV, Annex 3</a> (marking and aids). As of December 2026.
       </p>
     </section>
 
     <section class="pg-section pg-section--related">
       <h2 class="pg-h2 pg-h2--sm">Related pages</h2>
       <ul class="pg-related">
-        <li><a href="/en/blog/sbf-coastal-navigation-tasks-explained/">SBF Coastal navigation tasks explained – structure and tips<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/blog/sbf-coastal-navigation-tasks-explained/">Practising the SBF Coastal navigation task: study plan and timing<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/course-conversion-sbf-coastal/">Course conversion for the SBF Coastal: true, magnetic and compass course<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/compass-variation-deviation-explained/">Magnetic compass, variation and deviation explained<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/how-to-read-a-nautical-chart/">How to read a nautical chart – symbols, depths and scale<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>

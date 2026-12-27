@@ -1,145 +1,137 @@
 ---
-title: "SBF See Navigationsaufgaben erklärt – Aufbau, Aufgabentypen & Tipps"
-seoTitle: "SBF See Navigationsaufgaben erklärt"
-description: "Die Navigationsaufgabe ist der anspruchsvollste Teil der SBF-See-Prüfung. Aufbau, Aufgabentypen und wie du dich gezielt darauf vorbereitest."
+title: "Navigationsaufgabe beim SBF See üben: Lernplan, Zeitplan und Material"
+seoTitle: "Navigationsaufgabe SBF See üben: Lernplan"
+description: "Navigationsaufgabe für den SBF See üben: welche Teilfragen am häufigsten drankommen, ein Lernplan in sechs Schritten, Zeitplan für die Prüfung und Material."
 date: 2026-06-03
-updated: 2026-11-30
+updated: 2026-12-27
 tags: ["Navigation"]
-readingTime: 9
+readingTime: 7
 lang: de
 author: "Marius Gehler"
 altSlug: "sbf-coastal-navigation-tasks-explained"
 appPromo: navChart
 faq:
-  - question: "Was ist die Navigationsaufgabe beim SBF See?"
-    answer: "Die Navigationsaufgabe ist ein eigenständiger Teil der SBF-See-Theorieprüfung. Zusätzlich zu den 30 Multiple-Choice-Fragen bearbeitest du eine Navigationsaufgabe mit 9 Teilfragen. Für die gesamte Theorieprüfung hast du 60 Minuten."
-  - question: "Wie viele Navigationsfragen muss ich beim SBF See richtig beantworten?"
-    answer: "Von den 9 Navigationsfragen musst du mindestens 7 richtig beantworten. Die Navigationsaufgabe wird getrennt gewertet – selbst wenn du alle anderen Fragen richtig hast, fällst du durch, wenn du weniger als 7 der 9 Navigationsfragen korrekt löst."
-  - question: "Welche Hilfsmittel darf ich zur SBF-See-Navigationsaufgabe mitbringen?"
-    answer: "Du brauchst ein Kursdreieck (Navigationsdreieck) zum Abtragen und Ablesen von Kursen, einen Zirkel oder Stechzirkel zum Messen von Distanzen sowie Bleistift und Radiergummi. Als Hilfsmittel erlaubt sind laut Sportbootführerscheinverordnung nur Navigationsdreieck, Anlegedreieck, Doppellineal, Portland Plotter und Zirkel. Ein Taschenrechner ist nicht zugelassen, Zeit- und Geschwindigkeitsberechnungen löst du von Hand."
-  - question: "Welche Seekarte wird bei der SBF-See-Prüfung verwendet?"
-    answer: "Allen Navigationsaufgaben liegt die Übungskarte D49 zugrunde – ein Seekartenausschnitt der Mündungen von Jade, Weser und Elbe. Sie ist die offizielle Grundlage für alle 15 Navigationsaufgaben im amtlichen ELWIS-Fragenkatalog."
+  - question: "Wie lange sollte ich für die Navigationsaufgabe üben?"
+    answer: "Plane neben dem Fragenkatalog ein bis zwei zusätzliche Wochen ein. In dieser Zeit lernst du die Handgriffe auf der Karte, übst die Umrechnungen und löst alle 15 amtlichen Navigationsaufgaben mindestens einmal vollständig."
+  - question: "Welche Teilfragen kommen in der Navigationsaufgabe am häufigsten vor?"
+    answer: "In allen 15 amtlichen Aufgaben musst du ein Schifffahrtszeichen beschreiben. In je 14 gibst du einen rechtweisenden Kurs an oder trägst Peilungen in die Karte ein, in je 13 rechnest du Peilungen oder den Magnetkompasskurs um. Die Besteckversetzung kommt nur in vier Aufgaben vor."
+  - question: "Wie viel Zeit sollte ich in der Prüfung für die Navigationsaufgabe einplanen?"
+    answer: "Eine eigene Zeitvorgabe gibt es nicht, für den Fragebogen und die Navigationsaufgabe zusammen hast du 60 Minuten. Plane 25 bis 30 Minuten für die Navigationsaufgabe ein."
+  - question: "Kann ich die Navigationsaufgabe nur am Bildschirm üben?"
+    answer: "Den Rechenweg ja, das Zeichnen nicht. In der Prüfung arbeitest du mit Navigationsdreieck und Zirkel auf Papier. Löse deshalb zumindest einige Aufgaben auf einem gedruckten Ausschnitt der Übungskarte D49."
 howTo:
-  name: "So bereitest du dich auf die Navigationsaufgabe vor"
-  description: "Vier Schritte zur gezielten Vorbereitung auf die SBF-See-Navigationsaufgabe."
+  name: "So übst du die Navigationsaufgabe für den SBF See"
+  description: "Lernplan in sechs Schritten, von den Handgriffen auf der Karte bis zur Generalprobe."
   steps:
-    - name: "Alle 15 Aufgaben durcharbeiten"
-      text: "Es gibt genau 15 Navigationsaufgaben im amtlichen Fragenkatalog – wer alle mindestens einmal sauber durchgearbeitet hat, kennt jeden Aufgabentyp und jede Schwierigkeit, die in der Prüfung vorkommen kann."
-    - name: "Umrechnungen auswendig können"
-      text: "Die Formel rwK → mwK → MgK (und umgekehrt) muss sitzen. Die häufigsten Fehler passieren bei den Vorzeichen von Missweisung und Ablenkung."
-    - name: "Mit der echten Seekarte üben"
-      text: "Übe mit einem maßstabsgetreuen Ausdruck der D49, nicht nur am Bildschirm – das Handling von Kursdreieck und Zirkel auf Papier fühlt sich anders an."
-    - name: "Schifffahrtszeichen systematisch lernen"
-      text: "Lerne die wichtigsten Zeichen der Karte 1 / INT 1 – Leuchtfeuer, Tonnen, Tiefenlinien, Wracks und Sperrgebiete."
+    - name: "Handgriffe auf der Karte"
+      text: "Kurs ablesen, Kurs eintragen und Distanz messen, bis Navigationsdreieck und Zirkel sicher in der Hand liegen."
+    - name: "Umrechnen in beide Richtungen"
+      text: "Vom rechtweisenden Kurs zum Magnetkompasskurs und von der Magnetkompasspeilung zur rechtweisenden Peilung, jedes Mal mit Probe."
+    - name: "Positionen und Peilungen eintragen"
+      text: "Positionen ablesen und eintragen, zwei Peilungen zum Schnittpunkt bringen."
+    - name: "Zeichen beschreiben"
+      text: "Farbe, Kennung und Toppzeichen von Tonnen und Leuchtfeuern vollständig nennen."
+    - name: "Alle 15 Aufgaben lösen"
+      text: "Jede amtliche Aufgabe einmal vollständig auf Papier lösen und mit der Musterlösung vergleichen."
+    - name: "Generalprobe mit Uhr"
+      text: "Fragebogen und eine Navigationsaufgabe zusammen in 60 Minuten bearbeiten."
 ---
 
-Die Navigationsaufgabe ist für viele Prüflinge die größte Hürde beim [Sportbootführerschein See](/sbf-see/). Sie unterscheidet den SBF See vom SBF Binnen – und erfordert ein grundlegendes Verständnis der [Seekartenarbeit](/blog/seekarte-lesen-lernen/). In diesem Artikel erkläre ich den genauen Aufbau, die Aufgabentypen und gebe Tipps für die Vorbereitung. Den Lösungsweg für jeden Aufgabentyp, Schritt für Schritt und mit Rechenbeispielen, findest du auf der Seite [SBF See Navigationsaufgaben](/sbf-see-navigationsaufgaben/).
+Die Navigationsaufgabe entscheidet beim [Sportbootführerschein See](/sbf-see/) mit: Sie wird getrennt vom Fragebogen gewertet, und du brauchst mindestens **7 von 9 Punkten**. Die gute Nachricht ist, dass es nur 15 amtliche Aufgaben gibt. Wer sie in der richtigen Reihenfolge übt, erlebt in der Prüfung keine Überraschung.
 
-## Was ist die Navigationsaufgabe?
+Hier geht es um das Üben: womit du anfängst, wie du die Zeit einteilst und was du dafür brauchst. Den Lösungsweg für jeden Aufgabentyp mit Rechenbeispielen und eine Übersicht aller 15 Aufgaben findest du auf der Seite [SBF See Navigationsaufgaben](/sbf-see-navigationsaufgaben/).
 
-Die Navigationsaufgabe ist ein eigenständiger Teil der SBF-See-Theorieprüfung. Zusätzlich zu den 30 Multiple-Choice-Fragen (7 Basisfragen + 23 spezifische See-Fragen) bearbeitest du eine Navigationsaufgabe mit **9 Teilfragen**. Insgesamt hast du 60 Minuten für die gesamte Theorieprüfung.
+## Was am häufigsten gefragt wird
 
-### Bestehensgrenze
+ELWIS nennt einen Pool von 15 möglichen Teilfragen, aus dem jede Aufgabe neun enthält. Sie kommen aber nicht gleich oft vor. Ich habe alle 15 amtlichen Aufgaben ausgezählt:
 
-Von den 9 Navigationsfragen musst du **mindestens 7 richtig** beantworten. Die Navigationsaufgabe wird getrennt gewertet – selbst wenn du alle anderen Fragen richtig hast, fällst du durch, wenn du weniger als 7 der 9 Navigationsfragen korrekt löst.
+| Teilfrage | Kommt vor in | So löst du sie |
+|---|---|---|
+| Schifffahrtszeichen beschreiben | 15 von 15 | [Zeichen und Karteneintragungen](/sbf-see-navigationsaufgaben/#zeichen) |
+| Rechtweisenden Kurs (rwK) angeben | 14 von 15 | [Kurs ablesen](/sbf-see-navigationsaufgaben/#kurs) |
+| Peilungen eintragen | 14 von 15 | [Peilungen](/sbf-see-navigationsaufgaben/#peilung) |
+| Peilungen umrechnen | 13 von 15 | [Peilungen](/sbf-see-navigationsaufgaben/#peilung) |
+| Magnetkompasskurs (MgK) berechnen | 13 von 15 | [Kursumrechnung](/sbf-see-navigationsaufgaben/#kursumrechnung) |
+| Kurs eintragen | 12 von 15 | [Kurs eintragen](/sbf-see-navigationsaufgaben/#kurs) |
+| Position ablesen | 12 von 15 | [Position](/sbf-see-navigationsaufgaben/#position) |
+| Karteneintragung erklären | 9 von 15 | [Zeichen und Karteneintragungen](/sbf-see-navigationsaufgaben/#zeichen) |
+| Zeit berechnen | 8 von 15 | [Distanz, Zeit und Geschwindigkeit](/sbf-see-navigationsaufgaben/#distanz-zeit) |
+| Distanz messen | 5 von 15 | [Distanz, Zeit und Geschwindigkeit](/sbf-see-navigationsaufgaben/#distanz-zeit) |
+| Koppelort bestimmen | 5 von 15 | [Position und Koppelort](/sbf-see-navigationsaufgaben/#position) |
+| Besteckversetzung angeben | 4 von 15 | [Position und Koppelort](/sbf-see-navigationsaufgaben/#position) |
+| Geschwindigkeit berechnen | 4 von 15 | [Distanz, Zeit und Geschwindigkeit](/sbf-see-navigationsaufgaben/#distanz-zeit) |
+| Bedeutung eines Zeichens nennen | 4 von 15 | [Zeichen und Karteneintragungen](/sbf-see-navigationsaufgaben/#zeichen) |
+| Position eintragen | 3 von 15 | [Position](/sbf-see-navigationsaufgaben/#position) |
 
-## Die Seekarte D49
+Daraus folgt die Reihenfolge beim Üben: Kurse, Peilungen und Schifffahrtszeichen zuerst. Mit diesen Teilfragen holst du in fast jeder Aufgabe die meisten Punkte. Die Besteckversetzung wirkt schwierig, kommt aber nur in vier Aufgaben vor und bringt dort einen einzigen Punkt.
 
-Allen Navigationsaufgaben liegt die **Übungskarte D49** zugrunde – ein Seekartenausschnitt der Mündungen von Jade, Weser und Elbe (auch als Übungskarte 49 oder INT 1463 bekannt). In der Prüfung erhältst du einen maßstabsgetreuen Ausschnitt dieser Karte, auf dem du Kurse einzeichnest, Positionen bestimmst und Peilungen einträgst.
+## Lernplan in sechs Schritten
 
-Die D49 ist keine Übungskarte, die nur zum Lernen dient – sie ist die offizielle Grundlage für alle 15 Navigationsaufgaben im amtlichen Fragenkatalog.
+Plane für die Navigationsaufgabe [ein bis zwei zusätzliche Wochen](/blog/sbf-vorbereitung-wie-lange/) ein. Die Schritte bauen aufeinander auf, wie viele Tage du je Schritt brauchst, hängt von deiner Vorerfahrung ab.
 
-## Der amtliche Fragenkatalog: 15 Navigationsaufgaben
+### 1. Handgriffe auf der Karte
 
-Der Fragenkatalog des ELWIS (Elektronischer Wasserstraßen-Informationsservice) enthält genau **15 Navigationsaufgaben**, jeweils mit einem eigenen Seekartenausschnitt. In der Prüfung bekommst du eine dieser 15 Aufgaben – du weißt vorher nicht welche.
+Übe Kurs ablesen, Kurs eintragen und Distanz messen, bis Dreieck und Zirkel sicher in der Hand liegen. Miss Distanzen immer am seitlichen Kartenrand: Eine Breitenminute ist eine Seemeile. Wenn dir Kartensymbole und Koordinaten noch fremd sind, lies vorher [Seekarte lesen lernen](/blog/seekarte-lesen-lernen/).
 
-Aus einem Pool von 15 möglichen Teilfragen werden für jede Aufgabe 9 ausgewählt. Das bedeutet: Die Fragetypen wiederholen sich, aber die konkreten Werte und Positionen ändern sich je nach Aufgabe.
+### 2. Umrechnen in beide Richtungen
 
-## Welche Aufgabentypen kommen dran?
+Vom Kurs in der Karte zum Kompass ziehst du Missweisung und Ablenkung ab, von der Kompasspeilung zur Karte zählst du beide dazu. Fehler passieren fast immer beim Vorzeichen: Ost ist plus, West ist minus. Rechne deshalb jedes Mal die Probe. Durchgerechnete Beispiele stehen im Artikel [Kursumrechnung beim SBF See](/blog/kursumrechnung-sbf-see/).
 
-Die 15 möglichen Teilfragen decken diese Bereiche ab:
+### 3. Positionen und Peilungen eintragen
 
-### 1. Kurs berechnen und einzeichnen
+Lies Positionen ab und trage vorgegebene ein, erst dann kommen die Peilungen dazu. Zwei Peillinien ergeben am Schnittpunkt deinen Standort. Ein spitzer Bleistift hilft hier mehr als jede Theorie, denn ein dicker Strich verschiebt den Schnittpunkt.
 
-- **Rechtweisender Kurs (rwK):** Der Kurs bezogen auf den geografischen Nordpol. Du liest ihn mit dem Kursdreieck aus der Seekarte ab oder zeichnest ihn ein.
-- **Missweisender Kurs (mwK):** Der rwK korrigiert um die Missweisung – die Abweichung zwischen geografischem und magnetischem Nordpol. Die Missweisung steht in der Seekarte (Kompassrose).
-- **Magnetkompasskurs (MgK):** Der mwK korrigiert um die Ablenkung (Deviation) – die schiffseigene magnetische Störung. In der Prüfung steht die Ablenkung in der Aufgabe, an Bord entnimmst du sie der Ablenkungstabelle des Schiffs.
+### 4. Zeichen beschreiben
 
-Die Umrechnungsformel: **rwK = MgK + Ablenkung + Missweisung** (oder umgekehrt, je nach Fragestellung).
+Diese Teilfrage kommt in jeder Aufgabe vor und lässt sich ganz ohne Karte lernen. Verlangt werden meist Farbe, Kennung und Toppzeichen. Hat das Zeichen kein Toppzeichen, gehört auch das in die Antwort. Zum Üben passen die Prüfungsfragen zu [Leuchtfeuern](/sbf-see-pruefungsfragen/leuchtfeuer/) und zu [Seekarte, Navigation und Gezeiten](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/).
 
-### 2. Peilungen
+### 5. Alle 15 Aufgaben lösen
 
-Du bekommst Peilungen auf Leuchtfeuer oder andere markante Punkte und musst sie in die Seekarte eintragen. Umgekehrt kann die Aufgabe verlangen, Peilungen aus der Karte abzulesen. Peilungen sind die Grundlage für die Standortbestimmung auf See.
+Jetzt löst du jede amtliche Aufgabe einmal vollständig und vergleichst sie mit der Musterlösung. Notiere dir zu jedem Fehler den Typ, zum Beispiel „Vorzeichen“ oder „Gegenkurs“. Nach fünf Aufgaben siehst du, was du noch einmal üben solltest. Die Aufgaben stehen kostenlos bei [ELWIS](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Navigationsaufgaben/Navigationsaufgaben-node.html).
 
-### 3. Position bestimmen und eintragen
+### 6. Generalprobe mit Uhr
 
-- **Geographische Position ablesen:** Du bestimmst die Koordinaten (Breite und Länge) eines Punktes auf der Seekarte.
-- **Position eintragen:** Du bekommst Koordinaten und musst den Punkt in der Karte markieren.
+Stell den Wecker auf 60 Minuten und bearbeite einen [SBF See Fragebogen](/sbf-see-pruefungsfragen/fragebogen/) und eine Navigationsaufgabe hintereinander, ohne Taschenrechner und ohne Unterlagen.
 
-### 4. Distanzen messen
+## Zeitplan für die Prüfung
 
-Du misst die Entfernung zwischen zwei Punkten in der Seekarte – in Seemeilen (sm). Dafür nutzt du den Breitenmaßstab am Seitenrand der Karte (1 Bogenminute Breite = 1 Seemeile).
+Für die 30 Fragen und die Navigationsaufgabe hast du zusammen **60 Minuten**. Eine eigene Zeitvorgabe für die Navigation gibt es nicht. Mit dieser Einteilung bleibt Luft:
 
-### 5. Koppelnavigation
+| Abschnitt | Zeit |
+|---|---|
+| Navigationsaufgabe | 25 bis 30 Minuten |
+| Fragebogen mit 30 Fragen | 20 bis 25 Minuten |
+| Kontrolle: Vorzeichen, Gegenkurs, Einheiten | 5 bis 10 Minuten |
 
-Beim Koppeln berechnest du die voraussichtliche Position deines Schiffes ausgehend von einem bekannten Startpunkt, dem gesteuerten Kurs und der zurückgelegten Distanz. Das Ergebnis ist der **Koppelort (Ok)** – die berechnete Position ohne Berücksichtigung von Strom und Wind.
+Ich würde mit der Navigationsaufgabe anfangen, weil sie die meiste Konzentration braucht. Schreib Zwischenwerte und Rechenweg auf: Rechnest du mit einem falschen Zwischenergebnis richtig weiter, bekommst du für die folgende Antwort trotzdem den Punkt.
 
-### 6. Besteckversetzung
+Hast du den SBF Binnen unter Motor schon, entfallen die Basisfragen. Dann sind es 32 Fragen in 50 Minuten.
 
-Die **Besteckversetzung (BV)** ist der Vektor vom Koppelort zur tatsächlich beobachteten Position. Sie zeigt, wie stark Strom, Wind und andere Einflüsse dein Schiff vom berechneten Kurs abgebracht haben – angegeben in Richtung und Distanz.
+## Material: Karte und Werkzeug
 
-### 7. Zeit- und Geschwindigkeitsberechnungen
+Allen Aufgaben liegt die **Übungskarte D49** mit den Mündungen von Jade, Weser und Elbe zugrunde. ELWIS nennt acht Kartenausschnitte, auf die sich die 15 Aufgaben verteilen. Fürs Üben brauchst du:
 
-- **Geschwindigkeit:** Distanz geteilt durch Zeit (in Knoten – Seemeilen pro Stunde)
-- **Zeit:** Distanz geteilt durch Geschwindigkeit
-- **Distanz:** Geschwindigkeit mal Zeit
+- einen gedruckten Ausschnitt oder Abzug der Übungskarte D49
+- zwei Navigationsdreiecke, oder ein Navigations- und ein Anlegedreieck
+- einen Zirkel
+- einen spitzen, harten Bleistift und einen Radiergummi
 
-### 8. Schifffahrtszeichen beschreiben
+In der Prüfung sind laut Sportbootführerscheinverordnung nur Navigationsdreieck, Anlegedreieck, Doppellineal, Portland Plotter und Zirkel als Hilfsmittel erlaubt. Ein Taschenrechner gehört nicht dazu, rechne also von Anfang an ohne.
 
-Du bekommst ein Symbol in der Seekarte und musst das zugehörige Schifffahrtszeichen beschreiben: Farbe, Kennung (Blinkrhythmus), Toppzeichen, Nenntragweite, Feuerhöhe und Art des Feuers.
+## Bist du bereit für die Prüfung?
 
-### 9. Seekartenzeichen erklären
+Du bist gut vorbereitet, wenn du diese Punkte abhaken kannst:
 
-Du siehst eine Eintragung in der Seekarte und musst erklären, was sie bedeutet – zum Beispiel Tiefenangaben, Tonnen, Wracks oder Sperrgebiete.
+- Ich habe alle 15 Aufgaben mindestens einmal vollständig gelöst.
+- Ich erreiche in fünf Aufgaben hintereinander mindestens 8 von 9 Punkten.
+- Ich rechne Kurse und Peilungen ohne Merkzettel um und mache immer die Probe.
+- Ich schaffe eine Aufgabe auf Papier in weniger als 30 Minuten.
 
-## Welche Hilfsmittel brauchst du?
-
-Für die Navigationsaufgabe brauchst du (und darfst mitbringen):
-
-- **Kursdreieck (Navigationsdreieck):** Zum Abtragen und Ablesen von Kursen
-- **Zirkel oder Stechzirkel:** Zum Messen von Distanzen
-- **Bleistift und Radiergummi:** Die Seekarte wird beschriftet und eingezeichnet
-- **Kein Taschenrechner:** Zeit-/Geschwindigkeitsberechnungen löst du von Hand. Erlaubt sind laut Sportbootführerscheinverordnung nur Navigationsdreieck, Anlegedreieck, Doppellineal, Portland Plotter und Zirkel, andere Hilfsmittel (auch elektronische) nicht
-
-## Zeitplanung in der Prüfung
-
-Die gesamte Theorieprüfung dauert 60 Minuten für 30 Fragen plus 9 Navigationsfragen. Erfahrungsgemäß brauchen geübte Prüflinge **15 bis 20 Minuten** für die Navigationsaufgabe. Plane sicherheitshalber 25 bis 30 Minuten ein und bearbeite die Navigationsaufgabe zuerst – sie erfordert die meiste Konzentration.
-
-## Tipps für die Vorbereitung
-
-### Alle 15 Aufgaben durcharbeiten
-
-Es gibt genau 15 Navigationsaufgaben – nicht mehr. Wer alle 15 mindestens einmal sauber durchgearbeitet hat, kennt jeden Aufgabentyp und jede Schwierigkeit, die in der Prüfung vorkommen kann. Die Aufgaben sind auf der [ELWIS-Website](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Navigationsaufgaben/Navigationsaufgaben-node.html) kostenlos verfügbar.
-
-### Umrechnungen auswendig können
-
-Die Formel rwK → mwK → MgK (und umgekehrt) muss sitzen. Übe die Umrechnung so lange, bis du sie im Schlaf beherrschst. Die häufigsten Fehler passieren bei den Vorzeichen – Missweisung und Ablenkung können positiv (Ost) oder negativ (West) sein. Eine Schritt-für-Schritt-Anleitung mit Rechenbeispielen findest du im Artikel [Kursumrechnung beim SBF See: rwK, mwK & MgK einfach erklärt](/blog/kursumrechnung-sbf-see/). Die Multiple-Choice-Fragen zu Kompass, Peilung und Stromversetzung findest du gesammelt unter [Prüfungsfragen zu Seekarte, Navigation und Gezeiten](/sbf-see-pruefungsfragen/seekarte-navigation-gezeiten/).
-
-### Mit der echten Seekarte üben
-
-Übe mit einem maßstabsgetreuen Ausdruck der D49 – nicht nur am Bildschirm. In der Prüfung arbeitest du auf Papier, und das Handling von Kursdreieck und Zirkel auf einer echten Karte fühlt sich anders an als digitales Üben.
-
-### Schifffahrtszeichen systematisch lernen
-
-Die Fragen zu Schifffahrtszeichen und Seekarteneinträgen sind reine Wissensfragen. Lerne die wichtigsten Zeichen der Karte 1 / INT 1 (Zeichenerklärung für Seekarten) – Leuchtfeuer, Tonnen, Tiefenlinien, Wracks und Sperrgebiete. Für die Kennungen hilft dir zusätzlich das Thema [Leuchtfeuer in den SBF-See-Prüfungsfragen](/sbf-see-pruefungsfragen/leuchtfeuer/).
-
-## Fazit
-
-Die Navigationsaufgabe beim SBF See ist anspruchsvoll, aber beherrschbar. Es gibt genau 15 Aufgaben im amtlichen Fragenkatalog, und die Aufgabentypen wiederholen sich. Wer alle 15 Aufgaben durcharbeitet, die Umrechnungsformeln beherrscht und mit der echten Seekarte D49 übt, ist gut vorbereitet. In der BoatPass-App kannst du die Navigationsfragen gezielt trainieren – getrennt vom restlichen Fragenkatalog.
+In der BoatPass-App übst du alle 15 Navigationsaufgaben in ihren neun Teilfragen, mit Lagekarte und Lösungsweg. Das ersetzt nicht das Zeichnen auf Papier, aber du merkst schnell, bei welcher Teilfrage du noch unsicher bist.
 
 ## Quellen
 
-- [ELWIS – Navigationsaufgaben SBF See](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Navigationsaufgaben/Navigationsaufgaben-node.html) – Übungskarte D49, die 15 möglichen Teilfragen (je Aufgabe 9 ausgewählt) und die 15 Navigationsaufgaben
+- [ELWIS – Navigationsaufgaben SBF See](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Navigationsaufgaben/Navigationsaufgaben-node.html) – Übungskarte D49 mit acht Kartenausschnitten, die 15 möglichen Teilfragen und alle 15 Aufgaben mit Musterlösung (ausgezählt am 27.12.2026, Katalogstand 01.08.2023)
 - [ELWIS – Bewertungsschlüssel Theorieprüfung](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Bewertungsschluessel/Bewertungsschluessel-node.html) – 7 Basis-, 23 spezifische und 9 Navigationsfragen, Bestehensgrenze 7 von 9, 60 Minuten Bearbeitungszeit
 - [Sportbootführerscheinverordnung (SpFV), Anlage 3](https://www.gesetze-im-internet.de/spfv/anlage_3.html) – Bewertung der Navigationsaufgabe und zugelassene Hilfsmittel (Nr. 1.1 und 1.3)
 - [DMYV – Ablauf der Prüfung](https://www.dmyv.de/fuehrerschein/-funk/pruefungen/ablauf) – Taschenrechner, Smartphones und Nachschlagewerke sind in der Theorieprüfung nicht erlaubt

@@ -94,24 +94,68 @@ test.describe('Prüfungsablauf', () => {
 
 test.describe('Prüfungsfragen', () => {
   test('Binnen DE: vier Kennzahlen aus der Seite, keine Gebühr', async ({ page }) => {
-    await expectMigrated(page, '/sbf-binnen-pruefungsfragen/', { h1: /SBF Binnen Fragen/, facts: 4 });
+    await expectMigrated(page, '/sbf-binnen-pruefungsfragen/', { h1: /SBF Binnen Prüfungsfragen/, facts: 4 });
     const facts = page.locator('.pg-aside dl.pg-facts');
     await expect(facts).toContainText('253');
     await expect(facts).not.toContainText('130,78');
   });
   test('See DE: fünf Kennzahlen inkl. Navigationsaufgabe', async ({ page }) => {
-    await expectMigrated(page, '/sbf-see-pruefungsfragen/', { h1: /SBF See Fragen/, facts: 5 });
+    await expectMigrated(page, '/sbf-see-pruefungsfragen/', { h1: /SBF See Prüfungsfragen/, facts: 5 });
     const facts = page.locator('.pg-aside dl.pg-facts');
     await expect(facts).toContainText('285');
     await expect(facts).toContainText('9 Fragen');
   });
   test('Inland EN', async ({ page }) => {
-    await expectMigrated(page, '/en/sbf-inland-exam-questions/', { h1: /SBF Inland questions/, facts: 4 });
+    await expectMigrated(page, '/en/sbf-inland-exam-questions/', { h1: /SBF Inland exam questions/, facts: 4 });
     await expect(page.locator('.pg-aside dl.pg-facts')).toContainText('253');
   });
   test('Coastal EN', async ({ page }) => {
-    await expectMigrated(page, '/en/sbf-coastal-exam-questions/', { h1: /SBF Coastal questions/, facts: 5 });
+    await expectMigrated(page, '/en/sbf-coastal-exam-questions/', { h1: /SBF Coastal exam questions/, facts: 5 });
     await expect(page.locator('.pg-aside dl.pg-facts')).toContainText('9 questions');
+  });
+});
+
+test.describe('Schnelltest auf den Übersichten', () => {
+  const hubs = [
+    { path: '/sbf-binnen-pruefungsfragen/', id: '#testen', count: (n: number) => `Frage ${n} von 5`, score: '4 von 5 richtig', sheet: '/sbf-binnen-pruefungsfragen/fragebogen/' },
+    { path: '/sbf-see-pruefungsfragen/', id: '#testen', count: (n: number) => `Frage ${n} von 5`, score: '4 von 5 richtig', sheet: '/sbf-see-pruefungsfragen/fragebogen/' },
+    { path: '/en/sbf-inland-exam-questions/', id: '#try', count: (n: number) => `Question ${n} of 5`, score: '4 of 5 correct', sheet: '/en/sbf-inland-exam-questions/practice-test/' },
+    { path: '/en/sbf-coastal-exam-questions/', id: '#try', count: (n: number) => `Question ${n} of 5`, score: '4 of 5 correct', sheet: '/en/sbf-coastal-exam-questions/practice-test/' },
+  ];
+  for (const h of hubs) {
+    test(`${h.path}: fünf Fragen nacheinander, Lösung erst nach der Antwort, Ergebnis`, async ({ page }) => {
+      await page.setViewportSize({ width: 360, height: 780 });
+      await page.goto(h.path);
+      const box = page.locator(h.id);
+      const card = box.locator('.cq:visible');
+      await expect(box.locator('.cq')).toHaveCount(5);
+      for (let i = 1; i <= 5; i++) {
+        await expect(card).toHaveCount(1);
+        await expect(box.locator('.hqt-count')).toHaveText(h.count(i));
+        await expect(card.locator('.cq-x')).toBeHidden();
+        await expect(card.locator('.cq-tag')).toBeHidden();
+        // Die erste Frage falsch, der Rest richtig.
+        await card.locator(i === 1 ? '.cq-a:not([data-correct]) .cq-pick' : '.cq-a[data-correct] .cq-pick').first().click();
+        await expect(card.locator('.cq-verdict')).toHaveAttribute('data-state', i === 1 ? 'wrong' : 'right');
+        await expect(card.locator('.cq-x')).toBeVisible();
+        await card.locator('.cq-next').click();
+      }
+      const end = box.locator('[data-hqt-end]');
+      await expect(end).toBeFocused();
+      await expect(end).toBeInViewport();
+      await expect(end.locator('h3')).toHaveText(h.score);
+      await expect(end.locator(`a[href="${h.sheet}"]`)).toBeVisible();
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(360);
+    });
+  }
+  test('ohne JavaScript: alle fünf Fragen mit markierter Lösung', async ({ browser }) => {
+    const context = await browser.newContext({ javaScriptEnabled: false });
+    const page = await context.newPage();
+    await page.goto('/sbf-binnen-pruefungsfragen/');
+    await expect(page.locator('#testen .cq:visible')).toHaveCount(5);
+    await expect(page.locator('#testen .cq-tag:visible')).toHaveCount(5);
+    await expect(page.locator('#testen .hqt-count')).toBeHidden();
+    await context.close();
   });
 });
 
@@ -132,7 +176,9 @@ test.describe('Navigationsaufgaben-Hub', () => {
       await expect(page.locator('.pg-section[id] ol.pg-steps')).toHaveCount(7);
       await expect(page.locator('main h3.pg-h2')).toHaveCount(6);
       // Primärquellen und interne Verlinkung.
-      await expect(page.locator('main a[href*="elwis.de"]')).toHaveCount(3);
+      await expect(page.locator('main a[href*="elwis.de"]')).toHaveCount(4);
+      // Übersicht aller 15 amtlichen Aufgaben.
+      await expect(page.locator('#aufgaben tbody tr, #tasks tbody tr')).toHaveCount(15);
       await expect(page.locator('main a[href="https://www.gesetze-im-internet.de/spfv/anlage_3.html"]')).toHaveCount(1);
       await expect(page.locator(`main a[href="${h.blog}"]`).first()).toBeVisible();
       await expect(page.locator(`main a[href="${h.parent}"]`).first()).toBeVisible();

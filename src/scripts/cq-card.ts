@@ -1,7 +1,7 @@
 /**
  * Eine Fragekarte (QuestionCard.astro) zwischen Lesen und Selbsttest umbauen.
- * Genutzt von den Themenseiten (QuestionList) und von den Fragen in Artikeln
- * (article-questions).
+ * Genutzt von den Themenseiten (QuestionList), von den Fragen in Artikeln
+ * (ArticleQuestion) und vom Schnelltest der Übersichten (HubQuickTest).
  */
 const KEYS = ['A', 'B', 'C', 'D'];
 
@@ -11,6 +11,12 @@ export interface CardText {
   wrong: string;
   mine: string;
 }
+
+/** Rückmeldung an einer einzelnen Karte (Artikel, Schnelltest der Übersichten). */
+export const CARD_TEXT: Record<'de' | 'en', CardText> = {
+  de: { right: 'Richtig!', wrong: 'Leider falsch. Richtig ist Antwort {key}.', mine: 'Deine Antwort' },
+  en: { right: 'Correct!', wrong: 'Not quite. The correct answer is {key}.', mine: 'Your answer' },
+};
 
 export function shuffle<T>(items: T[]): T[] {
   const a = [...items];

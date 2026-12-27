@@ -90,7 +90,7 @@ Am Rand jeder Seekarte laufen zwei Skalen entlang:
 
 Für die Entfernungsmessung gilt eine wichtige Regel: Du misst Distanzen **immer an der Breitenskala am seitlichen Kartenrand**, und zwar möglichst auf der Höhe der Strecke, die du misst. Der Grund: Eine Bogenminute der geografischen Breite entspricht exakt **einer Seemeile (1 sm = 1.852 m)**. Die Längenskala eignet sich dafür nicht, weil die Meridiane zu den Polen hin zusammenlaufen und eine Bogenminute der Länge je nach Breitengrad unterschiedlich lang ist.
 
-Diese Beziehung zwischen Seemeile und Breitenminute ist die Grundlage für Entfernungs- und Geschwindigkeitsberechnungen (Knoten = Seemeilen pro Stunde) und taucht in der [Navigationsaufgabe](/blog/sbf-see-navigationsaufgaben-erklaert/) regelmäßig auf.
+Diese Beziehung zwischen Seemeile und Breitenminute ist die Grundlage für Entfernungs- und Geschwindigkeitsberechnungen (Knoten = Seemeilen pro Stunde) und taucht in der [Navigationsaufgabe](/sbf-see-navigationsaufgaben/) regelmäßig auf.
 
 ## Die Mercator-Projektion: warum Kurslinien gerade sind
 
@@ -166,7 +166,7 @@ Für die Navigationsaufgabe brauchst du neben dem Lesen auch das aktive Arbeiten
 - **Stechzirkel:** Damit greifst du eine Strecke auf der Karte ab und überträgst sie zur Distanzmessung auf die Breitenskala am seitlichen Kartenrand, auf Höhe der gemessenen Strecke.
 - **Parallellineal (oder Kursdreieck):** Damit legst du eine Kurslinie zwischen zwei Punkten fest und „wanderst“ parallel zur nächstgelegenen Kompassrose, um dort den rechtweisenden Kurs abzulesen.
 
-Deine eigene Position trägst du mit Datum, Uhrzeit und möglichst der Koppelposition (aus Kurs, Fahrt und vergangener Zeit) in die Karte ein. So lässt sich im Nachhinein und während der Fahrt jederzeit nachvollziehen, wo du warst und wo du als Nächstes hinsteuerst. Genau dieses Zusammenspiel aus Kartenlesen und Kartenarbeit prüft die [Navigationsaufgabe](/blog/sbf-see-navigationsaufgaben-erklaert/) beim SBF See. Wie du jeden Aufgabentyp auf der Übungskarte löst, zeigt die Seite [SBF See Navigationsaufgaben Schritt für Schritt](/sbf-see-navigationsaufgaben/).
+Deine eigene Position trägst du mit Datum, Uhrzeit und möglichst der Koppelposition (aus Kurs, Fahrt und vergangener Zeit) in die Karte ein. So lässt sich im Nachhinein und während der Fahrt jederzeit nachvollziehen, wo du warst und wo du als Nächstes hinsteuerst. Genau dieses Zusammenspiel aus Kartenlesen und Kartenarbeit prüft die Navigationsaufgabe beim SBF See. Wie du jeden Aufgabentyp auf der Übungskarte löst, zeigt die Seite [SBF See Navigationsaufgaben Schritt für Schritt](/sbf-see-navigationsaufgaben/).
 
 ## Karten aktuell halten
 

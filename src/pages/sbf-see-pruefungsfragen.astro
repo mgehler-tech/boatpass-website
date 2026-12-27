@@ -8,6 +8,7 @@ import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import { practiceUrl } from '../data/catalog';
 import ExamParts from '../components/ExamParts.astro';
 import CatalogHubTopics from '../components/catalog/CatalogHubTopics.astro';
+import HubQuickTest from '../components/catalog/HubQuickTest.astro';
 import Icon from '../components/Icon.astro';
 import PageFaq from '../components/page/PageFaq.astro';
 
@@ -53,8 +54,8 @@ const faqSchema = {
 ---
 
 <BaseLayout
-  title="SBF See Prüfungsfragen & Navigationsaufgabe"
-  description="Alle SBF-See-Prüfungsfragen aus dem offiziellen ELWIS-Katalog üben – inkl. Navigationsaufgabe. Aufbau, Bestehensgrenze und wie du die 39 Fragen meisterst."
+  title="SBF See Prüfungsfragen mit Lösungen (ELWIS)"
+  description="Alle 285 SBF-See-Prüfungsfragen aus dem amtlichen ELWIS-Fragenkatalog mit Lösung: gleich hier testen, nach Themen üben oder einen Fragebogen ausfüllen."
   lang="de"
   altUrl="https://boatpass.de/en/sbf-coastal-exam-questions/"
 >
@@ -66,12 +67,12 @@ const faqSchema = {
   <PageHead
     lang="de"
     eyebrow="SBF See Prüfungsfragen"
-    lede="Der komplette amtliche ELWIS-Katalog See – plus die Navigationsaufgabe mit realem Navigationsteil. Übe alle 39 Prüfungsfragen unter echten Bedingungen."
+    lede="Alle 285 amtlichen ELWIS-Fragen, nach Themen sortiert und mit richtiger Antwort. Beantworte gleich hier fünf davon und mach dann mit einem Thema oder einem ganzen Fragebogen weiter."
     stageFrom="desktop"
   >
-    SBF See Fragen üben,<br />mit Navigation
+    SBF See Prüfungs&shy;fragen<br />mit Lösung üben
     <Fragment slot="actions">
-      <a class="h-btn h-btn--plain" href="#themen">Fragen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a class="h-btn h-btn--plain" href="#testen">Fragen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
       <a class="h-btn2" href={practiceUrl('see', 'de')}>Fragebogen starten</a>
     </Fragment>
     <PageStage slot="media" lang="de" photo="see" screen="see" eager={false} />
@@ -92,7 +93,9 @@ const faqSchema = {
       ]}
     />
 
-    <!-- Üben zuerst: alle Themen und der Fragebogen direkt unter dem Kopf -->
+    <HubQuickTest lang="de" catalog="see" />
+
+    <!-- Alle Themen und der Fragebogen direkt unter dem Kopf -->
     <CatalogHubTopics lang="de" catalog="see" />
 
     <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->
@@ -151,7 +154,7 @@ const faqSchema = {
         <li><a href="/sbf-binnen-pruefungsfragen/">SBF Binnen Prüfungsfragen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-pruefung-ablauf/">SBF Prüfung: Ablauf von Theorie & Praxis<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-see-navigationsaufgaben/">SBF See Navigationsaufgaben Schritt für Schritt<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/blog/sbf-see-navigationsaufgaben-erklaert/">SBF See Navigationsaufgaben erklärt – Aufbau & Tipps<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/blog/sbf-see-navigationsaufgaben-erklaert/">Navigationsaufgabe SBF See üben: Lernplan und Zeitplan<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/schwierigste-sbf-pruefungsfragen/">Die schwierigsten SBF-Prüfungsfragen – und wie du sie meisterst<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
     </section>

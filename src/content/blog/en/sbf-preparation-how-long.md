@@ -115,7 +115,7 @@ The weekly plans above apply to SBF Inland. For [SBF Coastal (See)](/en/sbf-coas
 - **More questions:** The official catalogue contains 285 questions (the same 72 basic questions plus 213 coastal-specific ones).
 - **Chart work:** On top of the question sheet you solve a navigation task with 9 questions, at least 7 of which must be correct. The catalogue contains 15 chart tasks for this. Converting courses, plotting bearings and measuring distances can only be learned by practising with chart, course plotter and dividers, not by reading.
 
-As a rule of thumb, plan **one to two extra weeks** for the navigation tasks and solve every chart task completely at least once. How the tasks are structured is covered in [SBF Coastal navigation tasks explained](/en/blog/sbf-coastal-navigation-tasks-explained/).
+As a rule of thumb, plan **one to two extra weeks** for the navigation tasks and solve every chart task completely at least once. Where to start is covered in the [study plan for the navigation task](/en/blog/sbf-coastal-navigation-tasks-explained/).
 
 If you take **both licences**, you save study time: the 72 basic questions are identical, so you only learn them once. If you already hold one of the two licences, you do not have to answer the basic questions again in the second exam. Which order makes sense for you is explained in the comparison [SBF Inland vs. Coastal](/en/blog/sbf-inland-vs-coastal/).
 

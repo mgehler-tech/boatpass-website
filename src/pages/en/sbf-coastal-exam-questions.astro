@@ -8,6 +8,7 @@ import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import { practiceUrl } from '../../data/catalog';
 import ExamParts from '../../components/ExamParts.astro';
 import CatalogHubTopics from '../../components/catalog/CatalogHubTopics.astro';
+import HubQuickTest from '../../components/catalog/HubQuickTest.astro';
 import Icon from '../../components/Icon.astro';
 import PageFaq from '../../components/page/PageFaq.astro';
 
@@ -53,8 +54,8 @@ const faqSchema = {
 ---
 
 <BaseLayout
-  title="SBF Coastal Exam Questions & Navigation"
-  description="Practise all SBF Coastal exam questions from the official ELWIS catalogue, incl. navigation task – structure, passing threshold and the 39 questions."
+  title="SBF Coastal Exam Questions with Answers (ELWIS)"
+  description="All 285 SBF Coastal exam questions from the official ELWIS catalogue with answers: test yourself right here, practise by topic or take a full practice test."
   lang="en"
   altUrl="https://boatpass.de/sbf-see-pruefungsfragen/"
 >
@@ -66,12 +67,12 @@ const faqSchema = {
   <PageHead
     lang="en"
     eyebrow="SBF Coastal Exam Questions"
-    lede="The complete official ELWIS coastal catalogue – plus the navigation task with a real navigation section. Practice all 39 exam questions under real conditions."
+    lede="All 285 official ELWIS questions, sorted by topic with the correct answer. Answer five of them right here, then carry on with a topic or a full practice test."
     stageFrom="desktop"
   >
-    SBF Coastal questions,<br />with navigation
+    SBF Coastal exam questions<br />with answers
     <Fragment slot="actions">
-      <a class="h-btn h-btn--plain" href="#topics">Practise questions<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a class="h-btn h-btn--plain" href="#try">Practise questions<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
       <a class="h-btn2" href={practiceUrl('see', 'en')}>Start practice test</a>
     </Fragment>
     <PageStage slot="media" lang="en" photo="see" screen="see" eager={false} />
@@ -92,7 +93,9 @@ const faqSchema = {
       ]}
     />
 
-    <!-- Üben zuerst: alle Themen und der Fragebogen direkt unter dem Kopf -->
+    <HubQuickTest lang="en" catalog="see" />
+
+    <!-- Alle Themen und der Fragebogen direkt unter dem Kopf -->
     <CatalogHubTopics lang="en" catalog="see" />
 
     <!-- Answer snippet: short, quotable direct answer for search engines & AI -->
@@ -151,7 +154,7 @@ const faqSchema = {
         <li><a href="/en/sbf-inland-exam-questions/">Practise SBF Inland exam questions<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-exam/">SBF exam: how theory & practice work<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-coastal-navigation-tasks/">SBF Coastal navigation tasks step by step<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
-        <li><a href="/en/blog/sbf-coastal-navigation-tasks-explained/">SBF Coastal navigation tasks explained – structure & tips<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/blog/sbf-coastal-navigation-tasks-explained/">Practising the SBF Coastal navigation task: study plan and timing<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/hardest-sbf-exam-questions/">The hardest SBF exam questions – and how to master them<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
       </ul>
     </section>

@@ -5,6 +5,8 @@ import PageLayout from '../components/page/PageLayout.astro';
 import PageToc from '../components/page/PageToc.astro';
 import PageStage from '../components/page/PageStage.astro';
 import NavFigure from '../components/NavFigure.astro';
+import PageTable from '../components/page/PageTable.astro';
+import { navTaskRows } from '../data/navigation-tasks';
 import PageFacts from '../components/page/PageFacts.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import Icon from '../components/Icon.astro';
@@ -155,7 +157,7 @@ const taskTypes: TaskType[] = [
       '<strong>Koppeln:</strong> Distanz = Fahrt × Zeit rechnen, mit dem Zirkel an der Breitenskala abgreifen und vom Startpunkt auf der Kurslinie abtragen. Das Ergebnis ist der Koppelort.',
       '<strong>Besteckversetzung:</strong> Linie vom Koppelort zum beobachteten Ort ziehen, Richtung (rechtweisend) und Länge in Seemeilen angeben.',
     ],
-    links: [{ href: '/blog/sbf-see-navigationsaufgaben-erklaert/', label: 'Aufbau der Navigationsaufgabe' }],
+    links: [{ href: '/blog/seekarte-lesen-lernen/', label: 'Position in der Seekarte bestimmen' }],
   },
   {
     id: 'distanz-zeit',
@@ -206,8 +208,8 @@ const mistakes = [
 ---
 
 <BaseLayout
-  title="SBF See Navigationsaufgabe: Kartenaufgabe erklärt"
-  description="Navigationsaufgabe beim SBF See: 15 Aufgaben, 9 Teilfragen, 7 Punkte zum Bestehen. Kurs, Peilung, Position und Kursumrechnung Schritt für Schritt erklärt."
+  title="SBF See Navigationsaufgaben: Lösungsweg erklärt"
+  description="Alle 15 Navigationsaufgaben für den SBF See im Überblick: welche Teilfragen drankommen und wie du Kurs, Peilung und Position Schritt für Schritt löst."
   lang="de"
   altUrl="https://boatpass.de/en/sbf-coastal-navigation-tasks/"
 >
@@ -222,7 +224,7 @@ const mistakes = [
     lede="Die Kartenaufgabe ist der Teil der SBF-See-Prüfung, den es beim Binnenschein nicht gibt. Hier steht, wie sie bewertet wird, welche Aufgabentypen vorkommen und wie du jeden davon Schritt für Schritt löst."
     cta
   >
-    SBF See Navigations&shy;aufgabe –<br />Schritt für Schritt
+    SBF See Navigations&shy;aufgaben –<br />Schritt für Schritt erklärt
     <PageStage slot="media" lang="de" photo="see" screen="nav" />
   </PageHead>
 
@@ -274,6 +276,18 @@ const mistakes = [
       </p>
       <p class="pg-p">
         Grundlage aller Aufgaben ist die <strong>Übungskarte D49</strong> mit den Mündungen von Jade, Weser und Elbe. Die Ablenkung des Bootes steht als Zahl im Aufgabentext, die Missweisung entnimmst du der Karte.
+      </p>
+    </section>
+
+    <!-- Alle 15 Aufgaben: Suchen wie „Navigationsaufgabe 9“ (GSC 24.12.2026) -->
+    <section class="pg-section" id="aufgaben">
+      <h2 class="pg-h2">Alle 15 Navigationsaufgaben im Überblick</h2>
+      <p class="pg-p">
+        Kurs, Peilung, eine abgelesene Position und die Beschreibung eines Schifffahrtszeichens kommen in fast jeder Aufgabe vor. Die Tabelle zeigt, wo das Boot startet und was jeweils noch gefragt wird.
+      </p>
+      <PageTable cols={['Navigationsaufgabe', 'Ausgangslage', 'Dazu gefragt']} rows={navTaskRows('de')} />
+      <p class="pg-note pg-note--sm pg-note--after">
+        Selbst ausgezählt, Katalogstand 01.08.2023. Den amtlichen Wortlaut mit Musterlösung findest du je Aufgabe bei <a href={ELWIS_NAV} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS</a>.
       </p>
     </section>
 
@@ -366,17 +380,11 @@ const mistakes = [
       </div>
     </section>
 
-    <!-- Lernplan -->
+    <!-- Üben: Zeitplan und Reihenfolge stehen im Artikel -->
     <section class="pg-section">
-      <h2 class="pg-h2">So bereitest du dich vor</h2>
-      <ol class="pg-steps">
-        <li><span><strong>Werkzeug lernen:</strong> Kurs ablesen, Kurs eintragen und Distanz messen so lange üben, bis die Handgriffe sitzen.</span></li>
-        <li><span><strong>Rechnen automatisieren:</strong> Kursumrechnung und Peilungsumrechnung mit wechselnden Vorzeichen durchrechnen, immer mit Probe.</span></li>
-        <li><span><strong>Alle 15 Aufgaben lösen:</strong> Jede amtliche Aufgabe einmal komplett auf der Papierkarte bearbeiten und mit der Musterlösung vergleichen.</span></li>
-        <li><span><strong>Unter Prüfungsbedingungen:</strong> Fragebogen und Navigationsaufgabe zusammen in 60 Minuten. In der <a href="/sbf-see-pruefungsfragen/" class="pg-inline-link">BoatPass-App</a> übst du dafür den kompletten ELWIS-Katalog und jede Navigationsaufgabe in ihren neun Teilfragen.</span></li>
-      </ol>
-      <p class="pg-note pg-note--after">
-        Wie die ganze Prüfung abläuft, von der Anmeldung bis zur Praxis, steht auf der Seite <a href="/sbf-pruefung-ablauf/" class="pg-inline-link">SBF-Prüfung: Ablauf</a>.
+      <h2 class="pg-h2">So übst du die Navigationsaufgabe</h2>
+      <p class="pg-p">
+        Lern zuerst die Handgriffe, dann die Umrechnungen, danach löst du alle 15 Aufgaben auf der Papierkarte. Mit welchen Teilfragen du anfängst und wie du die 60 Minuten einteilst, steht im Ratgeber <a href="/blog/sbf-see-navigationsaufgaben-erklaert/" class="pg-inline-link">Navigationsaufgabe üben: Lernplan und Zeitplan</a>. Wie die ganze Prüfung abläuft, zeigt die Seite <a href="/sbf-pruefung-ablauf/" class="pg-inline-link">SBF-Prüfung: Ablauf</a>.
       </p>
     </section>
 
@@ -385,7 +393,7 @@ const mistakes = [
       <h2 class="pg-h2">Häufige Fragen zur Navigationsaufgabe</h2>
       <PageFaq items={faqs} />
       <p class="pg-note pg-note--sm pg-note--after">
-        Quellen: <a href={ELWIS_NAV} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – Navigationsaufgaben</a>, <a href={ELWIS_SCORE} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – Bewertungsschlüssel</a>, <a href={ELWIS_SEE} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – Spezifische Fragen See</a> (Gezeiten: Fragen 249 bis 255), <a href={SPFV_ANLAGE_3} target="_blank" rel="noopener noreferrer" class="pg-inline-link">SpFV, Anlage 3</a> (Bewertung und Hilfsmittel). Stand: Oktober 2026.
+        Quellen: <a href={ELWIS_NAV} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – Navigationsaufgaben</a>, <a href={ELWIS_SCORE} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – Bewertungsschlüssel</a>, <a href={ELWIS_SEE} target="_blank" rel="noopener noreferrer" class="pg-inline-link">ELWIS – Spezifische Fragen See</a> (Gezeiten: Fragen 249 bis 255), <a href={SPFV_ANLAGE_3} target="_blank" rel="noopener noreferrer" class="pg-inline-link">SpFV, Anlage 3</a> (Bewertung und Hilfsmittel). Stand: Dezember 2026.
       </p>
     </section>
 
@@ -393,7 +401,7 @@ const mistakes = [
     <section class="pg-section pg-section--related">
       <h2 class="pg-h2 pg-h2--sm">Weiterführende Seiten</h2>
       <ul class="pg-related">
-        <li><a href="/blog/sbf-see-navigationsaufgaben-erklaert/">SBF See Navigationsaufgaben erklärt – Aufbau und Tipps<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/blog/sbf-see-navigationsaufgaben-erklaert/">Navigationsaufgabe SBF See üben: Lernplan und Zeitplan<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/kursumrechnung-sbf-see/">Kursumrechnung beim SBF See: rwK, mwK und MgK<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/kompass-missweisung-deviation-erklaert/">Kompass, Missweisung und Deviation einfach erklärt<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/seekarte-lesen-lernen/">Seekarte lesen lernen – Symbole, Tiefen, Maßstäbe<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>

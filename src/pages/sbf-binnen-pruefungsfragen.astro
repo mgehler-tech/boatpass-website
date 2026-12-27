@@ -8,6 +8,7 @@ import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import { practiceUrl } from '../data/catalog';
 import ExamParts from '../components/ExamParts.astro';
 import CatalogHubTopics from '../components/catalog/CatalogHubTopics.astro';
+import HubQuickTest from '../components/catalog/HubQuickTest.astro';
 import Icon from '../components/Icon.astro';
 import PageFaq from '../components/page/PageFaq.astro';
 
@@ -53,8 +54,8 @@ const faqSchema = {
 ---
 
 <BaseLayout
-  title="SBF Binnen Prüfungsfragen – ELWIS-Katalog"
-  description="Alle 300 SBF-Binnen-Prüfungsfragen aus dem amtlichen ELWIS-Katalog nach Themen, mit richtiger Antwort und Fragebogen online. Dazu Aufbau und Bestehensgrenze."
+  title="SBF Binnen Prüfungsfragen mit Lösungen (ELWIS)"
+  description="Alle 300 SBF-Binnen-Prüfungsfragen aus dem amtlichen ELWIS-Fragenkatalog mit Lösung: gleich hier testen, nach Themen üben oder einen Fragebogen ausfüllen."
   lang="de"
   altUrl="https://boatpass.de/en/sbf-inland-exam-questions/"
 >
@@ -66,12 +67,12 @@ const faqSchema = {
   <PageHead
     lang="de"
     eyebrow="SBF Binnen Prüfungsfragen"
-    lede="Alle 300 amtlichen ELWIS-Fragen, nach Themen sortiert und mit richtiger Antwort. Lern mit echter Prüfungssimulation und gezieltem Fehlertraining – und geh sicher in die SBF-Binnen-Theorieprüfung."
+    lede="Alle 300 amtlichen ELWIS-Fragen, nach Themen sortiert und mit richtiger Antwort. Beantworte gleich hier fünf davon und mach dann mit einem Thema oder einem ganzen Fragebogen weiter."
     stageFrom="desktop"
   >
-    SBF Binnen Fragen<br />mit Lösung üben
+    SBF Binnen Prüfungs&shy;fragen<br />mit Lösung üben
     <Fragment slot="actions">
-      <a class="h-btn h-btn--plain" href="#themen">Fragen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a class="h-btn h-btn--plain" href="#testen">Fragen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
       <a class="h-btn2" href={practiceUrl('binnen', 'de')}>Fragebogen starten</a>
     </Fragment>
     <PageStage slot="media" lang="de" photo="binnen" screen="binnen" eager={false} />
@@ -91,7 +92,9 @@ const faqSchema = {
       ]}
     />
 
-    <!-- Üben zuerst: alle Themen und der Fragebogen direkt unter dem Kopf -->
+    <HubQuickTest lang="de" catalog="binnen" />
+
+    <!-- Alle Themen und der Fragebogen direkt unter dem Kopf -->
     <CatalogHubTopics lang="de" catalog="binnen" />
 
     <!-- Answer-Snippet: kurze, zitierfähige Direktantwort für Suchmaschinen & KI -->

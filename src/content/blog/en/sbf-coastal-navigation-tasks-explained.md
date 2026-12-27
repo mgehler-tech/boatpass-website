@@ -1,145 +1,137 @@
 ---
-title: "SBF Coastal Navigation Tasks Explained – Structure, Task Types & Tips"
-seoTitle: "SBF Coastal Navigation Tasks Explained"
-description: "The navigation task is the toughest part of the SBF Coastal exam. How it is structured, which task types come up and how to prepare for them."
+title: "Practising the SBF Coastal Navigation Task: Study Plan, Timing and Equipment"
+seoTitle: "SBF Coastal Navigation Task: Study Plan"
+description: "Practise the SBF Coastal (SBF See) navigation task: which sub-questions come up most often, a six-step study plan, exam timing and the equipment you need."
 date: 2026-06-03
-updated: 2026-11-30
+updated: 2026-12-27
 tags: ["Navigation"]
-readingTime: 9
+readingTime: 7
 lang: en
 author: "Marius Gehler"
 altSlug: "sbf-see-navigationsaufgaben-erklaert"
 appPromo: navChart
 faq:
-  - question: "What is the navigation task in the SBF Coastal exam?"
-    answer: "The navigation task is a self-contained part of the SBF Coastal theory exam. In addition to the 30 multiple-choice questions, you work through one navigation task with 9 sub-questions. You have 60 minutes in total for the entire theory exam."
-  - question: "How many navigation questions do I need to answer correctly for the SBF Coastal?"
-    answer: "You need to answer at least 7 of the 9 navigation questions correctly. The navigation task is graded separately – even if you get every other question right, you fail if you solve fewer than 7 of the 9 navigation questions correctly."
-  - question: "Which tools am I allowed to bring to the SBF Coastal navigation task?"
-    answer: "You need a course plotter (navigation triangle) for plotting and reading off courses, dividers for measuring distances, and a pencil and eraser. Under the German Recreational Boat Licence Regulation, the only permitted aids are a navigation triangle, a set square, a parallel ruler, a Portland plotter and dividers. A calculator is not allowed, so you work out time and speed calculations by hand."
-  - question: "Which nautical chart is used in the SBF Coastal exam?"
-    answer: "All navigation tasks are based on the training chart D49 – a chart excerpt of the mouths of the Jade, Weser and Elbe. It is the official basis for all 15 navigation tasks in the official ELWIS question catalogue."
+  - question: "How long should I practise for the navigation task?"
+    answer: "Allow one to two extra weeks on top of the question catalogue. In that time you learn to handle the tools on the chart, practise the conversions and solve all 15 official navigation tasks in full at least once."
+  - question: "Which sub-questions come up most often in the navigation task?"
+    answer: "All 15 official tasks ask you to describe a navigation mark. In 14 each you give a true course or plot bearings on the chart, in 13 each you convert bearings or work out the compass course. Set and drift comes up in only four tasks."
+  - question: "How much time should I allow for the navigation task in the exam?"
+    answer: "There is no separate time limit. You have 60 minutes for the question paper and the navigation task together. Allow 25 to 30 minutes for the navigation task."
+  - question: "Can I practise the navigation task on screen only?"
+    answer: "The calculations yes, the drawing no. In the exam you work on paper with a navigation triangle and dividers, so solve at least some tasks on a printed excerpt of training chart D49."
 howTo:
-  name: "How to prepare for the navigation task"
-  description: "Four steps to prepare specifically for the SBF Coastal navigation task."
+  name: "How to practise the SBF Coastal navigation task"
+  description: "A six-step study plan, from handling the tools on the chart to a full dress rehearsal."
   steps:
-    - name: "Work through all 15 tasks"
-      text: "There are exactly 15 navigation tasks in the official question catalogue – anyone who has worked through all 15 cleanly at least once knows every task type and every difficulty that can come up in the exam."
-    - name: "Know the conversions by heart"
-      text: "The formula rwK → mwK → MgK (and back) has to be solid. The most common mistakes happen with the signs of variation and deviation."
-    - name: "Practise with the real chart"
-      text: "Practise with a to-scale printout of the D49, not just on screen – handling the course plotter and dividers on paper feels different."
-    - name: "Learn navigation marks systematically"
-      text: "Learn the most important symbols of Chart 1 / INT 1 – lighthouses, buoys, depth contours, wrecks and restricted areas."
+    - name: "Handle the tools on the chart"
+      text: "Read off a course, plot a course and measure distance until you are confident with the navigation triangle and dividers."
+    - name: "Convert in both directions"
+      text: "From true course to compass course and from compass bearing to true bearing, with a check every time."
+    - name: "Plot positions and bearings"
+      text: "Read off and plot positions, then bring two bearings to their point of intersection."
+    - name: "Describe marks"
+      text: "State the colour, light characteristic and topmark of buoys and lights in full."
+    - name: "Solve all 15 tasks"
+      text: "Solve every official task once in full on paper and compare it with the model solution."
+    - name: "Dress rehearsal against the clock"
+      text: "Work through a question paper and one navigation task together in 60 minutes."
 ---
 
-For many candidates, the navigation task is the biggest hurdle of the [SBF Coastal licence](/en/sbf-coastal/). It's what sets the SBF Coastal apart from the SBF Inland – and it requires a basic understanding of [working with a nautical chart](/en/blog/how-to-read-a-nautical-chart/). In this article I explain the exact structure, the task types and give tips for preparation. The solution for each task type, step by step and with worked examples, is on the page [SBF Coastal navigation tasks](/en/sbf-coastal-navigation-tasks/).
+The navigation task can decide your [SBF Coastal](/en/sbf-coastal/) exam: it is marked separately from the question paper, and you need at least **7 out of 9 points**. The good news is that there are only 15 official tasks. If you practise them in the right order, there will be no surprises in the exam.
 
-## What is the navigation task?
+This guide is about practising: where to start, how to divide your time and what you need. The solution for each task type with worked examples, plus an overview of all 15 tasks, is on the page [SBF Coastal navigation tasks](/en/sbf-coastal-navigation-tasks/).
 
-The navigation task is a self-contained part of the SBF Coastal theory exam. In addition to the 30 multiple-choice questions (7 basic questions + 23 specific coastal questions), you work through one navigation task with **9 sub-questions**. You have 60 minutes in total for the entire theory exam.
+## What is asked most often
 
-### Passing threshold
+ELWIS lists a pool of 15 possible sub-questions, and each task contains nine of them. They do not come up equally often, though. I went through all 15 official tasks and counted:
 
-Of the 9 navigation questions you have to answer **at least 7 correctly**. The navigation task is graded separately – even if you get all the other questions right, you fail if you solve fewer than 7 of the 9 navigation questions correctly.
+| Sub-question | Comes up in | How to solve it |
+|---|---|---|
+| Describe a navigation mark | 15 of 15 | [Marks and chart entries](/en/sbf-coastal-navigation-tasks/#symbols) |
+| Give the true course (rwK) | 14 of 15 | [Reading a course](/en/sbf-coastal-navigation-tasks/#course) |
+| Plot bearings | 14 of 15 | [Bearings](/en/sbf-coastal-navigation-tasks/#bearing) |
+| Convert bearings | 13 of 15 | [Bearings](/en/sbf-coastal-navigation-tasks/#bearing) |
+| Work out the compass course (MgK) | 13 of 15 | [Course conversion](/en/sbf-coastal-navigation-tasks/#course-conversion) |
+| Plot the course | 12 of 15 | [Plotting a course](/en/sbf-coastal-navigation-tasks/#course) |
+| Read off a position | 12 of 15 | [Position](/en/sbf-coastal-navigation-tasks/#position) |
+| Explain a chart entry | 9 of 15 | [Marks and chart entries](/en/sbf-coastal-navigation-tasks/#symbols) |
+| Work out the time | 8 of 15 | [Distance, time and speed](/en/sbf-coastal-navigation-tasks/#distance-time) |
+| Measure a distance | 5 of 15 | [Distance, time and speed](/en/sbf-coastal-navigation-tasks/#distance-time) |
+| Find the dead-reckoning position | 5 of 15 | [Position and dead reckoning](/en/sbf-coastal-navigation-tasks/#position) |
+| Give the set and drift | 4 of 15 | [Position and dead reckoning](/en/sbf-coastal-navigation-tasks/#position) |
+| Work out the speed | 4 of 15 | [Distance, time and speed](/en/sbf-coastal-navigation-tasks/#distance-time) |
+| Give the meaning of a mark | 4 of 15 | [Marks and chart entries](/en/sbf-coastal-navigation-tasks/#symbols) |
+| Plot a position | 3 of 15 | [Position](/en/sbf-coastal-navigation-tasks/#position) |
 
-## The nautical chart D49
+That gives you the order for practising: courses, bearings and navigation marks first. These sub-questions earn you most of the points in almost every task. Set and drift looks difficult, but it only comes up in four tasks and is worth a single point there.
 
-All navigation tasks are based on the **training chart D49** – a chart excerpt of the mouths of the Jade, Weser and Elbe (also known as training chart 49 or INT 1463). In the exam you receive a to-scale excerpt of this chart on which you plot courses, determine positions and enter bearings.
+## Study plan in six steps
 
-The D49 isn't a practice chart that's only for studying – it's the official basis for all 15 navigation tasks in the official question catalogue.
+Allow [one to two extra weeks](/en/blog/sbf-preparation-how-long/) for the navigation task. The steps build on each other; how many days you need for each depends on your previous experience.
 
-## The official question catalogue: 15 navigation tasks
+### 1. Handle the tools on the chart
 
-The question catalogue from ELWIS (Electronic Waterways Information Service) contains exactly **15 navigation tasks**, each with its own chart excerpt. In the exam you get one of these 15 tasks – you don't know in advance which one.
+Practise reading off a course, plotting a course and measuring distance until you are confident with the triangle and dividers. Always measure distances on the side margin of the chart: one minute of latitude is one nautical mile. If chart symbols and coordinates are still new to you, read [how to read a nautical chart](/en/blog/how-to-read-a-nautical-chart/) first.
 
-From a pool of 15 possible sub-questions, 9 are selected for each task. This means: the question types repeat, but the specific values and positions change from task to task.
+### 2. Convert in both directions
 
-## Which task types come up?
+Going from the course on the chart to the compass, you subtract variation and deviation. Going from a compass bearing to the chart, you add both. Mistakes almost always come from the sign: east is plus, west is minus. So do the check every time. Worked examples are in the article [course conversion for the SBF Coastal](/en/blog/course-conversion-sbf-coastal/).
 
-The 15 possible sub-questions cover these areas:
+### 3. Plot positions and bearings
 
-### 1. Calculate and plot a course
+Read off positions and plot given ones before you add bearings. Two bearing lines give your position where they cross. A sharp pencil helps more here than any theory, because a thick line shifts the point of intersection.
 
-- **True course (rwK):** The course relative to the geographic North Pole. You read it from the chart with the course plotter or plot it in.
-- **Magnetic course (mwK):** The true course corrected for variation – the difference between the geographic and magnetic North Pole. The variation is given on the chart (compass rose).
-- **Compass course (MgK):** The magnetic course corrected for deviation – the ship's own magnetic disturbance. In the exam the deviation is given in the task; on board you take it from the ship's deviation table.
+### 4. Describe marks
 
-The conversion formula: **rwK = MgK + deviation + variation** (or the reverse, depending on the question).
+This sub-question comes up in every task and you can learn it without a chart. You are usually asked for colour, light characteristic and topmark. If the mark has no topmark, that belongs in the answer too. The exam questions on [lights and lighthouses](/en/sbf-coastal-exam-questions/lights-and-lighthouses/) and on [charts, navigation and tides](/en/sbf-coastal-exam-questions/charts-navigation-tides/) are good practice.
 
-### 2. Bearings
+### 5. Solve all 15 tasks
 
-You're given bearings to lighthouses or other prominent points and have to enter them on the chart. Conversely, the task may require you to read bearings off the chart. Bearings are the basis for position fixing at sea.
+Now solve every official task once in full and compare it with the model solution. For each mistake, note the type, for example “sign” or “reciprocal course”. After five tasks you will see what needs more practice. The tasks are available free of charge on [ELWIS](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Navigationsaufgaben/Navigationsaufgaben-node.html) (in German).
 
-### 3. Determine and plot a position
+### 6. Dress rehearsal against the clock
 
-- **Read off a geographic position:** You determine the coordinates (latitude and longitude) of a point on the chart.
-- **Plot a position:** You're given coordinates and have to mark the point on the chart.
+Set a timer for 60 minutes and work through an [SBF Coastal practice test](/en/sbf-coastal-exam-questions/practice-test/) and one navigation task back to back, without a calculator or notes.
 
-### 4. Measure distances
+## Timing in the exam
 
-You measure the distance between two points on the chart – in nautical miles (NM). For this you use the latitude scale on the side margin of the chart (1 arc minute of latitude = 1 nautical mile).
+You have **60 minutes** for the 30 questions and the navigation task together. There is no separate time limit for the navigation part. This split leaves some slack:
 
-### 5. Dead reckoning
+| Part | Time |
+|---|---|
+| Navigation task | 25 to 30 minutes |
+| Question paper with 30 questions | 20 to 25 minutes |
+| Checking signs, reciprocal courses, units | 5 to 10 minutes |
 
-In dead reckoning you calculate your vessel's expected position starting from a known starting point, the steered course and the distance covered. The result is the **dead-reckoning position (Ok)** – the calculated position without taking current and wind into account.
+I would start with the navigation task, because it needs the most concentration. Write down intermediate values and your working: if you carry on correctly from a wrong intermediate result, you still get the point for the later answer.
 
-### 6. Set and drift (Besteckversetzung)
+If you already hold the SBF Inland for motor boats, the basic questions are dropped. That leaves 32 questions in 50 minutes.
 
-The **set and drift (BV)** is the vector from the dead-reckoning position to the actually observed position. It shows how strongly current, wind and other influences have pushed your vessel off the calculated course – given as direction and distance.
+## Equipment: chart and tools
 
-### 7. Time and speed calculations
+All tasks are based on **training chart D49**, which covers the mouths of the Jade, Weser and Elbe. ELWIS lists eight chart excerpts shared between the 15 tasks. For practice you need:
 
-- **Speed:** distance divided by time (in knots – nautical miles per hour)
-- **Time:** distance divided by speed
-- **Distance:** speed times time
+- a printed excerpt or copy of training chart D49
+- two navigation triangles, or a navigation triangle and a set square
+- dividers
+- a sharp, hard pencil and an eraser
 
-### 8. Describe a navigation mark
+In the exam, the German Recreational Boat Licence Regulation only permits a navigation triangle, a set square, a parallel ruler, a Portland plotter and dividers. A calculator is not on the list, so practise without one from the start.
 
-You're given a symbol on the chart and have to describe the corresponding navigation mark: colour, characteristic (flash rhythm), topmark, nominal range, light height and type of light.
+## Are you ready for the exam?
 
-### 9. Explain chart symbols
+You are well prepared if you can tick off these points:
 
-You see an entry on the chart and have to explain what it means – for example depth figures, buoys, wrecks or restricted areas.
+- I have solved all 15 tasks in full at least once.
+- I score at least 8 out of 9 points in five tasks in a row.
+- I convert courses and bearings without a crib sheet and always do the check.
+- I can finish a task on paper in less than 30 minutes.
 
-## Which tools do you need?
-
-For the navigation task you need (and may bring):
-
-- **Course plotter (navigation triangle):** For plotting and reading off courses
-- **Dividers:** For measuring distances
-- **Pencil and eraser:** The chart gets written on and plotted
-- **No calculator:** You work out time/speed calculations by hand. Under the German Recreational Boat Licence Regulation, only a navigation triangle, a set square, a parallel ruler, a Portland plotter and dividers are permitted, no other aids (including electronic ones)
-
-## Time management in the exam
-
-The entire theory exam lasts 60 minutes for 30 questions plus 9 navigation questions. Experience shows that practised candidates need **15 to 20 minutes** for the navigation task. To be safe, plan for 25 to 30 minutes and tackle the navigation task first – it requires the most concentration.
-
-## Tips for preparation
-
-### Work through all 15 tasks
-
-There are exactly 15 navigation tasks – no more. Anyone who has worked through all 15 cleanly at least once knows every task type and every difficulty that can come up in the exam. The tasks are available free of charge on the [ELWIS website](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Navigationsaufgaben/Navigationsaufgaben-node.html).
-
-### Know the conversions by heart
-
-The formula rwK → mwK → MgK (and back) has to be solid. Practise the conversion until you can do it in your sleep. The most common mistakes happen with the signs – variation and deviation can be positive (East) or negative (West). You'll find a step-by-step guide with worked examples in the article [Course conversion for the SBF Coastal: rwK, mwK & MgK explained simply](/en/blog/course-conversion-sbf-coastal/). The multiple-choice questions on the compass, bearings and current set are collected under [exam questions on charts, navigation and tides](/en/sbf-coastal-exam-questions/charts-navigation-tides/).
-
-### Practise with the real chart
-
-Practise with a to-scale printout of the D49 – not just on screen. In the exam you work on paper, and handling the course plotter and dividers on a real chart feels different from practising digitally.
-
-### Learn navigation marks systematically
-
-The questions on navigation marks and chart entries are pure knowledge questions. Learn the most important symbols of Chart 1 / INT 1 (symbols and abbreviations used on charts) – lighthouses, buoys, depth contours, wrecks and restricted areas. For light characteristics, the [SBF Coastal exam questions on lights and lighthouses](/en/sbf-coastal-exam-questions/lights-and-lighthouses/) help too.
-
-## Conclusion
-
-The navigation task in the SBF Coastal is demanding but manageable. There are exactly 15 tasks in the official question catalogue, and the task types repeat. Anyone who works through all 15 tasks, masters the conversion formulas and practices with the real D49 chart is well prepared. In the BoatPass app you can train the navigation questions in a targeted way – separately from the rest of the question catalogue.
+In the BoatPass app you practise all 15 navigation tasks in their nine sub-questions, with an area overview and the solution step by step. That does not replace drawing on paper, but it quickly shows you which sub-question you are still unsure about.
 
 ## Sources
 
-- [ELWIS – SBF See navigation tasks](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Navigationsaufgaben/Navigationsaufgaben-node.html) – training chart D49, the 15 possible sub-questions (9 selected per task) and the 15 navigation tasks
+- [ELWIS – SBF See navigation tasks](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Navigationsaufgaben/Navigationsaufgaben-node.html) – training chart D49 with eight excerpts, the 15 possible sub-questions and all 15 tasks with model solutions (counted on 27 December 2026, catalogue of 1 August 2023)
 - [ELWIS – Theory exam scoring key](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Bewertungsschluessel/Bewertungsschluessel-node.html) – 7 basic, 23 specific and 9 navigation questions, pass mark of 7 out of 9, 60 minutes to complete
 - [German Recreational Boat Licence Regulation (SpFV), Annex 3](https://www.gesetze-im-internet.de/spfv/anlage_3.html) – scoring of the navigation task and permitted aids (no. 1.1 and 1.3)
 - [DMYV – Exam procedure](https://www.dmyv.de/fuehrerschein/-funk/pruefungen/ablauf) – calculators, smartphones and reference works are not allowed in the theory exam (German Motor Yacht Association)

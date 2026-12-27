@@ -1,7 +1,7 @@
 ---
 title: "Fahrwasser, Fahrrinne und Fahrwassermitte – wo Sportboote fahren sollten"
 seoTitle: "Fahrwasser und Fahrrinne einfach erklärt"
-description: "Fahrwasser, Fahrrinne und Fahrwassermitte erklärt: was die Begriffe bedeuten, wo du mit dem Sportboot fährst, wo nicht und welche SBF-Prüfungsfragen dazugehören."
+description: "Fahrwasser, Fahrrinne und Fahrwassermitte erklärt: was die Begriffe bedeuten, wo du mit dem Sportboot fährst und wo nicht. Mit den passenden SBF-Prüfungsfragen."
 date: 2026-12-17
 tags: ["Prüfungswissen"]
 readingTime: 9

@@ -512,6 +512,12 @@ fieldset.pt-q .cq-num { display: block; }
 .cq-hub-row:hover .pg-row-title { color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 3px; }
 .cq-hub-practice { margin-top: 20px; }
 
+/* Schnelltest auf den Übersichten: eine Frage zur Zeit, sobald das Skript läuft. */
+.hqt-count { margin: 0 0 10px; font: 600 var(--h-t2)/1.4 var(--h-sans); color: var(--h-muted); scroll-margin-top: 88px; }
+.cq-list[data-mode='test'] > .hqt-item:not([data-current]) { display: none; }
+.hqt-end { margin-bottom: 0; }
+.hqt-next { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+
 /* Fragenseiten am Handy und Tablet: ohne „Auf einen Blick“. Die Karte stand
    ganz unten und nannte die Zahlen ein weiteres Mal. */
 @media (max-width: 1023.98px) {

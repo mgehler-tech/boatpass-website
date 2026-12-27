@@ -110,6 +110,6 @@ Environmental protection on the water isn't optional, it's one of the basic duti
 ## Sources
 
 - [German Inland Waterways Regulations (BinSchStrO), section 29.02](https://www.gesetze-im-internet.de/binschstro_2012/__29_02.html) – general duty of care to avoid polluting the waterway
-- [German Maritime Environmental Conduct Regulation (SeeUmwVerhV), section 9](https://www.gesetze-im-internet.de/seeumwverhv/__9.html) – ban on sewage discharge from recreational boats in the Baltic Sea
+- [German Maritime Environment Regulation (SeeUmwV), section 15](https://www.gesetze-im-internet.de/seeumwv/__15.html) – ban on sewage discharge in the Baltic Sea, including from recreational boats (exceptions in subsection 2)
 - [German Federal Ministry of Transport – Sicherheit auf dem Wasser](https://www.bmv.de/SharedDocs/DE/Publikationen/WS/sicherheit-auf-dem-wasser.html) – official brochure with rules on waste, chemical toilets, boat washing and nature reserves
 - [German Environment Agency (UBA) – antifouling in water sports](https://www.umweltbundesamt.de/themen/chemikalien/biozide/biozidprodukte/antifouling-mittel/antifouling-im-wassersport-tipps-umweltschonenden) – biocides in antifouling coatings and lower-impact alternatives

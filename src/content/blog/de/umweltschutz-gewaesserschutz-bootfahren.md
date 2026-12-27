@@ -110,6 +110,6 @@ Umweltschutz auf dem Wasser ist keine Kür, sondern gehört zu den grundlegenden
 ## Quellen
 
 - [Binnenschifffahrtsstraßen-Ordnung (BinSchStrO), § 29.02](https://www.gesetze-im-internet.de/binschstro_2012/__29_02.html) – allgemeine Sorgfaltspflicht zur Vermeidung von Gewässerverschmutzung
-- [See-Umweltverhaltensverordnung (SeeUmwVerhV), § 9](https://www.gesetze-im-internet.de/seeumwverhv/__9.html) – Einleitverbot für Schiffsabwasser von Sportbooten in der Ostsee
+- [See-Umwelt-Verordnung (SeeUmwV), § 15](https://www.gesetze-im-internet.de/seeumwv/__15.html) – Einleitverbot für Schiffsabwasser auf der Ostsee, auch für Sportboote (Ausnahmen in Absatz 2)
 - [Bundesministerium für Verkehr – Sicherheit auf dem Wasser](https://www.bmv.de/SharedDocs/DE/Publikationen/WS/sicherheit-auf-dem-wasser.html) – amtliche Broschüre mit Regeln zu Abfällen, Chemietoilette, Bootswäsche und Naturschutzgebieten
 - [Umweltbundesamt – Antifouling im Wassersport](https://www.umweltbundesamt.de/themen/chemikalien/biozide/biozidprodukte/antifouling-mittel/antifouling-im-wassersport-tipps-umweltschonenden) – Biozide in Antifouling-Beschichtungen und umweltschonende Alternativen

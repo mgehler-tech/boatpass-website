@@ -410,6 +410,27 @@ export function questionUrl(catalog: CatalogKey, n: number, lang: Lang): string 
   return `${base}#${questionAnchor(n, lang)}`;
 }
 
+/** Feste Mischung der vier Antworten je Frage, damit jeder Build dasselbe HTML liefert. */
+export function fixedOrder(catalog: CatalogKey, n: number): number[] {
+  const order = [0, 1, 2, 3];
+  let seed = n * 7919 + catalog.length * 104729;
+  for (let i = order.length - 1; i > 0; i--) {
+    seed = (seed * 48271) % 2147483647;
+    const j = seed % (i + 1);
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  return order;
+}
+
+/**
+ * Die fünf Fragen zum sofortigen Beantworten auf den Übersichten
+ * (HubQuickTest): zwei Basisfragen, drei spezifische, je ein anderes Thema.
+ */
+export const HUB_QUESTIONS: Record<'binnen' | 'see', [CatalogKey, number][]> = {
+  binnen: [['binnen', 117], ['basis', 14], ['basis', 17], ['binnen', 162], ['binnen', 140]],
+  see: [['see', 125], ['basis', 10], ['see', 97], ['see', 116], ['see', 268]],
+};
+
 // Selbstprüfung beim Build: jede Frage genau einem Thema zugeordnet.
 for (const key of Object.keys(TOPICS) as CatalogKey[]) {
   const seen = new Map<number, string>();
