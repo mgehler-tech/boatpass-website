@@ -1,11 +1,12 @@
 ---
 // Die eine FAQ-Bauart aller Seiten: eine Karte, Trennlinien, Chevron, die erste
 // Antwort offen. Ersetzt vier Varianten (Plus, Chevron, zwei Sorten offener
-// Karten). Antworten als Text (a) oder mit Links (html).
+// Karten). Antworten als Text (a), auf Wunsch mit
+// einem Link am Ende (more), oder als HTML (html).
 import Icon from '../Icon.astro';
 
 interface Props {
-  items: { q: string; a?: string; html?: string }[];
+  items: { q: string; a?: string; html?: string; more?: { href: string; label: string } }[];
   /** Erste Antwort offen (Standard). Auf /faq/ nur im ersten Abschnitt. */
   open?: boolean;
   /** Anker je Frage (#frage-…), damit sich Antworten verlinken lassen. */
@@ -28,7 +29,7 @@ const H = `h${level}` as 'h2' | 'h3';
       </summary>
       {f.html
         ? <div class="pg-faq-a" set:html={f.html} />
-        : <div class="pg-faq-a">{f.a}</div>}
+        : <div class="pg-faq-a">{f.a}{f.more && <Fragment>{' '}<a href={f.more.href}>{f.more.label}</a></Fragment>}</div>}
     </details>
   ))}
 </div>

@@ -79,7 +79,7 @@ Realistic timelines for SBF Inland:
 | Average learner | 30 min | 4–5 weeks |
 | Casual learner | 20 min | 6–8 weeks |
 
-Use the BoatPass app's daily 15 free questions as a warm-up – even on days when you only have 10 minutes.
+Use the BoatPass app's daily 15 free questions as a warm-up – even on days when you only have 10 minutes. What other apps offer at no cost is covered in [free boating licence apps](/en/sbf-app-free/).
 
 ## Tip 5: Book your exam slot early – before you feel ready
 

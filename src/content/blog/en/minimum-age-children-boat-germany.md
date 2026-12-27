@@ -86,7 +86,7 @@ You don't need to have reached the full minimum age before working toward the re
 
 I've covered all the registration requirements in detail, from the medical certificate to parental consent, in the article on [requirements for the recreational boating licence](/en/blog/boating-license-requirements/). Important for families: **minors** need the written **consent of a parent or legal guardian** to register, and generally don't need a separate background check of their own.
 
-Anyone eyeing the [SBF Inland](/en/sbf-inland/) or [SBF Coastal](/en/sbf-coastal/) ahead of time can put the waiting period before reaching the minimum age to good use by studying the theory, for example with the official question catalogue in the BoatPass app.
+Anyone eyeing the [SBF Inland](/en/sbf-inland/) or [SBF Coastal](/en/sbf-coastal/) ahead of time can put the waiting period before reaching the minimum age to good use by studying the theory, for example with the official question catalogue in the BoatPass app. To begin with, a [free boating licence app](/en/sbf-app-free/) is often enough.
 
 ## Club Youth Sailing Certificates: Practising Under Supervision
 

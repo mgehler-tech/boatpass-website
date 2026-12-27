@@ -141,7 +141,7 @@ Book your exam date **before** you finish your study plan. A concrete deadline m
 
 For [SBF Inland](/en/sbf-inland/), **4–5 weeks** at 30 minutes daily is realistic for most candidates without prior knowledge. For SBF Coastal, add one to two weeks for chart work. The key is consistency, not intensity, and you are exam-ready once you repeatedly pass mock exams with a margin.
 
-Start today with 15 questions in the [BoatPass app](/en/app/): official ELWIS question catalogue, error tracking and an exam mode with the real pass marks, so you always see how far along you are.
+Start today with 15 questions in the [BoatPass app](/en/app/): official ELWIS question catalogue, error tracking and an exam mode with the real pass marks, so you always see how far along you are. For alternatives that cost nothing, see [free boating licence apps](/en/sbf-app-free/).
 
 ## Sources
 

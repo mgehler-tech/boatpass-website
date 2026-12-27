@@ -34,6 +34,47 @@ test.describe('SBF-Kosten', () => {
     await expect(page.locator('.pg-table table').first()).toContainText('Medical certificate');
     await expect(page.locator('.cb-key').first()).toContainText('medical certificate');
   });
+  for (const [path, unit] of [['/sbf-kosten/', (v: string) => `${v} €`], ['/en/sbf-costs/', (v: string) => `€${v}`]] as const) {
+    test(`Kostenrechner ${path}: rechnet, nimmt ein Angebot an, passt aufs Handy`, async ({ page }) => {
+      await page.setViewportSize({ width: 360, height: 780 });
+      await page.goto(path);
+      const calc = page.locator('[data-cost-calculator]');
+      // Wortverbinder in den Spannen entfernen, geschützte Leerzeichen angleichen.
+      const total = async () => (await calc.locator('[data-cc="total"]').innerText()).replace(/\u2060/g, '').replace(/\u00a0/g, ' ');
+      expect(await total()).toContain(unit('226–371'));
+      await calc.locator('[value="beide"]').check();
+      expect(await total()).toContain(unit('311–526'));
+      // Kurs für beide Scheine: kein erfundener Preis, nur die übrigen Posten.
+      await calc.locator('[value="course"]').check();
+      expect(await total()).toMatch(/plus (Kurs|course)$/);
+      const quote = calc.locator('#cc-quote');
+      for (const value of ['1.200', '1,200', '1200,00', '1200 €', '1200,-', '1200,']) {
+        await quote.fill(value);
+        expect(await total(), value).toContain(unit('1414–1459'));
+      }
+      // Kurspreis und Praxispreis nicht verwechseln: das Feld leert sich beim Wechsel.
+      await calc.locator('[value="app"]').check();
+      await expect(quote).toHaveValue('');
+      await quote.fill('abc');
+      await expect(quote).toHaveAttribute('aria-invalid', 'true');
+      await expect(calc.locator('[data-cc="error"]')).not.toBeEmpty();
+      // SBF Binnen zusätzlich mit App: keine Praxisprüfung, also kein Angebotsfeld.
+      await calc.locator('[value="ergaenzung"]').check();
+      await calc.locator('[value="app"]').check();
+      await expect(quote).toBeHidden();
+      expect(await total()).toContain(unit('128–173'));
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(360);
+      expect((await calc.locator('.cc-opt').first().boundingBox())!.height).toBeGreaterThanOrEqual(44);
+    });
+  }
+  test('Kostenrechner ohne JavaScript ausgeblendet, die Rechenbeispiele bleiben', async ({ browser }) => {
+    const context = await browser.newContext({ javaScriptEnabled: false });
+    const page = await context.newPage();
+    await page.goto('/sbf-kosten/');
+    await expect(page.locator('[data-cost-calculator]')).toBeHidden();
+    await expect(page.locator('.pg-table table').nth(1)).toContainText('130,78 €');
+    await context.close();
+  });
 });
 
 test.describe('Prüfungsablauf', () => {

@@ -86,7 +86,7 @@ Wer den Sportbootführerschein (SBF) machen möchte, muss dafür nicht erst das 
 
 Alle Voraussetzungen für die Anmeldung, vom ärztlichen Zeugnis bis zur Einverständniserklärung, habe ich ausführlich im Artikel zu den [Voraussetzungen für den Sportbootführerschein](/blog/sportbootfuehrerschein-voraussetzungen/) zusammengefasst. Wichtig für Familien: **Minderjährige** brauchen für die Anmeldung zusätzlich die schriftliche **Einverständniserklärung eines Erziehungsberechtigten**, einen eigenständigen Zuverlässigkeitsnachweis brauchen sie in der Regel nicht.
 
-Wer den [SBF Binnen](/sbf-binnen/) oder [SBF See](/sbf-see/) frühzeitig ins Auge fasst, kann die Wartezeit bis zum Mindestalter gut für die theoretische Vorbereitung nutzen, etwa mit dem offiziellen ELWIS-Fragenkatalog in der BoatPass-App.
+Wer den [SBF Binnen](/sbf-binnen/) oder [SBF See](/sbf-see/) frühzeitig ins Auge fasst, kann die Wartezeit bis zum Mindestalter gut für die theoretische Vorbereitung nutzen, etwa mit dem offiziellen ELWIS-Fragenkatalog in der BoatPass-App. Für den Anfang reicht oft eine [kostenlose Bootsführerschein-App](/sbf-app-kostenlos/).
 
 ## Vereins-Jugendsegelscheine: Üben unter Aufsicht
 

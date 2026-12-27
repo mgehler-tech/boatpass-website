@@ -67,7 +67,7 @@ On top of that: the [72 basic questions](/en/sbf-basic-questions/) are identical
 
 ## Tip 2: Learn theory with an app instead of a boating school
 
-By far the biggest lever. A theory course at a boating school costs between €250 and €400. A [boating licence app](/en/) with the complete official ELWIS question catalogue costs a fraction of that.
+By far the biggest lever. A theory course at a boating school costs between €250 and €400. A [boating licence app](/en/) with the complete official ELWIS question catalogue costs a fraction of that. There are even [free boating licence apps](/en/sbf-app-free/), though only for Android and without explanations for the answers.
 
 | Method | Theory cost |
 |---|---|
@@ -140,7 +140,7 @@ For the [navigation task](/en/sbf-coastal-navigation-tasks/) you need a course p
 
 ## Conclusion
 
-The German boating licence doesn't have to cost €700. If you learn the theory with an app, use the combined exam, and book the practical part separately, you'll get through for €275–400 – and you'll have passed the exact same exam as someone who paid double.
+The German boating licence doesn't have to cost €700. If you learn the theory with an app, use the combined exam, and book the practical part separately, you pay from around €310 for both licences together – and you'll have passed the exact same exam as someone who paid double.
 
 ## Sources
 

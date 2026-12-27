@@ -1,0 +1,157 @@
+---
+// Kostenrechner auf sbf-kosten / en/sbf-costs: Schein, Lernweg und auf Wunsch
+// der Preis aus einem eigenen Angebot. Rechnet mit src/data/licence-costs.ts,
+// denselben Zahlen wie Balken und Rechenbeispiele. Der Startzustand ist fertig
+// gerendert; ohne Skript bleibt der Rechner ausgeblendet, die Beispiele darunter
+// zeigen dieselben Rechnungen als Tabelle.
+import { formatPrice } from '../data/stores';
+import { euroRange, licenceCost } from '../data/licence-costs';
+
+interface Props { lang: 'de' | 'en' }
+const { lang } = Astro.props;
+const de = lang === 'de';
+const plans = [
+  ['binnen', de ? 'SBF Binnen' : 'SBF Inland', ''],
+  ['see', de ? 'SBF See' : 'SBF Coastal', ''],
+  ['beide', de ? 'Beide Scheine' : 'Both licences', de ? 'Kombiprüfung an einem Tag' : 'Combined exam on one day'],
+  ['ergaenzung', de ? 'SBF Binnen zusätzlich' : 'Adding SBF Inland', de ? 'Den SBF See hast du schon' : 'You already hold SBF Coastal'],
+];
+const ways = [
+  ['app', de ? 'App und Praxis einzeln' : 'App plus practice', de ? 'Theorie selbst lernen' : 'Study the theory yourself'],
+  ['online', de ? 'Onlinekurs' : 'Online course', de ? 'Mit Praxisausbildung' : 'Practical training included'],
+  ['course', de ? 'Komplettkurs' : 'Full course', de ? 'Theorie und Praxis vor Ort' : 'Theory and practice on site'],
+];
+const t = de
+  ? {
+      plan: 'Welchen Schein machst du?', way: 'Wie lernst du?',
+      quote: 'Hast du schon ein Angebot?', quoteApp: 'Preis der Praxisstunden in Euro', quoteCourse: 'Kurspreis ohne Prüfungsgebühr in Euro', optional: 'freiwillig', invalid: 'Bitte gib eine Zahl ein, zum Beispiel 450.',
+      total: 'Das kostet dein Schein', about: 'rund', exam: 'Prüfungsgebühr', learnApp: 'App (BoatPass) und Praxis', learnOnly: 'App (BoatPass), Praxisprüfung entfällt', learnCourse: 'Kurs und Praxis', courseOnly: 'Kurs, Praxisprüfung entfällt', papers: 'Ärztliches Zeugnis und Passfoto',
+      open: 'Preis erfragen', plus: 'plus Kurs', note: 'Fest ist nur die Prüfungsgebühr. Die Spannen sind Richtwerte, dein Anbieter nennt dir den genauen Preis.',
+    }
+  : {
+      plan: 'Which licence are you taking?', way: 'How will you study?',
+      quote: 'Do you already have a quote?', quoteApp: 'Price of the practical lessons in euros', quoteCourse: 'Course price without the exam fee in euros', optional: 'optional', invalid: 'Please enter a number, for example 450.',
+      total: 'What your licence costs', about: 'around', exam: 'Exam fee', learnApp: 'App (BoatPass) and practice', learnOnly: 'App (BoatPass), no practical exam', learnCourse: 'Course and practice', courseOnly: 'Course, no practical exam', papers: 'Medical certificate and passport photo',
+      open: 'Ask for a price', plus: 'plus course', note: 'Only the exam fee is fixed. The ranges are guide values; your provider will tell you the exact price.',
+    };
+const start = licenceCost('binnen', 'app');
+---
+
+<form class="cc" data-cost-calculator data-lang={lang} data-t={JSON.stringify(t)} hidden autocomplete="off">
+  <div class="cc-in">
+    <fieldset class="cc-set">
+      <legend class="cc-q">{t.plan}</legend>
+      <div class="cc-opts">
+        {plans.map(([value, name, sub], i) => (
+          <label class="cc-opt"><input type="radio" name="cc-plan" value={value} checked={i === 0} /><span class="cc-name">{name}</span>{sub && <span class="cc-sub">{sub}</span>}</label>
+        ))}
+      </div>
+    </fieldset>
+    <fieldset class="cc-set">
+      <legend class="cc-q">{t.way}</legend>
+      <div class="cc-opts">
+        {ways.map(([value, name, sub], i) => (
+          <label class="cc-opt"><input type="radio" name="cc-way" value={value} checked={i === 0} /><span class="cc-name">{name}</span><span class="cc-sub">{sub}</span></label>
+        ))}
+      </div>
+    </fieldset>
+    <div class="cc-set" data-cc="quote">
+      <label class="cc-q" for="cc-quote">{t.quote} <span class="cc-optional">({t.optional})</span></label>
+      <p class="cc-sub" id="cc-quote-hint" data-cc="hint">{t.quoteApp}</p>
+      <input class="cc-quote" id="cc-quote" name="cc-quote" type="text" inputmode="decimal" maxlength="10" aria-describedby="cc-quote-hint cc-quote-error" />
+      <p class="cc-error" id="cc-quote-error" role="status" data-cc="error"></p>
+    </div>
+  </div>
+
+  <div class="cc-out">
+    <p class="cc-q">{t.total}</p>
+    <p class="cc-total h-num" aria-live="polite" aria-atomic="true" data-cc="total">{t.about} {euroRange(start.total, lang)}</p>
+    <dl class="cc-list">
+      <div><dt>{t.exam}</dt><dd class="h-num" data-cc="exam">{formatPrice(start.exam, lang)}</dd></div>
+      <div><dt data-cc="learn-label">{t.learnApp}</dt><dd class="h-num" data-cc="learn">{euroRange(start.learn!, lang)}</dd></div>
+      <div><dt>{t.papers}</dt><dd class="h-num" data-cc="papers">{euroRange(start.papers, lang)}</dd></div>
+    </dl>
+    <p class="cc-note">{t.note}</p>
+  </div>
+</form>
+<!-- Sofort beim Parsen einblenden, damit nichts nachrutscht. -->
+<script is:inline>document.querySelector('[data-cost-calculator]').hidden = false;</script>
+
+<script>
+  import { formatPrice } from '../data/stores';
+  import { euroRange, licenceCost, type CostPlan, type CostWay } from '../data/licence-costs';
+
+  document.querySelectorAll<HTMLFormElement>('[data-cost-calculator]').forEach((form) => {
+    const lang = form.dataset.lang as 'de' | 'en';
+    const t = JSON.parse(form.dataset.t!) as Record<string, string>;
+    const out = (key: string, text: string) => {
+      const el = form.querySelector(`[data-cc="${key}"]`)!;
+      if (el.textContent !== text) el.textContent = text;
+    };
+    const field = form.querySelector<HTMLInputElement>('#cc-quote')!;
+    let priced = '';
+    const update = () => {
+      // Praxispreis und Kurspreis sind zweierlei: beim Wechsel das Feld leeren.
+      const kind = form.querySelector<HTMLInputElement>('[name="cc-way"]:checked')!.value === 'app' ? 'practice' : 'course';
+      if (priced && priced !== kind) field.value = '';
+      priced = kind;
+      const data = new FormData(form);
+      const plan = data.get('cc-plan') as CostPlan;
+      const way = data.get('cc-way') as CostWay;
+      // Mit SBF See entfällt die Praxisprüfung: dann gibt es keine Praxisstunden einzutragen.
+      const appOnly = plan === 'ergaenzung' && way === 'app';
+      form.querySelector<HTMLElement>('[data-cc="quote"]')!.hidden = appOnly;
+      // „1.200" und „1,200" sind Tausender, „149,50" und „149.50" Cent. Leer oder
+      // keine Zahl: mit der Spanne rechnen, im zweiten Fall mit Hinweis.
+      const raw = String(data.get('cc-quote')).replace(/[€\s]/g, '').replace(/[.,](?=\d{3}(?!\d))/g, '').replace(/[.,][-–]?$/, '').replace(',', '.');
+      const valid = /^\d{1,5}(\.\d{1,2})?$/.test(raw);
+      const quote = !appOnly && valid ? Math.round(Number(raw) * 100) : null;
+      const error = !appOnly && raw !== '' && !valid;
+      field.setAttribute('aria-invalid', String(error));
+      out('error', error ? t.invalid : '');
+      const cost = licenceCost(plan, way, quote);
+      const total = `${t.about} ${euroRange(cost.total, lang)}`;
+      out('exam', formatPrice(cost.exam, lang));
+      out('learn-label', appOnly ? t.learnOnly : way === 'app' ? t.learnApp : plan === 'ergaenzung' ? t.courseOnly : t.learnCourse);
+      out('learn', cost.learn ? euroRange(cost.learn, lang) : t.open);
+      out('papers', euroRange(cost.papers, lang));
+      out('total', cost.learn ? total : `${total} ${t.plus}`);
+      out('hint', way === 'app' ? t.quoteApp : t.quoteCourse);
+    };
+    form.addEventListener('input', update);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    update();
+  });
+</script>
+
+<style>
+  .cc { display: grid; margin-top: 24px; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); overflow: hidden; }
+  .cc[hidden] { display: none; }
+  .cc-in { display: grid; gap: 26px; min-width: 0; padding: 28px; }
+  .cc-set { min-width: 0; margin: 0; padding: 0; border: 0; }
+  .cc-q { display: block; margin: 0; padding: 0; font-size: var(--h-t4); font-weight: 650; line-height: 1.4; color: var(--h-ink); }
+  .cc-optional { font-weight: 400; color: var(--h-muted); }
+  .cc-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 10px; margin-top: 12px; }
+  .cc-opt { position: relative; display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 60px; padding: 10px 14px; border: 1px solid var(--h-line); border-radius: var(--h-r-sm); cursor: pointer; }
+  .cc-opt:hover { border-color: var(--h-muted); }
+  .cc-opt input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+  .cc-opt:has(:checked) { border-color: var(--h-blue); box-shadow: inset 0 0 0 1px var(--h-blue); background: color-mix(in srgb, var(--h-blue) 7%, transparent); }
+  .cc-opt:has(:focus-visible) { outline: 3px solid var(--h-blue); outline-offset: 2px; }
+  .cc-name { font-size: var(--h-t3); font-weight: 600; line-height: 1.35; color: var(--h-ink); }
+  .cc-sub { margin: 0; font-size: var(--h-t2); line-height: 1.45; color: var(--h-muted); }
+  .cc-quote { width: 100%; max-width: 190px; min-height: 48px; margin-top: 10px; padding: 0 14px; border: 1px solid var(--h-muted); border-radius: var(--h-r-sm); background: var(--h-card); font: 500 16px/1.3 var(--h-sans); color: var(--h-ink); }
+  .cc-quote:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; }
+  .cc-error { margin: 8px 0 0; font-size: var(--h-t2); line-height: 1.45; font-weight: 600; color: var(--h-ink); }
+  .cc-error:empty { margin: 0; }
+  .cc-out { min-width: 0; padding: 28px; border-top: 1px solid var(--h-line); background: var(--h-paper-2); }
+  .cc-total { margin: 6px 0 0; font-family: var(--h-display); word-spacing: var(--h-ws); font-stretch: 84%; font-weight: 720; font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.25rem); line-height: 1.15; color: var(--h-ink); }
+  .cc-list { margin: 18px 0 0; font-size: var(--h-t3); line-height: 1.5; }
+  .cc-list div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; padding: 9px 0; border-top: 1px solid var(--h-line); }
+  .cc-list dt { color: var(--h-text); }
+  .cc-list dd { margin: 0 0 0 auto; font-weight: 600; color: var(--h-ink); }
+  .cc-note { margin: 12px 0 0; font-size: var(--h-t2); line-height: 1.55; color: var(--h-muted); }
+  @media (forced-colors: active) { .cc-opt:has(:checked) { border-color: Highlight; box-shadow: inset 0 0 0 2px Highlight; outline: 2px solid Highlight; } }
+  /* Vier Scheine als zwei Paare, nicht drei plus eins. */
+  .cc-set:first-child .cc-opts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 639.98px) { .cc-in, .cc-out { padding: 20px; } .cc-set .cc-opts, .cc-set:first-child .cc-opts { grid-template-columns: 1fr; } }
+</style>

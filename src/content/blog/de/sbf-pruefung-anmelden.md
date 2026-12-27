@@ -116,7 +116,7 @@ Wenn du SBF Binnen und See kombinierst, sparst du, weil sich Teile der Prüfung 
 
 ## Fazit
 
-Die Anmeldung zur SBF-Prüfung läuft über die Verbände DSV oder DMYV – am einfachsten über deine Bootsschule, alternativ als Direktbewerber. Wichtig sind das ärztliche Zeugnis, ein Passbild und der Altersnachweis. Wer früh die Unterlagen zusammenstellt, vermeidet Verzögerungen. Für die Theorie kannst du dich kostenlos in der [Bootsführerschein-App BoatPass](/) mit dem offiziellen ELWIS-Fragenkatalog vorbereiten – inklusive Prüfungssimulation, damit du am Prüfungstag genau weißt, was dich erwartet.
+Die Anmeldung zur SBF-Prüfung läuft über die Verbände DSV oder DMYV – am einfachsten über deine Bootsschule, alternativ als Direktbewerber. Wichtig sind das ärztliche Zeugnis, ein Passbild und der Altersnachweis. Wer früh die Unterlagen zusammenstellt, vermeidet Verzögerungen. Für die Theorie kannst du in der [Bootsführerschein-App BoatPass](/) kostenlos mit 15 Fragen am Tag aus dem offiziellen ELWIS-Fragenkatalog starten; die Prüfungssimulation gehört zum Vollzugang. Was du bei den einzelnen Apps gratis bekommst, steht unter [kostenlose Bootsführerschein-Apps](/sbf-app-kostenlos/).
 
 ## Quellen
 

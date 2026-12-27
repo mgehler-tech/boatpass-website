@@ -6,11 +6,11 @@
 // zu beiden Scheinen nennt die Seite keinen Preis, also auch die Grafik nicht.
 // Umgeschaltet wird mit einer Optionsgruppe und :has(), ohne Skript.
 import { PRICES, formatPrice } from '../data/stores';
+import { COURSE_TOTAL as COURSE, EXAM_FEES } from '../data/licence-costs';
 
 interface Props { lang: 'de' | 'en' }
 const { lang } = Astro.props;
 const de = lang === 'de';
-const COURSE = [50000, 65000];
 const pct = (c: number) => `${((c / COURSE[1]) * 100).toFixed(1)}%`;
 const price = (c: number) => formatPrice(c, lang);
 const range = de ? `rund ${COURSE[0] / 100}–${COURSE[1] / 100} €` : `around €${COURSE[0] / 100}–${COURSE[1] / 100}`;
@@ -28,9 +28,9 @@ const t = de
       open: 'depends on the provider', openRest: 'Course for both licences: ask the provider for a price',
     };
 const plans = [
-  { key: 'binnen', tab: de ? 'Binnen' : 'Inland', fee: 13078, app: PRICES.sbfBinnen.android!, product: 'BoatPass', known: true },
-  { key: 'see', tab: de ? 'See' : 'Coastal', fee: 14838, app: PRICES.sbfSee.android!, product: 'BoatPass', known: true },
-  { key: 'beide', tab: de ? 'Beide' : 'Both', fee: 17861, app: PRICES.bundleSbf.android!, product: de ? 'BoatPass-Paket' : 'BoatPass bundle', known: false },
+  { key: 'binnen', tab: de ? 'Binnen' : 'Inland', fee: EXAM_FEES.binnen, app: PRICES.sbfBinnen.android!, product: 'BoatPass', known: true },
+  { key: 'see', tab: de ? 'See' : 'Coastal', fee: EXAM_FEES.see, app: PRICES.sbfSee.android!, product: 'BoatPass', known: true },
+  { key: 'beide', tab: de ? 'Beide' : 'Both', fee: EXAM_FEES.beide, app: PRICES.bundleSbf.android!, product: de ? 'BoatPass-Paket' : 'BoatPass bundle', known: false },
 ];
 ---
 

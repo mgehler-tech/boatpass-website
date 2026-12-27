@@ -76,7 +76,7 @@ Der Charterschein ist ideal für den **einmaligen Bootsurlaub** auf der Seenplat
 
 ## Fazit
 
-Mit dem Charterschein kannst du ohne Sportbootführerschein einen Bootsurlaub auf der Mecklenburgischen Seenplatte machen – das Boot darf maximal 15 m lang und 12 km/h schnell sein, es gibt eine kurze Einweisung und klare Auflagen wie Nachtfahrverbot und Windgrenze. Für eigene Boote, das Meer oder das Ausland brauchst du dagegen den richtigen SBF. Wenn du den Schein machen willst, kannst du in der BoatPass-App kostenlos mit dem offiziellen ELWIS-Fragenkatalog für die Theorieprüfung starten.
+Mit dem Charterschein kannst du ohne Sportbootführerschein einen Bootsurlaub auf der Mecklenburgischen Seenplatte machen – das Boot darf maximal 15 m lang und 12 km/h schnell sein, es gibt eine kurze Einweisung und klare Auflagen wie Nachtfahrverbot und Windgrenze. Für eigene Boote, das Meer oder das Ausland brauchst du dagegen den richtigen SBF. Wenn du den Schein machen willst, kannst du in der BoatPass-App kostenlos mit dem offiziellen ELWIS-Fragenkatalog für die Theorieprüfung starten. Einen Vergleich der Gratis-Angebote findest du unter [Bootsführerschein-App kostenlos](/sbf-app-kostenlos/).
 
 ## Quellen
 

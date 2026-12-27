@@ -114,7 +114,7 @@ If you combine SBF Binnen and See, you save, because parts of the exam and fees 
 
 ## Conclusion
 
-Registration for the SBF exam goes through the DSV or DMYV associations – most easily through your boating school, or alternatively as a direct applicant. The key items are the medical certificate, a passport photo and proof of age. Gathering the documents early avoids delays. For the theory you can prepare for free in the [BoatPass boating licence app](/en/) with the official ELWIS question catalogue – including an exam simulation, so on exam day you know exactly what to expect.
+Registration for the SBF exam goes through the DSV or DMYV associations – most easily through your boating school, or alternatively as a direct applicant. The key items are the medical certificate, a passport photo and proof of age. Gathering the documents early avoids delays. For the theory you can start for free in the [BoatPass boating licence app](/en/) with 15 questions a day from the official ELWIS question catalogue; the exam simulation is part of full access. What each app gives you at no cost is covered in [free boating licence apps](/en/sbf-app-free/).
 
 ## Sources
 

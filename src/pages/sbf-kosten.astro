@@ -1,13 +1,15 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CostBars from '../components/CostBars.astro';
+import CostCalculator from '../components/CostCalculator.astro';
 import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageHead from '../components/page/PageHead.astro';
 import PageLayout from '../components/page/PageLayout.astro';
 import PageTable from '../components/page/PageTable.astro';
 import Icon from '../components/Icon.astro';
 import type { IconName } from '../icons';
-import { priceText } from '../data/stores';
+import { formatPrice, priceText } from '../data/stores';
+import { euroRange, licenceCost, type CostPlan, type CostWay } from '../data/licence-costs';
 import PageFaq from '../components/page/PageFaq.astro';
 
 const breadcrumbSchema = {
@@ -15,26 +17,44 @@ const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://boatpass.de/" },
-    { "@type": "ListItem", "position": 2, "name": "SBF Kosten", "item": "https://boatpass.de/sbf-kosten/" },
+    { "@type": "ListItem", "position": 2, "name": "Bootsführerschein-Kosten", "item": "https://boatpass.de/sbf-kosten/" },
   ],
 };
 
+// Rechenbeispiele aus denselben Zahlen wie der Kostenrechner.
+const EXAMPLES: [string, CostPlan, CostWay][] = [
+  ['SBF Binnen, Theorie mit App, Praxis einzeln', 'binnen', 'app'],
+  ['SBF See, Theorie mit App, Praxis einzeln', 'see', 'app'],
+  ['Beide Scheine als Kombiprüfung, Theorie mit App', 'beide', 'app'],
+  ['SBF Binnen zusätzlich zum SBF See, Theorie mit App', 'ergaenzung', 'app'],
+  ['SBF Binnen, Onlinekurs mit Praxis', 'binnen', 'online'],
+  ['SBF See, Komplettkurs vor Ort', 'see', 'course'],
+];
+const examples = EXAMPLES.map(([label, plan, way]) => {
+  const c = licenceCost(plan, way);
+  return { label, cells: [formatPrice(c.exam, 'de'), euroRange(c.learn!, 'de'), euroRange(c.total, 'de')] };
+});
+
 const faqs = [
   {
-    q: 'Was kostet der Sportbootführerschein insgesamt?',
-    a: 'Mit komplettem Kurs (Theorie + Praxis) solltest du 2026 je nach Anbieter und Region mit rund 500–650 € pro Schein insgesamt rechnen, Prüfung inklusive. Online-Kurse inklusive Praxisausbildung gibt es ab etwa 340–400 €. Wer die Theorie selbstständig mit einer App lernt und nur die praktische Übung extern bucht, spart die teure Kursgebühr und kommt deutlich günstiger weg. Das ärztliche Zeugnis (ca. 30–65 €) brauchst du auf jedem Weg.',
+    q: 'Was kostet der Bootsführerschein insgesamt?',
+    a: 'Mit komplettem Kurs (Theorie + Praxis) solltest du 2026 je nach Anbieter und Region mit rund 500–650 € pro Schein für Kurs und Prüfung rechnen, dazu 35–80 € für ärztliches Zeugnis und Passfoto. Online-Kurse mit Praxisausbildung gibt es ab etwa 340–400 €, ohne Prüfungsgebühr. Wer die Theorie selbstständig mit einer App lernt und nur die praktische Übung extern bucht, spart die teure Kursgebühr und kommt deutlich günstiger weg.',
   },
   {
     q: 'Wie hoch sind die reinen Prüfungsgebühren?',
     a: 'Die amtlichen Prüfungsgebühren (Theorie + Praxis) liegen 2026 bei 130,78 € für den SBF Binnen und 148,38 € für den SBF See. Die kombinierte Prüfung SBF Binnen + See kostet zusammen nur 178,61 € – deutlich weniger als beide Einzelprüfungen (279,16 €). Wer den SBF See schon hat, zahlt für Binnen 83,43 €, zusammen also 231,81 €.',
   },
   {
-    q: 'Kann ich beim SBF Geld sparen?',
+    q: 'Kann ich beim Bootsführerschein Geld sparen?',
     a: 'Ja. Der größte Kostenblock ist der Vorbereitungskurs. Da der offizielle ELWIS-Fragenkatalog frei verfügbar ist, kannst du die Theorie ohne teuren Kurs lernen – z. B. mit der BoatPass-App für einmalig 9,99 € pro Katalog (oder ' + priceText('bundleSbf', 'de') + ' für beide). Für die Praxis reicht oft ein Übungstag auf dem Wasser.',
   },
   {
-    q: 'Ist die kombinierte Prüfung Binnen + See günstiger?',
-    a: 'Ja. Wer SBF Binnen und SBF See zusammen ablegt, zahlt für die kombinierte Prüfung weniger als für beide Einzelprüfungen. Auch beim Lernmaterial sparst du mit dem Paket „Binnen + See“.',
+    q: 'Was kostet der Bootsführerschein für Binnen und See zusammen?',
+    a: 'Die Kombiprüfung für beide Scheine kostet 178,61 €, wenn du alles an einem Tag ablegst. Mit App, einzeln gebuchter Praxis, ärztlichem Zeugnis und Passfoto kommst du auf rund ' + examples[2].cells[2] + '. Einen Kurs für beide Scheine bieten Bootsschulen zu unterschiedlichen Preisen an, frag dort nach einem Angebot.',
+  },
+  {
+    q: 'Was kostet die Wiederholungsprüfung?',
+    a: 'Du zahlst nur den Teil, den du wiederholst: beim SBF Binnen 37,29 € für die Theorie oder 40,29 € für die Praxis, beim SBF See 47,56 € oder 47,62 €. Am selben Tag darfst du nicht wiederholen, und alle Teile müssen innerhalb eines Jahres bestanden sein.',
   },
 ];
 
@@ -50,8 +70,8 @@ const faqSchema = {
 ---
 
 <BaseLayout
-  title="Was kostet der Sportbootführerschein 2026?"
-  description="Was kostet der Sportbootführerschein 2026? Alle Prüfungsgebühren, Kurs- & Praxiskosten für SBF Binnen, SBF See und Kombi im Überblick – plus Spartipps."
+  title="Bootsführerschein Kosten 2026: Gebühren & Rechner"
+  description="Was kostet der Bootsführerschein 2026? Prüfungsgebühren für SBF Binnen, See und Kombi, dazu Kurs, Praxis und Wiederholung – mit Kostenrechner und Beispielen."
   lang="de"
   altUrl="https://boatpass.de/en/sbf-costs/"
 >
@@ -62,21 +82,30 @@ const faqSchema = {
   <!-- Seitenkopf und Lesespalte (Spec Runde 2, 5.3) -->
   <PageHead
     lang="de"
-    eyebrow="SBF Kosten"
-    lede="Prüfungsgebühren, Kurs, Praxis und Lernmaterial – hier siehst du alle Kostenpunkte für SBF Binnen, SBF See und die Kombination im Überblick. Plus: wie du clever sparst."
+    eyebrow="Bootsführerschein-Kosten"
+    lede="Die Prüfung für den Bootsführerschein kostet 130,78 € (SBF Binnen) oder 148,38 € (SBF See), beide zusammen 178,61 €. Dazu kommen Praxis, ärztliches Zeugnis und auf Wunsch ein Kurs. Der Kostenrechner zeigt dir deine Summe."
     cta
   >
-    Was kostet der<br />Sportbootführerschein?
+    Was kostet der<br />Bootsführerschein 2026?
   </PageHead>
 
   <PageLayout>
     <!-- Überblick -->
     <section class="pg-section">
-      <h2 class="pg-h2">SBF Kosten im Überblick</h2>
+      <h2 class="pg-h2">Bootsführerschein-Kosten im Überblick</h2>
       <p class="pg-p">
         Fest ist nur die amtliche Prüfungsgebühr. Den größten Unterschied macht, ob du die Theorie selbst lernst oder einen Kurs buchst.
       </p>
       <CostBars lang="de" />
+    </section>
+
+    <!-- Kostenrechner -->
+    <section class="pg-section" id="kostenrechner">
+      <h2 class="pg-h2">Kostenrechner: Was zahlst du für deinen Schein?</h2>
+      <p class="pg-p">
+        Wähl deinen Schein und deinen Lernweg. Hast du schon ein Angebot einer Bootsschule, trag den Preis ein, dann rechnet der Kostenrechner damit statt mit der üblichen Spanne.
+      </p>
+      <CostCalculator lang="de" />
     </section>
 
     <!-- Kostentabelle -->
@@ -89,27 +118,39 @@ const faqSchema = {
           { label: 'Prüfungsgebühr See (Theorie + Praxis)', cells: ['148,38 €', 'Ja'] },
           { label: 'Kombi-Prüfung Binnen + See', cells: ['178,61 € (statt 279,16 €)', 'Ja'] },
           { label: 'Ärztliches Zeugnis (Seh- und Hörtest)', cells: ['ca. 30–65 €', 'Ja'] },
-          { label: 'Vorbereitungskurs (online/Fahrschule)', cells: ['ab ca. 340–400 €, ohne Prüfung', 'Optional'] },
+          { label: 'Vorbereitungskurs (online/Bootsschule)', cells: ['ab ca. 340–400 €, ohne Prüfung', 'Optional'] },
           { label: 'Lern-App / Fragenkatalog (BoatPass)', cells: [`9,99 € pro Katalog · ${priceText('bundleSbf', 'de')} Paket`, 'Optional'] },
-          { label: 'Praktische Übungsstunden', cells: ['variabel (je nach Anbieter)', 'Empfohlen'] },
-          { label: 'Nebenkosten (Passbild, Anmeldung)', cells: ['gering', 'Ja'] },
+          { label: 'Praktische Übungsstunden', cells: ['ca. 50–200 €, je nach Anbieter', 'Empfohlen'] },
+          { label: 'Passfoto (35 × 45 mm)', cells: ['ca. 5–15 €', 'Ja'] },
         ]}
       />
       <p class="pg-note pg-note--sm pg-note--after">
-        Die Prüfungsgebühren sind seit 2022 bundesweit einheitlich und bei allen Prüfungsausschüssen von DSV und DMYV gleich (Stand Oktober 2026, Quelle: <a href="https://www.pa-muenchen.de/gebuehren/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Gebührentabelle des Prüfungsausschusses München</a>). Wer den SBF See schon hat, zahlt für Binnen nur 83,43 € (zusammen 231,81 €). Die Kombi-Gebühr von 178,61 € gilt für eine gemeinsame Prüfung; an getrennten Tagen nennt der <a href="https://www.pa-bremen.de/scheine/see/sportbootfuehrerschein-see.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Prüfungsausschuss Bremen/Hamburg</a> 185,67 €. Rechtsgrundlage ist die <a href="https://www.gesetze-im-internet.de/spfv/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Sportbootführerscheinverordnung</a>. Kurs- und Praxiskosten variieren je nach Anbieter und Region.
+        Die Prüfungsgebühren sind seit 2022 bundesweit einheitlich und bei allen Prüfungsausschüssen von DSV und DMYV gleich (Quelle: <a href="https://www.pa-bremen.de/scheine/see/sportbootfuehrerschein-see.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Prüfungsausschuss Bremen/Hamburg</a>). Die Beträge stehen in der <a href="https://www.pa-muenchen.de/gebuehren/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Gebührentabelle des Prüfungsausschusses München</a> (Stand Dezember 2026). Wer den SBF See schon hat, zahlt für Binnen nur 83,43 € (zusammen 231,81 €). Die Kombi-Gebühr von 178,61 € gilt für eine gemeinsame Prüfung; an getrennten Tagen nennt der Prüfungsausschuss Bremen/Hamburg 185,67 €. Rechtsgrundlage ist die <a href="https://www.gesetze-im-internet.de/spfv/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Sportbootführerscheinverordnung</a>. Kurs- und Praxiskosten variieren je nach Anbieter und Region.
       </p>
       <p class="pg-p">
         Wenn du ohnehin beide Reviere befahren möchtest, ist die <strong>kombinierte Prüfung</strong> klar am wirtschaftlichsten: Du sparst sowohl bei der Prüfungsgebühr als auch beim Lernmaterial (Paket „Binnen + See“ statt zwei Einzelkäufe).
       </p>
     </section>
 
+    <!-- Rechenbeispiele -->
+    <section class="pg-section">
+      <h2 class="pg-h2">Rechenbeispiele: sechs Wege im Vergleich</h2>
+      <PageTable
+        cols={['Weg zum Schein', 'Prüfung', 'Lernen und Praxis', 'Summe']}
+        rows={examples}
+      />
+      <p class="pg-note pg-note--sm pg-note--after">
+        In jeder Summe stecken auch ärztliches Zeugnis und Passfoto mit zusammen 35 bis 80 €. Beträge gerundet, Preise für Praxis, Kurse, Zeugnis und Passfoto sind Richtwerte. Hast du den SBF See schon, entfällt für den SBF Binnen die Praxisprüfung. Ist dein SBF See bei der Antragstellung höchstens ein Jahr alt, ersetzt seine Kopie das ärztliche Zeugnis (<a href="https://www.gesetze-im-internet.de/spfv/__7.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">§ 7 SpFV</a>).
+      </p>
+    </section>
+
     <!-- So sparst du -->
     <section class="pg-section">
-      <h2 class="pg-h2">So sparst du beim Sportbootführerschein</h2>
+      <h2 class="pg-h2">So sparst du beim Bootsführerschein</h2>
       <div class="pg-rows">
         {[
           { icon: 'phoneDevice', title: 'Theorie selbst lernen', desc: 'Der größte Kostenblock ist der Vorbereitungskurs. Mit dem offiziellen ELWIS-Katalog in der App lernst du die Theorie eigenständig – für einmalig 9,99 € statt mehreren Hundert Euro Kursgebühr.' },
-          { icon: 'target', title: 'Gezielt statt breit üben', desc: 'Mit Prüfungssimulation und Fehlertraining gehst du beim ersten Versuch durch – eine Wiederholungsprüfung kostet erneut Gebühren.' },
+          { icon: 'target', title: 'Gezielt statt breit üben', desc: 'Mit Prüfungssimulation und Fehlertraining steigen deine Chancen, beim ersten Versuch zu bestehen – eine Wiederholungsprüfung kostet erneut Gebühren.' },
           { icon: 'users', title: 'Kombi-Prüfung nutzen', desc: 'Brauchst du Binnen und See, spart die kombinierte Prüfung gegenüber zwei getrennten Anläufen.' },
         ].map(f => (
           <div class="pg-row">
@@ -125,9 +166,42 @@ const faqSchema = {
       </div>
     </section>
 
+    <!-- Wiederholung und Nebenkosten -->
+    <section class="pg-section">
+      <h2 class="pg-h2">Durchgefallen: Was kostet die Wiederholungsprüfung?</h2>
+      <p class="pg-p">
+        Du wiederholst nur den Teil, den du nicht bestanden hast, und zahlst auch nur diesen. Am selben Tag geht das nicht, und alle Teile müssen innerhalb eines Jahres ab der ersten Teilprüfung bestanden sein (<a href="https://www.gesetze-im-internet.de/spfv/__8.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">§ 8 SpFV</a>). Danach <a href="https://www.pa-muenchen.de/faq/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">verfallen auch die bestandenen Teile</a>.
+      </p>
+      <PageTable
+        cols={['Prüfungsteil', 'SBF Binnen', 'SBF See']}
+        rows={[
+          { label: 'Theorie', cells: ['37,29 €', '47,56 €'] },
+          { label: 'Praxis', cells: ['40,29 €', '47,62 €'] },
+        ]}
+      />
+      <p class="pg-note pg-note--sm pg-note--after">
+        Teilgebühren laut <a href="https://www.pa-muenchen.de/gebuehren/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Prüfungsausschuss München/Nürnberg</a>. Hast du den SBF See schon, kostet die Theorie Binnen 30,23 €. Frag bei der Anmeldung nach, ob dein Prüfungsausschuss weitere Auslagen berechnet. Wechselst du für die Wiederholung den Prüfungsausschuss, wird die Zulassungsgebühr erneut fällig. Was nach einem Fehlversuch zu tun ist, liest du unter <a href="/blog/sbf-binnen-pruefung-nicht-bestanden/" class="pg-inline-link">SBF-Binnen-Prüfung nicht bestanden</a>.
+      </p>
+    </section>
+
+    <section class="pg-section">
+      <h2 class="pg-h2">Welche Kosten viele übersehen</h2>
+      <PageTable
+        cols={['Posten', 'Kosten', 'Wann er anfällt']}
+        rows={[
+          { label: 'Prüfungstermin verpasst', cells: ['25 €', 'Wenn du nicht erscheinst oder dich erst nach Ablauf der Anmeldefrist abmeldest'] },
+          { label: 'Vorläufiger Führerschein', cells: ['24,90 €', 'Freiwillig, wenn du nicht auf die Karte warten willst'] },
+          { label: 'Führungszeugnis', cells: ['13 €', 'Nur wenn du keinen Kfz-Führerschein vorlegst und der Prüfungsausschuss es verlangt'] },
+        ]}
+      />
+      <p class="pg-note pg-note--sm pg-note--after">
+        Quellen: <a href="https://www.pa-muenchen.de/faq/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Prüfungsausschuss München/Nürnberg</a> (verpasster Termin), <a href="https://www.pa-bremen.de/scheine/see/sportbootfuehrerschein-see.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Prüfungsausschuss Bremen/Hamburg</a> (vorläufiger Führerschein) und <a href="https://www.gesetze-im-internet.de/jvkostg/anlage.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Justizverwaltungskostengesetz</a> (Führungszeugnis), Stand Dezember 2026.
+      </p>
+    </section>
+
     <!-- FAQ -->
     <section class="pg-section">
-      <h2 class="pg-h2">Häufige Fragen zu den SBF-Kosten</h2>
+      <h2 class="pg-h2">Häufige Fragen zu den Bootsführerschein-Kosten</h2>
       <PageFaq items={faqs} />
     </section>
 
@@ -138,6 +212,7 @@ const faqSchema = {
         <li><a href="/sbf-binnen/">SBF Binnen lernen mit BoatPass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-see/">SBF See lernen mit BoatPass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/sbf-pruefung-ablauf/">SBF Prüfung: Ablauf von Theorie & Praxis<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/blog/sbf-binnen-vs-see/">Bootsführerschein Binnen und See: Unterschied und Kombiprüfung<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/bootsfuehrerschein-kosten-sparen/">Bootsführerschein-Kosten sparen: die 5 besten Spartipps<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/sbf-app-vs-bootsschule/">SBF-App vs. Bootsschule – lohnt sich ein Theoriekurs?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/blog/sbf-eigenes-boot-oder-charterboot/">SBF mit eigenem Boot oder Charterboot – was passt zu wem?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>

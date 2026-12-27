@@ -1,13 +1,15 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CostBars from '../../components/CostBars.astro';
+import CostCalculator from '../../components/CostCalculator.astro';
 import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
 import PageTable from '../../components/page/PageTable.astro';
 import Icon from '../../components/Icon.astro';
 import type { IconName } from '../../icons';
-import { priceText } from '../../data/stores';
+import { formatPrice, priceText } from '../../data/stores';
+import { euroRange, licenceCost, type CostPlan, type CostWay } from '../../data/licence-costs';
 import PageFaq from '../../components/page/PageFaq.astro';
 
 const breadcrumbSchema = {
@@ -15,26 +17,44 @@ const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://boatpass.de/en/" },
-    { "@type": "ListItem", "position": 2, "name": "SBF Costs", "item": "https://boatpass.de/en/sbf-costs/" },
+    { "@type": "ListItem", "position": 2, "name": "Boating licence costs", "item": "https://boatpass.de/en/sbf-costs/" },
   ],
 };
+
+// Rechenbeispiele aus denselben Zahlen wie der Kostenrechner.
+const EXAMPLES: [string, CostPlan, CostWay][] = [
+  ['SBF Inland, theory with an app, practice booked separately', 'binnen', 'app'],
+  ['SBF Coastal, theory with an app, practice booked separately', 'see', 'app'],
+  ['Both licences as a combined exam, theory with an app', 'beide', 'app'],
+  ['Adding SBF Inland to an SBF Coastal, theory with an app', 'ergaenzung', 'app'],
+  ['SBF Inland, online course with practice', 'binnen', 'online'],
+  ['SBF Coastal, full course on site', 'see', 'course'],
+];
+const examples = EXAMPLES.map(([label, plan, way]) => {
+  const c = licenceCost(plan, way);
+  return { label, cells: [formatPrice(c.exam, 'en'), euroRange(c.learn!, 'en'), euroRange(c.total, 'en')] };
+});
 
 const faqs = [
   {
     q: 'What does the German boating licence cost in total?',
-    a: 'With a complete course (theory + practice) you should budget around €500–650 per licence in total in 2026, exam included, depending on provider and region. Online courses including practical training start at about €340–400. Anyone who learns the theory independently with an app and only books the practical lessons externally saves the expensive course fee and gets through much cheaper. You need the medical certificate (approx. €30–65) whichever way you go.',
+    a: 'With a complete course (theory + practice) you should budget around €500–650 per licence for course and exam in 2026, depending on provider and region, plus €35–80 for the medical certificate and passport photo. Online courses with practical training start at about €340–400, without the exam fee. Anyone who learns the theory independently with an app and only books the practical lessons externally saves the expensive course fee and gets through much cheaper.',
   },
   {
     q: 'How high are the pure exam fees?',
     a: 'The official exam fees (theory + practice) in 2026 are €130.78 for the SBF Inland and €148.38 for the SBF Coastal. The combined exam SBF Inland + Coastal together costs only €178.61 – significantly less than both individual exams (€279.16). If you already hold the SBF Coastal, Inland costs €83.43, so €231.81 in total.',
   },
   {
-    q: 'Can I save money on the SBF?',
+    q: 'Can I save money on the boating licence?',
     a: 'Yes. The biggest cost block is the preparation course. Since the official ELWIS question catalogue is freely available, you can learn the theory without an expensive course – e.g. with the BoatPass app for a one-time €9.99 per catalogue (or ' + priceText('bundleSbf', 'en') + ' for both). For the practical part, a single day of practice on the water is often enough.',
   },
   {
-    q: 'Is the combined Inland + Coastal exam cheaper?',
-    a: 'Yes. Anyone who takes the SBF Inland and SBF Coastal together pays less for the combined exam than for both individual exams. You also save on study material with the “Inland + Coastal” bundle.',
+    q: 'What do the SBF Inland and SBF Coastal cost together?',
+    a: 'The combined exam for both licences costs €178.61 if you take everything on one day. With an app, practice booked separately, the medical certificate and a passport photo, the total is around ' + examples[2].cells[2] + '. Boating schools charge different prices for a course covering both licences, so ask them for a quote.',
+  },
+  {
+    q: 'What does a resit cost?',
+    a: 'You only pay for the part you retake: €37.29 for the theory or €40.29 for the practical exam for the SBF Inland, €47.56 or €47.62 for the SBF Coastal. You cannot retake it on the same day, and all parts must be passed within one year.',
   },
 ];
 
@@ -50,8 +70,8 @@ const faqSchema = {
 ---
 
 <BaseLayout
-  title="German Boating Licence Costs 2026 – Full Guide"
-  description="What does the boating licence cost in 2026? Exam fees, course & practice costs for SBF Inland, SBF Coastal and the combo licence – plus top saving tips."
+  title="German Boating Licence Cost 2026: Fee Calculator"
+  description="What does the German boating licence cost in 2026? Exam fees for SBF Inland, Coastal and both, plus course, practice and resits – with a cost calculator."
   lang="en"
   altUrl="https://boatpass.de/sbf-kosten/"
 >
@@ -62,21 +82,30 @@ const faqSchema = {
   <!-- Seitenkopf und Lesespalte (Spec Runde 2, 5.3) -->
   <PageHead
     lang="en"
-    eyebrow="SBF Costs"
-    lede="Exam fees, course, practice and study material – here you see all the cost items for SBF Inland, SBF Coastal and the combination at a glance. Plus: how to save smartly."
+    eyebrow="Boating licence costs"
+    lede="The exam for the German boating licence costs €130.78 (SBF Inland) or €148.38 (SBF Coastal), or €178.61 for both together. You also pay for practice, a medical certificate and, if you want one, a course. The cost calculator shows your total."
     cta
   >
-    What does the<br />boating licence cost?
+    What does the German<br />boating licence cost in 2026?
   </PageHead>
 
   <PageLayout>
     <!-- Overview -->
     <section class="pg-section">
-      <h2 class="pg-h2">SBF costs at a glance</h2>
+      <h2 class="pg-h2">Boating licence costs at a glance</h2>
       <p class="pg-p">
         Only the official exam fee is fixed. The biggest difference is whether you learn the theory yourself or book a course.
       </p>
       <CostBars lang="en" />
+    </section>
+
+    <!-- Cost calculator -->
+    <section class="pg-section" id="cost-calculator">
+      <h2 class="pg-h2">Cost calculator: what will your licence cost?</h2>
+      <p class="pg-p">
+        Choose your licence and how you want to study. If you already have a quote from a boating school, enter the price and the calculator uses it instead of the usual range.
+      </p>
+      <CostCalculator lang="en" />
     </section>
 
     <!-- Cost table -->
@@ -89,17 +118,29 @@ const faqSchema = {
           { label: 'Exam fee Coastal (theory + practice)', cells: ['€148.38', 'Yes'] },
           { label: 'Combined exam Inland + Coastal', cells: ['€178.61 (instead of €279.16)', 'Yes'] },
           { label: 'Medical certificate (eyesight and hearing test)', cells: ['approx. €30–65', 'Yes'] },
-          { label: 'Preparation course (online/driving school)', cells: ['from approx. €340–400, without the exam', 'Optional'] },
+          { label: 'Preparation course (online/boating school)', cells: ['from approx. €340–400, without the exam', 'Optional'] },
           { label: 'Learning app / question catalogue (BoatPass)', cells: [`€9.99 per catalogue · ${priceText('bundleSbf', 'en')} package`, 'Optional'] },
-          { label: 'Practical lessons', cells: ['variable (depending on provider)', 'Recommended'] },
-          { label: 'Incidentals (passport photo, registration)', cells: ['low', 'Yes'] },
+          { label: 'Practical lessons', cells: ['approx. €50–200, depending on the provider', 'Recommended'] },
+          { label: 'Passport photo (35 × 45 mm)', cells: ['approx. €5–15', 'Yes'] },
         ]}
       />
       <p class="pg-note pg-note--sm pg-note--after">
-        Since 2022 the exam fees have been uniform nationwide and are the same at every DSV and DMYV examination board (as of October 2026, source: <a href="https://www.pa-muenchen.de/gebuehren/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">fee table of the Munich examination board</a>). If you already hold SBF Coastal, you pay only €83.43 for Inland (€231.81 in total). The combined fee of €178.61 applies to a joint exam; for separate days the <a href="https://www.pa-bremen.de/scheine/see/sportbootfuehrerschein-see.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Bremen/Hamburg examination board</a> lists €185.67. The legal basis is the <a href="https://www.gesetze-im-internet.de/spfv/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Sportbootführerscheinverordnung</a> (recreational boat licence regulation). Course and practice costs vary by provider and region.
+        Since 2022 the exam fees have been uniform nationwide and are the same at every DSV and DMYV examination board (source: <a href="https://www.pa-bremen.de/scheine/see/sportbootfuehrerschein-see.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Bremen/Hamburg examination board</a>). The amounts are listed in the <a href="https://www.pa-muenchen.de/gebuehren/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">fee table of the Munich examination board</a> (as of December 2026). If you already hold SBF Coastal, you pay only €83.43 for Inland (€231.81 in total). The combined fee of €178.61 applies to a joint exam; for separate days the Bremen/Hamburg examination board lists €185.67. The legal basis is the <a href="https://www.gesetze-im-internet.de/spfv/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Sportbootführerscheinverordnung</a> (recreational boat licence regulation). Course and practice costs vary by provider and region.
       </p>
       <p class="pg-p">
         If you want to navigate both areas anyway, the <strong>combined exam</strong> is clearly the most economical: you save both on the exam fee and on the study material (“Inland + Coastal” bundle instead of two separate purchases).
+      </p>
+    </section>
+
+    <!-- Rechenbeispiele -->
+    <section class="pg-section">
+      <h2 class="pg-h2">Worked examples: six routes compared</h2>
+      <PageTable
+        cols={['Route to the licence', 'Exam', 'Study and practice', 'Total']}
+        rows={examples}
+      />
+      <p class="pg-note pg-note--sm pg-note--after">
+        Every total also includes the medical certificate and passport photo, €35 to €80 together. Amounts are rounded; prices for practice, courses, the medical certificate and the passport photo are guide values. If you already hold the SBF Coastal, there is no practical exam for the SBF Inland. If your SBF Coastal is no more than one year old when you apply, a copy of it replaces the medical certificate (<a href="https://www.gesetze-im-internet.de/spfv/__7.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">section 7 SpFV</a>, in German).
       </p>
     </section>
 
@@ -109,7 +150,7 @@ const faqSchema = {
       <div class="pg-rows">
         {[
           { icon: 'phoneDevice', title: 'Learn the theory yourself', desc: 'The biggest cost block is the preparation course. With the official ELWIS catalogue in the app you learn the theory independently – for a one-time €9.99 instead of several hundred euros in course fees.' },
-          { icon: 'target', title: 'Practice targeted, not broad', desc: 'With exam simulation and mistake training you pass on the first attempt – a retake means paying fees all over again.' },
+          { icon: 'target', title: 'Practise what you get wrong', desc: 'Exam simulation and mistake training improve your chances of passing on the first attempt – a retake means paying fees all over again.' },
           { icon: 'users', title: 'Use the combined exam', desc: 'If you need Inland and Coastal, the combined exam saves money compared to two separate attempts.' },
         ].map(f => (
           <div class="pg-row">
@@ -125,9 +166,42 @@ const faqSchema = {
       </div>
     </section>
 
+    <!-- Resit and extras -->
+    <section class="pg-section">
+      <h2 class="pg-h2">Failed: what does a resit cost?</h2>
+      <p class="pg-p">
+        You only retake the part you did not pass, and you only pay for that part. You cannot retake it on the same day, and all parts must be passed within one year of your first exam part (<a href="https://www.gesetze-im-internet.de/spfv/__8.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">section 8 SpFV</a>, in German). After that, <a href="https://www.pa-muenchen.de/faq/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">the parts you have already passed lapse too</a>.
+      </p>
+      <PageTable
+        cols={['Exam part', 'SBF Inland', 'SBF Coastal']}
+        rows={[
+          { label: 'Theory', cells: ['€37.29', '€47.56'] },
+          { label: 'Practice', cells: ['€40.29', '€47.62'] },
+        ]}
+      />
+      <p class="pg-note pg-note--sm pg-note--after">
+        Fees per part according to the <a href="https://www.pa-muenchen.de/gebuehren/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Munich/Nuremberg examination board</a>. If you already hold the SBF Coastal, the Inland theory costs €30.23. Ask when you register whether your examination board charges any further expenses. If you switch to another examination board for the resit, the admission fee is due again. What to do after a failed attempt is covered in <a href="/en/blog/failed-sbf-inland-exam-what-to-do-next/" class="pg-inline-link">failed the SBF Inland exam</a>.
+      </p>
+    </section>
+
+    <section class="pg-section">
+      <h2 class="pg-h2">Costs many people overlook</h2>
+      <PageTable
+        cols={['Item', 'Cost', 'When it applies']}
+        rows={[
+          { label: 'Missed exam date', cells: ['€25', 'If you do not turn up or only cancel after the registration deadline'] },
+          { label: 'Provisional licence', cells: ['€24.90', 'Optional, if you do not want to wait for the card'] },
+          { label: 'Certificate of good conduct', cells: ['€13', 'Only if you do not submit a driving licence and the examination board asks for it'] },
+        ]}
+      />
+      <p class="pg-note pg-note--sm pg-note--after">
+        Sources (in German): <a href="https://www.pa-muenchen.de/faq/" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Munich/Nuremberg examination board</a> (missed date), <a href="https://www.pa-bremen.de/scheine/see/sportbootfuehrerschein-see.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Bremen/Hamburg examination board</a> (provisional licence) and <a href="https://www.gesetze-im-internet.de/jvkostg/anlage.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Justizverwaltungskostengesetz</a> (certificate of good conduct), as of December 2026.
+      </p>
+    </section>
+
     <!-- FAQ -->
     <section class="pg-section">
-      <h2 class="pg-h2">Frequently asked questions about SBF costs</h2>
+      <h2 class="pg-h2">Frequently asked questions about boating licence costs</h2>
       <PageFaq items={faqs} />
     </section>
 
@@ -138,6 +212,7 @@ const faqSchema = {
         <li><a href="/en/sbf-inland/">Learn SBF Inland with BoatPass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-coastal/">Learn SBF Coastal with BoatPass<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/sbf-exam/">SBF exam: how theory & practice work<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
+        <li><a href="/en/blog/sbf-inland-vs-coastal/">SBF Inland and SBF Coastal: differences and combined exam<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/save-money-boating-license/">Save money on your boating licence: the 5 best tips<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/sbf-app-vs-boating-school/">SBF app vs. boating school – is a theory course worth it?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>
         <li><a href="/en/blog/own-boat-or-charter-boat-sbf/">SBF with your own boat or a charter boat – which fits you?<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a></li>

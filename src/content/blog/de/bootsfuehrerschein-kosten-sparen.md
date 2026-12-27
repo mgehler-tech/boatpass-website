@@ -67,7 +67,7 @@ Dazu kommt: Die [72 Basisfragen](/sbf-basisfragen/) sind bei beiden Scheinen ide
 
 ## Tipp 2: Theorie mit App statt Bootsschule lernen
 
-Der mit Abstand größte Hebel. Ein Theoriekurs bei einer Bootsschule kostet zwischen 250 und 400 €. Eine [Bootsführerschein-App](/) mit dem vollständigen offiziellen ELWIS-Fragenkatalog kostet einen Bruchteil davon.
+Der mit Abstand größte Hebel. Ein Theoriekurs bei einer Bootsschule kostet zwischen 250 und 400 €. Eine [Bootsführerschein-App](/) mit dem vollständigen offiziellen ELWIS-Fragenkatalog kostet einen Bruchteil davon. Es gibt sogar [kostenlose Bootsführerschein-Apps](/sbf-app-kostenlos/), allerdings nur für Android und ohne Erklärungen zu den Antworten.
 
 | Methode | Kosten Theorie |
 |---|---|
@@ -140,7 +140,7 @@ Für die [Navigationsaufgabe](/sbf-see-navigationsaufgaben/) beim [SBF See](/sbf
 
 ## Fazit
 
-Der Sportbootführerschein muss nicht 700 € kosten. Wer die Theorie mit einer App lernt, die Kombiprüfung nutzt und die Praxis separat bucht, kommt für 275–400 € durch – und hat die gleiche Prüfung bestanden wie jemand, der das Doppelte bezahlt hat.
+Der Sportbootführerschein muss nicht 700 € kosten. Wer die Theorie mit einer App lernt, die Kombiprüfung nutzt und die Praxis separat bucht, zahlt für beide Scheine zusammen ab rund 310 € – und hat die gleiche Prüfung bestanden wie jemand, der das Doppelte bezahlt hat.
 
 ## Quellen
 

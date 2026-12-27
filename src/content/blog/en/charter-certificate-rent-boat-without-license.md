@@ -76,7 +76,7 @@ The charter certificate is ideal for a **one-off boating holiday** on the lake d
 
 ## Conclusion
 
-With the charter certificate you can take a boating holiday on the Mecklenburg Lake District without a Sportbootführerschein – the boat may be at most 15 m long and 12 km/h fast, there's a short briefing and clear conditions like the night-travel ban and the wind limit. For your own boat, the sea, or abroad, however, you need the proper [SBF](/en/sbf-inland/). If you want to take the licence, you can start for free in the BoatPass app with the official ELWIS question catalogue for the theory exam.
+With the charter certificate you can take a boating holiday on the Mecklenburg Lake District without a Sportbootführerschein – the boat may be at most 15 m long and 12 km/h fast, there's a short briefing and clear conditions like the night-travel ban and the wind limit. For your own boat, the sea, or abroad, however, you need the proper [SBF](/en/sbf-inland/). If you want to take the licence, you can start for free in the BoatPass app with the official ELWIS question catalogue for the theory exam. For a comparison of what costs nothing, see [free boating licence apps](/en/sbf-app-free/).
 
 ## Sources
 

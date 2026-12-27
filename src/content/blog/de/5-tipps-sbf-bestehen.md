@@ -79,7 +79,7 @@ Ein realistischer Zeitplan für den SBF Binnen:
 | Normaler Lerner | 30 Min | 4–5 Wochen |
 | Gelegenheitslerner | 20 Min | 6–8 Wochen |
 
-**Tipp:** Nutze die täglichen 15-Fragen der BoatPass-App als Aufwärmung – auch wenn du nur 10 Minuten Zeit hast. Regelmäßigkeit schlägt Intensität.
+**Tipp:** Nutze die täglichen 15 Fragen der BoatPass-App als Aufwärmung – auch wenn du nur 10 Minuten Zeit hast. Regelmäßigkeit schlägt Intensität. Wie viel dir andere Apps gratis bieten, steht unter [Bootsführerschein-App kostenlos](/sbf-app-kostenlos/).
 
 ## Tipp 5: Buche den Prüfungstermin früh – bevor du bereit bist
 

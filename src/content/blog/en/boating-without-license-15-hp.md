@@ -94,7 +94,7 @@ Many people take both in combination, because the theory overlaps and the second
 
 ## Conclusion
 
-Up to 15 HP (11.03 kW) you can generally operate a boat in Germany without a licence, on inland waters from age 16 – but Lake Constance, individual special zones and electric drives over 7.5 kW all have their own, lower limits. As soon as you go for more power, the open sea, or a charter boat abroad, you need the [Sportbootführerschein](/en/sbf-inland/). If in doubt, check your engine's rated output and the rules for your specific waters before you head out. Once you know the SBF is coming up, you can start for free in the [BoatPass boating licence app](/en/) with the official ELWIS question catalogue and prepare specifically for the theory exam.
+Up to 15 HP (11.03 kW) you can generally operate a boat in Germany without a licence, on inland waters from age 16 – but Lake Constance, individual special zones and electric drives over 7.5 kW all have their own, lower limits. As soon as you go for more power, the open sea, or a charter boat abroad, you need the [Sportbootführerschein](/en/sbf-inland/). If in doubt, check your engine's rated output and the rules for your specific waters before you head out. Once you know the SBF is coming up, you can start for free in the [BoatPass boating licence app](/en/) with the official ELWIS question catalogue and prepare specifically for the theory exam. The overview of [free boating licence apps](/en/sbf-app-free/) shows which ones stay free for good.
 
 ## Sources
 
