@@ -13,10 +13,10 @@ Zeile. Werte = Stand in `gsc-findings.md` **vor** der Änderung. Eine Seite wird
 | 2026-12-27 | /sbf-kosten/ | Title, Description, H1, Kostenrechner, Rechenbeispiele, Wiederholungsprüfung | bootsführerschein kosten | 40 | 211 | – | [36cee3f](https://github.com/mgehler-tech/boatpass-website/commit/36cee3f) |
 | 2026-12-27 | /blog/sbf-binnen-vs-see/ | Title, Description, Abschnitt zur Kombiprüfung | bootsführerschein binnen und see | 50 | 104 | – | [36cee3f](https://github.com/mgehler-tech/boatpass-website/commit/36cee3f) |
 | 2026-12-27 | /sbf-app-kostenlos/ | H1 und interne Links (Title und Description unverändert seit 17.12.) | bootsführerschein app | – | – | – | [36cee3f](https://github.com/mgehler-tech/boatpass-website/commit/36cee3f) |
-| 2026-12-27 | /sbf-binnen-pruefungsfragen/ | Title, Description, H1, Schnelltest mit fünf amtlichen Fragen | sbf binnen prüfungsfragen mit lösungen | 10,8 | 467 | 1,9 % | HASHLINK |
-| 2026-12-27 | /sbf-see-pruefungsfragen/ | Title, Description, H1, Schnelltest; „Navigationsaufgabe“ aus dem Title | – | 20,6 | – | – | HASHLINK |
-| 2026-12-27 | /sbf-see-navigationsaufgaben/ | Title, Description, H1, Tabelle aller 15 Aufgaben, interne Links aus vier Ratgebern | aufgabe 9 | 8,4 | 274 | 0,4 % | HASHLINK |
-| 2026-12-27 | /blog/sbf-see-navigationsaufgaben-erklaert/ | Neue Rolle: Üben und Lernplan statt Lösungsweg (Title, Description, H1, Text) | sbf see navigationsaufgaben erklärung | 11,3 | 417 | 0,5 % | HASHLINK |
+| 2026-12-27 | /sbf-binnen-pruefungsfragen/ | Title, Description, H1, Schnelltest mit fünf amtlichen Fragen | sbf binnen prüfungsfragen mit lösungen | 10,8 | 467 | 1,9 % | [906ba50](https://github.com/mgehler-tech/boatpass-website/commit/906ba50) |
+| 2026-12-27 | /sbf-see-pruefungsfragen/ | Title, Description, H1, Schnelltest; „Navigationsaufgabe“ aus dem Title | – | 20,6 | – | – | [906ba50](https://github.com/mgehler-tech/boatpass-website/commit/906ba50) |
+| 2026-12-27 | /sbf-see-navigationsaufgaben/ | Title, Description, H1, Tabelle aller 15 Aufgaben, interne Links aus vier Ratgebern | aufgabe 9 | 8,4 | 274 | 0,4 % | [906ba50](https://github.com/mgehler-tech/boatpass-website/commit/906ba50) |
+| 2026-12-27 | /blog/sbf-see-navigationsaufgaben-erklaert/ | Neue Rolle: Üben und Lernplan statt Lösungsweg (Title, Description, H1, Text) | sbf see navigationsaufgaben erklärung | 11,3 | 417 | 0,5 % | [906ba50](https://github.com/mgehler-tech/boatpass-website/commit/906ba50) |
 
 ## Hinweise zur Umsetzung vom 27.12.2026 (Fragen-Übersichten und Navigationsaufgaben)
 
