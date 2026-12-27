@@ -45,6 +45,7 @@
 
 :root {
   --h-paper: #F0F4FA;
+  --h-white: #FFFFFF;
   --h-paper-2: #E6ECF5;
   --h-card: #FFFFFF;
   --h-ink: #0B1530;
@@ -116,6 +117,7 @@
 @media screen {
 html.dark {
   --h-paper: #0F1117;
+  --h-white: #131826;
   --h-paper-2: #141926;
   --h-card: #171D2B;
   --h-ink: #F1F4FB;

@@ -8,8 +8,8 @@
 // Desktop (≥1024px): links die Etappen, rechts ein mitlaufendes Handy auf einer
 // ruhigen Fläche (CSS sticky), dessen Screen zur jeweils aktiven Etappe wechselt.
 // Jede Etappe hat zwei bis drei Screens; ihre Chips sind Schalter (aria-pressed)
-// dafür. Etappe 2 enthält das Quiz. Etappen sind so hoch wie ihr Inhalt (am
-// Desktop mindestens 44vh, Spec Runde 2, 5.1).
+// dafür. Etappe 2 enthält das Quiz. Etappen sind so hoch wie ihr Inhalt; unter
+// der letzten stehen am Desktop beide Store-Badges.
 // Darunter: die vier Etappen als Wischreihe, je Karte ein großes Handy mit dem
 // Screen, der die Etappe am besten zeigt (data-mobile). So sind die Screens
 // lesbar, und der Abschnitt bleibt kurz. Das Quiz der zweiten Etappe steht dort
@@ -20,6 +20,7 @@ import { Image } from 'astro:assets';
 import SectionHead from './SectionHead.astro';
 import QuizDemo from './QuizDemo.astro';
 import JourneyLive from './JourneyLive.astro';
+import StoreBadges from '../StoreBadges.astro';
 import { useTranslations } from '../../i18n/index';
 interface Props {
   lang: 'de' | 'en';
@@ -162,6 +163,7 @@ const papers = de
                     {papers.map((p) => <a class="h-link" href={p.href}>{p.label}</a>)}
                   </p>
                 )}
+                {i === steps.length - 1 && <StoreBadges lang={lang} height={48} position="journey" class="hj-get" />}
                 {i === 1 && <div data-quiz-home><QuizDemo lang={lang} /></div>}
               </div>
             </li>
@@ -363,7 +365,7 @@ const papers = de
     .hj-shot .hj-inline { display: none; opacity: 1; }
     .hj-step:not([data-picked]) .hj-inline.is-mobile,
     .hj-step[data-picked] .hj-inline.is-active { display: block; }
-    .hj-try { display: none; }
+    .hj-try, .hj-get.store-badges { display: none; }
     .hj-papers { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 24px; margin: 8px 0 0; }
     .hj-papers .h-link { display: inline-flex; align-items: center; min-height: 44px; }
     .hj .hj-title { font-size: var(--h-t6); line-height: 1.1; }
@@ -393,14 +395,14 @@ const papers = de
       grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
       gap: clamp(40px, 5vw, 80px);
     }
-    /* Etappen auf Inhaltshöhe mit kleinem Mindestmaß; die Quiz-Etappe ist so
-       hoch wie das Quiz. Schwellen: Abschnitt < 2100 px bei 1440×900. */
+    /* Etappen auf Inhaltshöhe, ohne Mindestmaß: Sonst klaffen am Desktop
+       Lücken neben dem Handy. Abschnitt < 2100 px bei 1440×900. */
     .hj-step {
-      min-height: 44vh;
-      padding: 28px 0 36px;
+      padding: 20px 0 clamp(44px, 6.5vh, 64px);
     }
     .hj-step + .hj-step { margin-top: 0; }
     .hj-shot, .hj-papers { display: none; }
+    .hj-get { margin-top: 24px; }
     .hj-try { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; margin: 24px 0 0; font-size: var(--h-t4); color: var(--h-muted); }
 
     /* Die Bühne klebt nur so hoch, wie das Gerät samt Luft ist (nicht fenster-

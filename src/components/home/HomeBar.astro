@@ -1,0 +1,61 @@
+---
+// App-Leiste am unteren Rand (nur Handy): erscheint, sobald der Hauptknopf im
+// Hero aus dem Bild ist, und verschwindet am Schlussabschnitt. Ersetzt auf der
+// Startseite den kleinen Knopf oben rechts, den der Daumen schlecht erreicht.
+import StoreCta from './StoreCta.astro';
+interface Props { lang: 'de' | 'en' }
+const { lang } = Astro.props;
+const de = lang === 'de';
+---
+
+<div class="hb" data-home-bar inert>
+  <img src="/images/app-icon.png" alt="" width="40" height="40" loading="lazy" decoding="async" />
+  <p><strong>BoatPass</strong><span>{de ? '15 Fragen täglich gratis' : '15 free questions a day'}</span></p>
+  <StoreCta lang={lang} position="bar" label={de ? 'App laden' : 'Get the app'} />
+</div>
+
+<script>
+  const bar = document.querySelector<HTMLElement>('[data-home-bar]');
+  const start = document.querySelector('.hh-actions');
+  const end = document.querySelector('.hx');
+  if (bar && start && end) {
+    let past = false;
+    let done = false;
+    const sync = () => {
+      const on = past && !done;
+      bar.classList.toggle('is-on', on);
+      bar.inert = !on;
+    };
+    new IntersectionObserver(([e]) => { past = !e.isIntersecting && e.boundingClientRect.top < 0; sync(); }, { rootMargin: '-64px 0px 0px' }).observe(start);
+    new IntersectionObserver(([e]) => { done = e.isIntersecting || e.boundingClientRect.top < 0; sync(); }).observe(end);
+  }
+</script>
+
+<style is:global>
+  .hb { display: none; }
+  @media (max-width: 767.98px) {
+    .hb {
+      position: fixed;
+      z-index: 40;
+      inset: auto 0 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      background: var(--h-card);
+      box-shadow: 0 -1px 0 var(--h-line), 0 -18px 40px -24px rgba(11, 21, 48, 0.4);
+      visibility: hidden;
+      transform: translateY(105%);
+      transition: transform 0.35s var(--h-ease), visibility 0.35s;
+    }
+    .hb.is-on { visibility: visible; transform: none; }
+    .hb img { border-radius: 10px; }
+    .hb p { display: grid; flex: 1; min-width: 0; margin: 0; font-size: var(--h-t1); line-height: 1.35; color: var(--h-muted); }
+    .hb strong { font-size: var(--h-t3); color: var(--h-ink); }
+    .home .hb .h-btn { min-height: 48px; padding: 0 22px; }
+    html:has(.hb.is-on) { scroll-padding-bottom: 84px; }
+    /* Nur mit JavaScript: Ohne Skript bleibt die Leiste zu und der Knopf oben. */
+    html.h-js:has(.hb) .site-cta.h-btn--sm { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { .hb { transition: none; } }
+</style>

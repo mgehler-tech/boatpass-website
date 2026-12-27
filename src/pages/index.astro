@@ -8,6 +8,7 @@ import HomeReviews from '../components/home/HomeReviews.astro';
 import HomeFounder from '../components/home/HomeFounder.astro';
 import HomePricing from '../components/home/HomePricing.astro';
 import HomeGuide from '../components/home/HomeGuide.astro';
+import HomeBar from '../components/home/HomeBar.astro';
 import HomeFinalCta from '../components/home/HomeFinalCta.astro';
 import { getBoatPassCombinedRating } from '../data/apps';
 import '../styles/home.css';
@@ -85,6 +86,7 @@ const faqSchema = {
     <HomePricing lang="de" />
     <HomeGuide lang="de" faqs={faqs} />
     <HomeFinalCta lang="de" />
+    <HomeBar lang="de" />
   </div>
 </BaseLayout>
 

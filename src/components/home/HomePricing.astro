@@ -154,7 +154,7 @@ const lastGroup = groups[groups.length - 1].key;
                 <PlatformPrice product={group.bundle.product} lang={lang} />
                 <s class="hp-strike"><span class="sr-only">{de ? 'statt ' : 'instead of '}</span>{bundleInfo(group.bundle.product, group.bundle.parts).map(x => <span class={x.cls}>{x.strike}</span>)}</s>
               </span>
-              <span class="hp-go"><span class="h-btn h-btn--sm hp-buy">{group.bundle.choose}</span><span class="sr-only h-off-desktop">{h.newTab}</span></span>
+              <span class="hp-go"><span class="h-btn2 hp-buy">{group.bundle.choose}</span><span class="sr-only h-off-desktop">{h.newTab}</span></span>
             </a>
           </li>
         </ul>
@@ -304,7 +304,7 @@ const lastGroup = groups[groups.length - 1].key;
   .hp-row--bundle { background: var(--h-blue-wash); }
   .hp-row--bundle .hp-go { display: grid; grid-column: 1 / -1; justify-self: stretch; margin-top: 10px; }
   .hp-buy { justify-content: center; padding-inline: 20px; }
-  .hp-row--bundle:hover .hp-buy { background: var(--h-btn-hover); }
+  .hp-row--bundle:hover .hp-buy { border-color: var(--h-blue); }
   /* Spalten und Umbrüche in em (760/960 px bei Standardschrift): Bei großer
      Browser-Schrift lag sonst „Paket holen“ über dem Preis (Runde 5). */
   @media (min-width: 47.5em) {
@@ -324,6 +324,32 @@ const lastGroup = groups[groups.length - 1].key;
      Ehrlichkeit bei Preisen ein Grundsatz ist (PRODUCT.md) und kein
      Kleingedrucktes sein soll. */
   .hp-price-note { max-width: 72ch; margin: 14px 0 0; font-size: var(--h-t2); line-height: 1.55; color: var(--h-muted); }
+
+  /* Handy: Pläne nebeneinander, Beschreibung über die volle Zeile, das Paket
+     ohne zweiten Hauptknopf – der steht nur einmal im Abschnitt. */
+  @media (max-width: 47.499em) {
+    .hp-model { grid-template-columns: minmax(0, 1fr) minmax(0, 1.26fr); column-gap: 12px; padding: 4px clamp(14px, 4.6vw, 18px); }
+    .hp-plan { padding: 20px 0; }
+    .hp-plan + .hp-plan:not(.hp-plan--cta) { border-top: 0; }
+    .hp-plan--cta { grid-column: 1 / -1; padding: 0 0 18px; border-top: 0 !important; }
+    .hp-plan--cta .h-btn { width: 100%; }
+    .hp-plan-unit:last-child { display: block; margin-top: 4px; }
+    .hp-plan-list { font-size: var(--h-t2); hyphens: auto; }
+    .hp-plan-list li { min-width: 0; overflow-wrap: anywhere; }
+    .hp-plan-list li { align-items: flex-start; gap: 5px; }
+    .hp-plan-icon { margin-top: 2px; }
+    .hp-group { margin-top: 36px; }
+    .hp-row { gap: 0 12px; padding: 12px 18px; }
+    .hp-name { display: contents; }
+    .hp-name-main { grid-row: 1; grid-column: 1; }
+    .hp-name-sub { grid-row: 2; grid-column: 1 / -1; }
+    .hp-cell { grid-row: 3; }
+    .hp-row--bundle .hp-price { display: flex; align-items: baseline; gap: 8px; }
+    .hp-row--bundle .hp-go { margin-top: 0; justify-self: start; }
+    .hp-row--bundle .hp-buy { min-height: 32px; padding: 0; border: 0; background: none; color: var(--h-blue-ink); text-decoration: underline; text-underline-offset: 5px; }
+  }
+
+  @media (max-width: 21.25em) { .hp-model { grid-template-columns: minmax(0, 1fr); } }
 
   /* ── Schein-Finder ── */
   .hp-finder {

@@ -105,6 +105,11 @@
 }
 .h-link:hover { text-decoration-color: currentColor; gap: 11px; }
 
+/* Hauptknopf ohne Symbol und Pfeil: Die Beschriftung sagt, wohin er führt.
+   Der Schlussbereich (.hx) behält seinen Knopf mit Symbol (Wunsch 2026-12-27). */
+.home .h-btn:where(:not(.hx *)) :is(.h-btn-mark, .h-btn-arrow) { display: none; }
+.home .h-btn:where(:has(> .h-btn-mark):not(.hx *, .hhq-cta)) { justify-content: center; padding-inline: 28px; }
+
 /* ── Kennzeichnungen (statt Häkchen-Chips) ──────────────────────────── */
 .h-tags {
   display: flex;

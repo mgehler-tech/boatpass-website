@@ -154,6 +154,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     <p class="hh-catalogs">
       <span class="hh-catalogs-label">{h.heroData}</span>
       {catalogs.map((c) => <a class="hh-catalog" href={c.href}>{c.name}</a>)}
+      <a class="hh-catalog hh-catalog-finder" href={lang === 'de' ? '/tools/welcher-bootsfuehrerschein/' : '/en/tools/which-boating-license/'}>{lang === 'de' ? 'Finde deinen Schein' : 'Find your licence'}</a>
     </p>
   </div>
 </section>
@@ -244,7 +245,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
 
   .hh-sub {
     margin: 28px 0 0;
-    max-width: 46ch;
+    max-width: 56ch;
     font-size: clamp(var(--h-t4), 1.3vw, var(--h-t5));
     line-height: 1.6;
     color: var(--h-muted);
@@ -597,6 +598,23 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   @media (prefers-reduced-motion: reduce) {
     .hh-panel::after, .hh-chip { transition: none; }
     .hh-phone-float, .hh-reflect { animation: none !important; }
+  }
+
+  /* Handy: engerer Einstieg, damit Frage und erste Antwort ohne Scrollen
+     sichtbar sind. Der Schein-Finder steht dort in der Katalogzeile. */
+  .hh-catalog-finder { display: none; }
+  @media (max-width: 767.98px) {
+    .hh { padding-top: 78px; }
+    .hh-grid { gap: 24px; }
+    .hh-sub { margin-top: 16px; line-height: 1.5; }
+    .hh-actions { margin-top: 20px; gap: 12px 28px; }
+    .hh-cta-device { width: 100%; }
+    .hh-more { display: none; }
+    .hh-catalog-finder { display: inline-flex; }
+    .hh-panel { padding: 104px 16px 20px; }
+    .hh-picker { top: 12px; }
+    .hh-facts { top: 65px; }
+    .hh .hhq-fig { height: calc(var(--u) * 92); }
   }
 
   /* ── Auftakt (nur mit h-motion, ab dem ersten Paint) ──

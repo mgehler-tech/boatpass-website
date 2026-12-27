@@ -20,7 +20,7 @@ export const en: Translations = {
     headline2: '',
     headlineAccent: 'Boating Licence.',
     licenses: ['SBF Inland', 'SBF Coastal', 'UBI', 'SRC', 'LRC'],
-    subline: 'Every official question with explanations and exam simulation. 15 free questions a day, no account and no subscription.',
+    subline: 'The app with every official question, explanations and exam simulation. 15 free questions a day, no account and no subscription.',
     cta: 'Start for free',
     ctaIos: 'Free on the App Store',
     stat1Num: 'Official',

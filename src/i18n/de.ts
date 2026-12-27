@@ -34,7 +34,7 @@ export const de = {
     // Trennwörterbuch des Browsers abhängt, das nicht überall vorhanden ist.
     headlineAccent: 'Sportboot­führerschein.',
     licenses: ['SBF Binnen', 'SBF See', 'UBI', 'SRC', 'LRC'],
-    subline: 'Alle amtlichen Fragen mit Erklärung und Prüfungssimulation. 15 Fragen täglich gratis, ohne Account und ohne Abo.',
+    subline: 'Die App mit allen amtlichen Fragen, Erklärung und Prüfungssimulation. 15 Fragen täglich gratis, ohne Account und ohne Abo.',
     cta: 'Kostenlos starten',
     ctaIos: 'Kostenlos im App Store',
     stat1Num: 'Offiziell',

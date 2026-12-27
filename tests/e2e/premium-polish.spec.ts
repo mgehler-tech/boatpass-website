@@ -168,24 +168,26 @@ test.describe('Header', () => {
   });
 
   // Unter 1024 px: Logo · DE|EN · kompakter Store-CTA · Menü in einer Zeile.
-  // Ab 375 px steht die volle Beschriftung im Knopf (Runde 4, Nr. 11).
+  // Ab 375 px steht die volle Beschriftung im Knopf (Runde 4, Nr. 11). Geprüft
+  // auf den Lizenzseiten: Auf der Startseite ersetzt am Handy die Leiste am
+  // unteren Rand diesen Knopf (home-app-bar.spec.ts).
   for (const { path, width, label, name } of [
-    { path: '/en/', width: 360, label: 'short', name: 'Get App' },
-    { path: '/', width: 360, label: 'short', name: 'App laden' },
-    { path: '/', width: 374, label: 'short', name: 'App laden' },
-    { path: '/', width: 375, label: 'long', name: 'App laden' },
-    { path: '/en/', width: 375, label: 'long', name: 'Get App' },
-    { path: '/', width: 390, label: 'long', name: 'App laden' },
-    { path: '/', width: 421, label: 'long', name: 'App laden' },
-    { path: '/', width: 479, label: 'long', name: 'App laden' },
+    { path: '/en/sbf-inland/', width: 360, label: 'short', name: 'Get App' },
+    { path: '/sbf-binnen/', width: 360, label: 'short', name: 'App laden' },
+    { path: '/sbf-binnen/', width: 374, label: 'short', name: 'App laden' },
+    { path: '/sbf-binnen/', width: 375, label: 'long', name: 'App laden' },
+    { path: '/en/sbf-inland/', width: 375, label: 'long', name: 'Get App' },
+    { path: '/sbf-binnen/', width: 390, label: 'long', name: 'App laden' },
+    { path: '/sbf-binnen/', width: 421, label: 'long', name: 'App laden' },
+    { path: '/sbf-binnen/', width: 479, label: 'long', name: 'App laden' },
   ]) {
     test(`logo, language pill, store CTA and menu fit one row at ${width}px (${path})`, async ({ page }) => {
       await page.setViewportSize({ width, height: 780 });
       await page.goto(path);
-      const en = path === '/en/';
+      const en = path.startsWith('/en/');
       await expect(page.locator(`nav.lang-switcher a.lang-option[hreflang="${en ? 'en' : 'de'}"]`)).toHaveAttribute('aria-current', 'page');
       if (en) {
-        await expect(page.locator('nav.lang-switcher a.lang-option[hreflang="de"]')).toHaveAttribute('href', '/');
+        await expect(page.locator('nav.lang-switcher a.lang-option[hreflang="de"]')).toHaveAttribute('href', '/sbf-binnen/');
         await expect(page.locator('nav.lang-switcher')).toHaveAttribute('aria-label', 'Language');
       }
       const cta = page.locator('header .site-actions a.site-cta');
@@ -354,8 +356,8 @@ test.describe('Hero reduction', () => {
     await expect(page.locator('.hh-rating-score, .hh-data')).toHaveCount(0);
     await expect(page.locator('.hh-note')).toHaveCount(0);
     await expect(page.locator('.hh-sub')).toContainText('ohne Account und ohne Abo');
-    await expect(page.locator('.hh-catalogs a')).toHaveCount(5);
-    await expect(page.locator('.hh-catalogs a').nth(1)).toHaveAttribute('href', '/sbf-see/');
+    await expect(page.locator('.hh-catalogs a:not(.hh-catalog-finder)')).toHaveCount(5);
+    await expect(page.locator('.hh-catalogs a:not(.hh-catalog-finder)').nth(1)).toHaveAttribute('href', '/sbf-see/');
     await expect(page.locator('.hx-rating')).toHaveCount(0);
     // Derselbe Gesamtwert in Hero und Footer, der Play-Wert steht nur im Rezensionsblock.
     const texts = await page.locator('.hh-rating .h-num').allInnerTexts();
@@ -366,7 +368,7 @@ test.describe('Hero reduction', () => {
     await page.goto('/en/');
     await expect(page.locator('.hh-actions .hh-rating .h-num')).toHaveText(fmt(combined.score, 'en'));
     await expect(page.locator('.hh-actions .hh-rating')).toContainText(`${combined.ratings} ratings`);
-    await expect(page.locator('.hh-catalogs a')).toHaveCount(5);
+    await expect(page.locator('.hh-catalogs a:not(.hh-catalog-finder)')).toHaveCount(5);
     const texts = await page.locator('.hh-rating .h-num').allInnerTexts();
     expect(new Set(texts)).toEqual(new Set([fmt(combined.score, 'en')]));
   });
