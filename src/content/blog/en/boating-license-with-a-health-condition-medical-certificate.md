@@ -4,7 +4,7 @@ seoTitle: "Boating Licence With a Health Condition"
 description: "What does the medical certificate for the German boating licence really mean? Conditions, aids, limitations and what to clarify before you register."
 date: 2026-10-20
 updated: 2026-10-23
-tags: ["Exam Knowledge"]
+tags: ["Preparation", "Exam Knowledge"]
 readingTime: 8
 lang: en
 author: "Marius Gehler"

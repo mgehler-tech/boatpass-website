@@ -98,6 +98,8 @@
 
 /* ── Kopfzeile der Fragenliste: Umschalter und Fortschritt ──────────── */
 .cq-section-list { scroll-margin-top: 88px; }
+/* Themenüberschrift: wie .cq unter Kopfzeile und klebender Leiste halten. */
+.cq-group { scroll-margin-top: 156px; }
 .cq-toolbar-hint { margin: 0 0 6px; max-width: 68ch; font-size: var(--h-t3); line-height: 1.6; color: var(--h-muted); }
 .h-js .cq-toolbar.h-js-only { display: flex; }
 .cq-toolbar {
@@ -176,7 +178,7 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
 @media (max-width: 559.98px) {
   .cq-next, .cq-end-actions > * { width: 100%; justify-content: center; }
   /* Die Leiste hat im Selbsttest am Handy zwei Zeilen. */
-  .cq-list[data-mode='test'] .cq { scroll-margin-top: 184px; }
+  .cq-list[data-mode='test'] :is(.cq, .cq-group) { scroll-margin-top: 184px; }
 }
 
 /* ── Suche in den Fragen (QuestionSearch) ───────────────────────────── */

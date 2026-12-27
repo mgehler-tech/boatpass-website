@@ -58,7 +58,7 @@ const start = licenceCost('binnen', 'app');
     <div class="cc-set" data-cc="quote">
       <label class="cc-q" for="cc-quote">{t.quote} <span class="cc-optional">({t.optional})</span></label>
       <p class="cc-sub" id="cc-quote-hint" data-cc="hint">{t.quoteApp}</p>
-      <input class="cc-quote" id="cc-quote" name="cc-quote" type="text" inputmode="decimal" maxlength="10" aria-describedby="cc-quote-hint cc-quote-error" />
+      <input class="cc-quote" id="cc-quote" name="cc-quote" type="text" inputmode="decimal" maxlength="16" aria-describedby="cc-quote-hint cc-quote-error" />
       <p class="cc-error" id="cc-quote-error" role="status" data-cc="error"></p>
     </div>
   </div>
@@ -102,8 +102,9 @@ const start = licenceCost('binnen', 'app');
       const appOnly = plan === 'ergaenzung' && way === 'app';
       form.querySelector<HTMLElement>('[data-cc="quote"]')!.hidden = appOnly;
       // „1.200" und „1,200" sind Tausender, „149,50" und „149.50" Cent. Leer oder
-      // keine Zahl: mit der Spanne rechnen, im zweiten Fall mit Hinweis.
-      const raw = String(data.get('cc-quote')).replace(/[€\s]/g, '').replace(/[.,](?=\d{3}(?!\d))/g, '').replace(/[.,][-–]?$/, '').replace(',', '.');
+      // keine Zahl: mit der Spanne rechnen, im zweiten Fall mit Hinweis. „450 Euro",
+      // „EUR 450" und „1'200" gehen auch.
+      const raw = String(data.get('cc-quote')).replace(/\s/g, '').replace(/^(€|eur)|(€|euros?|eur)$/gi, '').replace(/['’](?=\d{3}(?!\d))/g, '').replace(/[.,](?=\d{3}(?!\d))/g, '').replace(/[.,][-–]?$/, '').replace(',', '.');
       const valid = /^\d{1,5}(\.\d{1,2})?$/.test(raw);
       const quote = !appOnly && valid ? Math.round(Number(raw) * 100) : null;
       const error = !appOnly && raw !== '' && !valid;
@@ -131,7 +132,7 @@ const start = licenceCost('binnen', 'app');
   .cc-set { min-width: 0; margin: 0; padding: 0; border: 0; }
   .cc-q { display: block; margin: 0; padding: 0; font-size: var(--h-t4); font-weight: 650; line-height: 1.4; color: var(--h-ink); }
   .cc-optional { font-weight: 400; color: var(--h-muted); }
-  .cc-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 10px; margin-top: 12px; }
+  .cc-opts { display: grid; gap: 10px; margin-top: 12px; }
   .cc-opt { position: relative; display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 60px; padding: 10px 14px; border: 1px solid var(--h-line); border-radius: var(--h-r-sm); cursor: pointer; }
   .cc-opt:hover { border-color: var(--h-muted); }
   .cc-opt input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
@@ -153,5 +154,7 @@ const start = licenceCost('binnen', 'app');
   @media (forced-colors: active) { .cc-opt:has(:checked) { border-color: Highlight; box-shadow: inset 0 0 0 2px Highlight; outline: 2px solid Highlight; } }
   /* Vier Scheine als zwei Paare, nicht drei plus eins. */
   .cc-set:first-child .cc-opts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  @media (max-width: 639.98px) { .cc-in, .cc-out { padding: 20px; } .cc-set .cc-opts, .cc-set:first-child .cc-opts { grid-template-columns: 1fr; } }
+  /* Drei Lernwege in einer Reihe, nicht zwei plus eins. */
+  .cc-set:nth-child(2) .cc-opts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  @media (max-width: 639.98px) { .cc-in, .cc-out { padding: 20px; } .cc-set:nth-child(-n+2) .cc-opts { grid-template-columns: 1fr; } }
 </style>

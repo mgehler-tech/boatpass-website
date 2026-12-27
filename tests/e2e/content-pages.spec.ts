@@ -48,7 +48,7 @@ test.describe('SBF-Kosten', () => {
       await calc.locator('[value="course"]').check();
       expect(await total()).toMatch(/plus (Kurs|course)$/);
       const quote = calc.locator('#cc-quote');
-      for (const value of ['1.200', '1,200', '1200,00', '1200 €', '1200,-', '1200,']) {
+      for (const value of ['1.200', '1,200', '1200,00', '1200 €', '1200,-', '1200,', '1200 Euro', 'EUR 1200', '1\'200', '1.200,00 Euro']) {
         await quote.fill(value);
         expect(await total(), value).toContain(unit('1414–1459'));
       }

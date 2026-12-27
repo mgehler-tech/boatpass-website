@@ -3,7 +3,7 @@ title: "Saving Money on Your Boating Licence – the 5 Best Tips"
 seoTitle: "Saving Money on Your Boating Licence"
 description: "The German boating licence doesn't have to be expensive. With these 5 tips you'll pay noticeably less for SBF Coastal and Inland – without cutting quality."
 date: 2026-06-01
-updated: 2026-11-30
+updated: 2026-12-27
 tags: ["Preparation"]
 readingTime: 6
 lang: en
@@ -15,9 +15,9 @@ faq:
   - question: "How much do I save with the combined Inland and Coastal exam?"
     answer: "The combined exam costs 178.61 euros. Separately you pay 279.16 euros if you start with Inland and 231.81 euros if you start with Coastal. That saves around 53 to 100 euros on exam fees alone. You also only need to learn the 72 identical basic questions once instead of twice."
   - question: "Is a learning app worth it compared to a boating school theory course?"
-    answer: "Yes, an in-person course costs between 250 and 400 euros, while a learning app with the complete official ELWIS question catalogue costs only 7 to 12 euros. The exam itself is always the same, no matter how you prepared."
+    answer: "Yes, an in-person course costs between 250 and 400 euros, while a learning app like BoatPass with the complete official ELWIS question catalogue costs 9.99 euros for the SBF Inland or Coastal. The exam itself is always the same, no matter how you prepared."
   - question: "What does the cheapest route to the SBF Coastal cost?"
-    answer: "Using an app, a medical certificate, a passport photo, one practical lesson, and the exam fee, the total comes to around 280 to 315 euros, depending on what your doctor charges for the certificate. That's less than half of what a complete course at a boating school costs."
+    answer: "Using an app, a medical certificate, a passport photo, one practical lesson, and the exam fee, the total comes to around 280 to 315 euros, depending on what your doctor charges for the certificate. That's around half of what you pay with a complete course at a boating school."
 howTo:
   name: "Saving money on your boating licence: the 5 best tips"
   description: "Five concrete steps to pay noticeably less for theory, practical training and the exam when getting your German boating licence."
@@ -25,7 +25,7 @@ howTo:
     - name: "Take the combined exam instead of two separate exams"
       text: "Take the Inland and Coastal exam on the same day: the combined exam costs €178.61 instead of €279.16 (Inland first) or €231.81 (Coastal first), and you only learn the 72 identical basic questions once."
     - name: "Learn theory with an app instead of a boating school"
-      text: "A learning app with the complete ELWIS question catalogue costs €7.99 to €9.99 instead of €250–400 for an in-person course – the exam itself is exactly the same either way."
+      text: "A learning app like BoatPass with the complete ELWIS question catalogue costs €9.99 instead of €250–400 for an in-person course – the exam itself is exactly the same either way."
     - name: "Book practical lessons separately"
       text: "Instead of a full package from a boating school, book just the practical training separately for €50–150 rather than a pricier combined theory-and-practice package."
     - name: "Pass on the first attempt"
@@ -73,7 +73,7 @@ By far the biggest lever. A theory course at a boating school costs between €2
 |---|---|
 | In-person course (weekend) | €250–400 |
 | Online video course | €40–100 |
-| Learning app (e.g. BoatPass) | €7.99–9.99 |
+| Learning app (e.g. BoatPass) | €9.99 |
 
 **Savings with an [app vs. in-person course](/en/blog/sbf-app-vs-boating-school/): €240–390**
 
@@ -128,7 +128,7 @@ Compare at least 2–3 providers in your region before you book.
 | Exam fee SBF Coastal | €148.38 |
 | **Total** | **approx. €280–315** |
 
-That's less than half of what a complete course at a boating school costs.
+That's around half of what you pay with a complete course at a boating school.
 
 ## What you shouldn't skimp on
 

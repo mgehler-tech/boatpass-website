@@ -23,15 +23,19 @@ function syncThemeToggles(): void {
   }
 }
 
-export function applyTheme(theme: Theme): void {
+function showTheme(theme: Theme): void {
   document.documentElement.classList.toggle('dark', theme === 'dark');
+  window.__themeMedia?.();
+  syncThemeToggles();
+}
+
+export function applyTheme(theme: Theme): void {
   try {
     localStorage.setItem(STORAGE_KEY, theme);
   } catch {
     /* privater Modus o. ä.: Zustand gilt dann nur für diese Seite */
   }
-  window.__themeMedia?.();
-  syncThemeToggles();
+  showTheme(theme);
 }
 
 export function initThemeToggles(): void {
@@ -39,4 +43,15 @@ export function initThemeToggles(): void {
     btn.addEventListener('click', () => applyTheme(btn.dataset.themeSet === 'dark' ? 'dark' : 'light'));
   }
   syncThemeToggles();
+  // „Zurück" holt die Seite fertig aus dem Speicher (bfcache), das Inline-Skript
+  // läuft dann nicht: die inzwischen auf einer anderen Seite gewählte Darstellung nachziehen.
+  window.addEventListener('pageshow', (e) => {
+    if (!e.persisted) return;
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved === 'dark' || saved === 'light') showTheme(saved);
+    } catch {
+      /* ohne Speicher gibt es nichts nachzuziehen */
+    }
+  });
 }

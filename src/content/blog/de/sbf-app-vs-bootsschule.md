@@ -3,7 +3,7 @@ title: "SBF App vs. Bootsschule – Lohnt sich ein Theoriekurs?"
 seoTitle: "SBF App vs. Bootsschule im Vergleich"
 description: "Kann man den Sportbootführerschein ohne Kurs bestehen? Kosten, Vor- und Nachteile von App-Lernen vs. Bootsschule im ehrlichen Vergleich – jetzt lesen."
 date: 2026-05-28
-updated: 2026-10-23
+updated: 2026-12-27
 tags: ["Vorbereitung"]
 readingTime: 7
 lang: de
@@ -13,7 +13,7 @@ faq:
   - question: "Braucht man für den Sportbootführerschein einen Theoriekurs?"
     answer: "Nein, ein Theoriekurs ist nicht vorgeschrieben. Für die Zulassung zur SBF-Prüfung ist kein Nachweis über den Besuch eines Kurses erforderlich, du kannst dich vollständig selbst vorbereiten."
   - question: "Was kostet die Vorbereitung mit App und Praxisstunde im Vergleich zum Präsenzkurs?"
-    answer: "Nach der Kostenübersicht im Artikel kostet Selbstlernen mit App und einzelner Praxisstunde insgesamt etwa 200 bis 260 Euro, ein Online-Kurs mit separater Praxis 240 bis 400 Euro und ein klassischer Präsenzkurs 400 bis 650 Euro."
+    answer: "Nach der Kostenübersicht im Artikel kostet der SBF See mit App und separat gebuchter Praxis insgesamt etwa 243 bis 438 Euro, mit Online-Kurs und separater Praxis 273 bis 528 Euro und mit einem klassischen Präsenzkurs 535 bis 730 Euro. Prüfungsgebühr, ärztliches Zeugnis und Passfoto sind jeweils enthalten."
   - question: "Ist die Prüfung anders, wenn man mit einer App statt mit einem Kurs gelernt hat?"
     answer: "Nein, die Prüfung ist immer dieselbe, mit demselben Fragenkatalog, denselben Bestehensregeln und demselben Prüfungsausschuss. Es gibt keinen Bonus für einen besuchten Kurs und keinen Nachteil für App-Lernen."
   - question: "Für wen lohnt sich ein Präsenzkurs bei einer Bootsschule?"
@@ -34,7 +34,7 @@ Das unterscheidet den SBF vom Auto-Führerschein, bei dem eine bestimmte Anzahl 
 
 Du besuchst einen Wochenendkurs oder Abendkurs bei einer Bootsschule vor Ort. Die Theorie wird vom Ausbilder erklärt, praktische Übungen finden auf dem Wasser statt.
 
-**Kosten:** Zwischen 400 und 650 € (Theorie + Praxis + Prüfungsgebühr), je nach Region und Anbieter.
+**Kosten:** Rund 500 bis 650 € für Theorie, Praxis und Prüfungsgebühr, je nach Region und Anbieter. Dazu kommen 35–80 € für ärztliches Zeugnis und Passfoto.
 
 **Vorteile:**
 - Persönlicher Ansprechpartner für Fragen
@@ -52,7 +52,7 @@ Du besuchst einen Wochenendkurs oder Abendkurs bei einer Bootsschule vor Ort. Di
 
 Du lernst die Theorie über eine Online-Plattform mit Videos und Übungen. Die praktische Ausbildung buchst du separat bei einer Bootsschule.
 
-**Kosten:** Zwischen 240 und 400 € (Online-Kurs ab ca. 40–100 €, Praxis ab 50–150 €, Prüfungsgebühr ab 148 €).
+**Kosten:** Rund 273 bis 528 € (Online-Kurs 40–100 €, Praxis 50–200 €, Prüfungsgebühr 148 €, Zeugnis und Passfoto 35–80 €). Komplettpakete aus Online-Kurs und Praxisausbildung gibt es ab etwa 340–400 € ohne Prüfungsgebühr.
 
 **Vorteile:**
 - Flexibles Lernen – wann und wo du willst
@@ -69,10 +69,10 @@ Du lernst die Theorie über eine Online-Plattform mit Videos und Übungen. Die p
 
 Du lernst die Theorie ausschließlich mit einer App (wie BoatPass, [jetzt auch für iPhone und iPad im App Store](/blog/boatpass-jetzt-fuer-iphone-und-ipad/)) – direkt aus dem offiziellen ELWIS-Fragenkatalog. Für die praktische Prüfung buchst du eine einzelne Fahrstunde bei einer Bootsschule. Welche Funktionen eine [Bootsführerschein-App kostenlos](/sbf-app-kostenlos/) bietet und welche nicht, habe ich gesondert verglichen.
 
-**Kosten:** Zwischen 200 und 260 € (App einmalig 7,99–9,99 €, Praxisstunde ab 50–100 €, Prüfungsgebühr ab 148 €).
+**Kosten:** Rund 243 bis 438 € (App einmalig 9,99 €, Praxis 50–200 €, Prüfungsgebühr 148 €, Zeugnis und Passfoto 35–80 €).
 
 **Vorteile:**
-- Mit Abstand günstigste Option
+- Günstigste Option
 - Maximale Flexibilität – lerne in 5-Minuten-Sessions oder in längeren Blöcken
 - Offizieller Fragenkatalog – du lernst genau die Fragen, die in der Prüfung drankommen
 - Fehlertraining – die App priorisiert Fragen, die du noch nicht kannst
@@ -88,12 +88,13 @@ Du lernst die Theorie ausschließlich mit einer App (wie BoatPass, [jetzt auch f
 
 | Posten | Präsenzkurs | Online-Kurs | App + Selbstlernen |
 |---|---|---|---|
-| Theorievorbereitung | 250–400 € | 40–100 € | 7,99–9,99 € |
-| Praxisausbildung | im Kurs enthalten | 50–150 € | 50–100 € |
+| Theorievorbereitung | 350–500 € mit Praxis | 40–100 € | 9,99 € |
+| Praxisausbildung | im Kurs enthalten | 50–200 € | 50–200 € |
 | Prüfungsgebühr (See) | 148 € | 148 € | 148 € |
-| **Gesamt (ca.)** | **400–650 €** | **240–400 €** | **200–260 €** |
+| Ärztliches Zeugnis und Passfoto | 35–80 € | 35–80 € | 35–80 € |
+| **Gesamt (ca.)** | **535–730 €** | **273–528 €** | **243–438 €** |
 
-*(Beispielrechnung für den [SBF See](/sbf-see/); für den [SBF Binnen](/sbf-binnen/) ist die Prüfungsgebühr mit 131 € rund 17 € niedriger. Preise variieren je nach Region und Anbieter. Stand: 2026.)*
+*(Beispielrechnung für den [SBF See](/sbf-see/); für den [SBF Binnen](/sbf-binnen/) ist die Prüfungsgebühr mit 131 € rund 17 € niedriger. Preise variieren je nach Region und Anbieter. Deinen Fall rechnest du mit dem [Kostenrechner](/sbf-kosten/) durch. Stand: 2026.)*
 
 ## Für wen lohnt sich welcher Weg?
 

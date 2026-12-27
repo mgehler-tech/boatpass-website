@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import tailwindcss from '@tailwindcss/vite';
 
 import mdx from '@astrojs/mdx';
-import sitemap from '@astrojs/sitemap';
+import sitemap, { ChangeFreqEnum } from '@astrojs/sitemap';
 import typography from './src/integrations/typography.mjs';
 import articleFigures from './src/integrations/article-figures.mjs';
 
@@ -87,14 +87,14 @@ export default defineConfig({
         if (lastmod) item.lastmod = lastmod;
         if (path === '/' || path === '') {
           item.priority = 1.0;
-          item.changefreq = 'weekly';
+          item.changefreq = ChangeFreqEnum.WEEKLY;
         } else if (/^\/(sbf-binnen|sbf-see|sbf-kosten|sbf-pruefung-ablauf|sbf-binnen-pruefungsfragen|sbf-see-pruefungsfragen|sbf-see-navigationsaufgaben|fuehrerscheine|licenses|sbf-inland|sbf-coastal|sbf-costs|sbf-exam|sbf-inland-exam-questions|sbf-coastal-exam-questions|sbf-coastal-navigation-tasks)\/?$/.test(path)) {
           // Pillar-Seiten DE und ihre EN-Gegenstücke (übersetzte Slugs, `path` ohne /en).
           item.priority = 0.9;
-          item.changefreq = 'monthly';
+          item.changefreq = ChangeFreqEnum.MONTHLY;
         } else if (/^\/(src|ubi|lrc|faq)\/?$/.test(path)) {
           item.priority = 0.8;
-          item.changefreq = 'monthly';
+          item.changefreq = ChangeFreqEnum.MONTHLY;
         } else if (
           path.startsWith('/tools/') || path.startsWith('/bootsfahrschulen') || path.startsWith('/boat-schools')
           // Prüfungsfragen-Hubs: Themenseiten, Basisfragen und Fragebogen.
@@ -102,16 +102,16 @@ export default defineConfig({
           || /^\/(sbf-basisfragen|sbf-basic-questions)\/$/.test(path)
         ) {
           item.priority = 0.8;
-          item.changefreq = 'monthly';
+          item.changefreq = ChangeFreqEnum.MONTHLY;
         } else if (path.startsWith('/blog')) {
           item.priority = 0.7;
-          item.changefreq = 'monthly';
+          item.changefreq = ChangeFreqEnum.MONTHLY;
         } else if (/^\/(impressum|datenschutz|privacy|legal|kontakt|contact|ueber-uns|about|404)\/?$/.test(path)) {
           item.priority = 0.3;
-          item.changefreq = 'yearly';
+          item.changefreq = ChangeFreqEnum.YEARLY;
         } else {
           item.priority = 0.6;
-          item.changefreq = 'monthly';
+          item.changefreq = ChangeFreqEnum.MONTHLY;
         }
         return item;
       },

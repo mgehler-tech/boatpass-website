@@ -3,7 +3,7 @@ title: "Boat Registration and ID Marking Rules in Germany"
 seoTitle: "Boat Registration in Germany: Number Needed?"
 description: "Boat registration in Germany explained: when recreational boats need an official registration number on inland and sea waterways, and who issues it."
 date: 2026-11-03
-tags: ["Exam Knowledge"]
+tags: ["Preparation"]
 readingTime: 8
 lang: en
 author: "Marius Gehler"

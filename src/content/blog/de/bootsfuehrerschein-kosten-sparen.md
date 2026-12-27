@@ -3,7 +3,7 @@ title: "Bootsführerschein Kosten sparen – die 5 besten Spartipps"
 seoTitle: "Bootsführerschein Kosten sparen: 5 Spartipps"
 description: "Der Sportbootführerschein muss nicht teuer sein. Mit diesen 5 Spartipps zahlst du für SBF See und Binnen deutlich weniger – ohne Qualitätsverlust."
 date: 2026-06-01
-updated: 2026-11-30
+updated: 2026-12-27
 tags: ["Vorbereitung"]
 readingTime: 6
 lang: de
@@ -15,9 +15,9 @@ faq:
   - question: "Wie viel spare ich mit der Kombiprüfung Binnen und See?"
     answer: "Die Kombiprüfung kostet 178,61 Euro. Einzeln zahlst du 279,16 Euro, wenn du mit Binnen anfängst, und 231,81 Euro, wenn du mit See anfängst. Das spart rund 53 bis 100 Euro allein an Prüfungsgebühren. Zusätzlich lernst du die 72 identischen Basisfragen nur einmal statt zweimal."
   - question: "Lohnt sich eine Lern-App statt eines Theoriekurses bei der Bootsschule?"
-    answer: "Ja, ein Präsenzkurs kostet 250 bis 400 Euro, während eine Lern-App mit dem vollständigen offiziellen ELWIS-Fragenkatalog nur 7 bis 12 Euro kostet. Die Prüfung ist dabei immer dieselbe, unabhängig davon, wie du dich vorbereitet hast."
+    answer: "Ja, ein Präsenzkurs kostet 250 bis 400 Euro, während eine Lern-App wie BoatPass mit dem vollständigen offiziellen ELWIS-Fragenkatalog für den SBF Binnen oder See 9,99 Euro kostet. Die Prüfung ist dabei immer dieselbe, unabhängig davon, wie du dich vorbereitet hast."
   - question: "Was kostet der günstigste Weg zum SBF See?"
-    answer: "Mit App, ärztlichem Zeugnis, Passfoto, einer Praxisstunde und der Prüfungsgebühr kommst du auf rund 280 bis 315 Euro, je nachdem, was deine Arztpraxis für das Zeugnis berechnet. Das ist weniger als die Hälfte dessen, was ein Komplettkurs bei einer Bootsschule kostet."
+    answer: "Mit App, ärztlichem Zeugnis, Passfoto, einer Praxisstunde und der Prüfungsgebühr kommst du auf rund 280 bis 315 Euro, je nachdem, was deine Arztpraxis für das Zeugnis berechnet. Das ist rund die Hälfte dessen, was du mit einem Komplettkurs bei einer Bootsschule zahlst."
 howTo:
   name: "Beim Bootsführerschein sparen: die 5 besten Tipps"
   description: "Fünf konkrete Schritte, mit denen du beim Sportbootführerschein deutlich weniger für Theorie, Praxis und Prüfung bezahlst."
@@ -25,7 +25,7 @@ howTo:
     - name: "Kombiprüfung statt zwei einzelne Prüfungen"
       text: "Lege Binnen- und See-Prüfung an einem Tag ab: Die Kombiprüfung kostet 178,61 € statt 279,16 € (erst Binnen) bzw. 231,81 € (erst See) und du lernst die 72 identischen Basisfragen nur einmal."
     - name: "Theorie mit App statt Bootsschule lernen"
-      text: "Eine Lern-App mit dem vollständigen ELWIS-Fragenkatalog kostet 7,99 bis 9,99 € statt 250–400 € für einen Präsenzkurs – die Prüfung selbst ist in jedem Fall dieselbe."
+      text: "Eine Lern-App wie BoatPass mit dem vollständigen ELWIS-Fragenkatalog kostet 9,99 € statt 250–400 € für einen Präsenzkurs – die Prüfung selbst ist in jedem Fall dieselbe."
     - name: "Praxisstunde separat buchen"
       text: "Statt eines Komplettpakets bei der Bootsschule buchst du nur die praktische Ausbildung separat für 50–150 € statt für ein teureres Theorie-Praxis-Paket."
     - name: "Beim ersten Versuch bestehen"
@@ -73,7 +73,7 @@ Der mit Abstand größte Hebel. Ein Theoriekurs bei einer Bootsschule kostet zwi
 |---|---|
 | Präsenzkurs (Wochenende) | 250–400 € |
 | Online-Videokurs | 40–100 € |
-| Lern-App (z. B. BoatPass) | 7,99–9,99 € |
+| Lern-App (z. B. BoatPass) | 9,99 € |
 
 **Ersparnis mit App vs. Präsenzkurs: 240–390 €**
 
@@ -128,7 +128,7 @@ Vergleiche mindestens 2–3 Anbieter in deiner Region, bevor du buchst.
 | Prüfungsgebühr SBF See | 148,38 € |
 | **Gesamt** | **ca. 280–315 €** |
 
-Das ist weniger als die Hälfte dessen, was ein Komplettkurs bei einer Bootsschule kostet.
+Das ist rund die Hälfte dessen, was du mit einem Komplettkurs bei einer Bootsschule zahlst.
 
 ## Was du nicht sparen solltest
 

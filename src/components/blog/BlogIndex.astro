@@ -247,6 +247,8 @@ const breadcrumbSchema = {
   .blog-all-sub { font-size: var(--h-t3); color: var(--h-muted); }
 
   .blog-toolbar { display: flex; flex-direction: column; gap: 14px; margin-bottom: 16px; }
+  /* Suche und Filter brauchen das Skript; ohne steht die Liste vollständig da. */
+  :global(html:not(.h-js)) .blog-toolbar { display: none; }
   .blog-toolbar .pg-search { max-width: 420px; }
   .blog-toolbar .pg-search input { min-height: 48px; }
   .blog-categories { display: flex; gap: 8px; flex-wrap: wrap; }

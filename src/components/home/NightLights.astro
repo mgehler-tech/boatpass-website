@@ -245,7 +245,8 @@ const t = de
       shade?.setAttribute('rx', String(b.shade));
       lamps.forEach((l) => l.setAttribute('transform', `translate(${b.lamps[l.dataset.lamp as Light].join(' ')})`));
       mirrors.forEach((m) => m.setAttribute('transform', `translate(${b.lamps[m.dataset.mirror as Light][0]} 0)`));
-      range.value = String(angle > 180 ? angle - 360 : angle);
+      // -180 und 180 sind dieselbe Ansicht: den Griff nicht ans andere Ende setzen.
+      if (norm(Number(range.value)) !== angle) range.value = String(angle > 180 ? angle - 360 : angle);
       const now = viewOf(angle);
       if (now === view) return;
       view = now;

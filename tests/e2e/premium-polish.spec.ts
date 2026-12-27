@@ -305,7 +305,7 @@ test.describe('Header', () => {
       // Ohne Bewegung (reduced motion) sofort gedreht: beide Linien tragen eine Matrix.
       expect(await lines.first().evaluate(el => getComputedStyle(el).transform)).not.toBe('none');
       expect(await lines.last().evaluate(el => getComputedStyle(el).transform)).not.toBe('none');
-      // global.css setzt unter reduced motion 0.01ms statt 0s (Browser melden "1e-05s"): praktisch sofort.
+      // global.css schaltet Übergänge unter reduced motion ab.
       const duration = await lines.first().evaluate(el => parseFloat(getComputedStyle(el).transitionDuration));
       expect(duration).toBeLessThan(0.01);
       // Schließen per Escape setzt Name und Bild zurück.

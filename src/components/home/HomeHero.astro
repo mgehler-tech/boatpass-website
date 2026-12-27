@@ -331,6 +331,8 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     display: flex;
     justify-content: center;
   }
+  /* Ohne JavaScript bleibt SBF Binnen stehen: keine toten Knöpfe zeigen. */
+  html:not(.h-js) .hh-picker { display: none; }
   .hh-chips {
     display: flex;
     gap: 2px;

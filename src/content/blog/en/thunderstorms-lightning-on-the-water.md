@@ -4,7 +4,7 @@ seoTitle: "Thunderstorms & Lightning on the Water"
 description: "Spot approaching thunderstorms early and avoid lightning strikes on your boat. How recreational skippers can prepare and behave safely on the water."
 date: 2026-08-14
 updated: 2026-10-23
-tags: ["Exam Knowledge"]
+tags: ["Preparation", "Exam Knowledge"]
 readingTime: 8
 lang: en
 author: "Marius Gehler"

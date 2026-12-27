@@ -4,7 +4,7 @@ seoTitle: "Eyesight Test for the Boating Licence"
 description: "How strict is the eyesight test for the German boating licence? Visual acuity, colour vision, process, cost, and what happens if you fail it."
 date: 2026-08-22
 updated: 2026-10-23
-tags: ["Exam Knowledge"]
+tags: ["Preparation", "Exam Knowledge"]
 readingTime: 8
 lang: en
 author: "Marius Gehler"

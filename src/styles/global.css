@@ -81,7 +81,9 @@
   *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+    /* 0s, nicht 0.01ms: Sonst startet jedes Element beim Laden der Styles einen
+       Übergang, und Chrome springt Anker (#frage-38) im halbfertigen Layout an. */
+    transition-duration: 0s !important;
     scroll-behavior: auto !important;
   }
 }

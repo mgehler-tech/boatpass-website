@@ -3,7 +3,7 @@ title: "SBF App vs. Boating School – Is a Theory Course Worth It?"
 seoTitle: "SBF App vs. Boating School: Which Is Better?"
 description: "Can you pass the German boating licence without a course? Costs, pros and cons of app-based learning vs. a boating school in an honest comparison."
 date: 2026-05-28
-updated: 2026-10-23
+updated: 2026-12-27
 tags: ["Preparation"]
 readingTime: 7
 lang: en
@@ -13,7 +13,7 @@ faq:
   - question: "Do you need a theory course to get the German boating licence?"
     answer: "No, a theory course is not required. To be admitted to the SBF exam, no proof of attending a course is needed, you can prepare entirely on your own."
   - question: "How much does preparing with an app plus a practice lesson cost compared to an in-person course?"
-    answer: "According to the cost overview in the article, self-study with an app and a single practice lesson costs about 200 to 260 euros in total, an online course with separate practical training 240 to 400 euros, and a classic in-person course 400 to 650 euros."
+    answer: "According to the cost overview in the article, the SBF Coastal costs about 243 to 438 euros in total with an app and separately booked practice, 273 to 528 euros with an online course and separate practice, and 535 to 730 euros with a classic in-person course. Exam fee, medical certificate and passport photo are included in each case."
   - question: "Is the exam different if you studied with an app instead of a course?"
     answer: "No, the exam is always the same, with the same question catalogue, the same passing rules, and the same examination board. There is no bonus for attending a course and no disadvantage for learning with an app."
   - question: "Who benefits most from an in-person course at a boating school?"
@@ -34,7 +34,7 @@ This sets the SBF apart from the car driving licence, where a certain number of 
 
 You attend a weekend or evening course at a local boating school. The theory is explained by the instructor, and practical exercises take place on the water.
 
-**Cost:** Between €400 and €650 (theory + practice + exam fee), depending on region and provider.
+**Cost:** Around €500 to €650 for theory, practice and the exam fee, depending on region and provider. The medical certificate and passport photo add €35–80.
 
 **Pros:**
 - A personal contact for your questions
@@ -52,7 +52,7 @@ You attend a weekend or evening course at a local boating school. The theory is 
 
 You learn the theory through an online platform with videos and exercises. You book the practical training separately at a boating school.
 
-**Cost:** Between €240 and €400 (online course from approx. €40–100, practice from €50–150, exam fee from €148).
+**Cost:** Around €273 to €528 (online course €40–100, practice €50–200, exam fee €148, medical certificate and photo €35–80). Packages combining an online course with practical training start at about €340–400 without the exam fee.
 
 **Pros:**
 - Flexible learning – whenever and wherever you want
@@ -69,10 +69,10 @@ You learn the theory through an online platform with videos and exercises. You b
 
 You learn the theory exclusively with an app (like BoatPass, [now also on iPhone and iPad in the App Store](/en/blog/boatpass-now-on-iphone-and-ipad/)) – directly from the official ELWIS question catalogue. For the practical exam you book a single lesson at a boating school. I have compared separately which features [free boating licence apps](/en/sbf-app-free/) include and which they do not.
 
-**Cost:** Between €200 and €260 (app one-time €7.99–9.99, practice lesson from €50–100, exam fee from €148).
+**Cost:** Around €243 to €438 (app one-time €9.99, practice €50–200, exam fee €148, medical certificate and photo €35–80).
 
 **Pros:**
-- By far the cheapest option
+- The cheapest option
 - Maximum flexibility – study in 5-minute sessions or longer blocks
 - Official question catalogue – you learn exactly the questions that come up in the exam
 - Mistake training – the app prioritises questions you don't know yet
@@ -88,12 +88,13 @@ You learn the theory exclusively with an app (like BoatPass, [now also on iPhone
 
 | Item | In-person course | Online course | App + self-study |
 |---|---|---|---|
-| Theory preparation | €250–400 | €40–100 | €7.99–9.99 |
-| Practical training | included in course | €50–150 | €50–100 |
+| Theory preparation | €350–500 with practice | €40–100 | €9.99 |
+| Practical training | included in course | €50–200 | €50–200 |
 | Exam fee (Coastal) | €148 | €148 | €148 |
-| **Total (approx.)** | **€400–650** | **€240–400** | **€200–260** |
+| Medical certificate and passport photo | €35–80 | €35–80 | €35–80 |
+| **Total (approx.)** | **€535–730** | **€273–528** | **€243–438** |
 
-*(Example calculation for the [SBF Coastal](/en/sbf-coastal/); for the [SBF Inland](/en/sbf-inland/) the exam fee is about €17 lower at €131. Prices vary by region and provider. As of 2026.)*
+*(Example calculation for the [SBF Coastal](/en/sbf-coastal/); for the [SBF Inland](/en/sbf-inland/) the exam fee is about €17 lower at €131. Prices vary by region and provider. You can work out your own case with the [cost calculator](/en/sbf-costs/). As of 2026.)*
 
 ## Which route suits whom?
 
