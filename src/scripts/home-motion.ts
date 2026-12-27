@@ -38,6 +38,9 @@ function initJourney() {
 
   const chips = Array.from(grid.querySelectorAll<HTMLButtonElement>('[data-journey-chip]'));
   const inlines = Array.from(grid.querySelectorAll<HTMLElement>('[data-journey-inline]'));
+  // Deckel über den Balken der Screens (JourneyLive), schalten mit dem Screen um.
+  const live = Array.from(grid.querySelectorAll<HTMLElement>('[data-journey-live]'));
+  const liveInline = Array.from(grid.querySelectorAll<HTMLElement>('[data-journey-live-inline]'));
   const desktop = window.matchMedia('(min-width: 1024px)');
   const idOf = (i: number, k: number) => `${i}-${k}`;
   const countOf = (i: number) => chips.filter((c) => c.dataset.journeyChip?.startsWith(`${i}-`)).length;
@@ -77,6 +80,10 @@ function initJourney() {
       // Unsichtbare Screens laden träge; der gewählte soll sofort kommen.
       if (cid === id && el instanceof HTMLImageElement) el.loading = 'eager';
     });
+    liveInline.forEach((el) => {
+      const cid = el.dataset.journeyLiveInline ?? '';
+      if (cid.startsWith(`${i}-`)) el.classList.toggle('is-active', cid === id);
+    });
     if (i !== current || id === shown) return;
 
     // Der alte Screen bleibt unter dem neuen stehen, bis dessen Wisch-
@@ -87,6 +94,7 @@ function initJourney() {
       s.classList.toggle('is-prev', sid === shown);
       s.classList.toggle('is-active', sid === id);
     });
+    live.forEach((el) => el.classList.toggle('is-active', el.dataset.journeyLive === id));
     shown = id;
     prevTimer = window.setTimeout(() => screens.forEach((s) => s.classList.remove('is-prev')), 950);
   };
@@ -195,6 +203,21 @@ function initJourneyRow() {
     const c = cards[i];
     row.scrollTo({ left: c.offsetLeft - row.offsetLeft - parseFloat(getComputedStyle(row).paddingLeft), behavior: motion ? 'smooth' : 'auto' });
   }));
+}
+
+/* ── Belebte Screens: Balken füllen sich erst, wenn das Handy im Bild steht ── */
+function initJourneyLive() {
+  const io = new IntersectionObserver(
+    (entries) => entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      io.unobserve(e.target);
+      const step = e.target.closest('.hj-step');
+      if (step) step.classList.add('is-seen');
+      else e.target.classList.add('hj-seen');
+    }),
+    { threshold: 0.4 },
+  );
+  document.querySelectorAll('.hj-shot, .hj-phone').forEach((el) => io.observe(el));
 }
 
 /* ── Einblenden beim Scrollen ─────────────────────────────────────────────
@@ -317,6 +340,7 @@ function initSmoothScroll() {
 /* ── Start ────────────────────────────────────────────────────────────── */
 if (motion) {
   initReveals();
+  initJourneyLive();
   initParallax();
   initHeroParallax();
   initSmoothScroll();

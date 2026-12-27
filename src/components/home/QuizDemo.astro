@@ -57,7 +57,7 @@ const idBase = id === 'quiz' ? `hq-${lang}` : id;
 
   <!-- Logbuch-Strichliste: je Frage ein Feld, grün/rot sobald beantwortet. -->
   <ol class="hq-progress" aria-hidden="true">
-    {questions.map((_, i) => <li class:list={['hq-seg', { 'is-current': i === 0 }]} data-seg={i}></li>)}
+    {questions.map((_, i) => <li class:list={['hq-seg', { 'is-current': i === 0 }]} data-seg={i} style={`--i:${i}`}></li>)}
   </ol>
 
   <div class="hq-main">
@@ -152,14 +152,31 @@ const idBase = id === 'quiz' ? `hq-${lang}` : id;
     list-style: none;
   }
   .hq-seg {
+    position: relative;
     flex: 1;
     height: 8px;
+    border-radius: var(--h-r-pill);
+    overflow: hidden;
     background: var(--h-line);
-    transition: background-color 0.3s ease;
   }
-  .hq-seg.is-current { background: var(--h-blue); }
-  .hq-seg.is-right { background: var(--h-stbd); }
-  .hq-seg.is-wrong { background: var(--h-port); }
+  /* Die Füllung läuft von links ein, statt nur die Farbe zu wechseln. */
+  .hq-seg::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--h-blue);
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    transition: transform 0.45s var(--h-ease), background-color 0.3s ease;
+  }
+  .hq-seg.is-current::before, .hq-seg.is-right::before, .hq-seg.is-wrong::before { transform: none; }
+  .hq-seg.is-right::before { background: var(--h-stbd); }
+  .hq-seg.is-wrong::before { background: var(--h-port); }
+  /* Ergebnis: Die zehn Felder laufen einmal nacheinander hoch. */
+  .hq[data-done] .hq-seg { animation: hq-wave 0.5s var(--h-ease) calc(var(--i) * 0.05s); }
+  @keyframes hq-wave { 40% { transform: translateY(-5px); } }
+  .hq[data-done] .hq-result-score { animation: hq-score 0.7s var(--h-ease) 0.2s both; }
+  @keyframes hq-score { from { opacity: 0; transform: translateY(16px) scale(0.94); } }
 
   .hq-main { padding: 4px 18px 18px; }
   @media (max-width: 639px) {
@@ -377,8 +394,8 @@ const idBase = id === 'quiz' ? `hq-${lang}` : id;
   .hq-restart:hover { text-decoration: underline; text-underline-offset: 4px; }
 
   @media (prefers-reduced-motion: reduce) {
-    .hq-feedback, .hq-answer, .hq-key, .hq-seg, .hq-next, .hq-next svg { transition: none; }
-    .hq-item:not([hidden]), .hq-result:not([hidden]) { animation: none; }
+    .hq-feedback, .hq-answer, .hq-key, .hq-seg::before, .hq-next, .hq-next svg { transition: none; }
+    .hq-item:not([hidden]), .hq-result:not([hidden]), .hq[data-done] .hq-seg, .hq[data-done] .hq-result-score { animation: none; }
   }
 </style>
 
@@ -475,6 +492,7 @@ const idBase = id === 'quiz' ? `hq-${lang}` : id;
           const ratio = score / total;
           resultText.textContent = (ratio >= 0.8 ? d.resultHigh : ratio >= 0.5 ? d.resultMid : d.resultLow) ?? '';
           result.hidden = false;
+          quiz.dataset.done = '';
           if (counterText) counterText.textContent = '';
           status.textContent = `${resultScore.textContent}. ${resultText.textContent}`;
           resultScore.focus({ preventScroll: true });
@@ -488,6 +506,7 @@ const idBase = id === 'quiz' ? `hq-${lang}` : id;
       items.forEach(resetItem);
       segs.forEach((s) => s.classList.remove('is-right', 'is-wrong'));
       delete quiz.dataset.started;
+      delete quiz.dataset.done;
       status.textContent = '';
       show(0);
       items[0].querySelector<HTMLElement>('.hq-question')?.focus({ preventScroll: true });

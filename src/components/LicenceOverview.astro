@@ -43,9 +43,9 @@ const radio = [
 <section class="pg-section">
   <h2 class="pg-h2">{de ? 'Ans Steuer: Sportbootführerschein' : 'At the helm: boating licence'}</h2>
   <div class="lo-two">
-    {licences.map((l) => (
+    {licences.map((l, i) => (
       <a class="lo-card" href={l.href}>
-        <span class="lo-photo">
+        <span class="lo-photo" data-vt={i === 0 ? 'binnen' : 'see'}>
           <ThemePicture day={l.day} dusk={l.dusk} widths={[640, 1024]} sizes="(min-width: 760px) 580px, 100vw" />
         </span>
         <span class="lo-body">

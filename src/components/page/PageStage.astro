@@ -41,7 +41,7 @@ const altText = screen === 'nav'
   : screen && (lang === 'de' ? `Lernen für ${alt[screen]} in der BoatPass-App` : `Studying for ${alt[screen]} in the BoatPass app`);
 ---
 
-<div class:list={['pg-stage', !screen && 'pg-stage--photo']}>
+<div class:list={['pg-stage', !screen && 'pg-stage--photo']} data-vt={eager ? photo : undefined}>
   <ThemePicture day={photos[photo][0]} dusk={photos[photo][1]} widths={[560, 1024]} sizes="(min-width: 1024px) 520px, 100vw" class="pg-stage-photo" eager={eager} />
   {app && (
     <div class="pg-phone">

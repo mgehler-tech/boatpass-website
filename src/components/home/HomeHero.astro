@@ -101,7 +101,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
       <!-- Foto-Paneel mit Schein-Wähler: Die Chips wechseln die Prüfungsfrage,
            die Faktenzeile und die Szene dahinter (Binnen, See, Funk). Ohne
            JavaScript bleibt SBF Binnen stehen, die Lösung ist dann sichtbar. -->
-      <div class="hh-visual hh-panel" data-hero-picker>
+      <div class="hh-visual hh-panel" data-hero-picker data-vt="binnen">
         <HeroPhoto active="binnen" />
 
         <div class="hh-picker">
@@ -635,7 +635,10 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
       });
       panel?.setAttribute('aria-labelledby', tab.id);
       stage.showShot(key);
-      if (tab.dataset.scene) stage.showScene(tab.dataset.scene);
+      if (tab.dataset.scene) {
+        stage.showScene(tab.dataset.scene);
+        root.dataset.vt = tab.dataset.scene;
+      }
       facts.forEach((f) => {
         const on = f.dataset.license === key;
         if (on && f.hidden && motion()) {

@@ -151,6 +151,32 @@ html.dark {
 .h-js-only { display: none; }
 .h-js .h-js-only { display: block; }
 
+/* ── Übergänge zwischen Seiten (View Transitions, ohne JavaScript) ───────
+   Eingeschaltet im BaseLayout (@view-transition muss vor dem ersten Rendern
+   feststehen, also inline). Die Kopfzeile bleibt stehen, der Inhalt blendet kurz über. Fotos derselben
+   Szene (Hero, Schein-Übersicht, Seitenkopf der Scheinseiten) gleiten dabei
+   ineinander. Browser ohne Unterstützung laden wie bisher. Jeder Name darf je
+   Seite nur einmal vorkommen, sonst entfällt der Übergang. */
+@media (prefers-reduced-motion: no-preference) {
+  .site-header { view-transition-name: site-header; }
+  [data-vt='binnen'] { view-transition-name: scene-binnen; }
+  [data-vt='see'] { view-transition-name: scene-see; }
+  [data-vt='funk'] { view-transition-name: scene-funk; }
+  ::view-transition-group(site-header) { z-index: 10; animation-duration: 0.2s; }
+  ::view-transition-old(root) { animation-duration: 0.16s; }
+  ::view-transition-new(root) { animation-duration: 0.28s; }
+  ::view-transition-group(scene-binnen),
+  ::view-transition-group(scene-see),
+  ::view-transition-group(scene-funk) { animation-duration: 0.5s; animation-timing-function: var(--h-ease); }
+  ::view-transition-image-pair(scene-binnen),
+  ::view-transition-image-pair(scene-see),
+  ::view-transition-image-pair(scene-funk) { overflow: hidden; border-radius: var(--h-r-lg); }
+  /* Alt und neu haben andere Seitenverhältnisse: beschneiden statt verzerren. */
+  ::view-transition-old(scene-binnen), ::view-transition-new(scene-binnen),
+  ::view-transition-old(scene-see), ::view-transition-new(scene-see),
+  ::view-transition-old(scene-funk), ::view-transition-new(scene-funk) { width: 100%; height: 100%; object-fit: cover; }
+}
+
 /* ── Layout ─────────────────────────────────────────────────────────── */
 .h-container {
   width: 100%;
@@ -279,6 +305,22 @@ html.dark .h-seg-opt[aria-pressed='true'] {
 @media (prefers-reduced-motion: reduce) {
   .h-btn, .h-btn-arrow, .h-seg-opt { transition: none; }
 }
+
+/* ── Reaktionen im Quiz (Hero-Frage und Lernweg-Quiz) ───────────────────
+   Richtig hebt sich kurz an, falsch zuckt zweimal; der Haken bzw. das Kreuz
+   springt in den Buchstabenkreis. Farbe, Zeichen und Text tragen die Aussage,
+   die Bewegung unterstreicht sie nur. */
+@media (prefers-reduced-motion: no-preference) {
+  .hq-answer:active:not([aria-disabled='true']),
+  .hhq-answer:active:not([aria-disabled='true']) { transform: scale(0.985); }
+  .is-correct[aria-pressed='true'] { animation: q-right 0.5s var(--h-ease); }
+  .is-wrong[aria-pressed='true'] { animation: q-wrong 0.36s ease-out; }
+  .is-correct > .hq-key svg, .is-correct > .hhq-key svg,
+  .is-wrong > .hq-key svg, .is-wrong > .hhq-key svg { animation: q-mark 0.45s var(--h-ease) both; }
+}
+@keyframes q-right { 35% { transform: scale(1.025); } }
+@keyframes q-wrong { 20% { transform: translateX(-5px); } 45% { transform: translateX(4px); } 70% { transform: translateX(-2px); } }
+@keyframes q-mark { from { transform: scale(0.3); } }
 
 /* ── Ziffern und Geräteweiche (seitenweit; vorher nur home.css) ──────── */
 .h-num { font-variant-numeric: tabular-nums; }

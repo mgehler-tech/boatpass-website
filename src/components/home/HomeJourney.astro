@@ -19,6 +19,7 @@
 import { Image } from 'astro:assets';
 import SectionHead from './SectionHead.astro';
 import QuizDemo from './QuizDemo.astro';
+import JourneyLive from './JourneyLive.astro';
 import { useTranslations } from '../../i18n/index';
 interface Props {
   lang: 'de' | 'en';
@@ -148,6 +149,9 @@ const papers = de
                             data-journey-inline={`${i}-${k}`}
                           />
                         ))}
+                        {step.screens.map((sc, k) => (
+                          <span class:list={['hj-live hj-live--inline', { 'is-active': k === 0, 'is-mobile': k === MOBILE_SCREEN[i] }]} data-journey-live-inline={`${i}-${k}`} aria-hidden="true"><JourneyLive name={sc.name} /></span>
+                        ))}
                       </div>
                     </div>
                   </figure>
@@ -220,6 +224,11 @@ const papers = de
                       class:list={['hj-screen', { 'is-active': i === 0 && k === 0 }]}
                       data-journey-screen={`${i}-${k}`}
                     />
+                  )),
+                )}
+                {steps.map((step, i) =>
+                  step.screens.map((sc, k) => (
+                    <span class:list={['hj-live hj-live--stage', { 'is-active': i === 0 && k === 0 }]} data-journey-live={`${i}-${k}`} aria-hidden="true"><JourneyLive name={sc.name} /></span>
                   )),
                 )}
               </div>
@@ -440,7 +449,47 @@ const papers = de
     .hj-screen.is-active { clip-path: inset(0 0 0 0); z-index: 2; }
   }
 
+  /* ── Belebte Screens (JourneyLive): Deckel über den Balken ziehen sich
+     zurück, sobald der Screen gezeigt wird. Nur mit h-motion. ── */
+  .hj-live { display: none; }
+  .h-motion .hj-live { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+  .hj-lid {
+    position: absolute;
+    border-radius: var(--h-r-pill);
+    background: #D4DCE5;
+    transform-origin: 100% 50%;
+  }
+  @property --hj-ring { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+  .hj-ring {
+    position: absolute;
+    left: 29.8%;
+    top: 16.22%;
+    width: 40.4%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #DDFCE6;
+    -webkit-mask: conic-gradient(transparent var(--hj-ring), #000 0), radial-gradient(closest-side, transparent 76%, #000 77%);
+    mask: conic-gradient(transparent var(--hj-ring), #000 0), radial-gradient(closest-side, transparent 76%, #000 77%);
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+  }
+  @keyframes hj-fill { to { transform: scaleX(0); } }
+  @keyframes hj-ring { to { --hj-ring: 360deg; } }
+  @media (max-width: 1023.98px) {
+    .h-motion .hj-step:not([data-picked]) .hj-live--inline.is-mobile,
+    .h-motion .hj-step[data-picked] .hj-live--inline.is-active { display: block; }
+    .hj-step.is-seen .hj-live--inline .hj-lid { animation: hj-fill 1.1s var(--h-ease) calc(0.25s + var(--i) * 0.09s) both; }
+    .hj-step.is-seen .hj-live--inline .hj-ring { animation: hj-ring 1.4s cubic-bezier(0.65, 0, 0.35, 1) 0.25s both; }
+  }
+  @media (min-width: 1024px) {
+    .h-motion .hj-live--stage { display: block; clip-path: inset(100% 0 0 0); }
+    .h-motion .hj-live--stage.is-active { clip-path: inset(0 0 0 0); transition: clip-path 0.9s var(--h-ease); }
+    .hj-seen .hj-live--stage.is-active .hj-lid { animation: hj-fill 1.2s var(--h-ease) calc(0.55s + var(--i) * 0.09s) both; }
+    .hj-seen .hj-live--stage.is-active .hj-ring { animation: hj-ring 1.5s cubic-bezier(0.65, 0, 0.35, 1) 0.55s both; }
+  }
+
   @media (prefers-reduced-motion: reduce) {
+    .hj-live { display: none !important; }
     .hj-screen, .hj-marker, .hj-inline, .hj-chip, .hj-dots button::before { transition: none !important; }
   }
 </style>

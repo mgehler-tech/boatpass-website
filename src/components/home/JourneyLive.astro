@@ -1,0 +1,31 @@
+---
+// Belebt einen App-Screen im Lernweg: Über den Balken des echten Screenshots
+// liegen Deckel in der Farbe der leeren Balken. Wird der Screen aktiv, ziehen sie
+// sich nach rechts zurück und die Balken füllen sich; beim Ergebnis zeichnet
+// sich der Ring. Ohne h-motion gibt es keine Deckel, der Screenshot steht fertig da.
+//
+// Werte in Pixeln der Originalscreens (900 × 1956; DE und EN haben dasselbe
+// Layout): links, rechts, oben, unten. Bei neuen Screenshots neu messen.
+interface Props { name: string }
+const { name } = Astro.props;
+type Bar = [number, number, number, number];
+const rows = (x0: number, x1: number, tops: number[], h: number): Bar[] => tops.map((y) => [x0, x1, y, y + h]);
+const BARS: Record<string, Bar[]> = {
+  start: [[72, 828, 675, 690]],
+  plan: [[72, 828, 395, 410]],
+  topics: rows(202, 778, [895, 1078, 1262, 1445, 1629], 7),
+  logbook: [[72, 828, 465, 483], ...rows(188, 779, [1323, 1466, 1611, 1755], 7)],
+  result: rows(162, 780, [1063, 1207, 1351], 20),
+};
+const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(3)}%`;
+// Das Handy (1080:2340) ist einen Hauch breiter als der Screen: object-fit
+// beschneidet oben und unten gleich viel, die Höhen rücken entsprechend.
+const K = (1956 / 900) / (2340 / 1080);
+const top = (y: number) => `${(((y / 1956 - 0.5) * K + 0.5) * 100).toFixed(3)}%`;
+const bars = BARS[name] ?? [];
+---
+
+{bars.map(([x0, x1, y0, y1], i) => (
+  <i class="hj-lid" style={`left:${pct(x0 - 2, 900)};top:${top(y0 - 3)};width:${pct(x1 - x0 + 4, 900)};height:${pct((y1 - y0 + 7) * K, 1956)};--i:${i}`}></i>
+))}
+{name === 'result' && <i class="hj-ring"></i>}

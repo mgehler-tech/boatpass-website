@@ -62,6 +62,8 @@ const { title, description, lang, ogImage, ogImageWidth, ogImageHeight, type, sh
   })();
 </script>
     <meta charset="UTF-8" />
+    <!-- Weiche Übergänge zwischen Seiten, Regeln dazu in brand.css. -->
+    <style is:inline>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light dark" />
     <link rel="preload" href={interLatin} as="font" type="font/woff2" crossorigin />
