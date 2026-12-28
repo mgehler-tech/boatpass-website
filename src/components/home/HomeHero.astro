@@ -30,6 +30,7 @@ import StoreCta from './StoreCta.astro';
 import StoreBadges from '../StoreBadges.astro';
 import HeroPhoto from './HeroPhoto.astro';
 import HeroQuestion from './HeroQuestion.astro';
+import LoadHint from '../LoadHint.astro';
 import StoreRating from '../StoreRating.astro';
 import Icon from '../Icon.astro';
 import { useTranslations } from '../../i18n/index';
@@ -105,7 +106,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
         <HeroPhoto active="binnen" />
 
         <div class="hh-picker">
-          <div class="hh-chips" role="tablist" aria-label={h.heroPickerLabel}>
+          <div class="hh-chips" role="tablist" aria-label={h.heroPickerLabel} data-live-only>
             {licenses.map((l, i) => (
               <button
                 type="button"
@@ -122,6 +123,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
               </button>
             ))}
           </div>
+          <LoadHint lang={lang} root="[data-hero-picker]" />
         </div>
 
         <div class="hh-stage" id="hh-stage" role="tabpanel" aria-labelledby="hh-tab-binnen">
@@ -688,5 +690,6 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
         select(tabs[next], true);
       });
     });
+    root.dataset.ready = '';
   }
 </script>

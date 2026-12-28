@@ -1,0 +1,36 @@
+---
+// Hinweis, wenn die Skriptdatei eines Bausteins nicht ankommt (Netzfehler, gerade
+// läuft eine Veröffentlichung). Das Skript des Bausteins setzt am Ende data-ready
+// an sein Wurzelelement (`root`). Fehlt das beim load-Ereignis (Modul-Skripte
+// laufen immer davor), bekommt die Wurzel data-dead:
+//   – was ohne Skript nichts tut (data-live-only), verschwindet,
+//   – verdeckte Lösungen stehen wieder da wie ohne JavaScript,
+//   – der Hinweis erscheint. Ohne Text wird nur ausgeblendet.
+interface Props {
+  lang: 'de' | 'en';
+  /** Selektor des Wurzelelements. */
+  root: string;
+  text?: string;
+}
+const { lang, root, text } = Astro.props;
+---
+
+<p class="pg-notice pg-notice--error load-hint" role="alert" data-load-hint={root} hidden>{text && <Fragment>{text}{' '}<a href="">{lang === 'de' ? 'Seite neu laden' : 'Reload the page'}</a></Fragment>}</p>
+<script is:inline>
+  (function () {
+    var hint = document.currentScript.previousElementSibling;
+    addEventListener('load', function () {
+      var root = document.querySelector(hint.dataset.loadHint);
+      if (!root || 'ready' in root.dataset) return;
+      root.dataset.dead = '';
+      root.querySelectorAll('[data-mode="test"]').forEach(function (el) { el.removeAttribute('data-mode'); });
+      hint.hidden = !hint.textContent.trim();
+    });
+  })();
+</script>
+
+<style is:global>
+  [data-dead] [data-live-only], [data-live-only][data-dead] { display: none !important; }
+  .load-hint { margin: 16px 0; }
+  .load-hint a { color: inherit; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
+</style>

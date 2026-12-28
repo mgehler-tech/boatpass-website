@@ -431,6 +431,11 @@ fieldset.pt-q .cq-num { display: block; }
 .pt-opt:has(input:checked) .cq-key { border-color: var(--h-blue); background: var(--h-blue); color: #fff; }
 .pt-opt:has(input:focus-visible) { outline: 2px solid var(--h-blue); outline-offset: 2px; }
 .pt-opt:has(input:disabled) { cursor: default; }
+/* Ältere Browser ohne :has(): Die Wahl zeigt der Buchstabe neben dem Feld. */
+@supports not selector(:has(*)) {
+  .pt-opt input:checked:not(:disabled) ~ .cq-key { border-color: var(--h-blue); background: var(--h-blue); color: #fff; }
+  .pt-opt input:focus-visible ~ .cq-key { outline: 2px solid var(--h-blue); outline-offset: 2px; }
+}
 .pt-opt.is-correct, .pt-opt.is-correct:has(input:checked) { border-color: var(--h-stbd); background: var(--h-stbd-wash); }
 .pt-opt.is-correct .cq-key, .pt-opt.is-correct:has(input:checked) .cq-key { border-color: var(--h-stbd); background: var(--h-stbd); color: #fff; }
 .pt-opt.is-chosen-wrong, .pt-opt.is-chosen-wrong:has(input:checked) { border-color: var(--h-port); background: var(--h-port-wash); }
@@ -549,7 +554,7 @@ fieldset.pt-q .cq-num { display: block; }
   .cq-end-actions .h-btn { border: 2px solid ButtonText; }
   .cq-progress-fill, .pt-meter-fill { background: Highlight; forced-color-adjust: none; }
   .cq-progress-track, .pt-meter { outline: 1px solid CanvasText; }
-  .cq-mode[aria-pressed='true'], .pt-bar-btn[aria-pressed='true'] { background: Highlight; color: HighlightText; forced-color-adjust: none; }
+  .cq-mode[aria-pressed='true'], html.dark .cq-mode[aria-pressed='true'], .pt-bar-btn[aria-pressed='true'] { background: Highlight; color: HighlightText; forced-color-adjust: none; }
 }
 
 /* Themenseite am Handy: Den Hinweis zur Antwortreihenfolge erklärt der

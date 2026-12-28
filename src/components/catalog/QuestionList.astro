@@ -7,6 +7,7 @@
 // Selbsttest bleibt. Die Antworten je Thema liegen ebenfalls in der Sitzung:
 // Umschalten und Neuladen kosten nichts mehr (Runde 4, Nr. 1).
 import Icon from '../Icon.astro';
+import LoadHint from '../LoadHint.astro';
 import QuestionCard from './QuestionCard.astro';
 import AppTeaser from './AppTeaser.astro';
 import type { CatalogKey, CatalogQuestion, Lang } from '../../data/catalog';
@@ -62,7 +63,7 @@ const text = de
       ? 'Antwort A ist im amtlichen Katalog immer die richtige. Im Selbsttest werden die Antworten gemischt und erst nach deiner Wahl aufgelöst.'
       : 'In the official catalogue answer A is always the correct one. The self-test shuffles the answers and only reveals them after you choose.'}
   </p>
-  <div class="cq-toolbar h-js-only" data-cq-bar>
+  <div class="cq-toolbar h-js-only" data-cq-bar data-live-only>
     <div class="cq-modes" role="group" aria-label={de ? 'Ansicht der Fragen' : 'Question view'}>
       <button type="button" class="cq-mode" aria-pressed="true" data-cq-mode="read">{de ? 'Mit Lösung lesen' : 'Read with answers'}</button>
       <button type="button" class="cq-mode" aria-pressed="false" data-cq-mode="test">{de ? 'Selbst testen' : 'Test yourself'}</button>
@@ -72,6 +73,8 @@ const text = de
       <span class="cq-progress-text h-num" data-cq-progress-text data-template={de ? '{n} von {total}: {right} richtig, {wrong} falsch' : '{n} of {total}: {right} correct, {wrong} wrong'}></span>
     </div>
   </div>
+
+  <LoadHint lang={lang} root=".cq-section-list" text={de ? 'Der Selbsttest konnte nicht geladen werden. Zum Lesen sind alle Fragen da.' : 'The self-test could not be loaded. All questions are here to read.'} />
 
   {/* Steht nicht in der klebenden Leiste, damit die flach bleibt. */}
   <button type="button" class="pt-link cq-again" data-cq-again hidden>{text.again}</button>
@@ -263,5 +266,6 @@ const text = de
     // Aus der Vorseite übernommener Selbsttest. Deep-Links auf eine Frage
     // (#frage-12, z. B. aus dem Fragebogen) zeigen immer die Lösung.
     if (read(MODE) === 'test' && !/^#(frage|question)-/.test(location.hash)) apply(true);
+    section.dataset.ready = '';
   }
 </script>

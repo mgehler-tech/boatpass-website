@@ -85,4 +85,4 @@ The **BoatPass app** is up to date: you study with the current complete UBI ques
 
 ## Sources
 
-- [ABVT of the WSV – UBI VHF radio certificate](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UKW-Sprechfunkzeugnisse/UBI_node.html) – UBI complete question catalogue 2026, question distribution, practice papers and radio table (valid from 1 October 2026)
+- [ABVT of the WSV – UBI VHF radio certificate](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UBI/UBI_node.html) – UBI complete question catalogue 2026, question distribution, practice papers and radio table (valid from 1 October 2026)

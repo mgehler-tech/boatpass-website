@@ -41,12 +41,12 @@ const plans = [
   <fieldset class="cb-tabs">
     <legend class="sr-only">{t.pick}</legend>
     {plans.map((p, i) => (
-      <label class="cb-tab"><input type="radio" name="cb-plan" value={p.key} checked={i === 0} autocomplete="off" /><span>{p.tab}</span></label>
+      <label class="cb-tab"><input type="radio" name="cb-plan" value={p.key} checked={i === 0} /><span>{p.tab}</span></label>
     ))}
   </fieldset>
 
   {plans.map((p) => (
-    <div class="cb-plan" data-cb={p.key}>
+    <div class="cb-plan" data-cb={p.key} data-tab={p.tab}>
       <div class="cb-way">
         <p class="cb-head"><strong>{t.self}</strong><span class="cb-sum h-num">{t.from} {price(p.fee + p.app)}</span></p>
         <div class="cb-bar" aria-hidden="true">
@@ -92,13 +92,19 @@ const plans = [
   .cb-tab input:checked + span { background: var(--h-card); color: var(--h-ink); box-shadow: 0 1px 3px rgb(11 21 48 / 0.14); }
   :global(html.dark) .cb-tab input:checked + span { background: color-mix(in srgb, #fff 14%, transparent); box-shadow: none; }
   .cb-tab input:focus-visible + span { outline: 3px solid var(--h-blue); outline-offset: 2px; }
-  @media (forced-colors: active) { .cb-tab input:checked + span { background: Highlight; color: HighlightText; forced-color-adjust: none; } }
+  @media (forced-colors: active) { .cb-tab input:checked + span, :global(html.dark) .cb-tab input:checked + span { background: Highlight; color: HighlightText; forced-color-adjust: none; } }
   /* Gedruckt nur der gewählte Schein, ohne die beiden anderen Knöpfe. */
   @media print { .cb-tab:not(:has(:checked)) { display: none; } }
   .cb-plan { display: none; }
   .cb:has([value='binnen']:checked) [data-cb='binnen'],
   .cb:has([value='see']:checked) [data-cb='see'],
   .cb:has([value='beide']:checked) [data-cb='beide'] { display: block; }
+  /* Ältere Browser ohne :has(): alle Scheine untereinander statt einer leeren Karte. */
+  @supports not selector(:has(*)) {
+    .cb-tabs { display: none; }
+    .cb-plan { display: block; }
+    .cb-plan::before { content: attr(data-tab); display: block; margin: 28px 0 -10px; font: 650 var(--h-t4)/1.4 var(--h-sans); color: var(--h-ink); }
+  }
   .cb-way { margin-top: 26px; }
   .cb-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 16px; margin: 0; font-size: var(--h-t4); color: var(--h-ink); }
   .cb-head strong { font-weight: 650; }

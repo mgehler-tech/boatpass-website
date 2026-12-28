@@ -5,6 +5,7 @@
 // Skript bleibt die Lösung sichtbar.
 import '../../styles/cq-card.css';
 import '../../styles/article-question.css';
+import LoadHint from '../LoadHint.astro';
 import QuestionCard from './QuestionCard.astro';
 import { CARD_TEXT } from '../../scripts/cq-card';
 import { CATALOGS, TOPICS, fixedOrder, question, questionUrl, topicUrl, type CatalogKey, type Lang } from '../../data/catalog';
@@ -25,6 +26,7 @@ const text = CARD_TEXT[lang];
 
 <section class="aq" aria-labelledby="aq-title" data-aq data-text={JSON.stringify(text)}>
   <p class="aq-title" id="aq-title">{de ? 'So wird das gefragt' : 'How the exam asks it'}</p>
+  <LoadHint lang={lang} root="[data-aq]" text={de ? 'Die Frage zum Antippen konnte nicht geladen werden. Deshalb steht die Lösung schon da.' : 'The interactive question could not be loaded, so the solution is already shown.'} />
   <div class="cq-list" data-aq-list>
     <QuestionCard
       lang={lang}
@@ -59,5 +61,6 @@ const text = CARD_TEXT[lang];
       if (!li || 'answered' in card.dataset) return;
       mark(card, Number(li.dataset.i), text);
     });
+    box.dataset.ready = '';
   }
 </script>

@@ -101,5 +101,5 @@ Du willst direkt loslegen? Lade **BoatPass** über [boatpass.de/app](/app/) und 
 ## Quellen
 
 - [ELWIS – Fragenkatalog Binnen](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html) und [Fragenkatalog See](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html) – 300 Fragen Binnen, 285 Fragen und 15 Navigationsaufgaben See
-- [ABVT der WSV – UKW-Sprechfunkzeugnis UBI](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UKW-Sprechfunkzeugnisse/UBI_node.html) – Gesamtfragenkatalog UBI 2026 mit 130 Fragen
+- [ABVT der WSV – UKW-Sprechfunkzeugnis UBI](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UBI/UBI_node.html) – Gesamtfragenkatalog UBI 2026 mit 130 Fragen
 - [ELWIS – Sprechfunkzeugnisse](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Sprechfunkzeugnisse-node.html) – Fragenkataloge SRC (180 Fragen) und LRC (76 zusätzliche Fragen)

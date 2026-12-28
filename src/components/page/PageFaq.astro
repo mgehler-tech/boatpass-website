@@ -34,6 +34,19 @@ const H = `h${level}` as 'h2' | 'h3';
   ))}
 </div>
 
+<script>
+  // Drucken mit allen Antworten: print.css klappt sie über ::details-content auf.
+  // Browser, die das nicht kennen, öffnen sie hier und schließen sie danach wieder.
+  if (!CSS.supports('selector(::details-content)')) {
+    let opened: HTMLDetailsElement[] = [];
+    addEventListener('beforeprint', () => {
+      opened = [...document.querySelectorAll<HTMLDetailsElement>('.pg-faq-item:not([open])')];
+      opened.forEach((d) => { d.open = true; });
+    });
+    addEventListener('afterprint', () => { opened.forEach((d) => { d.open = false; }); opened = []; });
+  }
+</script>
+
 <style is:global>
   .pg-faq {
     overflow: hidden;

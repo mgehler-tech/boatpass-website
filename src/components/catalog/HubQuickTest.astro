@@ -5,6 +5,7 @@
 // Alle fünf stehen im HTML; das Skript zeigt jeweils eine. Ohne JavaScript
 // sind sie eine lesbare Liste mit markierter Lösung.
 import Icon from '../Icon.astro';
+import LoadHint from '../LoadHint.astro';
 import QuestionCard from './QuestionCard.astro';
 import { CARD_TEXT } from '../../scripts/cq-card';
 import { CATALOGS, HUB_QUESTIONS, fixedOrder, practiceUrl, question, questionUrl, type Lang } from '../../data/catalog';
@@ -32,7 +33,8 @@ const text = {
       ? 'Amtlicher Wortlaut, Antworten gemischt. Tipp eine Antwort an, die Lösung kommt sofort.'
       : 'Questions from the official catalogue, answers shuffled. Tap an answer to see the solution right away.'}
   </p>
-  <p class="hqt-count h-num h-js-only" data-hqt-count>{text.counter.replace('{n}', '1').replace('{total}', String(items.length))}</p>
+  <p class="hqt-count h-num h-js-only" data-hqt-count data-live-only>{text.counter.replace('{n}', '1').replace('{total}', String(items.length))}</p>
+  <LoadHint lang={lang} root="[data-hqt]" text={de ? 'Der Schnelltest konnte nicht geladen werden. Deshalb stehen die Lösungen schon da.' : 'The quick test could not be loaded, so the solutions are already shown.'} />
   <div class="cq-list" data-hqt-list>
     {items.map(([key, n], i) => (
       <div class="hqt-item" data-hqt-item data-current={i === 0 ? '' : undefined}>
@@ -122,5 +124,6 @@ const text = {
         if (answered++ === 0) window.plausible?.('selftest_start', { props: { catalog: box.dataset.catalog ?? '' } });
       });
     });
+    box.dataset.ready = '';
   }
 </script>

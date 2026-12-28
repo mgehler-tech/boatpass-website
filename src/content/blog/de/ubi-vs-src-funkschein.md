@@ -131,7 +131,7 @@ Die **BoatPass-App** hilft dir bei der [Vorbereitung auf UBI und SRC](/funkschei
 
 ## Quellen
 
-- [ABVT der WSV – UKW-Sprechfunkzeugnis UBI](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UKW-Sprechfunkzeugnisse/UBI_node.html) – Prüfungsausschüsse bei DSV und DMYV, 22 Fragen in 60 Minuten (17 zum Bestehen), verkürzte Ergänzungsprüfung für SRC- und LRC-Inhaber, neuer Fragenkatalog ab 1. Oktober 2026
+- [ABVT der WSV – UKW-Sprechfunkzeugnis UBI](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UBI/UBI_node.html) – Prüfungsausschüsse bei DSV und DMYV, 22 Fragen in 60 Minuten (17 zum Bestehen), verkürzte Ergänzungsprüfung für SRC- und LRC-Inhaber, neuer Fragenkatalog ab 1. Oktober 2026
 - [Durchführungsrichtlinien Funkbetriebszeugnisse (ELWIS, PDF)](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Durchfuehrungsrichtlinien-Funkbetriebszeugnisse/Durchfuehrungsrichtlinie.pdf?__blob=publicationFile&v=3) – SRC-Fragebogen mit 30 Minuten Bearbeitungszeit, bestanden ab 19 von 24 Punkten
 - [Portal für Sportbootführerscheine des DSV: UBI](https://www.sportbootfuehrerscheine.org/fuehrerscheine-funk/ubi-ukw-sprechfunkzeugnis/) und [SRC](https://www.sportbootfuehrerscheine.org/fuehrerscheine-funk/src-short-range-certificate/) – Mindestalter 15 Jahre, Prüfungsablauf und Gebühren von 108,71 € bzw. 127,88 € (Stand Oktober 2026)
 - [UBI-Gesamtfragenkatalog 2026 (ABVT, PDF)](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/SharedDocs/Downloads/UBI_Gesamtfragenkatalog_2026-10.pdf?__blob=publicationFile&v=5) und [Fragenkatalog SRC (ELWIS, PDF)](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Fragenkatalog-SRC-2018.pdf?__blob=publicationFile&v=3) – 130 bzw. 180 amtliche Prüfungsfragen

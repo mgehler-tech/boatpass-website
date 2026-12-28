@@ -101,5 +101,5 @@ Want to get started right away? Get **BoatPass** via [boatpass.de/en/app](/en/ap
 ## Sources
 
 - [ELWIS – inland question catalogue](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html) and [coastal question catalogue](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html) – 300 inland questions, 285 coastal questions and 15 navigation tasks
-- [ABVT (Federal Waterways Administration) – UBI radio certificate](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UKW-Sprechfunkzeugnisse/UBI_node.html) – UBI question catalogue 2026 with 130 questions
+- [ABVT (Federal Waterways Administration) – UBI radio certificate](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UBI/UBI_node.html) – UBI question catalogue 2026 with 130 questions
 - [ELWIS – radio certificates](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Sprechfunkzeugnisse-node.html) – question catalogues for SRC (180 questions) and LRC (76 additional questions)

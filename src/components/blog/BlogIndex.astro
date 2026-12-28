@@ -9,6 +9,7 @@ import type { ImageMetadata } from 'astro';
 import { getImage } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Icon from '../Icon.astro';
+import LoadHint from '../LoadHint.astro';
 import DisplayFontPreload from '../page/DisplayFontPreload.astro';
 import PageHead from '../page/PageHead.astro';
 import StoreCta from '../home/StoreCta.astro';
@@ -150,10 +151,10 @@ const breadcrumbSchema = {
           <span class="blog-all-sub">{t.sort}</span>
         </div>
 
-        <div class="blog-toolbar">
+        <div class="blog-toolbar" data-live-only>
           <div class="pg-search">
             <Icon name="search" size={20} strokeWidth={2} />
-            <input type="search" id="blog-search" placeholder={t.search} autocomplete="off" aria-label={t.search} aria-controls="blog-list" />
+            <input type="search" id="blog-search" placeholder={t.search} aria-label={t.search} aria-controls="blog-list" />
           </div>
           <div class="blog-categories" id="blog-categories" role="group" aria-label={t.filter}>
             <button type="button" class="cat-btn active" data-cat="all" aria-pressed="true">{t.every} <span class="cat-count">{totalCount}</span></button>
@@ -165,6 +166,7 @@ const breadcrumbSchema = {
           </div>
         </div>
 
+        <LoadHint lang={lang} root=".blog-all" text={de ? 'Suche und Filter konnten nicht geladen werden. Hier stehen alle Artikel.' : 'Search and filters could not be loaded. All articles are listed here.'} />
         <p id="blog-cat-desc" class="blog-cat-desc" hidden></p>
         <!-- Wird vom Skript befüllt; aria-live erst nach dem ersten Befüllen,
              damit der Ladezustand nicht ungefragt vorgelesen wird. -->
@@ -271,6 +273,7 @@ const breadcrumbSchema = {
   .cat-btn.active { background: var(--h-ink); color: var(--h-paper); border-color: var(--h-ink); }
   .cat-count { font-weight: 450; color: var(--h-muted); }
   .cat-btn.active .cat-count { color: inherit; }
+  @media (forced-colors: active) { .cat-btn.active { border-color: Highlight; background: Highlight; color: HighlightText; forced-color-adjust: none; } }
   /* Am Handy eine wischbare Zeile statt drei Zeilen Chips vor der Liste. */
   @media (max-width: 639.98px) {
     .blog-categories {
@@ -293,8 +296,8 @@ const breadcrumbSchema = {
   .blog-list { margin: 0; padding: 0; list-style: none; background: var(--h-card); border-radius: var(--h-r); overflow: clip; }
   /* Vor dem Skript-Lauf schon auf die erste Tranche kürzen (h-js setzt das
      BaseLayout vor dem ersten Paint). Zeile 1 steht schon als Aufmacher oben. */
-  :global(.h-js) .blog-list:not(.is-ready) > :global(.blog-row:nth-child(n+14)),
-  :global(.h-js) .blog-list:not(.is-ready) > :global(.blog-row:first-child) { display: none; }
+  :global(.h-js) .blog-all:not([data-dead]) .blog-list:not(.is-ready) > :global(.blog-row:nth-child(n+14)),
+  :global(.h-js) .blog-all:not([data-dead]) .blog-list:not(.is-ready) > :global(.blog-row:first-child) { display: none; }
 
   .blog-noresults { padding: 24px 20px; font-size: var(--h-t4); line-height: 1.5; color: var(--h-text); background: var(--h-card); border-radius: var(--h-r); }
   .blog-noresults p { margin: 0 0 14px; }
@@ -338,7 +341,7 @@ const breadcrumbSchema = {
 </style>
 
 <script>
-  import { parse, score, via } from '../../scripts/search-text';
+  import { parse, score, tidy, via } from '../../scripts/search-text';
   /* Suche, Kategorie-Filter und „Mehr laden".
      - Gefiltert wird immer über ALLE Zeilen, nicht nur über die sichtbare Tranche.
      - Ohne Suche und Filter fehlt die erste Zeile: Sie steht als Aufmacher darüber.
@@ -436,8 +439,15 @@ const breadcrumbSchema = {
       });
     });
 
+    const typed = () => tidy(searchInput?.value ?? '');
     searchInput?.addEventListener('input', () => {
-      query = searchInput.value.trim();
+      query = typed();
+      apply();
+    });
+    // Zurück auf die Seite: Feld und Liste zeigen dasselbe.
+    addEventListener('pageshow', () => {
+      if (typed() === query) return;
+      query = typed();
       apply();
     });
 
@@ -468,8 +478,10 @@ const breadcrumbSchema = {
     // Anfangszustand aus URL (?kategorie=…) übernehmen – teilbar & SEO-freundlich
     const initialCat = new URL(window.location.href).searchParams.get(PARAM);
     if (initialCat) setCategory(initialCat);
+    query = typed(); // schon getippt, bevor dieses Skript da war
     apply();
     status?.setAttribute('aria-live', 'polite');
+    document.querySelector('.blog-all')?.setAttribute('data-ready', '');
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

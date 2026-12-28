@@ -2,7 +2,8 @@
 // Checkliste zum Abhaken oben in drei Ratgeber-Artikeln, gedruckt genau eine
 // Seite A4 (Runde 4, Nr. 7). Punkte: data/checklists.ts. Die Haken bleiben im
 // Browser (localStorage), nichts wird übertragen. Ohne Skript lässt sich
-// abhaken, aber nicht speichern.
+// abhaken, aber nicht speichern. Kein autocomplete="off" an den Kästchen: Safari
+// leert solche Felder beim Zurückgehen, und die Haken wären weg.
 import '../styles/checklist.css';
 import Icon from './Icon.astro';
 
@@ -16,6 +17,15 @@ interface Props {
 const { lang, slug, title, groups } = Astro.props;
 const de = lang === 'de';
 const total = groups.reduce((n, g) => n + g.items.length, 0);
+// Name eines Punkts im Speicher. Steht im Attribut, weil eine übersetzte Seite
+// den sichtbaren Text ändert. Gleicher Text wie bisher, damit alte Haken gelten.
+const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+const plain = (html: string) => html
+  .replace(/<[^>]+>/g, '')
+  .replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+  .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+  .replace(/&(\w+);/g, (m, n) => ENTITIES[n] ?? m)
+  .replace(/[\u00AD\u200B\u2060]/g, '').replace(/\s+/g, ' ').trim();
 const t = de
   ? {
       head: 'Checkliste zum Abhaken', count: '{n} von {total} erledigt', print: 'Drucken, eine Seite A4',
@@ -48,7 +58,7 @@ const t = de
       <div class="ckl-group" role="group" aria-labelledby={`ckl-${i}`}>
         <p class="ckl-label" id={`ckl-${i}`}>{g.label}</p>
         {g.items.map((item) => (
-          <label class="ckl-item"><input type="checkbox" autocomplete="off" /><span set:html={item} /></label>
+          <label class="ckl-item"><input type="checkbox" data-name={`${g.label}: ${plain(item)}`} /><span set:html={item} /></label>
         ))}
       </div>
     ))}
@@ -66,10 +76,8 @@ const t = de
     const clear = root.querySelector<HTMLButtonElement>('[data-ckl-clear]')!;
     // Gemerkt wird der Text, nicht die Nummer: Kommt im Artikel ein Punkt dazu,
     // rutschen die Haken nicht auf den nächsten. Die Gruppe trennt gleiche Texte.
-    const name = (box: HTMLInputElement) => {
-      const group = box.closest('.ckl-group')!.querySelector('.ckl-label')!.textContent;
-      return `${group}: ${box.nextElementSibling!.textContent}`;
-    };
+    const name = (box: HTMLInputElement) => box.dataset.name!;
+    const plain = (t: unknown) => String(t).replace(/[\u00AD\u200B\u2060]/g, '').replace(/\s+/g, ' ').trim();
     let undo: string[] | null = null;
     const ticked = () => boxes.filter((b) => b.checked).map(name);
     const show = () => {
@@ -79,18 +87,27 @@ const t = de
       clear.textContent = undo ? root.dataset.undo! : root.dataset.clear!;
     };
     const apply = (names: string[]) => boxes.forEach((b) => { b.checked = names.includes(name(b)); });
+    // Lässt sich nichts speichern (privates Fenster), gilt nur, was hier angehakt ist.
+    let stored = true;
     const save = () => {
       try {
         const names = ticked();
         if (names.length) localStorage.setItem(KEY, JSON.stringify(names));
         else localStorage.removeItem(KEY);
-      } catch { /* privates Fenster */ }
+      } catch { stored = false; }
     };
-    try {
-      const names = JSON.parse(localStorage.getItem(KEY) ?? '[]') as unknown;
-      if (Array.isArray(names)) apply(names as string[]);
-    } catch { /* unlesbar: leer anfangen */ }
-    show();
+    const load = () => {
+      try {
+        const names = JSON.parse(localStorage.getItem(KEY) ?? '[]') as unknown;
+        if (stored && Array.isArray(names)) apply(names.map(plain));
+      } catch { /* unlesbar: leer anfangen */ }
+      show();
+    };
+    load();
+    // Zurück auf die Seite, oder ein zweiter Tab hat Haken gesetzt: Es gilt der
+    // gespeicherte Stand. Sonst überschriebe der nächste Haken die anderen.
+    addEventListener('pageshow', load);
+    addEventListener('storage', (e) => { if (e.key === KEY || e.key === null) { undo = null; load(); } });
     root.addEventListener('change', () => { undo = null; save(); show(); });
     clear.addEventListener('click', () => {
       const back = undo;

@@ -19,17 +19,26 @@ const de = lang === 'de';
   const start = document.querySelector('.hh-actions');
   const end = document.querySelector('.hx');
   if (bar && start && end) {
-    let past = false;
-    let done = false;
-    // Höhe für den Abstand beim Springen zu Ankern: Mit großer Schrift bricht die Leiste um.
-    new ResizeObserver(() => document.documentElement.style.setProperty('--hb-h', `${bar.offsetHeight}px`)).observe(bar);
+    const narrow = matchMedia('(max-width: 767.98px)');
+    // Aus der Lage gerechnet, nicht mit einem IntersectionObserver: Der meldet
+    // nichts, wenn ein Sprung (Menü → Preise, Seitenende) den Knopf oder den
+    // Schlussabschnitt überspringt.
     const sync = () => {
-      const on = past && !done;
+      if (!narrow.matches) return;
+      const { top, bottom } = start.getBoundingClientRect();
+      const on = top < 0 && bottom <= 64 && end.getBoundingClientRect().top >= innerHeight;
+      if (on === !bar.inert) return;
       bar.classList.toggle('is-on', on);
       bar.inert = !on;
     };
-    new IntersectionObserver(([e]) => { past = !e.isIntersecting && e.boundingClientRect.top < 0; sync(); }, { rootMargin: '-64px 0px 0px' }).observe(start);
-    new IntersectionObserver(([e]) => { done = e.isIntersecting || e.boundingClientRect.top < 0; sync(); }).observe(end);
+    let frame = 0;
+    const queue = () => { frame ||= requestAnimationFrame(() => { frame = 0; sync(); }); };
+    addEventListener('scroll', queue, { passive: true });
+    addEventListener('resize', queue);
+    addEventListener('pageshow', queue);
+    // Höhe für den Abstand beim Springen zu Ankern: Mit großer Schrift bricht die Leiste um.
+    new ResizeObserver(() => document.documentElement.style.setProperty('--hb-h', `${bar.offsetHeight}px`)).observe(bar);
+    sync();
   }
 </script>
 

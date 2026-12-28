@@ -4,6 +4,7 @@ import DisplayFontPreload from '../../components/page/DisplayFontPreload.astro';
 import PageHead from '../../components/page/PageHead.astro';
 import PageLayout from '../../components/page/PageLayout.astro';
 import Icon from '../../components/Icon.astro';
+import LoadHint from '../../components/LoadHint.astro';
 import { formatPrice, minPrice, priceText, storePrice, PRICES, type ProductKey } from '../../data/stores';
 import PageFaq from '../../components/page/PageFaq.astro';
 
@@ -235,11 +236,12 @@ const breadcrumbSchema = {
 
 
 
-    <div class="pg-search h-js-only">
+    <div class="pg-search h-js-only" data-faq-box data-live-only>
       <label class="sr-only" for="faq-q">Search the FAQ</label>
       <Icon name="search" size={20} strokeWidth={2} />
-      <input type="search" id="faq-q" placeholder="Search questions" autocomplete="off" data-faq-search />
+      <input type="search" id="faq-q" placeholder="Search questions" data-faq-search />
     </div>
+    <LoadHint lang="en" root="[data-faq-box]" text="The search could not be loaded. All questions and answers are here." />
     <p class="pg-search-count" data-faq-count role="status"></p>
     <div class="pg-search-none" data-faq-none hidden>
       <p class="pg-p" role="status" data-faq-none-text></p>
@@ -268,8 +270,10 @@ const breadcrumbSchema = {
   const noneText = document.querySelector<HTMLElement>('[data-faq-none-text]');
   // Nur hier: Zu Knoten gibt es keine eigene Frage, wohl aber zur Praxisprüfung.
   const own: Group[] = [{ typed: ['knots', 'knot'], finds: ['practical exam'], label: 'the practical exam' }];
-  input?.addEventListener('input', () => {
-    const parts = parse(input.value, 'en', own);
+  let last = '';
+  const search = () => {
+    if (!input) return;
+    const parts = parse(last = input.value, 'en', own);
     let hits = 0;
     for (const s of sections) {
       let inSection = 0;
@@ -285,7 +289,13 @@ const breadcrumbSchema = {
     if (noneText) noneText.textContent = hits > 0 ? '' : 'Nothing on that here yet. One of these topics might help:';
     const also = via(parts, 'en');
     if (count) count.textContent = parts.length && hits ? `${hits} ${hits === 1 ? 'match' : 'matches'}${also ? `, including ${also}` : ''}` : '';
-  });
+  };
+  input?.addEventListener('input', search);
+  // Schon getippt, bevor dieses Skript da war, oder zurück auf die Seite.
+  const sync = () => { if (input && input.value !== last) search(); };
+  sync();
+  addEventListener('pageshow', sync);
+  document.querySelector<HTMLElement>('[data-faq-box]')?.setAttribute('data-ready', '');
   document.querySelectorAll<HTMLButtonElement>('[data-topic]').forEach((b) => b.addEventListener('click', () => {
     if (!input) return;
     input.value = b.dataset.topic ?? '';

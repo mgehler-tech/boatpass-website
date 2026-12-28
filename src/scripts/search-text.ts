@@ -7,7 +7,22 @@
  * Rettungsweste, „MOB“ das Mann-über-Bord-Manöver (siehe GROUPS).
  */
 export function norm(t: string) {
-  return t.toLowerCase().replace(/[\u00AD\u200B\u2060]/g, '').replace(/\u2011/g, '-').replace(/[\s\u00A0\u202F]+/g, ' ').trim();
+  return t.toLowerCase().replace(/[\u00AD\u200B\u2060]/g, '').replace(/\u2011/g, '-').replace(/\u2019/g, "'").replace(/[\s\u00A0\u202F]+/g, ' ').trim();
+}
+
+/**
+ * Eingabe ohne Satzzeichen an den Wörtern: „Schleuse“ in Anführungszeichen,
+ * „Kosten?“ und „112.“ suchen dasselbe wie ohne. Im Wort bleiben sie stehen
+ * („9,99“, „right-of-way“), nur „Kosten/Prüfung“ sind zwei Wörter.
+ */
+export function tidy(query: string) {
+  return query
+    .replace(/[\u00AD\u200B\u2060]/g, '')
+    .replace(/(\p{L})[,;:/](?=\p{L})/gu, '$1 ')
+    .split(/\s+/)
+    .map((w) => w.replace(/^[^\p{L}\p{N}€§]+|[^\p{L}\p{N}€§%°]+$/gu, ''))
+    .filter(Boolean)
+    .join(' ');
 }
 
 /** Englisch: amerikanische Schreibweisen wie die britischen der Seite lesen. */
@@ -87,12 +102,15 @@ export interface Part { typed: string; any: string[]; label?: string }
 /** Zerlegt die Eingabe: jeder Teil muss vorkommen, je Teil genügt eines der Wörter. */
 export function parse(query: string, lang: Lang = 'de', more: Group[] = []): Part[] {
   const clean = (t: string) => (lang === 'en' ? british(norm(t)) : norm(t));
-  let rest = ` ${clean(query)} `;
-  if (!rest.trim()) return [];
   const parts: Part[] = [];
   const all = [...more, ...GROUPS[lang]]
     .flatMap((g) => g.typed.map((key) => ({ key: clean(key), g })))
     .sort((a, b) => b.key.length - a.key.length);
+  // Mit Bindestrichen getippte Wortgruppen („right-of-way“) wie mit Leerzeichen lesen.
+  const groups = new Set(all.map(({ key }) => key).filter((key) => key.includes(' ')));
+  const open = (w: string) => w.replace(/-+/g, ' ');
+  let rest = ` ${clean(tidy(query)).replace(/\S+-\S+/g, (w) => (groups.has(open(w)) ? open(w) : w))} `;
+  if (!rest.trim()) return [];
   for (const { key, g } of all) {
     // Ganze Wörter; ab fünf Buchstaben auch mit Endung („Schwimmwesten“).
     const at = rest.indexOf(key.length >= 5 ? ` ${key}` : ` ${key} `);
@@ -110,7 +128,7 @@ export function parse(query: string, lang: Lang = 'de', more: Group[] = []): Par
   for (const w of words) {
     // Beim Tippen schon mitdenken: „schwimmw“ führt zur Schwimmweste.
     const ahead = w.length >= 5 ? all.find(({ key }) => key.startsWith(w) && !key.includes(' ')) : undefined;
-    parts.push({ typed: w, any: [w, ...(ahead?.g.finds.map(clean) ?? [])], label: ahead?.g.label });
+    parts.push({ typed: w, any: [w, ...(w.includes('-') ? [open(w)] : []), ...(ahead?.g.finds.map(clean) ?? [])], label: ahead?.g.label });
   }
   return parts;
 }

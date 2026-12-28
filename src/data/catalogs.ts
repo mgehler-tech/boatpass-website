@@ -27,7 +27,7 @@ export function catalogRows(lang: Lang): CatalogRow[] {
     { key: 'see', license: 'SBF See', catalog: cs.seeCat, stand: cs.seeStand, url: 'https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html' },
     { key: 'src', license: 'SRC', catalog: cs.srcCat, stand: cs.srcStand, url: 'https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Fragenkatalog-SRC-2018.html' },
     { key: 'lrc', license: 'LRC', catalog: cs.lrcCat, stand: cs.lrcStand, url: 'https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Fragenkatalog-LRC-2018.html' },
-    { key: 'ubi', license: 'UBI', catalog: cs.ubiCat, stand: cs.ubiStand, url: 'https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UKW-Sprechfunkzeugnisse/UBI_node.html' },
+    { key: 'ubi', license: 'UBI', catalog: cs.ubiCat, stand: cs.ubiStand, url: 'https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UBI/UBI_node.html' },
   ];
 }
 

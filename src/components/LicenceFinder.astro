@@ -4,6 +4,7 @@
 // (?revier=…&motor=…&funk=…): Zurück geht eine Frage zurück, Neuladen und
 // geteilte Links zeigen dasselbe Ergebnis. Der Slot trägt die Begleitspalte.
 import { PLAY_STORE_URL, PRICES, appStoreUrl, bundleSaving, formatPrice, smartAppPath, storePrice, type Platform } from '../data/stores';
+import LoadHint from './LoadHint.astro';
 
 interface Props { lang: 'de' | 'en' }
 const { lang } = Astro.props;
@@ -107,13 +108,13 @@ const config = {
 
 <div class="cfg-stage">
   <div id="cfg" class="cfg-card" data-finder={JSON.stringify(config)}>
-    <div class="cfg-head">
+    <div class="cfg-head" data-live-only>
       <p id="cfg-progress" class="cfg-progress h-num"></p>
       <div id="cfg-progress-bar" class="cfg-progress-bar" aria-hidden="true"><span></span></div>
     </div>
-    <div id="cfg-question" class="cfg-question" tabindex="-1" aria-live="polite"></div>
-    <div id="cfg-options" class="cfg-options" role="group" aria-labelledby="cfg-question"></div>
-    <div id="cfg-back" class="cfg-back">
+    <div id="cfg-question" class="cfg-question" tabindex="-1" aria-live="polite" data-live-only></div>
+    <div id="cfg-options" class="cfg-options" role="group" aria-labelledby="cfg-question" data-live-only></div>
+    <div id="cfg-back" class="cfg-back" data-live-only>
       <button type="button" id="cfg-back-btn" class="cfg-back-btn">
         <span class="cfg-back-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8.25 4.5 7.5 7.5-7.5 7.5" /></svg></span>{config.t.back}
       </button>
@@ -121,6 +122,7 @@ const config = {
     <noscript>
       <p class="pg-p">{de ? 'Der Finder braucht JavaScript. Dieselben Antworten stehen in der ' : 'The finder needs JavaScript. The same answers are in the '}<a class="pg-inline-link" href={de ? '#entscheidungshilfe' : '#decision-guide'}>{de ? 'Entscheidungshilfe weiter unten' : 'decision table further down'}</a>.</p>
     </noscript>
+    <LoadHint lang={lang} root="#cfg" text={de ? 'Der Finder konnte nicht geladen werden. Dieselben Antworten stehen in der Entscheidungshilfe weiter unten.' : 'The finder could not be loaded. The same answers are in the decision table further down.'} />
   </div>
   <div id="cfg-result" hidden tabindex="-1"></div>
   <slot />
@@ -281,6 +283,7 @@ const config = {
   window.addEventListener('popstate', () => { fromUrl(); show(true); });
   fromUrl();
   show(false);
+  cfg.dataset.ready = '';
 </script>
 
 <style is:global>

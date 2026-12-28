@@ -85,4 +85,4 @@ Die **BoatPass-App** ist auf dem neuen Stand: Du lernst mit dem aktuellen UBI-Ge
 
 ## Quellen
 
-- [ABVT der WSV – UKW-Sprechfunkzeugnis UBI](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UKW-Sprechfunkzeugnisse/UBI_node.html) – Gesamtfragenkatalog UBI 2026, Frageverteilung, Übungsfragebögen und Sprechfunktafel (gültig ab 1. Oktober 2026)
+- [ABVT der WSV – UKW-Sprechfunkzeugnis UBI](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UBI/UBI_node.html) – Gesamtfragenkatalog UBI 2026, Frageverteilung, Übungsfragebögen und Sprechfunktafel (gültig ab 1. Oktober 2026)
