@@ -9,6 +9,7 @@
 // Überschrift das gewählte Paket mit Preis, Ersparnis und Kaufschritten.
 import QRCode from 'qrcode';
 import StoreBadges from './StoreBadges.astro';
+import PageStage from './page/PageStage.astro';
 import { SHARED_BASIS_QUESTIONS } from '../data/catalogs';
 import {
   APP_STORE_PROVIDER_TOKEN, PLAY_STORE_URL, appStoreUrl, bundleSaving, formatPrice, priceText, smartAppPath,
@@ -122,13 +123,16 @@ const t = de
       <a class="ac-back" href={de ? '/#pricing' : '/en/#pricing'} data-ac="funk" hidden>{t.backPrices}</a>
     </div>
 
-    <div class="ac-qr">
-      <div class="ac-qr-code" data-ac="" set:html={qrSvg} role="img" aria-label={`QR-Code: ${selfUrl}`} />
-      <div class="ac-qr-code" data-ac="sbf" hidden set:html={qrSbf} role="img" aria-label={`QR-Code: ${selfUrl}, ${pakete[0].name}`} />
-      <div class="ac-qr-code" data-ac="funk" hidden set:html={qrFunk} role="img" aria-label={`QR-Code: ${selfUrl}, ${pakete[1].name}`} />
-      <p class="ac-qr-title">{t.qrTitle}</p>
-      <p class="ac-qr-text">{t.qrText}</p>
-    </div>
+    <!-- Ab 1024 px liegt der QR-Code neben dem App-Bild auf dem Foto. -->
+    <PageStage lang={lang} photo="binnen" screen="binnen" eager={false} class="ac-stage">
+      <div class="ac-qr">
+        <div class="ac-qr-code" data-ac="" set:html={qrSvg} role="img" aria-label={`QR-Code: ${selfUrl}`} />
+        <div class="ac-qr-code" data-ac="sbf" hidden set:html={qrSbf} role="img" aria-label={`QR-Code: ${selfUrl}, ${pakete[0].name}`} />
+        <div class="ac-qr-code" data-ac="funk" hidden set:html={qrFunk} role="img" aria-label={`QR-Code: ${selfUrl}, ${pakete[1].name}`} />
+        <p class="ac-qr-title">{t.qrTitle}</p>
+        <p class="ac-qr-text">{t.qrText}</p>
+      </div>
+    </PageStage>
   </div>
 </section>
 
@@ -207,9 +211,20 @@ const t = de
   .ac-qr-title { margin: 0; font: 650 var(--h-t5)/1.4 var(--h-sans); color: var(--h-ink); }
   .ac-qr-text { margin: 2px 0 0; font-size: var(--h-t3); color: var(--h-muted); }
   @media (min-width: 1024px) {
-    .ac-inner { grid-template-columns: minmax(0, 1fr) 380px; }
+    .ac-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 600px); column-gap: 64px; }
+    .ac :global(.ac-stage) { display: flex; align-items: center; justify-content: center; gap: 28px; height: 600px; padding: 0 32px; }
+    .ac-qr { flex: none; width: 260px; padding: 20px 20px 22px; border: 0; box-shadow: var(--h-shadow-device); }
+    .ac-qr-code { width: 220px; height: 220px; margin-bottom: 14px; }
+    .ac-qr-text { text-wrap: balance; }
+  }
+  /* Für Handy und Code ist hier kein Platz: Der Code geht vor. */
+  @media (min-width: 1024px) and (max-width: 1179.98px) {
+    .ac-inner { grid-template-columns: minmax(0, 1fr) 400px; }
+    .ac :global(.ac-stage) { height: 520px; }
+    :global(html:not([data-platform='ios'], [data-platform='android'])) .ac :global(.pg-phone) { display: none; }
   }
   /* Am Handy ist ein QR-Code zum Scannen sinnlos – dort zählen nur die Badges. */
   :global(html[data-platform='ios']) .ac-qr,
   :global(html[data-platform='android']) .ac-qr { display: none; }
+  @media (max-width: 1023.98px) { :global(html:is([data-platform='ios'], [data-platform='android'])) .ac :global(.ac-stage) { display: none; } }
 </style>

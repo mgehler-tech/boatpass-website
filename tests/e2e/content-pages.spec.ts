@@ -24,8 +24,11 @@ test.describe('SBF-Kosten', () => {
     expect(await table.locator('tbody th[scope="row"]').count()).toBeGreaterThanOrEqual(3);
     await page.setViewportSize({ width: 360, height: 780 });
     // Am Handy stapeln die Zeilen: kein seitliches Wischen, Spaltenname vor dem Wert (M3).
+    // Der Betrag steht ohne Spaltenname rechts neben dem Begriff (Runde 6).
     expect(await page.locator('.pg-table').first().evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
-    await expect(table.locator('tbody tr').first().locator('.pg-table-k').first()).toBeVisible();
+    const row = table.locator('tbody tr').first();
+    await expect(row.locator('td.is-main')).toContainText('130,78 €');
+    await expect(row.locator('td:not(.is-main) .pg-table-k')).toBeVisible();
     // Kostenwege als maßstäbliche Balken (L4)
     await expect(page.locator('.cb-bar').filter({ visible: true })).toHaveCount(2);
   });

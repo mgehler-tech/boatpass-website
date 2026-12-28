@@ -164,5 +164,27 @@ const start = licenceCost('binnen', 'app');
   .cc-set:first-child .cc-opts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   /* Drei Lernwege in einer Reihe, nicht zwei plus eins. */
   .cc-set:nth-child(2) .cc-opts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  @media (max-width: 639.98px) { .cc-in, .cc-out { padding: 20px; } .cc-set:nth-child(-n+2) .cc-opts { grid-template-columns: 1fr; } }
+  /* Am Handy die Scheine als zwei Paare, die Lernwege untereinander: So rückt das
+     Ergebnis näher. Bei großer Schrift stehen auch die Scheine untereinander. */
+  @media (max-width: 639.98px) {
+    .cc-in, .cc-out { padding: 20px; }
+    .cc-in { gap: 22px; }
+    .cc-opts { gap: 8px; }
+    .cc-opt { min-height: 56px; padding: 8px 12px; }
+    .cc-set:first-child .cc-opts { grid-template-columns: repeat(auto-fit, minmax(min(100%, max(7rem, 40%)), 1fr)); }
+    .cc-set:nth-child(2) .cc-opts { grid-template-columns: 1fr; }
+  }
+  /* Ab 1024 px steht der Preis neben der Auswahl und bleibt bei jedem Klick im Blick. */
+  @media (min-width: 1024px) {
+    .cc:not([hidden]) { grid-template-columns: minmax(0, 1fr) clamp(320px, 34%, 400px); }
+    .cc-out { display: flex; flex-direction: column; justify-content: center; padding: 32px; border-top: 0; border-left: 1px solid var(--h-line); }
+    /* px-Grenze: Bei großer Schrift liefe der Betrag sonst aus der Spalte. */
+    .cc-total { font-size: min(2.75rem, 56px); line-height: 1.05; }
+    .cc-opt { overflow-wrap: anywhere; }
+  }
+  @media (min-width: 1024px) and (max-width: 1179.98px) {
+    .cc-in, .cc-out { padding: 24px; }
+    .cc-opt { padding-inline: 12px; }
+    .cc-total { font-size: min(2.25rem, 48px); }
+  }
 </style>

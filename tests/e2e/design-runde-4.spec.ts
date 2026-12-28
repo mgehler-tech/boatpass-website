@@ -311,7 +311,9 @@ test.describe('Kosten-Grafik für Binnen, See und beide', () => {
   ] as const) {
     test(`Umschalten wechselt Summe und Kurs: ${path}`, async ({ page }) => {
       await page.goto(path);
-      const box = page.locator('.cb');
+      // Je nach Breite steht die Grafik im Kopf oder im Überblick, nie doppelt.
+      const box = page.locator('.cb').filter({ visible: true });
+      await expect(box).toHaveCount(1);
       const shown = box.locator('.cb-plan:visible');
       for (const [i, sum] of sums.entries()) {
         await box.locator('.cb-tab').nth(i).click();

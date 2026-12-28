@@ -5,11 +5,15 @@
 // und App-Preise, die Kursspanne steht so auch im Text der Seite. Für einen Kurs
 // zu beiden Scheinen nennt die Seite keinen Preis, also auch die Grafik nicht.
 // Umgeschaltet wird mit einer Optionsgruppe und :has(), ohne Skript.
+// Steht zweimal auf der Seite: ab 1024 px im Seitenkopf (`hero`), darunter im
+// Überblick. Sichtbar ist immer nur eine (page.css), daher eigene Gruppennamen.
 import { PRICES, formatPrice } from '../data/stores';
 import { COURSE_TOTAL as COURSE, EXAM_FEES } from '../data/licence-costs';
 
-interface Props { lang: 'de' | 'en' }
-const { lang } = Astro.props;
+interface Props { lang: 'de' | 'en'; /** Fassung für den Seitenkopf. */ hero?: boolean }
+const { lang, hero = false } = Astro.props;
+const Heading = hero ? 'h2' : 'h3';
+const group = hero ? 'cb-plan-hero' : 'cb-plan';
 const de = lang === 'de';
 const pct = (c: number) => `${((c / COURSE[1]) * 100).toFixed(1)}%`;
 const price = (c: number) => formatPrice(c, lang);
@@ -34,14 +38,14 @@ const plans = [
 ];
 ---
 
-<div class="cb">
-  <h3 class="cb-title">{t.title}</h3>
+<div class:list={['cb', hero && 'cb--hero']}>
+  <Heading class="cb-title">{t.title}</Heading>
   <p class="cb-lede">{t.lede}</p>
 
   <fieldset class="cb-tabs">
     <legend class="sr-only">{t.pick}</legend>
     {plans.map((p, i) => (
-      <label class="cb-tab"><input type="radio" name="cb-plan" value={p.key} checked={i === 0} /><span>{p.tab}</span></label>
+      <label class="cb-tab"><input type="radio" name={group} value={p.key} checked={i === 0} /><span>{p.tab}</span></label>
     ))}
   </fieldset>
 
@@ -80,6 +84,7 @@ const plans = [
     border-radius: var(--h-r);
     background: var(--h-card);
   }
+  .cb--hero { margin-top: 0; border-radius: var(--h-r-lg); }
   :global(html.dark) .cb { --cb-course: #56658C; --cb-course-2: #2E3A57; }
   .cb-title { margin: 0; font-family: var(--h-display); word-spacing: var(--h-ws); font-stretch: 84%; font-weight: 700; font-size: var(--h-t6); line-height: 1.15; color: var(--h-ink); }
   .cb-lede { margin: 6px 0 0; font-size: var(--h-t3); line-height: 1.5; color: var(--h-muted); }

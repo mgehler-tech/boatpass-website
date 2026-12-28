@@ -9,11 +9,16 @@ interface Props {
   /** Ersten Spaltenkopf nur vorlesen. */
   hideFirst?: boolean;
   rows: { label: string; cells: string[] }[];
+  /** Nummer der Wertspalte mit dem Betrag (0 = erste nach dem Begriff). Am Handy
+      steht er rechts neben dem Begriff, der Rest klein darunter. */
+  main?: number;
 }
-const { cols, hideFirst = false, rows } = Astro.props;
+const { cols, hideFirst = false, rows, main } = Astro.props;
+// Längere Angaben („9,99 € pro Katalog · …“) wären rechts eine schmale Säule.
+const LONG = 32;
 ---
 
-<div class="pg-table">
+<div class:list={['pg-table', main !== undefined && 'pg-table--sum']}>
   <table role="table">
     <thead role="rowgroup">
       <tr role="row">
@@ -24,7 +29,7 @@ const { cols, hideFirst = false, rows } = Astro.props;
       {rows.map((r) => (
         <tr role="row">
           <th scope="row" role="rowheader">{r.label}</th>
-          {r.cells.map((c, i) => <td role="cell"><span class="pg-table-k" aria-hidden="true">{cols[i + 1]}</span><span>{c}</span></td>)}
+          {r.cells.map((c, i) => <td role="cell" class:list={[i === main && 'is-main', i === main && c.length > LONG && 'is-long']}><span class="pg-table-k" aria-hidden="true">{cols[i + 1]}</span><span>{c}</span></td>)}
         </tr>
       ))}
     </tbody>
@@ -51,5 +56,15 @@ const { cols, hideFirst = false, rows } = Astro.props;
     .pg-table :is(th, td) { overflow-wrap: anywhere; }
     .pg-table td { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 12px; padding: 2px 0; }
     .pg-table-k { display: block; color: var(--h-muted); }
+    .pg-table--sum tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, auto); gap: 2px 16px; align-items: baseline; padding: 12px 18px; }
+    .pg-table--sum tbody th { grid-column: 1; grid-row: 1; margin: 0; font-size: var(--h-t3); line-height: 1.4; }
+    .pg-table--sum td.is-main { grid-column: 2; grid-row: 1; display: block; max-width: 150px; padding: 0; font-weight: 650; color: var(--h-ink); text-align: right; }
+    .pg-table--sum td.is-main .pg-table-k { display: none; }
+    .pg-table--sum td.is-main.is-long { grid-column: 1 / -1; grid-row: 2; max-width: none; text-align: left; }
+    .pg-table--sum td:not(.is-main) { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0 6px; padding: 0; font-size: var(--h-t2); color: var(--h-muted); }
+  }
+  /* Sehr schmale Handys: Der Betrag steht unter dem Begriff. */
+  @media (max-width: 359.98px) {
+    .pg-table--sum td.is-main { grid-column: 1 / -1; grid-row: 2; max-width: none; text-align: left; }
   }
 </style>

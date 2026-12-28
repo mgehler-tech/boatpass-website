@@ -102,6 +102,8 @@ const t = {
 
 <style>
   .bsf-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0 40px; border-top: 1px solid var(--h-line); }
+  /* Am Handy zwei Spalten, bei großer Schrift eine. */
+  @media (max-width: 639.98px) { .bsf-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, max(8rem, 40%)), 1fr)); gap: 0 24px; } }
   .bsf-list li { border-bottom: 1px solid var(--h-line); }
   .bsf-list li + li a { border-top: 0; }
   .bsf-list a { font-weight: 600; color: var(--h-ink); }

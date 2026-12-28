@@ -1,6 +1,6 @@
 ---
-// Schnelltest oben auf den Prüfungsfragen-Übersichten: fünf amtliche Fragen,
-// direkt auf der Seite beantwortbar, danach weiter zum Fragebogen
+// Schnelltest im Seitenkopf der Prüfungsfragen-Übersichten (Karte in PageStage):
+// fünf amtliche Fragen, direkt beantwortbar, danach weiter zum Fragebogen
 // (SEO-Audit 27.12.2026, Befund 4). Auswahl in data/catalog (HUB_QUESTIONS).
 // Alle fünf stehen im HTML; das Skript zeigt jeweils eine. Ohne JavaScript
 // sind sie eine lesbare Liste mit markierter Lösung.
@@ -26,13 +26,8 @@ const text = {
 };
 ---
 
-<section class="pg-section hqt" id={de ? 'testen' : 'try'} data-hqt data-catalog={catalog} data-text={JSON.stringify(text)}>
-  <h2 class="pg-h2">{de ? `Teste dich: fünf ${name.replace(' ', '-')}-Prüfungsfragen` : `Test yourself: five ${name} exam questions`}</h2>
-  <p class="pg-p">
-    {de
-      ? 'Amtlicher Wortlaut, Antworten gemischt. Tipp eine Antwort an, die Lösung kommt sofort.'
-      : 'Questions from the official catalogue, answers shuffled. Tap an answer to see the solution right away.'}
-  </p>
+<section class="hqt" id={de ? 'testen' : 'try'} data-hqt data-catalog={catalog} data-text={JSON.stringify(text)}>
+  <h2 class="hqt-title">{de ? 'Teste dich: fünf' : 'Test yourself: five'} <span>{de ? `${name.replace(' ', '-')}-Prüfungsfragen` : `${name} exam questions`}</span></h2>
   <p class="hqt-count h-num h-js-only" data-hqt-count data-live-only>{text.counter.replace('{n}', '1').replace('{total}', String(items.length))}</p>
   <LoadHint lang={lang} root="[data-hqt]" text={de ? 'Der Schnelltest konnte nicht geladen werden. Deshalb stehen die Lösungen schon da.' : 'The quick test could not be loaded, so the solutions are already shown.'} />
   <div class="cq-list" data-hqt-list>

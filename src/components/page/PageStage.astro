@@ -1,7 +1,8 @@
 ---
 // Bild im Seitenkopf: Wasserfoto, davor (mit `screen`) das ganze Handy mit dem
 // echten App-Screen des Scheins. Das Handy wird nie angeschnitten. Je Modus lädt
-// genau ein Foto (ThemePicture).
+// genau ein Foto (ThemePicture). Statt des Handys kann eine Karte im Bild liegen
+// (Slot, z. B. HubQuickTest); unter 1024 px steht sie allein, ohne Foto.
 import { getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import ThemePicture from '../ThemePicture.astro';
@@ -23,9 +24,10 @@ interface Props {
   screen?: StageScreen;
   /** Im ersten Bildschirm: sofort und mit Vorrang laden. */
   eager?: boolean;
+  class?: string;
 }
 
-const { lang, photo, screen, eager = true } = Astro.props;
+const { lang, photo, screen, eager = true, class: className } = Astro.props;
 const photos = { binnen: [binnenDay, binnenDusk], see: [seeDay, seeDusk], funk: [funkDay, waterDusk] } as const;
 const screens = import.meta.glob<{ default: ImageMetadata }>('../../assets/images/hero-app/*.webp', { eager: true });
 const navShots = { de: navDe, en: navEn };
@@ -39,9 +41,10 @@ const alt = {
 const altText = screen === 'nav'
   ? (lang === 'de' ? 'Gelöste Navigationsaufgabe mit Lagekarte in der BoatPass-App' : 'Solved navigation task with situation chart in the BoatPass app')
   : screen && (lang === 'de' ? `Lernen für ${alt[screen]} in der BoatPass-App` : `Studying for ${alt[screen]} in the BoatPass app`);
+const card = Astro.slots.has('default');
 ---
 
-<div class:list={['pg-stage', !screen && 'pg-stage--photo']} data-vt={eager ? photo : undefined}>
+<div class:list={['pg-stage', card ? 'pg-stage--card' : !screen && 'pg-stage--photo', className]} data-vt={eager ? photo : undefined}>
   <ThemePicture day={photos[photo][0]} dusk={photos[photo][1]} widths={[560, 1024]} sizes="(min-width: 1024px) 520px, 100vw" class="pg-stage-photo" eager={eager} />
   {app && (
     <div class="pg-phone">
@@ -50,6 +53,7 @@ const altText = screen === 'nav'
       </div>
     </div>
   )}
+  <slot />
 </div>
 
 <style is:global>
@@ -83,5 +87,12 @@ const altText = screen === 'nav'
   @media (min-width: 1024px) {
     .pg-stage, .pg-stage--photo { height: 520px; }
     .pg-phone { --pw: 222px; }
+  }
+  @media (max-width: 1023.98px) {
+    .pg-stage--card { display: block; place-items: normal; height: auto; margin-inline: 0; overflow: visible; border-radius: 0; background: none; }
+    .pg-stage--card :is(.pg-stage-photo, .pg-phone) { display: none; }
+  }
+  @media (min-width: 1024px) {
+    .pg-stage--card { height: auto; min-height: 520px; padding: 28px; }
   }
 </style>

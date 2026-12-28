@@ -68,14 +68,16 @@ const faqSchema = {
     lang="en"
     eyebrow="SBF Inland Exam Questions"
     lede="All 300 official ELWIS questions, sorted by topic with the correct answer. Answer five of them right here, then carry on with a topic or a full practice test."
-    stageFrom="desktop"
+    compact="All 300 official ELWIS questions, sorted by topic with the correct answer."
   >
     SBF Inland exam questions<br />with answers
     <Fragment slot="actions">
-      <a class="h-btn h-btn--plain" href="#try">Practise questions<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a class="h-btn h-btn--plain" href="#topics">Practise by topic<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
       <a class="h-btn2" href={practiceUrl('binnen', 'en')}>Start practice test</a>
     </Fragment>
-    <PageStage slot="media" lang="en" photo="binnen" screen="binnen" eager={false} />
+    <PageStage slot="media" lang="en" photo="binnen" eager={false}>
+      <HubQuickTest lang="en" catalog="binnen" />
+    </PageStage>
   </PageHead>
 
   <PageLayout>
@@ -91,8 +93,6 @@ const faqSchema = {
         { k: 'Specific questions', v: '23, at least 18 correct' },
       ]}
     />
-
-    <HubQuickTest lang="en" catalog="binnen" />
 
     <!-- Alle Themen und der Fragebogen direkt unter dem Kopf -->
     <CatalogHubTopics lang="en" catalog="binnen" />

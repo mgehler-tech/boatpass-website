@@ -4,8 +4,8 @@
 // (HeroQuestion.astro), die Faktenzeile und die Foto-Szene. Erster Viewport bewusst auf fünf Elemente reduziert (Spec
 // docs/superpowers/specs/2026-10-17-premium-polish-design.md, 4.2): H1,
 // Subline, Button mit einzeiliger Bewertung, eine Faktenzeile als Satz und
-// darunter die amtlichen Kataloge als ruhige Textzeile mit Links zur
-// jeweiligen Lizenzseite (die Fragenzahlen stehen in der Preisliste).
+// darunter die fünf amtlichen Kataloge als Leiste mit Fragenzahl und Link zur
+// jeweiligen Lizenzseite.
 //
 // Der CTA hängt vom Gerät ab (html[data-platform] aus dem BaseLayout):
 // Handys bekommen den einen Button, der direkt in ihren Store führt. Desktop
@@ -67,7 +67,7 @@ const licenses = meta.map((m, i) => {
 const hrefs = lang === 'de'
   ? ['/sbf-binnen/', '/sbf-see/', '/ubi/', '/src/', '/lrc/']
   : ['/en/sbf-inland/', '/en/sbf-coastal/', '/en/ubi/', '/en/src/', '/en/lrc/'];
-const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
+const catalogs = licenses.map((l, i) => ({ ...l, href: hrefs[i] }));
 ---
 
 <section class="hh" aria-labelledby="hh-title">
@@ -152,10 +152,10 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
       </div>
     </div>
 
-    <!-- Amtliche Kataloge: eine ruhige Zeile, je ein Textlink zur Lizenzseite. -->
+    <!-- Amtliche Kataloge: eine Leiste, je Schein Name, Fragenzahl und Link. -->
     <p class="hh-catalogs">
       <span class="hh-catalogs-label">{h.heroData}</span>
-      {catalogs.map((c) => <a class="hh-catalog" href={c.href}>{c.name}</a>)}
+      {catalogs.map((c) => <a class="hh-catalog" href={c.href}><span class="hh-catalog-name">{c.name}</span> <span class="hh-catalog-n h-num">{c.questions} {h.heroQuestions}</span></a>)}
       <a class="hh-catalog hh-catalog-finder" href={lang === 'de' ? '/tools/welcher-bootsfuehrerschein/' : '/en/tools/which-boating-license/'}>{lang === 'de' ? 'Finde deinen Schein' : 'Find your licence'}</a>
     </p>
   </div>
@@ -174,31 +174,69 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     .hh { padding-top: 80px; }
   }
 
-  /* ── Amtliche Kataloge: ruhige Textzeile, je ein Link zur Lizenzseite ── */
+  /* ── Amtliche Kataloge: Leiste mit je einem Link zur Lizenzseite, in der Form
+     der Faktenleiste auf den Schein-Seiten ── */
   .hh-catalogs {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0 20px;
-    margin: clamp(32px, 4vw, 48px) 0 0;
+    display: grid;
+    /* Zwei Spalten, bei großer Schrift eine. */
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, max(8.5rem, 40%)), 1fr));
+    margin: 28px 0 0;
+    overflow: hidden;
+    border: 1px solid var(--h-line);
+    border-radius: var(--h-r);
+    background: var(--h-card);
     font-size: var(--h-t2);
     color: var(--h-muted);
   }
-  .hh-catalogs-label { margin-right: 6px; font-weight: 600; color: var(--h-ink); }
+  .hh-catalogs-label { grid-column: 1 / -1; padding: 14px 18px 4px; font-weight: 600; color: var(--h-ink); }
   .hh-catalog {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 2px;
+    min-height: 64px;
+    padding: 10px 18px;
     color: var(--h-blue-ink);
-    font-weight: 600;
-    text-decoration: underline;
-    text-decoration-thickness: 1.5px;
-    text-underline-offset: 5px;
-    text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
-    transition: text-decoration-color 0.2s ease;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
   }
-  .hh-catalog:hover { text-decoration-color: currentColor; }
-  .hh-catalog:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 2px; border-radius: var(--h-r-sm); }
+  .hh-catalog::after {
+    content: '';
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    width: 7px;
+    height: 7px;
+    margin-top: -4px;
+    border: solid currentColor;
+    border-width: 2px 2px 0 0;
+    transform: rotate(45deg);
+  }
+  .hh-catalog:hover { background: var(--h-blue-wash); }
+  .hh-catalog:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -3px; border-radius: var(--h-r); }
+  .hh-catalog-name { font: 720 var(--h-t6)/1.1 var(--h-display); font-stretch: 84%; word-spacing: var(--h-ws); white-space: nowrap; color: var(--h-ink); }
+  .hh-catalog-n { font-weight: 500; color: var(--h-muted); }
+  .hh-catalog-finder { padding-right: 36px; font-weight: 650; line-height: 1.35; }
+  @media (max-width: 359.98px) {
+    .hh-catalog { padding-inline: 14px; }
+    .hh-catalog::after { right: 12px; }
+  }
+  @media (min-width: 768px) {
+    .hh-catalogs { position: relative; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: 32px; }
+    .hh-catalogs-label { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+    .hh-catalog { min-height: 92px; padding: 14px 28px 14px 14px; }
+    .hh-catalog-name { font-size: var(--h-t5); white-space: normal; }
+    .hh-catalog + .hh-catalog { border-left: 1px solid var(--h-line); }
+    .hh-catalog::after { right: 14px; }
+    .hh-catalog-finder { display: none; }
+  }
+  @media (min-width: 1024px) {
+    .hh-catalog { padding: 16px 40px 16px 24px; }
+    .hh-catalog::after { right: 24px; }
+    .hh-catalog-name { font-size: var(--h-t6); }
+  }
 
   .hh-grid {
     display: grid;
@@ -603,8 +641,7 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
   }
 
   /* Handy: engerer Einstieg, damit Frage und erste Antwort ohne Scrollen
-     sichtbar sind. Der Schein-Finder steht dort in der Katalogzeile. */
-  .hh-catalog-finder { display: none; }
+     sichtbar sind. Der Schein-Finder steht dort in der Katalogleiste. */
   @media (max-width: 767.98px) {
     .hh { padding-top: 78px; }
     .hh-grid { gap: 24px; }
@@ -612,7 +649,6 @@ const catalogs = t.hero.licenses.map((name, i) => ({ name, href: hrefs[i] }));
     .hh-actions { margin-top: 20px; gap: 12px 28px; }
     .hh-cta-device { width: 100%; }
     .hh-more { display: none; }
-    .hh-catalog-finder { display: inline-flex; }
     .hh-panel { padding: 104px 16px 20px; }
     .hh-picker { top: 12px; }
     .hh-facts { top: 65px; }

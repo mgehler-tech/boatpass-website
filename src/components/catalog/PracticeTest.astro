@@ -54,7 +54,8 @@ const strings = {
   startSheet: de ? 'Fragebogen {n} starten' : 'Start paper {n}',
   pass: de ? 'Bestanden' : 'Passed',
   fail: de ? 'Noch nicht bestanden' : 'Not passed yet',
-  line: de ? '{part}: {score} von {total} richtig (nötig: {min})' : '{part}: {score} of {total} correct (needed: {min})',
+  line: de ? '{score} von {total} richtig' : '{score} of {total} correct',
+  need: de ? '(nötig: {min})' : '(needed: {min})',
   time: binnen
     ? (de ? 'Bearbeitungszeit: {t} (in der Prüfung: {max} Minuten)' : 'Time taken: {t} (in the exam: {max} minutes)')
     : (de ? 'Bearbeitungszeit: {t} (in der Prüfung: 60 Minuten für Fragebogen und Navigationsaufgabe)' : 'Time taken: {t} (in the exam: 60 minutes for the paper and the chartwork task)'),
@@ -249,6 +250,13 @@ const maxMinutes = { plain: 45, segel: 60 };
     <p class="pt-result-title" data-pt-verdict></p>
     <ul class="pt-result-lines" data-pt-lines></ul>
     <p class="pg-p" data-pt-text></p>
+    {/* Der nächste Schritt steht vor den Einzelheiten. */}
+    <div class="pt-result-actions">
+      <button type="button" class="h-btn h-btn--plain pt-redo" data-pt-redo hidden></button>
+      <button type="button" class="pt-bar-btn" aria-pressed="false" data-pt-only-wrong hidden></button>
+      <button type="button" class="pt-link" data-pt-repeat>{de ? 'Diesen Bogen wiederholen' : 'Repeat this paper'}</button>
+      <button type="button" class="pt-link pt-again" data-pt-again>{de ? 'Neuen Bogen wählen' : 'Choose a new paper'}</button>
+    </div>
     <div class="pt-weak" data-pt-weak hidden>
       <h2 class="pt-weak-title">{de ? 'Hier hakt es noch' : 'Where you still slip up'}</h2>
       <ul></ul>
@@ -256,12 +264,6 @@ const maxMinutes = { plain: 45, segel: 60 };
     {/* Nummernraster: von falsch zu falsch springen (U3). */}
     <ol class="pt-map pt-map--result h-num" data-pt-result-map aria-label={de ? 'Ergebnis je Frage' : 'Result per question'}></ol>
     <p class="pt-legend pt-legend--result" aria-hidden="true"><span class="is-right"><Icon name="check" size={12} strokeWidth={3} />{strings.stateRight}</span><span class="is-wrong"><Icon name="xmark" size={12} strokeWidth={3} />{strings.stateWrong}</span></p>
-    <div class="pt-result-actions">
-      <button type="button" class="h-btn h-btn--plain pt-redo" data-pt-redo hidden></button>
-      <button type="button" class="pt-bar-btn" aria-pressed="false" data-pt-only-wrong hidden></button>
-      <button type="button" class="pt-link" data-pt-repeat>{de ? 'Diesen Bogen wiederholen' : 'Repeat this paper'}</button>
-      <button type="button" class="pt-link pt-again" data-pt-again>{de ? 'Neuen Bogen wählen' : 'Choose a new paper'}</button>
-    </div>
     <div class="cq-app pt-app">
       <div>
         <p class="cq-app-title">{de ? 'Weiter in der App' : 'Continue in the app'}</p>
@@ -804,9 +806,11 @@ const maxMinutes = { plain: 45, segel: 60 };
         result.dataset.pass = String(pass);
         keepBest(score.basis + score.spec, total.basis + total.spec, score.basis >= MIN.basis && score.spec >= MIN.spec);
         window.plausible?.('paper_submit', { props: { catalog: root.dataset.catalog!, pass: String(pass), right: score.basis + score.spec + score.segeln } });
-        verdict.textContent = pass ? s.pass : s.fail;
+        const badge = el('span', 'pt-mark');
+        badge.append(icon(pass ? 'right' : 'wrong'));
+        verdict.replaceChildren(badge, pass ? s.pass : s.fail);
         lines.replaceChildren(
-          ...parts.map(p => el('li', undefined, fill(s.line, { part: s[p], score: score[p], total: total[p], min: MIN[p] }))),
+          ...parts.map(p => partLine(s[p], score[p], total[p], MIN[p])),
           el('li', undefined, fill(s.time, { t: elapsed(), max: withSegel ? max.segel : max.plain })),
         );
         text.textContent = pass ? s.passText : s.failText;
@@ -818,6 +822,22 @@ const maxMinutes = { plain: 45, segel: 60 };
       run.parentElement?.insertBefore(result, run);
       result.focus({ preventScroll: true });
       result.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+    }
+
+    // Ein Prüfungsteil: Name, Ergebnis und ein Kästchen je Frage. Rot umrandet
+    // sind die Punkte, die bis zur Grenze fehlen.
+    function partLine(name: string, score: number, total: number, min: number) {
+      const li = el('li', 'pt-line');
+      li.dataset.ok = String(score >= min);
+      const part = el('span', 'pt-line-k', name);
+      part.append(el('span', 'sr-only', ': '));
+      const value = el('span', 'pt-line-v h-num', `${fill(s.line, { score, total })} `);
+      value.append(el('span', 'pt-line-need', fill(s.need, { min })));
+      const boxes = el('span', 'pt-boxes');
+      boxes.setAttribute('aria-hidden', 'true');
+      for (let i = 0; i < total; i++) boxes.append(el('i', i < score ? 'is-right' : i < min ? 'is-missing' : undefined));
+      li.append(part, value, boxes);
+      return li;
     }
 
     // Die bis zu drei Themen mit den meisten Fehlern, jedes führt zum Üben.

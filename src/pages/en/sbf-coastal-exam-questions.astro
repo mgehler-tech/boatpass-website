@@ -68,14 +68,16 @@ const faqSchema = {
     lang="en"
     eyebrow="SBF Coastal Exam Questions"
     lede="All 285 official ELWIS questions, sorted by topic with the correct answer. Answer five of them right here, then carry on with a topic or a full practice test."
-    stageFrom="desktop"
+    compact="All 285 official ELWIS questions, sorted by topic with the correct answer."
   >
     SBF Coastal exam questions<br />with answers
     <Fragment slot="actions">
-      <a class="h-btn h-btn--plain" href="#try">Practise questions<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a class="h-btn h-btn--plain" href="#topics">Practise by topic<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
       <a class="h-btn2" href={practiceUrl('see', 'en')}>Start practice test</a>
     </Fragment>
-    <PageStage slot="media" lang="en" photo="see" screen="see" eager={false} />
+    <PageStage slot="media" lang="en" photo="see" eager={false}>
+      <HubQuickTest lang="en" catalog="see" />
+    </PageStage>
   </PageHead>
 
   <PageLayout>
@@ -92,8 +94,6 @@ const faqSchema = {
         { k: 'Navigation task', v: '9 questions, at least 7 correct' },
       ]}
     />
-
-    <HubQuickTest lang="en" catalog="see" />
 
     <!-- Alle Themen und der Fragebogen direkt unter dem Kopf -->
     <CatalogHubTopics lang="en" catalog="see" />

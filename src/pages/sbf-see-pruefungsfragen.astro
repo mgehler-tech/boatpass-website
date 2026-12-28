@@ -68,14 +68,16 @@ const faqSchema = {
     lang="de"
     eyebrow="SBF See Prüfungsfragen"
     lede="Alle 285 amtlichen ELWIS-Fragen, nach Themen sortiert und mit richtiger Antwort. Beantworte gleich hier fünf davon und mach dann mit einem Thema oder einem ganzen Fragebogen weiter."
-    stageFrom="desktop"
+    compact="Alle 285 amtlichen ELWIS-Fragen, nach Themen sortiert und mit richtiger Antwort."
   >
     SBF See Prüfungs&shy;fragen<br />mit Lösung üben
     <Fragment slot="actions">
-      <a class="h-btn h-btn--plain" href="#testen">Fragen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
+      <a class="h-btn h-btn--plain" href="#themen">Nach Themen üben<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
       <a class="h-btn2" href={practiceUrl('see', 'de')}>Fragebogen starten</a>
     </Fragment>
-    <PageStage slot="media" lang="de" photo="see" screen="see" eager={false} />
+    <PageStage slot="media" lang="de" photo="see" eager={false}>
+      <HubQuickTest lang="de" catalog="see" />
+    </PageStage>
   </PageHead>
 
   <PageLayout>
@@ -92,8 +94,6 @@ const faqSchema = {
         { k: 'Navigationsaufgabe', v: '9 Fragen, mind. 7 richtig' },
       ]}
     />
-
-    <HubQuickTest lang="de" catalog="see" />
 
     <!-- Alle Themen und der Fragebogen direkt unter dem Kopf -->
     <CatalogHubTopics lang="de" catalog="see" />

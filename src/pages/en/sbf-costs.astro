@@ -87,6 +87,7 @@ const faqSchema = {
     cta
   >
     What does the German<br />boating licence cost in 2026?
+    <div slot="media" class="cb-hero"><CostBars lang="en" hero /></div>
   </PageHead>
 
   <PageLayout>
@@ -96,11 +97,11 @@ const faqSchema = {
       <p class="pg-p">
         Only the official exam fee is fixed. The biggest difference is whether you learn the theory yourself or book a course.
       </p>
-      <CostBars lang="en" />
+      <div class="cb-body"><CostBars lang="en" /></div>
     </section>
 
     <!-- Cost calculator -->
-    <section class="pg-section" id="cost-calculator">
+    <section class="pg-section pg-section--wide" id="cost-calculator">
       <h2 class="pg-h2">Cost calculator: what will your licence cost?</h2>
       <p class="pg-p">
         Choose your licence and how you want to study. If you already have a quote from a boating school, enter the price and the calculator uses it instead of the usual range.
@@ -113,6 +114,7 @@ const faqSchema = {
       <h2 class="pg-h2">The individual cost items</h2>
       <PageTable
         cols={['Cost item', 'Cost', 'Mandatory?']}
+        main={0}
         rows={[
           { label: 'Exam fee Inland (theory + practice)', cells: ['€130.78', 'Yes'] },
           { label: 'Exam fee Coastal (theory + practice)', cells: ['€148.38', 'Yes'] },
@@ -137,6 +139,7 @@ const faqSchema = {
       <h2 class="pg-h2">Worked examples: six routes compared</h2>
       <PageTable
         cols={['Route to the licence', 'Exam', 'Study and practice', 'Total']}
+        main={2}
         rows={examples}
       />
       <p class="pg-note pg-note--sm pg-note--after">
@@ -188,6 +191,7 @@ const faqSchema = {
       <h2 class="pg-h2">Costs many people overlook</h2>
       <PageTable
         cols={['Item', 'Cost', 'When it applies']}
+        main={0}
         rows={[
           { label: 'Missed exam date', cells: ['€25', 'If you do not turn up or only cancel after the registration deadline'] },
           { label: 'Provisional licence', cells: ['€24.90', 'Optional, if you do not want to wait for the card'] },

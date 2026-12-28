@@ -505,6 +505,16 @@ html.dark .pg-banner-cta { background: var(--h-btn); color: #fff; }
 @media (min-width: 560px) { .pg-cards--2 { grid-template-columns: repeat(2, 1fr); } }
 a.pg-card { display: block; text-decoration: none; transition: border-color 0.2s var(--h-ease), transform 0.2s var(--h-ease); }
 a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
+/* Am Handy werden die drei Karten eine Liste: ein Rahmen, Beträge rechts. */
+@media (max-width: 639.98px) {
+  .pg-cards--3 { gap: 0; overflow: hidden; border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
+  .pg-cards--3 > .pg-card { padding: 14px 18px; border: 0; border-radius: 0; background: none; }
+  .pg-cards--3 > .pg-card + .pg-card { border-top: 1px solid var(--h-line); }
+  .pg-cards--3 > a.pg-card:hover { transform: none; }
+  .pg-cards--3 .pg-card-title { margin-bottom: 2px; }
+  .pg-cards--3 > .pg-card:has(> .pg-kpi) { display: flex; flex-direction: row-reverse; align-items: center; justify-content: space-between; gap: 16px; }
+  .pg-cards--3 > .pg-card > .pg-kpi { flex: none; margin: 0; font-size: var(--h-t6); }
+}
 .pg-card-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; font: 700 var(--h-t2)/1.4 var(--h-sans); color: var(--h-blue-ink); }
 /* Eine Liste statt einzelner Karten: links Name, Adresse und Scheine, ab 640 px
    rechts die Kontaktwege, so lassen sich die Schulen vergleichen. */
@@ -626,6 +636,12 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 
 /* ── FAQ (Runde 3b, Task 5): Sprungmarken, Frage als Überschrift im Akkordeon, Antwort-Inhalte ── */
 .pg-section[id] { scroll-margin-top: 96px; }
+/* Ein Abschnitt über die ganze Breite auf Seiten, deren Seitenspalte leer ist
+   (Kostenrechner). 384 px = Seitenspalte plus Abstand aus .pg-layout--read. */
+@media (min-width: 1024px) {
+  .pg-layout--read > .pg-main:only-child > .pg-section--wide { width: calc(100% + 384px); }
+  .pg-section--wide > .pg-p { max-width: 720px; }
+}
 
 /* ── Schrittfolgen (Navigationsaufgaben-Hub): nummerierte Arbeitsschritte je Aufgabentyp ── */
 .pg-steps { margin: 0 0 16px; padding: 0; list-style: none; counter-reset: pg-step; display: flex; flex-direction: column; gap: 10px; }
@@ -794,6 +810,13 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 
 @media (max-width: 1023.98px) {
   .pg-head--stage-lg .pg-stage { display: none; }
+  .pg-head--media > .h-container:has(> .pg-stage--card) { row-gap: 20px; }
+}
+/* Karte im Bild (Schnelltest): Der Text ist oben verankert, sonst spränge die
+   Überschrift, wenn die Karte beim Beantworten wächst. */
+@media (min-width: 1024px) {
+  .pg-head--media > .h-container:has(> .pg-stage--card) { align-items: start; }
+  .pg-head--media > .h-container:has(> .pg-stage--card) > .pg-head-inner { padding-top: 72px; }
 }
 
 /* Prüfungsablauf: Die Grafik ist ab 1024 px das Kopfbild, darunter steht sie in
@@ -804,4 +827,16 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
   .xp-hero { display: block; min-width: 0; }
   .xp-note-above { display: inline; }
   .xp-body, .xp-note-below { display: none; }
+}
+
+/* Kostenseite: gleiches Muster mit dem Vergleich „Zwei Wege zum Schein“. Unter
+   1024 px bleibt der Kopf, wie er ohne Bild wäre, samt Haarlinie. */
+.cb-hero { display: none; }
+@media (max-width: 1023.98px) {
+  .pg-head--media > .h-container:has(> .cb-hero) { gap: 0; }
+  .pg-head--media > .h-container:has(> .cb-hero)::after { content: ''; }
+}
+@media (min-width: 1024px) {
+  .cb-hero { display: block; min-width: 0; }
+  .cb-body { display: none; }
 }
