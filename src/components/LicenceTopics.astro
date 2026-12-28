@@ -43,7 +43,7 @@ const source = `https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine
       </a>
     ))}
   </div>
-  <div class="lt-links">
+  <div class="pg-links lt-links">
     <PageLink lang={lang} href={`${CATALOGS[catalog].hub[lang]}#${de ? 'themen' : 'topics'}`}>{de ? `Alle ${total} Fragen üben` : `Practise all ${total} questions`}</PageLink>
     <PageLink lang={lang} href={practiceUrl(catalog, lang)}>{de ? 'Fragebogen starten' : 'Start practice test'}</PageLink>
   </div>
@@ -54,7 +54,6 @@ const source = `https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine
 </section>
 
 <style>
-  .lt-links { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-top: 16px; }
   .lt-rows :global(.pg-row) { align-items: center; padding-block: 12px; }
   /* Bei 320 px blieben dem Titel neben der Anzahl nur 94 px, er brach in vier
      Zeilen. Die Anzahl steht dort darunter. */

@@ -83,6 +83,9 @@ const strings = {
   showAll: de ? 'Alle Fragen zeigen' : 'Show all questions',
   // Angefangener Bogen in der Sitzung (U1) und Rückfrage vor dem Verwerfen (U4).
   resume: de ? '{title}: {n} von {total} beantwortet' : '{title}: {n} of {total} answered',
+  askOther: de ? 'Anderen Bogen wählen?' : 'Choose another paper?',
+  askNew: de ? 'Neuen Bogen starten?' : 'Start a new paper?',
+  askDrop: de ? 'Angefangenen Bogen verwerfen?' : 'Discard the paper in progress?',
   dropMany: de ? 'Deine {n} Antworten gehen dabei verloren.' : 'Your {n} answers will be lost.',
   dropOne: de ? 'Deine Antwort geht dabei verloren.' : 'Your answer will be lost.',
   // Nur die falschen noch einmal (Runde 5, Nr. 7): ohne Bestanden-Wertung und
@@ -201,9 +204,10 @@ const maxMinutes = { plain: 45, segel: 60 };
       Handy ein Bogen von unten, sonst mittig. Der native dialog bringt
       Fokusfalle, Esc und Rückgabe des Fokus mit. */}
   <dialog class="pt-dialog" data-pt-dialog aria-labelledby={`pt-dialog-${catalog}`}>
-    {/* Rückfrage vor dem Verwerfen, im selben Bogen (U4). */}
+    {/* Rückfrage vor dem Verwerfen (U4): im laufenden Bogen und in der Auswahl,
+        wenn dort noch ein angefangener wartet. */}
     <div class="pt-dialog-box" data-pt-confirm hidden>
-      <h3 class="pt-dialog-title">{de ? 'Anderen Bogen wählen?' : 'Choose another paper?'}</h3>
+      <h3 class="pt-dialog-title" id={`pt-confirm-${catalog}`} data-pt-confirm-title>{strings.askOther}</h3>
       <p class="pt-dialog-text" data-pt-confirm-text></p>
       <div class="pt-dialog-actions">
         <button type="button" class="h-btn h-btn--plain" data-pt-confirm-back>{de ? 'Zurück zum Bogen' : 'Back to the paper'}</button>
@@ -356,6 +360,7 @@ const maxMinutes = { plain: 45, segel: 60 };
       if (st) resume.querySelector('[data-pt-resume-text]')!.textContent =
         fill(s.resume, { title: sheetTitle(st.sheet), n: st.items.filter(i => i[2] !== null).length, total: st.items.length });
     };
+    const keptAnswers = () => readSaved()?.items.filter(i => i[2] !== null).length ?? 0;
     let active = false;
     const isAnswered = (c: { q: Q }) => Boolean(form.querySelector(`input[name="q${c.q.n}"]:checked`));
     // Weiches Scrollen nur ohne Bewegungsreduktion (WCAG 2.3.3, PRODUCT.md).
@@ -464,8 +469,13 @@ const maxMinutes = { plain: 45, segel: 60 };
     labelStart();
     window.addEventListener('pageshow', labelStart);
 
-    setup.addEventListener('submit', async e => {
+    setup.addEventListener('submit', e => {
       e.preventDefault();
+      const kept = keptAnswers();
+      if (kept) askDrop(s.askNew, kept, resumePaper, startPaper);
+      else startPaper();
+    });
+    async function startPaper() {
       if (startBtn.getAttribute('aria-busy') === 'true') return;
       const fd = new FormData(setup);
       withSegel = fd.get('segel') === 'on';
@@ -489,7 +499,7 @@ const maxMinutes = { plain: 45, segel: 60 };
       sheetId = String(fd.get('sheet'));
       drop();
       begin(0);
-    });
+    }
 
     // Bogen zeigen: frisch gestartet, wiederholt oder aus der Sitzung geholt.
     function begin(sec: number) {
@@ -568,11 +578,14 @@ const maxMinutes = { plain: 45, segel: 60 };
 
     offerResume();
     root.querySelector('[data-pt-resume-drop]')!.addEventListener('click', () => {
-      drop();
-      offerResume();
-      setup.querySelector<HTMLInputElement>('input[name="sheet"]:checked')?.focus({ preventScroll: true });
+      askDrop(s.askDrop, keptAnswers(), resumePaper, () => {
+        drop();
+        offerResume();
+        setup.querySelector<HTMLInputElement>('input[name="sheet"]:checked')?.focus({ preventScroll: true });
+      });
     });
-    root.querySelector('[data-pt-resume-go]')!.addEventListener('click', async () => {
+    root.querySelector('[data-pt-resume-go]')!.addEventListener('click', resumePaper);
+    async function resumePaper() {
       const st = readSaved();
       if (!st) return;
       try {
@@ -591,7 +604,7 @@ const maxMinutes = { plain: 45, segel: 60 };
       } catch {
         resume.querySelector('[data-pt-resume-text]')!.textContent = s.error;
       }
-    });
+    }
     // Zurück aus dem Seitenspeicher des Browsers: Zeit lief nicht mit, Stand bleibt.
     window.addEventListener('pagehide', () => { if (active) save(); });
     document.addEventListener('visibilitychange', () => { if (active && document.hidden) save(); });
@@ -621,7 +634,23 @@ const maxMinutes = { plain: 45, segel: 60 };
     // ── Übersicht ──
     const main = dialog.querySelector<HTMLElement>('[data-pt-main]')!;
     const confirmBox = dialog.querySelector<HTMLElement>('[data-pt-confirm]')!;
-    const showConfirm = (on: boolean) => { confirmBox.hidden = !on; main.hidden = on; };
+    const showConfirm = (on: boolean) => {
+      confirmBox.hidden = !on;
+      main.hidden = on;
+      dialog.setAttribute('aria-labelledby', (on ? confirmBox : main).querySelector('h3')!.id);
+    };
+    // Rückfrage, bevor Antworten verloren gehen: zurück zum Bogen oder verwerfen.
+    let onBack = () => {};
+    let onDrop = () => {};
+    function askDrop(title: string, n: number, back: () => void, discard: () => void) {
+      onBack = back;
+      onDrop = discard;
+      confirmBox.querySelector('[data-pt-confirm-title]')!.textContent = title;
+      confirmBox.querySelector('[data-pt-confirm-text]')!.textContent = n === 1 ? s.dropOne : fill(s.dropMany, { n });
+      showConfirm(true);
+      if (!dialog.open) dialog.showModal();
+      confirmBox.querySelector<HTMLButtonElement>('[data-pt-confirm-back]')!.focus();
+    }
     const openDialog = () => {
       const open = current.filter(c => !isAnswered(c));
       dialog.querySelector('[data-pt-dialog-title]')!.textContent =
@@ -651,12 +680,10 @@ const maxMinutes = { plain: 45, segel: 60 };
     dialog.querySelector('[data-pt-dialog-abort]')!.addEventListener('click', () => {
       const n = current.filter(isAnswered).length;
       if (!n) { dialog.close(); reset(); return; }
-      dialog.querySelector('[data-pt-confirm-text]')!.textContent = n === 1 ? s.dropOne : fill(s.dropMany, { n });
-      showConfirm(true);
-      confirmBox.querySelector<HTMLButtonElement>('[data-pt-confirm-back]')!.focus();
+      askDrop(s.askOther, n, () => {}, reset);
     });
-    dialog.querySelector('[data-pt-confirm-back]')!.addEventListener('click', () => dialog.close());
-    dialog.querySelector('[data-pt-confirm-drop]')!.addEventListener('click', () => { dialog.close(); reset(); });
+    dialog.querySelector('[data-pt-confirm-back]')!.addEventListener('click', () => { dialog.close(); onBack(); });
+    dialog.querySelector('[data-pt-confirm-drop]')!.addEventListener('click', () => { dialog.close(); onDrop(); });
     // Klick neben die Karte schließt (Ziel ist dann der dialog selbst).
     dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
 

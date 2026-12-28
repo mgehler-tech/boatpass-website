@@ -18,15 +18,17 @@ const L = {
 } satisfies Record<string, Record<Lang, Crumb>>;
 type Key = keyof typeof L;
 
-// Reihenfolge zählt: Unterseiten vor ihrer Übersicht.
+// Reihenfolge zählt: Unterseiten vor ihrer Übersicht. Kosten, Prüfungsablauf und
+// Basisfragen stehen wie im Schema direkt unter der Startseite: Im Menü gehören sie
+// zu „Ratgeber“ und „Fragen üben“, „Führerscheine“ im Pfad widersprach dem.
 const RULES: [RegExp, Key[]][] = [
   [/^\/(sbf-binnen-pruefungsfragen|en\/sbf-inland-exam-questions)\/.+/, ['binnen', 'binnenQ']],
   [/^\/(sbf-see-pruefungsfragen|en\/sbf-coastal-exam-questions)\/.+/, ['see', 'seeQ']],
   [/^\/(sbf-binnen-pruefungsfragen|en\/sbf-inland-exam-questions)\/$/, ['binnen']],
   [/^\/(sbf-see-pruefungsfragen|en\/sbf-coastal-exam-questions)\/$/, ['see']],
   [/^\/(sbf-see-navigationsaufgaben|en\/sbf-coastal-navigation-tasks)\/$/, ['see']],
-  [/^\/(sbf-binnen|sbf-see|ubi|src|lrc|sbf-kosten|sbf-pruefung-ablauf|sbf-basisfragen)\/$/, ['licences']],
-  [/^\/en\/(sbf-inland|sbf-coastal|ubi|src|lrc|sbf-costs|sbf-exam|sbf-basic-questions)\/$/, ['licences']],
+  [/^\/(sbf-binnen|sbf-see|ubi|src|lrc)\/$/, ['licences']],
+  [/^\/en\/(sbf-inland|sbf-coastal|ubi|src|lrc)\/$/, ['licences']],
   [/^\/(tools\/welcher-bootsfuehrerschein|en\/tools\/which-boating-license)\/$/, ['licences']],
   [/^\/(bootsfahrschulen|en\/boat-schools)\/.+/, ['schools']],
   [/^\/(sbf-see-app|sbf-binnen-app|funkschein-app|sbf-app-kostenlos)\/$/, ['apps']],

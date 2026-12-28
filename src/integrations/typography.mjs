@@ -10,12 +10,12 @@
 // 4. Schallsignale in Artikeln: ● und ▬ werden zu gezeichneten Zeichen
 //    (article.css), damit sie in jeder Schrift gleich aussehen und vorgelesen
 //    werden. Im Markdown bleiben die Zeichen stehen.
-// 3. Überschriften und Faktenwerte (dd): weiche Trennstriche in langen Komposita. Ohne sie bricht
+// 3. Überschriften, Faktenlisten (dt, dd), Tabellen und Listentitel: weiche Trennstriche in langen Komposita. Ohne sie bricht
 //    der Browser auf dem Handy mitten im Wort („Sportbootführerschei-n").
 //    Feste Liste statt hyphens:auto, weil die Trennmuster nicht in jedem
 //    Browser geladen sind.
 // 5. Gedankenstrich: geschütztes Leerzeichen davor, damit keine Zeile mit „–"
-//    beginnt.
+//    beginnt. Ebenso in „z. B.", „d. h.", „u. a." auf deutschen Seiten.
 // 6. Englische Seiten: deutsche Fachwörter bekommen lang="de", damit
 //    Screenreader sie deutsch aussprechen (WCAG 3.1.2).
 // 7. Markdown-Reste: Tabellen kommen in einen benannten, per Tastatur
@@ -34,7 +34,7 @@ const SHY = '\u00AD';
 const STEMS = [
   'Sportküsten|schiffer|schein', 'Sportboot|führer|schein', 'Boots|führer|schein', 'Sportboot|führer', 'Sportboot|fahrer',
   'Binnen|schifffahrts|straßen|ordnung', 'Binnen|schifffahrts|straße', 'Binnen|schifffahrt|straße', 'See|schifffahrts|straßen|ordnung', 'See|schifffahrts|straße', 'Bundes|wasser|straße', 'Landes|wasser|straße',
-  'Binnen|schifffahrts|funk', 'Binnen|schiffs|register', 'Binnen|schifffahrt', 'Berufs|schifffahrt', 'Sport|schifffahrt',
+  'Bodensee|schiffer|patent', 'Binnen|schifffahrts|funk', 'Binnen|schiffs|register', 'Binnen|schifffahrt', 'Berufs|schifffahrt', 'Sport|schifffahrt',
   'Schifffahrts|zeichen', 'Schifffahrts|hindernis', 'Schifffahrts|ordnung', 'Schifffahrts|recht',
   'Kollisions|verhütungs|regel', 'Verkehrs|trennungs|gebiet', 'Verkehrs|trennung', 'Verkehrs|beschränkung', 'Verkehrs|vorschrift', 'Verkehrs|richtung',
   'Selbst|bedienungs|schleuse', 'Schleusen|durchfahrt', 'Schleusen|vorhafen', 'Schleusen|signal', 'Schleusen|kammer', 'Brücken|durchfahrt',
@@ -43,7 +43,7 @@ const STEMS = [
   'Sicherheits|ausrüstung', 'Sicherheits|information', 'Sicherheits|maßnahme', 'Sicht|beeinträchtigung', 'Grund|ausrüstung',
   'Verbraucher|batterie', 'Registrierungs|pflicht', 'Feststellungs|pflicht', 'Fahrerlaubnis|pflicht', 'Führerschein|pflicht', 'Beobachter|pflicht', 'Aufsichts|pflicht', 'Sorgfalts|pflicht', 'Ausweich|pflicht', 'ausweich|pflichtig', 'kurshalte|pflichtig', 'Kurshalte|pflichtig',
   'Nutzungs|bedingung', 'Nutzungs|voraussetzung', 'Datenschutz|erklärung', 'Prüfungs|bedingung', 'Prüfungs|simulation', 'Prüfungs|anmeldung', 'Prüfungs|gebühr', 'Prüfungs|ordnung', 'Prüfungs|relevanz', 'prüfungs|relevant', 'Wiederholungs|prüfung', 'Prüfungs|frage',
-  'Navigations|aufgabe', 'Navigations|besteck', 'Navigations|licht', 'Navigations|frage', 'Satelliten|navigation', 'Koppel|navigation', 'Identifikations|system',
+  'Navigations|aufgabe', 'Navigations|besteck', 'Navigations|licht', 'Navigations|frage', 'Satelliten|navigation', 'Koppel|navigation', 'Bestehens|grenze', 'Ausgangs|lage', 'Identifikations|system',
   'Magnetkompass|ablenkung', 'Magnet|kompass', 'Besteck|versetzung', 'Deviations|tabelle', 'Strom|versetzung',
   'Kurzstrecken|zeugnis', 'Funkbetriebs|zeugnis', 'Sprechfunk|zeugnis', 'Befähigungs|nachweis', 'Fachkunde|nachweis', 'Sachkunde|nachweis', 'Führungs|zeugnis', 'Verbands|schein', 'Jugend|segelschein',
   'Gewässer|verunreinigung', 'Gewässer|abschnitt', 'Wasserschutz|polizei', 'Wassersport|fahrzeug', 'Wassersport|anhänge', 'Wasser|motorrad', 'Naturschutz|gebiet', 'Befahrens|möglichkeit', 'Befahrens|regelung',
@@ -72,6 +72,8 @@ export function polish(html) {
   let inBody = false;
   let raw = '';
   let heading = 0;
+  let row = '';
+  let rowDepth = 0;
   let quoteOpen = false;
   return html.replace(/<!--[\s\S]*?-->|<\/?([a-zA-Z][\w-]*)\b[^>]*>|[^<]+/g, (token, /** @type {string | undefined} */ tag) => {
     if (token.startsWith('<!--')) return token;
@@ -81,7 +83,10 @@ export function polish(html) {
       if (raw) { if (closing && name === raw) raw = ''; return token; }
       if (name === 'body') inBody = !closing;
       if (RAW.has(name) && !closing && !token.endsWith('/>')) { raw = name; return token; }
-      if (/^(h[1-3]|dd)$/.test(name)) heading += closing ? -1 : 1;
+      if (/^(h[1-3]|d[dt]|t[dh])$/.test(name)) heading += closing ? -1 : 1;
+      // Listentitel sind p oder div; gleichnamige Kinder mitzählen.
+      if (row === name) { rowDepth += closing ? -1 : 1; if (!rowDepth) { row = ''; heading--; } }
+      else if (!row && !closing && /\sclass="[^"]*\bpg-row-title\b/.test(token)) { row = name; rowDepth = 1; heading++; }
       if (!INLINE.has(name)) quoteOpen = false;
       return token;
     }
@@ -96,6 +101,7 @@ export function polish(html) {
         return q;
       });
     }
+    if (german) text = text.replace(/(?<!\p{L})(?:z\. B|d\. h|u\. a|u\. U|v\. a|z\. T|o\. Ä|i\. d\. R)\./gu, (m) => m.replaceAll(' ', NBSP));
     if (heading > 0) text = text.replace(stemRe, (m) => stemMap.get(m) ?? m);
     // 4. Schallsignale: „● ▬" wird zu gezeichneten Zeichen mit Vorlesetext.
     text = text.replace(/[●▬](?:[ \u00A0]?[●▬])*/g, (sig) => {

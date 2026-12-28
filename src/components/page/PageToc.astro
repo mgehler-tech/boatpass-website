@@ -106,6 +106,14 @@ const { lang } = Astro.props;
       const last = heads[heads.length - 1];
       if (active >= 0 && main && main.getBoundingClientRect().bottom <= innerHeight && last.getBoundingClientRect().top < innerHeight * 0.6) active = heads.length - 1;
       links.forEach((a, i) => (i === active ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+      // Liste höher als das Fenster: den markierten Abschnitt im Bild halten.
+      const box = nav.scrollHeight > nav.clientHeight ? nav : nav.parentElement!;
+      const link = links[Math.max(active, 0)].getBoundingClientRect();
+      const view = box.getBoundingClientRect();
+      if (box.scrollHeight > box.clientHeight + 1) {
+        if (link.bottom > view.bottom - 32) box.scrollTop += link.bottom - view.bottom + 32;
+        else if (link.top < view.top + 32) box.scrollTop -= view.top + 32 - link.top;
+      }
     };
     const queue = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
     addEventListener('scroll', queue, { passive: true });

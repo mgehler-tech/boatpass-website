@@ -50,7 +50,7 @@
 .cq-topics--list a:hover { background: var(--h-blue-wash); }
 .cq-topics--list a[aria-current='page'] { font-weight: 650; }
 .cq-topics--list .cq-count { font: 500 var(--h-t2)/1.35 var(--h-sans); font-variant-numeric: tabular-nums; }
-.cq-tcard { margin-bottom: 16px; }
+.pg-aside-card + .cq-tcard { margin-top: 16px; }
 
 /* Themenzeile (nur unter 1024 px, die Seitenspalte ist dort ausgeblendet). */
 .cq-tbox { border: 1px solid var(--h-line); border-radius: var(--h-r); background: var(--h-card); }
@@ -184,7 +184,8 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
 /* ── Suche in den Fragen (QuestionSearch) ───────────────────────────── */
 .h-js .qs.h-js-only { display: block; }
 .qs { margin: 20px 0 0; }
-.qs + .pg-rows { margin-top: 20px; }
+/* ~ statt +: Astro setzt das Skript der Suche dazwischen. */
+.qs ~ .pg-rows { margin-top: 20px; }
 .qs-status { margin: 12px 0 0; font: 600 var(--h-t2)/1.5 var(--h-sans); color: var(--h-muted); }
 .qs-status:empty { margin: 0; }
 .qs-list { margin: 8px 0 0; padding: 0; list-style: none; border-bottom: 1px solid var(--h-line); }

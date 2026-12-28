@@ -70,6 +70,11 @@
   :where(a, button, summary, input, select, textarea, [tabindex]) {
     scroll-margin-top: 80px;
   }
+  /* Textfelder: Die Beschriftung steht darüber und soll mit ins Bild, wenn der
+     Browser zum ersten leeren Pflichtfeld springt. */
+  :where(input:not([type='radio'], [type='checkbox']), select, textarea) {
+    scroll-margin-top: 120px;
+  }
 }
 
 /* Bewegung reduzieren für Nutzer mit entsprechender Systemeinstellung
@@ -99,5 +104,4 @@ html[data-platform="ios"] .pp-android { display: none; }
   font-size: var(--h-t1);
   font-weight: 500;
   letter-spacing: 0;
-  opacity: 0.8;
 }

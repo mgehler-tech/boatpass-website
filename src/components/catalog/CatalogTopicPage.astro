@@ -201,11 +201,11 @@ const topicsTitle = isBasis
         eine aufklappbare Zeile über den Fragen, sonst lägen zwölf Chips und
         die Faktenkarte vor der ersten Frage. */}
     <Fragment slot="aside">
+      <PageFacts lang={lang} title={de ? 'Auf einen Blick' : 'At a glance'} items={facts} product={isBasis ? undefined : product} />
       <div class="pg-aside-card cq-tcard">
         <h2 class="pg-aside-title">{topicsTitle}</h2>
         {isBasis ? <TopicNav lang={lang} catalog="basis" variant="list" /> : <TopicNav lang={lang} catalog={catalog as 'binnen' | 'see'} current={topic!.key} variant="list" />}
       </div>
-      <PageFacts lang={lang} title={de ? 'Auf einen Blick' : 'At a glance'} items={facts} product={isBasis ? undefined : product} />
     </Fragment>
 
     <section class="pg-section cq-tsection">

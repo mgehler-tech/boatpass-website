@@ -152,6 +152,22 @@
     max-height: calc(100vh - 112px);
     overflow: auto;
   }
+  /* Faktenkarte und Navigation zusammen sind höher als ein Laptop-Fenster. Die
+     Karte läuft deshalb mit dem Text weg, nur die Navigation klebt. */
+  .pg-aside:has(> .pg-aside-card ~ .pg-toc:not([hidden])),
+  .pg-aside:has(> .cq-tcard) {
+    position: static;
+    align-self: stretch;
+    max-height: none;
+    overflow: visible;
+  }
+  .pg-aside > .pg-aside-card ~ .pg-toc,
+  .pg-aside > .cq-tcard {
+    position: sticky;
+    top: 88px;
+    max-height: calc(100vh - 112px);
+    overflow: auto;
+  }
 }
 
 /* ── Fakten-Karte in der Seitenleiste ───────────────────────────────── */
@@ -248,6 +264,8 @@
    beim Überfahren kein Pixel, alle anderen Textlinks reagieren auf :hover. */
 :is(.pg-inline-link, .pg-card-link):hover { text-decoration-thickness: 2px; }
 .pg-link--spaced { margin-top: 18px; }
+/* Mehrere Textlinks nebeneinander; ohne Abstand lesen sie sich wie einer. */
+.pg-links { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-top: 16px; }
 
 /* ── Antwort-Kasten („Auf den Punkt") ───────────────────────────────── */
 .pg-answer {
@@ -675,6 +693,7 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
   color: var(--h-ink);
 }
 .pg-search input::placeholder { color: var(--h-muted); opacity: 1; }
+.pg-search input:placeholder-shown { text-overflow: ellipsis; }
 .pg-search input:focus-visible { outline: 3px solid var(--h-blue); outline-offset: 1px; }
 .pg-main > .pg-search-none { margin-top: 24px; }
 .pg-search-none > .pg-p:last-child { margin: 18px 0 0; }
@@ -768,7 +787,9 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
 }
 @media (min-width: 1024px) {
   .pg-head--media { padding-top: calc(64px + 40px); }
-  .pg-head--media > .h-container { grid-template-columns: minmax(0, 1fr) minmax(0, 520px); align-items: center; row-gap: 0; }
+  /* Bis 1155 px gibt das Bild nach: Neben festen 520 px passten „Funkbetriebs-
+     zeugnis“ und „Navigationsaufgaben“ bei 1024 px nicht in die Zeile. */
+  .pg-head--media > .h-container { grid-template-columns: minmax(0, 1fr) minmax(0, min(520px, 45vw)); align-items: center; row-gap: 0; }
 }
 
 @media (max-width: 1023.98px) {

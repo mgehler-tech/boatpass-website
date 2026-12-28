@@ -30,10 +30,10 @@ const text = de
       more: 'Show {n} more', loading: 'Loading questions …',
       error: 'The questions could not be loaded. Check your connection and try again.',
     };
-// Ein Wort, das in diesem Katalog wirklich vorkommt.
+// Ein Wort, das in diesem Katalog wirklich vorkommt. Passt ab 360 px ganz ins Feld.
 const example = de
-  ? `Wort oder Nummer, z. B. ${catalog === 'binnen' ? 'Schleuse' : 'Tonne'}`
-  : `Word or number, e.g. ${catalog === 'binnen' ? 'lock' : 'buoy'}`;
+  ? `z. B. ${catalog === 'binnen' ? 'Schleuse' : 'Tonne'} oder 112`
+  : `e.g. ${catalog === 'binnen' ? 'lock' : 'buoy'} or 112`;
 const label = de ? `In allen ${total} Fragen suchen` : `Search all ${total} questions`;
 ---
 
