@@ -185,3 +185,29 @@ test('Fahrschulen: Hinweis füllt die linke Spalte, am Handy steht er am Ende', 
     expect((await box(more)).y).toBeGreaterThan((await box(rivers)).y + (await box(rivers)).height);
   }
 });
+
+test.describe('Fragebogen bei großer Browser-Schrift', () => {
+  for (const [path, width] of [
+    ['/sbf-binnen-pruefungsfragen/fragebogen/', 320], ['/sbf-see-pruefungsfragen/fragebogen/', 390],
+    ['/en/sbf-inland-exam-questions/practice-test/', 390], ['/en/sbf-coastal-exam-questions/practice-test/', 320],
+  ] as const) {
+    test(`kein seitliches Wischen im Bogen und im Ergebnis: ${path} (${width} px)`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 844 });
+      const cdp = await page.context().newCDPSession(page);
+      await cdp.send('Page.enable');
+      await cdp.send('Page.setFontSizes', { fontSizes: { standard: 32, fixed: 13 } });
+      await page.goto(path);
+      const wide = () => page.evaluate(() => document.documentElement.scrollWidth);
+      await page.locator('[data-pt-setup] input[value="1"]').check();
+      await page.locator('[data-pt-start]').click();
+      await page.locator('[data-pt-questions] .pt-opt').first().waitFor();
+      expect(await wide()).toBe(width);
+      // Eine Frage richtig, damit auch „Nur falsche zeigen“ dasteht.
+      await page.locator('[data-pt-questions] fieldset').first().locator('input[value="0"]').check();
+      await page.locator('[data-pt-bar-submit]').click();
+      await page.locator('[data-pt-dialog-submit]').click();
+      await expect(page.locator('[data-pt-only-wrong]')).toBeVisible();
+      expect(await wide()).toBe(width);
+    });
+  }
+});

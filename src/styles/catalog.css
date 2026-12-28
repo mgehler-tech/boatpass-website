@@ -311,10 +311,11 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
 /* display:inline-flex schlägt sonst das hidden-Attribut (alles beantwortet). */
 .pt-bar-btn[hidden], .pt-meter[hidden] { display: none; }
 @media (max-width: 559px) {
-  .pt-bar-actions { flex-basis: 100%; }
+  /* Bei großer Schrift passen die zwei Knöpfe nicht nebeneinander. */
+  .pt-bar-actions { flex-basis: 100%; flex-wrap: wrap; }
   .pt-bar-btn { flex: 1 1 0; }
   /* Unter dem Ergebnis alles über die volle Breite, zuerst „falsche wiederholen“. */
-  .pt-result-actions > * { flex: 1 1 100%; justify-content: center; text-align: center; }
+  .pt-result-actions > * { flex: 1 1 100%; justify-content: center; text-align: center; white-space: normal; }
 }
 /* Fortschritt als Fläche statt Linie: Spur in --h-line, Füllung in Markenblau.
    Die Zahl steht daneben als Text, der Balken ist nur die schnelle Orientierung. */
@@ -344,6 +345,7 @@ fieldset.pt-q { scroll-margin-top: calc(88px + var(--pt-bar-h, 8px)); }
   border: 0;
   background: none;
   font: inherit;
+  text-align: left;
   color: inherit;
   text-decoration: underline;
   text-decoration-color: var(--h-line-2);
@@ -415,6 +417,13 @@ html.dark .pt-dialog::backdrop { background: rgb(0 0 0 / 0.7); }
 .pt-result-title:has(> .pt-mark) { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
 .pt-mark { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; background: var(--h-port-wash); color: var(--h-port-ink); }
 .pt-mark svg { width: 20px; height: 20px; }
+/* Große Browser-Schrift (em wie in brand.css): Zeichen über dem Ergebnis, sonst
+   fehlt „bestanden“ die Breite. */
+.pt-result-title { overflow-wrap: anywhere; }
+@media (max-width: 19.999em) {
+  .pt-result-title:has(> .pt-mark) { display: block; }
+  .pt-mark { margin-bottom: 10px; }
+}
 .pt-result[data-pass='true'] .pt-mark { background: var(--h-stbd-fill); color: #fff; }
 .pt-result-lines { margin: 0 0 16px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 16px; font-size: var(--h-t3); color: var(--h-muted); }
 .pt-result-lines:empty { display: none; }
@@ -441,6 +450,8 @@ html.dark .pt-dialog::backdrop { background: rgb(0 0 0 / 0.7); }
 .pt-list, [data-pt-questions] { display: flex; flex-direction: column; gap: 16px; margin-bottom: 20px; }
 fieldset.pt-q { margin: 0; min-width: 0; }
 fieldset.pt-q > legend { float: left; width: 100%; padding: 0; }
+/* Lange Wörter („Bundeswasserstraßen“) brechen bei großer Schrift um. */
+.pt-q .cq-q, .pt-opt { overflow-wrap: anywhere; }
 fieldset.pt-q > legend + * { clear: both; }
 fieldset.pt-q .cq-num { display: block; }
 .pt-opt { cursor: pointer; }
@@ -498,6 +509,12 @@ fieldset.pt-q .cq-num { display: block; }
 .pt-redo { justify-content: center; }
 .pt-redo[hidden] { display: none; }
 .pt-app { margin-top: 4px; padding: 20px; }
+/* Kleines Handy mit doppelter Schrift: Karte in der Karte ist zu schmal für den Knopf. */
+@media (max-width: 11.999em) {
+  .pt-result { padding: 16px; }
+  .pt-app { padding: 0; border: 0; background: none; }
+  .pt-app .h-btn-arrow { display: none; }
+}
 .pt-run { scroll-margin-top: 80px; }
 .h-js .pt-setup.h-js-only { display: grid; }
 
