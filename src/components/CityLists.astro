@@ -11,7 +11,7 @@ const de = lang === 'de';
 const COAST = ['hamburg', 'bremen', 'kiel', 'rostock', 'luebeck'];
 const rows = (coast: boolean) => cities
   .filter((c) => COAST.includes(c.slug) === coast)
-  .map((c) => ({ href: de ? `/bootsfahrschulen/${c.slug}/` : `/en/boat-schools/${c.slug}/`, name: c.name, text: c.waterways[lang] }));
+  .map((c) => ({ href: de ? `/bootsfahrschulen/${c.slug}/` : `/en/boat-schools/${c.slug}/`, name: de ? c.name : (c.nameEn ?? c.name), text: c.waterways[lang] }));
 ---
 
 <div class="cl">

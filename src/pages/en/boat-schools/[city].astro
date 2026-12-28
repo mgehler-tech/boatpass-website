@@ -18,6 +18,8 @@ interface Props { city: BoatSchoolCity }
 
 const { city } = Astro.props;
 const n = city.schools.length;
+const name = city.nameEn ?? city.name;
+const state = city.stateEn ?? city.state;
 
 const playStoreUrl = PLAY_STORE_URL;
 
@@ -45,7 +47,7 @@ function licenceDescription(variant: 'coastal' | 'inland' | 'both', name: string
 
 // Sidebar facts, taken verbatim from the city data (spec round 3, 3.3).
 const cityFacts = [
-  { k: 'State', v: city.state },
+  { k: 'State', v: state },
   { k: 'Waterways', v: city.waterways.en },
   { k: 'Licence required', v: licenceTypes.map(l => l.name).join(' & ') },
   ...(city.schools.length ? [{ k: 'Boat schools listed', v: `${city.schools.length}` }] : []),
@@ -57,7 +59,7 @@ const breadcrumbSchema = {
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://boatpass.de/en/" },
     { "@type": "ListItem", "position": 2, "name": "Boat Schools", "item": "https://boatpass.de/en/boat-schools/" },
-    { "@type": "ListItem", "position": 3, "name": city.name, "item": `https://boatpass.de/en/boat-schools/${city.slug}/` },
+    { "@type": "ListItem", "position": 3, "name": name, "item": `https://boatpass.de/en/boat-schools/${city.slug}/` },
   ],
 };
 
@@ -73,7 +75,7 @@ const faqSchema = city.faq.length > 0 ? {
 ---
 
 <BaseLayout
-  title={`Boat Schools in ${city.name} – SBF Courses`}
+  title={`Boat Schools in ${name} – SBF Courses`}
   description={city.metaDescription.en}
   lang="en"
   altUrl={`https://boatpass.de/bootsfahrschulen/${city.slug}/`}
@@ -85,10 +87,10 @@ const faqSchema = city.faq.length > 0 ? {
   <!-- Seitenkopf und Lesespalte (Spec Runde 2, 5.3) -->
   <PageHead
     lang="en"
-    eyebrow={city.state}
+    eyebrow={state}
     lede={city.intro.en}
   >
-    Boat Schools<br />in {city.name}
+    Boat Schools<br />in {name}
     <a slot="actions" class="h-btn h-btn--plain" href={n ? '#schools' : mapsSearchUrl(city.mapsQuery)} target={n ? undefined : '_blank'} rel={n ? undefined : 'noopener noreferrer'}>
       {n === 0 ? 'Schools on the map' : n === 1 ? 'View school' : `View ${n} schools`}
       <Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" />
@@ -107,11 +109,11 @@ const faqSchema = city.faq.length > 0 ? {
 
     <!-- Boat Schools -->
     <section class="pg-section" id="schools">
-      <h2 class="pg-h2">Boat Schools in {city.name}</h2>
+      <h2 class="pg-h2">Boat Schools in {name}</h2>
       <p class="pg-p">
         {city.schools.length > 0
-          ? `${city.schools.length === 1 ? 'Here is one boat school' : `Here are ${city.schools.length} boat schools`} in ${city.name} that ${city.schools.length === 1 ? 'offers' : 'offer'} boat licence training.`
-          : `There are several boat schools in ${city.name} that prepare you for the boat licence exam.`}
+          ? `${city.schools.length === 1 ? 'Here is one boat school' : `Here are ${city.schools.length} boat schools`} in ${name} that ${city.schools.length === 1 ? 'offers' : 'offer'} boat licence training.`
+          : `There are several boat schools in ${name} that prepare you for the boat licence exam.`}
       </p>
 
       {city.schools.length > 0 && (
@@ -145,7 +147,7 @@ const faqSchema = city.faq.length > 0 ? {
       <a href={mapsSearchUrl(city.mapsQuery)} target="_blank" rel="noopener noreferrer" class="pg-banner">
         <span class="pg-banner-text">
           <span class="pg-eyebrow">Google Maps</span>
-          <span class="pg-banner-title">More boat schools in {city.name}</span>
+          <span class="pg-banner-title">More boat schools in {name}</span>
           <span class="pg-banner-sub">Browse all schools on the map, compare reviews and find directions.</span>
         </span>
         <span class="h-btn h-btn--sm pg-banner-cta">Open Map<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></span>
@@ -154,9 +156,9 @@ const faqSchema = city.faq.length > 0 ? {
 
     <!-- Waterways -->
     <section class="pg-section">
-      <h2 class="pg-h2">Waterways in {city.name}</h2>
+      <h2 class="pg-h2">Waterways in {name}</h2>
       <p class="pg-p">
-        {city.waterways.en}. {city.licenceNote?.en ?? licenceDescription(city.variant, city.name)}
+        {city.waterways.en}. {city.licenceNote?.en ?? licenceDescription(city.variant, name)}
       </p>
       <ul class="pg-related">
         {licenceTypes.map(l => (
@@ -167,7 +169,7 @@ const faqSchema = city.faq.length > 0 ? {
 
     <!-- Exams -->
     <section class="pg-section">
-      <h2 class="pg-h2">Exams in {city.name}</h2>
+      <h2 class="pg-h2">Exams in {name}</h2>
       <p class="pg-p">
         {city.examInfo.en}
       </p>
@@ -193,7 +195,7 @@ const faqSchema = city.faq.length > 0 ? {
       <p class="pg-p">
         You do not need a boat school for the theory exam. Prepare on your own with the official
         ELWIS question catalogue, exam simulation and targeted mistake training – then book only the
-        practical lessons at a boat school in {city.name} and learn flexibly at your own pace.
+        practical lessons at a boat school in {name} and learn flexibly at your own pace.
       </p>
       <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" class="h-btn h-btn--sm pg-city-cta" data-cta-position="city">Start for free<Icon name="chevronRight" size={16} strokeWidth={2.25} class="h-btn-arrow" /></a>
     </section>
@@ -201,7 +203,7 @@ const faqSchema = city.faq.length > 0 ? {
     <!-- FAQ -->
     {city.faq.length > 0 && (
       <section class="pg-section">
-        <h2 class="pg-h2">Frequently asked questions about {city.name}</h2>
+        <h2 class="pg-h2">Frequently asked questions about {name}</h2>
         <PageFaq items={city.faq.map(f => ({ q: f.q.en, a: f.a.en }))} />
       </section>
     )}

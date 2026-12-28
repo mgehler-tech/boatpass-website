@@ -68,6 +68,8 @@ const strings = {
   wrong: de ? 'Falsch' : 'Wrong',
   open: de ? 'Nicht beantwortet' : 'Not answered',
   more: de ? 'Frage mit Erklärung ansehen' : 'See question with explanation',
+  broken: de ? 'Der Fragebogen konnte nicht geladen werden.' : 'The practice test could not be loaded.',
+  reload: de ? 'Seite neu laden' : 'Reload the page',
   error: de ? 'Die Fragen konnten nicht geladen werden. Prüfe deine Verbindung und versuch es noch einmal.' : 'The questions could not be loaded. Check your connection and try again.',
   loading: de ? 'Fragen werden geladen …' : 'Loading questions …',
   // Restzeit statt Stoppuhr (Audit 2, U2). Nach Ablauf nur ein Hinweis, der Bogen bleibt offen.
@@ -168,10 +170,19 @@ const maxMinutes = { plain: 45, segel: 60 };
         {t.segel}
       </label>
     )}
-    <button type="submit" class="h-btn h-btn--plain pt-start" data-pt-start>{strings.startRandom}</button>
+    <button type="submit" class="h-btn h-btn--plain pt-start" data-pt-start disabled>{strings.startRandom}</button>
     {/* Ladefehler: Die Auswahl bleibt stehen, derselbe Knopf versucht es noch einmal. */}
     <p class="pg-notice pg-notice--error" role="alert" data-pt-error hidden></p>
   </form>
+  {/* Der Startknopf wartet auf das Skript unten. Kommt es nicht an (Netzfehler,
+      gerade läuft eine Veröffentlichung), sagt die Seite das, statt beim Klick
+      nur neu zu laden. */}
+  <p class="pg-notice pg-notice--error" role="alert" data-pt-broken hidden>{strings.broken} <a href="">{strings.reload}</a></p>
+  <script is:inline>
+    addEventListener('load', function () {
+      if (document.querySelector('[data-pt-start]:disabled')) document.querySelector('[data-pt-broken]').hidden = false;
+    });
+  </script>
   </div>
 
   <div class="pt-run pt-hidden" data-pt-run>
@@ -475,6 +486,7 @@ const maxMinutes = { plain: 45, segel: 60 };
       if (kept) askDrop(s.askNew, kept, resumePaper, startPaper);
       else startPaper();
     });
+    startBtn.disabled = false;
     async function startPaper() {
       if (startBtn.getAttribute('aria-busy') === 'true') return;
       const fd = new FormData(setup);

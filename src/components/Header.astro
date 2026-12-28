@@ -288,6 +288,14 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
         <span class="hamburger-line"></span>
         <span class="hamburger-line"></span>
       </button>
+      <!-- Ohne JavaScript öffnet sich kein Menü: Derselbe Knopf führt dann zu den
+           Links in der Fußzeile. -->
+      <noscript>
+        <a href="#footer" class="site-burger" aria-label={de ? 'Zu den Links in der Fußzeile' : 'Go to the links in the footer'}>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </a>
+      </noscript>
     </div>
   </div>
 
@@ -400,6 +408,28 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
       (entries) => header.classList.toggle('is-scrolled', !entries[0].isIntersecting),
       { threshold: 0 },
     ).observe(sentinel);
+  }
+
+  // Große Schrift: Safari vergrößert auch px- und vw-Schriften, die Grenzen im CSS
+  // hängen aber an der Bildbreite. Passt die Leiste nicht, weicht erst „App laden“
+  // (steht auch im Menü), dann der Schriftzug. Der Menüknopf bleibt immer im Bild.
+  const headerBar = header?.querySelector<HTMLElement>('.site-header-bar');
+  const headerLogo = header?.querySelector<HTMLElement>('.logo-link');
+  const headerActions = header?.querySelector<HTMLElement>('.site-actions');
+  if (header && headerBar && headerLogo && headerActions) {
+    const fit = () => {
+      header.classList.remove('is-tight', 'is-tiny');
+      if (!btn?.offsetWidth) return; // Ab 1024 px gibt es keinen Menüknopf.
+      const edge = headerBar.getBoundingClientRect().right - parseFloat(getComputedStyle(headerBar).paddingRight) + 1;
+      const over = () => headerActions.getBoundingClientRect().right > edge;
+      if (over()) header.classList.add('is-tight');
+      if (over()) header.classList.add('is-tiny');
+    };
+    fit();
+    // Die Breite des Schriftzugs ändert sich mit der Schriftgröße, auch ohne resize.
+    const watcher = new ResizeObserver(() => requestAnimationFrame(fit));
+    watcher.observe(headerBar);
+    watcher.observe(headerLogo);
   }
 
   // Alle sichtbaren fokussierbaren Elemente im Menü (collapsed Accordion-Inhalte ausgeschlossen)
@@ -711,6 +741,11 @@ const latestImg = latest.data.image ?? (latestPhoto ? (await getImage({ src: lat
      Menü, der Schriftzug weicht zuletzt. */
   @media (max-width: 299.98px) { .site-cta.h-btn--sm { display: none; } }
   @media (max-width: 229.98px) { .logo-word { display: none; } }
+  /* Die Leiste ist trotzdem zu voll (große Schrift in Safari): siehe fit() im Skript. */
+  .site-cta { white-space: nowrap; }
+  .site-header.is-tight .site-cta.h-btn--sm,
+  .site-header.is-tiny .logo-word { display: none; }
+  :global(html:not(.h-js)) button.site-burger { display: none; }
   /* Fünf Menüpunkte: Zwischen 1024 und 1160 px rücken sie enger zusammen,
      statt dass „So lernst du“ in drei Zeilen bricht. */
   .site-nav :is(.nav-link, .nav-split) { white-space: nowrap; }

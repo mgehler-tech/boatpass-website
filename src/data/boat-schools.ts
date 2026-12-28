@@ -9,7 +9,11 @@ export interface BoatSchool {
 export interface BoatSchoolCity {
   slug: string;
   name: string;
+  /** Englischer Name, wo er abweicht (Munich). Adressen bleiben deutsch. */
+  nameEn?: string;
   state: string;
+  /** Englischer Name des Bundeslands, wo er abweicht (Bavaria). */
+  stateEn?: string;
   variant: 'coastal' | 'inland' | 'both';
   waterways: { de: string; en: string };
   /** Ersetzt den allgemeinen Satz zur Scheinpflicht, wo er für die Stadt nicht stimmt. */
@@ -114,7 +118,9 @@ export const cities: BoatSchoolCity[] = [
   {
     slug: 'muenchen',
     name: 'München',
+    nameEn: 'Munich',
     state: 'Bayern',
+    stateEn: 'Bavaria',
     variant: 'inland',
     waterways: {
       de: 'Isar, Ammersee, Starnberger See, Chiemsee, Tegernsee und Bodensee-Nähe',
@@ -156,7 +162,9 @@ export const cities: BoatSchoolCity[] = [
   {
     slug: 'koeln',
     name: 'Köln',
+    nameEn: 'Cologne',
     state: 'Nordrhein-Westfalen',
+    stateEn: 'North Rhine-Westphalia',
     variant: 'inland',
     waterways: {
       de: 'Rhein und seine Häfen',
@@ -194,6 +202,7 @@ export const cities: BoatSchoolCity[] = [
     slug: 'duesseldorf',
     name: 'Düsseldorf',
     state: 'Nordrhein-Westfalen',
+    stateEn: 'North Rhine-Westphalia',
     variant: 'inland',
     waterways: {
       de: 'Rhein und seine Häfen',
@@ -229,6 +238,7 @@ export const cities: BoatSchoolCity[] = [
     slug: 'frankfurt',
     name: 'Frankfurt am Main',
     state: 'Hessen',
+    stateEn: 'Hesse',
     variant: 'inland',
     waterways: {
       de: 'Main mit Verbindung zum Rhein und zum Main-Donau-Kanal',
@@ -400,7 +410,9 @@ export const cities: BoatSchoolCity[] = [
   {
     slug: 'hannover',
     name: 'Hannover',
+    nameEn: 'Hanover',
     state: 'Niedersachsen',
+    stateEn: 'Lower Saxony',
     variant: 'inland',
     waterways: {
       de: 'Mittellandkanal mit Stichkanälen',
@@ -434,6 +446,7 @@ export const cities: BoatSchoolCity[] = [
     slug: 'dresden',
     name: 'Dresden',
     state: 'Sachsen',
+    stateEn: 'Saxony',
     variant: 'inland',
     waterways: {
       de: 'Elbe und Sächsische Schweiz',

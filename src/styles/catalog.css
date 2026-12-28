@@ -266,6 +266,10 @@ html.dark .cq-mode[aria-pressed='true'] { background: color-mix(in srgb, #fff 14
 @media (prefers-reduced-motion: reduce) { .pt-sheet-face { transition: none; } }
 .pt-start, .pt-submit { cursor: pointer; border: 0; }
 .pt-start[aria-busy='true'] { cursor: progress; }
+/* Skript nicht angekommen: Der Knopf bleibt aus, der Hinweis darunter erklärt es. */
+.pt-setup:has(+ [data-pt-broken]:not([hidden])) .pt-start { opacity: 0.5; cursor: not-allowed; }
+[data-pt-broken] { margin-top: 16px; }
+[data-pt-broken] a { color: inherit; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
 /* Klebende Leiste während des Bogens (top 72px = Kopfzeile 64px + Rand + Luft).
    Zähler und Zeit links, Knöpfe rechts, darunter ein schmaler Fortschrittsbalken.
    Passt die Zeile nicht (375 px), rutschen die Knöpfe in eine zweite Zeile und

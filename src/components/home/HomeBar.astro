@@ -21,6 +21,8 @@ const de = lang === 'de';
   if (bar && start && end) {
     let past = false;
     let done = false;
+    // Höhe für den Abstand beim Springen zu Ankern: Mit großer Schrift bricht die Leiste um.
+    new ResizeObserver(() => document.documentElement.style.setProperty('--hb-h', `${bar.offsetHeight}px`)).observe(bar);
     const sync = () => {
       const on = past && !done;
       bar.classList.toggle('is-on', on);
@@ -39,8 +41,9 @@ const de = lang === 'de';
       z-index: 40;
       inset: auto 0 0;
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: 12px;
+      gap: 8px 12px;
       padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
       background: var(--h-card);
       box-shadow: 0 -1px 0 var(--h-line), 0 -18px 40px -24px rgba(11, 21, 48, 0.4);
@@ -50,10 +53,12 @@ const de = lang === 'de';
     }
     .hb.is-on { visibility: visible; transform: none; }
     .hb img { border-radius: 10px; }
-    .hb p { display: grid; flex: 1; min-width: 0; margin: 0; font-size: var(--h-t1); line-height: 1.35; color: var(--h-muted); }
+    /* Mindestens so breit wie das längste Wort: Reicht der Platz nicht (große
+       Schrift), rückt der Knopf in eine eigene Zeile, statt den Text zu verdecken. */
+    .hb p { display: grid; flex: 999 1 0; min-width: min-content; margin: 0; font-size: var(--h-t1); line-height: 1.35; color: var(--h-muted); }
     .hb strong { font-size: var(--h-t3); color: var(--h-ink); }
-    .home .hb .h-btn { min-height: 48px; padding: 0 22px; }
-    html:has(.hb.is-on) { scroll-padding-bottom: 84px; }
+    .home .hb .h-btn { flex: 1 0 auto; justify-content: center; min-height: 48px; padding: 0 22px; }
+    html:has(.hb.is-on) { scroll-padding-bottom: calc(var(--hb-h, 68px) + 16px); }
     /* Nur mit JavaScript: Ohne Skript bleibt die Leiste zu und der Knopf oben. */
     html.h-js:has(.hb) .site-cta.h-btn--sm { display: none; }
   }

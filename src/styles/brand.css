@@ -150,7 +150,7 @@ html.dark {
 
 /* ── Nur mit JavaScript sinnvoll (Quiz, Theme-Umschalter) ───────────────
    h-js setzt das Inline-Skript im BaseLayout vor dem ersten Paint. */
-.h-js-only { display: none; }
+html:not(.h-js) .h-js-only { display: none; }
 .h-js .h-js-only { display: block; }
 
 /* ── Übergänge zwischen Seiten (View Transitions, ohne JavaScript) ───────
