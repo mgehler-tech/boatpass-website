@@ -41,19 +41,6 @@ test('Aus dem Speicher geholte Seite übernimmt die zuletzt gewählte Darstellun
   }
 });
 
-test('Lichter bei Nacht: am linken Ende bleibt der Griff links', async ({ page }) => {
-  await page.goto('/');
-  const range = page.locator('[data-night-range]');
-  await range.focus();
-  await page.keyboard.press('Home');
-  await expect(range).toHaveValue('-180');
-  await expect(page.locator('[data-view="astern"]')).toBeVisible();
-  await page.keyboard.press('ArrowRight');
-  await expect(range).toHaveValue('-178');
-  await page.keyboard.press('End');
-  await expect(range).toHaveValue('180');
-});
-
 test('Ohne JavaScript keine Knöpfe ohne Wirkung', async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false });
   const page = await context.newPage();

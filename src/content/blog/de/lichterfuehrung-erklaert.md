@@ -3,7 +3,7 @@ title: "Lichterführung erklärt – welche Lichter führt ein Boot nachts?"
 seoTitle: "Boot-Beleuchtung: Vorschriften & Lichterführung"
 description: "Welche Beleuchtung ist am Boot vorgeschrieben? Die Lichterführung nach KVR: Topplicht, Seitenlichter, Hecklicht – mit Übersicht nach Bootstyp und Merksätzen."
 date: 2026-05-26
-updated: 2026-12-24
+updated: 2026-12-29
 tags: ["Prüfungswissen"]
 readingTime: 9
 lang: de

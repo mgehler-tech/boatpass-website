@@ -8,6 +8,7 @@ import DisplayFontPreload from '../components/page/DisplayFontPreload.astro';
 import PageFaq from '../components/page/PageFaq.astro';
 import ArticleQuestion from '../components/catalog/ArticleQuestion.astro';
 import Checklist from '../components/Checklist.astro';
+import NightWatch from '../components/NightWatch.astro';
 import '../styles/page.css';
 import '../styles/article.css';
 import '../styles/figures.css';
@@ -16,6 +17,7 @@ import { relatedPosts } from '../data/related';
 import { articleLinks } from '../data/article-links';
 import { articleQuestion, splitAfterSection } from '../data/article-questions';
 import { checklistFor } from '../data/checklists';
+import { WATCH_ID, WATCH_TEXT, watchHeading } from '../data/night-watch';
 import { getCollection, render } from 'astro:content';
 
 interface Props {
@@ -73,7 +75,12 @@ const slug = post.id.replace(/^(de|en)\//, '');
 const asked = articleQuestion(slug, lang);
 const body = await Astro.slots.render('default');
 const checklist = checklistFor(slug, lang, body);
-const parts = asked ? splitAfterSection(body, asked.heading) : null;
+// Nachtwache (nur Ratgeber „Lichterführung“): steht vor der Prüfungsfrage.
+const watchAfter = watchHeading(slug, lang);
+const watch = watchAfter ? splitAfterSection(body, watchAfter) : null;
+if (watchAfter && !watch) console.warn(`[night-watch] ${post.id}: Abschnitt „${watchAfter}“ fehlt, Nachtwache ausgelassen`);
+const rest = watch?.[1] ?? body;
+const parts = asked ? splitAfterSection(rest, asked.heading) : null;
 if (asked && !parts) console.warn(`[article-questions] ${post.id}: Abschnitt „${asked.heading}“ fehlt, Frage ${asked.catalog} ${asked.n} ausgelassen`);
 
 const aboutHref = lang === 'de' ? '/ueber-uns/' : '/en/about/';
@@ -268,7 +275,17 @@ const small = image && existsSync(`public${variant(720)}`) ? { 720: variant(720)
           </section>
         )}
         {checklist && <Checklist lang={lang} slug={slug} title={checklist.title} groups={checklist.groups} />}
-        <Fragment set:html={parts?.[0] ?? body} />
+        {watch && (
+          <>
+            <Fragment set:html={watch[0]} />
+            <section class="ar-watch" id={WATCH_ID[lang]} aria-labelledby="ar-watch-title">
+              <p class="ar-watch-title" id="ar-watch-title">{WATCH_TEXT[lang].articleTitle}</p>
+              <p class="ar-watch-lede">{WATCH_TEXT[lang].articleLede}</p>
+              <NightWatch lang={lang} rounds={5} ctaPosition="night-watch-blog" />
+            </section>
+          </>
+        )}
+        <Fragment set:html={parts?.[0] ?? rest} />
         {asked && parts && <ArticleQuestion lang={lang} catalog={asked.catalog} n={asked.n} />}
         {parts && <Fragment set:html={parts[1]} />}
       </div>

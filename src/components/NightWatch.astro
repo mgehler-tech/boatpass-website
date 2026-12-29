@@ -1,0 +1,290 @@
+---
+// Nachtwache: Blick vom eigenen Bug, im Dunkeln nur die Lichter eines anderen
+// Motorboots. Der Besucher entscheidet, wer ausweicht, dann wird es hell und das
+// Manöver läuft ab. rounds=1 auf der Startseite (danach App oder volles Spiel),
+// rounds=5 im Ratgeber „Lichterführung“ mit Auswertung und freiem Drehen.
+//
+// Alle Ansichten stehen im HTML, das Skript schaltet sie um. Ohne JavaScript
+// oder wenn es nicht lädt: Nachtbild und die vier Regeln als Text.
+// Szene und Ablauf laden erst, wenn der Block in die Nähe des Fensters kommt.
+// Dauerbewegung: Knopf zum Anhalten im Bild (WCAG 2.2.2); reduzierte Bewegung
+// zeigt stehende Bilder, das Spiel läuft trotzdem.
+import { Picture, getImage } from 'astro:assets';
+import StoreCta from './home/StoreCta.astro';
+import photo from '../assets/images/hero/see-dusk-wide.webp';
+import posterPort from '../assets/images/night/port.webp';
+import posterStarboard from '../assets/images/night/starboard.webp';
+import { FIRST_ROUNDS, WATCH_TEXT, watchHref, type Answer, type Lang } from '../data/night-watch';
+import type { View } from '../scripts/night-boat';
+
+interface Props { lang: Lang; rounds: 1 | 5; ctaPosition: string }
+const { lang, rounds, ctaPosition } = Astro.props;
+const t = WATCH_TEXT[lang];
+const full = rounds === 5;
+const [first, angle] = FIRST_ROUNDS[rounds][0];
+const poster = first === 'port' ? posterPort : posterStarboard;
+const texture = await getImage({ src: photo, width: 1024, format: 'webp', quality: 75 });
+const views: View[] = ['ahead', 'starboard', 'astern', 'port'];
+const answers: Answer[] = ['give', 'hold', 'both'];
+
+const polar = (a: number) => `${(84 * Math.sin((a * Math.PI) / 180)).toFixed(1)} ${(-84 * Math.cos((a * Math.PI) / 180)).toFixed(1)}`;
+const sector = (a: number, b: number) => `M0 0L${polar(a)}A84 84 0 0 1 ${polar(b)}Z`;
+const sectors: [string, string][] = [[sector(0, 112.5), 'g'], [sector(112.5, 247.5), 'w'], [sector(247.5, 360), 'r']];
+const dials = full ? ['reveal', 'free'] : ['reveal'];
+---
+
+<div class="nw" data-watch data-rounds={rounds} data-at="ask" data-photo={texture.src} data-text={JSON.stringify(t)}>
+  <div class="nw-grid">
+    <div class="nw-scene" data-lookout>
+      <Picture src={poster} alt="" formats={['avif']} fallbackFormat="webp" widths={[480, 800, 1200]} sizes="(min-width: 1024px) 700px, 100vw" loading="lazy" draggable="false" />
+      <canvas data-sea aria-hidden="true" hidden></canvas>
+      <canvas data-ship aria-hidden="true"></canvas>
+      <div class="nw-call" data-call aria-hidden="true"></div>
+      <button type="button" class="nw-pause" data-pause aria-pressed="false" aria-label={t.pause} title={t.pause}>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path class="nw-i-pause" d="M7 5v10M13 5v10" /><path class="nw-i-play" d="M7 4.5v11l8.5-5.5Z" /></svg>
+      </button>
+    </div>
+
+    <div class="nw-panel">
+      <!-- Ohne Skript, im Druck und wenn das Laden scheitert -->
+      <div class="nw-rules">
+        {views.map((v) => (
+          <div data-static-rule={v}>
+            <h3 class="nw-title">{t.cases[v].title}</h3>
+            <p class="nw-text">{t.cases[v].short}</p>
+          </div>
+        ))}
+      </div>
+
+      <div class="nw-game h-js-only">
+        {full && (
+          <div class="nw-progress">
+            <ol class="nw-dots" aria-label={t.rounds}>
+              {FIRST_ROUNDS[rounds].map((_, i) => (
+                <li class:list={[i === 0 && 'is-now']} data-round={i}>
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path class="nw-i-ok" d="M3 8.5 6.5 12 13 4.5" /><path class="nw-i-no" d="M4 4l8 8M12 4l-8 8" /></svg>
+                  <span class="sr-only">{t.round.replace('{n}', String(i + 1))}</span>
+                </li>
+              ))}
+            </ol>
+            <span class="nw-count" data-counter aria-hidden="true">{t.counter.replace('{n}', '1').replace('{total}', String(rounds))}</span>
+          </div>
+        )}
+
+        <div class="nw-step" data-step="ask">
+          <h3 class="nw-title" tabindex="-1" data-title>{t.ask}</h3>
+          <p class="nw-text"><strong data-seen>{t.cases[first].seen}</strong> <span data-move>{t.cases[first].move}</span></p>
+          <div class="nw-answers" data-answers>
+            {answers.map((a) => <button type="button" class="nw-btn" data-answer={a}>{t.answers[a]}</button>)}
+          </div>
+          {full && <button type="button" class="nw-link" data-free>{t.turn}</button>}
+        </div>
+
+        {dials.map((step) => {
+          const dial = (
+            <svg class="nw-dial" viewBox="-90 -90 180 180" role="img" aria-label={t.sectors}>
+              {sectors.map(([d, c]) => <path class={`nw-sector nw-sector--${c}`} d={d} />)}
+              <path class="nw-hull" d="M0-36C15-18 15 8 11 28H-11C-15 8-15-18 0-36Z" />
+              <g data-me transform={`rotate(${angle}) translate(0 -64) rotate(${-angle})`}>
+                <circle class="nw-ping" r="16" />
+                <circle class="nw-me" r="16" />
+                <text y="4.5" text-anchor="middle">{t.you}</text>
+              </g>
+            </svg>
+          );
+          return step === 'reveal' ? (
+            <div class="nw-step" data-step="reveal" hidden>
+              <h3 class="nw-title" tabindex="-1" data-title data-verdict></h3>
+              <p class="nw-text" data-rule></p>
+              <div class="nw-why">
+                {dial}
+                <p><strong data-memo></strong><span data-from></span></p>
+              </div>
+              {full
+                ? <button type="button" class="nw-btn nw-btn--main" data-next>{t.next}</button>
+                : (
+                  <div class="nw-ways">
+                    <StoreCta lang={lang} position={ctaPosition} />
+                    <a class="nw-link" href={watchHref(lang)}>{t.full}</a>
+                  </div>
+                )}
+            </div>
+          ) : (
+            <div class="nw-step" data-step="free" hidden>
+              <h3 class="nw-title" tabindex="-1" data-title data-free-title></h3>
+              <div class="nw-why">
+                {dial}
+                <p class="nw-text" data-free-text></p>
+              </div>
+              <div>
+                <label class="nw-label" for="nw-range">{t.slider}</label>
+                <input class="nw-range" id="nw-range" type="range" min="-180" max="180" step="2" value="0" data-range />
+              </div>
+              <div class="nw-pair" role="group" aria-label={t.chipsLabel}>
+                {views.map((v) => <button type="button" class="nw-btn nw-btn--sm" data-goto={v} aria-pressed="false">{t.chips[v]}</button>)}
+              </div>
+              <button type="button" class="nw-link" data-again>{t.again}</button>
+            </div>
+          );
+        })}
+
+        {full && (
+          <div class="nw-step" data-step="end" hidden>
+            <h3 class="nw-title" tabindex="-1" data-title data-end-title></h3>
+            <p class="nw-text" data-end-text></p>
+            <div class="nw-ways"><StoreCta lang={lang} position={ctaPosition} /></div>
+            <div class="nw-pair">
+              <button type="button" class="nw-btn nw-btn--sm" data-again>{t.again}</button>
+              <button type="button" class="nw-btn nw-btn--sm" data-free>{t.turn}</button>
+            </div>
+          </div>
+        )}
+      </div>
+      <p class="nw-note">{t.note}</p>
+      <p class="sr-only" aria-live="polite" data-live></p>
+    </div>
+  </div>
+</div>
+
+<style is:global>
+  .nw { container-type: inline-size; }
+  .nw [hidden] { display: none; }
+  .nw .nw-grid { display: grid; gap: 24px; }
+  .nw .nw-scene { position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--h-r-lg); background: #060B1C; user-select: none; -webkit-user-select: none; scroll-margin-top: 72px; }
+  .nw .nw-scene :is(img, canvas) { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; margin: 0; border-radius: 0; object-fit: cover; }
+  .nw[data-at='free'] .nw-scene { cursor: grab; touch-action: pan-y; }
+  .nw[data-at='free'] .nw-scene:active { cursor: grabbing; }
+  .nw .nw-call {
+    position: absolute; inset: 7% 0 auto; text-align: center; pointer-events: none;
+    font-family: var(--h-display); font-weight: 720; font-stretch: 84%; font-size: clamp(2rem, 9cqi, 3.4rem); line-height: 1; word-spacing: var(--h-ws);
+    color: #fff; text-shadow: 0 2px 24px rgba(3, 7, 19, 0.7);
+    opacity: 0; transform: translateY(10px); transition: opacity 0.3s, transform 0.5s var(--h-ease);
+  }
+  .nw .nw-call.is-on { opacity: 1; transform: none; }
+  .nw .nw-pause { position: absolute; right: 12px; bottom: 12px; display: none; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: rgba(5, 9, 22, 0.62); color: #fff; cursor: pointer; }
+  .nw[data-ready] .nw-pause { display: grid; }
+  .nw .nw-pause:hover { background: rgba(5, 9, 22, 0.85); }
+  .nw .nw-pause svg { width: 20px; height: 20px; fill: currentColor; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+  .nw .nw-pause[aria-pressed='true'] .nw-i-pause, .nw .nw-pause[aria-pressed='false'] .nw-i-play { display: none; }
+
+  .nw .nw-rules { display: grid; gap: 20px; }
+  .h-js .nw:not(.is-plain) .nw-rules { display: none; }
+  .nw.is-plain .nw-game { display: none; }
+  .nw .nw-progress { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .nw .nw-dots { display: flex; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .nw .nw-dots li { display: grid; place-items: center; width: 26px; height: 26px; margin: 0; padding: 0; border: 2px solid var(--h-line-field); border-radius: 50%; color: #fff; }
+  .nw .nw-dots li::before, .nw .nw-dots li::marker { content: none; }
+  .nw .nw-dots .is-now { border-color: var(--h-blue); background: var(--h-blue-wash); }
+  .nw .nw-dots .is-ok { border-color: var(--h-stbd); background: var(--h-stbd); }
+  .nw .nw-dots .is-no { border-color: var(--h-port); background: var(--h-port); }
+  .nw .nw-dots svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+  .nw .nw-dots li:not(.is-ok) .nw-i-ok, .nw .nw-dots li:not(.is-no) .nw-i-no { display: none; }
+  .nw .nw-count { font-size: var(--h-t2); color: var(--h-muted); }
+
+  .nw .nw-step { display: grid; gap: 16px; }
+  .nw .nw-step[hidden] { display: none; }
+  .nw .nw-title { margin: 0; font-family: var(--h-display); font-weight: 720; font-stretch: 84%; font-size: clamp(var(--h-t7), 3.2vw, 2.5rem); line-height: 1.04; letter-spacing: -0.015em; word-spacing: var(--h-ws); color: var(--h-ink); text-wrap: balance; }
+  .nw .nw-title:focus { outline: none; }
+  .nw .is-ok > .nw-title { color: var(--h-stbd-ink); }
+  .nw .is-no > .nw-title { color: var(--h-port-ink); }
+  .nw .nw-text { margin: 0; max-width: 44ch; font-size: var(--h-t5); line-height: 1.55; color: var(--h-text); }
+  .nw .nw-rules .nw-text { margin-top: 8px; }
+  .nw .nw-text strong { font-weight: 650; color: var(--h-ink); }
+  .nw .nw-answers { display: grid; gap: 10px; margin-top: 4px; }
+  .nw .nw-btn { min-height: 54px; padding: 10px 22px; border: 1.5px solid var(--h-line-field); border-radius: var(--h-r-pill); background: var(--h-card); font: 600 var(--h-t4)/1.25 var(--h-sans); color: var(--h-ink); cursor: pointer; transition: background-color 0.2s, border-color 0.2s, color 0.2s, opacity 0.25s; }
+  .nw .nw-btn:hover { border-color: var(--h-blue); }
+  .nw .nw-btn:active { transform: translateY(1px); }
+  .nw .nw-btn--sm { min-height: 46px; padding-inline: 12px; font-size: var(--h-t3); }
+  .nw .nw-btn--main, .nw .nw-btn.is-pick, .nw .nw-btn[aria-pressed='true'] { border-color: var(--h-btn); background: var(--h-btn); color: #fff; }
+  .nw .nw-btn--main:hover { border-color: var(--h-btn-hover); background: var(--h-btn-hover); }
+  .nw .is-done .nw-btn { pointer-events: none; }
+  .nw .is-done .nw-btn:not(.is-pick) { opacity: 0.35; }
+  .nw .nw-link { justify-self: start; display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; font: 650 var(--h-t4)/1.3 var(--h-sans); color: var(--h-blue-ink); text-align: left; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; cursor: pointer; }
+  .nw :is(.nw-btn, .nw-link, .nw-range):focus-visible { outline: 3px solid var(--h-blue); outline-offset: 3px; }
+  .nw .nw-pause:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  .nw .nw-ways { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
+  .nw .nw-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+
+  .nw .nw-why { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 20px; align-items: center; }
+  .nw .nw-why p { margin: 0; }
+  .nw .nw-why p > strong { display: block; font-size: var(--h-t5); line-height: 1.35; font-weight: 650; color: var(--h-ink); }
+  .nw .nw-why p > span { display: block; margin-top: 6px; font-size: var(--h-t2); line-height: 1.45; color: var(--h-muted); }
+  .nw .nw-dial { display: block; width: 100%; height: auto; }
+  .nw .nw-sector--g { fill: #1E8E57; }
+  .nw .nw-sector--w { fill: #F3E3B4; }
+  .nw .nw-sector--r { fill: #D63B3B; }
+  .nw .nw-hull { fill: #0B1530; stroke: #fff; stroke-width: 2.5; }
+  .nw .nw-me { fill: #fff; stroke: #0B1530; stroke-width: 2; }
+  .nw .nw-dial text { font: 700 13px var(--h-sans); fill: #0B1530; }
+  .nw .nw-ping { fill: none; stroke: #fff; stroke-width: 2; opacity: 0; }
+
+  .nw .nw-label { display: block; font-size: var(--h-t2); font-weight: 600; color: var(--h-ink); }
+  .nw .nw-range { display: block; width: 100%; height: 44px; margin: 0; background: none; accent-color: var(--h-btn); cursor: pointer; }
+  /* Dunkel: Zu #3366FF zeichnet Chrome die freie Hälfte der Leiste fast weiß. */
+  html.dark .nw .nw-range { accent-color: var(--h-blue-ink); }
+  .nw .nw-note { margin: 18px 0 0; font-size: var(--h-t1); line-height: 1.5; color: var(--h-muted); }
+
+  .nw[data-at='free'] .nw-progress { display: none; }
+
+  /* Gestapelt, aber breit (Ratgeber): Antworten in einer Reihe, das Bild bleibt im Blick. */
+  @container (min-width: 560px) and (max-width: 859.98px) {
+    .nw .nw-answers { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .nw .nw-answers .nw-btn { padding-inline: 12px; }
+  }
+  @container (min-width: 860px) {
+    .nw .nw-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(40px, 5vw, 64px); align-items: center; }
+    /* Höhe der Auflösung vorhalten: Beim Antworten springt nichts. */
+    .nw .nw-panel { min-height: 460px; display: grid; align-content: center; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .nw .nw-step > * { animation: nw-in 0.55s var(--h-ease) backwards; }
+    .nw .nw-step > :nth-child(2) { animation-delay: 0.07s; }
+    .nw .nw-step > :nth-child(3) { animation-delay: 0.14s; }
+    .nw .nw-step > :nth-child(n + 4) { animation-delay: 0.21s; }
+    .nw .nw-dots .is-new { animation: nw-pop 0.6s var(--h-ease); }
+    .nw .nw-ping { animation: nw-ping 1.6s ease-out 3; }
+    @keyframes nw-in { from { opacity: 0; transform: translateY(14px); } }
+    @keyframes nw-pop { 0% { transform: scale(0.4); } 45% { transform: scale(1.28); } }
+    @keyframes nw-ping { from { transform: scale(1); opacity: 0.9; } to { transform: scale(2); opacity: 0; } }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .nw[data-ready] .nw-pause { display: none; }
+    .nw .nw-call, .nw .nw-btn { transition: none; }
+  }
+  @media (forced-colors: active) {
+    .nw .nw-btn[aria-pressed='true'], .nw .nw-btn.is-pick { background: Highlight; color: HighlightText; forced-color-adjust: none; }
+    .nw .nw-dial { forced-color-adjust: none; }
+  }
+  @media print {
+    .h-js .nw:not(.is-plain) .nw-rules { display: grid; }
+    .nw .nw-pause { display: none; }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-watch]').forEach((root) => {
+    // Schon vor dem Laden getippt: Die Antwort zählt, sobald das Spiel steht.
+    let early: HTMLElement | null = null;
+    const mark = () => root.querySelectorAll('[data-answer]').forEach((b) => b.classList.toggle('is-pick', b === early));
+    const note = (e: Event) => { early = (e.target as Element).closest<HTMLElement>('[data-answer], [data-free]') ?? early; mark(); load(); };
+    let started = false;
+    const load = async () => {
+      if (started) return;
+      started = true;
+      near.disconnect();
+      try {
+        const { mount } = await import('../scripts/night-watch');
+        await mount(root);
+        root.removeEventListener('click', note);
+        early?.click();
+      } catch (error) {
+        console.warn('Nachtwache nicht geladen', error);
+        root.removeEventListener('click', note);
+        root.classList.add('is-plain');
+      }
+    };
+    const near = new IntersectionObserver((seen) => { if (seen.some((e) => e.isIntersecting)) load(); }, { rootMargin: '500px 0px' });
+    near.observe(root);
+    root.addEventListener('click', note);
+  });
+</script>
