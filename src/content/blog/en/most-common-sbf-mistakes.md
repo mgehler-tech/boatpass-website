@@ -3,7 +3,7 @@ title: "Most Common Mistakes in the German Boating Licence Exam"
 seoTitle: "Most Common SBF Exam Mistakes & How to Avoid"
 description: "The specific mistakes that cause most SBF candidates to fail – in theory, practical, and knot sections – and how you can avoid them on exam day."
 date: 2026-05-12
-updated: 2026-11-30
+updated: 2026-12-30
 tags: ["Exam Knowledge"]
 readingTime: 8
 lang: en
@@ -94,7 +94,7 @@ DMYV exam slots fill up weeks in advance – especially March through June befor
 2. Register once you're roughly **60–70%** prepared – the deadline will motivate you to cover the rest
 3. Note: the complete application must reach the examination board no later than one week before the exam date
 
-The official exam fee for [SBF Inland](/en/sbf-inland/) is approximately **€131** (as of 05/2026).
+The official exam fee for [SBF Inland](/en/sbf-inland/) is approximately **€131** (as of December 2026).
 
 ## Mistake 6: Misunderstanding licence requirements
 
@@ -111,4 +111,4 @@ Most failures come from avoidable, specific gaps: superficial knowledge of light
 - [ELWIS – SBF Inland basic questions](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Basisfragen/Basisfragen-node.html) – official question 15: on crossing courses, the vessel that has the other on its starboard side must give way
 - [ELWIS – assessment key for the theory exam](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Bewertungsschluessel/Bewertungsschluessel-node.html) – 30 questions in 45 minutes for the SBF Inland
 - [German Recreational Boat Licence Regulation (SpFV) § 5](https://www.gesetze-im-internet.de/spfv/__5.html) and [§ 6](https://www.gesetze-im-internet.de/spfv/__6.html) – licence-free up to 11.03 kW (combustion engine) or 7.5 kW (electric motor); minimum age 16 for motorboats
-- [Fee table of the Munich examination board](https://www.pa-muenchen.de/gebuehren/) – SBF Inland exam fee €130.78 (as of October 2026)
+- [Fee table of the Munich examination board](https://www.pa-muenchen.de/gebuehren/) – SBF Inland exam fee €130.78 (as of December 2026)

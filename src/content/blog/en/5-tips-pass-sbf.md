@@ -3,7 +3,7 @@ title: "5 Tips to Pass Your German Boating Licence Exam First Try"
 seoTitle: "5 Tips to Pass the SBF Exam First Try"
 description: "Five concrete strategies for the SBF exam – with real facts about the exam format, scoring, and the most effective preparation methods to pass."
 date: 2026-04-29
-updated: 2026-11-30
+updated: 2026-12-30
 tags: ["Preparation"]
 readingTime: 7
 lang: en
@@ -90,7 +90,7 @@ Exam slots with the DMYV and DSV examination boards fill up weeks in advance –
 2. Check available dates and registration deadlines (payment must arrive at least 7 days before the exam)
 3. Book when you're roughly 60–70% prepared – the deadline will motivate you to cover the rest
 
-The official exam fee for SBF Inland (DMYV) is currently around **€131** (as of 05/2026). Add course fees of approximately €370–520 for a total of around €500–650.
+The official exam fee for SBF Inland (DMYV) is currently around **€131** (as of December 2026). Add course fees of approximately €370–520 for a total of around €500–650.
 
 ## Summary
 
@@ -100,4 +100,4 @@ With the right exam structure knowledge, daily practice, and targeted weak-spot 
 
 - [ELWIS – assessment key for the theory exam](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Bewertungsschluessel/Bewertungsschluessel-node.html) – 30 questions (7 basic, at least 5 correct; 23 specific, at least 18 correct) and 45 minutes for the SBF Inland
 - [ELWIS – SBF Inland question catalogue](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html) – official question catalogue for the theory exam
-- [Fee table of the Munich examination board](https://www.pa-muenchen.de/gebuehren/) – SBF Inland exam fee €130.78 (as of October 2026)
+- [Fee table of the Munich examination board](https://www.pa-muenchen.de/gebuehren/) – SBF Inland exam fee €130.78 (as of December 2026)

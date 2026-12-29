@@ -175,7 +175,6 @@ export const de = {
     v2Title: 'Wähle deinen Schein',
     v2Subtitle: 'Alle Fragen stammen aus dem amtlichen Katalog in der aktuell gültigen Fassung. Ändert sich der Katalog, kommen die neuen Fragen ohne Zusatzkosten in die App.',
     v2MetaCatalogs: 'Aktuelle Kataloge',
-    v2MetaValid: 'Gültig für alle Prüfungen 2026',
     guaranteeTitle: 'Wenn sich der Katalog ändert',
     guaranteeText: 'Dann kommen die neuen Fragen ohne Zusatzkosten in die App.',
     sbfHeading: 'SBF – Sportbootführerscheine',
@@ -197,7 +196,7 @@ export const de = {
     noteTitle: 'Hinweis zu den Katalogdaten',
     sourceTitle: 'Offizielle Quelle',
     // Was in jedem Kauf steckt – einmal zentral statt in jeder Karte wiederholt
-    proofText: 'Amtlicher ELWIS-Katalog, Stand 2026 – bei jeder Katalog-Änderung kommt die neue Fassung automatisch.',
+    proofText: 'Amtlicher ELWIS-Katalog in der aktuell gültigen Fassung – bei jeder Katalog-Änderung kommt die neue Fassung automatisch.',
     proofCta: 'Alle Kataloge & Quellen ansehen',
     trustPay: 'Sicher bezahlen',
     trustPaySub: 'über Google Play',

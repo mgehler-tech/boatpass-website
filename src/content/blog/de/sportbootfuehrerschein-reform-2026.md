@@ -1,6 +1,6 @@
 ---
-title: "Sportbootführerschein-Reform 2026: Was sich ändert und was bleibt"
-seoTitle: "Sportbootführerschein-Reform 2026: Änderungen"
+title: "Sportbootführerschein-Reform: Was sich ändert und was bleibt"
+seoTitle: "Sportbootführerschein-Reform: Änderungen"
 description: "Die geplante SBF-Reform soll den Sportbootführerschein durch Verbandsscheine ersetzen. Was das bedeutet, ob dein Schein gültig bleibt, was bei E-Motoren gilt."
 date: 2026-07-25
 updated: 2026-11-30
@@ -93,7 +93,7 @@ Wenn du gerade überlegst, den Sportbootführerschein zu machen, gibt es keinen 
 
 ## Fazit
 
-Die Sportbootführerschein-Reform 2026 klingt dramatischer, als sie für die meisten Bootsfahrer tatsächlich ist. Bestehende Führerscheine bleiben gültig, die Prüfungsinhalte ändern sich nicht und die einheitliche 15-PS-Grenze für alle Antriebsarten ist eine sinnvolle Vereinfachung. Die größte offene Frage bleibt, wie sich der Wegfall des amtlichen Status auf die internationale Anerkennung auswirkt.
+Die Sportbootführerschein-Reform klingt dramatischer, als sie für die meisten Bootsfahrer tatsächlich ist. Bestehende Führerscheine bleiben gültig, die Prüfungsinhalte ändern sich nicht und die einheitliche 15-PS-Grenze für alle Antriebsarten ist eine sinnvolle Vereinfachung. Die größte offene Frage bleibt, wie sich der Wegfall des amtlichen Status auf die internationale Anerkennung auswirkt.
 
 Falls du gerade auf dem Weg zum Sportbootführerschein bist, bleib dran: Die [Bootsführerschein-App BoatPass](/) enthält den vollständigen ELWIS-Fragenkatalog und einen realistischen Prüfungsmodus, mit dem du dich auf genau die Fragen vorbereitest, die auch in der Prüfung drankommen.
 

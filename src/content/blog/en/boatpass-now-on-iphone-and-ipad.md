@@ -30,7 +30,7 @@ BoatPass for iPhone and iPad is a standalone app built with Apple's own tools. I
 
 ### Every official question
 
-BoatPass contains the complete official question catalogue, valid for 2026 exams:
+BoatPass contains the complete official question catalogue in its currently valid version:
 
 - **SBF Binnen** (inland, motor and sail): 300 questions
 - **SBF See** (coastal): 285 questions and 15 navigation tasks

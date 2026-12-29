@@ -3,7 +3,7 @@ title: "Sportbootführerschein Voraussetzungen – Was du für die Anmeldung bra
 seoTitle: "Sportbootführerschein: Voraussetzungen"
 description: "Alle Voraussetzungen für den Sportbootführerschein: Mindestalter, ärztliches Zeugnis, Unterlagen und Prüfungsanmeldung – Schritt für Schritt erklärt."
 date: 2026-04-15
-updated: 2026-11-30
+updated: 2026-12-30
 tags: ["Prüfungswissen"]
 readingTime: 6
 lang: de
@@ -94,7 +94,7 @@ Die Prüfung wird von den **Prüfungsausschüssen des DMYV und DSV** abgenommen 
 
 **Wichtig:** Du brauchst keinen Nachweis über einen Kursbesuch. Die Anmeldung steht jedem offen, der die formalen Voraussetzungen erfüllt – egal ob du einen Kurs besucht oder dich mit einer [Bootsführerschein-App](/) vorbereitet hast. Zum Ausprobieren gibt es auch [kostenlose Bootsführerschein-Apps](/sbf-app-kostenlos/).
 
-## Prüfungsgebühren (Stand 2026)
+## Prüfungsgebühren
 
 | Prüfung | Gebühr |
 |---|---|
@@ -104,7 +104,7 @@ Die Prüfung wird von den **Prüfungsausschüssen des DMYV und DSV** abgenommen 
 | Wiederholungsprüfung Theorie | ca. 37–48 € |
 | Wiederholungsprüfung Praxis | ca. 40–48 € |
 
-*(Quelle: [Gebührentabelle des Prüfungsausschusses München](https://www.pa-muenchen.de/gebuehren/), Stand Oktober 2026. Die Gebühren sind bundesweit einheitlich; bei einer Wiederholung fällt in der Regel die Gebühr des jeweiligen Prüfungsteils erneut an.)*
+*(Quelle: [Gebührentabelle des Prüfungsausschusses München](https://www.pa-muenchen.de/gebuehren/), Stand Dezember 2026. Die Gebühren sind bundesweit einheitlich; bei einer Wiederholung fällt in der Regel die Gebühr des jeweiligen Prüfungsteils erneut an.)*
 
 ## Häufige Fehler bei der Anmeldung
 
@@ -129,4 +129,4 @@ Die Voraussetzungen für den Sportbootführerschein sind überschaubar: Mindesta
 - [§ 6 Sportbootführerscheinverordnung (SpFV)](https://www.gesetze-im-internet.de/spfv/__6.html) – Mindestalter, medizinische Tauglichkeit und Zuverlässigkeit
 - [§ 7 SpFV](https://www.gesetze-im-internet.de/spfv/__7.html) – Antrag auf Zulassung, erforderliche Unterlagen und Mindestfrist für die Anmeldung
 - [DSV-Portal: SBF-Voraussetzungen](https://www.sportbootfuehrerscheine.org/fuehrerscheine-funk/sbf-sportbootfuehrerschein/) – Zulassung ab 15 Jahren und 9 Monaten, Verzicht auf Zuverlässigkeitsnachweis bei Minderjährigen
-- [Prüfungsausschuss München: Anmeldung](https://www.pa-muenchen.de/anmeldung/) und [Gebühren](https://www.pa-muenchen.de/gebuehren/) – Gültigkeit des ärztlichen Zeugnisses, Führungszeugnis und Prüfungsgebühren (Stand Oktober 2026)
+- [Prüfungsausschuss München: Anmeldung](https://www.pa-muenchen.de/anmeldung/) und [Gebühren](https://www.pa-muenchen.de/gebuehren/) – Gültigkeit des ärztlichen Zeugnisses, Führungszeugnis und Prüfungsgebühren (Stand Dezember 2026)

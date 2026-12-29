@@ -1,6 +1,6 @@
 ---
-title: "German Boating Licence Reform 2026: What's Changing and What Stays the Same"
-seoTitle: "German Boating Licence Reform 2026"
+title: "German Boating Licence Reform: What's Changing and What Stays the Same"
+seoTitle: "German Boating Licence Reform: What Changes"
 description: "Germany's planned reform would replace the Sportbootführerschein with association certificates. What it means and whether your licence stays valid."
 date: 2026-07-25
 updated: 2026-11-30
@@ -93,7 +93,7 @@ If you are considering getting your Sportbootführerschein, there is no reason t
 
 ## Conclusion
 
-The 2026 Sportbootführerschein reform sounds more dramatic than it actually is for most boaters. Existing licences remain valid, exam content does not change and the unified 15 HP threshold for all drive types is a sensible simplification. The biggest open question remains how the loss of official government status will affect international recognition.
+The Sportbootführerschein reform sounds more dramatic than it actually is for most boaters. Existing licences remain valid, exam content does not change and the unified 15 HP threshold for all drive types is a sensible simplification. The biggest open question remains how the loss of official government status will affect international recognition.
 
 If you are on your way to getting your Sportbootführerschein, stay the course: the [BoatPass boating licence app](/en/) contains the complete ELWIS question catalogue and a realistic exam simulation mode, so you can prepare with exactly the questions that will appear in the actual exam.
 

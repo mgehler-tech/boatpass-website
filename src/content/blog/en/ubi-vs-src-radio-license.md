@@ -119,7 +119,7 @@ If you want to communicate beyond VHF range, for example on longer offshore pass
 
 ## How to Prepare
 
-Neither exam requires a mandatory course, and the official question catalogues are freely accessible and can be studied independently. Still, it helps to bring some structure to your preparation: work through the topic blocks one at a time, repeatedly practice the questions you tend to get wrong, and don't neglect the practical component (operating the equipment, transmitting a distress call), since it is graded just as rigorously as the theory. A revised question catalogue takes effect for the UBI on October 1, 2026 – see what's changing in the [UBI question catalogue 2026](/en/blog/ubi-question-catalog-2026/) article.
+Neither exam requires a mandatory course, and the official question catalogues are freely accessible and can be studied independently. Still, it helps to bring some structure to your preparation: work through the topic blocks one at a time, repeatedly practice the questions you tend to get wrong, and don't neglect the practical component (operating the equipment, transmitting a distress call), since it is graded just as rigorously as the theory. A revised question catalogue has applied to the UBI since October 1, 2026 – see what has changed in the [UBI question catalogue 2026](/en/blog/ubi-question-catalog-2026/) article.
 
 If you're also preparing for the [SBF Binnen](/en/sbf-inland/) or the [SBF See](/en/sbf-coastal/), it's worth bundling your radio and boating licence preparation, since some topics such as distress signals and emergency conduct overlap. You can read more in the article on [distress signals at sea](/en/blog/distress-signals-at-sea/).
 
@@ -131,7 +131,7 @@ The **BoatPass app** helps you [prepare for both the UBI and the SRC](/en/radio-
 
 ## Sources
 
-- [ABVT (Federal Waterways and Shipping Administration) – UBI radio certificate](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UBI/UBI_node.html) – examination boards at DSV and DMYV, 22 questions in 60 minutes (17 to pass), shortened supplementary exam for SRC and LRC holders, new question catalogue from October 1, 2026
+- [ABVT (Federal Waterways and Shipping Administration) – UBI radio certificate](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UBI/UBI_node.html) – examination boards at DSV and DMYV, 22 questions in 60 minutes (17 to pass), shortened supplementary exam for SRC and LRC holders, new question catalogue since October 1, 2026
 - [Implementing guidelines for radio operator certificates (ELWIS, PDF, German)](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Durchfuehrungsrichtlinien-Funkbetriebszeugnisse/Durchfuehrungsrichtlinie.pdf?__blob=publicationFile&v=3) – SRC questionnaire with 30 minutes, passed with 19 of 24 points
 - [DSV licence portal: UBI](https://www.sportbootfuehrerscheine.org/fuehrerscheine-funk/ubi-ukw-sprechfunkzeugnis/) and [SRC](https://www.sportbootfuehrerscheine.org/fuehrerscheine-funk/src-short-range-certificate/) – minimum age 15, exam procedure and fees of 108.71 euros and 127.88 euros (as of October 2026)
 - [UBI question catalogue 2026 (ABVT, PDF, German)](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/SharedDocs/Downloads/UBI_Gesamtfragenkatalog_2026-10.pdf?__blob=publicationFile&v=5) and [SRC question catalogue (ELWIS, PDF, German)](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Fragenkatalog-SRC-2018.pdf?__blob=publicationFile&v=3) – 130 and 180 official exam questions respectively

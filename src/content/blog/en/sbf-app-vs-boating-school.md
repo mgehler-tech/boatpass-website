@@ -3,7 +3,7 @@ title: "SBF App vs. Boating School – Is a Theory Course Worth It?"
 seoTitle: "SBF App vs. Boating School: Which Is Better?"
 description: "Can you pass the German boating licence without a course? Costs, pros and cons of app-based learning vs. a boating school in an honest comparison."
 date: 2026-05-28
-updated: 2026-12-27
+updated: 2026-12-30
 tags: ["Preparation"]
 readingTime: 7
 lang: en
@@ -94,7 +94,7 @@ You learn the theory exclusively with an app (like BoatPass, [now also on iPhone
 | Medical certificate and passport photo | €35–80 | €35–80 | €35–80 |
 | **Total (approx.)** | **€535–730** | **€273–528** | **€243–438** |
 
-*(Example calculation for the [SBF Coastal](/en/sbf-coastal/); for the [SBF Inland](/en/sbf-inland/) the exam fee is about €17 lower at €131. Prices vary by region and provider. You can work out your own case with the [cost calculator](/en/sbf-costs/). As of 2026.)*
+*(Example calculation for the [SBF Coastal](/en/sbf-coastal/); for the [SBF Inland](/en/sbf-inland/) the exam fee is about €17 lower at €131. Prices vary by region and provider. You can work out your own case with the [cost calculator](/en/sbf-costs/). As of December 2026.)*
 
 ## Which route suits whom?
 
@@ -130,4 +130,4 @@ A theory course is not mandatory – and for pure exam preparation it isn't even
 - [German Recreational Boat Licence Regulation (SpFV) § 7](https://www.gesetze-im-internet.de/spfv/__7.html) – application for admission to the exam: required documents, which do not include proof of a course
 - [German Recreational Boat Licence Regulation (SpFV) § 8](https://www.gesetze-im-internet.de/spfv/__8.html) – exam with a theory and a practical part, content set out in Annexes 3 and 4
 - [ELWIS – SBF Coastal question catalogue](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html) – publicly available official question catalogue
-- [Fee table of the Munich examination board](https://www.pa-muenchen.de/gebuehren/) – exam fees SBF Coastal €148.38, SBF Inland €130.78 (as of October 2026)
+- [Fee table of the Munich examination board](https://www.pa-muenchen.de/gebuehren/) – exam fees SBF Coastal €148.38, SBF Inland €130.78 (as of December 2026)

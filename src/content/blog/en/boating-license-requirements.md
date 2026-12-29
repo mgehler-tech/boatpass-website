@@ -3,7 +3,7 @@ title: "Boating Licence Requirements – What You Need to Register"
 seoTitle: "Boating Licence Requirements in Germany"
 description: "All the requirements for the German boating licence: minimum age, medical certificate, documents and exam registration – explained step by step."
 date: 2026-04-15
-updated: 2026-11-30
+updated: 2026-12-30
 tags: ["Exam Knowledge"]
 readingTime: 6
 lang: en
@@ -94,7 +94,7 @@ The exam is administered by the **examination boards of the DMYV and DSV** – n
 
 **Important:** You don't need any proof of course attendance. Registration is open to anyone who meets the formal requirements – whether you attended a course or prepared with a [boating licence app](/en/). There are also [free boating licence apps](/en/sbf-app-free/) to try out.
 
-## Exam fees (as of 2026)
+## Exam fees
 
 | Exam | Fee |
 |---|---|
@@ -104,7 +104,7 @@ The exam is administered by the **examination boards of the DMYV and DSV** – n
 | Theory retake | approx. €37–48 |
 | Practice retake | approx. €40–48 |
 
-*(Source: [fee table of the Munich examination board](https://www.pa-muenchen.de/gebuehren/) (German), as of October 2026. Fees are uniform nationwide; for a retake, the fee for that exam part is usually charged again.)*
+*(Source: [fee table of the Munich examination board](https://www.pa-muenchen.de/gebuehren/) (German), as of December 2026. Fees are uniform nationwide; for a retake, the fee for that exam part is usually charged again.)*
 
 ## Common registration mistakes
 
@@ -129,4 +129,4 @@ The requirements for the German boating licence are manageable: minimum age 16 (
 - [Section 6 of the Sportbootführerscheinverordnung (SpFV)](https://www.gesetze-im-internet.de/spfv/__6.html) (German) – minimum age, medical fitness and reliability
 - [Section 7 SpFV](https://www.gesetze-im-internet.de/spfv/__7.html) (German) – application for admission, required documents and minimum registration deadline
 - [DSV portal: SBF requirements](https://www.sportbootfuehrerscheine.org/fuehrerscheine-funk/sbf-sportbootfuehrerschein/) (German) – admission from 15 years and 9 months, no proof of reliability required for minors
-- [Munich examination board: registration](https://www.pa-muenchen.de/anmeldung/) and [fees](https://www.pa-muenchen.de/gebuehren/) (German) – validity of the medical certificate, certificate of good conduct and exam fees (as of October 2026)
+- [Munich examination board: registration](https://www.pa-muenchen.de/anmeldung/) and [fees](https://www.pa-muenchen.de/gebuehren/) (German) – validity of the medical certificate, certificate of good conduct and exam fees (as of December 2026)

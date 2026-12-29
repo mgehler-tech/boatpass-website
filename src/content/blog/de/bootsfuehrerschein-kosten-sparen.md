@@ -3,7 +3,7 @@ title: "Bootsführerschein Kosten sparen – die 5 besten Spartipps"
 seoTitle: "Bootsführerschein Kosten sparen: 5 Spartipps"
 description: "Der Sportbootführerschein muss nicht teuer sein. Mit diesen 5 Spartipps zahlst du für SBF See und Binnen deutlich weniger – ohne Qualitätsverlust."
 date: 2026-06-01
-updated: 2026-12-27
+updated: 2026-12-30
 tags: ["Vorbereitung"]
 readingTime: 6
 lang: de
@@ -34,11 +34,11 @@ howTo:
       text: "Vergleiche mindestens 2–3 Bootsschulen in deiner Region, da die Praxisausbildung – anders als die feste Prüfungsgebühr – stark nach Region und Anbieter variiert."
 ---
 
-Der Sportbootführerschein kostet je nach Weg zwischen 200 und 1.000 € – eine große Spanne (die [vollständige Kostenübersicht für 2026](/sbf-kosten/) zeigt alle Posten im Detail). Die Prüfungsgebühren sind für alle gleich, aber bei Theorievorbereitung und Praxisausbildung lässt sich einiges sparen. Hier sind die fünf Tipps, die den größten Unterschied machen.
+Der Sportbootführerschein kostet je nach Weg zwischen 200 und 1.000 € – eine große Spanne (die [vollständige Kostenübersicht](/sbf-kosten/) zeigt alle Posten im Detail). Die Prüfungsgebühren sind für alle gleich, aber bei Theorievorbereitung und Praxisausbildung lässt sich einiges sparen. Hier sind die fünf Tipps, die den größten Unterschied machen.
 
 ## Was kostet der SBF insgesamt?
 
-Bevor wir zu den Spartipps kommen, hier die aktuelle Kostenaufstellung für 2026:
+Bevor wir zu den Spartipps kommen, hier die aktuelle Kostenaufstellung:
 
 | Posten | [SBF Binnen](/sbf-binnen/) | SBF See | Kombi |
 |---|---|---|---|
@@ -144,7 +144,7 @@ Der Sportbootführerschein muss nicht 700 € kosten. Wer die Theorie mit einer 
 
 ## Quellen
 
-- [Gebührentabelle des Prüfungsausschusses München/Nürnberg](https://www.pa-muenchen.de/gebuehren/) – Prüfungsgebühren SBF Binnen, SBF See und Kombi (Stand Oktober 2026)
+- [Gebührentabelle des Prüfungsausschusses München/Nürnberg](https://www.pa-muenchen.de/gebuehren/) – Prüfungsgebühren SBF Binnen, SBF See und Kombi (Stand Dezember 2026)
 - [Prüfungsausschuss Bremen – Sportbootführerschein See](https://www.pa-bremen.de/scheine/see/sportbootfuehrerschein-see.html) – bundesweit einheitliche Gebühren für DSV und DMYV, Kombi an getrennten Tagen 185,67 €
 - [Sportbootführerscheinverordnung (SpFV)](https://www.gesetze-im-internet.de/spfv/) – Gebührenerhebung durch die Verbände (§ 16) und Knotenprüfung (Anlage 4)
 - [SpFV, Anhang 1 zu Anlage 2](https://www.gesetze-im-internet.de/spfv/anhang_1_zu_anlage_2.html) – amtliches Muster des ärztlichen Zeugnisses (Seh- und Hörvermögen)

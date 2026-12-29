@@ -61,7 +61,7 @@ Individual stretches have their own rules. A well-known example is the **Spree-O
 
 The 15-HP rule historically applies to combustion engines. **Electric drives** have had a lower threshold since 2023: a licence is required once continuous output exceeds **7.5 kW (about 10 HP)**, independent of the 15-HP rule for combustion engines. So an electric boat above 7.5 kW needs a licence today even though a combustion-powered boat of comparable output would still be licence-free.
 
-A planned reform is set to change this: under the new Sportschifffahrtsverordnung, a uniform 15-HP (11.03 kW) limit is meant to apply to all propulsion types, so more powerful electric boats would become licence-free too. No binding date for this has been set yet – see the article on the [German boating licence reform 2026](/en/blog/recreational-boating-license-reform-2026/) for the current status.
+A planned reform is set to change this: under the new Sportschifffahrtsverordnung, a uniform 15-HP (11.03 kW) limit is meant to apply to all propulsion types, so more powerful electric boats would become licence-free too. No binding date for this has been set yet – see the article on the [German boating licence reform](/en/blog/recreational-boating-license-reform-2026/) for the current status.
 
 ## The Charter Certificate: Exception for Rental Boats
 

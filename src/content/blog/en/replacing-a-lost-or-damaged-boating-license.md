@@ -3,7 +3,7 @@ title: "Lost or Damaged Boating Licence – How to Get a Replacement"
 seoTitle: "Lost Boating Licence? Get a Replacement"
 description: "Lost or damaged your Sportbootführerschein? Here's how to request a replacement (Ersatzausfertigung) from DMYV or DSV: documents, process, and costs."
 date: 2026-08-13
-updated: 2026-10-23
+updated: 2026-12-30
 tags: ["Exam Knowledge"]
 readingTime: 9
 lang: en
@@ -84,7 +84,7 @@ Yes. Section 11 SpFV applies to every official Sportbootführerschein issued und
 
 ## Costs and processing time at a glance
 
-According to the DMYV, plan for **about three to four weeks** of processing time, and **about six weeks** during the season. According to the DSV and DMYV application forms, issuing the replacement costs a **fee of 42.66 euros** (as of 2026); for delivery outside Germany, the DMYV adds 7.86 euros. Because fee amounts can change, check the exact current figure on the DMYV or DSV website or through the Bundesportal.
+According to the DMYV, plan for **about three to four weeks** of processing time, and **about six weeks** during the season. According to the DSV and DMYV application forms, issuing the replacement costs a **fee of 42.66 euros** (as of December 2026); for delivery outside Germany, the DMYV adds 7.86 euros. Because fee amounts can change, check the exact current figure on the DMYV or DSV website or through the Bundesportal.
 
 ## Need proof on short notice? The provisional certificate
 
@@ -96,7 +96,7 @@ You are generally required to carry your Sportbootführerschein on board so you 
 
 ## Will the planned reform change this process?
 
-A fundamental reform of the German boating licence system is planned for the coming years under a new Sportschifffahrtsverordnung, under which official Sportbootführerscheine are eventually meant to be replaced by association-issued certificates known as Verbandsscheine. No binding date for this to take effect has been set so far. Until then, the procedure under Section 11 SpFV described here remains unchanged. For the current status and timeline of the reform, see the article on the [German boating licence reform 2026](/en/blog/recreational-boating-license-reform-2026/).
+A fundamental reform of the German boating licence system is planned for the coming years under a new Sportschifffahrtsverordnung, under which official Sportbootführerscheine are eventually meant to be replaced by association-issued certificates known as Verbandsscheine. No binding date for this to take effect has been set so far. Until then, the procedure under Section 11 SpFV described here remains unchanged. For the current status and timeline of the reform, see the article on the [German boating licence reform](/en/blog/recreational-boating-license-reform-2026/).
 
 ## Preparing in advance: how to make a future loss less stressful
 
@@ -115,7 +115,7 @@ A lost or damaged Sportbootführerschein is annoying, but it is straightforward 
 
 - [Section 11 Sportbootführerscheinverordnung (SpFV)](https://www.gesetze-im-internet.de/spfv/__11.html) (German) – replacement copy, provisional licence and duty to return the original
 - [Section 12 SpFV](https://www.gesetze-im-internet.de/spfv/__12.html) (German) – duty to carry the licence on board
-- [DSV portal: SBF replacement](https://www.sportbootfuehrerscheine.org/ersatz-umschreibung/sbf-sportbootfuhrerschein/) (German) – application form with issuing fee (€42.66, as of October 2026)
+- [DSV portal: SBF replacement](https://www.sportbootfuehrerscheine.org/ersatz-umschreibung/sbf-sportbootfuhrerschein/) (German) – application form with issuing fee (€42.66, as of December 2026)
 - [DMYV: replacement copy](https://www.dmyv.de/fuehrerschein/-funk/service/ersatzausfertigung) (German) – processing time of about three to four weeks, about six weeks during the season
 - [DMYV: replacement application form (PDF)](https://www.dmyv.de/fileadmin/user_upload/SBF_Ersatz_2026_1.pdf) (German) – required documents (including an ID copy), fee of €42.66, provisional SBF €24.90, shipping abroad
 - [ELWIS: recreational boat licences](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node.html) (German) – card format since 2018

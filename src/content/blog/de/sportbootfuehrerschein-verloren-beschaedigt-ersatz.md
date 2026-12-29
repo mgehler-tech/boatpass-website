@@ -3,7 +3,7 @@ title: "Sportbootführerschein verloren oder beschädigt – so bekommst du Ersa
 seoTitle: "SBF verloren? So bekommst du Ersatz"
 description: "Sportbootführerschein verloren oder beschädigt? So beantragst du die Ersatzausfertigung bei DMYV oder DSV: Unterlagen, Ablauf, Kosten und Dauer."
 date: 2026-08-13
-updated: 2026-10-23
+updated: 2026-12-30
 tags: ["Prüfungswissen"]
 readingTime: 9
 lang: de
@@ -84,7 +84,7 @@ Ja. Paragraf 11 SpFV gilt für alle amtlichen Sportbootführerscheine, die nach 
 
 ## Kosten und Bearbeitungsdauer im Überblick
 
-Für die Bearbeitung solltest du laut DMYV **etwa drei bis vier Wochen** einplanen, in der Saison **etwa sechs Wochen**. Für die Ausstellung fällt laut den Antragsformularen von DSV und DMYV eine **Gebühr von 42,66 Euro** an (Stand 2026), beim Versand ins Ausland kommen beim DMYV 7,86 Euro hinzu. Da sich Gebührensätze ändern können, findest du die exakte, aktuell gültige Höhe auf den Websites von DMYV oder DSV beziehungsweise im Bundesportal.
+Für die Bearbeitung solltest du laut DMYV **etwa drei bis vier Wochen** einplanen, in der Saison **etwa sechs Wochen**. Für die Ausstellung fällt laut den Antragsformularen von DSV und DMYV eine **Gebühr von 42,66 Euro** an (Stand Dezember 2026), beim Versand ins Ausland kommen beim DMYV 7,86 Euro hinzu. Da sich Gebührensätze ändern können, findest du die exakte, aktuell gültige Höhe auf den Websites von DMYV oder DSV beziehungsweise im Bundesportal.
 
 ## Kurzfristig einen Nachweis nötig? Der vorläufige Sportbootführerschein
 
@@ -96,7 +96,7 @@ Der Sportbootführerschein muss beim Fahren grundsätzlich an Bord mitgeführt w
 
 ## Ändert sich durch die geplante Reform etwas am Verfahren?
 
-Für die kommenden Jahre ist mit der neuen Sportschifffahrtsverordnung eine grundlegende Reform des Führerscheinwesens angekündigt, bei der amtliche Sportbootführerscheine perspektivisch durch sogenannte Verbandsscheine ersetzt werden sollen. Ein verbindlicher Termin für das Inkrafttreten steht bislang nicht fest. Bis dahin gilt das hier beschriebene Verfahren nach Paragraf 11 SpFV unverändert. Alle Details zum aktuellen Stand und Zeitplan der Reform findest du im Artikel [Sportbootführerschein-Reform 2026](/blog/sportbootfuehrerschein-reform-2026/).
+Für die kommenden Jahre ist mit der neuen Sportschifffahrtsverordnung eine grundlegende Reform des Führerscheinwesens angekündigt, bei der amtliche Sportbootführerscheine perspektivisch durch sogenannte Verbandsscheine ersetzt werden sollen. Ein verbindlicher Termin für das Inkrafttreten steht bislang nicht fest. Bis dahin gilt das hier beschriebene Verfahren nach Paragraf 11 SpFV unverändert. Alle Details zum aktuellen Stand und Zeitplan der Reform findest du im Artikel [Sportbootführerschein-Reform](/blog/sportbootfuehrerschein-reform-2026/).
 
 ## Vorsorge treffen: So bist du für den Ernstfall gewappnet
 
@@ -115,7 +115,7 @@ Ein verlorener oder beschädigter Sportbootführerschein ist ärgerlich, aber mi
 
 - [§ 11 Sportbootführerscheinverordnung (SpFV)](https://www.gesetze-im-internet.de/spfv/__11.html) – Ersatzausfertigung, vorläufiger Sportbootführerschein und Rückgabepflicht
 - [§ 12 SpFV](https://www.gesetze-im-internet.de/spfv/__12.html) – Pflicht, den Befähigungsnachweis an Bord mitzuführen
-- [DSV-Portal: Ersatzausfertigung SBF](https://www.sportbootfuehrerscheine.org/ersatz-umschreibung/sbf-sportbootfuhrerschein/) – Antragsformular mit Ausstellungsgebühr (42,66 €, Stand Oktober 2026)
+- [DSV-Portal: Ersatzausfertigung SBF](https://www.sportbootfuehrerscheine.org/ersatz-umschreibung/sbf-sportbootfuhrerschein/) – Antragsformular mit Ausstellungsgebühr (42,66 €, Stand Dezember 2026)
 - [DMYV: Ersatzausfertigung](https://www.dmyv.de/fuehrerschein/-funk/service/ersatzausfertigung) – Bearbeitungsdauer von etwa drei bis vier Wochen, in der Saison etwa sechs Wochen
 - [DMYV: Antragsformular Ersatzausfertigung (PDF)](https://www.dmyv.de/fileadmin/user_upload/SBF_Ersatz_2026_1.pdf) – beizufügende Unterlagen (u. a. Ausweiskopie), Gebühr 42,66 €, vorläufiger SBF 24,90 €, Auslandsversand
 - [ELWIS: Sportbootführerscheine](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node.html) – Ausgabe im Kartenformat seit 2018

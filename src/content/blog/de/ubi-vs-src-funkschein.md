@@ -119,7 +119,7 @@ Wer außerhalb der UKW-Reichweite funken will, etwa bei längeren Offshore-Passa
 
 ## Wie du dich am besten vorbereitest
 
-Für beide Prüfungen ist kein verpflichtender Kurs vorgeschrieben, die offiziellen Fragenkataloge sind frei zugänglich und lassen sich eigenständig lernen. Sinnvoll ist trotzdem, sich Struktur zu geben: die Themenblöcke einzeln durcharbeiten, typische Fehler wiederholt üben und den praktischen Teil (Gerätebedienung, Notrufabsetzung) nicht zu kurz kommen zu lassen, denn der wird in der Prüfung genauso bewertet wie die Theorie. Für das UBI gilt ab dem 1. Oktober 2026 ein überarbeiteter Fragenkatalog – was sich darin ändert, liest du im Artikel zum [UBI-Fragenkatalog 2026](/blog/ubi-fragenkatalog-2026/).
+Für beide Prüfungen ist kein verpflichtender Kurs vorgeschrieben, die offiziellen Fragenkataloge sind frei zugänglich und lassen sich eigenständig lernen. Sinnvoll ist trotzdem, sich Struktur zu geben: die Themenblöcke einzeln durcharbeiten, typische Fehler wiederholt üben und den praktischen Teil (Gerätebedienung, Notrufabsetzung) nicht zu kurz kommen zu lassen, denn der wird in der Prüfung genauso bewertet wie die Theorie. Für das UBI gilt seit dem 1. Oktober 2026 ein überarbeiteter Fragenkatalog – was sich darin geändert hat, liest du im Artikel zum [UBI-Fragenkatalog 2026](/blog/ubi-fragenkatalog-2026/).
 
 Wenn du dich zusätzlich auf den [SBF Binnen](https://boatpass.de/sbf-binnen/) oder den [SBF See](https://boatpass.de/sbf-see/) vorbereitest, lohnt es sich, Funk- und Führerscheinprüfung zeitlich zu bündeln, da sich einige Themen wie Notsignale und Verhalten im Seenotfall inhaltlich berühren. Mehr dazu findest du auch im Artikel zu den [Notsignalen auf See](/blog/notsignale-auf-see/).
 
@@ -131,7 +131,7 @@ Die **BoatPass-App** hilft dir bei der [Vorbereitung auf UBI und SRC](/funkschei
 
 ## Quellen
 
-- [ABVT der WSV – UKW-Sprechfunkzeugnis UBI](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UBI/UBI_node.html) – Prüfungsausschüsse bei DSV und DMYV, 22 Fragen in 60 Minuten (17 zum Bestehen), verkürzte Ergänzungsprüfung für SRC- und LRC-Inhaber, neuer Fragenkatalog ab 1. Oktober 2026
+- [ABVT der WSV – UKW-Sprechfunkzeugnis UBI](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UBI/UBI_node.html) – Prüfungsausschüsse bei DSV und DMYV, 22 Fragen in 60 Minuten (17 zum Bestehen), verkürzte Ergänzungsprüfung für SRC- und LRC-Inhaber, neuer Fragenkatalog seit 1. Oktober 2026
 - [Durchführungsrichtlinien Funkbetriebszeugnisse (ELWIS, PDF)](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Durchfuehrungsrichtlinien-Funkbetriebszeugnisse/Durchfuehrungsrichtlinie.pdf?__blob=publicationFile&v=3) – SRC-Fragebogen mit 30 Minuten Bearbeitungszeit, bestanden ab 19 von 24 Punkten
 - [Portal für Sportbootführerscheine des DSV: UBI](https://www.sportbootfuehrerscheine.org/fuehrerscheine-funk/ubi-ukw-sprechfunkzeugnis/) und [SRC](https://www.sportbootfuehrerscheine.org/fuehrerscheine-funk/src-short-range-certificate/) – Mindestalter 15 Jahre, Prüfungsablauf und Gebühren von 108,71 € bzw. 127,88 € (Stand Oktober 2026)
 - [UBI-Gesamtfragenkatalog 2026 (ABVT, PDF)](https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/SharedDocs/Downloads/UBI_Gesamtfragenkatalog_2026-10.pdf?__blob=publicationFile&v=5) und [Fragenkatalog SRC (ELWIS, PDF)](https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Fragenkatalog-SRC-2018.pdf?__blob=publicationFile&v=3) – 130 bzw. 180 amtliche Prüfungsfragen

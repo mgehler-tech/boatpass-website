@@ -3,7 +3,7 @@ title: "SBF App vs. Bootsschule – Lohnt sich ein Theoriekurs?"
 seoTitle: "SBF App vs. Bootsschule im Vergleich"
 description: "Kann man den Sportbootführerschein ohne Kurs bestehen? Kosten, Vor- und Nachteile von App-Lernen vs. Bootsschule im ehrlichen Vergleich – jetzt lesen."
 date: 2026-05-28
-updated: 2026-12-27
+updated: 2026-12-30
 tags: ["Vorbereitung"]
 readingTime: 7
 lang: de
@@ -94,7 +94,7 @@ Du lernst die Theorie ausschließlich mit einer App (wie BoatPass, [jetzt auch f
 | Ärztliches Zeugnis und Passfoto | 35–80 € | 35–80 € | 35–80 € |
 | **Gesamt (ca.)** | **535–730 €** | **273–528 €** | **243–438 €** |
 
-*(Beispielrechnung für den [SBF See](/sbf-see/); für den [SBF Binnen](/sbf-binnen/) ist die Prüfungsgebühr mit 131 € rund 17 € niedriger. Preise variieren je nach Region und Anbieter. Deinen Fall rechnest du mit dem [Kostenrechner](/sbf-kosten/) durch. Stand: 2026.)*
+*(Beispielrechnung für den [SBF See](/sbf-see/); für den [SBF Binnen](/sbf-binnen/) ist die Prüfungsgebühr mit 131 € rund 17 € niedriger. Preise variieren je nach Region und Anbieter. Deinen Fall rechnest du mit dem [Kostenrechner](/sbf-kosten/) durch. Stand: Dezember 2026.)*
 
 ## Für wen lohnt sich welcher Weg?
 
@@ -130,4 +130,4 @@ Ein Theoriekurs ist keine Pflicht – und für die reine Prüfungsvorbereitung a
 - [Sportbootführerscheinverordnung § 7](https://www.gesetze-im-internet.de/spfv/__7.html) – Antrag auf Zulassung zur Prüfung: geforderte Unterlagen, ein Kursnachweis gehört nicht dazu
 - [Sportbootführerscheinverordnung § 8](https://www.gesetze-im-internet.de/spfv/__8.html) – Prüfung aus theoretischem und praktischem Teil, Inhalte nach Anlage 3 und 4
 - [ELWIS – Fragenkatalog SBF See](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Fragenkatalog-See-node.html) – öffentlich zugänglicher amtlicher Fragenkatalog
-- [Gebührentabelle des Prüfungsausschusses München](https://www.pa-muenchen.de/gebuehren/) – Prüfungsgebühren SBF See 148,38 €, SBF Binnen 130,78 € (Stand Oktober 2026)
+- [Gebührentabelle des Prüfungsausschusses München](https://www.pa-muenchen.de/gebuehren/) – Prüfungsgebühren SBF See 148,38 €, SBF Binnen 130,78 € (Stand Dezember 2026)

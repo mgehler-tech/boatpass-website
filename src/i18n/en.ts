@@ -158,7 +158,6 @@ export const en: Translations = {
     v2Title: 'Choose your licence',
     v2Subtitle: 'Every question comes from the official catalogue in its currently valid edition. When the catalogue changes, the new questions reach the app at no extra cost.',
     v2MetaCatalogs: 'Current catalogues',
-    v2MetaValid: 'Valid for all 2026 exams',
     guaranteeTitle: 'When the catalogue changes',
     guaranteeText: 'The new questions reach the app at no extra cost.',
     sbfHeading: 'SBF – Boating licences',
@@ -180,7 +179,7 @@ export const en: Translations = {
     noteTitle: 'About the catalogue dates',
     sourceTitle: 'Official source',
     // Merged currency guarantee: "Included with every licence" + proof + trust bar
-    proofText: 'Official ELWIS catalogue, 2026 edition – every catalogue change ships automatically.',
+    proofText: 'Official ELWIS catalogue in the currently valid version – every catalogue change ships automatically.',
     proofCta: 'View all catalogues & sources',
     trustPay: 'Secure payment',
     trustPaySub: 'via Google Play',

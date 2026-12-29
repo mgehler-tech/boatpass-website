@@ -3,7 +3,7 @@ title: "Die häufigsten Fehler bei der SBF-Prüfung – und wie du sie vermeides
 seoTitle: "Häufigste Fehler in der SBF-Prüfung"
 description: "Diese konkreten Fehler machen die meisten SBF-Kandidaten beim Bootsführerschein – in Theorie, Praxis und Vorbereitung. So vermeidest du sie."
 date: 2026-05-12
-updated: 2026-11-30
+updated: 2026-12-30
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -95,7 +95,7 @@ Prüfungstermine beim DMYV und bei anerkannten Prüfungsausschüssen sind oft **
 
 Prüfe vor der Anmeldung außerdem, ob du alle [Voraussetzungen für den Sportbootführerschein](/blog/sportbootfuehrerschein-voraussetzungen/) erfüllst – vom Mindestalter bis zum ärztlichen Zeugnis.
 
-Die offizielle Prüfungsgebühr für den [SBF Binnen](/sbf-binnen/) liegt beim DMYV aktuell bei ca. **131 €** (Stand 05/2026).
+Die offizielle Prüfungsgebühr für den [SBF Binnen](/sbf-binnen/) liegt beim DMYV aktuell bei ca. **131 €** (Stand Dezember 2026).
 
 ## Fehler 6: Die Führerscheinpflicht falsch verstehen
 
@@ -112,4 +112,4 @@ Die meisten Durchfaller scheitern nicht am fehlenden Wissen, sondern an vermeidb
 - [ELWIS – Basisfragen SBF Binnen](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Basisfragen/Basisfragen-node.html) – amtliche Frage 15: Bei kreuzenden Kursen muss ausweichen, wer das andere Fahrzeug an seiner Steuerbordseite hat
 - [ELWIS – Bewertungsschlüssel für die theoretische Prüfung](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Bewertungsschluessel/Bewertungsschluessel-node.html) – 30 Fragen in 45 Minuten beim SBF Binnen
 - [Sportbootführerscheinverordnung § 5](https://www.gesetze-im-internet.de/spfv/__5.html) und [§ 6](https://www.gesetze-im-internet.de/spfv/__6.html) – führerscheinfrei bis 11,03 kW (Verbrennungsmotor) bzw. 7,5 kW (Elektromotor); Mindestalter 16 Jahre mit Antriebsmaschine
-- [Gebührentabelle des Prüfungsausschusses München](https://www.pa-muenchen.de/gebuehren/) – Prüfungsgebühr SBF Binnen 130,78 € (Stand Oktober 2026)
+- [Gebührentabelle des Prüfungsausschusses München](https://www.pa-muenchen.de/gebuehren/) – Prüfungsgebühr SBF Binnen 130,78 € (Stand Dezember 2026)

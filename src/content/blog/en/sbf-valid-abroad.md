@@ -3,7 +3,7 @@ title: "German Boat Licence Abroad: Croatia, Netherlands & Italy"
 seoTitle: "German Boat Licence Abroad: Where Valid"
 description: "Does your German SBF work in Croatia, the Netherlands, and Italy? ICC recognition, licence requirements, and what documents to bring on your charter."
 date: 2026-06-18
-updated: 2026-10-23
+updated: 2026-12-30
 tags: ["Exam Knowledge"]
 readingTime: 12
 lang: en
@@ -50,7 +50,7 @@ For most charter destinations – Croatia, the Italian coast, the Greek islands 
 
 ### Still Using the Old Paper Format?
 
-If your German boat licence is an older paper document, it does **not include an ICC**. You can upgrade to the card format through the **DMYV (Deutschen Motoryachtverband)** or the **DSV (Deutschen Segler-Verband)**. According to both associations' application forms, the fee is 42.66 EUR (as of 2026); at the DMYV this includes shipping within Germany, and shipping abroad costs an extra 7.86 EUR. You must send in your original paper licence and a passport photo, and the DMYV also asks for a copy of your ID card. According to the DMYV, processing takes about three to four weeks, and about six weeks during the season – don't leave it until two days before departure.
+If your German boat licence is an older paper document, it does **not include an ICC**. You can upgrade to the card format through the **DMYV (Deutschen Motoryachtverband)** or the **DSV (Deutschen Segler-Verband)**. According to both associations' application forms, the fee is 42.66 EUR (as of December 2026); at the DMYV this includes shipping within Germany, and shipping abroad costs an extra 7.86 EUR. You must send in your original paper licence and a passport photo, and the DMYV also asks for a copy of your ID card. According to the DMYV, processing takes about three to four weeks, and about six weeks during the season – don't leave it until two days before departure.
 
 ### Valid for Life
 

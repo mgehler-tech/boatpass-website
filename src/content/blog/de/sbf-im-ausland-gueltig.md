@@ -3,7 +3,7 @@ title: "SBF im Ausland gültig? Kroatien, Niederlande & Italien"
 seoTitle: "SBF im Ausland: Wo gilt der Schein wirklich?"
 description: "Gilt dein Sportbootführerschein in Kroatien, den Niederlanden und Italien? Alles über ICC, Führerscheinpflicht und welche Dokumente du brauchst."
 date: 2026-06-18
-updated: 2026-10-23
+updated: 2026-12-30
 tags: ["Prüfungswissen"]
 readingTime: 11
 lang: de
@@ -50,7 +50,7 @@ Wer also den SBF See besitzt, hat auf der Rückseite den ICC Coastal – und der
 
 ### Noch einen alten Papierschein?
 
-Wer noch den alten deutschen Sportbootführerschein im Papierformat besitzt, hat **keinen ICC**. Der Umtausch auf das neue Scheckkartenformat ist unkompliziert und wird vom **DMYV (Deutschen Motoryachtverband)** und vom **DSV (Deutschen Segler-Verband)** angeboten. Die Gebühr beträgt laut den Antragsformularen beider Verbände 42,66 € (Stand 2026), beim DMYV inklusive Versand innerhalb Deutschlands, bei Versand ins Ausland kommen 7,86 € hinzu. Mitschicken musst du den alten Originalschein und ein Passfoto, der DMYV verlangt zusätzlich eine Kopie des Personalausweises. Die Bearbeitung dauert laut DMYV etwa drei bis vier Wochen, in der Saison etwa sechs Wochen.
+Wer noch den alten deutschen Sportbootführerschein im Papierformat besitzt, hat **keinen ICC**. Der Umtausch auf das neue Scheckkartenformat ist unkompliziert und wird vom **DMYV (Deutschen Motoryachtverband)** und vom **DSV (Deutschen Segler-Verband)** angeboten. Die Gebühr beträgt laut den Antragsformularen beider Verbände 42,66 € (Stand Dezember 2026), beim DMYV inklusive Versand innerhalb Deutschlands, bei Versand ins Ausland kommen 7,86 € hinzu. Mitschicken musst du den alten Originalschein und ein Passfoto, der DMYV verlangt zusätzlich eine Kopie des Personalausweises. Die Bearbeitung dauert laut DMYV etwa drei bis vier Wochen, in der Saison etwa sechs Wochen.
 
 **Praxistipp:** Prüfe jetzt, ob dein Führerschein ICC-fähig ist – nicht erst zwei Tage vor der Abfahrt.
 

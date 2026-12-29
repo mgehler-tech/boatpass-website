@@ -3,7 +3,7 @@ title: "Saving Money on Your Boating Licence – the 5 Best Tips"
 seoTitle: "Saving Money on Your Boating Licence"
 description: "The German boating licence doesn't have to be expensive. With these 5 tips you'll pay noticeably less for SBF Coastal and Inland – without cutting quality."
 date: 2026-06-01
-updated: 2026-12-27
+updated: 2026-12-30
 tags: ["Preparation"]
 readingTime: 6
 lang: en
@@ -34,11 +34,11 @@ howTo:
       text: "Compare at least 2–3 boating schools in your region, since practical training – unlike the fixed exam fee – varies considerably by region and provider."
 ---
 
-Depending on the route you take, the German boating licence costs between €200 and €1,000 – a wide range (the [full 2026 cost overview](/en/sbf-costs/) breaks down every item in detail). The exam fees are the same for everyone, but there's plenty to save on theory preparation and practical training. Here are the five tips that make the biggest difference.
+Depending on the route you take, the German boating licence costs between €200 and €1,000 – a wide range (the [full cost overview](/en/sbf-costs/) breaks down every item in detail). The exam fees are the same for everyone, but there's plenty to save on theory preparation and practical training. Here are the five tips that make the biggest difference.
 
 ## What does the SBF cost in total?
 
-Before we get to the saving tips, here's the current cost breakdown for 2026:
+Before we get to the saving tips, here's the current cost breakdown:
 
 | Item | [SBF Inland](/en/sbf-inland/) | SBF Coastal | Combined |
 |---|---|---|---|
@@ -144,7 +144,7 @@ The German boating licence doesn't have to cost €700. If you learn the theory 
 
 ## Sources
 
-- [Fee table of the Munich/Nuremberg examination board](https://www.pa-muenchen.de/gebuehren/) (German) – exam fees for SBF Inland, SBF Coastal and the combined exam (as of October 2026)
+- [Fee table of the Munich/Nuremberg examination board](https://www.pa-muenchen.de/gebuehren/) (German) – exam fees for SBF Inland, SBF Coastal and the combined exam (as of December 2026)
 - [Bremen examination board – SBF See](https://www.pa-bremen.de/scheine/see/sportbootfuehrerschein-see.html) (German) – nationwide uniform fees for DSV and DMYV, combined exam on separate days €185.67
 - [Sportbootführerscheinverordnung (SpFV)](https://www.gesetze-im-internet.de/spfv/) (German) – fee collection by the associations (§ 16) and the knot test (Annex 4)
 - [SpFV, Appendix 1 to Annex 2](https://www.gesetze-im-internet.de/spfv/anhang_1_zu_anlage_2.html) (German) – official form for the medical certificate (vision and hearing)

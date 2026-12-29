@@ -3,7 +3,7 @@ title: "Mit diesen 5 Tipps besteht du die SBF-Prüfung beim ersten Versuch"
 seoTitle: "SBF-Prüfung bestehen: 5 Tipps zum Lernen"
 description: "Fünf konkrete Tipps für die optimale SBF-Prüfungsvorbereitung – mit echten Fakten zu Prüfungsaufbau, Lernmethoden und dem richtigen Lern-Timing."
 date: 2026-04-29
-updated: 2026-11-30
+updated: 2026-12-30
 tags: ["Vorbereitung"]
 readingTime: 7
 lang: de
@@ -90,7 +90,7 @@ Das klingt kontraproduktiv, ist aber psychologisch entscheidend: **Eine konkrete
 2. Buche einen Termin, sobald du etwa **60–70 %** des Stoffs beherrschst
 3. Plane Theorie, Praxis und Knotenprüfung – alle drei können oft am gleichen Tag abgelegt werden
 
-Die Prüfungsgebühr beim DMYV liegt für den SBF Binnen aktuell bei ca. **131 €** (Stand 05/2026). Dazu kommen Kursgebühren, falls du eine Bootsschule nutzt (ca. 370–520 €). Gesamtkosten also ca. 500–650 €.
+Die Prüfungsgebühr beim DMYV liegt für den SBF Binnen aktuell bei ca. **131 €** (Stand Dezember 2026). Dazu kommen Kursgebühren, falls du eine Bootsschule nutzt (ca. 370–520 €). Gesamtkosten also ca. 500–650 €.
 
 ## Fazit
 
@@ -100,4 +100,4 @@ Mit dem richtigen Prüfungsverständnis, regelmäßigem Lernen und gezieltem Sch
 
 - [ELWIS – Bewertungsschlüssel für die theoretische Prüfung](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Bewertungsschluessel/Bewertungsschluessel-node.html) – 30 Fragen (7 Basis, mind. 5 richtig; 23 spezifisch, mind. 18 richtig) und 45 Minuten beim SBF Binnen
 - [ELWIS – Fragenkatalog SBF Binnen](https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Fragenkatalog-Binnen-node.html) – amtlicher Fragenkatalog für die Theorieprüfung
-- [Gebührentabelle des Prüfungsausschusses München](https://www.pa-muenchen.de/gebuehren/) – Prüfungsgebühr SBF Binnen 130,78 € (Stand Oktober 2026)
+- [Gebührentabelle des Prüfungsausschusses München](https://www.pa-muenchen.de/gebuehren/) – Prüfungsgebühr SBF Binnen 130,78 € (Stand Dezember 2026)

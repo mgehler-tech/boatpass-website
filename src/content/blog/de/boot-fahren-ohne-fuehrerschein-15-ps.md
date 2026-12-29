@@ -61,7 +61,7 @@ Einzelne Streckenabschnitte haben eigene Vorschriften. Ein bekanntes Beispiel is
 
 Die 15-PS-Regel bezieht sich historisch auf Verbrennungsmotoren. Für **Elektroantriebe** gilt seit 2023 eine niedrigere Grenze: Führerscheinpflichtig ist ein E-Motor bereits über einer Dauerleistung von **7,5 kW (rund 10 PS)** – unabhängig von der 15-PS-Regel für Verbrenner. Für ein Elektroboot mit mehr als 7,5 kW brauchst du also schon heute einen Führerschein, auch wenn ein vergleichbar starkes Boot mit Verbrennungsmotor noch führerscheinfrei wäre.
 
-Das soll sich mit der geplanten Sportschifffahrtsverordnung ändern: Künftig soll für alle Antriebsarten einheitlich die 15-PS-Grenze (11,03 kW) gelten, sodass auch stärkere E-Boote führerscheinfrei blieben. Ein verbindlicher Termin für das Inkrafttreten steht aber noch nicht fest. Den aktuellen Stand findest du im Artikel zur [Sportbootführerschein-Reform 2026](/blog/sportbootfuehrerschein-reform-2026/).
+Das soll sich mit der geplanten Sportschifffahrtsverordnung ändern: Künftig soll für alle Antriebsarten einheitlich die 15-PS-Grenze (11,03 kW) gelten, sodass auch stärkere E-Boote führerscheinfrei blieben. Ein verbindlicher Termin für das Inkrafttreten steht aber noch nicht fest. Den aktuellen Stand findest du im Artikel zur [Sportbootführerschein-Reform](/blog/sportbootfuehrerschein-reform-2026/).
 
 ## Der Charterschein: Ausnahme für Mietboote
 

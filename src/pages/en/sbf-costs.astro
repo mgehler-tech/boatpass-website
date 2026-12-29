@@ -38,11 +38,11 @@ const examples = EXAMPLES.map(([label, plan, way]) => {
 const faqs = [
   {
     q: 'What does the German boating licence cost in total?',
-    a: 'With a complete course (theory + practice) you should budget around €500–650 per licence for course and exam in 2026, depending on provider and region, plus €35–80 for the medical certificate and passport photo. Online courses with practical training start at about €340–400, without the exam fee. Anyone who learns the theory independently with an app and only books the practical lessons externally saves the expensive course fee and gets through much cheaper.',
+    a: 'With a complete course (theory + practice) you should budget around €500–650 per licence for course and exam, depending on provider and region, plus €35–80 for the medical certificate and passport photo. Online courses with practical training start at about €340–400, without the exam fee. Anyone who learns the theory independently with an app and only books the practical lessons externally saves the expensive course fee and gets through much cheaper.',
   },
   {
     q: 'How high are the pure exam fees?',
-    a: 'The official exam fees (theory + practice) in 2026 are €130.78 for the SBF Inland and €148.38 for the SBF Coastal. The combined exam SBF Inland + Coastal together costs only €178.61 – significantly less than both individual exams (€279.16). If you already hold the SBF Coastal, Inland costs €83.43, so €231.81 in total.',
+    a: 'The official exam fees (theory + practice) are €130.78 for the SBF Inland and €148.38 for the SBF Coastal (as of December 2026). The combined exam SBF Inland + Coastal together costs only €178.61 – significantly less than both individual exams (€279.16). If you already hold the SBF Coastal, Inland costs €83.43, so €231.81 in total.',
   },
   {
     q: 'Can I save money on the boating licence?',
@@ -70,8 +70,8 @@ const faqSchema = {
 ---
 
 <BaseLayout
-  title="German Boating Licence Cost 2026: Fee Calculator"
-  description="What does the German boating licence cost in 2026? Exam fees for SBF Inland, Coastal and both, plus course, practice and resits – with a cost calculator."
+  title="German Boating Licence Cost: Fee Calculator"
+  description="What does the German boating licence cost? Exam fees for SBF Inland, Coastal and both, plus course, practice and resits – with a cost calculator."
   lang="en"
   altUrl="https://boatpass.de/sbf-kosten/"
 >
@@ -86,7 +86,7 @@ const faqSchema = {
     lede="The exam for the German boating licence costs €130.78 (SBF Inland) or €148.38 (SBF Coastal), or €178.61 for both together. You also pay for practice, a medical certificate and, if you want one, a course. The cost calculator shows your total."
     cta
   >
-    What does the German<br />boating licence cost in 2026?
+    What does the German<br />boating licence cost?
     <div slot="media" class="cb-hero"><CostBars lang="en" hero /></div>
   </PageHead>
 
