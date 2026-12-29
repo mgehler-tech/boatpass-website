@@ -43,7 +43,10 @@ function initJourney() {
   const liveInline = Array.from(grid.querySelectorAll<HTMLElement>('[data-journey-live-inline]'));
   const desktop = window.matchMedia('(min-width: 1024px)');
   const idOf = (i: number, k: number) => `${i}-${k}`;
-  const countOf = (i: number) => chips.filter((c) => c.dataset.journeyChip?.startsWith(`${i}-`)).length;
+  // Schild über dem Handy: Nummer der Etappe und Name des Screens.
+  const now = grid.querySelector<HTMLElement>('[data-journey-now]');
+  const nowNum = grid.querySelector<HTMLElement>('[data-journey-now-num]');
+  const nowName = grid.querySelector<HTMLElement>('[data-journey-now-name]');
 
   // Die Bühne gibt es nur am Desktop. Dort den ersten Screen jeder Etappe
   // vorab laden, die übrigen erst, wenn ihre Etappe aktiv wird – sonst wischt
@@ -59,20 +62,32 @@ function initJourney() {
   let current = -1;
   let shown = '';
   let prevTimer = 0;
-  let tourTimer = 0;
   // Unter 1024 px zeigt jede Karte zuerst den Screen, der die Etappe am besten erklärt.
   const selected = steps.map((s) => (desktop.matches ? 0 : Number(s.dataset.mobileScreen ?? 0)));
-  const toured = steps.map(() => false);
+
+  // Gedrückt ist nur, was man sieht: am Desktop ein einziger Chip (es gibt nur
+  // ein Handy), darunter einer je Karte (jede hat ihr eigenes).
+  const syncChips = () => chips.forEach((c) => {
+    const [i, k] = (c.dataset.journeyChip ?? '').split('-').map(Number);
+    const mobile = 'picked' in steps[i].dataset ? selected[i] : Number(steps[i].dataset.mobileScreen ?? 0);
+    const on = desktop.matches ? i === current && k === selected[i] : k === mobile;
+    c.setAttribute('aria-pressed', String(on));
+  });
+  desktop.addEventListener('change', syncChips);
+
+  const label = (i: number, id: string) => {
+    if (!now || !nowNum || !nowName) return;
+    nowNum.textContent = String(i + 1);
+    nowName.textContent = chips.find((c) => c.dataset.journeyChip === id)?.textContent?.trim() ?? '';
+    if (motion && shown) now.animate([{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 450, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' });
+  };
 
   // Zeigt Screen k der Etappe i: auf der Bühne (Wisch), im Handy der Etappe
   // (Blende, unter 1024px) und am gedrückten Chip.
   const show = (i: number, k: number) => {
     selected[i] = k;
     const id = idOf(i, k);
-    chips.forEach((c) => {
-      const [ci, ck] = (c.dataset.journeyChip ?? '').split('-').map(Number);
-      if (ci === i) c.setAttribute('aria-pressed', String(ck === k));
-    });
+    syncChips();
     inlines.forEach((el) => {
       const cid = el.dataset.journeyInline ?? '';
       if (!cid.startsWith(`${i}-`)) return;
@@ -95,72 +110,57 @@ function initJourney() {
       s.classList.toggle('is-active', sid === id);
     });
     live.forEach((el) => el.classList.toggle('is-active', el.dataset.journeyLive === id));
+    label(i, id);
     shown = id;
     prevTimer = window.setTimeout(() => screens.forEach((s) => s.classList.remove('is-prev')), 950);
-  };
-
-  const stopTour = () => window.clearTimeout(tourTimer);
-
-  // Beim ersten Erreichen einer Etappe einmal durch ihre Screens blättern und
-  // zum ersten zurück – zeigt, dass die Chips schalten. Nur am Desktop und
-  // nur mit Bewegung; jede Bedienung der Chips beendet es.
-  const tour = (i: number) => {
-    stopTour();
-    if (toured[i] || !motion || !desktop.matches) return;
-    toured[i] = true;
-    const n = countOf(i);
-    let k = 0;
-    const next = () => {
-      if (current !== i) return;
-      k = (k + 1) % n;
-      show(i, k);
-      if (k !== 0) tourTimer = window.setTimeout(next, 2600);
-    };
-    tourTimer = window.setTimeout(next, 2200);
   };
 
   const activate = (i: number) => {
     if (i < 0 || i === current) return;
     current = i;
 
-    steps.forEach((step, j) => {
-      step.classList.toggle('is-active', j === i);
-      step.classList.toggle('is-done', j < i);
-    });
+    steps.forEach((step, j) => step.classList.toggle('is-active', j === i));
 
     preload((id) => id.startsWith(`${i}-`));
     show(i, selected[i]);
   };
 
+  // Etappe auf der Leselinie. Ein Chip darf eine andere zeigen; nach einem Stück
+  // Scrollen gilt wieder die Leselinie, sonst passten Text und Handy nicht zusammen.
+  let reading = 0;
+  let heldAt = 0;
+  const release = () => {
+    if (Math.abs(window.scrollY - heldAt) < 120) return;
+    window.removeEventListener('scroll', release);
+    activate(reading);
+  };
+
   chips.forEach((chip) => {
     const [i, k] = (chip.dataset.journeyChip ?? '').split('-').map(Number);
     chip.addEventListener('click', () => {
-      stopTour();
-      toured[i] = true;
       // Am Desktop zeigt die Bühne die Etappe des gedrückten Chips.
-      if (desktop.matches) activate(i);
-      else steps[i].dataset.picked = '';
+      if (desktop.matches) {
+        activate(i);
+        heldAt = window.scrollY;
+        window.addEventListener('scroll', release, { passive: true });
+      } else steps[i].dataset.picked = '';
       show(i, k);
       if (!desktop.matches) chip.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     });
-    chip.addEventListener('pointerenter', () => {
-      if (current === i) stopTour();
-    });
   });
 
-  // Aktiv ist die Etappe, die gerade die Bildschirmmitte kreuzt.
+  // Aktiv ist die Etappe auf der Leselinie im oberen Drittel: In der Mitte
+  // schaltete das Handy um, während oben noch die ganze vorige Etappe stand.
   const io = new IntersectionObserver(
     (entries) => {
       entries.forEach((e) => {
         if (!e.isIntersecting) return;
-        const i = steps.indexOf(e.target as HTMLElement);
-        activate(i);
-        // Erst hier, nicht in activate(): Beim Laden ist Etappe 01 schon
-        // aktiv, aber noch nicht im Bild.
-        if (i === current) tour(i);
+        reading = steps.indexOf(e.target as HTMLElement);
+        window.removeEventListener('scroll', release);
+        activate(reading);
       });
     },
-    { rootMargin: '-50% 0px -50% 0px' },
+    { rootMargin: '-37% 0px -63% 0px' },
   );
   steps.forEach((s) => io.observe(s));
   activate(0);

@@ -2,8 +2,13 @@
 // Lernweg – vier Etappen. Die Reihenfolge ist inhaltlich begründet (starten,
 // verstehen, messen, prüfen), deshalb trägt jede Etappe eine kleine, weiche
 // Nummer vor dem Titel. Bewusst ohne Fortschrittslinie und Trennlinien:
-// Harte Linien wirken technisch (PRODUCT.md, Anti-References); den Stand
-// zeigt die gefüllte Nummer der aktiven und erledigten Etappen.
+// Harte Linien wirken technisch (PRODUCT.md, Anti-References).
+//
+// Eine Regel für den Stand am Desktop: Blau gefüllt ist nur, was das Handy
+// gerade zeigt, also genau eine Nummer und genau ein Chip. Die übrigen Etappen
+// treten zurück. Über dem Handy steht dieselbe Nummer mit dem Namen des Screens,
+// weil es weit neben dem Text steht. Der Screen wechselt nur durch Scrollen
+// zur nächsten Etappe oder durch einen Chip, nie von allein.
 //
 // Desktop (≥1024px): links die Etappen, rechts ein mitlaufendes Handy auf einer
 // ruhigen Fläche (CSS sticky), dessen Screen zur jeweils aktiven Etappe wechselt.
@@ -114,7 +119,7 @@ const papers = de
       <div class="hj-track">
         <ol class="hj-steps" data-row-label={de ? 'Etappen, seitlich scrollen' : 'Stages, scroll sideways'}>
           {steps.map((step, i) => (
-            <li class:list={['hj-step', { 'hj-step--quiz': i === 1 }]} data-journey-step={i} data-mobile-screen={MOBILE_SCREEN[i]} data-journey-title={step.title}>
+            <li class:list={['hj-step', { 'hj-step--quiz': i === 1, 'is-active': i === 0 }]} data-journey-step={i} data-mobile-screen={MOBILE_SCREEN[i]} data-journey-title={step.title}>
               <div class="hj-body">
                 <div class="hj-head">
                   <span class="hj-marker h-num" aria-hidden="true">{step.num}</span>
@@ -129,7 +134,7 @@ const papers = de
                         <button
                           type="button"
                           class="h-tag hj-chip"
-                          aria-pressed={k === 0 ? 'true' : 'false'}
+                          aria-pressed={i === 0 && k === 0 ? 'true' : 'false'}
                           data-journey-chip={`${i}-${k}`}
                         >{sc.chip}</button>
                       </li>
@@ -212,6 +217,11 @@ const papers = de
           <!-- Gerät steht frei auf dem Papier (kein Kasten, Spec 4.6); ein weicher
                Lichtfleck dahinter trennt es leise vom Grund. -->
           <div class="hj-backdrop">
+            <!-- Doppelt zum gedrückten Chip und zum Alt-Text, deshalb nur sichtbar. -->
+            <p class="hj-now" data-journey-now aria-hidden="true">
+              <span class="hj-now-num h-num" data-journey-now-num>{steps[0].num}</span>
+              <span class="hj-now-name" data-journey-now-name>{steps[0].screens[0].chip}</span>
+            </p>
             <div class="h-phone hj-phone">
               <div class="h-phone-screen">
                 {steps.map((step, i) =>
@@ -258,7 +268,8 @@ const papers = de
   .hj-head { display: flex; align-items: center; gap: 14px; }
   /* Nummer als kleiner, weicher Kreis vor dem Titel statt als Kästchen auf
      einer Linie. */
-  .hj-marker {
+  .hj-marker,
+  .hj-now-num {
     flex: none;
     display: grid;
     place-items: center;
@@ -273,8 +284,8 @@ const papers = de
     line-height: 1;
     transition: background-color 0.35s ease, color 0.35s ease;
   }
-  .hj-step.is-done .hj-marker,
-  .hj-step.is-active .hj-marker {
+  .hj-step.is-active .hj-marker,
+  .hj-now-num {
     /* --h-btn statt --h-blue: bleibt im Dark Mode #3366FF, Weiß darauf 4,7:1
        (auf dem aufgehellten --h-blue #5B8CFF wären es nur 3,2:1). */
     background: var(--h-btn);
@@ -388,6 +399,7 @@ const papers = de
   }
 
   .hj-stage { display: none; }
+  .hj-now { margin: 0; }
 
   @media (min-width: 1024px) {
     .hj-grid {
@@ -401,6 +413,9 @@ const papers = de
       padding: 20px 0 clamp(44px, 6.5vh, 64px);
     }
     .hj-step + .hj-step { margin-top: 0; }
+    /* Nur die Etappe auf dem Handy steht in voller Tinte (ohne Skript alle). */
+    .hj-title { transition: color 0.35s ease; }
+    .h-js .hj-step:not(.is-active) .hj-title { color: var(--h-muted); }
     .hj-shot, .hj-papers { display: none; }
     .hj-get { margin-top: 24px; }
     .hj-try { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; margin: 24px 0 0; font-size: var(--h-t4); color: var(--h-muted); }
@@ -408,16 +423,17 @@ const papers = de
     /* Die Bühne klebt nur so hoch, wie das Gerät samt Luft ist (nicht fenster-
        hoch), und reicht unten in den Abschnittsabstand hinein. Sonst schiebt
        das Rasterende das Handy schon weg, bevor die kurze letzte Etappe aktiv
-       ist. --hj-box: Gerät = 2,092 × Breite (siehe .h-phone) plus 2 × 40 px
-       Luft; --hj-inset stellt es unter der Leiste mittig ins Fenster. */
+       ist. --hj-box: Gerät = 2,092 × Breite (siehe .h-phone) plus 2 × 52 px
+       Luft, oben steht darin der Name des Screens; --hj-inset stellt es unter der Leiste mittig ins Fenster. */
     .hj-stage {
       --hj-pw: min(320px, calc((100svh - 64px) * 0.36));
-      --hj-box: calc(var(--hj-pw) * 2.092 + 80px);
+      --hj-box: calc(var(--hj-pw) * 2.092 + 104px);
       --hj-inset: max(0px, calc((100svh - 64px - var(--hj-box)) / 2));
       display: block;
       position: relative;
       padding-top: var(--hj-inset);
-      margin-bottom: calc(-1 * var(--h-section-pad));
+      /* 24 px mehr als der Abschnittsabstand: nur leerer Rand unter dem Gerät. */
+      margin-bottom: calc(-1 * var(--h-section-pad) - 24px);
     }
     .hj-stage-sticky {
       position: sticky;
@@ -427,7 +443,24 @@ const papers = de
       position: relative;
       display: grid;
       place-items: center;
-      padding: 40px 0;
+      padding: 52px 0;
+    }
+    /* Name des Screens: dieselbe Nummer wie an der Etappe links. */
+    .hj-now {
+      position: absolute;
+      top: 4px;
+      left: 0;
+      right: 0;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-size: var(--h-t4);
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--h-ink);
+      white-space: nowrap;
     }
     /* Weicher Lichtfleck hinter dem Gerät statt eines Kastens. */
     .hj-backdrop::before {
@@ -492,6 +525,6 @@ const papers = de
 
   @media (prefers-reduced-motion: reduce) {
     .hj-live { display: none !important; }
-    .hj-screen, .hj-marker, .hj-inline, .hj-chip, .hj-dots button::before { transition: none !important; }
+    .hj-screen, .hj-marker, .hj-title, .hj-inline, .hj-chip, .hj-dots button::before { transition: none !important; }
   }
 </style>

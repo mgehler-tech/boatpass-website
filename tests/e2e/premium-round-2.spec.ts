@@ -34,8 +34,8 @@ test.describe('Lernweg kompakt', () => {
       await page.emulateMedia({ reducedMotion: 'reduce' });
       await page.goto('/');
       const step = page.locator('[data-journey-step="3"]');
-      // Etappe 04 in Leseposition: Oberkante auf 40 % der Fensterhöhe.
-      await step.evaluate(el => window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.4));
+      // Etappe 04 in Leseposition: Oberkante auf 35 % der Fensterhöhe (Leselinie 37 %).
+      await step.evaluate(el => window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.35));
       await expect(step).toHaveClass(/is-active/);
       const box = (await page.locator('.hj-phone').boundingBox())!;
       const middle = 64 + (vp.h - 64) / 2;
@@ -67,6 +67,37 @@ test.describe('Lernweg kompakt', () => {
     await expect(page.locator('.hj-screen.is-active')).toHaveCount(1);
     await expect(page.locator('.hj-screen.is-active')).toHaveAttribute('data-journey-screen', '3-2');
   });
+  // Blau ist nur, was das Handy zeigt: eine Nummer, ein Chip, derselbe Name am Gerät.
+  for (const [path, name0, name2] of [['/', 'Plan für heute', 'Logbuch je Thema'], ['/en/', 'Plan for today', 'Logbook per topic']]) {
+    test(`genau eine Etappe und ein Chip aktiv, das Handy nennt den Screen (${path})`, async ({ page }) => {
+      await page.setViewportSize({ width: 1440, height: 900 });
+      await page.goto(path);
+      const now = page.locator('.hj-now');
+      const pressed = page.locator('[data-journey-chip][aria-pressed="true"]');
+      const only = async (id: string, num: string, name: string) => {
+        await expect(page.locator('.hj-step.is-active')).toHaveAttribute('data-journey-step', id[0]);
+        await expect(pressed).toHaveCount(1);
+        await expect(pressed).toHaveAttribute('data-journey-chip', id);
+        await expect(pressed).toHaveText(name);
+        await expect(now.locator('[data-journey-now-num]')).toHaveText(num);
+        await expect(now.locator('[data-journey-now-name]')).toHaveText(name);
+        await expect(page.locator('.hj-screen.is-active')).toHaveAttribute('data-journey-screen', id);
+      };
+      await only('0-0', '1', name0);
+      await page.locator('[data-journey-step="2"]').evaluate(el => window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 280, behavior: 'instant' }));
+      await only('2-0', '3', name2);
+      // Kein Selbstlauf: Früher blätterte das Handy nach 2,2 s von allein weiter.
+      await page.waitForTimeout(3000);
+      await only('2-0', '3', name2);
+      // Der Chip einer anderen Etappe schaltet um; weiterscrollen gibt an den Text zurück.
+      const other = page.locator('[data-journey-chip="3-1"]');
+      const otherName = (await other.textContent())!.trim();
+      await other.click();
+      await only('3-1', '4', otherName);
+      await page.evaluate(() => window.scrollBy({ top: 125, behavior: 'instant' }));
+      await only('2-0', '3', name2);
+    });
+  }
   // Am Handy ein Karussell: ein Screen je Etappe, darunter die Chips als Wischzeile (H4; Audit 2, R5).
   test('Punkte wechseln die Etappe (Handy), auch auf Englisch', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });

@@ -798,10 +798,11 @@ test.describe('Hero horizon stage', () => {
 });
 
 test.describe('Journey stage', () => {
-  test('sticky phone stands free without box or caption', async ({ page }) => {
+  test('sticky phone stands free without box, named by the same number as its stage', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto('/');
-    await expect(page.locator('.hj-stage-cap, [data-stage-cap-num]')).toHaveCount(0);
+    // Ohne Namen am Gerät war unklar, welcher Screen gerade gezeigt wird.
+    await expect(page.locator('.hj-now')).toBeVisible();
     const bd = page.locator('.hj-backdrop');
     expect(await bd.evaluate(el => getComputedStyle(el).backgroundColor)).toBe('rgba(0, 0, 0, 0)');
     expect(await bd.evaluate(el => getComputedStyle(el).boxShadow)).toBe('none');
