@@ -1,8 +1,8 @@
 ---
 // Nachtwache: Blick vom eigenen Bug, im Dunkeln nur die Lichter eines anderen
 // Motorboots. Der Besucher entscheidet, wer ausweicht, dann wird es hell und das
-// Manöver läuft ab. rounds=1 auf der Startseite (danach App oder volles Spiel),
-// rounds=5 im Ratgeber „Lichterführung“ mit Auswertung und freiem Drehen.
+// Manöver läuft ab. Fünf Runden im Ratgeber „Lichterführung“, mit Auswertung
+// und freiem Drehen.
 //
 // Alle Ansichten stehen im HTML, das Skript schaltet sie um. Ohne JavaScript
 // oder wenn es nicht lädt: Nachtbild und die vier Regeln als Text.
@@ -12,17 +12,14 @@
 import { Picture, getImage } from 'astro:assets';
 import StoreCta from './home/StoreCta.astro';
 import photo from '../assets/images/hero/see-dusk-wide.webp';
-import posterPort from '../assets/images/night/port.webp';
-import posterStarboard from '../assets/images/night/starboard.webp';
-import { FIRST_ROUNDS, WATCH_TEXT, watchHref, type Answer, type Lang } from '../data/night-watch';
+import poster from '../assets/images/night/starboard.webp';
+import { FIRST_ROUNDS, WATCH_TEXT, type Answer, type Lang } from '../data/night-watch';
 import type { View } from '../scripts/night-boat';
 
-interface Props { lang: Lang; rounds: 1 | 5; ctaPosition: string }
-const { lang, rounds, ctaPosition } = Astro.props;
+interface Props { lang: Lang; ctaPosition: string }
+const { lang, ctaPosition } = Astro.props;
 const t = WATCH_TEXT[lang];
-const full = rounds === 5;
-const [first, angle] = FIRST_ROUNDS[rounds][0];
-const poster = first === 'port' ? posterPort : posterStarboard;
+const [first, angle] = FIRST_ROUNDS[0];
 const texture = await getImage({ src: photo, width: 1024, format: 'webp', quality: 75 });
 const views: View[] = ['ahead', 'starboard', 'astern', 'port'];
 const answers: Answer[] = ['give', 'hold', 'both'];
@@ -30,10 +27,10 @@ const answers: Answer[] = ['give', 'hold', 'both'];
 const polar = (a: number) => `${(84 * Math.sin((a * Math.PI) / 180)).toFixed(1)} ${(-84 * Math.cos((a * Math.PI) / 180)).toFixed(1)}`;
 const sector = (a: number, b: number) => `M0 0L${polar(a)}A84 84 0 0 1 ${polar(b)}Z`;
 const sectors: [string, string][] = [[sector(0, 112.5), 'g'], [sector(112.5, 247.5), 'w'], [sector(247.5, 360), 'r']];
-const dials = full ? ['reveal', 'free'] : ['reveal'];
+const dials = ['reveal', 'free'];
 ---
 
-<div class="nw" data-watch data-rounds={rounds} data-at="ask" data-photo={texture.src} data-text={JSON.stringify(t)}>
+<div class="nw" data-watch data-at="ask" data-photo={texture.src} data-text={JSON.stringify(t)}>
   <div class="nw-grid">
     <div class="nw-scene" data-lookout>
       <Picture src={poster} alt="" formats={['avif']} fallbackFormat="webp" widths={[480, 800, 1200]} sizes="(min-width: 1024px) 700px, 100vw" loading="lazy" draggable="false" />
@@ -57,19 +54,17 @@ const dials = full ? ['reveal', 'free'] : ['reveal'];
       </div>
 
       <div class="nw-game h-js-only">
-        {full && (
-          <div class="nw-progress">
-            <ol class="nw-dots" aria-label={t.rounds}>
-              {FIRST_ROUNDS[rounds].map((_, i) => (
-                <li class:list={[i === 0 && 'is-now']} data-round={i}>
-                  <svg viewBox="0 0 16 16" aria-hidden="true"><path class="nw-i-ok" d="M3 8.5 6.5 12 13 4.5" /><path class="nw-i-no" d="M4 4l8 8M12 4l-8 8" /></svg>
-                  <span class="sr-only">{t.round.replace('{n}', String(i + 1))}</span>
-                </li>
-              ))}
-            </ol>
-            <span class="nw-count" data-counter aria-hidden="true">{t.counter.replace('{n}', '1').replace('{total}', String(rounds))}</span>
-          </div>
-        )}
+        <div class="nw-progress">
+          <ol class="nw-dots" aria-label={t.rounds}>
+            {FIRST_ROUNDS.map((_, i) => (
+              <li class:list={[i === 0 && 'is-now']} data-round={i}>
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path class="nw-i-ok" d="M3 8.5 6.5 12 13 4.5" /><path class="nw-i-no" d="M4 4l8 8M12 4l-8 8" /></svg>
+                <span class="sr-only">{t.round.replace('{n}', String(i + 1))}</span>
+              </li>
+            ))}
+          </ol>
+          <span class="nw-count" data-counter aria-hidden="true">{t.counter.replace('{n}', '1').replace('{total}', String(FIRST_ROUNDS.length))}</span>
+        </div>
 
         <div class="nw-step" data-step="ask">
           <h3 class="nw-title" tabindex="-1" data-title>{t.ask}</h3>
@@ -77,7 +72,7 @@ const dials = full ? ['reveal', 'free'] : ['reveal'];
           <div class="nw-answers" data-answers>
             {answers.map((a) => <button type="button" class="nw-btn" data-answer={a}>{t.answers[a]}</button>)}
           </div>
-          {full && <button type="button" class="nw-link" data-free>{t.turn}</button>}
+          <button type="button" class="nw-link" data-free>{t.turn}</button>
         </div>
 
         {dials.map((step) => {
@@ -100,14 +95,7 @@ const dials = full ? ['reveal', 'free'] : ['reveal'];
                 {dial}
                 <p><strong data-memo></strong><span data-from></span></p>
               </div>
-              {full
-                ? <button type="button" class="nw-btn nw-btn--main" data-next>{t.next}</button>
-                : (
-                  <div class="nw-ways">
-                    <StoreCta lang={lang} position={ctaPosition} />
-                    <a class="nw-link" href={watchHref(lang)}>{t.full}</a>
-                  </div>
-                )}
+              <button type="button" class="nw-btn nw-btn--main" data-next>{t.next}</button>
             </div>
           ) : (
             <div class="nw-step" data-step="free" hidden>
@@ -128,17 +116,15 @@ const dials = full ? ['reveal', 'free'] : ['reveal'];
           );
         })}
 
-        {full && (
-          <div class="nw-step" data-step="end" hidden>
-            <h3 class="nw-title" tabindex="-1" data-title data-end-title></h3>
-            <p class="nw-text" data-end-text></p>
-            <div class="nw-ways"><StoreCta lang={lang} position={ctaPosition} /></div>
-            <div class="nw-pair">
-              <button type="button" class="nw-btn nw-btn--sm" data-again>{t.again}</button>
-              <button type="button" class="nw-btn nw-btn--sm" data-free>{t.turn}</button>
-            </div>
+        <div class="nw-step" data-step="end" hidden>
+          <h3 class="nw-title" tabindex="-1" data-title data-end-title></h3>
+          <p class="nw-text" data-end-text></p>
+          <div class="nw-ways"><StoreCta lang={lang} position={ctaPosition} /></div>
+          <div class="nw-pair">
+            <button type="button" class="nw-btn nw-btn--sm" data-again>{t.again}</button>
+            <button type="button" class="nw-btn nw-btn--sm" data-free>{t.turn}</button>
           </div>
-        )}
+        </div>
       </div>
       <p class="nw-note">{t.note}</p>
       <p class="sr-only" aria-live="polite" data-live></p>

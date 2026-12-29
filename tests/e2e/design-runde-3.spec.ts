@@ -29,7 +29,7 @@ test.describe('Menü „Fragen üben“', () => {
     const body = page.locator('#mobile-acc-practice-body');
     const btn = page.locator('[aria-controls="mobile-acc-practice-body"]');
     if ((await btn.getAttribute('aria-expanded')) !== 'true') await btn.click();
-    await expect(body.locator('a')).toHaveCount(5);
+    await expect(body.locator('a')).toHaveCount(6); // fünf Übungsseiten und die Nachtwache
     await expect(body.locator('a').first()).toBeVisible();
   });
 });

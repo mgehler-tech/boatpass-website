@@ -39,14 +39,14 @@ test.describe('Android Homepage → Pricing → Play Store CTA', () => {
   // Google Play directly on Android: BaseLayout sends them to /app/?paket=…
   // first, which must stay open (no auto-redirect) and offer the Play badge.
   // NOT_PLAY above matches only the bare /app/, so this hop was never checked.
-  for (const { paket, name } of [
-    { paket: 'sbf', name: 'Binnen + See' },
-    { paket: 'funk', name: 'Funk' },
+  for (const { paket, name, from } of [
+    { paket: 'sbf', name: 'Binnen + See', from: '/#pricing' },
+    { paket: 'funk', name: 'Funk', from: '/funkschein-app/#preise' },
   ]) {
     test(`bundle "${name}" → package chooser → Google Play badge`, async ({ page }) => {
       await page.route(/plausible\.io/, (route) => route.abort());
-      await page.goto('/#pricing');
-      const bundle = page.locator(`#pricing a.hp-row--bundle[data-paket="${paket}"]`);
+      await page.goto(from);
+      const bundle = page.locator(`a.hp-row--bundle[data-paket="${paket}"]`);
       await expect(bundle).toHaveAttribute('href', `/app/?paket=${paket}`);
       await bundle.click();
 

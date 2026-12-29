@@ -22,7 +22,6 @@
   /* Startseite: Was noch nicht ins Bild gescrollt war, hält home-motion.ts
      durchsichtig. Auf Papier steht alles da. */
   .home [data-reveal] { opacity: 1 !important; transform: none !important; }
-  [data-hf-portrait] { clip-path: none !important; }
   /* Weiche Schatten werden in der PDF zu grauen Kästen. */
   .home * { box-shadow: none !important; filter: none !important; }
 }

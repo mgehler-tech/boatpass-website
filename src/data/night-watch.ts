@@ -9,11 +9,8 @@ export type Round = [view: View, angle: number];
 /** Richtige Antwort je Lage. */
 export const ANSWER: Record<View, Answer> = { port: 'give', starboard: 'hold', ahead: 'both', astern: 'give' };
 
-/** Startseite: eine Runde. Ratgeber: fünf, mit anderem Einstieg als die Startseite. */
-export const FIRST_ROUNDS: Record<1 | 5, Round[]> = {
-  1: [['port', 300]],
-  5: [['starboard', 58], ['astern', 186], ['port', 300], ['ahead', 0], ['port', 332]],
-};
+/** Die erste Wache. Jede weitere mischt das Skript. */
+export const FIRST_ROUNDS: Round[] = [['starboard', 58], ['astern', 186], ['port', 300], ['ahead', 0], ['port', 332]];
 
 /** Artikel und Abschnitt (id der Überschrift), an dessen Ende das volle Spiel steht. */
 const ARTICLE: Record<Lang, [slug: string, heading: string]> = {
@@ -35,8 +32,6 @@ interface Case {
 
 export const WATCH_TEXT = {
   de: {
-    title: 'Rot, Grün oder Weiß?',
-    lede: 'Deine Nachtwache: Du siehst nur die Lichter eines anderen Boots. Entscheide, wer ausweicht.',
     articleTitle: 'Nachtwache: Wer weicht aus?',
     articleLede: 'Fünf Begegnungen im Dunkeln. Du siehst nur die Lichter und entscheidest.',
     ask: 'Wer weicht aus?',
@@ -50,7 +45,7 @@ export const WATCH_TEXT = {
     /** Vor `no`: Kurs gehalten statt ausgewichen / unnötig oder nur halb richtig ausgewichen. */
     near: 'Zu nah.', off: 'Nicht ganz.',
     clear: 'Klar vorbei', close: 'Zu nah!', unclear: 'Unklar',
-    next: 'Nächstes Licht', result: 'Zur Auswertung', full: 'Ganze Nachtwache spielen', again: 'Noch eine Wache', back: 'Zurück zur Nachtwache', turn: 'Boot frei drehen',
+    next: 'Nächstes Licht', result: 'Zur Auswertung', again: 'Noch eine Wache', back: 'Zurück zur Nachtwache', turn: 'Boot frei drehen',
     rounds: 'Runden', round: 'Runde {n}', right: 'richtig', wrong: 'falsch', counter: '{n} von {total}',
     ends: [
       ['{n} von 5. Übung hilft.', 'Lichter verwechselt am Anfang fast jeder. Eine zweite Wache lohnt sich.'],
@@ -64,8 +59,6 @@ export const WATCH_TEXT = {
     note: 'Gilt für zwei Motorboote in Fahrt nach den Kollisionsverhütungsregeln (KVR).',
   },
   en: {
-    title: 'Red, green or white?',
-    lede: 'Your night watch: all you can see are the lights of another boat. Decide who gives way.',
     articleTitle: 'Night watch: who gives way?',
     articleLede: 'Five encounters in the dark. You see only the lights and decide.',
     ask: 'Who gives way?',
@@ -78,7 +71,7 @@ export const WATCH_TEXT = {
     } as Record<View, Case>,
     near: 'Too close.', off: 'Not quite.',
     clear: 'All clear', close: 'Too close!', unclear: 'Unclear',
-    next: 'Next light', result: 'See your result', full: 'Play the full night watch', again: 'Another watch', back: 'Back to the night watch', turn: 'Turn the boat freely',
+    next: 'Next light', result: 'See your result', again: 'Another watch', back: 'Back to the night watch', turn: 'Turn the boat freely',
     rounds: 'Rounds', round: 'Round {n}', right: 'correct', wrong: 'wrong', counter: '{n} of {total}',
     ends: [
       ['{n} out of 5. Practice helps.', 'Almost everyone mixes up the lights at first. A second watch is worth it.'],

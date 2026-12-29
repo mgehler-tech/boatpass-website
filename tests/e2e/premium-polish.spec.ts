@@ -349,15 +349,13 @@ test.describe('Footer', () => {
 });
 
 test.describe('Hero reduction', () => {
-  test('rating is one line, facts are one sentence, catalogs are text links, rating appears three times (DE)', async ({ page }) => {
+  test('rating is one line, facts are one sentence, rating appears three times (DE)', async ({ page }) => {
     await page.goto('/');
     await expect(page.locator('.hh-actions .hh-rating .h-num')).toHaveText(fmt(combined.score, 'de'));
     await expect(page.locator('.hh-actions .hh-rating')).toContainText(`${combined.ratings} Bewertungen`);
     await expect(page.locator('.hh-rating-score, .hh-data')).toHaveCount(0);
     await expect(page.locator('.hh-note')).toHaveCount(0);
     await expect(page.locator('.hh-sub')).toContainText('ohne Account und ohne Abo');
-    await expect(page.locator('.hh-catalogs a:not(.hh-catalog-finder)')).toHaveCount(5);
-    await expect(page.locator('.hh-catalogs a:not(.hh-catalog-finder)').nth(1)).toHaveAttribute('href', '/sbf-see/');
     await expect(page.locator('.hx-rating')).toHaveCount(0);
     // Derselbe Gesamtwert in Hero und Footer, der Play-Wert steht nur im Rezensionsblock.
     const texts = await page.locator('.hh-rating .h-num').allInnerTexts();
@@ -368,7 +366,6 @@ test.describe('Hero reduction', () => {
     await page.goto('/en/');
     await expect(page.locator('.hh-actions .hh-rating .h-num')).toHaveText(fmt(combined.score, 'en'));
     await expect(page.locator('.hh-actions .hh-rating')).toContainText(`${combined.ratings} ratings`);
-    await expect(page.locator('.hh-catalogs a:not(.hh-catalog-finder)')).toHaveCount(5);
     const texts = await page.locator('.hh-rating .h-num').allInnerTexts();
     expect(new Set(texts)).toEqual(new Set([fmt(combined.score, 'en')]));
   });

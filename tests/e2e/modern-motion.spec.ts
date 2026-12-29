@@ -30,7 +30,7 @@ test.describe('ohne JavaScript', () => {
   });
 });
 
-for (const [from, link, to] of [['/fuehrerscheine/', '.lo-card', '/sbf-binnen/'], ['/', '.hh-catalog', '/sbf-binnen/'], ['/en/licenses/', '.lo-card', '/en/sbf-inland/']]) {
+for (const [from, link, to] of [['/fuehrerscheine/', '.lo-card', '/sbf-binnen/'], ['/', '#pricing a.hp-row', '/sbf-binnen/'], ['/en/licenses/', '.lo-card', '/en/sbf-inland/']]) {
   test(`Seitenübergang ${from} → ${to}, jeder Name nur einmal je Seite`, async ({ page }) => {
     await page.addInitScript(() => addEventListener('pagereveal', e => { sessionStorage.vt = (e as Event & { viewTransition?: unknown }).viewTransition ? 'ja' : 'nein'; }));
     const unique = () => page.evaluate(() => {

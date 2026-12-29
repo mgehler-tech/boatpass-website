@@ -1,5 +1,6 @@
 ---
 import AppLandingPage from '../components/AppLandingPage.astro';
+import PriceGroup from '../components/PriceGroup.astro';
 import { LEARNING_APPS } from '../data/apps';
 import { priceText } from '../data/stores';
 
@@ -87,6 +88,11 @@ const relatedLinks = [
   faqs={faqs}
   relatedLinks={relatedLinks}
 >
+  <section slot="after-table" class="pg-section" id="preise">
+    <h2 class="pg-h2">Was die Funkscheine in BoatPass kosten</h2>
+    <p class="pg-p">Einmal zahlen, kein Abo. Du kannst jeden Funkschein einzeln kaufen, auch ohne Sportbootführerschein.</p>
+    <PriceGroup lang="de" group="funk" heading={false} />
+  </section>
   <section slot="after-table" class="pg-section">
     <h2 class="pg-h2">Theorie und Praxis: was eine Funk-App leisten kann</h2>
     <p class="pg-p">

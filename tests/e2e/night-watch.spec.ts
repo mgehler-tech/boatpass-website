@@ -1,11 +1,10 @@
 import { test, expect, type Page } from '@playwright/test';
 
 /**
- * Nachtwache (NightWatch.astro): eine Runde auf der Startseite, fünf im
- * Ratgeber „Lichterführung“. Die Abläufe laufen mit reduzierter Bewegung,
+ * Nachtwache (NightWatch.astro): fünf Runden im Ratgeber „Lichterführung“,
+ * erreichbar über das Menü „Fragen üben“. Die Abläufe laufen mit reduzierter Bewegung,
  * dann springen die Zustände; ein Test prüft den Weg mit Bewegung.
  */
-const HOME = { de: '/', en: '/en/' } as const;
 const GUIDE = { de: '/blog/lichterfuehrung-erklaert/', en: '/en/blog/navigation-lights-explained/' } as const;
 const LANGS = ['de', 'en'] as const;
 /** Richtige Antworten der festen ersten Wache: Grün, Hecklicht, Rot, von vorn, Rot. */
@@ -24,6 +23,15 @@ async function answer(page: Page, a: string) {
   await expect(step(page, 'reveal')).toBeVisible();
 }
 
+/** Bis zur dritten Runde: Rot von rechts. */
+async function toRed(page: Page) {
+  await open(page, GUIDE.de);
+  for (const a of RIGHT.slice(0, 2)) {
+    await answer(page, a);
+    await step(page, 'reveal').locator('[data-next]').click();
+  }
+}
+
 test.beforeEach(async ({ page }) => {
   await page.route(/plausible\.io/, r => r.abort());
 });
@@ -32,15 +40,12 @@ test.describe('reduzierte Bewegung', () => {
   test.beforeEach(async ({ page }) => { await page.emulateMedia({ reducedMotion: 'reduce' }); });
 
   for (const lang of LANGS) {
-    test(`Startseite (${lang}): eine Runde, dann App oder volles Spiel`, async ({ page }) => {
-      await open(page, HOME[lang]);
-      await expect(watch(page).locator('[data-round]')).toHaveCount(0);
-      await answer(page, 'give');
-      await expect(step(page, 'reveal')).toHaveClass(/is-ok/);
-      await expect(step(page, 'reveal').locator('[data-verdict]')).toBeFocused();
-      await expect(step(page, 'ask')).toBeHidden();
-      await expect(step(page, 'reveal').locator('[data-cta-position="night-watch-home"]')).toHaveAttribute('href', lang === 'de' ? '/app/' : '/en/app/');
-      await step(page, 'reveal').locator('a.nw-link').click();
+    test(`Menü „Fragen üben“ führt zum Spiel (${lang})`, async ({ page }) => {
+      await page.setViewportSize({ width: 1280, height: 800 });
+      await page.goto(lang === 'de' ? '/' : '/en/');
+      await expect(watch(page)).toHaveCount(0);
+      await page.locator('#practice-trigger').click();
+      await page.locator(`#practice-menu a[href^="${GUIDE[lang]}#"]`).click();
       await page.waitForURL(`**${GUIDE[lang]}#*`);
       await expect(page.locator('.ar-watch')).toBeInViewport();
     });
@@ -67,14 +72,14 @@ test.describe('reduzierte Bewegung', () => {
   }
 
   test('falsche Antwort: Rot verlangt Ausweichen', async ({ page }) => {
-    await open(page, '/');
+    await toRed(page);
     await answer(page, 'hold');
     await expect(step(page, 'reveal')).toHaveClass(/is-no/);
     await expect(step(page, 'reveal').locator('[data-verdict]')).toHaveText('Zu nah. Du weichst aus.');
   });
 
   test('unnötig ausgewichen ist kein Beinahe-Unfall', async ({ page }) => {
-    await open(page, '/');
+    await toRed(page);
     await answer(page, 'both');
     await expect(step(page, 'reveal').locator('[data-verdict]')).toHaveText('Nicht ganz. Du weichst aus.');
   });
@@ -152,17 +157,17 @@ test.describe('reduzierte Bewegung', () => {
         return type === 'webgl' ? null : (real as (...a: unknown[]) => unknown).call(this, type, ...rest);
       } as typeof real;
     });
-    await open(page, '/');
+    await open(page, GUIDE.de);
     await expect(watch(page).locator('[data-sea]')).toBeHidden();
-    await answer(page, 'give');
+    await answer(page, 'hold');
   });
 });
 
 test('mit Bewegung: Antwort löst das Manöver aus, Anhalten stoppt das Bild', async ({ page }) => {
-  await open(page, '/');
+  await open(page, GUIDE.de);
   const errors: string[] = [];
   page.on('pageerror', e => errors.push(e.message));
-  await answer(page, 'give');
+  await answer(page, 'hold');
   await expect(watch(page).locator('[data-call]')).toHaveClass(/is-on/);
   await expect(watch(page).locator('[data-call]')).not.toHaveClass(/is-on/, { timeout: 6000 });
 
@@ -219,7 +224,7 @@ test('Druck: die vier Regeln statt der Knöpfe', async ({ page }) => {
 test('das Spiel lädt erst in der Nähe und nur im passenden Ratgeber', async ({ page }) => {
   const loaded: string[] = [];
   page.on('request', r => { if (/\/night-watch\.[^/]+\.js/.test(r.url())) loaded.push(r.url()); });
-  await page.goto('/');
+  await page.goto(GUIDE.de);
   await page.waitForTimeout(800);
   expect(loaded).toEqual([]);
   await watch(page).scrollIntoViewIfNeeded();
@@ -231,13 +236,13 @@ test('das Spiel lädt erst in der Nähe und nur im passenden Ratgeber', async ({
 
 test('Skript nicht ladbar: die vier Regeln stehen da', async ({ page }) => {
   await page.route(/\/night-watch\.[^/]+\.js/, r => r.abort());
-  await page.goto('/');
+  await page.goto(GUIDE.de);
   await watch(page).scrollIntoViewIfNeeded();
   await expect(watch(page).locator('[data-static-rule]:visible')).toHaveCount(4);
   await expect(watch(page).locator('.nw-game')).toBeHidden();
 });
 
-for (const path of [HOME.de, GUIDE.de, GUIDE.en]) {
+for (const path of [GUIDE.de, GUIDE.en]) {
   test(`375 px: nichts ragt seitlich hinaus (${path})`, async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.setViewportSize({ width: 375, height: 812 });
@@ -251,7 +256,7 @@ for (const path of [HOME.de, GUIDE.de, GUIDE.en]) {
 
 test.describe('ohne JavaScript', () => {
   test.use({ javaScriptEnabled: false });
-  for (const path of [HOME.de, HOME.en, GUIDE.de]) {
+  for (const path of [GUIDE.de, GUIDE.en]) {
     test(`Nachtbild und vier Regeln stehen im HTML (${path})`, async ({ page }) => {
       await page.goto(path);
       await expect(watch(page).locator('[data-static-rule]:visible')).toHaveCount(4);

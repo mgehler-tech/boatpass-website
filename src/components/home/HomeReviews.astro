@@ -7,9 +7,11 @@
 // Aufbau: beide Store-Bewertungen neben dem Titel, eine Rezension mit
 // bestandener Prüfung groß vorn, die übrigen als ruhige Karten daneben und
 // darunter (ab 1024px) bzw. als Wischreihe (darunter). Jede Karte nennt ihren
-// Store. Keine Linien, kein Tabellen-Raster. Am Desktop öffnet ein Knopf die
-// letzte Dreierreihe; ohne JavaScript stehen alle Karten offen da.
+// Store. Keine Linien, kein Tabellen-Raster. Am Desktop stehen drei Stimmen,
+// ein Knopf öffnet die übrigen; ohne JavaScript stehen alle Karten offen da.
+// Darunter der Gründer in einer Zeile (HomeFounder).
 import Icon from '../Icon.astro';
+import HomeFounder from './HomeFounder.astro';
 import SectionHead from './SectionHead.astro';
 import { REVIEWS_DE, formatReviewDate, type Review, type ReviewStore } from '../../data/reviews';
 import { getBoatPassRating, getBoatPassIosRating, displayRating, type AppRating } from '../../data/apps';
@@ -131,7 +133,7 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
            Tab-Stopp wieder, weil die Karten dort vollständig im Raster stehen. -->
       <ol class="hr-list" aria-label={h.reviewsListLabel} tabindex="0" data-reveal>
         {cards.map(({ r, row, col }) => (
-          <li class:list={['hr-card', { 'hr-card--more': bento && Number(row) > 3 }]} style={`--hr-row:${row};--hr-col:${col}`}>
+          <li class:list={['hr-card', { 'hr-card--more': bento && Number(row) > 2 }]} style={`--hr-row:${row};--hr-col:${col}`}>
             <figure class="hr-fig">
               <div class="hr-top">
                 <span class="hr-stars" role="img" aria-label={stars(r.stars)}>
@@ -156,7 +158,7 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
     </div>
 
     <p class="hr-more" data-reveal>
-      {bento && rows > 3 && <button type="button" class="h-btn2 hr-all h-js-only" data-reviews-all>{de ? 'Weitere Rezensionen zeigen' : 'Show more reviews'}</button>}
+      {bento && rows > 2 && <button type="button" class="h-btn2 hr-all h-js-only" data-reviews-all>{de ? 'Weitere Rezensionen zeigen' : 'Show more reviews'}</button>}
       <!-- data-store: Die Links führen gezielt zur Bewertungsseite des jeweiligen Stores und dürfen nicht umgeleitet werden. -->
       <a class="h-link" href={appStoreUrl(lang)} data-store="ios" target="_blank" rel="noopener noreferrer" data-cta-position="reviews">
         {h.reviewsAllIos}
@@ -169,6 +171,8 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
         <span class="sr-only">{h.newTab}</span>
       </a>
     </p>
+
+    <HomeFounder lang={lang} />
   </div>
 </section>
 
@@ -376,7 +380,7 @@ const STAR = 'M8 1.5l1.85 3.75 4.15.6-3 2.93.71 4.13L8 11.02l-3.71 1.9.71-4.13-3
   @media (min-width: 1024px) {
     .h-js .hr-all { display: inline-flex; margin-right: 8px; font-family: inherit; cursor: pointer; }
     .h-js .hr-wall--bento:not(.is-all) .hr-card--more { display: none; }
-    .h-js .hr-wall--bento:not(.is-all) { grid-template-rows: repeat(3, auto); }
+    .h-js .hr-wall--bento:not(.is-all) { grid-template-rows: repeat(2, auto); }
   }
 
   .hr-more { align-items: center; display: flex; flex-wrap: wrap; gap: 0 28px; margin: 24px 0 0; }

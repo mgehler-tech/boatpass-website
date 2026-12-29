@@ -1,0 +1,35 @@
+---
+// Vier Fragen vor dem Kauf. Die Paare kommen von der Seite (dort entsteht auch
+// das FAQPage-Schema), alle übrigen Fragen stehen auf /faq/.
+import Icon from '../Icon.astro';
+import PageFaq from '../page/PageFaq.astro';
+import SectionHead from './SectionHead.astro';
+import { useTranslations, getLocalizedPath } from '../../i18n/index';
+
+interface Props {
+  lang: 'de' | 'en';
+  faqs: { q: string; a: string; more?: { href: string; label: string } }[];
+}
+
+const { lang, faqs } = Astro.props;
+const h = useTranslations(lang).home;
+---
+
+<section class="hg h-section" aria-labelledby="hg-title">
+  <div class="h-container hg-grid">
+    <SectionHead title={h.faqTitle} id="hg-title" />
+    <div>
+      <div data-reveal><PageFaq items={faqs} /></div>
+      <a class="h-link hg-more" href={getLocalizedPath(lang, '/faq/')}>{h.faqMore}<Icon name="chevronRight" size={16} strokeWidth={2.25} /></a>
+    </div>
+  </div>
+</section>
+
+<style is:global>
+  .hg { background: var(--h-white); }
+  .hg-grid { display: grid; gap: clamp(28px, 4vw, 56px); }
+  @media (min-width: 1024px) {
+    .hg-grid { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(56px, 7vw, 104px); align-items: start; }
+  }
+  .hg-more { margin-top: 14px; }
+</style>

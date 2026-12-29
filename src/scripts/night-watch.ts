@@ -53,7 +53,7 @@ export async function mount(root: HTMLElement) {
   const range = $<HTMLInputElement>('[data-range]');
   const pause = $<HTMLButtonElement>('[data-pause]')!;
 
-  let rounds = FIRST_ROUNDS[root.dataset.rounds === '5' ? 5 : 1];
+  let rounds = FIRST_ROUNDS;
   let at = 0;
   let results: boolean[] = [];
   let picked = false;

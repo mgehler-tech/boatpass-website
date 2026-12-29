@@ -3,11 +3,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import HomeBoot from '../../components/home/HomeBoot.astro';
 import HomeHero from '../../components/home/HomeHero.astro';
 import HomeJourney from '../../components/home/HomeJourney.astro';
-import NightLights from '../../components/home/NightLights.astro';
 import HomeReviews from '../../components/home/HomeReviews.astro';
-import HomeFounder from '../../components/home/HomeFounder.astro';
 import HomePricing from '../../components/home/HomePricing.astro';
-import HomeGuide from '../../components/home/HomeGuide.astro';
+import HomeFaq from '../../components/home/HomeFaq.astro';
 import HomeBar from '../../components/home/HomeBar.astro';
 import HomeFinalCta from '../../components/home/HomeFinalCta.astro';
 import { getBoatPassCombinedRating } from '../../data/apps';
@@ -30,21 +28,21 @@ const websiteSchema = {
 
 const faqs = [
   {
-    q: 'What is the German boating licence (SBF)?',
-    a: 'The Sportbootführerschein (SBF) is Germany’s official licence for powered recreational boats – issued as SBF Inland or SBF Coastal depending on the waters. It requires passing a theory and a practical exam based on the official question catalogue of the Federal Ministry of Transport (published via ELWIS). The exams are held by the DSV and DMYV.',
-  },
-  {
-    q: 'What’s the difference between SBF Inland and SBF Coastal?',
-    a: 'The SBF Inland covers inland waterways, while the SBF Coastal covers coastal and offshore waters. The SBF Coastal exam also includes a navigation task with 9 questions that isn’t part of the SBF Inland exam.',
-  },
-  {
-    q: 'How much does the German boating licence cost?',
-    a: 'Official exam fees are €130.78 for the SBF Inland and €148.38 for the SBF Coastal. With a preparation course, total costs in 2026 are usually €500–650 per licence, exam included – learning the theory yourself with an app saves the course fee.',
+    q: 'Are these the real exam questions?',
+    a: 'Yes. BoatPass contains the complete, current official question catalogue for SBF Inland, SBF Coastal, UBI, SRC and LRC. Whenever a catalogue changes, I update the app promptly.',
   },
   {
     q: 'Is there a free app for the German boating licence?',
     a: 'Yes. You can download BoatPass for free and study 15 questions a day across all catalogues, no account needed. Unlimited practice and the exam simulation are a one-off unlock. Two apps by Matthias Wimmer are entirely free, though only for Android and without explanations for the answers.',
     more: { href: '/en/sbf-app-free/', label: 'Free boating licence apps at a glance' },
+  },
+  {
+    q: 'Can I study offline?',
+    a: 'Yes. After the download, all questions and explanations are on your device. You only need the internet for the download and for catalogue updates.',
+  },
+  {
+    q: 'Does my purchase work on both iPhone and Android?',
+    a: 'No, a purchase only applies to the store you bought it in. BoatPass is available for Android, iPhone and iPad. On another device of the same platform you restore the purchase for free with the same Google account or Apple ID.',
   },
 ];
 
@@ -77,11 +75,9 @@ const faqSchema = {
   <div class="home">
     <HomeHero lang="en" />
     <HomeJourney lang="en" />
-    <NightLights lang="en" />
     <HomeReviews lang="en" />
-    <HomeFounder lang="en" />
     <HomePricing lang="en" />
-    <HomeGuide lang="en" faqs={faqs} />
+    <HomeFaq lang="en" faqs={faqs} />
     <HomeFinalCta lang="en" />
     <HomeBar lang="en" />
   </div>

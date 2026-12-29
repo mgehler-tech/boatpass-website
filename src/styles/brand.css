@@ -351,5 +351,5 @@ html[data-platform='desktop'] .h-off-desktop { display: none; }
    Trennstrich umbrechen. In em, damit bei Standardschrift nichts getrennt wird
    (Runde 5). */
 @media (max-width: 19.999em) {
-  :is(.pg-faq-q, .pg-faq-a, .footer-links a, .ckl-item span, .cmp-summary, .hg-post-title, .pg-kv-k, .pt-q .cq-q, .pt-opt) { hyphens: auto; }
+  :is(.pg-faq-q, .pg-faq-a, .footer-links a, .ckl-item span, .cmp-summary, .pg-kv-k, .pt-q .cq-q, .pt-opt) { hyphens: auto; }
 }

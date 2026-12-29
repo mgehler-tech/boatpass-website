@@ -1,5 +1,6 @@
 ---
 import AppLandingPage from '../../components/AppLandingPage.astro';
+import PriceGroup from '../../components/PriceGroup.astro';
 import { LEARNING_APPS } from '../../data/apps';
 import { priceText } from '../../data/stores';
 
@@ -87,6 +88,11 @@ const relatedLinks = [
   faqs={faqs}
   relatedLinks={relatedLinks}
 >
+  <section slot="after-table" class="pg-section" id="prices">
+    <h2 class="pg-h2">What the radio certificates cost in BoatPass</h2>
+    <p class="pg-p">Pay once, no subscription. You can buy each certificate on its own, even without a boating licence.</p>
+    <PriceGroup lang="en" group="funk" heading={false} />
+  </section>
   <section slot="after-table" class="pg-section">
     <h2 class="pg-h2">Theory and practice: what a radio app can do</h2>
     <p class="pg-p">

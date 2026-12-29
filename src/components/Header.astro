@@ -6,6 +6,7 @@ import ThemeToggle from './ThemeToggle.astro';
 import appIcon from '../assets/images/app-icon.png';
 import { PLAY_STORE_URL } from '../data/stores';
 import { navSection } from '../data/breadcrumbs';
+import { watchHref } from '../data/night-watch';
 import { leadPhoto } from '../data/blog-photos';
 import { getCollection } from 'astro:content';
 import { getImage } from 'astro:assets';
@@ -107,6 +108,7 @@ const practiceGroups: MegaGroup[] = [
     items: [
       { href: de ? '/sbf-binnen-pruefungsfragen/fragebogen/' : '/en/sbf-inland-exam-questions/practice-test/', label: de ? 'Fragebogen Binnen' : 'Inland practice test', desc: de ? 'Online mit Auswertung' : 'Online, with results' },
       { href: de ? '/sbf-see-pruefungsfragen/fragebogen/' : '/en/sbf-coastal-exam-questions/practice-test/', label: de ? 'Fragebogen See' : 'Coastal practice test', desc: de ? 'Online mit Auswertung' : 'Online, with results' },
+      { href: watchHref(lang), label: de ? 'Nachtwache' : 'Night watch', desc: de ? 'Lichter-Spiel: Wer weicht aus?' : 'Lights game: who gives way?' },
     ],
   },
 ];

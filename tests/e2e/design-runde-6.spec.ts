@@ -146,23 +146,6 @@ test.describe('Schein-Seiten', () => {
 });
 
 test.describe('Startseite', () => {
-  for (const path of ['/', '/en/']) {
-    test(`Leiste mit fünf Scheinen und denselben Zahlen wie oben: ${path}`, async ({ page }) => {
-      await page.setViewportSize({ width: 1280, height: 900 });
-      await page.goto(path);
-      const items = page.locator('.hh-catalog:not(.hh-catalog-finder)');
-      const facts = await page.locator('.hh-fact strong').allTextContents();
-      expect(facts).toHaveLength(5);
-      expect((await items.locator('.hh-catalog-n').allTextContents()).map(t => t.split(' ')[0])).toEqual(facts);
-      expect(await columns(items)).toBe(5);
-      await expect(page.locator('.hh-catalog-finder')).toBeHidden();
-      await page.setViewportSize({ width: 320, height: 640 });
-      expect(await columns(page.locator('.hh-catalog'))).toBe(2);
-      await expect(page.locator('.hh-catalog-finder')).toBeVisible();
-      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
-    });
-  }
-
   test('Rezensionen heben sich im Dunkelmodus vom Grund ab', async ({ page }) => {
     await page.addInitScript(() => localStorage.setItem('theme', 'dark'));
     await page.goto('/');

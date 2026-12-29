@@ -48,7 +48,6 @@ test.describe('Startseite am Handy', () => {
     await page.goto('/');
     const answer = (await page.locator('.hh .hhq-answer:visible').first().boundingBox())!;
     expect(answer.y + answer.height).toBeLessThanOrEqual(844);
-    await expect(page.locator('.hh-catalog-finder')).toBeVisible();
   });
 
   for (const width of [320, 360, 390]) {
@@ -65,7 +64,7 @@ test.describe('Startseite am Handy', () => {
 test.describe('Startseite am Desktop', () => {
   test.use({ viewport: { width: 1440, height: 900 } });
 
-  test('keine Leiste, Store-Badges im Lernweg, weitere Rezensionen auf Knopfdruck', async ({ page }) => {
+  test('keine Leiste, Store-Badges im Lernweg, drei Rezensionen, weitere auf Knopfdruck', async ({ page }) => {
     await page.goto('/');
     await toSection(page, '.hr');
     await expect(page.locator('[data-home-bar]')).toBeHidden();
@@ -75,7 +74,9 @@ test.describe('Startseite am Desktop', () => {
 
     const all = await page.locator('.hr-card').count();
     const more = await page.locator('.hr-card--more').count();
-    await expect(page.locator('.hr-card:visible')).toHaveCount(all - more);
+    await expect(page.locator('.hr-lead:visible')).toHaveCount(1);
+    expect(all - more).toBe(2);
+    await expect(page.locator('.hr-card:visible')).toHaveCount(2);
     await page.getByRole('button', { name: 'Weitere Rezensionen zeigen' }).click();
     await expect(page.locator('.hr-card:visible')).toHaveCount(all);
     await expect(page.locator('.hr-card--more').first()).toBeFocused();

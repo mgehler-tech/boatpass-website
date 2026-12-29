@@ -221,22 +221,18 @@ function initJourneyLive() {
 }
 
 /* ── Einblenden beim Scrollen ─────────────────────────────────────────────
-   Inhalte heben sich dezent an, das Gründerporträt wird aufgezogen.
+   Inhalte heben sich dezent an.
    IntersectionObserver statt ScrollTrigger: Er meldet für jedes Element
    sofort den Ausgangszustand. Was beim Laden schon oberhalb liegt (Sprung
    per #pricing aus dem Menü, wiederhergestellte Scrollposition), steht
    damit sofort da, statt unsichtbar zu bleiben. */
 function initReveals() {
   const items = gsap.utils.toArray<HTMLElement>('.home [data-reveal]');
-  const portrait = document.querySelector<HTMLElement>('[data-hf-portrait]');
 
   gsap.set(items, { opacity: 0, y: 20 });
-  if (portrait) gsap.set(portrait, { clipPath: 'inset(0% 0% 100% 0%)' });
 
   const show = (el: HTMLElement, instant: boolean, delay: number) => {
-    let to: gsap.TweenVars;
-    if (el === portrait) to = { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.3, ease: 'expo.inOut' };
-    else to = { opacity: 1, y: 0, duration: 0.8, ease: 'expo.out' };
+    const to: gsap.TweenVars = { opacity: 1, y: 0, duration: 0.8, ease: 'expo.out' };
     if (instant) gsap.set(el, { ...to, duration: 0 });
     else gsap.to(el, { ...to, delay });
   };
@@ -255,18 +251,7 @@ function initReveals() {
     },
     { rootMargin: '0px 0px -8% 0px' },
   );
-  [...items, ...(portrait ? [portrait] : [])].forEach((el) => io.observe(el));
-}
-
-/* ── Scrubs: Gründer-Fotos ────────────────────────────────────────────── */
-function initParallax() {
-  const section = document.querySelector<HTMLElement>('.hf');
-  const img = section?.querySelector<HTMLElement>('.hf-portrait img');
-  const inset = section?.querySelector<HTMLElement>('.hf-inset');
-  if (!section) return;
-  const st = { trigger: section, start: 'top bottom', end: 'bottom top', scrub: true };
-  if (img) gsap.fromTo(img, { scale: 1.14, yPercent: -5 }, { yPercent: 5, ease: 'none', scrollTrigger: st });
-  if (inset) gsap.fromTo(inset, { yPercent: 18 }, { yPercent: -12, ease: 'none', scrollTrigger: { ...st } });
+  items.forEach((el) => io.observe(el));
 }
 
 /* ── Hero: Kamerafahrt beim Herausscrollen ───────────────────────────────
@@ -341,7 +326,6 @@ function initSmoothScroll() {
 if (motion) {
   initReveals();
   initJourneyLive();
-  initParallax();
   initHeroParallax();
   initSmoothScroll();
   // Ab hier gelten die Inline-Werte von GSAP, nicht mehr die CSS-Startzustände.

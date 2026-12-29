@@ -89,25 +89,35 @@ test.describe('Lernweg kompakt', () => {
 });
 
 test.describe('Preisliste: Paket als letzte Zeile', () => {
-  test('je Gruppe eine hinterlegte Zeile am Ende, drei Store-Links, Katalog kommt mit', async ({ page }) => {
+  test('SBF auf der Startseite: hinterlegte Zeile am Ende, zwei Store-Links, Katalog kommt mit', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/');
     const bundles = page.locator('#pricing a.hp-row--bundle');
-    await expect(bundles).toHaveCount(2);
-    for (const i of [0, 1]) {
-      await expect(page.locator('#pricing .hp-group').nth(i).locator('.hp-rows > li').last().locator('a.hp-row--bundle')).toHaveCount(1);
-    }
+    await expect(bundles).toHaveCount(1);
+    await expect(page.locator('#pricing .hp-rows > li').last().locator('a.hp-row--bundle')).toHaveCount(1);
     await expect(bundles.nth(0)).toContainText('Binnen + See');
     await expect(bundles.nth(0).locator('s.hp-strike .h-num, s.hp-strike span:not(.sr-only)')).toHaveCount(2); // Streichpreis je Store im DOM
     await expect(bundles.nth(0)).toHaveAttribute('data-cta-position', 'pricing-bundle');
     await expect(bundles.nth(0).locator('.hp-buy')).toHaveText('Paket holen');
     expect(await bundles.nth(0).evaluate(el => getComputedStyle(el).backgroundColor)).not.toBe('rgba(0, 0, 0, 0)');
-    // Geräteweiche (Desktop-UA): die drei Store-Links führen auf /app/, die Pakete mit Auswahl.
-    await expect(page.locator('#pricing a[href^="/app/"]')).toHaveCount(3);
+    // Geräteweiche (Desktop-UA): beide Store-Links führen auf /app/, das Paket mit Auswahl.
+    await expect(page.locator('#pricing a[href^="/app/"]')).toHaveCount(2);
     await expect(bundles.nth(0)).toHaveAttribute('href', '/app/?paket=sbf');
-    await expect(bundles.nth(1)).toHaveAttribute('href', '/app/?paket=funk');
   });
+  for (const [home, radio, app] of [['/', '/funkschein-app/#preise', '/app/'], ['/en/', '/en/radio-certificate-app/#prices', '/en/app/']]) {
+    test(`Funk-Preise stehen auf der Seite der Funkschein-Apps (${home})`, async ({ page }) => {
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      await page.goto(home);
+      await page.locator('#pricing a.hp-radio').click();
+      await expect(page).toHaveURL(new RegExp(`${radio}$`));
+      const rows = page.locator('.hp-group a.hp-row');
+      await expect(rows).toHaveCount(4);
+      await expect(rows.first()).toBeInViewport();
+      await expect(rows.last()).toHaveAttribute('href', `${app}?paket=funk`);
+      await expect(page.locator('.hp-price-note')).toBeVisible();
+    });
+  }
   test('iOS zeigt Streichpreis und Ersparnis genau einmal', async ({ browser }) => {
     const ios = await browser.newContext({
       userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1',
@@ -125,9 +135,9 @@ test.describe('Preisliste: Paket als letzte Zeile', () => {
   test('EN parity', async ({ page }) => {
     await page.goto('/en/');
     const bundles = page.locator('#pricing a.hp-row--bundle');
-    await expect(bundles).toHaveCount(2);
-    await expect(bundles.first().locator('.hp-buy')).toHaveText('Get the bundle');
-    await expect(bundles.nth(1)).toHaveAttribute('href', '/en/app/?paket=funk');
+    await expect(bundles).toHaveCount(1);
+    await expect(bundles.locator('.hp-buy')).toHaveText('Get the bundle');
+    await expect(bundles).toHaveAttribute('href', '/en/app/?paket=sbf');
   });
   // /app/ zeigt das gewählte Paket, statt die Auswahl zu verlieren (H8).
   for (const [path, key, name] of [['/app/', 'sbf', 'Binnen + See'], ['/app/', 'funk', 'Funk'], ['/en/app/', 'sbf', 'Inland + Coastal']] as const) {
@@ -150,12 +160,12 @@ test.describe('Preisliste: Zeilen als Links', () => {
     await expect(rows.nth(0)).toHaveAccessibleName(/SBF Binnen.*300.*Details/s);
     await expect(page.locator('#pricing a.hp-row a, #pricing a.hp-row button')).toHaveCount(0);
     const all = page.locator('#pricing a.hp-row');
-    await expect(all).toHaveCount(7);
+    await expect(all).toHaveCount(3);
     const edges = async (cell: string, side: 'left' | 'right') =>
       all.locator(cell).evaluateAll((els, s) => els.map(e => e.getBoundingClientRect()[s as 'left']), side);
     for (const [cell, side] of [['.hp-cell--q', 'left'], ['.hp-price', 'right']] as const) {
       const xs = await edges(cell, side);
-      expect(xs).toHaveLength(7);
+      expect(xs).toHaveLength(3);
       expect(Math.max(...xs) - Math.min(...xs)).toBeLessThanOrEqual(1);
     }
   });
@@ -169,7 +179,7 @@ test.describe('Preisliste: Zeilen als Links', () => {
         const name = a.querySelector('.hp-name') as HTMLElement;
         return { name: r('.hp-name'), q: r('.hp-cell--q'), overflow: name.scrollWidth - name.clientWidth };
       }));
-      expect(boxes).toHaveLength(7);
+      expect(boxes).toHaveLength(3);
       for (const b of boxes) {
         expect(b.overflow).toBeLessThanOrEqual(1);
         expect(b.name.right).toBeLessThanOrEqual(b.q.left + 1);

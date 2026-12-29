@@ -188,10 +188,10 @@ test.describe('Abschluss-CTA als ein Block', () => {
   });
 });
 
-// Dark-Mode-Rhythmus: Die Tiefsee-Bänder (Gründer, Abschluss) müssen sich in
+// Dark-Mode-Rhythmus: Das Tiefsee-Band (Abschluss) muss sich in
 // beiden Modi klar vom Seitengrund abheben. Vorher lag --h-deep im Dunkelmodus
 // bei 1,04:1 zum Grund, die Startseite las sich wie eine einzige Fläche.
-test.describe('Tiefsee-Bänder heben sich vom Seitengrund ab', () => {
+test.describe('Tiefsee-Band hebt sich vom Seitengrund ab', () => {
   const lum = (c: string) => {
     const [r, g, b] = c.match(/\d+(\.\d+)?/g)!.slice(0, 3).map(Number).map(v => {
       const s = v / 255;
@@ -200,11 +200,11 @@ test.describe('Tiefsee-Bänder heben sich vom Seitengrund ab', () => {
     return 0.2126 * r + 0.7152 * g + 0.0722 * b;
   };
   for (const scheme of ['light', 'dark'] as const) {
-    test(`${scheme}: Gründer und Abschluss vs. Grund`, async ({ page }) => {
+    test(`${scheme}: Abschluss vs. Grund`, async ({ page }) => {
       await page.emulateMedia({ colorScheme: scheme });
       await page.goto('/');
       const body = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
-      for (const sel of ['.hf.h-deep', '.hx.h-deep']) {
+      for (const sel of ['.hx.h-deep']) {
         const bg = await page.locator(sel).evaluate(el => getComputedStyle(el).backgroundColor);
         const [hi, lo] = [lum(bg), lum(body)].sort((a, b) => b - a);
         expect((hi + 0.05) / (lo + 0.05), `${sel} ${bg} vs ${body}`).toBeGreaterThanOrEqual(1.2);
