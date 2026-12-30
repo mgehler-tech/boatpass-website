@@ -798,7 +798,7 @@ test.describe('Hero horizon stage', () => {
 });
 
 test.describe('Journey stage', () => {
-  test('sticky phone stands free without box, named by the same number as its stage', async ({ page }) => {
+  test('phone stands free without box, named by the same number as its stage', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto('/');
     // Ohne Namen am Gerät war unklar, welcher Screen gerade gezeigt wird.

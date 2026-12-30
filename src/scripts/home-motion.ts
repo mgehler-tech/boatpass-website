@@ -3,16 +3,15 @@
  *
  * GSAP ist das einzige Animationssystem, Lenis die einzige Smooth-Scroll-
  * Engine (Locomotive wurde bewusst nicht genommen: Lenis lässt das native
- * Scrollen – und damit position:sticky im Lernweg – unangetastet und
- * koppelt sich direkt an ScrollTrigger). Three.js gibt es nicht: Die
+ * Scrollen unangetastet und koppelt sich direkt an ScrollTrigger). Three.js gibt es nicht: Die
  * Geschichte tragen echte App-Screens, eine WebGL-Szene wäre hier nur Deko.
  *
  * Der Hero-Auftakt ist reines CSS (HomeHero.astro), damit Text und Handy
  * ab dem ersten Paint stehen und nicht auf dieses Bundle warten.
  *
  * Reduzierte Bewegung / Skript-Sicherung (HomeBoot) → kein Lenis, keine
- * Scrubs, keine Startzustände; der Lernweg schaltet trotzdem zwischen den
- * Etappen um, nur ohne Übergänge.
+ * Scrubs, keine Startzustände; der Lernweg klappt trotzdem die Etappen auf,
+ * nur ohne Übergänge.
  */
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -120,49 +119,29 @@ function initJourney() {
     current = i;
 
     steps.forEach((step, j) => step.classList.toggle('is-active', j === i));
+    grid.querySelectorAll<HTMLElement>('[data-journey-toggle]').forEach((b) =>
+      b.setAttribute('aria-expanded', String(Number(b.dataset.journeyToggle) === i)));
 
     preload((id) => id.startsWith(`${i}-`));
     show(i, selected[i]);
   };
 
-  // Etappe auf der Leselinie. Ein Chip darf eine andere zeigen; nach einem Stück
-  // Scrollen gilt wieder die Leselinie, sonst passten Text und Handy nicht zusammen.
-  let reading = 0;
-  let heldAt = 0;
-  const release = () => {
-    if (Math.abs(window.scrollY - heldAt) < 120) return;
-    window.removeEventListener('scroll', release);
-    activate(reading);
-  };
+  // Titel als Schalter. Auf dem Raster gelauscht: Das Skript in HomeJourney legt
+  // die Schalter beim Wechsel über 1024 px neu an.
+  grid.addEventListener('click', (e) => {
+    const b = (e.target as Element).closest<HTMLElement>('[data-journey-toggle]');
+    if (b) activate(Number(b.dataset.journeyToggle));
+  });
 
   chips.forEach((chip) => {
     const [i, k] = (chip.dataset.journeyChip ?? '').split('-').map(Number);
     chip.addEventListener('click', () => {
-      // Am Desktop zeigt die Bühne die Etappe des gedrückten Chips.
-      if (desktop.matches) {
-        activate(i);
-        heldAt = window.scrollY;
-        window.addEventListener('scroll', release, { passive: true });
-      } else steps[i].dataset.picked = '';
+      if (!desktop.matches) steps[i].dataset.picked = '';
       show(i, k);
       if (!desktop.matches) chip.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     });
   });
 
-  // Aktiv ist die Etappe auf der Leselinie im oberen Drittel: In der Mitte
-  // schaltete das Handy um, während oben noch die ganze vorige Etappe stand.
-  const io = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((e) => {
-        if (!e.isIntersecting) return;
-        reading = steps.indexOf(e.target as HTMLElement);
-        window.removeEventListener('scroll', release);
-        activate(reading);
-      });
-    },
-    { rootMargin: '-37% 0px -63% 0px' },
-  );
-  steps.forEach((s) => io.observe(s));
   activate(0);
   if (!desktop.matches) selected.forEach((k, i) => show(i, k));
 }

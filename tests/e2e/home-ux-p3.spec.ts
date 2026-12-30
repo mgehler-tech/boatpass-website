@@ -79,7 +79,7 @@ test.describe('Lernweg ohne harte Linien', () => {
     await page.locator('[data-journey-chip="0-1"]').click();
     await expect(plan).toBeVisible();
     await expect(page.locator('.hj-inline:visible')).toHaveCount(4);
-    await expect(page.locator('[data-journey-step="3"] .hj-try a')).toHaveCount(2);
+    await expect(page.locator('.hj-papers a:visible')).toHaveCount(2);
     const steps = page.locator('[data-journey-step]');
     const tops = await steps.evaluateAll(els => els.map(e => Math.round(e.getBoundingClientRect().top)));
     expect(new Set(tops).size).toBe(1); // nebeneinander, nicht untereinander

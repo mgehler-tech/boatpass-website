@@ -4,27 +4,25 @@
 // Nummer vor dem Titel. Bewusst ohne Fortschrittslinie und Trennlinien:
 // Harte Linien wirken technisch (PRODUCT.md, Anti-References).
 //
-// Eine Regel für den Stand am Desktop: Blau gefüllt ist nur, was das Handy
-// gerade zeigt, also genau eine Nummer und genau ein Chip. Die übrigen Etappen
-// treten zurück. Über dem Handy steht dieselbe Nummer mit dem Namen des Screens,
-// weil es weit neben dem Text steht. Der Screen wechselt nur durch Scrollen
-// zur nächsten Etappe oder durch einen Chip, nie von allein.
-//
-// Desktop (≥1024px): links die Etappen, rechts ein mitlaufendes Handy auf einer
-// ruhigen Fläche (CSS sticky), dessen Screen zur jeweils aktiven Etappe wechselt.
+// Desktop (≥1024px): links die vier Titel als Liste, rechts ein Handy. Immer ist
+// genau eine Etappe aufgeklappt, und das Handy zeigt genau sie; darüber steht
+// dieselbe Nummer mit dem Namen des Screens. Vorher standen alle Etappen
+// ausgeklappt neben einem mitlaufenden Handy: Sobald zwei im Bild waren, blieb
+// unklar, zu welcher es gehört. Deshalb schaltet hier auch nichts beim Scrollen
+// um, nur ein Klick auf einen Titel oder einen Chip.
 // Jede Etappe hat zwei bis drei Screens; ihre Chips sind Schalter (aria-pressed)
-// dafür. Etappe 2 enthält das Quiz. Etappen sind so hoch wie ihr Inhalt; unter
-// der letzten stehen am Desktop beide Store-Badges.
-// Darunter: die vier Etappen als Wischreihe, je Karte ein großes Handy mit dem
-// Screen, der die Etappe am besten zeigt (data-mobile). So sind die Screens
-// lesbar, und der Abschnitt bleibt kurz. Das Quiz der zweiten Etappe steht dort
-// zugeklappt unter der Reihe, weil das Hero-Quiz nur einen Bildschirm vorher kommt.
-// Die Aktivierung läuft über home-motion.ts (IntersectionObserver) und
-// funktioniert auch bei reduzierter Bewegung – dann ohne Übergänge.
+// dafür. Unter der Liste stehen beide Store-Badges.
+// Darunter (<1024px): die vier Etappen als Wischreihe, je Karte ein großes Handy
+// mit dem Screen, der die Etappe am besten zeigt (data-mobile-screen).
+// Das Quiz und die Fragebögen haben eine eigene Zeile unter den Etappen; unter
+// 1024px ist das Quiz zugeklappt, weil das Hero-Quiz nur einen Bildschirm vorher kommt.
+// Titel als Schalter und aufgeklappte Etappe: home-motion.ts und das Skript unten.
+// Ohne JavaScript stehen alle Etappen offen da.
 import { Image } from 'astro:assets';
 import SectionHead from './SectionHead.astro';
 import QuizDemo from './QuizDemo.astro';
 import JourneyLive from './JourneyLive.astro';
+import Icon from '../Icon.astro';
 import StoreBadges from '../StoreBadges.astro';
 import { useTranslations } from '../../i18n/index';
 interface Props {
@@ -98,8 +96,12 @@ const steps = t.steps.items.map((item, i) => ({
 const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
 const dotLabel = (n: number, title: string) => (de ? `Etappe ${n}: ${title}` : `Stage ${n}: ${title}`);
 const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
-// Fragebögen der Website: am Desktop in der letzten Etappe, darunter unter der Reihe.
-const tryLabel = de ? 'Gleich hier ausprobieren: ' : 'Try it right here: ';
+// Eigene Zeile unter den Etappen: Quiz und Fragebögen der Website.
+const tryTitle = de ? 'Teste dich gleich hier' : 'Test yourself right here';
+const tryText = de
+  ? 'Zehn echte Fragen aus der App, jede mit Erklärung und Merkhilfe.'
+  : 'Ten real questions from the app, each with an explanation and a mnemonic.';
+const papersLabel = de ? 'Oder ein ganzer Bogen:' : 'Or a full exam paper:';
 const papers = de
   ? [{ href: '/sbf-binnen-pruefungsfragen/fragebogen/', label: 'Fragebogen Binnen' }, { href: '/sbf-see-pruefungsfragen/fragebogen/', label: 'Fragebogen See' }]
   : [{ href: '/en/sbf-inland-exam-questions/practice-test/', label: 'Inland exam paper' }, { href: '/en/sbf-coastal-exam-questions/practice-test/', label: 'Coastal exam paper' }];
@@ -119,12 +121,15 @@ const papers = de
       <div class="hj-track">
         <ol class="hj-steps" data-row-label={de ? 'Etappen, seitlich scrollen' : 'Stages, scroll sideways'}>
           {steps.map((step, i) => (
-            <li class:list={['hj-step', { 'hj-step--quiz': i === 1, 'is-active': i === 0 }]} data-journey-step={i} data-mobile-screen={MOBILE_SCREEN[i]} data-journey-title={step.title}>
+            <li class:list={['hj-step', { 'is-active': i === 0 }]} data-journey-step={i} data-mobile-screen={MOBILE_SCREEN[i]} data-journey-title={step.title}>
               <div class="hj-body">
                 <div class="hj-head">
                   <span class="hj-marker h-num" aria-hidden="true">{step.num}</span>
-                  <h3 class="hj-title">{step.title}</h3>
+                  <!-- Am Desktop macht das Skript unten aus dem Text einen Schalter. -->
+                  <h3 class="hj-title" data-journey-head>{step.title}</h3>
+                  <Icon name="chevronRight" size={20} strokeWidth={2} class="hj-chev" />
                 </div>
+                <div class="hj-panel" id={`hj-panel-${i}`}><div class="hj-panel-in">
                 <p class="hj-desc">{step.desc}</p>
                 <!-- Unter 1024px Handy und Chips der Etappe, am Desktop nur die Chips. -->
                 <div class="hj-media">
@@ -162,14 +167,7 @@ const papers = de
                     </div>
                   </figure>
                 </div>
-                {i === steps.length - 1 && (
-                  <p class="hj-try">
-                    {tryLabel}
-                    {papers.map((p) => <a class="h-link" href={p.href}>{p.label}</a>)}
-                  </p>
-                )}
-                {i === steps.length - 1 && <StoreBadges lang={lang} height={48} position="journey" class="hj-get" />}
-                {i === 1 && <div data-quiz-home><QuizDemo lang={lang} /></div>}
+                </div></div>
               </div>
             </li>
           ))}
@@ -177,37 +175,33 @@ const papers = de
         <div class="hj-dots h-js-only" role="group" aria-label={de ? 'Etappe wählen' : 'Choose a stage'}>
           {steps.map((step, i) => <button type="button" data-hj-dot={i} aria-current={i === 0 ? 'true' : undefined} aria-label={dotLabel(i + 1, step.title)}></button>)}
         </div>
-        <div class="hj-quizslot h-js-only" data-quiz-slot>
-          <button type="button" class="h-btn2 hj-quizopen" data-quiz-open aria-expanded="false" aria-controls="quiz">{quizOpen}</button>
-        </div>
-        <!-- Unter 1024 px stehen die Fragebögen unter der Reihe: In der letzten Karte
-             zogen sie alle vier Karten in die Länge. -->
-        <p class="hj-papers">
-          {papers.map((p) => <a class="h-link" href={p.href}>{p.label}</a>)}
-        </p>
-        <!-- Sofort nach dem Markup: Unter 1024 px wohnt das Quiz unter der Reihe. -->
+        <StoreBadges lang={lang} height={48} position="journey" class="hj-get" />
+        <!-- Sofort nach dem Markup, damit am Desktop nichts nachträglich zuklappt.
+             Schalter nur dort: In der Wischreihe steht jede Karte offen. -->
         <script is:inline>
           (function () {
-            var home = document.querySelector('[data-quiz-home]');
-            var slot = document.querySelector('[data-quiz-slot]');
-            var open = slot && slot.querySelector('[data-quiz-open]');
-            var quiz = document.getElementById('quiz');
-            if (!home || !slot || !open || !quiz) return;
+            var grid = document.querySelector('[data-journey]');
+            var heads = Array.prototype.slice.call(grid.querySelectorAll('[data-journey-head]'));
             var mq = window.matchMedia('(min-width: 1024px)');
-            function place() { (mq.matches ? home : slot).appendChild(quiz); }
-            function show() { slot.classList.add('is-open'); open.setAttribute('aria-expanded', 'true'); }
-            place();
-            mq.addEventListener('change', place);
-            open.addEventListener('click', function () {
-              show();
-              var first = quiz.querySelector('.hq-question');
-              if (first) first.focus({ preventScroll: true });
-            });
-            // Der Link „Mehr Fragen" im Hero und #quiz in der Adresse öffnen es auch.
-            document.addEventListener('click', function (e) {
-              if (e.target.closest && e.target.closest('a[href="#quiz"]')) show();
-            }, true);
-            if (location.hash === '#quiz') show();
+            function build() {
+              grid.classList.toggle('is-list', mq.matches);
+              heads.forEach(function (h, i) {
+                var text = h.textContent.trim();
+                h.textContent = text;
+                if (!mq.matches) return;
+                var b = document.createElement('button');
+                b.type = 'button';
+                b.className = 'hj-toggle';
+                b.dataset.journeyToggle = i;
+                b.setAttribute('aria-controls', 'hj-panel-' + i);
+                b.setAttribute('aria-expanded', String(h.closest('.hj-step').classList.contains('is-active')));
+                b.textContent = text;
+                h.textContent = '';
+                h.appendChild(b);
+              });
+            }
+            build();
+            mq.addEventListener('change', build);
           })();
         </script>
       </div>
@@ -248,6 +242,38 @@ const papers = de
           </div>
         </div>
       </div>
+    </div>
+
+    <div class="hj-try">
+      <div class="hj-try-intro h-js-only">
+        <h3 class="hj-try-title">{tryTitle}</h3>
+        <p class="hj-try-text">{tryText}</p>
+      </div>
+      <div class="hj-quizslot h-js-only" data-quiz-slot>
+        <button type="button" class="h-btn2 hj-quizopen" data-quiz-open aria-expanded="false" aria-controls="quiz">{quizOpen}</button>
+        <QuizDemo lang={lang} />
+      </div>
+      <p class="hj-papers">
+        <span class="hj-papers-label">{papersLabel}</span>
+        {papers.map((p) => <a class="h-link" href={p.href}>{p.label}</a>)}
+      </p>
+      <script is:inline>
+        (function () {
+          var slot = document.querySelector('[data-quiz-slot]');
+          var open = slot.querySelector('[data-quiz-open]');
+          function show() { slot.classList.add('is-open'); open.setAttribute('aria-expanded', 'true'); }
+          open.addEventListener('click', function () {
+            show();
+            var first = slot.querySelector('.hq-question');
+            if (first) first.focus({ preventScroll: true });
+          });
+          // Der Link „Mehr Fragen" im Hero und #quiz in der Adresse öffnen es auch.
+          document.addEventListener('click', function (e) {
+            if (e.target.closest && e.target.closest('a[href="#quiz"]')) show();
+          }, true);
+          if (location.hash === '#quiz') show();
+        })();
+      </script>
     </div>
   </div>
 </section>
@@ -334,10 +360,8 @@ const papers = de
   .hj-shot { margin: 0; }
   .hj-inline { opacity: 0; transition: opacity 0.4s ease; }
   .hj-inline.is-active { opacity: 1; }
-  .h-js .hj-dots, .h-js .hj-quizslot { display: none; }
-  /* Fragebogen der Website: am Desktop füllt die Zeile die Luft unter der
-     letzten Etappe, unter 1024 px steht sie in der letzten Karte. */
-
+  .h-js .hj-dots, .h-js .hj-quizopen { display: none; }
+  .hj-chev { display: none; }
   /* Unter 1024px: Wischreihe mit einem großen Handy je Etappe. */
   @media (max-width: 1023.98px) {
     .hj-steps {
@@ -362,6 +386,7 @@ const papers = de
     }
     .hj-step + .hj-step { margin-top: 0; }
     .hj-body { display: flex; flex-direction: column; }
+    .hj-panel, .hj-panel-in { display: contents; }
     .hj-media { order: -1; margin-bottom: 24px; }
     /* Chips als eine wischbare Zeile unter dem Handy (Audit 2, R5). */
     .hj-media { display: flex; flex-direction: column-reverse; gap: 16px; }
@@ -376,7 +401,7 @@ const papers = de
     .hj-shot .hj-inline { display: none; opacity: 1; }
     .hj-step:not([data-picked]) .hj-inline.is-mobile,
     .hj-step[data-picked] .hj-inline.is-active { display: block; }
-    .hj-try, .hj-get.store-badges { display: none; }
+    .hj-get.store-badges, .h-js .hj-try-intro, .hj-papers-label { display: none; }
     .hj-papers { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 24px; margin: 8px 0 0; }
     .hj-papers .h-link { display: inline-flex; align-items: center; min-height: 44px; }
     .hj .hj-title { font-size: var(--h-t6); line-height: 1.1; }
@@ -387,11 +412,11 @@ const papers = de
     .hj-dots button::before { content: ''; width: 8px; height: 8px; border-radius: var(--h-r-pill); background: var(--h-line-2); transition: width 0.25s var(--h-ease), background-color 0.25s ease; }
     .hj-dots button[aria-current]::before { width: 22px; background: var(--h-blue); }
     .hj-dots button:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -4px; border-radius: var(--h-r-sm); }
-    .h-js .hj-quizslot { display: block; margin-top: 16px; text-align: center; }
-    .hj-quizopen { font-family: inherit; cursor: pointer; }
-    .hj-quizslot.is-open .hj-quizopen { display: none; }
+    .hj-quizslot { margin-top: 16px; text-align: center; }
+    .h-js .hj-quizopen { display: inline-flex; font-family: inherit; cursor: pointer; }
+    .h-js .hj-quizslot.is-open .hj-quizopen { display: none; }
     .hj-quizslot:not(.is-open) .hq { display: none !important; }
-    .hj-quizslot .hq { text-align: left; margin-top: 8px; }
+    .hj-quizslot .hq { text-align: left; margin: 8px auto 0; }
   }
   @media (min-width: 640px) and (max-width: 1023.98px) {
     .hj-steps { gap: 20px; }
@@ -407,38 +432,55 @@ const papers = de
       grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
       gap: clamp(40px, 5vw, 80px);
     }
-    /* Etappen auf Inhaltshöhe, ohne Mindestmaß: Sonst klaffen am Desktop
-       Lücken neben dem Handy. Abschnitt < 2100 px bei 1440×900. */
-    .hj-step {
-      padding: 20px 0 clamp(44px, 6.5vh, 64px);
-    }
-    .hj-step + .hj-step { margin-top: 0; }
-    /* Nur die Etappe auf dem Handy steht in voller Tinte (ohne Skript alle). */
-    .hj-title { transition: color 0.35s ease; }
-    .h-js .hj-step:not(.is-active) .hj-title { color: var(--h-muted); }
-    .hj-shot, .hj-papers { display: none; }
-    .hj-get { margin-top: 24px; }
-    .hj-try { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; margin: 24px 0 0; font-size: var(--h-t4); color: var(--h-muted); }
+    /* Liste beginnt auf Höhe der Geräteoberkante (52 px Rand mit dem Schild). */
+    .hj-track { padding-top: 52px; }
+    .hj-step { border-radius: var(--h-r-lg); transition: background-color 0.35s ease, box-shadow 0.35s ease; }
+    .hj-step + .hj-step { margin-top: 4px; }
+    .hj-title { flex: 1; font-size: clamp(var(--h-t7), 2.5vw, 2.25rem); transition: color 0.25s ease; }
+    .hj-head { position: relative; padding: 20px 24px; border-radius: var(--h-r-lg); }
+    .hj-panel-in { padding: 0 24px 24px 68px; }
+    .hj-desc { margin-top: 0; }
+    .hj-shot { display: none; }
+    .hj-get { margin: 24px 0 0 24px; }
 
-    /* Die Bühne klebt nur so hoch, wie das Gerät samt Luft ist (nicht fenster-
-       hoch), und reicht unten in den Abschnittsabstand hinein. Sonst schiebt
-       das Rasterende das Handy schon weg, bevor die kurze letzte Etappe aktiv
-       ist. --hj-box: Gerät = 2,092 × Breite (siehe .h-phone) plus 2 × 52 px
-       Luft, oben steht darin der Name des Screens; --hj-inset stellt es unter der Leiste mittig ins Fenster. */
-    .hj-stage {
-      --hj-pw: min(320px, calc((100svh - 64px) * 0.36));
-      --hj-box: calc(var(--hj-pw) * 2.092 + 104px);
-      --hj-inset: max(0px, calc((100svh - 64px - var(--hj-box)) / 2));
-      display: block;
-      position: relative;
-      padding-top: var(--hj-inset);
-      /* 24 px mehr als der Abschnittsabstand: nur leerer Rand unter dem Gerät. */
-      margin-bottom: calc(-1 * var(--h-section-pad) - 24px);
+    /* Aufgeklappt ist nur die Etappe, die das Handy zeigt: eine weiche Fläche,
+       volle Tinte, blaue Nummer. Die übrigen sind eine Zeile. */
+    .is-list .hj-step.is-active { background: var(--h-card); box-shadow: 0 1px 2px rgba(11, 21, 48, 0.04), 0 16px 40px -24px rgba(11, 21, 48, 0.28); }
+    .is-list .hj-step:not(.is-active) .hj-title { color: var(--h-muted); }
+    .is-list .hj-step:not(.is-active) .hj-head:hover { background: var(--h-paper-2); }
+    .is-list .hj-step:not(.is-active) .hj-head:hover .hj-title { color: var(--h-ink); }
+    .is-list .hj-panel { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows 0.45s var(--h-ease), visibility 0.45s; }
+    .is-list .hj-step.is-active .hj-panel { grid-template-rows: 1fr; visibility: visible; }
+    /* Der Innenabstand liegt innen, sonst bliebe zugeklappt ein Rest stehen. */
+    .is-list .hj-panel-in { min-height: 0; overflow: hidden; padding-block: 0; }
+    .is-list .hj-panel-in::after { content: ''; display: block; height: 24px; }
+    .is-list .hj-chips { padding: 3px; margin: -3px; }
+    .hj-toggle { padding: 0; border: 0; background: none; font: inherit; font-stretch: inherit; letter-spacing: inherit; word-spacing: inherit; color: inherit; text-align: left; cursor: pointer; }
+    /* Die ganze Zeile ist die Schaltfläche. */
+    .hj-toggle::after { content: ''; position: absolute; inset: 0; border-radius: var(--h-r-lg); }
+    .hj-toggle:focus-visible { outline: none; }
+    .hj-toggle:focus-visible::after { outline: 3px solid var(--h-blue); outline-offset: -3px; }
+    .hj-toggle[aria-expanded='true'] { cursor: default; }
+    .is-list .hj-chev { display: block; flex: none; transform: rotate(90deg); color: var(--h-muted); transition: opacity 0.25s ease; }
+    .is-list .hj-step.is-active .hj-chev { opacity: 0; }
+
+    /* Gerät = 2,092 × Breite (siehe .h-phone) plus 2 × 52 px Rand: passt samt
+       Schild immer ganz unter die Leiste. */
+    .hj-stage { --hj-pw: min(300px, calc((100svh - 64px) * 0.36)); display: block; }
+
+    /* Quiz: links worum es geht, rechts die Karte. */
+    .hj-try {
+      display: grid;
+      grid-template: auto 1fr / minmax(0, 5fr) minmax(0, 7fr);
+      gap: 20px clamp(40px, 5vw, 80px);
+      margin-top: clamp(56px, 6vw, 88px);
     }
-    .hj-stage-sticky {
-      position: sticky;
-      top: calc(64px + var(--hj-inset));
-    }
+    .hj-try-title { margin: 0; font-family: var(--h-display); font-stretch: 84%; font-weight: 700; font-size: clamp(var(--h-t7), 2.5vw, 2.25rem); line-height: 1.1; letter-spacing: -0.015em; word-spacing: var(--h-ws); color: var(--h-ink); }
+    .hj-try-text { margin: 14px 0 0; max-width: 34ch; font-size: var(--h-t5); line-height: 1.6; color: var(--h-muted); }
+    .hj-quizslot { grid-area: 1 / 2 / 3 / 3; }
+    .hj-quizslot .hq { margin-top: 0; max-width: none; }
+    .hj-papers { display: flex; flex-wrap: wrap; align-content: start; gap: 6px 20px; margin: 0; font-size: var(--h-t4); color: var(--h-muted); }
+    .hj-papers-label { flex-basis: 100%; }
     .hj-backdrop {
       position: relative;
       display: grid;
@@ -525,6 +567,6 @@ const papers = de
 
   @media (prefers-reduced-motion: reduce) {
     .hj-live { display: none !important; }
-    .hj-screen, .hj-marker, .hj-title, .hj-inline, .hj-chip, .hj-dots button::before { transition: none !important; }
+    .hj-screen, .hj-marker, .hj-title, .hj-inline, .hj-chip, .hj-step, .hj-panel, .hj-chev, .hj-dots button::before { transition: none !important; }
   }
 </style>
