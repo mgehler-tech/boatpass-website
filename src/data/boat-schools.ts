@@ -11,6 +11,8 @@ export interface BoatSchoolCity {
   name: string;
   /** Englischer Name, wo er abweicht (Munich). Adressen bleiben deutsch. */
   nameEn?: string;
+  /** Kurzform für den <title>, wo der volle Name über 60 Zeichen führt (Frankfurt). */
+  nameShort?: string;
   state: string;
   /** Englischer Name des Bundeslands, wo er abweicht (Bavaria). */
   stateEn?: string;
@@ -42,8 +44,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'Berlin is one of Europe\'s most water-rich cities. Over 180 kilometres of waterways, dozens of lakes and a dense canal network make the capital an excellent area for motorboat and sailing enthusiasts. The inland boat licence is required here for engines above 15 HP and, on many Berlin waters, also for sailing boats with more than 6 m² of sail area.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Berlin im Vergleich: SBF-Binnen-Kurse für Spree, Havel und Wannsee, Prüfungstermine bei DMYV & DSV. Jetzt Fahrschule finden.',
-      en: 'Boat schools in Berlin compared: inland boating licence courses for the Spree, Havel and Wannsee, plus exam dates. Find your boat school now.',
+      de: 'Bootsführerschein in Berlin machen: Bootsfahrschulen für den SBF Binnen auf Spree, Havel und Wannsee, Prüfungsorte und Gebühren. Jetzt vergleichen.',
+      en: 'Get your boating licence in Berlin: boat schools for the SBF Inland on the Spree, Havel and Wannsee, plus exam locations and fees. Compare schools now.',
     },
     examInfo: {
       de: 'Prüfungen finden regelmäßig beim DMYV und DSV in Berlin statt, unter anderem in Köpenick und Spandau.',
@@ -90,8 +92,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'Hamburg connects inland waterways and seafaring like few other cities. Hundreds of boats sail on the Alster, and the Elbe provides direct access to the North Sea. In Hamburg\'s numerous boat schools, you can take both the inland and coastal boat licence.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Hamburg: SBF Binnen & SBF See für Elbe, Hafen und Nordsee-Zugang. Prüfungstermine, Kosten und Kurse im Überblick – jetzt vergleichen.',
-      en: 'Boat schools in Hamburg: inland and coastal licence courses for the Elbe, harbour and North Sea access. Exam dates and costs – compare schools now.',
+      de: 'Bootsführerschein in Hamburg machen: Bootsfahrschulen für SBF Binnen und SBF See, Regeln für Elbe und Alster, Prüfungsorte und Gebühren. Jetzt vergleichen.',
+      en: 'Get your boating licence in Hamburg: boat schools for SBF Inland and SBF Coastal, rules for the Elbe, exam locations and fees. Compare schools now.',
     },
     examInfo: {
       de: 'Der DMYV und DSV bieten regelmäßig Prüfungen in Hamburg an, unter anderem am Jungfernstieg und in Hamburg-Harburg.',
@@ -135,8 +137,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'Munich and Upper Bavaria offer some of Germany\'s most beautiful inland waterways with Ammersee, Starnberger See, Chiemsee and Tegernsee. The Isar itself is not navigable. The lakes are popular sailing areas; motorboats with combustion engines require a permit there.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in München: SBF-Kurse rund um Ammersee, Starnberger See und Chiemsee. Prüfungstermine und Kosten im Vergleich – jetzt Schule finden.',
-      en: 'Boat schools in Munich: boat licence courses around Ammersee, Starnberger See and Chiemsee. Exam dates and costs – find a school now.',
+      de: 'Bootsführerschein in München machen: Bootsfahrschulen für den SBF Binnen, Regeln für Chiemsee und Starnberger See, Kosten und Prüfung. Jetzt vergleichen.',
+      en: 'Get your boating licence in Munich: boat schools for the SBF Inland, the rules on Chiemsee and Starnberger See, costs and exams. Compare schools now.',
     },
     examInfo: {
       de: 'Prüfungen finden regelmäßig in München und Umgebung statt, oft direkt an den Seen (z. B. Ammersee, Starnberger See).',
@@ -175,8 +177,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'The Rhine is one of Europe\'s busiest waterways – and Cologne sits right in the middle. Boat schools in Cologne train on the Rhine. The inland boat licence is required here above 15 HP.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Köln: SBF-Binnen-Kurse für den Rhein und seine Häfen. Prüfungstermine und Kosten bei DMYV & DSV im Überblick – jetzt Fahrschule finden.',
-      en: 'Boat schools in Cologne: inland licence courses for the Rhine and its harbours. Exam dates, costs and contacts – find your school now.',
+      de: 'Bootsführerschein in Köln machen: Bootsfahrschulen für den SBF Binnen auf dem Rhein, dazu Prüfung, amtliche Gebühren und Kontakte. Jetzt vergleichen.',
+      en: 'Get your boating licence in Cologne: boat schools for the SBF Inland on the Rhine, plus exams, official fees and contact details. Compare schools now.',
     },
     examInfo: {
       de: 'DMYV- und DSV-Prüfungen finden regelmäßig in Köln und Umgebung statt.',
@@ -213,8 +215,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'Düsseldorf, home of boot – the world\'s largest water sports fair – is a centre of the boating scene. The area for motorboats is the Rhine, a busy federal waterway. Numerous schools prepare students for the inland boat licence here.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Düsseldorf: SBF-Binnen-Kurse für den Rhein und seine Häfen. Prüfungstermine, Kosten und Anbieter im Vergleich – jetzt Schule finden.',
-      en: 'Boat schools in Düsseldorf: inland licence courses for the Rhine and its harbours. Exam dates and costs compared – find a school now.',
+      de: 'Bootsführerschein in Düsseldorf machen: Bootsfahrschulen für den SBF Binnen am Rhein, dazu Prüfung, amtliche Gebühren und Kontakte. Jetzt vergleichen.',
+      en: 'Get your boating licence in Düsseldorf: boat schools for the SBF Inland by the Rhine, with exams, official fees and contacts. Compare schools now.',
     },
     examInfo: {
       de: 'Prüfungen werden regelmäßig in Düsseldorf angeboten, oft in Verbindung mit Fahrschulen am Rhein.',
@@ -237,6 +239,7 @@ export const cities: BoatSchoolCity[] = [
   {
     slug: 'frankfurt',
     name: 'Frankfurt am Main',
+    nameShort: 'Frankfurt',
     state: 'Hessen',
     stateEn: 'Hesse',
     variant: 'inland',
@@ -249,8 +252,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'Frankfurt sits directly on the Main, one of Germany\'s most important inland waterways. Via the Main-Danube Canal, Frankfurt is connected to a Europe-wide waterway network. The inland boat licence is required here above 15 HP.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Frankfurt am Main: SBF-Binnen-Kurse für den Main und den Main-Donau-Kanal. Prüfungstermine und Kosten – jetzt Fahrschule finden.',
-      en: 'Boat schools in Frankfurt am Main: inland licence courses for the Main and the Main-Danube Canal. Exam dates and costs – find a school now.',
+      de: 'Bootsführerschein in Frankfurt am Main machen: Bootsfahrschulen für den SBF Binnen auf dem Main, Prüfung und amtliche Gebühren. Jetzt vergleichen.',
+      en: 'Get your boating licence in Frankfurt am Main: boat schools for the SBF Inland on the Main, plus exams and official fees. Compare schools now.',
     },
     examInfo: {
       de: 'Prüfungen finden regelmäßig in Frankfurt und Umgebung statt.',
@@ -284,8 +287,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'Stuttgart sits on the Neckar and is a starting point for trips to Lake Constance – one of Germany\'s most popular inland waterways. Boat schools in Stuttgart offer inland licence courses, often with practical training at Lake Constance.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Stuttgart: SBF-Binnen-Kurse für den Neckar und Infos zum Bodenseeschifferpatent. Prüfungstermine und Kosten – jetzt Schule finden.',
-      en: 'Boat schools in Stuttgart: inland licence courses for the Neckar plus the rules on Lake Constance. Exam dates and costs – find a school now.',
+      de: 'Bootsführerschein in Stuttgart machen: Bootsfahrschulen für den SBF Binnen am Neckar, Regeln für den Bodensee, Prüfung und Gebühren. Jetzt vergleichen.',
+      en: 'Get your boating licence in Stuttgart: boat schools for the SBF Inland on the Neckar, the rules on Lake Constance, exams and fees. Compare schools now.',
     },
     examInfo: {
       de: 'Prüfungen werden in Stuttgart und am Bodensee angeboten.',
@@ -317,8 +320,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'Kiel is Germany\'s sailing capital – Kiel Week is the world\'s largest sailing event. The Kiel Fjord and the Kiel Canal offer ideal conditions for the coastal boat licence. Numerous schools train students for coastal waters here.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Kiel: SBF-See-Kurse für Kieler Förde, Ostsee und den Nord-Ostsee-Kanal. Prüfungstermine bei DSV & DMYV – jetzt Fahrschule finden.',
-      en: 'Boat schools in Kiel: coastal licence courses for the Kiel Fjord, Baltic Sea and Kiel Canal. Exam dates and costs compared – find a school now.',
+      de: 'Bootsführerschein in Kiel machen: Bootsfahrschulen für den SBF See auf Kieler Förde und Ostsee, dazu Prüfung und amtliche Gebühren. Jetzt vergleichen.',
+      en: 'Get your boating licence in Kiel: boat schools for the SBF Coastal on the Kiel Fjord and Baltic Sea, plus exams and official fees. Compare schools now.',
     },
     examInfo: {
       de: 'Der DMYV bietet regelmäßig Prüfungen in Kiel an, sowohl für SBF See als auch für Funkzeugnisse.',
@@ -351,8 +354,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'Rostock with its seaside resort Warnemünde is the gateway to the Baltic Sea in Mecklenburg-Vorpommern. The city offers ideal conditions for the coastal boat licence: the Lower Warnow up to the Rostock–Stralsund railway bridge is also a coastal waterway. There is no navigable connection to the Mecklenburg Lake District.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Rostock: SBF-See-Kurse für Ostsee, Warnow und Warnemünde. Prüfungstermine und Kosten im Vergleich – jetzt Fahrschule finden.',
-      en: 'Boat schools in Rostock: coastal licence courses for the Baltic Sea, Warnow river and Warnemünde. Exam dates, costs and contacts – find a school now.',
+      de: 'Bootsführerschein in Rostock machen: Bootsfahrschulen für den SBF See auf Ostsee und Warnow, dazu Prüfungsorte und amtliche Gebühren. Jetzt vergleichen.',
+      en: 'Get your boating licence in Rostock: boat schools for the SBF Coastal on the Baltic Sea and Warnow, exam locations and official fees. Compare schools now.',
     },
     examInfo: {
       de: 'Prüfungen finden regelmäßig in Rostock und Warnemünde statt.',
@@ -388,8 +391,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'Bremen sits on the Weser and is directly connected to the North Sea via Bremerhaven. The Hanseatic city offers training for both inland and coastal boat licences – ideal for those who want to navigate both inland waters and the sea.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Bremen: SBF Binnen & SBF See für Weser, Lesum und Nordsee-Zugang über Bremerhaven. Prüfungstermine – jetzt Schule finden.',
-      en: 'Boat schools in Bremen: inland and coastal licence courses for the Weser, Lesum and North Sea access via Bremerhaven. Find a school now.',
+      de: 'Bootsführerschein in Bremen machen: Bootsfahrschulen für SBF Binnen und SBF See, Regeln für Weser und Lesum, Prüfungsorte und Gebühren. Jetzt vergleichen.',
+      en: 'Get your boating licence in Bremen: boat schools for SBF Inland and SBF Coastal, rules for the Weser and Lesum, exam locations and fees. Compare now.',
     },
     examInfo: {
       de: 'Prüfungen werden in Bremen und Bremerhaven angeboten.',
@@ -423,8 +426,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'Hanover sits on the Mittelland Canal – Germany\'s longest artificial waterway. It is the area for the inland boat licence. On the Steinhuder Meer, Lower Saxony\'s largest lake, boats with combustion engines are not allowed; it is a sailing lake.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Hannover: SBF-Binnen-Kurse für den Mittellandkanal und seine Stichkanäle. Prüfungstermine und Kosten – jetzt Schule finden.',
-      en: 'Boat schools in Hanover: inland licence courses for the Mittelland Canal and its branch canals. Exam dates and costs – find a school now.',
+      de: 'Bootsführerschein in Hannover machen: Bootsfahrschulen für den SBF Binnen am Mittellandkanal, dazu Prüfung und amtliche Gebühren. Jetzt vergleichen.',
+      en: 'Get your boating licence in Hanover: boat schools for the SBF Inland on the Mittelland Canal, plus exams and official fees. Compare schools now.',
     },
     examInfo: {
       de: 'Prüfungen finden regelmäßig in Hannover statt.',
@@ -457,8 +460,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'Dresden sits on the Elbe and is a starting point for tours through Saxon Switzerland. On the Elbe the inland boat licence is required above 15 HP. The surrounding reservoirs have their own rules, and combustion engines are often not allowed there.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Dresden: SBF-Binnen-Kurse für die Elbe und die Sächsische Schweiz. Prüfungstermine bei DMYV & DSV im Überblick – jetzt Schule finden.',
-      en: 'Boat schools in Dresden: inland boating licence courses for the Elbe and Saxon Switzerland. Exam dates and costs compared – find a school now.',
+      de: 'Bootsführerschein in Dresden machen: Bootsfahrschulen für den SBF Binnen auf der Elbe, dazu Prüfung, amtliche Gebühren und Kontakte. Jetzt vergleichen.',
+      en: 'Get your boating licence in Dresden: boat schools for the SBF Inland on the Elbe, plus exams, official fees and contact details. Compare schools now.',
     },
     examInfo: {
       de: 'DMYV-Prüfungen finden regelmäßig in Dresden statt.',
@@ -494,8 +497,8 @@ export const cities: BoatSchoolCity[] = [
       en: 'Lübeck sits on the Trave with direct access to the Baltic Sea via Travemünde. The Elbe-Lübeck Canal connects the Hanseatic city to the inland waterway network. For the Trave and the Baltic Sea you need the coastal licence, for the canal the inland licence.',
     },
     metaDescription: {
-      de: 'Bootsfahrschulen in Lübeck: SBF-See-Kurse für Trave, Lübecker Bucht und Ostsee. Prüfungstermine und Kosten im Vergleich – jetzt Fahrschule finden.',
-      en: 'Boat schools in Lübeck: coastal licence courses for the Trave, Lübeck Bay and Baltic Sea. Exam dates and costs compared – find a school now.',
+      de: 'Bootsführerschein in Lübeck machen: Bootsfahrschulen für SBF See und SBF Binnen, Regeln für die Trave, Prüfungsorte und Gebühren. Jetzt Schule finden.',
+      en: 'Get your boating licence in Lübeck: boat schools for SBF Coastal and SBF Inland, rules for the Trave, exam locations and fees. Find a school now.',
     },
     examInfo: {
       de: 'Prüfungen werden in Lübeck und Travemünde angeboten.',
