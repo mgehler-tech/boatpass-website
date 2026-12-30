@@ -12,27 +12,22 @@ test.beforeEach(async ({ page }) => {
 });
 
 test.describe('Lernweg kompakt', () => {
-  // Am Desktop eine Aufklappliste: immer genau eine Etappe offen, das Handy zeigt
-  // genau sie. Vorher standen zwei Etappen ausgeklappt neben einem Handy.
-  for (const vp of [{ w: 1440, h: 900 }, { w: 1280, h: 620 }, { w: 1024, h: 768 }]) {
-    test(`Liste und Handy passen zusammen in ein Fenster, nichts springt (${vp.w}x${vp.h})`, async ({ page }) => {
-      await page.setViewportSize({ width: vp.w, height: vp.h });
+  // Am Desktop vier Spalten: Jede Etappe steht mit Text und eigenem Handy da, alle
+  // vier Handys auf einer Höhe. Ein Handy für mehrere Etappen blieb unklar.
+  for (const [path, w, h] of [['/', 1440, 900], ['/', 1280, 620], ['/en/', 1024, 768]] as const) {
+    test(`vier Etappen nebeneinander, Handys auf einer Linie (${path} ${w}x${h})`, async ({ page }) => {
+      await page.setViewportSize({ width: w, height: h });
       await page.emulateMedia({ reducedMotion: 'reduce' });
-      await page.goto('/');
+      await page.goto(path);
       await expect(page.locator('.hj-kicker')).toHaveCount(0);
       await expect(page.locator('.hj-marker')).toHaveCount(4);
-      const visible = vp.h - 64;
-      expect((await page.locator('.hj-backdrop').boundingBox())!.height).toBeLessThanOrEqual(visible);
-      const heights: number[] = [];
-      for (let i = 0; i < 4; i++) {
-        await page.locator(`[data-journey-toggle="${i}"]`).click();
-        await expect(page.locator('.hj-panel:visible')).toHaveCount(1);
-        const list = (await page.locator('.hj-steps').boundingBox())!.height;
-        expect(list).toBeLessThanOrEqual(visible);
-        heights.push(list);
-      }
-      // Höchstens eine Zeile Chips Unterschied.
-      expect(Math.max(...heights) - Math.min(...heights)).toBeLessThanOrEqual(40);
+      await expect(page.locator('.hj-desc:visible')).toHaveCount(4);
+      await expect(page.locator('.hj-inline:visible')).toHaveCount(4);
+      const boxes = await page.locator('.hj-shot').evaluateAll(els => els.map(e => e.getBoundingClientRect()).map(r => ({ top: r.top, left: r.left, right: r.right })));
+      expect(Math.max(...boxes.map(b => b.top)) - Math.min(...boxes.map(b => b.top))).toBeLessThanOrEqual(1);
+      for (let i = 1; i < 4; i++) expect(boxes[i].left).toBeGreaterThan(boxes[i - 1].right);
+      expect((await page.locator('[data-journey]').boundingBox())!.height).toBeLessThan(1000);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
     });
   }
   test('Kicker auch am Handy weg, Screenshot je Etappe bleibt', async ({ page }) => {
@@ -43,76 +38,32 @@ test.describe('Lernweg kompakt', () => {
   });
 
   // Die Chips sind Schalter: je Etappe zwei bis drei Screens (elf insgesamt).
-  test('Chips schalten den Screen auf der Bühne (Desktop)', async ({ page }) => {
+  test('Chips schalten nur das Handy ihrer Etappe, auch per Tastatur (Desktop)', async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
-    await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/');
     await expect(page.locator('[data-journey-chip]')).toHaveCount(11);
-    await expect(page.locator('[data-journey-screen]')).toHaveCount(11);
-    const step = page.locator('[data-journey-step="3"]');
-    await page.getByRole('button', { name: 'Prüfung bestehen' }).click();
-    await expect(step).toHaveClass(/is-active/);
-    await expect(page.locator('.hj-screen.is-active')).toHaveAttribute('data-journey-screen', '3-0');
-    const chip = page.getByRole('button', { name: 'Ergebnis nach Bereichen' });
-    await chip.click();
-    await expect(chip).toHaveAttribute('aria-pressed', 'true');
-    await expect(page.getByRole('button', { name: 'Amtliche Bögen' })).toHaveAttribute('aria-pressed', 'false');
-    await expect(page.locator('.hj-screen.is-active')).toHaveCount(1);
-    await expect(page.locator('.hj-screen.is-active')).toHaveAttribute('data-journey-screen', '3-2');
-  });
-  // Blau ist nur, was das Handy zeigt: eine Nummer, ein Chip, derselbe Name am Gerät.
-  for (const [path, name0, name2] of [['/', 'Plan für heute', 'Logbuch je Thema'], ['/en/', 'Plan for today', 'Logbook per topic']]) {
-    test(`genau eine Etappe und ein Chip aktiv, das Handy nennt den Screen (${path})`, async ({ page }) => {
-      await page.setViewportSize({ width: 1440, height: 900 });
-      await page.goto(path);
-      const now = page.locator('.hj-now');
-      const pressed = page.locator('[data-journey-chip][aria-pressed="true"]');
-      const only = async (id: string, num: string, name: string) => {
-        await expect(page.locator('.hj-step.is-active')).toHaveAttribute('data-journey-step', id[0]);
-        await expect(pressed).toHaveCount(1);
-        await expect(pressed).toHaveAttribute('data-journey-chip', id);
-        await expect(pressed).toHaveText(name);
-        await expect(now.locator('[data-journey-now-num]')).toHaveText(num);
-        await expect(now.locator('[data-journey-now-name]')).toHaveText(name);
-        await expect(page.locator('.hj-screen.is-active')).toHaveAttribute('data-journey-screen', id);
-      };
-      await only('0-0', '1', name0);
-      // Per Tastatur: Der Titel ist ein Schalter, zugeklappte Chips sind nicht im Weg.
-      await page.locator('[data-journey-toggle="1"]').focus();
-      await page.keyboard.press('Tab');
-      const third = page.locator('[data-journey-toggle="2"]');
-      await expect(third).toBeFocused();
-      await expect(third).toHaveAttribute('aria-expanded', 'false');
-      await page.keyboard.press('Enter');
-      await expect(third).toHaveAttribute('aria-expanded', 'true');
-      await expect(page.locator('[data-journey-toggle][aria-expanded="true"]')).toHaveCount(1);
-      await only('2-0', '3', name2);
-      // Weder Zeit noch Scrollen schalten um.
-      await page.evaluate(() => window.scrollBy({ top: 300, behavior: 'instant' }));
-      await page.waitForTimeout(2500);
-      await only('2-0', '3', name2);
-    });
-  }
-  test('Fenster über 1024 px gezogen: Schalter nur in der Liste, Wischreihe bleibt offen', async ({ page }) => {
-    await page.setViewportSize({ width: 900, height: 800 });
-    await page.emulateMedia({ reducedMotion: 'reduce' });
-    await page.goto('/');
-    await expect(page.locator('[data-journey-toggle]')).toHaveCount(0);
-    await expect(page.locator('.hj-desc:visible')).toHaveCount(4);
-    await page.setViewportSize({ width: 1200, height: 800 });
-    await expect(page.locator('[data-journey-toggle]')).toHaveCount(4);
-    await page.locator('[data-journey-toggle="3"]').click();
-    await expect(page.locator('.hj-desc:visible')).toHaveCount(1);
-    await page.setViewportSize({ width: 900, height: 800 });
-    await expect(page.locator('[data-journey-toggle]')).toHaveCount(0);
-    await expect(page.locator('.hj-title')).toHaveText(['Jeden Tag starten', 'Fragen verstehen', 'Fortschritt sehen', 'Prüfung bestehen']);
-    await expect(page.locator('.hj-desc:visible')).toHaveCount(4);
+    const shown = () => page.locator('.hj-inline:visible').evaluateAll(els => els.map(e => (e as HTMLElement).dataset.journeyInline));
+    const pressed = () => page.locator('[data-journey-chip][aria-pressed="true"]').evaluateAll(els => els.map(e => (e as HTMLElement).dataset.journeyChip));
+    expect(await shown()).toEqual(['0-0', '1-1', '2-0', '3-2']);
+    expect(await pressed()).toEqual(['0-0', '1-1', '2-0', '3-2']);
+    await page.getByRole('button', { name: 'Amtliche Bögen' }).click();
+    expect(await shown()).toEqual(['0-0', '1-1', '2-0', '3-0']);
+    await page.getByRole('button', { name: 'Knotenkunde' }).focus();
+    await page.keyboard.press('Enter');
+    expect(await shown()).toEqual(['0-0', '1-1', '2-1', '3-0']);
+    expect(await pressed()).toEqual(['0-0', '1-1', '2-1', '3-0']);
+    await expect(page.locator('[data-journey-inline="2-1"]')).toHaveJSProperty('complete', true);
+    // Weder Zeit noch Scrollen schalten um.
+    await page.evaluate(() => window.scrollBy({ top: 300, behavior: 'instant' }));
+    await page.waitForTimeout(2500);
+    expect(await shown()).toEqual(['0-0', '1-1', '2-1', '3-0']);
   });
   test.describe('ohne JavaScript', () => {
     test.use({ javaScriptEnabled: false, viewport: { width: 1440, height: 900 } });
-    test('alle Etappen stehen offen da', async ({ page }) => {
+    test('alle Etappen stehen mit Text und Screen da', async ({ page }) => {
       await page.goto('/');
       await expect(page.locator('.hj-desc:visible')).toHaveCount(4);
+      await expect(page.locator('.hj-inline:visible')).toHaveCount(4);
     });
   });
   // Am Handy ein Karussell: ein Screen je Etappe, darunter die Chips als Wischzeile (H4; Audit 2, R5).
@@ -129,7 +80,7 @@ test.describe('Lernweg kompakt', () => {
     await expect(dots.nth(2)).toHaveAttribute('aria-current', 'true');
     await expect(page.locator('.hj-dots button[aria-current]')).toHaveCount(1);
     await expect(page.locator('[data-journey-step="2"]')).toBeInViewport({ ratio: 0.3 });
-    const active = page.locator('[data-journey-step="2"] .hj-inline.is-mobile');
+    const active = page.locator('[data-journey-step="2"] .hj-inline.is-active');
     await expect(active).toHaveCount(1);
     await expect(active).toHaveJSProperty('complete', true);
   });

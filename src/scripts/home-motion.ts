@@ -10,8 +10,7 @@
  * ab dem ersten Paint stehen und nicht auf dieses Bundle warten.
  *
  * Reduzierte Bewegung / Skript-Sicherung (HomeBoot) → kein Lenis, keine
- * Scrubs, keine Startzustände; der Lernweg klappt trotzdem die Etappen auf,
- * nur ohne Übergänge.
+ * Scrubs, keine Startzustände.
  */
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -27,123 +26,23 @@ const motion =
 
 let lenis: Lenis | null = null;
 
-/* ── Lernweg: aktive Etappe, Screen-Wechsel ──────────────────────────── */
+/* ── Lernweg unter 1024 px: Chips schalten den Screen ihrer Karte ──────── */
 function initJourney() {
-  const grid = document.querySelector<HTMLElement>('[data-journey]');
-  if (!grid) return;
-  const steps = Array.from(grid.querySelectorAll<HTMLElement>('[data-journey-step]'));
-  const screens = Array.from(grid.querySelectorAll<HTMLElement>('[data-journey-screen]'));
-  if (!steps.length) return;
-
-  const chips = Array.from(grid.querySelectorAll<HTMLButtonElement>('[data-journey-chip]'));
-  const inlines = Array.from(grid.querySelectorAll<HTMLElement>('[data-journey-inline]'));
-  // Deckel über den Balken der Screens (JourneyLive), schalten mit dem Screen um.
-  const live = Array.from(grid.querySelectorAll<HTMLElement>('[data-journey-live]'));
-  const liveInline = Array.from(grid.querySelectorAll<HTMLElement>('[data-journey-live-inline]'));
-  const desktop = window.matchMedia('(min-width: 1024px)');
-  const idOf = (i: number, k: number) => `${i}-${k}`;
-  // Schild über dem Handy: Nummer der Etappe und Name des Screens.
-  const now = grid.querySelector<HTMLElement>('[data-journey-now]');
-  const nowNum = grid.querySelector<HTMLElement>('[data-journey-now-num]');
-  const nowName = grid.querySelector<HTMLElement>('[data-journey-now-name]');
-
-  // Die Bühne gibt es nur am Desktop. Dort den ersten Screen jeder Etappe
-  // vorab laden, die übrigen erst, wenn ihre Etappe aktiv wird – sonst wischt
-  // beim Wechsel womöglich ein noch leeres Bild herein.
-  const preload = (match: (id: string) => boolean) => {
-    if (!desktop.matches) return;
-    screens.forEach((img) => {
-      if (img instanceof HTMLImageElement && match(img.dataset.journeyScreen ?? '')) img.loading = 'eager';
-    });
-  };
-  preload((id) => id.endsWith('-0'));
-
-  let current = -1;
-  let shown = '';
-  let prevTimer = 0;
-  // Unter 1024 px zeigt jede Karte zuerst den Screen, der die Etappe am besten erklärt.
-  const selected = steps.map((s) => (desktop.matches ? 0 : Number(s.dataset.mobileScreen ?? 0)));
-
-  // Gedrückt ist nur, was man sieht: am Desktop ein einziger Chip (es gibt nur
-  // ein Handy), darunter einer je Karte (jede hat ihr eigenes).
-  const syncChips = () => chips.forEach((c) => {
-    const [i, k] = (c.dataset.journeyChip ?? '').split('-').map(Number);
-    const mobile = 'picked' in steps[i].dataset ? selected[i] : Number(steps[i].dataset.mobileScreen ?? 0);
-    const on = desktop.matches ? i === current && k === selected[i] : k === mobile;
-    c.setAttribute('aria-pressed', String(on));
+  document.querySelectorAll<HTMLElement>('[data-journey-step]').forEach((step) => {
+    const chips = Array.from(step.querySelectorAll<HTMLButtonElement>('[data-journey-chip]'));
+    const screens = Array.from(step.querySelectorAll<HTMLElement>('[data-journey-inline], [data-journey-live-inline]'));
+    chips.forEach((chip) => chip.addEventListener('click', () => {
+      const id = chip.dataset.journeyChip;
+      chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+      screens.forEach((el) => {
+        const on = (el.dataset.journeyInline ?? el.dataset.journeyLiveInline) === id;
+        // Unsichtbare Screens laden träge; der gewählte soll sofort kommen.
+        if (on && el instanceof HTMLImageElement) el.loading = 'eager';
+        el.classList.toggle('is-active', on);
+      });
+      chip.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    }));
   });
-  desktop.addEventListener('change', syncChips);
-
-  const label = (i: number, id: string) => {
-    if (!now || !nowNum || !nowName) return;
-    nowNum.textContent = String(i + 1);
-    nowName.textContent = chips.find((c) => c.dataset.journeyChip === id)?.textContent?.trim() ?? '';
-    if (motion && shown) now.animate([{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 450, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' });
-  };
-
-  // Zeigt Screen k der Etappe i: auf der Bühne (Wisch), im Handy der Etappe
-  // (Blende, unter 1024px) und am gedrückten Chip.
-  const show = (i: number, k: number) => {
-    selected[i] = k;
-    const id = idOf(i, k);
-    syncChips();
-    inlines.forEach((el) => {
-      const cid = el.dataset.journeyInline ?? '';
-      if (!cid.startsWith(`${i}-`)) return;
-      el.classList.toggle('is-active', cid === id);
-      // Unsichtbare Screens laden träge; der gewählte soll sofort kommen.
-      if (cid === id && el instanceof HTMLImageElement) el.loading = 'eager';
-    });
-    liveInline.forEach((el) => {
-      const cid = el.dataset.journeyLiveInline ?? '';
-      if (cid.startsWith(`${i}-`)) el.classList.toggle('is-active', cid === id);
-    });
-    if (i !== current || id === shown) return;
-
-    // Der alte Screen bleibt unter dem neuen stehen, bis dessen Wisch-
-    // Übergang (clip-path, CSS) fertig ist – sonst blitzt der Grund durch.
-    window.clearTimeout(prevTimer);
-    screens.forEach((s) => {
-      const sid = s.dataset.journeyScreen;
-      s.classList.toggle('is-prev', sid === shown);
-      s.classList.toggle('is-active', sid === id);
-    });
-    live.forEach((el) => el.classList.toggle('is-active', el.dataset.journeyLive === id));
-    label(i, id);
-    shown = id;
-    prevTimer = window.setTimeout(() => screens.forEach((s) => s.classList.remove('is-prev')), 950);
-  };
-
-  const activate = (i: number) => {
-    if (i < 0 || i === current) return;
-    current = i;
-
-    steps.forEach((step, j) => step.classList.toggle('is-active', j === i));
-    grid.querySelectorAll<HTMLElement>('[data-journey-toggle]').forEach((b) =>
-      b.setAttribute('aria-expanded', String(Number(b.dataset.journeyToggle) === i)));
-
-    preload((id) => id.startsWith(`${i}-`));
-    show(i, selected[i]);
-  };
-
-  // Titel als Schalter. Auf dem Raster gelauscht: Das Skript in HomeJourney legt
-  // die Schalter beim Wechsel über 1024 px neu an.
-  grid.addEventListener('click', (e) => {
-    const b = (e.target as Element).closest<HTMLElement>('[data-journey-toggle]');
-    if (b) activate(Number(b.dataset.journeyToggle));
-  });
-
-  chips.forEach((chip) => {
-    const [i, k] = (chip.dataset.journeyChip ?? '').split('-').map(Number);
-    chip.addEventListener('click', () => {
-      if (!desktop.matches) steps[i].dataset.picked = '';
-      show(i, k);
-      if (!desktop.matches) chip.scrollIntoView({ block: 'nearest', inline: 'nearest' });
-    });
-  });
-
-  activate(0);
-  if (!desktop.matches) selected.forEach((k, i) => show(i, k));
 }
 
 /* ── Lernweg unter 1024 px: Punkte zur Wischreihe ─────────────────────── */
@@ -190,13 +89,11 @@ function initJourneyLive() {
     (entries) => entries.forEach((e) => {
       if (!e.isIntersecting) return;
       io.unobserve(e.target);
-      const step = e.target.closest('.hj-step');
-      if (step) step.classList.add('is-seen');
-      else e.target.classList.add('hj-seen');
+      e.target.closest('.hj-step')?.classList.add('is-seen');
     }),
     { threshold: 0.4 },
   );
-  document.querySelectorAll('.hj-shot, .hj-phone').forEach((el) => io.observe(el));
+  document.querySelectorAll('.hj-shot').forEach((el) => io.observe(el));
 }
 
 /* ── Einblenden beim Scrollen ─────────────────────────────────────────────

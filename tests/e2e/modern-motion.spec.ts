@@ -11,8 +11,8 @@ test.beforeEach(async ({ page }) => {
 test('mit Bewegung: Balken in den App-Screens füllen sich', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto('/');
-  await page.locator('.hj-phone').scrollIntoViewIfNeeded();
-  await expect(page.locator('.hj-phone')).toHaveClass(/hj-seen/);
+  await page.locator('.hj-shot').first().scrollIntoViewIfNeeded();
+  await expect(page.locator('.hj-step').first()).toHaveClass(/is-seen/);
 });
 
 test('reduzierte Bewegung: keine Deckel über den Screens, kein Übergang', async ({ page }) => {

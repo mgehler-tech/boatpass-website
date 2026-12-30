@@ -797,16 +797,23 @@ test.describe('Hero horizon stage', () => {
   });
 });
 
-test.describe('Journey stage', () => {
-  test('phone stands free without box, named by the same number as its stage', async ({ page }) => {
-    await page.setViewportSize({ width: 1280, height: 800 });
-    await page.goto('/');
-    // Ohne Namen am Gerät war unklar, welcher Screen gerade gezeigt wird.
-    await expect(page.locator('.hj-now')).toBeVisible();
-    const bd = page.locator('.hj-backdrop');
-    expect(await bd.evaluate(el => getComputedStyle(el).backgroundColor)).toBe('rgba(0, 0, 0, 0)');
-    expect(await bd.evaluate(el => getComputedStyle(el).boxShadow)).toBe('none');
-    expect((await page.locator('.hj-phone').boundingBox())!.width).toBeGreaterThanOrEqual(260);
+test.describe('Journey phones', () => {
+  test('each stage has its own free-standing, uncropped phone', async ({ page }) => {
+    for (const [w, min] of [[1440, 260], [1024, 210]]) {
+      await page.setViewportSize({ width: w, height: 800 });
+      await page.goto('/');
+      const shots = page.locator('.hj-shot');
+      await expect(shots).toHaveCount(4);
+      for (const shot of await shots.all()) {
+        expect(await shot.evaluate(el => getComputedStyle(el).backgroundColor)).toBe('rgba(0, 0, 0, 0)');
+        const outer = (await shot.boundingBox())!;
+        const phone = (await shot.locator('.h-phone').boundingBox())!;
+        expect(phone.width).toBeGreaterThanOrEqual(min);
+        // Ganz zu sehen: Seitenverhältnis stimmt, der Rahmen schneidet nichts ab.
+        expect(phone.height / phone.width).toBeGreaterThan(2);
+        expect(phone.height).toBeLessThanOrEqual(outer.height + 1);
+      }
+    }
   });
 });
 

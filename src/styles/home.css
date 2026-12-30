@@ -130,7 +130,7 @@
 }
 
 /* ── Gerät für echte App-Screenshots ────────────────────────────────── */
-/* Breite über --pw, gesetzt vom jeweiligen Abschnitt (.hh-phone, .hj-phone …).
+/* Breite über --pw, gesetzt vom jeweiligen Abschnitt (.hh-phone, .hj-shot-phone …).
    Bewusst nur als Rückfallwert hier: Ein --pw direkt auf .h-phone würde die
    Abschnittswerte überschreiben, weil home.css nach den Komponenten lädt. */
 .h-phone {
