@@ -77,10 +77,29 @@ function initJourneyRow() {
     queued = true;
     requestAnimationFrame(() => { queued = false; mark(); });
   }, { passive: true });
-  dots.forEach((d, i) => d.addEventListener('click', () => {
-    const c = cards[i];
-    row.scrollTo({ left: c.offsetLeft - row.offsetLeft - parseFloat(getComputedStyle(row).paddingLeft), behavior: motion ? 'smooth' : 'auto' });
-  }));
+  const goTo = (c: HTMLElement, behavior: ScrollBehavior) =>
+    row.scrollTo({ left: c.offsetLeft - row.offsetLeft - parseFloat(getComputedStyle(row).paddingLeft), behavior });
+  dots.forEach((d, i) => d.addEventListener('click', () => goTo(cards[i], motion ? 'smooth' : 'auto')));
+  // Per Tastatur auf einen Chip: Der Browser rollt nur ein Stück, dann zieht das
+  // Einrasten die Reihe zurück und der Fokus steht am Rand (WCAG 2.4.7). Darum
+  // selbst die ganze Karte holen und den Chip in seiner Zeile. Ohne Gleiten,
+  // sonst hängt der Fokus bei schnellem Tabben hinterher.
+  row.addEventListener('focusin', (e) => {
+    const chip = e.target as HTMLElement;
+    if (!small.matches || !chip.matches('[data-journey-chip]:focus-visible')) return;
+    requestAnimationFrame(() => {
+      if (document.activeElement !== chip) return;
+      const card = chip.closest<HTMLElement>('.hj-step')!;
+      const line = chip.closest<HTMLElement>('.hj-chips')!;
+      const outside = (el: HTMLElement, box: HTMLElement) => {
+        const a = el.getBoundingClientRect(), b = box.getBoundingClientRect();
+        return a.left < b.left ? a.left - b.left : Math.max(0, a.right - b.right);
+      };
+      if (outside(card, row)) goTo(card, 'auto');
+      const off = outside(chip, line);
+      if (off) line.scrollLeft += off + Math.sign(off) * 8; // Platz für den Fokusring
+    });
+  });
 }
 
 /* ── Belebte Screens: Balken füllen sich erst, wenn das Handy im Bild steht ── */

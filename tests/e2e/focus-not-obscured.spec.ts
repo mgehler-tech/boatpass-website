@@ -39,3 +39,30 @@ for (const path of ['/', '/faq/', '/sbf-binnen/']) {
     });
   }
 }
+
+/**
+ * WCAG 2.4.7 Focus Visible: In der Wischreihe des Lernwegs zog das Einrasten
+ * die Reihe nach dem Tabben zurück; der fokussierte Chip der nächsten Etappe
+ * stand dann zu über 80 % außerhalb des Bildschirms.
+ */
+for (const [path, width] of [['/', 375], ['/en/', 320], ['/', 768]] as const) {
+  test(`Lernweg ${path} (${width}px): Chips stehen beim Tabben ganz im Bild`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto(path);
+    const chips = page.locator('[data-journey-chip]');
+    const count = await chips.count();
+    // Erst wenn die Reihe einen Namen trägt, ist das Skript bereit.
+    await expect(page.locator('.hj-steps')).toHaveAttribute('tabindex', '0');
+    await chips.first().focus();
+    for (const key of ['Tab', 'Shift+Tab']) {
+      for (let i = 1; i < count; i++) {
+        await page.keyboard.press(key);
+        const chip = chips.nth(key === 'Tab' ? i : count - 1 - i);
+        await expect(chip).toBeFocused();
+        // Das Einrasten abwarten, es zog die Reihe früher zurück.
+        await page.waitForTimeout(250);
+        await expect(chip).toBeInViewport({ ratio: 0.99 });
+      }
+    }
+  });
+}
