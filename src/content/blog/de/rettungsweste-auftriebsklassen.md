@@ -1,7 +1,7 @@
 ---
 title: "Die richtige Rettungsweste wählen – Auftriebsklassen einfach erklärt"
-seoTitle: "Rettungsweste: Auftriebsklassen erklärt"
-description: "50N, 100N, 150N oder 275N? Die vier Auftriebsklassen nach EN ISO 12402 – mit Praxisbeispielen, Westen für Kinder und der richtigen Wahl fürs Revier."
+seoTitle: "Rettungsweste oder Auftriebshilfe? 50N bis 275N"
+description: "Eine Auftriebshilfe (50N) unterstützt nur aktive Schwimmer. Welche Auftriebsklasse passt zu Binnensee, Küste und Hochsee? 100N, 150N und 275N im Vergleich."
 date: 2026-06-26
 updated: 2026-11-30
 tags: ["Prüfungswissen"]
@@ -45,7 +45,7 @@ Die europäische Norm **EN ISO 12402** definiert vier Leistungsstufen. Sie ist h
 
 ### 50N – Schwimmhilfe
 
-Die 50N-Klasse ist offiziell keine Rettungsweste, sondern eine **Schwimmhilfe** (Buoyancy Aid). Sie ist für aktive Wassersportler in ruhigem Wasser gedacht: Kajakfahren, Dinghy-Segeln, Stand-Up-Paddling oder Surfen. Die Weste liegt eng am Körper, lässt breite Bewegungsfreiheit und behindert das Paddeln oder Klettern an Bord kaum. Auch beim [Wasserskifahren und Wakeboarden hinter dem Boot](/blog/wasserskifahren-wakeboarden-regeln-beobachterpflicht/) ist eine solche Auftriebshilfe in der Praxis Standard.
+Die 50N-Klasse ist offiziell keine Rettungsweste, sondern eine **Schwimmhilfe**, auch **Auftriebshilfe** genannt (englisch Buoyancy Aid). Sie ist für aktive Wassersportler in ruhigem Wasser gedacht: Kajakfahren, Dinghy-Segeln, Stand-Up-Paddling oder Surfen. Die Weste liegt eng am Körper, lässt breite Bewegungsfreiheit und behindert das Paddeln oder Klettern an Bord kaum. Auch beim [Wasserskifahren und Wakeboarden hinter dem Boot](/blog/wasserskifahren-wakeboarden-regeln-beobachterpflicht/) ist eine solche Auftriebshilfe in der Praxis Standard.
 
 **Was sie leistet:** Sie unterstützt einen bewussten, aktiven Schwimmer beim Auftauchen und Halten der Wasseroberfläche. Solange du ansprechbar und handlungsfähig bist, erfüllt sie ihren Zweck gut.
 

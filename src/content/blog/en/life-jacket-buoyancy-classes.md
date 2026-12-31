@@ -1,7 +1,7 @@
 ---
 title: "Choosing the Right Life Jacket – Buoyancy Classes Explained"
-seoTitle: "Life Jackets: Buoyancy Classes Explained"
-description: "50N, 100N, 150N or 275N? The four EN ISO 12402 buoyancy classes explained – with real-world examples, life jackets for children, and how to choose."
+seoTitle: "Life Jacket or Buoyancy Aid? 50N to 275N"
+description: "A buoyancy aid (50N) only supports active swimmers. Which buoyancy class suits lakes, coastal waters and offshore trips? 100N, 150N and 275N compared."
 date: 2026-06-26
 updated: 2026-11-30
 tags: ["Exam Knowledge"]
