@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T12:44:18.326Z",
+  "generated": "2026-12-31T13:24:40.102Z",
   "rows": [
     {
       "date": "2026-12-03",
@@ -13,9 +13,9 @@
       },
       "pr": "https://github.com/mgehler-tech/boatpass-website/pull/496",
       "now": {
-        "position": 7.5,
-        "impressions": 1234,
-        "ctr": 0.73
+        "position": 7.4,
+        "impressions": 1189,
+        "ctr": 0.59
       }
     },
     {
@@ -30,9 +30,9 @@
       },
       "pr": "https://github.com/mgehler-tech/boatpass-website/pull/507",
       "now": {
-        "position": 6.5,
-        "impressions": 989,
-        "ctr": 1.21
+        "position": 5.9,
+        "impressions": 929,
+        "ctr": 1.72
       }
     },
     {
@@ -47,9 +47,9 @@
       },
       "pr": "https://github.com/mgehler-tech/boatpass-website/commit/6b754e62f2e3199612595b85177af04885bdaae4",
       "now": {
-        "position": 8.2,
-        "impressions": 1014,
-        "ctr": 0.89
+        "position": 8.1,
+        "impressions": 1051,
+        "ctr": 1.05
       }
     },
     {
@@ -65,8 +65,140 @@
       "pr": "https://github.com/mgehler-tech/boatpass-website/commit/8097407797a70b91d84816840f832fb36d74aa0a",
       "now": {
         "position": 14.4,
-        "impressions": 1147,
-        "ctr": 0.17
+        "impressions": 1247,
+        "ctr": 0.72
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "page": "/sbf-kosten/",
+      "action": "Title, Description, H1, Kostenrechner, Rechenbeispiele, Wiederholungsprüfung",
+      "query": "bootsführerschein kosten",
+      "before": {
+        "position": 40,
+        "impressions": 211,
+        "ctr": null
+      },
+      "pr": "https://github.com/mgehler-tech/boatpass-website/commit/36cee3f",
+      "now": null
+    },
+    {
+      "date": "2026-12-27",
+      "page": "/blog/sbf-binnen-vs-see/",
+      "action": "Title, Description, Abschnitt zur Kombiprüfung",
+      "query": "bootsführerschein binnen und see",
+      "before": {
+        "position": 50,
+        "impressions": 104,
+        "ctr": null
+      },
+      "pr": "https://github.com/mgehler-tech/boatpass-website/commit/36cee3f",
+      "now": {
+        "position": 37.3,
+        "impressions": 1027,
+        "ctr": 0.1
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "page": "/sbf-app-kostenlos/",
+      "action": "H1 und interne Links (Title und Description unverändert seit 17.12.)",
+      "query": "bootsführerschein app",
+      "before": {
+        "position": null,
+        "impressions": null,
+        "ctr": null
+      },
+      "pr": "https://github.com/mgehler-tech/boatpass-website/commit/36cee3f",
+      "now": {
+        "position": 8.1,
+        "impressions": 1051,
+        "ctr": 1.05
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "page": "/sbf-binnen-pruefungsfragen/",
+      "action": "Title, Description, H1, Schnelltest mit fünf amtlichen Fragen",
+      "query": "sbf binnen prüfungsfragen mit lösungen",
+      "before": {
+        "position": 10.8,
+        "impressions": 467,
+        "ctr": 1.9
+      },
+      "pr": "https://github.com/mgehler-tech/boatpass-website/commit/906ba50",
+      "now": {
+        "position": 11.9,
+        "impressions": 449,
+        "ctr": 1.56
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "page": "/sbf-see-pruefungsfragen/",
+      "action": "Title, Description, H1, Schnelltest; „Navigationsaufgabe“ aus dem Title",
+      "query": "–",
+      "before": {
+        "position": 20.6,
+        "impressions": null,
+        "ctr": null
+      },
+      "pr": "https://github.com/mgehler-tech/boatpass-website/commit/906ba50",
+      "now": {
+        "position": 19,
+        "impressions": 310,
+        "ctr": 0.32
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "page": "/sbf-see-navigationsaufgaben/",
+      "action": "Title, Description, H1, Tabelle aller 15 Aufgaben, interne Links aus vier Ratgebern",
+      "query": "aufgabe 9",
+      "before": {
+        "position": 8.4,
+        "impressions": 274,
+        "ctr": 0.4
+      },
+      "pr": "https://github.com/mgehler-tech/boatpass-website/commit/906ba50",
+      "now": {
+        "position": 9,
+        "impressions": 319,
+        "ctr": 0.63
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "page": "/blog/sbf-see-navigationsaufgaben-erklaert/",
+      "action": "Neue Rolle: Üben und Lernplan statt Lösungsweg (Title, Description, H1, Text)",
+      "query": "sbf see navigationsaufgaben erklärung",
+      "before": {
+        "position": 11.3,
+        "impressions": 417,
+        "ctr": 0.5
+      },
+      "pr": "https://github.com/mgehler-tech/boatpass-website/commit/906ba50",
+      "now": {
+        "position": 11.3,
+        "impressions": 350,
+        "ctr": 0.29
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "page": "/blog/rettungsweste-auftriebsklassen/",
+      "action": "Title und Description auf Auftriebshilfe-Query",
+      "query": "auftriebshilfe",
+      "before": {
+        "position": 7.4,
+        "impressions": 663,
+        "ctr": 0.5
+      },
+      "pr": "https://github.com/mgehler-tech/boatpass-website/commit/7d7f539944e5167c41b28331c58e7e56126e9a4e",
+      "now": {
+        "position": 7.2,
+        "impressions": 635,
+        "ctr": 0.63
       }
     }
   ]
