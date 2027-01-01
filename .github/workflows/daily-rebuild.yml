@@ -30,9 +30,16 @@ jobs:
           cache: 'npm'
       - run: npm ci
       - run: npm run build
+      # IndexNow darf nie ein Deployment aufhalten, deshalb continue-on-error.
+      - name: "IndexNow: geänderte Seiten ermitteln"
+        continue-on-error: true
+        run: node scripts/indexnow.mjs prepare
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy dist --project-name=boatpass-website
+      - name: "IndexNow: geänderte Seiten melden"
+        continue-on-error: true
+        run: node scripts/indexnow.mjs submit
