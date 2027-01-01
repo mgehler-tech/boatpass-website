@@ -7,8 +7,20 @@ on:
     - cron: '0 5 * * *'  # jeden Morgen 5 Uhr UTC (= 6/7 Uhr DE)
   workflow_dispatch:      # auch manuell auslösbar
 
+# Ein neuer Push ersetzt den laufenden Durchgang. Sonst könnte ein älterer Stand,
+# dessen Tests länger brauchen, nach dem neueren live gehen.
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
+  # Test-Sperre: Sind die E2E-Tests rot, läuft „rebuild“ nicht und die
+  # bisherige Version bleibt online.
+  e2e:
+    uses: ./.github/workflows/e2e-tests.yml
+
   rebuild:
+    needs: e2e
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

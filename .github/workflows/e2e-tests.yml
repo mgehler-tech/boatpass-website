@@ -1,8 +1,9 @@
 name: E2E Tests (Conversion Journeys)
 
+# Pushes auf main testet „Build & deploy“ (daily-rebuild.yml) über workflow_call,
+# bevor es veröffentlicht. Ein eigener push-Trigger würde alles doppelt testen.
 on:
-  push:
-    branches: [main]
+  workflow_call:
   pull_request:
     branches: [main]
 
