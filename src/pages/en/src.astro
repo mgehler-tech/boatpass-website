@@ -65,6 +65,10 @@ const faqs = [
     a: 'The theoretical SRC exam comprises a paper with 24 multiple-choice questions in 30 minutes – passed from 19 correct answers. Added to that are the written recording of a distress, urgency or safety message and a practical part with four tasks on the DSC radio. The exam draws on the official ELWIS question catalogue with 180 questions, which BoatPass trains in full.',
   },
   {
+    q: 'Where can I find the official SRC exam questions?',
+    a: 'The full catalogue of 180 questions and answers is available as a free PDF in German from ELWIS, the information system of the German Waterways and Shipping Administration. You can answer five of the questions right on this page and practise all of them in the BoatPass app.',
+  },
+  {
     q: 'What does the SRC cost?',
     a: 'The official exam fee for the SRC at the DSV/DMYV is currently around €127.88 (admission, exam and issuance of the certificate). An optional preparation course at a radio school costs an additional €250–350 but is not mandatory. These fees are independent of the BoatPass SRC learning module (one-time ' + priceText('src', 'en') + ').',
   },
@@ -117,8 +121,8 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 ---
 
 <BaseLayout
-  title="SRC Study App – Short Range Certificate"
-  description={`Learn the SRC radio certificate: exam format, contents and costs. BoatPass SRC module, one-time payment from ${minPrice(['src'], 'en')} with exam simulation – start today.`}
+  title="SRC Exam Questions & Short Range Certificate"
+  description={`Try official SRC exam questions right here, plus exam format, costs and pass mark. Practise all 180 questions in the app, one-time payment from ${minPrice(['src'], 'en')}.`}
   lang="en"
   altUrl="https://boatpass.de/src/"
 >
@@ -281,12 +285,12 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 
     <!-- Learn by category -->
     <section class="pg-section">
-      <h2 class="pg-h2">Learn by category</h2>
+      <h2 class="pg-h2">SRC exam questions by topic area</h2>
       <p class="pg-p">
         The SRC question catalogue comprises {categories.reduce((s, c) => s + c.count, 0)} questions across {categories.length} topic areas – practice in a targeted way based on your weak spots.
       </p>
       <p class="pg-note pg-note--sm">
-        Source: official question catalogue on <a href="https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Sprechfunkzeugnisse-node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">elwis.de</a>.
+        All 180 questions with answers are available free of charge as a PDF (in German) from ELWIS: <a href="https://www.elwis.de/DE/Schifffahrtsrecht/Sprechfunkzeugnisse/Fragenkatalog-SRC-2018.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">official SRC question catalogue</a>.
       </p>
       <div class="pg-rows">
         {categories.map(c => (

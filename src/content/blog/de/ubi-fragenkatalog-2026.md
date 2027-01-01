@@ -69,7 +69,7 @@ Der **grundsätzliche Prüfungsaufbau** hat sich nicht geändert. Die theoretisc
 
 Auch die Rahmenbedingungen bleiben bestehen: Das **Mindestalter** für die UBI-Prüfung liegt bei **15 Jahren**, ein Vorbereitungskurs ist nicht vorgeschrieben, und die amtliche Gesamtgebühr für Zulassung, Prüfung und Erteilung des Zeugnisses liegt weiterhin bei rund **109 Euro**. Die Prüfung nehmen die Ausschüsse von DMYV und DSV ab.
 
-Wenn du dich fragst, ob überhaupt das UBI oder eher das SRC für dich das richtige Zeugnis ist, hilft dir der Vergleich [UBI oder SRC](/blog/ubi-vs-src-funkschein/) bei der Einordnung. Grundsätzliche Infos zum Zeugnis findest du außerdem auf der Seite zum [UBI](/ubi/).
+Wenn du dich fragst, ob überhaupt das UBI oder eher das SRC für dich das richtige Zeugnis ist, hilft dir der Vergleich [UBI oder SRC](/blog/ubi-vs-src-funkschein/) bei der Einordnung. Grundsätzliche Infos zum Zeugnis findest du außerdem auf der Seite zum UBI, dazu fünf [UBI-Prüfungsfragen zum Testen](/ubi/).
 
 ## Wie du dich jetzt am besten vorbereitest
 

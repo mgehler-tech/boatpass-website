@@ -21,7 +21,7 @@ const all = de ? `Alle ${total} Fragen in der App` : `All ${total} questions in 
 ---
 
 <section class="pg-section rq">
-  <h2 class="pg-h2">{de ? `Teste dich: fünf amtliche Fragen zum ${name}` : `Test yourself: five official ${name} questions`}</h2>
+  <h2 class="pg-h2">{de ? `Teste dich: fünf amtliche ${name}-Prüfungsfragen` : `Test yourself: five official ${name} exam questions`}</h2>
   <QuizDemo
     lang={lang}
     id="fragen"
@@ -30,6 +30,7 @@ const all = de ? `Alle ${total} Fragen in der App` : `All ${total} questions in 
     cta={all}
     ctaPosition="page-module-quiz"
   />
+  {!de && <p class="pg-note pg-note--sm rq-note">The official catalogue and the exam are in German. The English text is an unofficial translation by BoatPass for learning purposes.</p>}
   <div class="rq-buy">
     <p class="rq-price">
       {de ? '15 Fragen am Tag kostenlos.' : '15 questions a day for free.'}{' '}
@@ -42,6 +43,7 @@ const all = de ? `Alle ${total} Fragen in der App` : `All ${total} questions in 
 
 <style>
   .rq :global(.hq) { margin-top: 0; max-width: none; }
+  .rq-note { margin-top: 14px; }
   .rq-buy { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 28px; margin-top: 20px; }
   .rq-price { flex: 1 1 280px; margin: 0; font-size: var(--h-t3); line-height: 1.5; color: var(--h-text); text-wrap: pretty; }
   .rq-price strong { color: var(--h-ink); font-weight: 650; }

@@ -19,6 +19,7 @@ Zeile. Werte = Stand in `gsc-findings.md` **vor** der Änderung. Eine Seite wird
 | 2026-12-27 | /blog/sbf-see-navigationsaufgaben-erklaert/ | Neue Rolle: Üben und Lernplan statt Lösungsweg (Title, Description, H1, Text) | sbf see navigationsaufgaben erklärung | 11,3 | 417 | 0,5 % | [906ba50](https://github.com/mgehler-tech/boatpass-website/commit/906ba50) |
 | 2026-12-30 | /bootsfahrschulen/kiel/ und die 12 anderen Städteseiten (DE und EN) | Title und Description auf „Bootsführerschein + Stadt“ | bootsführerschein kiel | 16,9 | 93 | 0,0 % | Routine „SEO Optimizer“ |
 | 2026-12-31 | /blog/rettungsweste-auftriebsklassen/ | Title und Description auf Auftriebshilfe-Query | auftriebshilfe | 7,4 | 663 | 0,5 % | [7d7f539](https://github.com/mgehler-tech/boatpass-website/commit/7d7f539944e5167c41b28331c58e7e56126e9a4e) |
+| 2027-01-01 | /ubi/, /src/, /lrc/ (DE und EN) | Title, Description, Überschriften, FAQ und Katalog-Link auf „Prüfungsfragen“ | ubi prüfungsfragen | 37,0 | 2 | 0,0 % | Audit 01.01.2027 |
 
 ## Hinweise zur Umsetzung vom 27.12.2026 (Fragen-Übersichten und Navigationsaufgaben)
 

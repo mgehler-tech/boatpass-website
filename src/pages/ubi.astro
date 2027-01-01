@@ -64,6 +64,10 @@ const faqs = [
     a: 'Die theoretische UBI-Prüfung besteht aus einem Bogen mit 22 Multiple-Choice-Fragen, den du in 60 Minuten beantwortest – bestanden ab 17 richtigen Antworten. Dazu kommt ein praktischer Teil aus Textaufnahme, Textabgabe und Bedienung des Geräts mit Fallbeispielen. BoatPass trainiert den vollständigen amtlichen Fragenkatalog mit 130 Fragen.',
   },
   {
+    q: 'Wo finde ich die amtlichen UBI-Prüfungsfragen?',
+    a: 'Den vollständigen Katalog mit 130 Fragen und Antworten veröffentlicht das ABVT der Wasserstraßen- und Schifffahrtsverwaltung kostenlos als PDF. Die aktuelle Fassung gilt seit dem 1. Oktober 2026. Fünf der Fragen kannst du auf dieser Seite direkt beantworten, in der BoatPass-App übst du alle.',
+  },
+  {
     q: 'Was kostet das UBI?',
     a: 'Die amtliche Gesamtgebühr für das UBI beträgt 108,71 € und setzt sich aus Zulassung (15,89 €), Prüfung von Theorie & Praxis (70,03 €) und Erteilung des Zeugnisses (22,79 €) zusammen. Die Wiederholung von Theorie oder Praxis kostet 45,64 €. Diese amtlichen Gebühren sind unabhängig vom BoatPass UBI-Lernmodul (einmalig ' + priceText('ubi', 'de') + ').',
   },
@@ -113,8 +117,8 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 ---
 
 <BaseLayout
-  title="UBI Lernapp – UKW-Sprechfunkzeugnis Binnen lernen"
-  description={`UBI-Funkzeugnis (UKW-Sprechfunk Binnen) lernen: Prüfung, Inhalte, Tipps. BoatPass UBI-Modul einmalig ab ${minPrice(['ubi'], 'de')} mit Prüfungssimulation – jetzt starten.`}
+  title="UBI Prüfungsfragen & Funkzeugnis lernen"
+  description={`UBI-Prüfungsfragen gleich hier testen, dazu Ablauf, Kosten und Bestehensgrenze der Prüfung. Alle 130 amtlichen Fragen übst du in der App, einmalig ab ${minPrice(['ubi'], 'de')}.`}
   lang="de"
   altUrl="https://boatpass.de/en/ubi/"
 >
@@ -248,12 +252,12 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 
     <!-- Lernen nach Kategorie -->
     <section class="pg-section">
-      <h2 class="pg-h2">Lernen nach Kategorie</h2>
+      <h2 class="pg-h2">UBI-Prüfungsfragen nach Themengebiet</h2>
       <p class="pg-p">
         Der UBI-Fragenkatalog umfasst {categories.reduce((s, c) => s + c.count, 0)} Fragen in {categories.length} Themengebieten – übe gezielt nach Schwachstellen.
       </p>
       <p class="pg-note pg-note--sm">
-        Quelle: amtlicher Gesamtfragenkatalog UBI 2026 (gültig seit 01.10.2026) bei der ausgebenden Stelle ABVT der WSV: <a href="https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UBI/UBI_node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">abvt.wsv.de</a>.
+        Alle 130 Fragen mit Antworten gibt es kostenlos als PDF bei der ausgebenden Stelle, dem ABVT der WSV: <a href="https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UBI_Fragenkataloge/UBI-Fragenkataloge_node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">Gesamtfragenkatalog UBI 2026</a>, gültig seit 01.10.2026.
       </p>
       <div class="pg-rows">
         {categories.map(c => (

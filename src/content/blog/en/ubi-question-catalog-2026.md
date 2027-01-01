@@ -69,7 +69,7 @@ The **basic structure of the exam** has not changed. The theory exam still consi
 
 The general conditions remain as well: the **minimum age** for the UBI exam is **15**, a preparation course is not mandatory, and the official total fee for admission, examination and issuing of the certificate is still around **109 euros**. The exams are held by the DMYV and DSV boards.
 
-If you are wondering whether the UBI or rather the SRC is the right certificate for you, the comparison [UBI or SRC](/en/blog/ubi-vs-src-radio-license/) will help. You can also find basic information on the [UBI page](/en/ubi/).
+If you are wondering whether the UBI or rather the SRC is the right certificate for you, the comparison [UBI or SRC](/en/blog/ubi-vs-src-radio-license/) will help. You can also find basic information on the UBI page, along with five [UBI exam questions to try](/en/ubi/).
 
 ## How to Prepare Now
 

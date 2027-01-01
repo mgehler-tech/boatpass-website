@@ -64,6 +64,10 @@ const faqs = [
     a: 'The theoretical UBI exam consists of a paper with 22 multiple-choice questions that you answer in 60 minutes – passed from 17 correct answers. Added to that is a practical part made up of taking down a message, transmitting a message and operating the equipment in sample cases. BoatPass trains the complete official question catalogue with 130 questions.',
   },
   {
+    q: 'Where can I find the official UBI exam questions?',
+    a: 'The ABVT of the German Waterways and Shipping Administration publishes the full catalogue of 130 questions and answers as a free PDF in German. The current version has been valid since 1 October 2026. You can answer five of the questions right on this page and practise all of them in the BoatPass app.',
+  },
+  {
     q: 'What does the UBI cost?',
     a: 'The official total fee for the UBI is €108.71, made up of admission (€15.89), the theory & practice exam (€70.03) and issuance of the certificate (€22.79). A retake of theory or practice costs €45.64. These official fees are independent of the BoatPass UBI learning module (one-time ' + priceText('ubi', 'en') + ').',
   },
@@ -114,8 +118,8 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 ---
 
 <BaseLayout
-  title="UBI Study App – Inland Radio Certificate"
-  description={`Learn the UBI VHF radio certificate for inland waters: exam, contents, prep. BoatPass UBI module, one-time from ${minPrice(['ubi'], 'en')} with exam simulation – start today.`}
+  title="UBI Exam Questions & Inland Radio Certificate"
+  description={`Try official UBI exam questions right here, plus exam format, costs and pass mark. Practise all 130 questions in the app, one-time payment from ${minPrice(['ubi'], 'en')}.`}
   lang="en"
   altUrl="https://boatpass.de/ubi/"
 >
@@ -248,12 +252,12 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
 
     <!-- Learn by category -->
     <section class="pg-section">
-      <h2 class="pg-h2">Learn by category</h2>
+      <h2 class="pg-h2">UBI exam questions by topic area</h2>
       <p class="pg-p">
         The UBI question catalogue comprises {categories.reduce((s, c) => s + c.count, 0)} questions across {categories.length} topic areas – practice in a targeted way based on your weak spots.
       </p>
       <p class="pg-note pg-note--sm">
-        Source: official UBI question catalogue 2026 (valid since 1 Oct 2026) from the issuing office, the WSV's ABVT: <a href="https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UBI/UBI_node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">abvt.wsv.de</a>.
+        All 130 questions with answers are available free of charge as a PDF (in German) from the issuing office, the WSV's ABVT: <a href="https://www.abvt.wsv.de/Webs/WSA/ABVT/DE/UBI_Fragenkataloge/UBI-Fragenkataloge_node.html" target="_blank" rel="noopener noreferrer" class="pg-inline-link">UBI question catalogue 2026</a>, valid since 1 October 2026.
       </p>
       <div class="pg-rows">
         {categories.map(c => (

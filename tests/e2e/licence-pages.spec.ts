@@ -287,7 +287,7 @@ test.describe('Funkseiten: Badge und Modul-Karte', () => {
     // Seit Runde 3 statt des Kastens „Jetzt verfügbar“: fünf amtliche Fragen mit Preis und Knopf.
     await expect(page.locator('.pg-cta')).toHaveCount(0);
     const cta = page.locator('.rq');
-    await expect(cta.locator('h2')).toContainText('fünf amtliche Fragen zum UBI');
+    await expect(cta.locator('h2')).toContainText('fünf amtliche UBI-Prüfungsfragen');
     await expect(cta.locator('.rq-price')).toContainText('€');
     await expect(cta.locator('a[data-cta-position="page-module"]')).toBeVisible();
     // Geräteweiche entscheidet nach User-Agent, nicht nach Breite: Playwright-Chromium ist „desktop",
