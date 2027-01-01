@@ -2,7 +2,7 @@ name: GSC Feedback Loop (Search-Console-Analyse)
 
 on:
   schedule:
-    - cron: '30 5 * * 4'  # Do 06:30/07:30 DE – vor der Routine „GSC-Umsetzung“ (Do 08:00 DE)
+    - cron: '30 5 * * 4'  # Do (GitHub startet oft erst Stunden später) – die Routine „GSC-Umsetzung“ läuft deshalb Fr 08:00 DE
   workflow_dispatch:       # auch manuell auslösbar
 
 jobs:

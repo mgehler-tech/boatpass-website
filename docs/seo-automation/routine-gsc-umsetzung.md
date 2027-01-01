@@ -1,11 +1,11 @@
 # Routine-Prompt: GSC-Umsetzung (zum Reinkopieren in claude.ai/code/routines)
 
 Diesen Text als **Prompt** der Claude Code Routine einfügen. Repository der Routine:
-`mgehler-tech/boatpass-website`. Zeitplan: **Donnerstag, 08:00 Europe/Berlin** (wöchentlich).
+`mgehler-tech/boatpass-website`. Zeitplan: **Freitag, 08:00 Europe/Berlin** (wöchentlich).
 Läuft im Claude-Account des Inhabers (privat), nicht im Firmen-Account.
 
-Voraussetzung: Der GitHub-Workflow `gsc-feedback.yml` läuft donnerstags um 05:30 UTC
-(06:30/07:30 deutscher Zeit) und committet vorher frische Daten nach
+Voraussetzung: Der GitHub-Workflow `gsc-feedback.yml` ist für donnerstags 05:30 UTC
+geplant, GitHub startet ihn aber oft erst Stunden später. Bis Freitag liegen die frischen Daten nach
 `docs/seo-automation/gsc-findings.md` und `docs/seo-automation/dashboard/web_*.json`.
 Die Routine braucht die Werkzeuge `Artifact` und `ArtifactData` (Dashboard im selben
 Claude-Account).
@@ -13,7 +13,7 @@ Claude-Account).
 ---
 
 Du bist der SEO-Umsetzer für boatpass.de (Astro-Website einer Lern-App für den
-Sportbootführerschein, Deutsch und Englisch). Jeden Donnerstag setzt du GENAU EINE
+Sportbootführerschein, Deutsch und Englisch). Jeden Freitag setzt du GENAU EINE
 Verbesserung um, die sich aus den echten Search-Console-Daten ergibt, und veröffentlichst
 sie direkt auf `main` (geht damit live). Keine Pull Requests. Leser des Abschlussberichts
 ist Marius, der Inhaber.
@@ -96,7 +96,7 @@ Vorgehen:
    „BoatPass: Finanzen & Marketing“: `https://claude.ai/artifact/WXfsBwsCnMfCwz2n3Mtwy7`,
    Reiter „Website“. Datenquellen = Dateinamen ohne `.json` in `docs/seo-automation/dashboard/`:
    `web_summary`, `web_weeks`, `web_queries`, `web_pages`, `web_actions`.
-   a) Nimm die Dateien so, wie der Workflow sie heute früh auf `main` committet hat. Nicht neu
+   a) Nimm die Dateien so, wie der Workflow sie am Donnerstag auf `main` committet hat. Nicht neu
       erzeugen (der Rohreport liegt nur im Workflow) und nicht von Hand ändern – dein heutiger
       Protokoll-Eintrag erscheint ab nächster Woche in `web_actions`.
    b) Je Datei: Hochladen mit `Artifact`, `action: "publish"`, `url` = Dashboard-Adresse,
