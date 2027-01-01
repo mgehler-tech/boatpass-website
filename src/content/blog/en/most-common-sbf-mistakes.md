@@ -3,7 +3,7 @@ title: "Most Common Mistakes in the German Boating Licence Exam"
 seoTitle: "Most Common SBF Exam Mistakes & How to Avoid"
 description: "The specific mistakes that cause most SBF candidates to fail – in theory, practical, and knot sections – and how you can avoid them on exam day."
 date: 2026-05-12
-updated: 2026-12-30
+updated: 2027-01-01
 tags: ["Exam Knowledge"]
 readingTime: 8
 lang: en
@@ -25,7 +25,7 @@ faq:
   - question: "Which mistake causes the most failures in the practical exam?"
     answer: "Neglecting knots is the number one failure point in the practical exam. Candidates who only practise the bowline, clove hitch, figure-eight, and square knot once or twice often struggle under exam pressure anyway."
   - question: "What does the SBF exam consist of?"
-    answer: "It has three parts: a written theory exam with 30 multiple-choice questions in 45 minutes, a knot exam demonstrating the required knots correctly and quickly, and a practical exam with manoeuvres like docking, undocking, and a man-overboard drill."
+    answer: "It has three parts: a written theory exam (SBF Inland for motor: 30 multiple-choice questions in 45 minutes; SBF Coastal: 30 questions and a navigation task in 60 minutes), a knot exam demonstrating the required knots correctly and quickly, and a practical exam with manoeuvres like docking, undocking, and a man-overboard drill."
   - question: "At what engine power do you need a boating licence in Germany?"
     answer: "A licence is required above 11.03 kW, equivalent to 15 HP, for combustion engines, or 7.5 kW for electric motors. Operating a more powerful boat without a licence risks fines and insurance problems."
 ---
@@ -76,10 +76,10 @@ Knots are the **number one failure point in the practical SBF exam**. Candidates
 
 ## Mistake 4: Skipping full exam simulations
 
-Studying questions individually doesn't prepare you for the actual exam experience: **30 questions, 45 minutes, no feedback until the end**.
+Studying questions individually doesn't prepare you for the actual exam experience: a whole paper against the clock, with no feedback until the end. For the SBF Inland for motor that means **30 questions in 45 minutes**, for the SBF Coastal **30 questions and a navigation task in 60 minutes**.
 
 The actual exam has three parts:
-1. **Theory exam** – written multiple choice, 30 questions, 45 minutes
+1. **Theory exam** – written, nothing to look up: SBF Inland for motor 30 multiple-choice questions in 45 minutes, SBF Coastal 30 questions and a navigation task in 60 minutes
 2. **Knot exam** – demonstrate required knots correctly and quickly
 3. **Practical exam** – manoeuvres on the water: docking, undocking, man-overboard drill
 

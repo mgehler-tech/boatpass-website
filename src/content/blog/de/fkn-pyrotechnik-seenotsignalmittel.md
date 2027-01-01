@@ -3,7 +3,7 @@ title: "FKN und Pyrotechnik an Bord: Seenotsignalmittel erklärt"
 seoTitle: "FKN & Pyrotechnik: Seenotsignalmittel"
 description: "Fachkundenachweis (FKN), Kategorien P1 und P2, Lagerung und Verfallsdatum: Alles Wichtige zu pyrotechnischen Seenotsignalmitteln an Bord kompakt erklärt."
 date: 2026-07-09
-updated: 2026-11-30
+updated: 2027-01-01
 tags: ["Sicherheit"]
 readingTime: 9
 lang: de
@@ -53,7 +53,7 @@ Pyrotechnische Seenotsignalmittel werden in zwei Kategorien eingeteilt. Diese Ei
 
 ### Kategorie P1: erlaubnisfrei
 
-Zur Kategorie P1 zählen unter anderem die **rote Handfackel** und bestimmte kleinere Rauchsignale. Diese Signalmittel darfst du ab **18 Jahren ohne besonderen Nachweis** kaufen und an Bord mitführen. Die rote Handfackel markiert deine Position aus der Nähe, etwa wenn ein Rettungsfahrzeug bereits in Sichtweite ist, zündet mit einer kurzen Verzögerung und wird nach Lee so gehalten, dass der Abbrand weder Hand und Augen noch das Boot trifft (amtliche FKN-Frage 6).
+Zur Kategorie P1 zählen unter anderem die **rote Handfackel** und bestimmte kleinere Rauchsignale. Diese Signalmittel darfst du ab **18 Jahren ohne besonderen Nachweis** kaufen und an Bord mitführen. Die rote Handfackel markiert deine Position aus der Nähe, etwa wenn ein Rettungsfahrzeug bereits in Sichtweite ist, zündet mit einer kurzen Verzögerung und wird nach Lee so gehalten, dass der Abbrand weder Hand und Augen noch das Boot trifft (Frage 6 im FKN-Katalog des DSV).
 
 ### Kategorie P2: FKN erforderlich
 

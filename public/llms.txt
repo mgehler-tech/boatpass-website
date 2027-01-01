@@ -11,7 +11,7 @@
 ## Kernfakten (verifiziert)
 
 - SBF Binnen Prüfungsbogen: 30 Fragen (7 Basis, davon mind. 5 richtig; 23 spezifisch, davon mind. 18 richtig), 45 Minuten.
-- SBF See Prüfungsbogen: 39 Fragen inkl. 9 Navigationsaufgaben (mind. 7 richtig), 60 Minuten.
+- SBF See Prüfungsbogen: 30 Fragen (7 Basis, davon mind. 5 richtig; 23 spezifisch, davon mind. 18 richtig) plus eine Navigationsaufgabe mit 9 Teilaufgaben (mind. 7 richtig), 60 Minuten.
 - Amtlicher Gesamtkatalog Binnen: 253 Fragen (+47 Segelfragen). See: 285 Fragen. Quelle: Bundesverkehrsministerium, veröffentlicht über ELWIS.
 - Preise: kostenlos (15 Fragen/Tag), SBF Binnen 9,99 €, SBF See 9,99 € – einmaliger Kauf, kein Abo.
   Paket Binnen + See: 16,98 € bei Google Play, 16,99 € im App Store. Funkmodule: UBI und SRC je 7,99 € (Google Play)

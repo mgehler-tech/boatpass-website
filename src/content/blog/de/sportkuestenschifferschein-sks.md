@@ -3,7 +3,7 @@ title: "Sportküstenschifferschein (SKS) – die nächste Stufe nach dem SBF See
 seoTitle: "Sportküstenschifferschein (SKS) nach SBF"
 description: "Sportküstenschifferschein (SKS): Voraussetzungen, Seemeilen-Nachweis und Prüfungsablauf erklärt. So baust du nach dem SBF See sinnvoll weiter aus."
 date: 2026-07-18
-updated: 2026-10-23
+updated: 2027-01-01
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "sks-coastal-skippers-license"
 faq:
   - question: "Was ist der Sportküstenschifferschein (SKS)?"
-    answer: "Der SKS ist eine freiwillige, amtlich anerkannte Zusatzqualifikation nach dem SBF See und kein gesetzlich vorgeschriebener Führerschein. Er wird von den Prüfungsausschüssen von DSV und DMYV abgenommen und setzt den Besitz des SBF See voraus."
+    answer: "Für private Yachten ist der SKS eine freiwillige, amtlich anerkannte Zusatzqualifikation nach dem SBF See. Vorgeschrieben ist er nur für gewerbsmäßig genutzte Sportboote in Küstengewässern. Er wird von den Prüfungsausschüssen von DSV und DMYV abgenommen und setzt den Besitz des SBF See voraus."
   - question: "Wie viele Seemeilen muss ich für den SKS nachweisen?"
     answer: "Du musst mindestens 300 Seemeilen in Küstengewässern nachweisen, dokumentiert in einem Meilenbuch und bestätigt von einer Person mit mindestens SKS. Diese Meilen können auch vor dem eigentlichen Kurs gesammelt worden sein."
   - question: "Woraus besteht die SKS-Theorieprüfung?"
@@ -20,18 +20,18 @@ faq:
     answer: "Der SKS berechtigt zum Führen von Motor- und Segelyachten in Küstengewässern bis zu 12 Seemeilen Abstand von der Festlandküste."
 short:
   - label: "Was"
-    text: "Freiwilliger amtlicher Schein nach dem SBF See, für Küstengewässer bis 12 Seemeilen."
+    text: "Amtlicher Schein nach dem SBF See, privat freiwillig, für Küstengewässer bis 12 Seemeilen."
   - label: "Voraussetzung"
     text: "SBF See und mindestens 300 nachgewiesene Seemeilen in Küstengewässern."
   - label: "Theorie"
     text: "30 Freitextfragen und eine Kartenaufgabe, je 90 Minuten."
 ---
 
-Wer den [SBF See](/sbf-see/) in der Tasche hat und regelmäßig an der Küste unterwegs ist, stößt früher oder später auf drei Buchstaben: **SKS**, den Sportküstenschifferschein. Anders als der Sportbootführerschein ist der SKS kein gesetzlich vorgeschriebener Schein, sondern eine freiwillige, amtlich anerkannte Zusatzqualifikation, die vor allem beim Chartern im Ausland und beim Übergang zu größeren Yachten und weiteren Revieren relevant wird. Dieser Artikel erklärt, was hinter dem SKS steckt, welche Voraussetzungen gelten und wie Theorie- und Praxisprüfung aufgebaut sind.
+Wer den [SBF See](/sbf-see/) in der Tasche hat und regelmäßig an der Küste unterwegs ist, stößt früher oder später auf drei Buchstaben: **SKS**, den Sportküstenschifferschein. Anders als der Sportbootführerschein ist der SKS für private Yachten nicht vorgeschrieben, sondern eine freiwillige, amtlich anerkannte Zusatzqualifikation, die vor allem beim Chartern im Ausland und beim Übergang zu größeren Yachten und weiteren Revieren relevant wird. Dieser Artikel erklärt, was hinter dem SKS steckt, welche Voraussetzungen gelten und wie Theorie- und Praxisprüfung aufgebaut sind.
 
 ## Was ist der Sportküstenschifferschein?
 
-Der Sportküstenschifferschein wird von den Prüfungsausschüssen des Deutschen Segler-Verbands (DSV) und des Deutschen Motoryachtverbands (DMYV) abgenommen, also von denselben Verbänden, die auch den SBF See prüfen. Anders als der SBF ist der SKS jedoch **kein gesetzlich vorgeschriebener Führerschein**. Es gibt keine Fahrerlaubnispflicht, die dich zwingt, ihn zu erwerben, bevor du eine Küstenyacht führst. Trotzdem hat sich der SKS in der Praxis als anerkannter Nachweis für fortgeschrittenes seemännisches Können etabliert, gerade weil er deutlich mehr Navigations- und Rechtswissen sowie praktische Manöver unter Motor und Segel abverlangt als der SBF.
+Der Sportküstenschifferschein wird von den Prüfungsausschüssen des Deutschen Segler-Verbands (DSV) und des Deutschen Motoryachtverbands (DMYV) abgenommen, also von denselben Verbänden, die auch den SBF See prüfen. Anders als der SBF ist der SKS **für private Yachten nicht vorgeschrieben**. Pflicht ist er nach Angaben des DSV nur, wenn du in Küstengewässern ein gewerbsmäßig genutztes Sportboot führst. Trotzdem hat sich der SKS in der Praxis als anerkannter Nachweis für fortgeschrittenes seemännisches Können etabliert, gerade weil er deutlich mehr Navigations- und Rechtswissen sowie praktische Manöver unter Motor und Segel abverlangt als der SBF.
 
 Wichtig für die Einordnung: Der SKS baut inhaltlich und formal auf dem SBF See auf. Du kannst dich also nicht direkt zum SKS anmelden, ohne den SBF See bereits zu besitzen.
 
@@ -114,7 +114,7 @@ Bevor du überhaupt an den SKS denkst, muss der [SBF See](/sbf-see/) sicher sitz
 
 ## Fazit
 
-Der Sportküstenschifferschein ist keine Pflicht, aber für alle, die regelmäßig an der Küste unterwegs sind oder im Ausland chartern wollen, ein sinnvoller nächster Schritt nach dem SBF See. Er verlangt mit Fragebogen, Kartenaufgabe und praktischer Manöverprüfung deutlich mehr als der SBF, öffnet dafür aber auch mehr Reviere und wird international über das enthaltene ICC anerkannt. Wer die 300 Seemeilen zusammen hat und den SBF See sicher beherrscht, ist gut vorbereitet, um den nächsten Schritt zu gehen.
+Der Sportküstenschifferschein ist für private Fahrten keine Pflicht, aber für alle, die regelmäßig an der Küste unterwegs sind oder im Ausland chartern wollen, ein sinnvoller nächster Schritt nach dem SBF See. Er verlangt mit Fragebogen, Kartenaufgabe und praktischer Manöverprüfung deutlich mehr als der SBF, öffnet dafür aber auch mehr Reviere und wird international über das enthaltene ICC anerkannt. Wer die 300 Seemeilen zusammen hat und den SBF See sicher beherrscht, ist gut vorbereitet, um den nächsten Schritt zu gehen.
 
 ## Quellen
 

@@ -62,7 +62,7 @@ const courseSchema = {
 const faqs = [
   {
     q: 'Wie läuft die SRC-Prüfung ab?',
-    a: 'Die theoretische SRC-Prüfung umfasst einen Fragebogen mit 24 Multiple-Choice-Fragen in 30 Minuten – bestanden ab 19 richtigen Antworten. Dazu kommen die schriftliche Aufnahme einer Not-, Dringlichkeits- oder Sicherheitsmeldung sowie ein praktischer Teil mit vier Aufgaben am DSC-Funkgerät. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog mit 180 Fragen, den BoatPass vollständig trainiert.',
+    a: 'Die theoretische SRC-Prüfung umfasst einen Fragebogen mit 24 Multiple-Choice-Fragen in 30 Minuten – bestanden ab 19 richtigen Antworten. Dazu kommen zwei schriftliche Englisch-Aufgaben zu je 15 Minuten: eine englische Not-, Dringlichkeits- oder Sicherheitsmeldung aufnehmen und ins Deutsche übersetzen sowie einen deutschen Seefunktext ins Englische übersetzen. Im praktischen Teil am DSC-Funkgerät müssen vier Pflichtaufgaben klappen, von höchstens drei weiteren mindestens zwei. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog mit 180 Fragen, den BoatPass vollständig trainiert.',
   },
   {
     q: 'Wo finde ich die amtlichen SRC-Prüfungsfragen?',
@@ -147,7 +147,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       items={[
         { k: 'Fragenkatalog', v: '180 Fragen' },
         { k: 'Theorie', v: '30 Minuten', s: 'bestanden ab 19 von 24 richtig' },
-        { k: 'Praxis', v: '4 Aufgaben', s: 'am DSC-Funkgerät' },
+        { k: 'Praxis', v: '4 Aufgaben', s: 'Pflicht am DSC-Funkgerät, dazu bis zu 3 weitere' },
         { k: 'Prüfungsgebühr', v: '127,88 €' },
         { k: 'Mindestalter', v: '15 Jahre' },
       ]}
@@ -163,7 +163,7 @@ const categories: { name: string; desc: string; count: number; icon: IconName }[
       <div class="pg-answer pg-answer--in">
         <p class="pg-answer-label">Auf den Punkt</p>
         <p class="pg-answer-text">
-          Das SRC (Short Range Certificate) ist das UKW-Seefunkzeugnis mit DSC für den Küstenbereich (Seegebiet A1). Die theoretische Prüfung umfasst einen Fragebogen mit <strong>24 Multiple-Choice-Fragen in 30 Minuten</strong> – bestanden <strong>ab 19 richtigen Antworten</strong>. Dazu kommen die schriftliche Aufnahme einer Not-, Dringlichkeits- oder Sicherheitsmeldung sowie ein praktischer Teil mit vier Aufgaben am Funkgerät. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog (180 Fragen); BoatPass trainiert alle SRC-Inhalte mit Prüfungssimulation und Fehlertraining.
+          Das SRC (Short Range Certificate) ist das UKW-Seefunkzeugnis mit DSC für den Küstenbereich (Seegebiet A1). Die theoretische Prüfung umfasst einen Fragebogen mit <strong>24 Multiple-Choice-Fragen in 30 Minuten</strong> – bestanden <strong>ab 19 richtigen Antworten</strong>. Dazu kommen zwei schriftliche Englisch-Aufgaben zu je 15 Minuten: eine englische Not-, Dringlichkeits- oder Sicherheitsmeldung aufnehmen und ins Deutsche übersetzen sowie einen deutschen Seefunktext ins Englische übersetzen. Im praktischen Teil am DSC-Funkgerät müssen vier Pflichtaufgaben klappen, von höchstens drei weiteren mindestens zwei. Geprüft wird aus dem amtlichen ELWIS-Fragenkatalog (180 Fragen); BoatPass trainiert alle SRC-Inhalte mit Prüfungssimulation und Fehlertraining.
         </p>
       </div>
       <p class="pg-p">

@@ -3,7 +3,7 @@ title: "UBI oder SRC – welcher Funkschein passt zu deinem Boot?"
 seoTitle: "UBI oder SRC: Welcher Funkschein passt?"
 description: "UBI oder SRC? Ich erkläre den Unterschied zwischen Binnenfunk und Seefunk, Prüfungsaufbau, Kosten und welches Sprechfunkzeugnis du wirklich brauchst."
 date: 2026-07-02
-updated: 2026-11-30
+updated: 2027-01-01
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -81,7 +81,7 @@ Das SRC wird von den Prüfungsausschüssen des Deutschen Segler-Verbands (DSV) u
 
 ### Prüfungsaufbau SRC
 
-Die theoretische SRC-Prüfung umfasst einen schriftlichen Fragebogen mit **24 Multiple-Choice-Fragen** in **30 Minuten**, bestanden ab **19 richtigen Antworten**. Dazu kommen die schriftliche Aufnahme einer Not-, Dringlichkeits- oder Sicherheitsmeldung sowie ein praktischer Teil mit vier Aufgaben am DSC-Funkgerät.
+Die theoretische SRC-Prüfung umfasst einen schriftlichen Fragebogen mit **24 Multiple-Choice-Fragen** in **30 Minuten**, bestanden ab **19 richtigen Antworten**. Dazu kommen zwei schriftliche Englisch-Aufgaben zu je 15 Minuten: eine englische Not-, Dringlichkeits- oder Sicherheitsmeldung aufnehmen und ins Deutsche übersetzen sowie einen deutschen Seefunktext ins Englische übersetzen. Im praktischen Teil am DSC-Funkgerät müssen vier Pflichtaufgaben klappen, von höchstens drei weiteren mindestens zwei.
 
 Eine Besonderheit gegenüber dem UBI: Die SRC-Prüfung enthält einen **Englisch-Teil**. Hier musst du Notrufe empfangen und übersetzen sowie deutschen Text ins Englische übertragen können, da der internationale Seefunk auf Englisch abgewickelt wird.
 
@@ -105,7 +105,7 @@ Eine gute Nachricht für alle, die beide Zeugnisse brauchen: Wer bereits ein See
 
 Ein Punkt wird bei beiden Zeugnissen oft unterschätzt: Die Theorie ist nur die halbe Prüfung. Sowohl beim UBI als auch beim SRC entscheidet der praktische Teil am Funkgerät mit darüber, ob du bestehst.
 
-Beim UBI gehören dazu die korrekte Einstellung des ATIS-Systems, allgemeine Gerätekunde sowie die praktische Durchführung von Not-, Dringlichkeits- und Sicherheitsmeldungen nach dem vorgeschriebenen Schema. Beim SRC kommen vier Aufgaben am DSC-Funkgerät hinzu, dazu die schriftliche Aufnahme einer eingehenden Not-, Dringlichkeits- oder Sicherheitsmeldung. Wer im Alltag nur selten selbst zum Mikrofon greift, sollte diesen Teil nicht unterschätzen und die Bedienung des Geräts gezielt üben, bevor die Prüfung ansteht. Prüfungsausschüsse achten hier genau auf die richtige Reihenfolge der Handgriffe, etwa beim Absetzen eines Notrufs, da im echten Ernstfall keine Zeit für Zögern bleibt.
+Beim UBI gehören dazu die korrekte Einstellung des ATIS-Systems, allgemeine Gerätekunde sowie die praktische Durchführung von Not-, Dringlichkeits- und Sicherheitsmeldungen nach dem vorgeschriebenen Schema. Beim SRC kommen vier Pflichtaufgaben und bis zu drei weitere Aufgaben am DSC-Funkgerät hinzu, dazu zwei schriftliche Englisch-Aufgaben: eine Meldung aufnehmen und übersetzen sowie einen deutschen Text ins Englische übertragen. Wer im Alltag nur selten selbst zum Mikrofon greift, sollte diesen Teil nicht unterschätzen und die Bedienung des Geräts gezielt üben, bevor die Prüfung ansteht. Prüfungsausschüsse achten hier genau auf die richtige Reihenfolge der Handgriffe, etwa beim Absetzen eines Notrufs, da im echten Ernstfall keine Zeit für Zögern bleibt.
 
 ## Brauche ich beide Zeugnisse?
 

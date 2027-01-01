@@ -3,7 +3,7 @@ title: "Sportbootführerschein Voraussetzungen – Was du für die Anmeldung bra
 seoTitle: "Sportbootführerschein: Voraussetzungen"
 description: "Alle Voraussetzungen für den Sportbootführerschein: Mindestalter, ärztliches Zeugnis, Unterlagen und Prüfungsanmeldung – Schritt für Schritt erklärt."
 date: 2026-04-15
-updated: 2026-12-30
+updated: 2027-01-01
 tags: ["Prüfungswissen"]
 readingTime: 6
 lang: de
@@ -15,7 +15,7 @@ faq:
   - question: "Brauche ich ein ärztliches Zeugnis für den Sportbootführerschein?"
     answer: "Ja. Du brauchst ein ärztliches Zeugnis für Sportbootführerscheinbewerber, das Seh-, Farbunterscheidungs- und Hörvermögen bestätigt. Ein Besuch beim Hausarzt reicht, das Zeugnis ist 12 Monate gültig und kostet je nach Arzt zwischen 30 und 65 €."
   - question: "Welche Unterlagen brauche ich für die Anmeldung zur SBF-Prüfung?"
-    answer: "Du brauchst den Antrag auf Zulassung zur Prüfung (Formular vom DMYV oder DSV), das ausgefüllte ärztliche Zeugnis, ein biometrisches Passfoto (35 × 45 mm), eine Kopie des Kfz-Führerscheins oder ein polizeiliches Führungszeugnis sowie die Prüfungsgebühr. Bei Minderjährigen kommt eine Einverständniserklärung des Erziehungsberechtigten hinzu."
+    answer: "Du brauchst den Antrag auf Zulassung zur Prüfung (Formular vom DMYV oder DSV), das ausgefüllte ärztliche Zeugnis, ein biometrisches Passfoto (35 × 45 mm), eine Kopie des Kfz-Führerscheins (ohne Kfz-Führerschein auf Verlangen ein polizeiliches Führungszeugnis) sowie die Prüfungsgebühr. Bei Minderjährigen kommt eine Einverständniserklärung des Erziehungsberechtigten hinzu."
   - question: "Muss ich für den Sportbootführerschein einen Kurs besuchen?"
     answer: "Nein. Ein Nachweis über einen Kursbesuch ist keine Voraussetzung. Die Anmeldung über den Prüfungsausschuss von DMYV oder DSV steht jedem offen, der die formalen Voraussetzungen erfüllt – egal ob du einen Kurs besucht oder dich mit einer App vorbereitet hast."
 howTo:
@@ -25,7 +25,7 @@ howTo:
     - name: "Prüfungstermin suchen"
       text: "Auf der Website deines regionalen Prüfungsausschusses (z. B. DMYV-Prüfungszentrum NRW, Bayern, Schleswig-Holstein etc.) findest du die nächsten Termine."
     - name: "Unterlagen zusammenstellen"
-      text: "Besorge alle Dokumente aus der Checkliste: Antrag auf Zulassung, ärztliches Zeugnis, Passfoto sowie Kopie des Kfz-Führerscheins oder polizeiliches Führungszeugnis."
+      text: "Besorge alle Dokumente aus der Checkliste: Antrag auf Zulassung, ärztliches Zeugnis, Passfoto sowie Kopie des Kfz-Führerscheins, ohne Kfz-Führerschein auf Verlangen ein polizeiliches Führungszeugnis."
     - name: "Anmeldung einreichen"
       text: "Reiche die Unterlagen per Post oder online ein, vollständig und spätestens eine Woche vor dem Prüfungstermin."
     - name: "Prüfungsgebühr überweisen"
@@ -65,7 +65,7 @@ Der Arzt füllt das Formular aus und bestätigt deine Tauglichkeit. Es reicht ei
 Du musst deine Zuverlässigkeit nachweisen. Das geht auf zwei Wegen:
 
 1. **Kopie des Kfz-Führerscheins** – wenn du einen Auto-Führerschein hast, reicht eine Kopie. Das Original zeigst du am Prüfungstag vor.
-2. **Polizeiliches Führungszeugnis** – wenn du keinen Kfz-Führerschein hast, beantragst du ein „Führungszeugnis zur Vorlage bei einer Behörde" (Belegart O) bei deinem Einwohnermeldeamt.
+2. **Polizeiliches Führungszeugnis** – hast du keinen Kfz-Führerschein, kann der Prüfungsausschuss eins verlangen. Dann beantragst du ein „Führungszeugnis zur Vorlage bei einer Behörde" (Belegart O) bei deinem Einwohnermeldeamt.
 
 **Unter 18 Jahren** ist in der Regel kein Zuverlässigkeitsnachweis nötig – stattdessen reicht eine Einverständniserklärung eines Erziehungsberechtigten.
 
@@ -76,7 +76,7 @@ Hier sind alle Dokumente, die du brauchst:
 - [ ] **Antrag auf Zulassung zur Prüfung** (Formular vom DMYV oder DSV)
 - [ ] **Ärztliches Zeugnis** (ausgefüllt und unterschrieben vom Arzt)
 - [ ] **1 Passfoto** (biometrisch, 35 × 45 mm)
-- [ ] **Kopie des Kfz-Führerscheins** oder polizeiliches Führungszeugnis
+- [ ] **Kopie des Kfz-Führerscheins** (ohne Kfz-Führerschein auf Verlangen: polizeiliches Führungszeugnis)
 - [ ] **Prüfungsgebühr** (Überweisung oder je nach Prüfungsausschuss bar)
 - [ ] Bei Minderjährigen: **Einverständniserklärung** des Erziehungsberechtigten
 

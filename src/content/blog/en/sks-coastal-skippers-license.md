@@ -3,7 +3,7 @@ title: "SKS (Sportküstenschifferschein) – The Next Step After the SBF Coastal
 seoTitle: "SKS: Coastal Skipper Licence After SBF"
 description: "SKS coastal skipper's licence explained: requirements, the 300 nautical mile logbook, and exam structure. How to build on your SBF See the right way."
 date: 2026-07-18
-updated: 2026-10-23
+updated: 2027-01-01
 tags: ["Exam Knowledge"]
 readingTime: 8
 lang: en
@@ -11,7 +11,7 @@ author: "Marius Gehler"
 altSlug: "sportkuestenschifferschein-sks"
 faq:
   - question: "What is the SKS (Sportküstenschifferschein)?"
-    answer: "The SKS is a voluntary, officially recognised qualification that builds on the SBF See and is not a legally mandated licence. It is administered by the examination boards of the DSV and DMYV and requires you to already hold the SBF See."
+    answer: "For private yachts, the SKS is a voluntary, officially recognised qualification that builds on the SBF See. It is mandatory only for commercially used recreational craft in coastal waters. It is administered by the examination boards of the DSV and DMYV and requires you to already hold the SBF See."
   - question: "How many nautical miles do you need to log for the SKS?"
     answer: "You need to prove at least 300 nautical miles sailed or motored in coastal waters, documented in a mileage logbook and confirmed by someone who holds at least the SKS. These miles can be logged before the actual course, or even before earning the SBF See."
   - question: "What does the SKS theory exam consist of?"
@@ -20,18 +20,18 @@ faq:
     answer: "The SKS qualifies you to operate power and sailing yachts in coastal waters up to 12 nautical miles from the mainland coast."
 short:
   - label: "What"
-    text: "A voluntary official licence after the SBF Coastal, for coastal waters up to 12 nautical miles."
+    text: "An official licence after the SBF Coastal, voluntary for private use, for coastal waters up to 12 nautical miles."
   - label: "Requirements"
     text: "The SBF Coastal and at least 300 documented nautical miles in coastal waters."
   - label: "Theory"
     text: "30 free-text questions and a chart task, 90 minutes each."
 ---
 
-Once you hold the [SBF See](/en/sbf-coastal/) and spend regular time on coastal waters, three letters tend to come up sooner or later: **SKS**, short for Sportküstenschifferschein, Germany's coastal skipper's licence. Unlike the Sportbootführerschein, the SKS is not a legally mandated licence but a voluntary, officially recognised qualification that matters most when chartering abroad and moving on to larger yachts and wider cruising grounds. This article explains what the SKS actually is, which requirements apply, and how the theory and practical exams are structured.
+Once you hold the [SBF See](/en/sbf-coastal/) and spend regular time on coastal waters, three letters tend to come up sooner or later: **SKS**, short for Sportküstenschifferschein, Germany's coastal skipper's licence. Unlike the Sportbootführerschein, the SKS is not mandatory for private yachts but a voluntary, officially recognised qualification that matters most when chartering abroad and moving on to larger yachts and wider cruising grounds. This article explains what the SKS actually is, which requirements apply, and how the theory and practical exams are structured.
 
 ## What Is the Sportküstenschifferschein?
 
-The SKS is administered by the examination boards of the German Sailing Association (Deutscher Segler-Verband, DSV) and the German Motor Yacht Association (Deutscher Motoryachtverband, DMYV), the same associations that also examine the SBF See. Unlike the SBF, though, the SKS is **not a legally required licence**. There is no legal obligation forcing you to obtain it before skippering a coastal yacht. In practice, however, the SKS has become an established mark of advanced seamanship, precisely because it demands far more navigation and maritime law knowledge, plus more demanding manoeuvres under both power and sail, than the SBF does.
+The SKS is administered by the examination boards of the German Sailing Association (Deutscher Segler-Verband, DSV) and the German Motor Yacht Association (Deutscher Motoryachtverband, DMYV), the same associations that also examine the SBF See. Unlike the SBF, though, the SKS is **not mandatory for private yachts**. According to the DSV, it is only required if you skipper a commercially used recreational craft in coastal waters. In practice, however, the SKS has become an established mark of advanced seamanship, precisely because it demands far more navigation and maritime law knowledge, plus more demanding manoeuvres under both power and sail, than the SBF does.
 
 One point matters for context: the SKS builds directly on the SBF See, both in content and formally. You cannot register for the SKS exam without already holding the SBF See.
 
@@ -114,7 +114,7 @@ Before you even think about the SKS, your [SBF See](/en/sbf-coastal/) needs to b
 
 ## Conclusion
 
-The Sportküstenschifferschein isn't mandatory, but for anyone who regularly cruises coastal waters or wants to charter abroad, it's a sensible next step after the SBF See. With its written questionnaire, chart task, and practical manoeuvre exam, it demands considerably more than the SBF, but in return it opens up more cruising grounds and is internationally recognised through the included ICC. If you've logged your 300 nautical miles and have a solid handle on the SBF See, you're well prepared to take the next step.
+The Sportküstenschifferschein isn't mandatory for private trips, but for anyone who regularly cruises coastal waters or wants to charter abroad, it's a sensible next step after the SBF See. With its written questionnaire, chart task, and practical manoeuvre exam, it demands considerably more than the SBF, but in return it opens up more cruising grounds and is internationally recognised through the included ICC. If you've logged your 300 nautical miles and have a solid handle on the SBF See, you're well prepared to take the next step.
 
 ## Sources
 

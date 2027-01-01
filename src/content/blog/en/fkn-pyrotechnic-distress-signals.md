@@ -3,7 +3,7 @@ title: "Flares Explained: The FKN Certificate for Distress Signals"
 seoTitle: "FKN Certificate: Pyrotechnic Flares Explained"
 description: "FKN competence certificate, categories P1 and P2, storage and expiry dates: everything you need to know about pyrotechnic distress signals on board."
 date: 2026-07-09
-updated: 2026-11-30
+updated: 2027-01-01
 tags: ["Safety"]
 readingTime: 9
 lang: en
@@ -55,7 +55,7 @@ Pyrotechnic distress signals fall into two categories. This classification deter
 
 ### Category P1: no permit required
 
-Category P1 includes, among others, the **red hand flare** and certain smaller smoke signals. These devices can be bought and carried on board from **age 18 without any special certificate**. The red hand flare marks your position at close range, for example once a rescue vessel is already in sight, ignites with a short delay and is held to leeward in such a way that the burning material hits neither your hand and eyes nor the boat (official FKN question 6).
+Category P1 includes, among others, the **red hand flare** and certain smaller smoke signals. These devices can be bought and carried on board from **age 18 without any special certificate**. The red hand flare marks your position at close range, for example once a rescue vessel is already in sight, ignites with a short delay and is held to leeward in such a way that the burning material hits neither your hand and eyes nor the boat (question 6 in the DSV’s FKN catalogue).
 
 ### Category P2: FKN required
 

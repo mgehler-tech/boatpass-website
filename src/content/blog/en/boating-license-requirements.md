@@ -3,7 +3,7 @@ title: "Boating Licence Requirements – What You Need to Register"
 seoTitle: "Boating Licence Requirements in Germany"
 description: "All the requirements for the German boating licence: minimum age, medical certificate, documents and exam registration – explained step by step."
 date: 2026-04-15
-updated: 2026-12-30
+updated: 2027-01-01
 tags: ["Exam Knowledge"]
 readingTime: 6
 lang: en
@@ -15,7 +15,7 @@ faq:
   - question: "Do I need a medical certificate for the boating licence?"
     answer: "Yes. You need a medical certificate for boating licence applicants confirming your eyesight, colour vision and hearing. A visit to your GP is enough, the certificate is valid for 12 months, and it costs between about €30 and €65 depending on the doctor."
   - question: "What documents do I need to register for the SBF exam?"
-    answer: "You need the application for admission to the exam (a form from the DMYV or DSV), the completed medical certificate, a biometric passport photo (35 × 45 mm), a copy of your car driving licence or a police certificate of good conduct, and the exam fee. Minors also need a declaration of consent from a legal guardian."
+    answer: "You need the application for admission to the exam (a form from the DMYV or DSV), the completed medical certificate, a biometric passport photo (35 × 45 mm), a copy of your car driving licence (without one, a police certificate of good conduct if the examination board asks for it), and the exam fee. Minors also need a declaration of consent from a legal guardian."
   - question: "Do I have to attend a course for the boating licence?"
     answer: "No. Proof of course attendance isn't a requirement. Registration through the DMYV or DSV examination board is open to anyone who meets the formal requirements – whether you took a course or prepared with an app."
 howTo:
@@ -25,7 +25,7 @@ howTo:
     - name: "Find an exam date"
       text: "On the website of your regional examination board (e.g. DMYV exam centre NRW, Bavaria, Schleswig-Holstein, etc.) you'll find the next dates."
     - name: "Gather the documents"
-      text: "Get all the documents from the checklist: application for admission, medical certificate, passport photo, and a copy of your car driving licence or a certificate of good conduct."
+      text: "Get all the documents from the checklist: application for admission, medical certificate, passport photo, and a copy of your car driving licence, or a certificate of good conduct if you have none and the examination board asks for it."
     - name: "Submit your registration"
       text: "Submit the documents by post or online, complete and no later than one week before the exam date."
     - name: "Transfer the exam fee"
@@ -65,7 +65,7 @@ The doctor fills out the form and confirms your fitness. A visit to your GP is e
 You have to prove your reliability. There are two ways to do this:
 
 1. **Copy of your car driving licence** – if you have a car licence, a copy is enough. You show the original on exam day.
-2. **Police certificate of good conduct** – if you don't have a car licence, you apply for a "certificate of good conduct for submission to an authority" (document type O) at your local residents' registration office.
+2. **Police certificate of good conduct** – if you don't have a car licence, the examination board may ask for one. You then apply for a "certificate of good conduct for submission to an authority" (document type O) at your local residents' registration office.
 
 **Under 18**, no proof of reliability is usually required – instead a declaration of consent from a legal guardian is enough.
 
@@ -76,7 +76,7 @@ Here are all the documents you need:
 - [ ] **Application for admission to the exam** (form from the DMYV or DSV)
 - [ ] **Medical certificate** (filled out and signed by the doctor)
 - [ ] **1 passport photo** (biometric, 35 × 45 mm)
-- [ ] **Copy of car driving licence** or police certificate of good conduct
+- [ ] **Copy of car driving licence** (without one, if requested: police certificate of good conduct)
 - [ ] **Exam fee** (bank transfer or, depending on the examination board, cash)
 - [ ] For minors: **declaration of consent** from a legal guardian
 

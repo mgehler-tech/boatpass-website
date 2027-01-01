@@ -3,7 +3,7 @@ title: "Die häufigsten Fehler bei der SBF-Prüfung – und wie du sie vermeides
 seoTitle: "Häufigste Fehler in der SBF-Prüfung"
 description: "Diese konkreten Fehler machen die meisten SBF-Kandidaten beim Bootsführerschein – in Theorie, Praxis und Vorbereitung. So vermeidest du sie."
 date: 2026-05-12
-updated: 2026-12-30
+updated: 2027-01-01
 tags: ["Prüfungswissen"]
 readingTime: 8
 lang: de
@@ -25,7 +25,7 @@ faq:
   - question: "Welcher Fehler kostet die meisten Kandidaten die praktische Prüfung?"
     answer: "Vernachlässigte Knoten sind die Nummer-1-Fehlerquelle in der praktischen Prüfung. Wer Knoten wie Palstek, Webleinstek und Achtknoten nur kurz vor der Prüfung übt, scheitert unter Prüfungsdruck oft trotzdem."
   - question: "Wie läuft die SBF-Prüfung ab?"
-    answer: "Sie besteht aus drei Teilen: einer schriftlichen Theorieprüfung mit 30 Multiple-Choice-Fragen in 45 Minuten ohne Hilfsmittel, einer Knotenprüfung sowie einer praktischen Prüfung mit Manövern wie Anlegen, Ablegen und Boje-über-Bord."
+    answer: "Sie besteht aus drei Teilen: einer schriftlichen Theorieprüfung (SBF Binnen unter Motor: 30 Multiple-Choice-Fragen in 45 Minuten; SBF See: 30 Fragen und eine Navigationsaufgabe in 60 Minuten), einer Knotenprüfung sowie einer praktischen Prüfung mit Manövern wie Anlegen, Ablegen und Boje-über-Bord."
   - question: "Ab welcher Motorleistung braucht man einen Sportbootführerschein?"
     answer: "Bei mehr als 11,03 kW Motorleistung, umgerechnet 15 PS, bei Verbrennungsmotoren beziehungsweise 7,5 kW bei Elektromotoren ist ein Führerschein Pflicht. Wer mit einem stärkeren Boot ohne Schein fährt, riskiert Bußgeld und Versicherungsprobleme."
 ---
@@ -75,10 +75,10 @@ Knoten sind die **Nummer-1-Fehlerquelle bei der praktischen Prüfung**. Viele Ka
 
 ## Fehler 4: Prüfungssimulation überspringen
 
-Viele lernen die Fragen einzeln – aber üben nie, **30 Fragen in 45 Minuten** unter Zeitdruck zu beantworten. In der echten Prüfung gibt es außerdem kein direktes Feedback, ob du richtig lagst. Wer das nicht kennt, kann nervös werden und Flüchtigkeitsfehler machen.
+Viele lernen die Fragen einzeln – aber üben nie, einen ganzen Prüfungsbogen unter Zeitdruck zu beantworten. Beim SBF Binnen unter Motor sind das **30 Fragen in 45 Minuten**, beim SBF See **30 Fragen und eine Navigationsaufgabe in 60 Minuten**. In der echten Prüfung gibt es außerdem kein direktes Feedback, ob du richtig lagst. Wer das nicht kennt, kann nervös werden und Flüchtigkeitsfehler machen.
 
 Die Prüfung läuft so ab:
-1. **Theorieprüfung** – schriftlicher Bogen, 30 Multiple-Choice-Fragen, 45 Minuten, kein Hilfsmittel
+1. **Theorieprüfung** – schriftlicher Bogen ohne Nachschlagen: SBF Binnen unter Motor 30 Multiple-Choice-Fragen in 45 Minuten, SBF See 30 Fragen und eine Navigationsaufgabe in 60 Minuten
 2. **Knotenprüfung** – du musst die vorgeschriebenen Knoten korrekt und zügig vorführen
 3. **Praktische Prüfung** – Fahren auf dem Wasser, Manöver demonstrieren (Anlegen, Ablegen, Boje-über-Bord)
 

@@ -3,7 +3,7 @@ title: "UBI or SRC – Which German Radio Licence Do You Need?"
 seoTitle: "UBI or SRC: Which Radio Licence Do You Need?"
 description: "UBI or SRC? I explain the difference between inland and coastal VHF radio licences in Germany, exam structure, costs, and which one you need."
 date: 2026-07-02
-updated: 2026-11-30
+updated: 2027-01-01
 tags: ["Exam Knowledge"]
 readingTime: 9
 lang: en
@@ -81,7 +81,7 @@ The SRC is administered by the examination boards of the German Sailing Associat
 
 ### SRC Exam Structure
 
-The theoretical SRC exam consists of a written multiple-choice questionnaire with **24 questions** in **30 minutes**, and you pass with **19 correct answers**. This is followed by writing down a distress, urgency, or safety message, plus a practical component with four tasks on a DSC radio.
+The theoretical SRC exam consists of a written multiple-choice questionnaire with **24 questions** in **30 minutes**, and you pass with **19 correct answers**. This is followed by two written English tasks of 15 minutes each: taking down an English distress, urgency or safety message and translating it into German, and translating a German marine radio text into English. In the practical part on the DSC radio, four mandatory tasks must succeed, plus at least two of up to three further ones.
 
 One notable difference from the UBI: the SRC exam includes an **English-language component**. You need to be able to receive and translate distress calls and translate German text into English, since international maritime radio communication is conducted in English.
 
@@ -105,7 +105,7 @@ There is good news for anyone who needs both certificates: if you already hold a
 
 One point is often underestimated for both certificates: the theory is only half the exam. For both the UBI and the SRC, the practical component at the radio equipment plays a major role in whether you pass.
 
-For the UBI, this includes correctly setting up the ATIS system, general equipment knowledge, and correctly carrying out distress, urgency, and safety messages according to the prescribed format. For the SRC, four tasks on a DSC radio are added, along with writing down an incoming distress, urgency, or safety message. If you rarely pick up a microphone in everyday life, don't underestimate this part, and practice operating the equipment specifically before the exam. Examination boards pay close attention to the correct sequence of steps, for example when transmitting a distress call, since in a real emergency there is no time to hesitate.
+For the UBI, this includes correctly setting up the ATIS system, general equipment knowledge, and correctly carrying out distress, urgency, and safety messages according to the prescribed format. For the SRC, four mandatory tasks and up to three further ones on a DSC radio are added, along with two written English tasks: taking down and translating a message, and translating a German text into English. If you rarely pick up a microphone in everyday life, don't underestimate this part, and practice operating the equipment specifically before the exam. Examination boards pay close attention to the correct sequence of steps, for example when transmitting a distress call, since in a real emergency there is no time to hesitate.
 
 ## Do You Need Both Certificates?
 
