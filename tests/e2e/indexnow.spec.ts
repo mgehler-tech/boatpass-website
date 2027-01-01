@@ -16,7 +16,6 @@ test('gemeldet werden nur neue, geänderte und entfernte Seiten', () => {
   const before = { '/a/': '1', '/b/': '1', '/weg/': '1' };
   expect(changedPaths(before, { '/a/': '1', '/b/': '2', '/neu/': '1' })).toEqual(['/b/', '/neu/', '/weg/']);
   expect(changedPaths(before, before)).toEqual([]);
-  expect(changedPaths(null, { '/a/': '1' })).toEqual(['/a/']);
 });
 
 test('der Hash reagiert auf Text, nicht auf Asset-Namen', () => {

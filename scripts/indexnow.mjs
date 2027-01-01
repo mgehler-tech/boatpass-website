@@ -10,7 +10,8 @@
  * Text in <main>, vergleicht ihn mit dem Stand, der gerade online ist
  * (/indexnow-state.json), und legt den neuen Stand in dist/ ab. So werden nur
  * Seiten gemeldet, deren Inhalt sich wirklich geändert hat, nicht bei jedem
- * täglichen Neubau alle. Beim ersten Mal (noch kein Stand online) alle.
+ * täglichen Neubau alle. Ist der Online-Stand nicht lesbar, wird nichts
+ * gemeldet. Alle Seiten wurden am 01.01.2027 einmal gemeldet.
  *
  * Der Schlüssel ist laut Protokoll öffentlich: Er liegt als /<KEY>.txt auf der
  * Website und belegt nur, dass die Meldung vom Betreiber kommt.
@@ -39,9 +40,8 @@ export function contentHash(html) {
   return createHash('sha256').update(text).digest('hex').slice(0, 16);
 }
 
-/** Neue, geänderte und entfernte Pfade. `before` = null: noch nie gemeldet, also alle. */
+/** Neue, geänderte und entfernte Pfade. */
 export function changedPaths(before, after) {
-  if (!before) return Object.keys(after);
   return [
     ...Object.keys(after).filter((p) => before[p] !== after[p]),
     ...Object.keys(before).filter((p) => !(p in after)),
@@ -63,11 +63,12 @@ function buildState() {
 async function prepare() {
   const after = buildState();
   writeFileSync(join(DIST, STATE_PATH), JSON.stringify(after));
-  const res = await fetch(SITE + STATE_PATH, { signal: AbortSignal.timeout(15_000) });
-  // Nur ein echtes 404 heißt „noch nie gemeldet“. Bei einer Störung lieber
-  // nichts melden als versehentlich alle Seiten.
-  if (!res.ok && res.status !== 404) throw new Error(`Online-Stand nicht lesbar: HTTP ${res.status}`);
-  const paths = changedPaths(res.ok ? await res.json() : null, after);
+  // Eigene Adresse je Lauf: Am 01.01.2027 sah der zweite Lauf den Stand des ersten
+  // nicht und meldete alle Seiten erneut, vermutlich wegen eines gecachten 404.
+  const res = await fetch(`${SITE}${STATE_PATH}?t=${Date.now()}`, { cache: 'no-store', signal: AbortSignal.timeout(15_000) });
+  console.log(`Online-Stand: HTTP ${res.status}, Cache ${res.headers.get('cf-cache-status')}, Alter ${res.headers.get('age') ?? 0} s`);
+  if (!res.ok) throw new Error('Online-Stand nicht lesbar, es wird nichts gemeldet.');
+  const paths = changedPaths(await res.json(), after);
   writeFileSync(PENDING, JSON.stringify(paths));
   console.log(`${paths.length} von ${Object.keys(after).length} Seiten geändert`);
   for (const p of paths.slice(0, 20)) console.log(`  ${p}`);
