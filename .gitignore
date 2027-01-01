@@ -31,3 +31,6 @@ pnpm-debug.log*
 /test-results/
 /playwright-report/
 /blob-report/
+
+# zuletzt an IndexNow gemeldeter Stand (nur im GitHub-Actions-Cache)
+.indexnow/

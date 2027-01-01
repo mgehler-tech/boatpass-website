@@ -3,31 +3,30 @@
  * Meldet geänderte Seiten an IndexNow (Bing, Yandex, Seznam, Naver …). Der
  * Bing-Index speist auch DuckDuckGo, Ecosia und Copilot. Google nimmt nicht teil.
  *
- *   node scripts/indexnow.mjs prepare   nach dem Build, vor dem Deploy
- *   node scripts/indexnow.mjs submit    nach dem Deploy
+ *   node scripts/indexnow.mjs [Datei mit dem zuletzt gemeldeten Stand]
  *
- * „prepare“ bildet je Sitemap-Seite einen Hash über Title, Description und den
- * Text in <main>, vergleicht ihn mit dem Stand, der gerade online ist
- * (/indexnow-state.json), und legt den neuen Stand in dist/ ab. So werden nur
- * Seiten gemeldet, deren Inhalt sich wirklich geändert hat, nicht bei jedem
- * täglichen Neubau alle. Ist der Online-Stand nicht lesbar, wird nichts
- * gemeldet. Alle Seiten wurden am 01.01.2027 einmal gemeldet.
+ * Läuft nach dem Deploy. Bildet je Sitemap-Seite einen Hash über Title,
+ * Description und den Text in <main> und vergleicht ihn mit dem zuletzt
+ * gemeldeten Stand. So werden nur Seiten gemeldet, deren Inhalt sich wirklich
+ * geändert hat, nicht bei jedem täglichen Neubau alle. Der Stand liegt im
+ * GitHub-Actions-Cache (daily-rebuild.yml) und nicht auf der Website: Cloudflare
+ * baut bei jedem Push auch selbst und würde ihn dort überschreiben. Ohne Stand
+ * (erster Lauf, Cache abgelaufen) wird er nur angelegt und nichts gemeldet; alle
+ * Seiten wurden am 01.01.2027 einmal gemeldet.
  *
  * Der Schlüssel ist laut Protokoll öffentlich: Er liegt als /<KEY>.txt auf der
  * Website und belegt nur, dass die Meldung vom Betreiber kommt.
  * https://www.indexnow.org/documentation
  */
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
-import { tmpdir } from 'node:os';
-import { join, resolve } from 'node:path';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const KEY = '03aa2b77b46efd9180a183d13da07aeb';
-export const STATE_PATH = '/indexnow-state.json';
 const SITE = 'https://boatpass.de';
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
-const PENDING = join(process.env.RUNNER_TEMP ?? tmpdir(), 'indexnow-pending.json');
+const STATE_FILE = fileURLToPath(new URL('../.indexnow/state.json', import.meta.url));
 
 /** Nur was Suchmaschinen als Inhalt lesen: gehashte Asset-Namen und Markup zählen nicht. */
 export function contentHash(html) {
@@ -60,23 +59,7 @@ function buildState() {
   return state;
 }
 
-async function prepare() {
-  const after = buildState();
-  writeFileSync(join(DIST, STATE_PATH), JSON.stringify(after));
-  // Eigene Adresse je Lauf: Am 01.01.2027 sah der zweite Lauf den Stand des ersten
-  // nicht und meldete alle Seiten erneut, vermutlich wegen eines gecachten 404.
-  const res = await fetch(`${SITE}${STATE_PATH}?t=${Date.now()}`, { cache: 'no-store', signal: AbortSignal.timeout(15_000) });
-  console.log(`Online-Stand: HTTP ${res.status}, Cache ${res.headers.get('cf-cache-status')}, Alter ${res.headers.get('age') ?? 0} s`);
-  if (!res.ok) throw new Error('Online-Stand nicht lesbar, es wird nichts gemeldet.');
-  const paths = changedPaths(await res.json(), after);
-  writeFileSync(PENDING, JSON.stringify(paths));
-  console.log(`${paths.length} von ${Object.keys(after).length} Seiten geändert`);
-  for (const p of paths.slice(0, 20)) console.log(`  ${p}`);
-}
-
-async function submit() {
-  const paths = existsSync(PENDING) ? JSON.parse(readFileSync(PENDING, 'utf8')) : [];
-  if (!paths.length) return console.log('Nichts zu melden.');
+async function submit(paths) {
   const body = JSON.stringify({
     host: new URL(SITE).host,
     key: KEY,
@@ -99,8 +82,24 @@ async function submit() {
   }
 }
 
+async function run(stateFile) {
+  const after = buildState();
+  const save = () => {
+    mkdirSync(dirname(stateFile), { recursive: true });
+    writeFileSync(stateFile, JSON.stringify(after));
+  };
+  if (!existsSync(stateFile)) {
+    save();
+    return console.log(`Kein früherer Stand: ${Object.keys(after).length} Seiten gemerkt, nichts gemeldet.`);
+  }
+  const paths = changedPaths(JSON.parse(readFileSync(stateFile, 'utf8')), after);
+  console.log(`${paths.length} von ${Object.keys(after).length} Seiten geändert`);
+  for (const p of paths.slice(0, 20)) console.log(`  ${p}`);
+  // Erst nach angenommener Meldung merken: Scheitert sie, versucht es der nächste Lauf erneut.
+  if (paths.length) await submit(paths);
+  save();
+}
+
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const run = { prepare, submit }[process.argv[2]];
-  if (!run) throw new Error('Aufruf: node scripts/indexnow.mjs prepare|submit');
-  await run();
+  await run(process.argv[2] ?? STATE_FILE);
 }
