@@ -9,8 +9,8 @@
  * Description und den Text in <main> und vergleicht ihn mit dem zuletzt
  * gemeldeten Stand. So werden nur Seiten gemeldet, deren Inhalt sich wirklich
  * geändert hat, nicht bei jedem täglichen Neubau alle. Der Stand liegt im
- * GitHub-Actions-Cache (daily-rebuild.yml) und nicht auf der Website: Cloudflare
- * baut bei jedem Push auch selbst und würde ihn dort überschreiben. Ohne Stand
+ * GitHub-Actions-Cache (daily-rebuild.yml) und nicht auf der Website: Ein Build,
+ * den Cloudflare selbst startet, würde ihn dort überschreiben. Ohne Stand
  * (erster Lauf, Cache abgelaufen) wird er nur angelegt und nichts gemeldet; alle
  * Seiten wurden am 01.01.2027 einmal gemeldet.
  *

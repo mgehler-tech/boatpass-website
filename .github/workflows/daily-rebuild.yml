@@ -15,7 +15,9 @@ concurrency:
 
 jobs:
   # Test-Sperre: Sind die E2E-Tests rot, läuft „rebuild“ nicht und die
-  # bisherige Version bleibt online.
+  # bisherige Version bleibt online. Das gilt nur, solange Cloudflare nicht selbst
+  # baut: Pages → boatpass-website → Settings → Branch control → „Enable automatic
+  # production branch deployments“ muss aus sein (ausgeschaltet am 01.01.2027).
   e2e:
     uses: ./.github/workflows/e2e-tests.yml
 
