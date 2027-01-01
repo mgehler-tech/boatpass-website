@@ -116,6 +116,27 @@ test.describe('Store chooser /app/', () => {
     // Drei Varianten stehen im Markup (allgemein, Binnen + See, Funk), genau eine ist sichtbar (Audit 3, K5).
     await expect(page.locator('.ac-qr svg:visible')).toHaveCount(1);
   });
+
+  // The radio prices live on the radio app page, not in the homepage pricing
+  // section. "Back to pricing" has to return to the price list that holds the
+  // chosen package, otherwise the visitor loses the offer they came from.
+  for (const { chooser, paket, back, prices } of [
+    { chooser: '/app/', paket: 'sbf', back: 'Zurück zu den Preisen', prices: '/#pricing' },
+    { chooser: '/app/', paket: 'funk', back: 'Zurück zu den Preisen', prices: '/funkschein-app/#preise' },
+    { chooser: '/en/app/', paket: 'sbf', back: 'Back to pricing', prices: '/en/#pricing' },
+    { chooser: '/en/app/', paket: 'funk', back: 'Back to pricing', prices: '/en/radio-certificate-app/#prices' },
+  ]) {
+    test(`${chooser}?paket=${paket}: back link returns to the price list with that package`, async ({ page }) => {
+      await page.goto(`${chooser}?paket=${paket}`);
+      const link = page.locator('.ac-back:visible');
+      await expect(link).toHaveCount(1);
+      await expect(link).toHaveText(back);
+      await link.click();
+      await expect(page).toHaveURL(new RegExp(`${prices}$`));
+      await expect(page.locator(new URL(prices, 'http://x').hash)).toBeInViewport();
+      await expect(page.locator(`a.hp-row--bundle[data-paket="${paket}"]`)).toBeVisible();
+    });
+  }
 });
 
 test.describe('License Finder full flow → Recommendation → Next step', () => {
