@@ -26,25 +26,6 @@ const motion =
 
 let lenis: Lenis | null = null;
 
-/* ── Lernweg unter 1024 px: Chips schalten den Screen ihrer Karte ──────── */
-function initJourney() {
-  document.querySelectorAll<HTMLElement>('[data-journey-step]').forEach((step) => {
-    const chips = Array.from(step.querySelectorAll<HTMLButtonElement>('[data-journey-chip]'));
-    const screens = Array.from(step.querySelectorAll<HTMLElement>('[data-journey-inline], [data-journey-live-inline]'));
-    chips.forEach((chip) => chip.addEventListener('click', () => {
-      const id = chip.dataset.journeyChip;
-      chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
-      screens.forEach((el) => {
-        const on = (el.dataset.journeyInline ?? el.dataset.journeyLiveInline) === id;
-        // Unsichtbare Screens laden träge; der gewählte soll sofort kommen.
-        if (on && el instanceof HTMLImageElement) el.loading = 'eager';
-        el.classList.toggle('is-active', on);
-      });
-      chip.scrollIntoView({ block: 'nearest', inline: 'nearest' });
-    }));
-  });
-}
-
 /* ── Lernweg unter 1024 px: Punkte zur Wischreihe ─────────────────────── */
 function initJourneyRow() {
   const row = document.querySelector<HTMLElement>('.hj-steps');
@@ -80,39 +61,30 @@ function initJourneyRow() {
   const goTo = (c: HTMLElement, behavior: ScrollBehavior) =>
     row.scrollTo({ left: c.offsetLeft - row.offsetLeft - parseFloat(getComputedStyle(row).paddingLeft), behavior });
   dots.forEach((d, i) => d.addEventListener('click', () => goTo(cards[i], motion ? 'smooth' : 'auto')));
-  // Per Tastatur auf einen Chip: Der Browser rollt nur ein Stück, dann zieht das
-  // Einrasten die Reihe zurück und der Fokus steht am Rand (WCAG 2.4.7). Darum
-  // selbst die ganze Karte holen und den Chip in seiner Zeile. Ohne Gleiten,
-  // sonst hängt der Fokus bei schnellem Tabben hinterher.
+  // Per Tastatur auf den Link einer Karte: Der Browser rollt nur ein Stück, dann
+  // zieht das Einrasten die Reihe zurück und der Fokus steht am Rand (WCAG 2.4.7).
+  // Darum selbst die ganze Karte holen. Ohne Gleiten, sonst hängt der Fokus bei
+  // schnellem Tabben hinterher.
   row.addEventListener('focusin', (e) => {
-    const chip = e.target as HTMLElement;
-    if (!small.matches || !chip.matches('[data-journey-chip]:focus-visible')) return;
+    const link = e.target as HTMLElement;
+    if (!small.matches || !link.matches('a:focus-visible')) return;
     requestAnimationFrame(() => {
-      if (document.activeElement !== chip) return;
-      const card = chip.closest<HTMLElement>('.hj-step')!;
-      const line = chip.closest<HTMLElement>('.hj-chips')!;
-      const outside = (el: HTMLElement, box: HTMLElement) => {
-        const a = el.getBoundingClientRect(), b = box.getBoundingClientRect();
-        return a.left < b.left ? a.left - b.left : Math.max(0, a.right - b.right);
-      };
-      if (outside(card, row)) goTo(card, 'auto');
-      const off = outside(chip, line);
-      if (off) line.scrollLeft += off + Math.sign(off) * 8; // Platz für den Fokusring
+      if (document.activeElement === link) goTo(link.closest<HTMLElement>('.hj-step')!, 'auto');
     });
   });
 }
 
-/* ── Belebte Screens: Balken füllen sich erst, wenn das Handy im Bild steht ── */
+/* ── Balken in den Ausschnitten füllen sich erst, wenn sie im Bild stehen ── */
 function initJourneyLive() {
   const io = new IntersectionObserver(
     (entries) => entries.forEach((e) => {
       if (!e.isIntersecting) return;
       io.unobserve(e.target);
-      e.target.closest('.hj-step')?.classList.add('is-seen');
+      e.target.classList.add('is-seen');
     }),
-    { threshold: 0.4 },
+    { threshold: 0.6 },
   );
-  document.querySelectorAll('.hj-shot').forEach((el) => io.observe(el));
+  document.querySelectorAll('.hj-lids').forEach((el) => io.observe(el.parentElement!));
 }
 
 /* ── Einblenden beim Scrollen ─────────────────────────────────────────────
@@ -233,5 +205,4 @@ if (motion) {
   root.classList.remove('h-motion');
 }
 
-initJourney();
 initJourneyRow();

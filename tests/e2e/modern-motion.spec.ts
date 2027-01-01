@@ -8,17 +8,20 @@ test.beforeEach(async ({ page }) => {
   await page.route(/plausible\.io/, r => r.abort());
 });
 
-test('mit Bewegung: Balken in den App-Screens füllen sich', async ({ page }) => {
+test('mit Bewegung: Balken in den Ausschnitten füllen sich erst im Bild', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto('/');
-  await page.locator('.hj-shot').first().scrollIntoViewIfNeeded();
-  await expect(page.locator('.hj-step').first()).toHaveClass(/is-seen/);
+  const cut = page.locator('.hj-exam .hj-cut');
+  await expect(cut).not.toHaveClass(/is-seen/);
+  await cut.scrollIntoViewIfNeeded();
+  await expect(cut).toHaveClass(/is-seen/);
+  await expect.poll(() => cut.locator('.hj-lids i').last().evaluate(e => getComputedStyle(e).transform)).toBe('matrix(0, 0, 0, 1, 0, 0)');
 });
 
 test('reduzierte Bewegung: keine Deckel über den Screens, kein Übergang', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
-  await expect(page.locator('.hj-live:visible')).toHaveCount(0);
+  await expect(page.locator('.hj-lids:visible')).toHaveCount(0);
   expect(await page.locator('.hh-panel').evaluate(e => getComputedStyle(e).getPropertyValue('view-transition-name'))).toMatch(/^(none|)$/);
 });
 
@@ -26,7 +29,7 @@ test.describe('ohne JavaScript', () => {
   test.use({ javaScriptEnabled: false });
   test('die fertigen Screens stehen im HTML', async ({ page }) => {
     await page.goto('/');
-    await expect(page.locator('.hj-live:visible')).toHaveCount(0);
+    await expect(page.locator('.hj-lids:visible')).toHaveCount(0);
   });
 });
 

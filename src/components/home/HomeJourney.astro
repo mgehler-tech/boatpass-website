@@ -1,21 +1,26 @@
 ---
-// Lernweg – vier Etappen. Die Reihenfolge ist inhaltlich begründet (starten,
-// verstehen, messen, prüfen), deshalb trägt jede Etappe eine kleine, weiche
-// Nummer vor dem Titel. Bewusst ohne Fortschrittslinie und Trennlinien:
-// Harte Linien wirken technisch (PRODUCT.md, Anti-References).
+// Lernweg – fünf Bühnen mit Aufnahmen aus der App, Überschriften wie im
+// Store-Set „Seekarte“ (Anordnung A, Entscheidung vom 01.01.2027).
 //
-// Desktop (≥1024px): vier Spalten nebeneinander, jede Etappe mit ihrem eigenen,
-// ganzen Handy. Ein gemeinsames Handy für mehrere Etappen ließ offen, zu welcher
-// es gehört; eine Aufklappliste versteckte drei von vier Texten; angeschnittene
-// Handys zeigten zu wenig von den Screens.
-// Darunter (<1024px): dieselben Etappen als Wischreihe.
-// Die Chips unter jedem Handy schalten nur dessen Screen (aria-pressed, home-motion.ts).
-// Das Quiz und die Fragebögen haben eine eigene Zeile unter den Etappen; unter
+// Jede Bühne zeigt ein ganzes Handy und davor einen Ausschnitt derselben
+// Aufnahme in Lesegröße. Der Ausschnitt deckt im Handy genau die Stelle ab, aus
+// der er stammt (--y = Höhe im Handy), damit nichts doppelt dasteht. Die
+// Navigation hat kein Handy: Karte und Lösungsweg passen auf keinen Bildschirm.
+//
+// Desktop (≥1024px): zwei Bühnen, Navigation über die ganze Breite, zwei Bühnen;
+// ab 1200px steht der Text neben dem Handy, darunter ist dafür kein Platz.
+// Unter 1024px: die vier Handy-Bühnen als Wischreihe, dann die Navigation.
+//
+// Verworfen: ein gemeinsames Handy für mehrere Etappen (unklar, zu welcher es
+// gehört), eine Aufklappliste (versteckte drei von vier Texten), angeschnittene
+// Handys und vier schmale Spalten (Screens nicht lesbar).
+// Die Lichter-Bühne (Nachtfahrt) kommt erst, wenn die App sie freischaltet.
+//
+// Das Quiz und die Fragebögen haben eine eigene Zeile unter den Bühnen; unter
 // 1024px ist das Quiz zugeklappt, weil das Hero-Quiz nur einen Bildschirm vorher kommt.
 import { Image } from 'astro:assets';
 import SectionHead from './SectionHead.astro';
 import QuizDemo from './QuizDemo.astro';
-import JourneyLive from './JourneyLive.astro';
 import StoreBadges from '../StoreBadges.astro';
 import { useTranslations } from '../../i18n/index';
 interface Props {
@@ -24,70 +29,70 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = useTranslations(lang);
-const h = t.home;
+const s = t.steps;
 const de = lang === 'de';
 
-// Echte App-Screens (iOS 2.0, Simulator, 9:41, einheitliche Demodaten) als
-// journey/<name>.<lang>.webp. Je Etappe mehrere Screens; die Chips schalten sie.
+// journey/<name>.<lang>.webp: Handy-Aufnahmen 900 × 1957, Ausschnitte in voller Auflösung.
 const files = import.meta.glob<{ default: ImageMetadata }>('../../assets/images/journey/*.webp', { eager: true });
 const shot = (name: string) => files[`../../assets/images/journey/${name}.${lang}.webp`].default;
 
-// Der Screen, der die Etappe am besten zeigt: Er steht zuerst da.
-const LEAD = [0, 1, 0, 2];
+const PHONE = { widths: [252, 504, 756], sizes: '(min-width: 1200px) 236px, 202px' };
+const CARD = { widths: [360, 720, 1000], sizes: '(min-width: 1200px) 358px, 294px' };
 
-// Reihenfolge je Etappe = Reihenfolge der Chips in home.journeyChips.
-const screens: { name: string; alt: string }[][] = de
-  ? [
-      [
-        { name: 'start', alt: 'BoatPass App – Startbildschirm mit Lernplan, Prüfungsreife und Plan für heute' },
-        { name: 'plan', alt: 'BoatPass App – Lernplan mit Prüfungstermin, Prüfungsreife und Tagesziel' },
-        { name: 'topics', alt: 'BoatPass App – Themenübersicht mit Fortschritt je Thema' },
-      ],
-      [
-        { name: 'picture', alt: 'BoatPass App – Bildfrage zu Tafelzeichen mit richtiger Antwort' },
-        { name: 'explain', alt: 'BoatPass App – Erklärung zur Antwort mit Merkhilfe' },
-        { name: 'nav', alt: 'BoatPass App – Navigationsaufgabe 9, Teil 7: Lösungsweg auf der Karte mit Kurslinie, GPS-Ort und Peilungen zu den Leuchttürmen Neuwerk und Alte Weser' },
-      ],
-      [
-        { name: 'logbook', alt: 'BoatPass App – Logbuch mit Prüfungsreife und Fortschritt je Thema' },
-        { name: 'knots', alt: 'BoatPass App – Knotenkunde: Palstek Schritt für Schritt' },
-      ],
-      [
-        { name: 'sheets', alt: 'BoatPass App – Prüfung mit den 15 amtlichen Prüfungsbögen' },
-        { name: 'curve', alt: 'BoatPass App – Zufallsprüfung mit Formkurve der letzten Prüfungen' },
-        { name: 'result', alt: 'BoatPass App – bestandene Prüfung mit Ergebnis nach Bereichen' },
-      ],
-    ]
-  : [
-      [
-        { name: 'start', alt: 'BoatPass app – home screen with study plan, exam readiness and plan for today' },
-        { name: 'plan', alt: 'BoatPass app – study plan with exam date, exam readiness and daily goal' },
-        { name: 'topics', alt: 'BoatPass app – topic overview with progress per topic' },
-      ],
-      [
-        { name: 'picture', alt: 'BoatPass app – picture question on signs with the correct answer' },
-        { name: 'explain', alt: 'BoatPass app – explanation of the answer with mnemonic' },
-        { name: 'nav', alt: 'BoatPass app – navigation task 9, part 7: solution on the chart with course line, GPS position and bearings to the Neuwerk and Alte Weser lighthouses' },
-      ],
-      [
-        { name: 'logbook', alt: 'BoatPass app – logbook with exam readiness and progress per topic' },
-        { name: 'knots', alt: 'BoatPass app – knots: bowline step by step' },
-      ],
-      [
-        { name: 'sheets', alt: 'BoatPass app – exam with the 15 official exam sheets' },
-        { name: 'curve', alt: 'BoatPass app – random exam with progress curve of recent exams' },
-        { name: 'result', alt: 'BoatPass app – passed exam with results by section' },
-      ],
-    ];
+// Balken in den Ausschnitten, die sich beim Hinscrollen füllen: links, oben,
+// Breite, Höhe in Pixeln des Ausschnitts. Bei neuen Aufnahmen neu messen.
+type Lid = [number, number, number, number];
+const lidStyle = ([x, y, w, h]: Lid, img: ImageMetadata, i: number) =>
+  `left:${((x / img.width) * 100).toFixed(2)}%;top:${((y / img.height) * 100).toFixed(2)}%;width:${((w / img.width) * 100).toFixed(2)}%;height:${((h / img.height) * 100).toFixed(2)}%;--i:${i}`;
 
-const steps = t.steps.items.map((item, i) => ({
-  ...item,
-  // Schlichte Ziffer statt „01“: führende Nullen lesen sich wie ein Zähler.
-  num: String(i + 1),
-  screens: screens[i].map((sc, k) => ({ ...sc, src: shot(sc.name), chip: h.journeyChips[i][k] })),
-}));
-const chipsLabel = de ? 'Screen wählen' : 'Choose screen';
-const dotLabel = (n: number, title: string) => (de ? `Etappe ${n}: ${title}` : `Stage ${n}: ${title}`);
+interface Stage {
+  key: 'answer' | 'ready' | 'exam' | 'knot';
+  alt: string;
+  /** Aufnahme gibt es hell und dunkel; gezeigt wird die zum Seitenmodus passende. */
+  modes?: boolean;
+  /** Oberkante des Ausschnitts in Prozent der Handyhöhe; ohne = nur das Handy. */
+  y?: number;
+  lids?: Lid[];
+  href?: string;
+}
+const stages: Stage[] = [
+  {
+    key: 'answer',
+    alt: de
+      ? 'BoatPass App: Bildfrage zum Nord-Kardinalzeichen mit richtiger Antwort, Erklärung und Merkhilfe „Gefahr im Süden, nördlich vorbei“'
+      : 'BoatPass app: picture question on the north cardinal mark with the correct answer, explanation and the mnemonic “hazard to the south, pass to the north”',
+    y: de ? 79.2 : 73.4, // Englische Erklärung ist kürzer, die Merkhilfe steht höher
+  },
+  {
+    key: 'ready',
+    alt: de
+      ? 'BoatPass App: Lernplan. Der Fragebogen sitzt am 24. April, 21 Tage vor der Prüfung am 15. Mai. Prüfungsreife 80 Prozent'
+      : 'BoatPass app: study plan. Question sheet solid by 24 April, 21 days before the exam on 15 May. Exam readiness 80 percent',
+    modes: true,
+    y: 14.6,
+    lids: [[46, de ? 661 : 710, 822, 27]],
+  },
+  {
+    key: 'exam',
+    alt: de
+      ? 'BoatPass App: bestandene Prüfung mit 97 Prozent. Basisfragen 7 von 7, See-Fragen 22 von 23, Navigationsaufgabe 9 von 9'
+      : 'BoatPass app: passed exam with 97 percent. Basic questions 7 of 7, sea questions 22 of 23, navigation task 9 of 9',
+    y: 46.2,
+    lids: [88, 269, 450].map((y): Lid => [22, y - 2, 1018, 34]),
+  },
+  {
+    key: 'knot',
+    alt: de ? 'BoatPass App: Palstek, Schritt 2 von 3, mit Anleitung und Wiedergabe' : 'BoatPass app: bowline, step 2 of 3, with instructions and playback',
+    href: de ? '/blog/wichtigste-knoten-sbf/' : '/en/blog/most-important-knots-sbf/',
+  },
+];
+const chartAlt = de
+  ? 'Seekarte aus einer Navigationsaufgabe: Kurslinie rwK 081° ab Accumer Ee, Peilungen zur Otzumer Balje (035°) und zur Kirche (115°), beobachteter Ort um 10:15 Uhr'
+  : 'Chart from a navigation task: course line rwK 081° from Accumer Ee, bearings to Otzumer Balje (035°) and the church (115°), observed position at 10:15';
+const solutionAlt = de
+  ? 'Lösungsweg. 1: Die westlichste der drei Kirchen auf Spiekeroog in der Karte suchen. Kirchen sind mit einem Kreuzsymbol eingezeichnet. 2: Gegenpeilungen bilden: Gezeichnet wird vom Objekt zurück zum Boot. 115° wird 295°, 035° wird 215°. 3: Von der Kirche eine Linie nach Westnordwest (295°) ziehen, von der Tonne eine Linie nach Südwest (215°). 4: Den Schnittpunkt markieren und mit „Ob 10:15“ beschriften.'
+  : 'Worked solution. 1: Find the westernmost of the three churches on Spiekeroog on the chart. Churches are shown with a cross symbol. 2: Work out the reciprocals: you draw back from the object to the boat. 115° becomes 295°, 035° becomes 215°. 3: From the church draw a line towards west-north-west (295°), from the buoy a line towards south-west (215°). 4: Mark the intersection and label it “Ob 10:15”.';
+const dotLabel = (n: number, title: string) => (de ? `Bild ${n}: ${title}` : `Picture ${n}: ${title}`);
 const quizOpen = de ? '10 echte Fragen ausprobieren' : 'Try 10 real questions';
 // Eigene Zeile unter den Etappen: Quiz und Fragebögen der Website.
 const tryTitle = de ? 'Teste dich gleich hier' : 'Test yourself right here';
@@ -100,71 +105,60 @@ const papers = de
   : [{ href: '/en/sbf-inland-exam-questions/practice-test/', label: 'Inland exam paper' }, { href: '/en/sbf-coastal-exam-questions/practice-test/', label: 'Coastal exam paper' }];
 ---
 
-
 <section id="features" class="hj h-section" aria-labelledby="hj-title">
   <div class="h-container">
     <SectionHead
-      title={t.steps.title}
-      lede={t.steps.subtitle}
+      title={s.title}
+      lede={s.subtitle}
       id="hj-title"
       layout="split"
     />
 
-    <div class="hj-grid" data-journey>
-        <ol class="hj-steps" data-row-label={de ? 'Etappen, seitlich scrollen' : 'Stages, scroll sideways'}>
-          {steps.map((step, i) => (
-            <li class="hj-step" data-journey-step={i}>
-              <div class="hj-body">
-                <div class="hj-head">
-                  <span class="hj-marker h-num" aria-hidden="true">{step.num}</span>
-                  <h3 class="hj-title">{step.title}</h3>
-                </div>
-                <p class="hj-desc">{step.desc}</p>
-                <!-- Handy der Etappe, darunter die Chips für seine Screens. -->
-                <div class="hj-media">
-                  <ul class="h-tags hj-chips" aria-label={chipsLabel}>
-                    {step.screens.map((sc, k) => (
-                      <li>
-                        <button
-                          type="button"
-                          class="h-tag hj-chip"
-                          aria-pressed={k === LEAD[i] ? 'true' : 'false'}
-                          data-journey-chip={`${i}-${k}`}
-                        >{sc.chip}</button>
-                      </li>
-                    ))}
-                  </ul>
-                  <figure class="hj-shot">
-                    <div class="h-phone hj-shot-phone">
-                      <div class="h-phone-screen">
-                        {step.screens.map((sc, k) => (
-                          <Image
-                            src={sc.src}
-                            alt={sc.alt}
-                            widths={[240, 480, 560]}
-                            sizes="(min-width: 1024px) 264px, 204px"
-                            quality={78}
-                            loading="lazy"
-                            class:list={['hj-inline', { 'is-active': k === LEAD[i] }]}
-                            data-journey-inline={`${i}-${k}`}
-                          />
-                        ))}
-                        {step.screens.map((sc, k) => (
-                          <span class:list={['hj-live', { 'is-active': k === LEAD[i] }]} data-journey-live-inline={`${i}-${k}`} aria-hidden="true"><JourneyLive name={sc.name} /></span>
-                        ))}
-                      </div>
-                    </div>
-                  </figure>
+    <div class="hj-grid">
+      <ul class="hj-steps" role="list" data-row-label={de ? 'Funktionen, seitlich scrollen' : 'Features, scroll sideways'}>
+        {stages.map((st) => (
+          <li class:list={['hj-stage', 'hj-step', `hj-${st.key}`]}>
+            <div class="hj-text">
+              <h3 class="hj-title">{s[st.key].title}</h3>
+              <p class="hj-desc">{s[st.key].desc}</p>
+              {st.key === 'knot' && <a class="h-link hj-link" href={st.href}>{s.knot.link}</a>}
+            </div>
+            <div class="hj-scene">
+              <div class="h-phone hj-shot">
+                <div class="h-phone-screen">
+                  <Image src={shot(st.key)} alt={st.alt} {...PHONE} quality={80} loading="lazy" class:list={[st.modes && 'hj-day']} />
+                  {st.modes && <Image src={shot(`${st.key}-dark`)} alt={st.alt} {...PHONE} quality={80} loading="lazy" class="hj-night" />}
                 </div>
               </div>
-            </li>
-          ))}
-        </ol>
-        <div class="hj-dots h-js-only" role="group" aria-label={de ? 'Etappe wählen' : 'Choose a stage'}>
-          {steps.map((step, i) => <button type="button" data-hj-dot={i} aria-current={i === 0 ? 'true' : undefined} aria-label={dotLabel(i + 1, step.title)}></button>)}
+              {st.y && (
+                <div class="hj-cut" style={`--y:${st.y}`}>
+                  <Image src={shot(`${st.key}-card`)} alt="" {...CARD} quality={84} loading="lazy" class:list={[st.modes && 'hj-day']} />
+                  {st.modes && <Image src={shot(`${st.key}-card-dark`)} alt="" {...CARD} quality={84} loading="lazy" class="hj-night" />}
+                  {st.lids && (
+                    <div class="hj-lids" aria-hidden="true">
+                      {st.lids.map((l, i) => <i style={lidStyle(l, shot(`${st.key}-card`), i)}></i>)}
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
+          </li>
+        ))}
+      </ul>
+      <div class="hj-dots h-js-only" role="group" aria-label={de ? 'Bild wählen' : 'Choose a picture'}>
+        {stages.map((st, i) => <button type="button" data-hj-dot={i} aria-current={i === 0 ? 'true' : undefined} aria-label={dotLabel(i + 1, s[st.key].title)}></button>)}
+      </div>
+
+      <div class="hj-stage hj-nav">
+        <div class="hj-text">
+          <h3 class="hj-title">{s.nav.title}</h3>
+          <p class="hj-desc">{s.nav.desc}</p>
         </div>
-      <StoreBadges lang={lang} height={48} position="journey" class="hj-get" />
+        <div class="hj-cut hj-chart"><Image src={shot('chart')} alt={chartAlt} widths={[360, 720, 1098]} sizes="(min-width: 1240px) 582px, (min-width: 700px) 52vw, 92vw" quality={84} loading="lazy" /></div>
+        <div class="hj-cut hj-solution"><Image src={shot('solution')} alt={solutionAlt} widths={[360, 720, 1126]} sizes="(min-width: 1240px) 402px, (min-width: 700px) 36vw, 88vw" quality={86} loading="lazy" /></div>
+      </div>
     </div>
+    <StoreBadges lang={lang} height={48} position="journey" class="hj-get" />
 
     <div class="hj-try">
       <div class="hj-try-intro h-js-only">
@@ -201,85 +195,95 @@ const papers = de
 </section>
 
 <style is:global>
-  .hj { background: var(--h-paper); }
-
-  .hj-grid {
-    position: relative;
-    margin-top: clamp(48px, 6vw, 80px);
+  .hj {
+    background: var(--h-paper);
+    /* Helle Seekarte und Marine wie im Store-Set; Tiefenlinien als Maske. */
+    --hj-top: #E4EFFB;
+    --hj-bottom: #C9DFF4;
+    --hj-line: #7FA9D6;
+    --hj-desc: #3E4A66;
+    --hj-link: #1F3FC0;
+    --hj-contour: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 570 604' preserveAspectRatio='xMidYMid slice' fill='none' stroke='%23000' stroke-width='1.3'%3E%3Cpath d='M-20 470C80 420 150 500 260 452S430 330 600 372M-20 520C90 474 168 548 280 500S440 388 600 424M-20 566C100 528 190 590 300 548S460 446 600 476M-20 612C120 580 210 628 320 596S480 508 600 530M300 -20C330 60 420 70 470 20S560 30 600 60M250 -20C290 110 430 124 496 66S570 84 600 104'/%3E%3C/svg%3E");
   }
+  html.dark .hj { --hj-line-o: 0.24; --hj-top: #1B2A4A; --hj-bottom: #152039; --hj-line: #4C6FA6; --hj-desc: #A3AEC6; --hj-link: #86A8FF; }
 
-  /* Etappen ohne Linie und ohne Trennlinien: Abstand trennt sie. */
+  .hj-grid { display: grid; gap: 20px; margin-top: clamp(36px, 5vw, 72px); }
   .hj-steps { margin: 0; padding: 0; list-style: none; }
-  .hj-step { position: relative; }
-  .hj-step + .hj-step { margin-top: clamp(48px, 11vw, 64px); }
 
-  .hj-head { display: flex; align-items: center; gap: 14px; }
-  /* Nummer als kleiner, weicher Kreis vor dem Titel statt als Kästchen auf
-     einer Linie. */
-  .hj-marker {
-    flex: none;
-    display: grid;
-    place-items: center;
-    width: 30px;
-    height: 30px;
-    border-radius: var(--h-r-pill);
-    background: var(--h-blue-wash);
-    color: var(--h-blue-ink);
-    font-family: var(--h-sans);
-    font-size: var(--h-t2);
-    font-weight: 600;
-    line-height: 1;
+  .hj-stage {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    isolation: isolate;
+    border-radius: var(--h-r-lg);
+    background: linear-gradient(180deg, var(--hj-top), var(--hj-bottom));
   }
+  .hj-stage::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--hj-line);
+    opacity: var(--hj-line-o, 0.34);
+    -webkit-mask: var(--hj-contour) no-repeat right bottom / cover;
+    mask: var(--hj-contour) no-repeat right bottom / cover;
+  }
+  .hj-exam { --hj-top: #16306B; --hj-bottom: #0E1F4B; --hj-line: #7C9BE0; --hj-desc: #BFCBE8; --h-ink: #F3F6FD; }
+  html.dark .hj-exam { --hj-top: #1C3672; --hj-bottom: #142858; --hj-line: #7C9BE0; --hj-desc: #BFCBE8; }
+
   .hj-title {
     margin: 0;
     font-family: var(--h-display);
-    word-spacing: var(--h-ws);
+    word-spacing: 0.06em;
     font-stretch: 84%;
     font-weight: 700;
-    font-size: clamp(var(--h-t7), 3.4vw, 2.8rem);
-    line-height: 1;
-    letter-spacing: -0.015em;
+    font-size: 1.625rem;
+    line-height: 1.06;
+    letter-spacing: -0.012em;
     color: var(--h-ink);
+    text-wrap: balance;
   }
-  .hj-desc {
-    margin: 14px 0 20px;
-    max-width: 46ch;
-    font-size: var(--h-t5);
-    line-height: 1.6;
-    color: var(--h-muted);
-  }
+  .hj-desc { margin: 12px 0 0; font-size: var(--h-t4); line-height: 1.5; color: var(--hj-desc); text-wrap: pretty; }
+  .hj .hj-link { margin-top: 6px; color: var(--hj-link); }
 
-  /* Chips als Schalter für die Screens der Etappe. Ohne JS bleiben sie reine
-     Beschriftung (kein Zeiger, kein Fokus-Versprechen). */
-  .hj-chip {
-    display: block;
-    min-height: 32px;
-    padding: 5px 12px;
-    background: transparent;
-    cursor: default;
-    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+  /* Handy mit Ausschnitt davor: --pw Handybreite, --cw Breite des Ausschnitts,
+     --dx Versatz aus der Mitte. Die Höhe ergibt sich aus der Aufnahme. */
+  .hj-scene { position: relative; width: var(--pw); height: calc(var(--pw) * 2.099); }
+  .hj .hj-shot { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14), 0 28px 56px -24px rgba(8, 18, 48, 0.5); }
+  .hj-shot .h-phone-screen { aspect-ratio: 900 / 1957; }
+  .hj-cut { border-radius: 18px; box-shadow: 0 2px 6px rgba(8, 18, 48, 0.1), 0 22px 44px -16px rgba(8, 18, 48, 0.42); }
+  .hj-cut img { display: block; width: 100%; height: auto; }
+  .hj-scene .hj-cut {
+    position: absolute;
+    top: calc(var(--y) * 1%);
+    left: 50%;
+    width: var(--cw);
+    margin-left: calc(var(--cw) / -2 + var(--dx, 0px));
   }
-  .h-js .hj-chip { cursor: pointer; }
-  .h-js .hj-chip:hover { border-color: var(--h-blue); }
-  .h-js .hj-chip[aria-pressed='true'] {
-    border-color: var(--h-btn);
-    background: var(--h-btn);
-    color: #fff;
-  }
-  .hj-chip:focus-visible { outline: 2px solid var(--h-blue); outline-offset: 2px; }
-  html:not(.h-js) .hj-chip { pointer-events: none; }
+  .hj-answer .hj-cut { border-radius: 14px; }
+  /* Englisch: so hoch, dass auch der Knopf „Next“ unter der Merkhilfe ganz verdeckt ist. */
+  .hj-answer .hj-cut:lang(en) { padding-block: max(5px, calc((var(--pw) * 0.43 - var(--cw) * 0.295) / 2)); background: #FFF7E6; }
+  .hj-exam .hj-cut { padding: 24px 18px 20px; background: #fff; }
+  .hj-chart { overflow: hidden; }
+  .hj-solution { padding: 18px 18px 20px; background: #F8FAFC; }
 
-  .hj-shot { margin: 0; }
-  /* Nur der gezeigte Screen steht im Layout: Die anderen laden erst beim
-     Antippen (Audit 3, E2) und stehen nicht im Zugänglichkeitsbaum (X11). */
-  .hj-shot .hj-inline { display: none; }
-  .hj-shot .hj-inline.is-active { display: block; }
-  .h-js .hj-dots, .h-js .hj-quizopen { display: none; }
-  /* Unter 1024px: Wischreihe mit einem großen Handy je Etappe. */
+  /* Lernplan passend zum Seitenmodus; das andere Bild wird gar nicht geladen. */
+  html:not(.dark) .hj-night, html.dark .hj-day { display: none !important; }
+
+  /* Unter 1200px: Text oben, Handy darunter. */
+  @media (max-width: 1199.98px) {
+    /* Handys einer Zeile stehen auf gleicher Höhe, auch wenn ein Text länger ist. */
+    .hj-step { display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+    .hj-scene { --pw: 216px; --cw: min(280px, 76vw); margin-inline: auto; }
+    /* Etwas breiter: Die Karte muss die Zeile „noch 23 Tage“ daneben ganz abdecken. */
+    .hj-ready .hj-scene { --cw: min(294px, 79vw); }
+    .hj-ready .hj-cut { margin-top: 7px; }
+  }
+  /* Unter 1024px: Wischreihe mit einem Handy je Karte. */
   @media (max-width: 1023.98px) {
     .hj-steps {
       display: flex;
-      gap: 16px;
+      gap: 14px;
       margin-inline: calc(-1 * var(--h-gutter));
       padding: 0 var(--h-gutter);
       overflow-x: auto;
@@ -289,68 +293,52 @@ const papers = de
     }
     .hj-steps::-webkit-scrollbar { display: none; }
     .hj-steps:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -3px; }
-    .hj-step {
-      flex: none;
-      width: min(300px, 80vw);
-      padding: 24px;
-      border-radius: var(--h-r-lg);
-      background: var(--h-paper-2);
-      scroll-snap-align: start;
-    }
-    .hj-step + .hj-step { margin-top: 0; }
-    .hj-body { display: flex; flex-direction: column; }
-    .hj-media { order: -1; margin-bottom: 24px; }
-    /* Chips als eine wischbare Zeile unter dem Handy (Audit 2, R5). */
-    .hj-media { display: flex; flex-direction: column-reverse; gap: 16px; }
-    .hj-media .hj-chips { flex-wrap: nowrap; gap: 6px; margin: 0 -24px; padding: 3px 24px; overflow-x: auto; scrollbar-width: none; }
-    .hj-media .hj-chips::-webkit-scrollbar { display: none; }
-    .hj-media .hj-chips li { flex: none; }
-    .hj-media .hj-chip { min-height: 40px; white-space: nowrap; }
-    html:not(.h-js) .hj-media .hj-chips { display: none; }
-    .hj-shot-phone { --pw: 204px; margin-inline: auto; }
-    .hj-get.store-badges, .h-js .hj-try-intro, .hj-papers-label { display: none; }
-    .hj-papers { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 24px; margin: 8px 0 0; }
-    .hj-papers .h-link { display: inline-flex; align-items: center; min-height: 44px; }
-    .hj .hj-title { font-size: var(--h-t6); line-height: 1.1; }
-    .hj .hj-desc { margin: 10px 0 0; font-size: var(--h-t4); line-height: 1.5; }
-    .h-js .hj-dots { display: flex; justify-content: center; margin-top: 12px; }
+    .hj-step { flex: none; width: min(312px, 84vw); gap: 20px; padding: 28px 22px 32px; scroll-snap-align: start; }
+
+    .h-js .hj-dots { display: flex; justify-content: center; margin-top: -8px; }
     .hj-dots button { display: grid; place-items: center; min-width: 32px; height: 44px; padding: 0 4px; border: 0; background: none; cursor: pointer; }
     .hj-dots button::before { content: ''; width: 8px; height: 8px; border-radius: var(--h-r-pill); background: var(--h-line-2); transition: width 0.25s var(--h-ease), background-color 0.25s ease; }
     .hj-dots button[aria-current]::before { width: 22px; background: var(--h-blue); }
     .hj-dots button:focus-visible { outline: 3px solid var(--h-blue); outline-offset: -4px; border-radius: var(--h-r-sm); }
-    .hj-quizslot { margin-top: 16px; text-align: center; }
+
+    .hj-nav { padding: 30px 14px 16px; }
+    .hj-nav .hj-text { padding: 0 8px; }
+    .hj-nav .hj-title { font-size: 1.9rem; }
+    .hj-nav .hj-chart { margin-top: 20px; }
+    .hj-nav .hj-solution { margin-top: 10px; padding: 14px 12px 16px; }
+
+    .hj-get.store-badges, .h-js .hj-try-intro, .hj-papers-label { display: none; }
+    .hj-papers { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 24px; margin: 8px 0 0; }
+    .hj-papers .h-link { display: inline-flex; align-items: center; min-height: 44px; }
+    .hj-quizslot { margin-top: 24px; text-align: center; }
     .h-js .hj-quizopen { display: inline-flex; font-family: inherit; cursor: pointer; }
     .h-js .hj-quizslot.is-open .hj-quizopen { display: none; }
     .hj-quizslot:not(.is-open) .hq { display: none !important; }
     .hj-quizslot .hq { text-align: left; margin: 8px auto 0; }
   }
-  @media (min-width: 640px) and (max-width: 1023.98px) {
-    .hj-steps { gap: 20px; }
-    .hj-step { width: 320px; }
+  /* Tablet: Karte und Lösungsweg schon nebeneinander. */
+  @media (min-width: 700px) and (max-width: 1023.98px) {
+    .hj-nav { display: grid; grid-template-columns: minmax(0, 582fr) minmax(0, 438fr); gap: 24px 20px; align-items: center; padding: 34px 28px 32px; }
+    .hj-nav .hj-text { grid-column: 1 / -1; padding: 0; }
+    .hj-nav .hj-chart, .hj-nav .hj-solution { margin-top: 0; }
   }
 
   @media (min-width: 1024px) {
-    /* Vier Spalten; Titel, Text und Handys stehen je auf einer Linie (subgrid). */
-    .hj-steps {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      grid-template-rows: auto auto auto;
-      column-gap: clamp(20px, 2.6vw, 36px);
-    }
-    .hj-step, .hj-body { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
-    .hj-step + .hj-step { margin-top: 0; }
-    .hj-head { gap: 10px; align-items: start; }
-    .hj-title { font-size: clamp(1.25rem, 1.75vw, 1.5625rem); line-height: 1.15; padding-top: 1px; }
-    .hj-desc { margin: 10px 0 24px; font-size: var(--h-t3); line-height: 1.55; text-wrap: pretty; }
-    .hj-media { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 16px; }
-    .hj-shot { container-type: inline-size; }
-    .hj-shot-phone { --pw: min(100cqi, 264px); margin-inline: auto; }
+    .hj-grid { grid-template: 'answer ready' 'nav nav' 'exam knot' / minmax(0, 1fr) minmax(0, 1fr); }
+    .hj-steps { display: contents; }
+    .hj-dots, .hj-quizopen { display: none !important; }
+    .hj-answer { grid-area: answer; }
+    .hj-ready { grid-area: ready; }
+    .hj-exam { grid-area: exam; }
+    .hj-knot { grid-area: knot; }
+    .hj-nav { grid-area: nav; }
 
-    /* Untereinander statt als Pillen: In der schmalen Spalte brächen sie um. */
-    .hj-chips { flex-direction: column; flex-wrap: nowrap; gap: 2px; }
-    .h-js .hj-chip { width: 100%; min-height: 36px; padding: 7px 12px; border: 0; border-radius: var(--h-r-md); font: inherit; font-size: var(--h-t2); text-align: left; color: var(--h-muted); }
-    .h-js .hj-chip:hover { color: var(--h-ink); }
-    .h-js .hj-chip[aria-pressed='true'] { background: var(--h-blue-wash); color: var(--h-blue-ink); font-weight: 600; }
+    .hj-step { padding: 34px 34px 36px; }
+
+    .hj-nav { display: grid; grid-template-columns: minmax(0, 582fr) minmax(0, 438fr); gap: 30px 36px; align-items: center; padding: 46px 52px 52px; }
+    .hj-nav .hj-text { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: end; gap: 40px; }
+    .hj-nav .hj-title { font-size: clamp(1.9rem, 3.4vw, 2.9rem); line-height: 1; }
+    .hj-nav .hj-desc { margin: 0; padding-bottom: 4px; }
     .hj-get { margin-top: 40px; }
 
     /* Quiz: links worum es geht, rechts die Karte. */
@@ -368,39 +356,29 @@ const papers = de
     .hj-papers-label { flex-basis: 100%; }
   }
 
-  /* ── Belebte Screens (JourneyLive): Deckel über den Balken ziehen sich
-     zurück, sobald der Screen gezeigt wird. Nur mit h-motion. ── */
-  .hj-live { display: none; }
-  .h-motion .hj-live { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
-  .hj-lid {
-    position: absolute;
-    border-radius: var(--h-r-pill);
-    background: #D4DCE5;
-    transform-origin: 100% 50%;
+  /* Ab 1200px: Text neben dem Handy, alles wächst mit der Handybreite. */
+  @media (min-width: 1200px) {
+    .hj-step { --pw: clamp(244px, 20.4vw, 252px); height: calc(var(--pw) * 2.099 + 83px); padding: 40px 0 0 34px; }
+    .hj-step .hj-text { width: calc(100% - var(--pw) - 44px); }
+    .hj-step .hj-title { font-size: 1.6875rem; }
+    .hj-scene { --cw: calc(var(--pw) * 1.365); --dx: calc(var(--pw) * -0.127); position: absolute; right: 28px; top: 40px; }
+    /* Beim Lernplan sitzt der Ausschnitt oben, deshalb steht der Text unten. */
+    .hj-ready .hj-scene { --cw: calc(var(--pw) * 1.42); --dx: calc(var(--pw) * -0.155); }
+    .hj-ready .hj-text { position: absolute; left: 34px; bottom: 34px; width: calc(100% - var(--pw) - 78px); }
   }
-  @property --hj-ring { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
-  .hj-ring {
-    position: absolute;
-    left: 29.8%;
-    top: 16.22%;
-    width: 40.4%;
-    aspect-ratio: 1;
-    border-radius: 50%;
-    background: #DDFCE6;
-    -webkit-mask: conic-gradient(transparent var(--hj-ring), #000 0), radial-gradient(closest-side, transparent 76%, #000 77%);
-    mask: conic-gradient(transparent var(--hj-ring), #000 0), radial-gradient(closest-side, transparent 76%, #000 77%);
-    -webkit-mask-composite: source-in;
-    mask-composite: intersect;
-  }
+
+  /* ── Balken in den Ausschnitten füllen sich, sobald sie im Bild stehen:
+     Deckel in der Farbe der leeren Balken ziehen sich zurück. Nur mit h-motion. ── */
+  .hj-lids { display: none; }
+  .h-motion .hj-lids { display: block; position: absolute; inset: 0; pointer-events: none; }
+  .h-motion .hj-exam .hj-lids { inset: 24px 18px 20px; }
+  .hj-lids i { position: absolute; border-radius: var(--h-r-pill); background: #D4DCE5; transform-origin: 100% 50%; }
+  html.dark .hj-ready .hj-lids i { background: #4B4963; }
   @keyframes hj-fill { to { transform: scaleX(0); } }
-  /* Am Ende ausblenden: Bei 360deg bleibt sonst ein Haarriss im Ring stehen. */
-  @keyframes hj-ring { 99% { opacity: 1; } to { --hj-ring: 360deg; opacity: 0; } }
-  .h-motion .hj-live.is-active { display: block; }
-  .hj-step.is-seen .hj-lid { animation: hj-fill 1.1s var(--h-ease) calc(0.25s + var(--i) * 0.09s) both; }
-  .hj-step.is-seen .hj-ring { animation: hj-ring 1.4s cubic-bezier(0.65, 0, 0.35, 1) 0.25s both; }
+  .hj-cut.is-seen .hj-lids i { animation: hj-fill 1.1s var(--h-ease) calc(0.25s + var(--i) * 0.12s) both; }
 
   @media (prefers-reduced-motion: reduce) {
-    .hj-live { display: none !important; }
-    .hj-chip, .hj-dots button::before { transition: none !important; }
+    .hj-lids { display: none !important; }
+    .hj-dots button::before { transition: none !important; }
   }
 </style>

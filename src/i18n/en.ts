@@ -63,25 +63,28 @@ export const en: Translations = {
   },
   steps: {
     title: 'How you learn with BoatPass',
-    subtitle: 'Four clear steps to your exam – from your first study block to a confident exam simulation.',
-    items: [
-      {
-        title: 'Start every day',
-        desc: 'BoatPass shows you right away where it makes sense to carry on – no searching around.',
-      },
-      {
-        title: 'Understand the questions',
-        desc: 'Not just right or wrong: explanations and mnemonics make the material click.',
-      },
-      {
-        title: 'See your progress',
-        desc: 'In the logbook you see at a glance which topics you have already mastered.',
-      },
-      {
-        title: 'Pass the exam',
-        desc: 'With realistic exam simulations and a performance curve, you know when you are ready.',
-      },
-    ],
+    subtitle: 'From your first study block to passing the exam. Every picture is a real screen from the app.',
+    answer: {
+      title: 'Understand every answer.',
+      desc: 'Every question comes with an explanation and a mnemonic, so it sticks.',
+    },
+    ready: {
+      title: 'Know when you’re exam-ready.',
+      desc: 'Set your exam date and see when you’ll be ready.',
+    },
+    nav: {
+      title: 'Navigation, step by step.',
+      desc: 'SBF Coastal: all 15 tasks with worked solutions.',
+    },
+    exam: {
+      title: 'Rehearse the exam until it sticks.',
+      desc: 'You see for each part whether it’s enough. The line is the pass mark.',
+    },
+    knot: {
+      title: 'Tie along, picture by picture.',
+      desc: 'All the practical exam knots. It plays by itself, so both hands stay free.',
+      link: 'Knots in the guide',
+    },
   },
   founder: {
     title: "Hi, I'm Marius.",
@@ -280,12 +283,6 @@ export const en: Translations = {
     heroQuestionScroll: 'Question with explanation and mnemonic',
     heroQuestions: 'questions',
     heroNotes: ['Motor and sail', '+ 15 navigation tasks', 'Inland VHF with ATIS', 'Marine VHF with DSC distress', 'Satellite and distress radio'],
-    journeyChips: [
-      ['Plan for today', 'Study plan & exam readiness', 'Study by topic'],
-      ['Picture questions', 'Explanation & mnemonic', 'Navigation with map'],
-      ['Logbook per topic', 'Knots'],
-      ['Official exam papers', 'Random exam & progress curve', 'Results by section'],
-    ],
     // Quiz controls. The ten questions come verbatim from the app, see
     // data/quiz-questions.json.
     quiz: {

@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 /**
  * Premium-Politur, Runde 2a (Spec docs/superpowers/specs/2026-10-18-premium-round-2-design.md,
- * Abschnitte 5.1 und 5.2): Lernweg kompakt, Preisliste als Tabelle
+ * Abschnitte 5.1 und 5.2): Lernweg, Preisliste als Tabelle
  * mit verlinkten Zeilen und dem Paket als letzter Zeile.
  */
 
@@ -11,67 +11,71 @@ test.beforeEach(async ({ page }) => {
   await page.route(/plausible\.io/, r => r.abort());
 });
 
-test.describe('Lernweg kompakt', () => {
-  // Am Desktop vier Spalten: Jede Etappe steht mit Text und eigenem Handy da, alle
-  // vier Handys auf einer Höhe. Ein Handy für mehrere Etappen blieb unklar.
-  for (const [path, w, h] of [['/', 1440, 900], ['/', 1280, 620], ['/en/', 1024, 768]] as const) {
-    test(`vier Etappen nebeneinander, Handys auf einer Linie (${path} ${w}x${h})`, async ({ page }) => {
+test.describe('Lernweg als Bühnen', () => {
+  // Vier Bühnen mit eigenem, ganzem Handy, dazwischen die Navigation über die volle
+  // Breite. Text, Handy und Ausschnitt dürfen sich in keiner Breite überdecken.
+  for (const [path, w, h] of [['/', 1440, 900], ['/', 1280, 620], ['/', 1200, 800], ['/en/', 1200, 800], ['/en/', 1024, 768]] as const) {
+    test(`zwei Bühnen je Zeile, Handys auf einer Linie, kein Text unter dem Handy (${path} ${w}x${h})`, async ({ page }) => {
       await page.setViewportSize({ width: w, height: h });
       await page.emulateMedia({ reducedMotion: 'reduce' });
       await page.goto(path);
-      await expect(page.locator('.hj-kicker')).toHaveCount(0);
-      await expect(page.locator('.hj-marker')).toHaveCount(4);
-      await expect(page.locator('.hj-desc:visible')).toHaveCount(4);
-      await expect(page.locator('.hj-inline:visible')).toHaveCount(4);
-      const boxes = await page.locator('.hj-shot').evaluateAll(els => els.map(e => e.getBoundingClientRect()).map(r => ({ top: r.top, left: r.left, right: r.right })));
-      expect(Math.max(...boxes.map(b => b.top)) - Math.min(...boxes.map(b => b.top))).toBeLessThanOrEqual(1);
-      for (let i = 1; i < 4; i++) expect(boxes[i].left).toBeGreaterThan(boxes[i - 1].right);
-      expect((await page.locator('[data-journey]').boundingBox())!.height).toBeLessThan(1000);
+      await expect(page.locator('.hj-stage:visible')).toHaveCount(5);
+      await expect(page.locator('.hj-desc:visible')).toHaveCount(5);
+      const box = (sel: string) => page.locator(sel).evaluateAll(els => els.map(e => e.getBoundingClientRect()).map(r => ({ top: r.top, bottom: r.bottom, left: r.left, right: r.right })));
+      const phones = await box('.hj-shot'); // answer, ready, exam, knot
+      expect(phones).toHaveLength(4);
+      for (const [a, b] of [[0, 1], [2, 3]]) {
+        expect(Math.abs(phones[a].top - phones[b].top)).toBeLessThanOrEqual(1);
+        expect(phones[b].left).toBeGreaterThan(phones[a].right);
+      }
+      const [nav] = await box('.hj-nav');
+      expect(nav.top).toBeGreaterThan(phones[0].bottom);
+      expect(nav.bottom).toBeLessThan(phones[2].top);
+      const hits = await page.locator('.hj-step').evaluateAll(steps => steps.flatMap(step => {
+        const range = document.createRange();
+        return [...step.querySelectorAll('.hj-title, .hj-desc, .hj-link')].flatMap(text => {
+          range.selectNodeContents(text);
+          return [...range.getClientRects()].flatMap(a => [...step.querySelectorAll('.hj-shot, .hj-cut')].filter(el => {
+            const b = el.getBoundingClientRect();
+            return Math.min(a.right, b.right) > Math.max(a.left, b.left) && Math.min(a.bottom, b.bottom) > Math.max(a.top, b.top);
+          }).map(el => `${text.className} unter ${el.className}`));
+        });
+      }));
+      expect(hits).toEqual([]);
       expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
     });
   }
-  test('Kicker auch am Handy weg, Screenshot je Etappe bleibt', async ({ page }) => {
-    await page.setViewportSize({ width: 375, height: 812 });
-    await page.goto('/');
-    await expect(page.locator('.hj-kicker')).toHaveCount(0);
-    await expect(page.locator('.hj-shot')).toHaveCount(4);
-  });
 
-  // Die Chips sind Schalter: je Etappe zwei bis drei Screens (elf insgesamt).
-  test('Chips schalten nur das Handy ihrer Etappe, auch per Tastatur (Desktop)', async ({ page }) => {
+  // Wunsch Marius, 01.01.2027: heller Lernplan auf heller Seite, dunkler im Dunkelmodus.
+  test('der Lernplan passt zum Seitenmodus', async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto('/');
-    await expect(page.locator('[data-journey-chip]')).toHaveCount(11);
-    const shown = () => page.locator('.hj-inline:visible').evaluateAll(els => els.map(e => (e as HTMLElement).dataset.journeyInline));
-    const pressed = () => page.locator('[data-journey-chip][aria-pressed="true"]').evaluateAll(els => els.map(e => (e as HTMLElement).dataset.journeyChip));
-    expect(await shown()).toEqual(['0-0', '1-1', '2-0', '3-2']);
-    expect(await pressed()).toEqual(['0-0', '1-1', '2-0', '3-2']);
-    await page.getByRole('button', { name: 'Amtliche Bögen' }).click();
-    expect(await shown()).toEqual(['0-0', '1-1', '2-0', '3-0']);
-    await page.getByRole('button', { name: 'Knotenkunde' }).focus();
-    await page.keyboard.press('Enter');
-    expect(await shown()).toEqual(['0-0', '1-1', '2-1', '3-0']);
-    expect(await pressed()).toEqual(['0-0', '1-1', '2-1', '3-0']);
-    await expect(page.locator('[data-journey-inline="2-1"]')).toHaveJSProperty('complete', true);
-    // Weder Zeit noch Scrollen schalten um.
-    await page.evaluate(() => window.scrollBy({ top: 300, behavior: 'instant' }));
-    await page.waitForTimeout(2500);
-    expect(await shown()).toEqual(['0-0', '1-1', '2-1', '3-0']);
+    for (const dark of [false, true]) {
+      await page.evaluate(d => document.documentElement.classList.toggle('dark', d), dark);
+      const images = page.locator('.hj-ready img:visible');
+      await expect(images).toHaveCount(2);
+      for (const img of await images.all()) {
+        await img.scrollIntoViewIfNeeded();
+        await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.naturalWidth)).toBeGreaterThan(0);
+        expect(/-dark\./.test(await img.evaluate((i: HTMLImageElement) => i.currentSrc))).toBe(dark);
+      }
+    }
   });
+
   test.describe('ohne JavaScript', () => {
     test.use({ javaScriptEnabled: false, viewport: { width: 1440, height: 900 } });
-    test('alle Etappen stehen mit Text und Screen da', async ({ page }) => {
+    test('alle Bühnen stehen mit Text und Bild da', async ({ page }) => {
       await page.goto('/');
-      await expect(page.locator('.hj-desc:visible')).toHaveCount(4);
-      await expect(page.locator('.hj-inline:visible')).toHaveCount(4);
+      await expect(page.locator('.hj-desc:visible')).toHaveCount(5);
+      await expect(page.locator('.hj-shot img:visible')).toHaveCount(4);
     });
   });
-  // Am Handy ein Karussell: ein Screen je Etappe, darunter die Chips als Wischzeile (H4; Audit 2, R5).
-  test('Punkte wechseln die Etappe (Handy), auch auf Englisch', async ({ page }) => {
+
+  // Am Handy ein Karussell mit Punkten, die Navigation steht darunter.
+  test('Punkte wechseln die Karte (Handy), auch auf Englisch', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/en/');
-    await expect(page.locator('.hj-chips:visible')).toHaveCount(4);
     const dots = page.locator('.hj-dots button');
     await expect(dots).toHaveCount(4);
     await expect(dots.first()).toHaveAttribute('aria-current', 'true');
@@ -79,12 +83,9 @@ test.describe('Lernweg kompakt', () => {
     await dots.nth(2).click();
     await expect(dots.nth(2)).toHaveAttribute('aria-current', 'true');
     await expect(page.locator('.hj-dots button[aria-current]')).toHaveCount(1);
-    await expect(page.locator('[data-journey-step="2"]')).toBeInViewport({ ratio: 0.3 });
-    const active = page.locator('[data-journey-step="2"] .hj-inline.is-active');
-    await expect(active).toHaveCount(1);
-    await expect(active).toHaveJSProperty('complete', true);
+    await expect(page.locator('.hj-exam')).toBeInViewport({ ratio: 0.3 });
+    await expect(page.locator('.hj-exam .hj-shot img')).toHaveJSProperty('complete', true);
   });
-
 });
 
 test.describe('Preisliste: Paket als letzte Zeile', () => {

@@ -78,27 +78,31 @@ export const de = {
   // Vier echte App-Screens als Produktkarten. Jede Karte trägt einen
   // Nummern-Badge (01–04) und führt vom Titel über die Beschreibung zum
   // Screenshot – die Aufnahme belegt, wovon der Text spricht.
+  // Lernweg der Startseite (HomeJourney): Überschriften wie im Store-Set.
   steps: {
     title: 'Wie du mit BoatPass lernst',
-    subtitle: 'Vier klare Schritte bis zur Prüfung – vom ersten Lernblock bis zur sicheren Prüfungssimulation.',
-    items: [
-      {
-        title: 'Jeden Tag starten',
-        desc: 'BoatPass zeigt dir direkt, womit du sinnvoll weitermachst – ohne langes Suchen.',
-      },
-      {
-        title: 'Fragen verstehen',
-        desc: 'Nicht nur richtig oder falsch: Erklärungen und Merkhilfen machen den Stoff verständlich.',
-      },
-      {
-        title: 'Fortschritt sehen',
-        desc: 'Im Logbuch erkennst du auf einen Blick, welche Themen du schon beherrschst.',
-      },
-      {
-        title: 'Prüfung bestehen',
-        desc: 'Mit realistischen Prüfungssimulationen und Formkurve weißt du, wann du bereit bist.',
-      },
-    ],
+    subtitle: 'Vom ersten Lernblock bis zur bestandenen Prüfung. Alle Bilder sind Aufnahmen aus der App.',
+    answer: {
+      title: 'Verstehe jede Antwort.',
+      desc: 'Zu jeder Frage gibt es eine Erklärung und eine Merkhilfe. So bleibt der Stoff hängen.',
+    },
+    ready: {
+      title: 'Du weißt, wann du prüfungsreif bist.',
+      desc: 'Trag deinen Termin ein. Der Lernplan rechnet aus, wann der Fragebogen sitzt.',
+    },
+    nav: {
+      title: 'Navigation, Schritt für Schritt.',
+      desc: 'SBF See: alle 15 Aufgaben mit Lösungsweg.',
+    },
+    exam: {
+      title: 'Probe die Prüfung, bis sie sitzt.',
+      desc: 'Du siehst für jeden Prüfungsteil, ob es reicht. Der Strich ist die Bestehensgrenze.',
+    },
+    knot: {
+      title: 'Knote mit, Bild für Bild.',
+      desc: 'Alle Knoten der Praxisprüfung. Läuft von selbst, du hast beide Hände frei.',
+      link: 'Knoten im Ratgeber',
+    },
   },
   founder: {
     title: 'Hi, ich bin Marius.',
@@ -307,13 +311,6 @@ export const de = {
     heroQuestions: 'Fragen',
     // Kurz, damit die Faktenzeile einzeilig bleibt (Reihenfolge wie hero.licenses).
     heroNotes: ['Motor und Segel', '+ 15 Navigationsaufgaben', 'Binnenfunk mit ATIS', 'Seefunk mit DSC-Notruf', 'Satelliten- und Seenotfunk'],
-    // Konkrete Funktionen je Etappe – alle auf den jeweiligen Screenshots sichtbar.
-    journeyChips: [
-      ['Plan für heute', 'Lernplan & Prüfungsreife', 'Nach Themen lernen'],
-      ['Bildfragen', 'Erklärung & Merkhilfe', 'Navigation mit Karte'],
-      ['Logbuch je Thema', 'Knotenkunde'],
-      ['Amtliche Bögen', 'Zufallsprüfung & Formkurve', 'Ergebnis nach Bereichen'],
-    ],
     // Bedienung des Quiz. Die zehn Fragen selbst stehen wortgleich aus der
     // App in data/quiz-questions.json.
     quiz: {

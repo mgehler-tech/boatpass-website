@@ -120,7 +120,7 @@ A very secure fastening: a full turn around the bollard takes the load, two half
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/stopperstek-720.webp" srcset="/images/blog/knoten/stopperstek-360.webp 360w, /images/blog/knoten/stopperstek-720.webp 720w, /images/blog/knoten/stopperstek.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Drawing: Rolling Hitch" width="1200" height="703" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/stopperstek-720.webp?v=2" srcset="/images/blog/knoten/stopperstek-360.webp?v=2 360w, /images/blog/knoten/stopperstek-720.webp?v=2 720w, /images/blog/knoten/stopperstek.webp?v=2 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Drawing: Rolling Hitch" width="1200" height="703" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 6. Rolling Hitch (Stopperstek)
@@ -133,7 +133,7 @@ With the rolling hitch you attach a thinner line to a **thicker line under tensi
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/palstek-720.webp" srcset="/images/blog/knoten/palstek-360.webp 360w, /images/blog/knoten/palstek-720.webp 720w, /images/blog/knoten/palstek.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Drawing: Bowline" width="1200" height="1092" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/palstek-720.webp?v=2" srcset="/images/blog/knoten/palstek-360.webp?v=2 360w, /images/blog/knoten/palstek-720.webp?v=2 720w, /images/blog/knoten/palstek.webp?v=2 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Drawing: Bowline" width="1200" height="1092" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 7. Bowline

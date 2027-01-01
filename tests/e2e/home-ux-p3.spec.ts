@@ -51,43 +51,24 @@ test.describe('Footer nach dem dunklen Abschluss', () => {
   });
 });
 
-test.describe('Lernweg ohne harte Linien', () => {
-  test('keine Fortschrittslinie, keine Trennlinien, schlichte Ziffern im Kreis', async ({ page }) => {
-    await page.setViewportSize({ width: 1440, height: 900 });
-    await page.goto('/');
-    await expect(page.locator('.hj-line, [data-journey-fill]')).toHaveCount(0);
-    const markers = page.locator('.hj-marker');
-    await expect(markers).toHaveCount(4);
-    await expect(markers).toHaveText(['1', '2', '3', '4']);
-    expect(await px(page, '.hj-marker', 'border-top-left-radius')).toBeGreaterThanOrEqual(15);
-    for (let i = 0; i < 4; i++) {
-      const step = page.locator(`[data-journey-step="${i}"]`);
-      await expect(step).toHaveCSS('border-top-width', '0px');
-    }
-  });
-
-  test('am Handy: Karussell mit einem lesbaren Screen je Etappe, Quiz erst auf Wunsch', async ({ page }) => {
+test.describe('Lernweg am Handy', () => {
+  test('Karussell mit einem lesbaren Screen je Karte, Navigation darunter, Quiz erst auf Wunsch', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/');
     await expect(page.locator('.hj-shot')).toHaveCount(4);
-    // Chips als Wischzeile je Karte; weitere Screens laden erst beim Antippen (Audit 2, R5; Audit 3, E2).
-    await expect(page.locator('.hj-chips:visible')).toHaveCount(4);
-    await expect(page.locator('.hj-inline:visible')).toHaveCount(4);
-    const plan = page.locator('[data-journey-inline="0-1"]');
-    expect(await plan.evaluate((el: HTMLImageElement) => el.naturalWidth)).toBe(0);
-    await page.locator('[data-journey-chip="0-1"]').click();
-    await expect(plan).toBeVisible();
-    await expect(page.locator('.hj-inline:visible')).toHaveCount(4);
     await expect(page.locator('.hj-papers a:visible')).toHaveCount(2);
-    const steps = page.locator('[data-journey-step]');
+    const steps = page.locator('.hj-step');
     const tops = await steps.evaluateAll(els => els.map(e => Math.round(e.getBoundingClientRect().top)));
     expect(new Set(tops).size).toBe(1); // nebeneinander, nicht untereinander
+    const phones = await page.locator('.hj-shot').evaluateAll(els => els.map(e => Math.round(e.getBoundingClientRect().top)));
+    expect(new Set(phones).size).toBe(1); // auch neben der Karte mit Link auf einer Höhe
     // Vorher 112 px breit und unlesbar (H4).
     for (const shot of await page.locator('.hj-shot').all()) {
       expect((await shot.boundingBox())!.width).toBeGreaterThanOrEqual(190);
     }
-    expect((await page.locator('.hj').boundingBox())!.height).toBeLessThan(1400);
+    expect((await page.locator('.hj-nav').boundingBox())!.y).toBeGreaterThan((await page.locator('.hj-dots').boundingBox())!.y);
+    expect((await page.locator('.hj').boundingBox())!.height).toBeLessThan(2100);
     for (const dot of await page.locator('.hj-dots button').all()) {
       const box = (await dot.boundingBox())!;
       expect(box.width).toBeGreaterThanOrEqual(24);

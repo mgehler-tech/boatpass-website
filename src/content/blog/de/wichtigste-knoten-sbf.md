@@ -120,7 +120,7 @@ Ein sehr sicherer Festmacher: Ein voller Törn um den Poller nimmt die Last auf,
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/stopperstek-720.webp" srcset="/images/blog/knoten/stopperstek-360.webp 360w, /images/blog/knoten/stopperstek-720.webp 720w, /images/blog/knoten/stopperstek.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Stopperstek" width="1200" height="703" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/stopperstek-720.webp?v=2" srcset="/images/blog/knoten/stopperstek-360.webp?v=2 360w, /images/blog/knoten/stopperstek-720.webp?v=2 720w, /images/blog/knoten/stopperstek.webp?v=2 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Stopperstek" width="1200" height="703" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 6. Stopperstek
@@ -133,7 +133,7 @@ Mit dem Stopperstek schlägst du eine dünnere Leine an eine **dickere, unter Sp
 </section>
 
 <section class="ar-knot">
-<figure><img src="/images/blog/knoten/palstek-720.webp" srcset="/images/blog/knoten/palstek-360.webp 360w, /images/blog/knoten/palstek-720.webp 720w, /images/blog/knoten/palstek.webp 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Palstek" width="1200" height="1092" loading="lazy" decoding="async"></figure>
+<figure><img src="/images/blog/knoten/palstek-720.webp?v=2" srcset="/images/blog/knoten/palstek-360.webp?v=2 360w, /images/blog/knoten/palstek-720.webp?v=2 720w, /images/blog/knoten/palstek.webp?v=2 1200w" sizes="(min-width: 760px) 420px, 88vw" alt="Zeichnung: Palstek" width="1200" height="1092" loading="lazy" decoding="async"></figure>
 <div>
 
 ### 7. Palstek

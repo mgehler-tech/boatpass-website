@@ -799,19 +799,20 @@ test.describe('Hero horizon stage', () => {
 
 test.describe('Journey phones', () => {
   test('each stage has its own free-standing, uncropped phone', async ({ page }) => {
-    for (const [w, min] of [[1440, 260], [1024, 210]]) {
+    for (const [w, min] of [[1440, 250], [1024, 210]]) {
       await page.setViewportSize({ width: w, height: 800 });
       await page.goto('/');
       const shots = page.locator('.hj-shot');
       await expect(shots).toHaveCount(4);
       for (const shot of await shots.all()) {
-        expect(await shot.evaluate(el => getComputedStyle(el).backgroundColor)).toBe('rgba(0, 0, 0, 0)');
-        const outer = (await shot.boundingBox())!;
-        const phone = (await shot.locator('.h-phone').boundingBox())!;
+        // Ganz zu sehen: Seitenverhältnis stimmt, die Bühne schneidet nichts ab.
+        const phone = (await shot.boundingBox())!;
+        const stage = (await shot.locator('xpath=ancestor::li').boundingBox())!;
         expect(phone.width).toBeGreaterThanOrEqual(min);
-        // Ganz zu sehen: Seitenverhältnis stimmt, der Rahmen schneidet nichts ab.
         expect(phone.height / phone.width).toBeGreaterThan(2);
-        expect(phone.height).toBeLessThanOrEqual(outer.height + 1);
+        expect(phone.y).toBeGreaterThanOrEqual(stage.y);
+        expect(phone.y + phone.height).toBeLessThanOrEqual(stage.y + stage.height);
+        expect(phone.x + phone.width).toBeLessThanOrEqual(stage.x + stage.width);
       }
     }
   });
