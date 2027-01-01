@@ -133,11 +133,14 @@
 .pg-layout--wide { display: block; }
 .pg-layout--wide .pg-main { max-width: none; }
 /* Fließtext im breiten Layout auf lesbare Zeilenlänge begrenzen: Raster und
-   Banner nutzen die volle Containerbreite, Absätze, FAQ-Karten und Antwortbox
-   liefen auf dem Desktop sonst über ~1160px (bis ~155 Zeichen pro Zeile).
-   720px sind ~85 Zeichen pro Zeile und gelten für Text, FAQ und Links gleich,
-   damit eine Seite nur eine Textbreite hat. */
-.pg-layout--wide :is(.pg-p, .pg-faq, .pg-answer, .pg-note, .pg-related) { max-width: 720px; }
+   Banner nutzen die volle Containerbreite, FAQ-Karten, Antwortbox und Links
+   liefen auf dem Desktop sonst über ~1160px. */
+.pg-layout--wide :is(.pg-faq, .pg-answer, .pg-related) { max-width: 720px; }
+/* Fließtext in allen Layouts: 40rem sind im Schnitt ~80 Zeichen pro Zeile. Die
+   Textspalte (780px) ist für Tabellen und Karten gedacht, Absätze liefen dort
+   auf dem Desktop mit ~95 bis 115 Zeichen. Eine Breite für alle Textgrößen,
+   damit die rechte Kante ruhig bleibt; rem wächst mit der Browser-Schrift. */
+.pg-main :is(.pg-p, .pg-note, .pg-answer-text) { max-width: 40rem; }
 @media (min-width: 1024px) {
   .pg-layout--read {
     grid-template-columns: minmax(0, 1fr) 320px;
@@ -640,7 +643,6 @@ a.pg-card:hover { border-color: var(--h-line-2); transform: translateY(-2px); }
    (Kostenrechner). 384 px = Seitenspalte plus Abstand aus .pg-layout--read. */
 @media (min-width: 1024px) {
   .pg-layout--read > .pg-main:only-child > .pg-section--wide { width: calc(100% + 384px); }
-  .pg-section--wide > .pg-p { max-width: 720px; }
 }
 
 /* ── Schrittfolgen (Navigationsaufgaben-Hub): nummerierte Arbeitsschritte je Aufgabentyp ── */
