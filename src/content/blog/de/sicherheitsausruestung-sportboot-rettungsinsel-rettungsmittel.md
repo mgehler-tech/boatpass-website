@@ -109,7 +109,7 @@ Kraftstoff, Gas, Elektrik und ein enger Raum: Ein Brand auf einem Boot kann sich
 - **Löschdecke**, vor allem in der Nähe des Kochers, um kleine Brände zu ersticken.
 - **Gaswarner und CO-Melder**, wenn du mit Gas kochst oder heizt oder wenn Abgase von Motor, Generator oder Heizung in die Kajüte gelangen können. Flüssiggas (Propan, Butan) ist schwerer als Luft, sammelt sich in der Bilge und bildet mit Luft ein explosives Gemisch.
 
-Ebenso wichtig ist die Vorbeugung: Tanken mit abgestelltem Motor, Kraftstoffreste aufwischen, Motorraum lüften und Gasanlagen regelmäßig prüfen lassen.
+Ebenso wichtig ist die Vorbeugung: Tanken mit abgestelltem Motor, Kraftstoffreste aufwischen, Motorraum lüften und die [Gasanlage an Bord](/blog/gasanlage-an-bord-kocher-gasflaschen-gaswarner/) regelmäßig prüfen lassen.
 
 ## Wassereinbruch und Lecks
 

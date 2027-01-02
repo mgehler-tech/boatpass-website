@@ -126,7 +126,7 @@ Aus diesen vier Punkten ergibt sich ein einfacher Ablauf am Tanksteg:
 
 - **Boot sicher festmachen**, damit es beim Tanken nicht vom Steg wegtreibt.
 - **Motor aus**, und keine elektrischen Geräte ein- oder ausschalten, solange getankt wird. Jeder Schaltvorgang kann einen Funken erzeugen.
-- **Rauchen und offenes Feuer tabu**, auch der Gaskocher an Bord bleibt aus.
+- **Rauchen und offenes Feuer tabu**, auch der [Gaskocher an Bord](/blog/gasanlage-an-bord-kocher-gasflaschen-gaswarner/) bleibt aus.
 - **Luken und Niedergänge schließen:** Benzindämpfe sind schwerer als Luft und können sich in Bilge und Kajüte sammeln.
 - **Richtigen Einfüllstutzen wählen:** An Deck sitzen oft mehrere Stutzen für Kraftstoff, Frischwasser und Fäkalientank nebeneinander. Prüfe die Beschriftung, bevor du den Zapfhahn ansetzt.
 - **Richtigen Kraftstoff tanken:** Diesel und Benzin zu verwechseln, kann den Motor schwer beschädigen. Ist es passiert, startest du den Motor nicht und holst fachkundige Hilfe.

@@ -126,7 +126,7 @@ Those four points translate into a simple routine at the fuel dock:
 
 - **Moor the boat securely** so it cannot drift away from the pontoon while you refuel.
 - **Engine off**, and do not switch any electrical equipment on or off while refuelling. Every switching operation can produce a spark.
-- **No smoking and no open flames**, and the galley stove stays off too.
+- **No smoking and no open flames**, and the [gas stove on board](/en/blog/gas-system-on-board-stove-cylinders-gas-detector/) stays off too.
 - **Close hatches and companionways:** petrol vapour is heavier than air and can collect in the bilge and cabin.
 - **Choose the right filler:** there are often several deck fillers side by side for fuel, fresh water and the holding tank. Check the marking before you insert the nozzle.
 - **Use the right fuel:** mixing up diesel and petrol can seriously damage the engine. If it happens, do not start the engine and get professional help.

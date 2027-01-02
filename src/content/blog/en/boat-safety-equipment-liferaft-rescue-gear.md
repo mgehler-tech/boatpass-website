@@ -109,7 +109,7 @@ Fuel, gas, electrics and a confined space: a fire on a boat can spread quickly, 
 - **A fire blanket**, especially near the stove, to smother small fires.
 - **Gas and CO detectors** if you cook or heat with gas or if exhaust from an engine, generator or heater can get into the cabin. Liquefied gas (propane, butane) is heavier than air, collects in the bilge and forms an explosive mixture with air.
 
-Prevention is just as important: refuel with the engine off, wipe up spilled fuel, ventilate the engine compartment and have gas systems checked regularly.
+Prevention is just as important: refuel with the engine off, wipe up spilled fuel, ventilate the engine compartment and have the [gas system on board](/en/blog/gas-system-on-board-stove-cylinders-gas-detector/) checked regularly.
 
 ## Water ingress and leaks
 

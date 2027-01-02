@@ -117,7 +117,7 @@ Eine Batterie ist ein Energiespeicher und will entsprechend behandelt werden:
 - **Reihenfolge beim Abklemmen:** zuerst den **Minuspol** lösen, beim Anklemmen den Minuspol zuletzt anschließen. Rutscht dabei das Werkzeug ab und berührt ein Metallteil, entsteht so kein Kurzschluss.
 - **Batteriesäure ernst nehmen:** Bei Arbeiten an Nassbatterien Schutzbrille und Handschuhe tragen.
 
-Elektrik und Brandgefahr hängen eng zusammen, und das zeigt sich auch im Fragenkatalog: Sowohl beim Tanken als auch bei ausgetretenem Flüssiggas lautet die Regel, **keine elektrischen Schalter zu betätigen**, weil jeder Schaltvorgang einen Funken erzeugen kann. Mehr dazu steht im Artikel zum [sicheren Tanken](/blog/tanken-kraftstoffverbrauch-reichweite-planen/).
+Elektrik und Brandgefahr hängen eng zusammen, und das zeigt sich auch im Fragenkatalog: Sowohl beim Tanken als auch bei ausgetretenem Flüssiggas lautet die Regel, **keine elektrischen Schalter zu betätigen**, weil jeder Schaltvorgang einen Funken erzeugen kann. Mehr dazu steht in den Artikeln zum [sicheren Tanken](/blog/tanken-kraftstoffverbrauch-reichweite-planen/) und zum [Verhalten bei Gasgeruch an Bord](/blog/gasanlage-an-bord-kocher-gasflaschen-gaswarner/).
 
 ## Den Strombedarf für den Törn abschätzen
 

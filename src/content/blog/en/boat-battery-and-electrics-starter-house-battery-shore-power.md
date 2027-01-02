@@ -117,7 +117,7 @@ A battery is an energy store and wants to be treated accordingly:
 - **Order when disconnecting:** release the **negative terminal** first; when connecting, attach the negative terminal last. If the tool slips and touches a metal part, this prevents a short circuit.
 - **Take battery acid seriously:** wear safety goggles and gloves when working on flooded batteries.
 
-Electrics and fire risk are closely linked, and that shows in the question catalogue too: both when refuelling and when LPG has leaked, the rule is **not to operate any electrical switches**, because every switching operation can produce a spark. There is more on this in the article on [refuelling safely](/en/blog/refuelling-fuel-consumption-range-planning/).
+Electrics and fire risk are closely linked, and that shows in the question catalogue too: both when refuelling and when LPG has leaked, the rule is **not to operate any electrical switches**, because every switching operation can produce a spark. There is more on this in the articles on [refuelling safely](/en/blog/refuelling-fuel-consumption-range-planning/) and on [what to do if you smell gas on board](/en/blog/gas-system-on-board-stove-cylinders-gas-detector/).
 
 ## Estimating your power needs for a trip
 
